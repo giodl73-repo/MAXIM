@@ -1,0 +1,1759 @@
+{
+  "schema_version": "fletch.registry.v1",
+  "generated_by": "LUCIA article backfill",
+  "registry_id": "lucia-articles-source-corpus",
+  "fletches": [
+    {
+      "id": "lucia.articles.source-corpus.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/lucia-articles-source-corpus.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia-articles-source-corpus",
+          "kind": "derived-from",
+          "label": "MDCROP view recipe",
+          "metadata": {
+            "view": ".mdcrop/views/lucia-articles-source-corpus.json",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/lucia-articles-source-corpus.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "mdport",
+        "partial-custody",
+        "articles"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-emergence-conditions.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/lucia-chron-emergence-conditions.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.source-corpus.mdport",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/lucia-chron-emergence-conditions.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-emergence-conditions/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-emergence-conditions.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/lucia-chron-emergence-conditions.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-emergence-conditions.view",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/lucia-chron-emergence-conditions.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "mdport",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-emergence-conditions/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-emergence-conditions.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-emergence-conditions.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-emergence-conditions.mdport",
+          "kind": "derived-from",
+          "label": "Literal source for article export"
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-emergence-conditions.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-emergence-conditions/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-emergence-conditions.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-emergence-conditions.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-emergence-conditions.proof-source",
+          "kind": "derived-from",
+          "label": "Markdown table sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-emergence-conditions.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-emergence-conditions/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-emergence-conditions.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-emergence-conditions.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-emergence-conditions.proof-source",
+          "kind": "derived-from",
+          "label": "Structured block sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-emergence-conditions.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-emergence-conditions/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-forward-only-amendment.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/lucia-chron-forward-only-amendment.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.source-corpus.mdport",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/lucia-chron-forward-only-amendment.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-forward-only-amendment/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-forward-only-amendment.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/lucia-chron-forward-only-amendment.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-forward-only-amendment.view",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/lucia-chron-forward-only-amendment.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "mdport",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-forward-only-amendment/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-forward-only-amendment.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-forward-only-amendment.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-forward-only-amendment.mdport",
+          "kind": "derived-from",
+          "label": "Literal source for article export"
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-forward-only-amendment.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-forward-only-amendment/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-forward-only-amendment.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-forward-only-amendment.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-forward-only-amendment.proof-source",
+          "kind": "derived-from",
+          "label": "Markdown table sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-forward-only-amendment.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-forward-only-amendment/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-forward-only-amendment.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-forward-only-amendment.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-forward-only-amendment.proof-source",
+          "kind": "derived-from",
+          "label": "Structured block sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-forward-only-amendment.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-forward-only-amendment/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-innovation-engine.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/lucia-chron-innovation-engine.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.source-corpus.mdport",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/lucia-chron-innovation-engine.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-innovation-engine/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-innovation-engine.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/lucia-chron-innovation-engine.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-innovation-engine.view",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/lucia-chron-innovation-engine.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "mdport",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-innovation-engine/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-innovation-engine.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-innovation-engine.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-innovation-engine.mdport",
+          "kind": "derived-from",
+          "label": "Literal source for article export"
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-innovation-engine.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-innovation-engine/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-innovation-engine.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-innovation-engine.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-innovation-engine.proof-source",
+          "kind": "derived-from",
+          "label": "Markdown table sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-innovation-engine.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-innovation-engine/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-innovation-engine.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-innovation-engine.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-innovation-engine.proof-source",
+          "kind": "derived-from",
+          "label": "Structured block sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-innovation-engine.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-innovation-engine/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-model-substrate.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/lucia-chron-model-substrate.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.source-corpus.mdport",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/lucia-chron-model-substrate.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-model-substrate/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-model-substrate.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/lucia-chron-model-substrate.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-model-substrate.view",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/lucia-chron-model-substrate.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "mdport",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-model-substrate/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-model-substrate.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-model-substrate.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-model-substrate.mdport",
+          "kind": "derived-from",
+          "label": "Literal source for article export"
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-model-substrate.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-model-substrate/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-model-substrate.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-model-substrate.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-model-substrate.proof-source",
+          "kind": "derived-from",
+          "label": "Markdown table sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-model-substrate.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-model-substrate/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-model-substrate.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-model-substrate.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-model-substrate.proof-source",
+          "kind": "derived-from",
+          "label": "Structured block sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-model-substrate.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-model-substrate/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-pipeline-instrument.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/lucia-chron-pipeline-instrument.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.source-corpus.mdport",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/lucia-chron-pipeline-instrument.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-pipeline-instrument/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-pipeline-instrument.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/lucia-chron-pipeline-instrument.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-pipeline-instrument.view",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/lucia-chron-pipeline-instrument.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "mdport",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-pipeline-instrument/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-pipeline-instrument.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-pipeline-instrument.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-pipeline-instrument.mdport",
+          "kind": "derived-from",
+          "label": "Literal source for article export"
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-pipeline-instrument.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-pipeline-instrument/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-pipeline-instrument.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-pipeline-instrument.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-pipeline-instrument.proof-source",
+          "kind": "derived-from",
+          "label": "Markdown table sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-pipeline-instrument.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-pipeline-instrument/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-pipeline-instrument.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-pipeline-instrument.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-pipeline-instrument.proof-source",
+          "kind": "derived-from",
+          "label": "Structured block sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-pipeline-instrument.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-pipeline-instrument/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-structural-engines.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/lucia-chron-structural-engines.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.source-corpus.mdport",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/lucia-chron-structural-engines.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-structural-engines/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-structural-engines.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/lucia-chron-structural-engines.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-structural-engines.view",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/lucia-chron-structural-engines.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "mdport",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-structural-engines/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-structural-engines.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-structural-engines.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-structural-engines.mdport",
+          "kind": "derived-from",
+          "label": "Literal source for article export"
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-structural-engines.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-structural-engines/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-structural-engines.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-structural-engines.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-structural-engines.proof-source",
+          "kind": "derived-from",
+          "label": "Markdown table sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-structural-engines.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-structural-engines/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-structural-engines.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-structural-engines.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-structural-engines.proof-source",
+          "kind": "derived-from",
+          "label": "Structured block sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-structural-engines.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-structural-engines/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-terminal-conditions.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/lucia-chron-terminal-conditions.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.source-corpus.mdport",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/lucia-chron-terminal-conditions.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-terminal-conditions/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-terminal-conditions.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/lucia-chron-terminal-conditions.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-terminal-conditions.view",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/lucia-chron-terminal-conditions.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "mdport",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-terminal-conditions/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-terminal-conditions.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-terminal-conditions.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-terminal-conditions.mdport",
+          "kind": "derived-from",
+          "label": "Literal source for article export"
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-terminal-conditions.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-terminal-conditions/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-terminal-conditions.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-terminal-conditions.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-terminal-conditions.proof-source",
+          "kind": "derived-from",
+          "label": "Markdown table sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-terminal-conditions.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-terminal-conditions/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-terminal-conditions.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-terminal-conditions.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-terminal-conditions.proof-source",
+          "kind": "derived-from",
+          "label": "Structured block sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-terminal-conditions.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-terminal-conditions/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-typology-saturation.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/lucia-chron-typology-saturation.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.source-corpus.mdport",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/lucia-chron-typology-saturation.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-typology-saturation/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-typology-saturation.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/lucia-chron-typology-saturation.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-typology-saturation.view",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/lucia-chron-typology-saturation.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "mdport",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-typology-saturation/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-typology-saturation.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-typology-saturation.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-typology-saturation.mdport",
+          "kind": "derived-from",
+          "label": "Literal source for article export"
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-typology-saturation.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-typology-saturation/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-typology-saturation.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-typology-saturation.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-typology-saturation.proof-source",
+          "kind": "derived-from",
+          "label": "Markdown table sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-typology-saturation.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-typology-saturation/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-typology-saturation.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-typology-saturation.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-typology-saturation.proof-source",
+          "kind": "derived-from",
+          "label": "Structured block sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-typology-saturation.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-typology-saturation/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-voice-spectrum.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/lucia-chron-voice-spectrum.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.source-corpus.mdport",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/lucia-chron-voice-spectrum.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-voice-spectrum/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-voice-spectrum.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/lucia-chron-voice-spectrum.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-voice-spectrum.view",
+          "kind": "derived-from",
+          "label": "Article MDCROP view recipe"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "corpus-slice",
+        "preferred_local": ".mdport/packs/lucia-chron-voice-spectrum.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "mdport",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-voice-spectrum/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-voice-spectrum.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-voice-spectrum.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-voice-spectrum.mdport",
+          "kind": "derived-from",
+          "label": "Literal source for article export"
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-voice-spectrum.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-voice-spectrum/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-voice-spectrum.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-voice-spectrum.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-voice-spectrum.proof-source",
+          "kind": "derived-from",
+          "label": "Markdown table sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-voice-spectrum.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-voice-spectrum/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "lucia.articles.chron-voice-spectrum.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/articles/proof-source/chron-voice-spectrum.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "lucia.articles.chron-voice-spectrum.proof-source",
+          "kind": "derived-from",
+          "label": "Structured block sidecar"
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/articles/proof-source/chron-voice-spectrum.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "article"
+      ],
+      "metadata": {
+        "source_repo": "LUCIA",
+        "module": "articles",
+        "article": "research/papers/chron-voice-spectrum/main.md",
+        "publication_state": "partial-source-custody"
+      }
+    }
+  ]
+}
