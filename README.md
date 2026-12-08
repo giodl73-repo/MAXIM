@@ -151,3 +151,5 @@ MAXIM uses [split licensing](LICENSE.md):
 Versions previously distributed under CC BY-SA 4.0 remain available under
 that license. The most durable backup is the number of copies in the number of
 hands in the number of places. Make more.
+
+[Consolidated project catalog](projects/README.md)
