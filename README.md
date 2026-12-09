@@ -151,3 +151,5 @@ MAXIM uses [split licensing](LICENSE.md):
 Versions previously distributed under CC BY-SA 4.0 remain available under
 that license. The most durable backup is the number of copies in the number of
 hands in the number of places. Make more.
+
+[Open the MAXIM workflow](https://giodl73-repo.github.io/NETWORK/journeys.html#maxim). Search for a topic, open a library entry, and trace its references.
