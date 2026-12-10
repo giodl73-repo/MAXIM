@@ -1,10 +1,27 @@
 # MAXIM — A Reference Library
 
-**Skills built MAXIM; skills keep it honest.** A self-authored peer-level reference spanning computing, mathematics, physics, life sciences, history, the arts, material culture, and the natural world — every page produced through a review pipeline (`@editor` tags as live dashboard, a style contract as gate, a graduation check before a guide leaves review). The same skills that write each guide hold it to the bar.
+<a href="READING-MAPS.md"><img src="design/maxim-mark.svg" alt="MAXIM radial mark for the reference library" width="104"></a>
 
-**13 sections · 217 directories · ~2,170 guides · ~14,070 pages · 52 bound volumes.** Organized as a deck of cards — 13 sections × 4 volumes — so the whole library fits a single shelf. Every guide opens with a **landscape diagram**, layers downward into the territory, and ends with a **decision cheat sheet** for "what do I use when." ASCII throughout, no pictures that can't be reproduced with a typewriter.
+MAXIM is a reference library for the moment when you want to understand a
+subject well enough to ask a better question. Each guide starts with a map
+of the territory, works down into the details, and ends with a short guide
+to choosing what to use. The diagrams inside the guides use text so they
+can travel with a printed copy or a plain-text file.
 
-Built for the reader who wants enough structure to navigate a field they didn't study, and enough depth to stay useful after they have.
+## Take a reading path
+
+Start with [Volume 0](read-this-first/00-OVERVIEW.md) for water, fire, shelter,
+food, healing, and how to copy the books by hand. If you would rather follow
+a topic across fields, try [The Naturalist](READING-MAPS.md#path-1--the-naturalist).
+It begins with how we name elements and species, then moves through food,
+fermentation, ecology, soils, and freshwater life. For a single topic, use
+the [guide search](https://giodl73-repo.github.io/MAXIM/explore/) or browse
+the [subject index](index.md).
+
+The library is arranged as 13 sections and 52 volumes, like a deck of cards.
+Its subjects run from mathematics and computing to history, art, and the
+natural world. The [foreword](FOREWORD.md) explains the organization, and
+the [coverage tracker](TRACKER.md) shows the state of each part of the library.
 
 **Review roles:** This repo uses
 [ROLES](https://github.com/giodl73-repo/CHARTER/tree/main/projects/roles), the `.roles` convention for
