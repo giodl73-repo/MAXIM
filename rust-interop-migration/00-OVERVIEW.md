@@ -65,6 +65,8 @@ eventual removal of either side.
 
 ## The Boundary Ladder
 
+For a WebAssembly component, WIT declares the imports and exports at the boundary. Treat the host's ability to provide those imports as a compatibility requirement [@wasmWit].
+
 | Boundary | Best property | Main cost | Typical lifetime |
 |----------|---------------|-----------|------------------|
 | Process plus versioned protocol | Failure and allocator isolation; polyglot | Serialization and operational overhead | Longest |

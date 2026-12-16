@@ -19,6 +19,8 @@
 
 ## Before you touch anyone
 
+Before providing first aid, check the scene for hazards, get consent when possible, and use appropriate protective equipment [@read-this-first-source-05].
+
 **Wash your hands first.**
 
 Dirty hands carry invisible things that can turn a small wound into a

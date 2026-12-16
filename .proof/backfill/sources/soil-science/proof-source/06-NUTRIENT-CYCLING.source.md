@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NUTRIENT-CYCLING.md or promote .proof/backfill/sources/soil-science/proof-source/06-NUTRIENT-CYCLING.source.md after review"
 proof_original: "06-NUTRIENT-CYCLING.md"
+proof_repair_command: "proof backfill 06-NUTRIENT-CYCLING.md --output-source .proof/backfill/sources/soil-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,10 @@ NUTRIENT CYCLE COMPARISON
 ---
 
 ## Section 1 — The Nitrogen Cycle in Soils
+
+Mineralization converts organic nitrogen in residues and soil organic
+matter to inorganic forms. Plants can take up nitrogen as ammonium or
+nitrate [@umnUnderstandingNitrogen, p. 2].
 
 ### N Fixation
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-EXTENSIVE-FORM.md or promote .proof/backfill/sources/game-theory/proof-source/02-EXTENSIVE-FORM.source.md after review"
 proof_original: "02-EXTENSIVE-FORM.md"
+proof_repair_command: "proof backfill 02-EXTENSIVE-FORM.md --output-source .proof/backfill/sources/game-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -173,6 +176,8 @@ yields a subgame perfect equilibrium (not necessarily unique when there are ties
 ---
 
 ## Subgame Perfect Equilibrium
+
+A subgame-perfect equilibrium must induce a Nash equilibrium in every subgame, including subgames the proposed play never reaches [@osborneRubinsteinGameTheory, ch. 6].
 
 ### Subgame Definition
 

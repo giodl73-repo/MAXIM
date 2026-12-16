@@ -63,6 +63,8 @@ DIGITAL JOURNALISM ECOSYSTEM MAP
 
 ## Platform Dependency
 
+In the 2024 Digital News Report, most survey respondents identified platforms such as social media, search engines, or aggregators as their main gateway to online news [@journalism-reuters-dnr2024].
+
 ```
 THE PLATFORM DEPENDENCY PROBLEM
 =================================

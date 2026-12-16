@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Christianity reached parts of Kyivan Rus before its official adoption under Volodymyr in the late tenth century [@historical-geography-source-10].
+
 ```
 EASTERN EUROPE — RIVER NETWORKS, TRADE ROUTES, POLITICAL CONTROL
 ==================================================================

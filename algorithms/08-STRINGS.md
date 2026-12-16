@@ -58,6 +58,10 @@ a fixed text → a suffix array/tree/automaton.
 
 ## Layer 1: Why Naive Matching Is O(nm), and the Fix
 
+Knuth–Morris–Pratt preprocessing lets a mismatch reuse the part of the
+matched text that still agrees with a prefix of the pattern. Princeton's
+implementation encodes this in a restart state [@princetonKmp].
+
 ```
    NAIVE: try every alignment, compare up to m chars each -> O(nm) worst.
    WORST CASE: T = "aaaaaaaaab", P = "aaaab"

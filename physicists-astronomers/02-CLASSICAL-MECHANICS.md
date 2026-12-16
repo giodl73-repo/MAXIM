@@ -55,6 +55,8 @@ FLOW:
 
 ## Isaac Newton (1643–1727) — The Physics
 
+Newton set out the laws of motion in the opening of the 1687 Principia. Book III applies the framework to the system of the world [@locNewton1687].
+
 Newton's mathematics is covered in File 03 of mathematicians-logicians.
 Here the focus is his physical contributions and their implications.
 

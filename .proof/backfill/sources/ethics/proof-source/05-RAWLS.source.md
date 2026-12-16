@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-RAWLS.md or promote .proof/backfill/sources/ethics/proof-source/05-RAWLS.source.md after review"
 proof_original: "05-RAWLS.md"
+proof_repair_command: "proof backfill 05-RAWLS.md --output-source .proof/backfill/sources/ethics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ updated: null
 ---
 
 ## The Original Position and Veil of Ignorance
+
+Rawls models impartial choice by withholding information about the parties’ personal characteristics, social positions, and conceptions of the good [@sep-original-position].
 
 ```
 THE ORIGINAL POSITION (Rawls 1971)

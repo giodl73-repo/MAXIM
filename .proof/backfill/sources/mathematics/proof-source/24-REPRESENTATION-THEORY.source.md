@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 24-REPRESENTATION-THEORY.md or promote .proof/backfill/sources/mathematics/proof-source/24-REPRESENTATION-THEORY.source.md after review"
 proof_original: "24-REPRESENTATION-THEORY.md"
+proof_repair_command: "proof backfill 24-REPRESENTATION-THEORY.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ Representation theory studies how groups act on vector spaces — it is the brid
 ---
 
 ## 1. Representations of Finite Groups
+
+For a finite group over a field whose characteristic does not divide the group order, Maschke's theorem gives an invariant complement to every invariant subspace of a finite-dimensional representation [@etingofRepresentation].
 
 ### Definition
 

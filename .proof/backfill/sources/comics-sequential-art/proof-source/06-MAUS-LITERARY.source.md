@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MAUS-LITERARY.md or promote .proof/backfill/sources/comics-sequential-art/proof-source/06-MAUS-LITERARY.source.md after review"
 proof_original: "06-MAUS-LITERARY.md"
+proof_repair_command: "proof backfill 06-MAUS-LITERARY.md --output-source .proof/backfill/sources/comics-sequential-art/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -171,6 +174,8 @@ THE METAFICTIONAL CHAPTER (Vol 2, Chapter 2)
 ---
 
 ## The Pulitzer and What It Meant
+
+The Pulitzer Prizes record lists Art Spiegelman’s 1992 award for *Maus* under Special Citations and Awards [@pulitzer-spiegelman].
 
 ```
 1992 PULITZER PRIZE SPECIAL CITATION

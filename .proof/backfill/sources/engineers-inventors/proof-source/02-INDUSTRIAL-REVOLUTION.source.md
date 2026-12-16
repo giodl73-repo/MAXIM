@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-INDUSTRIAL-REVOLUTION.md or promote .proof/backfill/sources/engineers-inventors/proof-source/02-INDUSTRIAL-REVOLUTION.source.md after review"
 proof_original: "02-INDUSTRIAL-REVOLUTION.md"
+proof_repair_command: "proof backfill 02-INDUSTRIAL-REVOLUTION.md --output-source .proof/backfill/sources/engineers-inventors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -118,6 +121,8 @@ NEWCOMEN ATMOSPHERIC ENGINE — PRINCIPLES
 ---
 
 ## James Watt (1736–1819)
+
+An early Newcomen engine repeatedly heated and cooled its working cylinder. Watt’s separate condenser allowed the cylinder to stay hot while steam condensed elsewhere [@smg-watt-condenser].
 
 ### Bio Snapshot
 

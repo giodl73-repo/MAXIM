@@ -87,6 +87,8 @@ vendor SDK type exports that SDK's version and feature decisions.
 
 ## Path Plus Version for Publishable Workspaces
 
+A dependency can specify `path` and `version` together. Cargo uses the path locally and checks its version, while the published package relies on the registry version requirement [@cargoSpecifyingDeps].
+
 ```toml
 [dependencies]
 route-types = { path = "../route-types", version = "0.4.0" }

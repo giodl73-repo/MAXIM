@@ -21,6 +21,8 @@ updated: null
 
 ## Vaccine Landscape
 
+Vaccination helps build immune memory so the body can respond more quickly to a later exposure [@public-health-source-04].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                        VACCINE TECHNOLOGY SPECTRUM                          │

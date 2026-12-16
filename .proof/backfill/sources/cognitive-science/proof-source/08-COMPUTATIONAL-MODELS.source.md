@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-COMPUTATIONAL-MODELS.md or promote .proof/backfill/sources/cognitive-science/proof-source/08-COMPUTATIONAL-MODELS.source.md after review"
 proof_original: "08-COMPUTATIONAL-MODELS.md"
+proof_repair_command: "proof backfill 08-COMPUTATIONAL-MODELS.md --output-source .proof/backfill/sources/cognitive-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -246,6 +249,8 @@ The pattern: LLMs handle distributional semantics and in-distribution generaliza
 ---
 
 ## Bayesian Brain and Predictive Coding
+
+Rao and Ballard modeled visual processing as an exchange between descending predictions and ascending signals carrying differences between predictions and lower-level activity. Their simulations addressed specific visual receptive-field effects [@rao-ballard-predictive-coding].
 
 ### Bayesian Models of Perception
 

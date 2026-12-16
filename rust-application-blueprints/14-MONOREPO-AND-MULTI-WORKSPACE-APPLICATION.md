@@ -46,6 +46,8 @@ one workspace, several workspaces, or Rust plus other build systems.
 
 ## One-Workspace Layout
 
+A workspace shares its root `Cargo.lock` and, by default, its target directory. That gives the collection of packages a common resolution and build location even when packages are released separately [@cargoWorkspaces].
+
 ```
 platform/
 |-- Cargo.toml

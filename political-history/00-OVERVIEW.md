@@ -62,6 +62,8 @@ MAJOR PERIODIZATIONS
 
 ## What Political History Studies
 
+Historical institutionalists study how political institutions persist, decay, and change over time [@phist-ferrara-institutions].
+
 Political history is the study of how political power has been organized, contested, and transformed over time. It sits at the intersection of description (what happened) and explanation (why it happened, why it mattered).
 
 The central tension: is history made by individuals making choices under constraint, or by structural forces that determine outcomes regardless of who occupies the seat of power? Every school of political history takes a position on this. The answer is almost always "both, with interaction effects," which is why the field remains contested.

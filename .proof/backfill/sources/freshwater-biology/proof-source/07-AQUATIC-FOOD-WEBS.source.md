@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-AQUATIC-FOOD-WEBS.md or promote .proof/backfill/sources/freshwater-biology/proof-source/07-AQUATIC-FOOD-WEBS.source.md after review"
 proof_original: "07-AQUATIC-FOOD-WEBS.md"
+proof_repair_command: "proof backfill 07-AQUATIC-FOOD-WEBS.md --output-source .proof/backfill/sources/freshwater-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ AQUATIC FOOD WEB — LAKE SYSTEM
 ---
 
 ## Section 1 — The Carpenter Lake Experiments
+
+The whole-lake experiments compared food-web and nutrient manipulations against an unmanipulated reference lake to examine their effects on lake productivity [@carpenter-whole-lake-experiments].
 
 Stephen Carpenter and colleagues at the University of Wisconsin conducted whole-lake experiments (1985–1990s) at the UNDERC facility that definitively demonstrated top-down trophic cascades in lake ecosystems.
 

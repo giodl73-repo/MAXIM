@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ADVERTISING-AND-PROMOTION.md or promote .proof/backfill/sources/marketing/proof-source/05-ADVERTISING-AND-PROMOTION.source.md after review"
 proof_original: "05-ADVERTISING-AND-PROMOTION.md"
+proof_repair_command: "proof backfill 05-ADVERTISING-AND-PROMOTION.md --output-source .proof/backfill/sources/marketing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ same contract so the client experiences one coherent system, not a Frankenstein.
 ---
 
 ## The Promotion Mix
+
+The promotion mix includes tools such as advertising, sales promotion, public relations, direct marketing, and personal selling [@mkt-os-promotion].
 
 Five (now six, with digital) tools, each with different reach, cost, control, and
 credibility.

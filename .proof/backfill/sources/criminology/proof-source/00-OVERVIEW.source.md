@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/criminology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/criminology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -135,6 +138,8 @@ POLICY EVALUATION
 ---
 
 ## Crime Measurement: The Dark Figure Problem
+
+The National Crime Victimization Survey captures incidents within its survey scope whether or not victims reported them to police. Law enforcement data reflect crimes reported to and recorded by police [@bjs-crime-measures].
 
 ```
 +----------------------------------------------------------+

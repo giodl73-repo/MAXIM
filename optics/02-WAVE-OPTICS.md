@@ -115,7 +115,11 @@ Characterized by the Fresnel number N:
 
 ## Fraunhofer Diffraction
 
-Far-field diffraction pattern = Fourier transform of the aperture function.
+For coherent plane-wave illumination in the scalar far-field approximation,
+the diffracted field amplitude is proportional to the Fourier transform of
+the aperture transmission. The intensity is proportional to its squared
+magnitude [@mitWaveOptics]. A uniformly illuminated slit has its first minima where the
+path difference across its width is one wavelength [@openstaxOptics, §§4.1–4.2].
 
 ### Single Slit
 

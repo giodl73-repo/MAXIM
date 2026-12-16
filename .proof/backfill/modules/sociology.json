@@ -39,9 +39,10 @@
       "sociology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-sociology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-sociology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-sociology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-sociology-source-corpus.mdport.json",
+    "mdport_pack_sections": 137,
     "guide_packs": [
       ".mdport/packs/maxim-sociology-overview.mdport.json",
       ".mdport/packs/maxim-sociology-social-structure.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-sociology-globalization-digital.mdport.json",
       ".mdport/packs/maxim-sociology-research-methods.mdport.json"
     ],
+    "guide_pack_sections": {
+      "sociology/00-OVERVIEW.md": 13,
+      "sociology/01-SOCIAL-STRUCTURE.md": 18,
+      "sociology/02-STRATIFICATION-INEQUALITY.md": 14,
+      "sociology/03-ORGANIZATIONS-INSTITUTIONS.md": 12,
+      "sociology/04-COLLECTIVE-BEHAVIOR-MOVEMENTS.md": 15,
+      "sociology/05-DEVIANCE-SOCIAL-CONTROL.md": 11,
+      "sociology/06-FAMILY-DEMOGRAPHIC-CHANGE.md": 14,
+      "sociology/07-RELIGION-SECULARIZATION.md": 12,
+      "sociology/08-GLOBALIZATION-DIGITAL.md": 11,
+      "sociology/09-RESEARCH-METHODS.md": 17
+    },
     "fletch_registry": ".fletch/registries/maxim-sociology-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

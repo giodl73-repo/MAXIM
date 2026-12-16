@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-NEUROLOGICAL-PSYCHIATRIC.md or promote .proof/backfill/sources/disease/proof-source/08-NEUROLOGICAL-PSYCHIATRIC.source.md after review"
 proof_original: "08-NEUROLOGICAL-PSYCHIATRIC.md"
+proof_repair_command: "proof backfill 08-NEUROLOGICAL-PSYCHIATRIC.md --output-source .proof/backfill/sources/disease/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 08 — Neurological & Psychiatric Disease
 
 ## Neurodegenerative, Epilepsy, Stroke, Mood, Psychosis
+
+Neurological conditions can affect the brain, spinal cord, or peripheral nerves [@disease-source-08].
 
 ---
 

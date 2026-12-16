@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-BIOLOGY-REVOLUTION.md or promote .proof/backfill/sources/history-of-science/proof-source/07-BIOLOGY-REVOLUTION.source.md after review"
 proof_original: "07-BIOLOGY-REVOLUTION.md"
+proof_repair_command: "proof backfill 07-BIOLOGY-REVOLUTION.md --output-source .proof/backfill/sources/history-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -109,6 +112,8 @@ mysterious "vital processes"       Development = differential gene expression
 ---
 
 ## Layer 2: Darwin and Wallace — Natural Selection
+
+The Linnean Society presentation on 1 July 1858 brought together Wallace's essay and material Darwin had written earlier. Darwin's *On the Origin of Species* followed as a separate publication in 1859 [@linneanDarwinWallace1858].
 
 ### The Priority Problem
 

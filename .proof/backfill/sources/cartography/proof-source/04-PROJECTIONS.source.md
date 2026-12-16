@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-PROJECTIONS.md or promote .proof/backfill/sources/cartography/proof-source/04-PROJECTIONS.source.md after review"
 proof_original: "04-PROJECTIONS.md"
+proof_repair_command: "proof backfill 04-PROJECTIONS.md --output-source .proof/backfill/sources/cartography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -155,6 +158,8 @@ PROJECTION FAMILIES — CLASSIFICATION TREE
 ---
 
 ## Mercator Projection (1569) — The Navigator's Solution
+
+A straight line on a Mercator map represents a constant-bearing route. Area distortion increases toward the poles despite the projection’s preservation of local angles [@snyderProjections, Mercator].
 
 Gerardus Mercator's 1569 world map introduced the projection that bears his name. The driving requirement was navigational: a sailor needed to be able to plot a constant compass bearing as a straight line on the chart.
 

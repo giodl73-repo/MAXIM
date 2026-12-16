@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-POSTCOLONIAL.md or promote .proof/backfill/sources/social-history/proof-source/06-POSTCOLONIAL.source.md after review"
 proof_original: "06-POSTCOLONIAL.md"
+proof_repair_command: "proof backfill 06-POSTCOLONIAL.md --output-source .proof/backfill/sources/social-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Postcolonial and Subaltern History
 
 ## The Big Picture
+
+Ranajit Guha argues that accounts of Indian nationalism centered on colonial or nationalist elites understate the political activity of ordinary people [@social-history-source-06].
 
 Postcolonial history examines the history, legacy, and ongoing effects of European colonialism.
 It encompasses the Subaltern Studies project (recovering colonial subjects' perspectives),

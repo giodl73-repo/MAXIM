@@ -63,10 +63,12 @@ Transitivity of thermal equilibrium: A~B and B~C implies A~C. This equivalence r
 
 ### First Law — Energy Conservation
 
-**Closed system** (fixed mass, piston-cylinder):
+**Closed system** (fixed mass, negligible changes in bulk kinetic and potential energy).
+This convention counts heat into the system and work done by the system as
+positive [@openstaxFirstLawThermo, Table 3.1].
 ```
 dU = δQ − δW
-where δW = p dV  (boundary work, PdV work)
+For a quasistatic piston with only pressure–volume work, δW = p dV.
 ```
 
 **Open system** (steady-state, control volume — turbine, pump, heat exchanger):

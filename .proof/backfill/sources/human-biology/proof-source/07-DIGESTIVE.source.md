@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DIGESTIVE.md or promote .proof/backfill/sources/human-biology/proof-source/07-DIGESTIVE.source.md after review"
 proof_original: "07-DIGESTIVE.md"
+proof_repair_command: "proof backfill 07-DIGESTIVE.md --output-source .proof/backfill/sources/human-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Digestive System
 
 ## The Big Picture
+
+Digestion breaks food into molecules that can be absorbed. The small intestine transfers many digestion products across its lining into blood or lymph [@openstax-ap-23-7-chemical-digestion-and-absorption-a-closer-look].
 
 ```
 DIGESTIVE SYSTEM: 9-meter tube from mouth to anus

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-FOURIER-ANALYSIS.md or promote .proof/backfill/sources/signal-processing/proof-source/01-FOURIER-ANALYSIS.source.md after review"
 proof_original: "01-FOURIER-ANALYSIS.md"
+proof_repair_command: "proof backfill 01-FOURIER-ANALYSIS.md --output-source .proof/backfill/sources/signal-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Fourier Analysis — A Layered Guide
 
 ## The Big Picture
+
+A Fourier series represents a periodic signal using harmonics of its fundamental frequency [@signal-processing-source-01].
 
 Fourier analysis decomposes a signal into sinusoidal components. The framework has four variants —
 choose based on whether your signal is continuous/discrete and periodic/aperiodic.

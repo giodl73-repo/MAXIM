@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-COLONIAL-EXTRACTION.md or promote .proof/backfill/sources/economic-history/proof-source/03-COLONIAL-EXTRACTION.source.md after review"
 proof_original: "03-COLONIAL-EXTRACTION.md"
+proof_repair_command: "proof backfill 03-COLONIAL-EXTRACTION.md --output-source .proof/backfill/sources/economic-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -161,6 +164,8 @@ EUROPEAN EFFECTS:
 ---
 
 ## The Atlantic Slave Trade
+
+SlaveVoyages estimates that about 12.5 million enslaved Africans embarked and about 10.7 million disembarked, mainly in the Americas. These estimates combine surviving voyage records with reconstruction where records are incomplete [@slavevoyages-atlantic-estimates].
 
 ### The Economic Architecture
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-SHOP-SETUP.md or promote .proof/backfill/sources/woodworking/proof-source/09-SHOP-SETUP.source.md after review"
 proof_original: "09-SHOP-SETUP.md"
+proof_repair_command: "proof backfill 09-SHOP-SETUP.md --output-source .proof/backfill/sources/woodworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Shop Setup: Workbench, Tool Storage, Dust Collection, Electrical
 
 ## The Big Picture
+
+Local exhaust ventilation controls wood dust by capturing it at or near the machine that produces it [@woodworking-source-09].
 
 The shop is a system: machine positions determine workflow; electrical infrastructure determines what machines can run; dust collection determines health risk; and the workbench is the primary work surface for everything done by hand. Getting the infrastructure right before buying more machines pays dividends for years.
 

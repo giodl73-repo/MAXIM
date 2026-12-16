@@ -52,6 +52,8 @@ Science in the 21st century faces structural problems that have always existed b
 
 ## Layer 1: The Statistical Foundation of the Problem
 
+The Open Science Collaboration reported 100 replication attempts involving studies from three psychology journals. Its 36% replication significance figure is one outcome measure for that sample and study design [@osc2015Reproducibility].
+
 ### Ioannidis (2005) — The Mathematical Argument
 
 John Ioannidis published "Why Most Published Research Findings Are False" in PLoS Medicine (2005). This paper is unusual: its argument is mathematical, not empirical — it argues from the statistics of hypothesis testing that most published findings must be false.

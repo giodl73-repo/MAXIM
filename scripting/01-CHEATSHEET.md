@@ -70,6 +70,8 @@ SCRIPTING TOOL LANDSCAPE — TWO-AXIS MAP
 
 ## Task → Tool Decision Table
 
+A shell pipeline connects one command's standard output to the next command's standard input [@scripting-source-01].
+
 | I need to... | Reach for | Why |
 |---|---|---|
 | Process CSV/TSV columns, sum/count/filter fields | `awk` | Record model, field splitting, arithmetic — designed for this |

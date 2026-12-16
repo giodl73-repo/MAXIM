@@ -45,6 +45,8 @@ THREATS:  Eutrophication, invasive species, dams/flow alteration
 
 ## Domain Map
 
+The U.S. National Aquatic Resource Surveys use statistical sampling to assess distinct groups of waters, including lakes and reservoirs, rivers and streams, and wetlands [@epa-aquatic-resource-surveys].
+
 ### Domain 1 — Lakes and Stratification (Guide 01)
 
 Lentic (standing water) systems develop seasonal thermal stratification that controls oxygen distribution, nutrient cycling, and species distribution.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SEALANTS-CAULKS.md or promote .proof/backfill/sources/coatings/proof-source/07-SEALANTS-CAULKS.source.md after review"
 proof_original: "07-SEALANTS-CAULKS.md"
+proof_repair_command: "proof backfill 07-SEALANTS-CAULKS.md --output-source .proof/backfill/sources/coatings/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -336,6 +339,8 @@ intumescent collar or sleeve that clamps pipe, collapses it as pipe burns away.
 ---
 
 ## 8. Joint Design and Application
+
+ASTM C1193 describes how sealant selection, joint design, backing materials, substrate preparation, and installation affect the performance of sealed joints [@astm-c1193-09, scope].
 
 ### Geometry: The 2:1 Width-to-Depth Rule
 

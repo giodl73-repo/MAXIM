@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CARBOHYDRATES.md or promote .proof/backfill/sources/nutrition/proof-source/01-CARBOHYDRATES.source.md after review"
 proof_original: "01-CARBOHYDRATES.md"
+proof_repair_command: "proof backfill 01-CARBOHYDRATES.md --output-source .proof/backfill/sources/nutrition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -116,6 +119,8 @@ Polysaccharides (many monosaccharides)
 ---
 
 ## Digestion and Absorption
+
+Digestion breaks digestible carbohydrates down into simple sugars that can be absorbed in the small intestine [@nut-niddk-digestion].
 
 ```
 CARBOHYDRATE DIGESTION PATHWAY:

@@ -67,6 +67,8 @@ stored as a *gradient* rather than a chemical bond).
 
 ## Step 0: Pyruvate -> Acetyl-CoA (The Link Reaction)
 
+Pyruvate oxidation yields acetyl-CoA, releases carbon dioxide, and reduces NAD⁺ to NADH [@openstax-bio2e-7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle].
+
 Before the cycle, pyruvate (from glycolysis) must enter the mitochondrion and be
 converted to acetyl-CoA by the **pyruvate dehydrogenase complex (PDH)**:
 

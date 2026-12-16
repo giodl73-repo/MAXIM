@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-WELDING.md or promote .proof/backfill/sources/metalworking/proof-source/06-WELDING.source.md after review"
 proof_original: "06-WELDING.md"
+proof_repair_command: "proof backfill 06-WELDING.md --output-source .proof/backfill/sources/metalworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ INPUTS → WELD → OUTPUTS:
 ---
 
 ## Process Mechanics: SMAW, GMAW, GTAW, SAW
+
+Gas tungsten arc welding uses a nonconsumable tungsten electrode. Filler metal, when used, is supplied separately [@metal-twi-tig].
 
 ### SMAW — Shielded Metal Arc Welding (Stick)
 

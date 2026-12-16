@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MODERN-METHODS.md or promote .proof/backfill/sources/epigraphy/proof-source/09-MODERN-METHODS.source.md after review"
 proof_original: "09-MODERN-METHODS.md"
+proof_repair_command: "proof backfill 09-MODERN-METHODS.md --output-source .proof/backfill/sources/epigraphy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ than visible to the naked eye. Physical methods reveal it.
 ---
 
 ## Reflectance Transformation Imaging (RTI)
+
+RTI combines images acquired under different lighting directions so the viewer can relight the surface interactively. It helps inspect shallow marks and differs from reconstructing a full three-dimensional mesh [@ngaReflectanceImaging].
 
 RTI is currently the most important single technique in field epigraphy:
 

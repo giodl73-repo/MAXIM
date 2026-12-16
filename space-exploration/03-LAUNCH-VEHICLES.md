@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Saturn V first carried a crew on Apollo 8 and later launched the Apollo missions that landed astronauts on the Moon [@space-exploration-source-03].
+
 A launch vehicle is a rocket system that delivers a payload from Earth's surface to orbit. The architecture choices — staging, propellants, staging ratios, engine count — determine payload capacity, cost, and reliability. The economics have been transformed by reusability.
 
 ```

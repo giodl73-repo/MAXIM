@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-VOICE-LEADING-COUNTERPOINT.md or promote .proof/backfill/sources/music-theory/proof-source/05-VOICE-LEADING-COUNTERPOINT.source.md after review"
 proof_original: "05-VOICE-LEADING-COUNTERPOINT.md"
+proof_repair_command: "proof backfill 05-VOICE-LEADING-COUNTERPOINT.md --output-source .proof/backfill/sources/music-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ VOICE SPACING (standard):
 ---
 
 ## SATB Chorale Rules
+
+Smooth voice leading often retains common tones and moves other voices by step where practical [@music-omt-voice-leading].
 
 These rules codify 300+ years of common-practice voice leading. They're not arbitrary — each prevents a specific acoustic problem.
 

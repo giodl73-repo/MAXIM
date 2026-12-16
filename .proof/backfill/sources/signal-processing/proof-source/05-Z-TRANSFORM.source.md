@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-Z-TRANSFORM.md or promote .proof/backfill/sources/signal-processing/proof-source/05-Z-TRANSFORM.source.md after review"
 proof_original: "05-Z-TRANSFORM.md"
+proof_repair_command: "proof backfill 05-Z-TRANSFORM.md --output-source .proof/backfill/sources/signal-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Z-Transform — A Layered Guide
 
 ## The Big Picture
+
+When the region of convergence contains the unit circle, evaluating the system's z-transform there gives its frequency response [@signal-processing-source-04].
 
 The Z-transform is to discrete-time systems what the Laplace transform is to continuous-time.
 It converts difference equations into polynomial algebra, and maps system behavior onto the complex plane.

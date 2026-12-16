@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Plasma cells derived from B lymphocytes secrete antibodies [@immunology-source-03].
+
 ```
 B CELLS AND ANTIBODIES: HUMORAL IMMUNITY
 ==========================================

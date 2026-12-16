@@ -21,6 +21,12 @@ updated: null
 
 ## The Urban Transition
 
+The UN's 2025 harmonized series separates cities, towns and semi-dense
+areas, and rural areas. Older national-definition urban shares combine
+settlements differently. Check the definition and edition before
+comparing those figures with the city share
+[@unWup2025, Key message 1].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    GLOBAL URBANIZATION TREND                                │

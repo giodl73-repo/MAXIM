@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SEGMENTATION.md or promote .proof/backfill/sources/computer-vision/proof-source/03-SEGMENTATION.source.md after review"
 proof_original: "03-SEGMENTATION.md"
+proof_repair_command: "proof backfill 03-SEGMENTATION.md --output-source .proof/backfill/sources/computer-vision/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -234,6 +237,8 @@ in stereo (guide 06) and image stitching seam selection.
 ---
 
 ## Layer 6: Deep Segmentation — Learning the Labels
+
+U-Net uses a contracting path to gather context and an expanding path to recover spatial resolution. Connections from matching stages of the contracting path provide detail for localization [@ronneberger2015-unet, section 2].
 
 Classical methods group by *appearance*; deep methods group by learned *semantics*. The
 breakthrough was the **Fully Convolutional Network** (FCN, 2015): replace a

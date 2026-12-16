@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-QUALITY.md or promote .proof/backfill/sources/manufacturing/proof-source/08-QUALITY.source.md after review"
 proof_original: "08-QUALITY.md"
+proof_repair_command: "proof backfill 08-QUALITY.md --output-source .proof/backfill/sources/manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Quality Systems: SPC, Six Sigma, ISO 9001
 
 ## The Big Picture
+
+Shewhart charts compare a process statistic with control limits. For example, an X-bar chart tracks subgroup means while an s chart tracks subgroup standard deviations [@mfg-nist-spc].
 
 Quality systems span three levels: philosophical frameworks (how you think about quality), statistical methods (tools for analysis and control), and management standards (what you document and audit). They compose, they don't substitute.
 

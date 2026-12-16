@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-FREE-WILL.md or promote .proof/backfill/sources/philosophy-of-mind/proof-source/06-FREE-WILL.source.md after review"
 proof_original: "06-FREE-WILL.md"
+proof_repair_command: "proof backfill 06-FREE-WILL.md --output-source .proof/backfill/sources/philosophy-of-mind/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ MAJORITY POSITION in professional philosophy: COMPATIBILISM (~60%)
 ---
 
 ## The Positions in Detail
+
+Compatibilists hold that free will can coexist with causal determinism [@philmind-sep-freewill].
 
 ### Hard Determinism
 

@@ -57,6 +57,8 @@ Hindu Atman concept; Jainism rejected the Vedic tradition entirely.
 
 ## Hinduism
 
+The Vedas are foundational sacred texts in Hindu traditions, whose communities differ in the texts and practices they emphasize [@rs-harvard-veda].
+
 ### What Is Hinduism?
 
 "Hinduism" is a 19th-century European category for an enormously diverse family

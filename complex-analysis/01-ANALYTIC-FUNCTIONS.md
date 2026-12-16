@@ -60,6 +60,8 @@ Write z = x + iy = re^{iθ}; multiplication by z rotates by θ = arg(z) and scal
 
 ## Cauchy-Riemann Equations — Derivation
 
+Continuous first partial derivatives and the Cauchy–Riemann equations throughout an open set suffice for holomorphicity there [@dlmfComplexVariables].
+
 Write f(z) = u(x,y) + iv(x,y). For f to be complex-differentiable at z₀ = x₀ + iy₀, the limit
 
     f'(z₀) = lim_{h→0} [f(z₀+h) − f(z₀)] / h

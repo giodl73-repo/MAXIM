@@ -55,6 +55,8 @@ MPC is the dominant advanced control strategy in industry: >5,000 industrial MPC
 
 ## Standard Formulation
 
+Model predictive control solves a finite-horizon problem from the current state and applies the first action. At the next sample it solves a new problem from the updated state [@rawlings-mayne-diehl-mpc, chapter 1].
+
 ### Linear MPC (the foundation)
 
 ```

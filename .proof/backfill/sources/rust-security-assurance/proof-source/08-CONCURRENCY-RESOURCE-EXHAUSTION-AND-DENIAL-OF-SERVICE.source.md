@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CONCURRENCY-RESOURCE-EXHAUSTION-AND-DENIAL-OF-SERVICE.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/08-CONCURRENCY-RESOURCE-EXHAUSTION-AND-DENIAL-OF-SERVICE.source.md after review"
 proof_original: "08-CONCURRENCY-RESOURCE-EXHAUSTION-AND-DENIAL-OF-SERVICE.md"
+proof_repair_command: "proof backfill 08-CONCURRENCY-RESOURCE-EXHAUSTION-AND-DENIAL-OF-SERVICE.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/08-CONCURRENCY-RESOURCE-EXHAUSTION-AND-DENIAL-OF-SERVICE.md
 canonical_path: rust-security-assurance/08-CONCURRENCY-RESOURCE-EXHAUSTION-AND-DENIAL-OF-SERVICE.md
-backsource_ids: [proof-backfill:rust-security-assurance:08-concurrency-resource-exhaustion-and-denial-of-service]
+backsource_ids: [proof-backfill:rust-security-assurance:08-concurrency-resource-exhaustion-and-denial-of-service, git-history:rust-security-assurance:08-concurrency-resource-exhaustion-and-denial-of-service]
 concepts: [concurrency, denial of service, resource exhaustion, backpressure, cancellation]
 root_concepts: [denial of service]
 index_roles: [guide, root-concept]
@@ -73,6 +76,8 @@ make different guarantees and no hasher bounds cardinality or allocation.
 Record the chosen `BuildHasher`, input trust, item cap, and target performance.
 
 ## Bounded Concurrency
+
+A bounded Tokio channel applies backpressure when its queue fills. Limit concurrently running work separately when consumers can move queued items into independent tasks [@tokioMpsc].
 
 The standard library provides a bounded synchronous channel:
 

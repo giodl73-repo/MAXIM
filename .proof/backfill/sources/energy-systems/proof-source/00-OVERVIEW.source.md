@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/energy-systems/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -36,6 +39,8 @@ knowing exactly where the losses hide, why each one is there, and which are nego
 ---
 
 ## The Big Picture — Exergy Destruction Chain
+
+An energy balance and an exergy balance answer different questions. In the handbook’s Rankine-cycle example, the condenser rejects substantial heat, while most of the exergy loss occurs in the boiler through combustion and heat transfer [@engineering-handbook-second-law].
 
 ```
 PRIMARY ENERGY SOURCES                            EXERGY CONTENT

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SPACECRAFT-DESIGN.md or promote .proof/backfill/sources/space-exploration/proof-source/05-SPACECRAFT-DESIGN.source.md after review"
 proof_original: "05-SPACECRAFT-DESIGN.md"
+proof_repair_command: "proof backfill 05-SPACECRAFT-DESIGN.md --output-source .proof/backfill/sources/space-exploration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Spacecraft Design and Subsystems
 
 ## The Big Picture
+
+Spacecraft thermal control can use passive components to keep equipment within its operating temperature range without drawing electrical power [@space-exploration-source-05].
 
 A spacecraft is an integrated system of subsystems, each serving a specific function. The challenge is that every subsystem must work perfectly in an environment of vacuum, extreme temperatures, radiation, and microgravity — with no possibility of repair on most missions.
 

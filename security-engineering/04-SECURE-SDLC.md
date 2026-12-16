@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+NIST's Secure Software Development Framework describes security practices that teams can integrate into their existing software development lifecycle [@security-engineering-source-04].
+
 A Secure Software Development Lifecycle integrates security practices into every phase of development — requirements through response. The goal is not to slow down development but to move security feedback left, where it is cheapest to fix.
 
 ```

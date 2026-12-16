@@ -93,6 +93,8 @@ the same mathematics, different physical domain.
 
 ## Plane Wave Solution — Full Structure
 
+For a traveling plane electromagnetic wave in vacuum, the electric and magnetic fields are perpendicular to one another and to the propagation direction. Their magnitudes obey E = cB [@openstaxPlaneEmWaves].
+
 A **plane wave** has planar wavefronts — constant phase everywhere on a plane
 perpendicular to the direction of travel. The general solution:
 

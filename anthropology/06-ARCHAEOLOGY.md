@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+The context of a find includes its position, its layer, and its association
+with other finds and features. Those relationships help archaeologists
+interpret what happened at a site
+[@aiaArchaeologyContext, Archaeological Context].
+
 ```
 +------------------------------------------------------------------+
 |                        ARCHAEOLOGY                               |

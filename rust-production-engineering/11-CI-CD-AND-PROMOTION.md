@@ -49,6 +49,8 @@ Promotion is a metadata and policy transition around a digest.
 
 ## Integration Gates
 
+`cargo test` can run unit, integration, and documentation tests. Record any flags that restrict the selected packages or targets so the gate describes what actually ran [@cargoTestCommand].
+
 | Gate | Question |
 |---|---|
 | Format/lint | Does source satisfy mechanical policy? |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SYNTHETIC-BIOLOGY.md or promote .proof/backfill/sources/astrobiology/proof-source/08-SYNTHETIC-BIOLOGY.source.md after review"
 proof_original: "08-SYNTHETIC-BIOLOGY.md"
+proof_repair_command: "proof backfill 08-SYNTHETIC-BIOLOGY.md --output-source .proof/backfill/sources/astrobiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Synthetic Biology and Astrobiology
 
 ## The Big Picture
+
+For missions to other worlds, the contamination assessment considers the
+destination and the mission’s objectives. Protecting the integrity of a
+search for indigenous life is one reason these controls matter.
+[@nasaPlanetaryProtection].
 
 ```
 +-----------------------------------------------------------------------+

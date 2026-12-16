@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-HEALTH-METRICS.md or promote .proof/backfill/sources/public-health/proof-source/10-HEALTH-METRICS.source.md after review"
 proof_original: "10-HEALTH-METRICS.md"
+proof_repair_command: "proof backfill 10-HEALTH-METRICS.md --output-source .proof/backfill/sources/public-health/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Health Metrics
 
 ## The Big Picture
+
+A disability-adjusted life year combines years lost to premature death with years lived with disability [@public-health-source-10].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

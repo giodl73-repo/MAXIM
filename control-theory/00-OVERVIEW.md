@@ -61,6 +61,8 @@ open-loop system into a predictable closed-loop one**.
 
 ## Core Concepts
 
+A feedback controller uses measurements from the system to adjust its input. This can reduce the effect of disturbances, but performance depends on the dynamics of the complete loop [@astrom-murray-feedback, chapter 1].
+
 ### System Representation
 
 A **plant** is the physical system being controlled (motor, aircraft, chemical reactor).

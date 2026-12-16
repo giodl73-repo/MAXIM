@@ -68,6 +68,8 @@ EVIDENCE STRENGTH:
 
 ## Self-Determination Theory (Deci & Ryan)
 
+Self-determination theory identifies autonomy, competence, and relatedness as basic psychological needs [@ob-ryan-deci].
+
 ```
 SDT — THE CURRENT BEST FRAMEWORK
 ==================================

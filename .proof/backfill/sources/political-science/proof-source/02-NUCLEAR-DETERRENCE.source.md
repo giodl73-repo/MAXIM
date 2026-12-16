@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-NUCLEAR-DETERRENCE.md or promote .proof/backfill/sources/political-science/proof-source/02-NUCLEAR-DETERRENCE.source.md after review"
 proof_original: "02-NUCLEAR-DETERRENCE.md"
+proof_repair_command: "proof backfill 02-NUCLEAR-DETERRENCE.md --output-source .proof/backfill/sources/political-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Nuclear Deterrence
 
 ## The Big Picture
+
+The ICRC documents the lasting health effects suffered by survivors of the Hiroshima and Nagasaki bombings [@ir-icrc-hiroshima].
 
 Nuclear deterrence is applied game theory: you're trying to influence another
 rational actor's decisions by making certain outcomes too costly to risk. The

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-AVIAN-EVOLUTION.md or promote .proof/backfill/sources/ornithology/proof-source/01-AVIAN-EVOLUTION.source.md after review"
 proof_original: "01-AVIAN-EVOLUTION.md"
+proof_repair_command: "proof backfill 01-AVIAN-EVOLUTION.md --output-source .proof/backfill/sources/ornithology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -173,6 +176,12 @@ NEORNITHES (modern birds):
 ---
 
 ## The K-Pg Bottleneck and Neoaves Radiation
+
+Fossils and molecular phylogenies support substantial diversification of crown
+birds in the early Cenozoic. Field and colleagues proposed that widespread
+forest loss at the extinction boundary favored survival of ground-dwelling
+lineages. The surviving species and their ecologies are inferred from
+incomplete evidence. [@field2018birds]
 
 ```
 K-Pg EXTINCTION AND AVIAN SURVIVAL
@@ -357,6 +366,10 @@ The molecular clock is time-series regression with a non-stationary rate model. 
 
 **K-Pg killed the dinosaurs**: K-Pg killed all non-avian dinosaurs and most bird lineages. Birds ARE dinosaurs — the theropod lineage that survived. "Dinosaur extinction" is incomplete: ~10,600 lineages of dinosaurs survive today.
 
-**Ratites evolved from flightless ancestor**: Molecular phylogenetics refuted this. Ostriches, emus, rheas, kiwis, and cassowaries form a grade, not a clade. Flightlessness evolved independently in each lineage after they dispersed from a flying ancestor. Gondwana breakup + vicariance + multiple flightlessness events = current distribution.
+**Repeated losses of flight in paleognaths:** Molecular phylogenies place
+flying tinamous among lineages traditionally grouped as flightless ratites.
+The inferred tree supports repeated loss of flight. Its topology alone does
+not establish the precise number of losses or a dispersal route for each
+lineage. [@harshman2008ratites]
 
 **Theropods were all bipedal killers**: Theropods include herbivores (Ornithomimosauria, Therizinosauridae), omnivores (Oviraptorosauria), and insectivores (many small paravians). Size ranges from 0.5kg to 9,000kg. The "standard theropod" of pop culture is a subset.

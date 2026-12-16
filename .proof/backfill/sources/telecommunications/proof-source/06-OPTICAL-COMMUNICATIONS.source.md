@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-OPTICAL-COMMUNICATIONS.md or promote .proof/backfill/sources/telecommunications/proof-source/06-OPTICAL-COMMUNICATIONS.source.md after review"
 proof_original: "06-OPTICAL-COMMUNICATIONS.md"
+proof_repair_command: "proof backfill 06-OPTICAL-COMMUNICATIONS.md --output-source .proof/backfill/sources/telecommunications/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Optical Communications — A Layered Guide
 
 ## The Big Picture
+
+An optical fiber uses a core with a higher refractive index than its cladding to guide light [@telecommunications-source-06].
 
 Optical fiber carries the vast majority of the world's long-haul data traffic.
 A single fiber pair can carry terabits per second across oceans.

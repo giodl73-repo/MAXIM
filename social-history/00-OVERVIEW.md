@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Social historians study how groups such as workers form shared institutions, cultures, and political identities [@social-history-source-03].
+
 Social history is the study of how ordinary people lived — their work, families, communities,
 daily practices, and collective experiences. It emerged in the mid-20th century as a reaction
 against political and diplomatic history's focus on elites and great events. The Annales school,

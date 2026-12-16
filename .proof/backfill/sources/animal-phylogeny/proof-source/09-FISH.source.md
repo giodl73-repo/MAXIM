@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-FISH.md or promote .proof/backfill/sources/animal-phylogeny/proof-source/09-FISH.source.md after review"
 proof_original: "09-FISH.md"
+proof_repair_command: "proof backfill 09-FISH.md --output-source .proof/backfill/sources/animal-phylogeny/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Fish — The Vertebrate Radiation in Water
 
 ## The Big Picture
+
+Jawless, cartilaginous, and bony fishes represent different branches of
+vertebrate evolution. Living jawless fishes include hagfishes and lampreys
+[@openstaxVertebratesSummary, §29.2].
 
 ```
 "FISH" IS NOT A CLADE.

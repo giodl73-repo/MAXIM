@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-VISION-PERCEPTION.md or promote .proof/backfill/sources/colors/proof-source/02-VISION-PERCEPTION.source.md after review"
 proof_original: "02-VISION-PERCEPTION.md"
+proof_repair_command: "proof backfill 02-VISION-PERCEPTION.md --output-source .proof/backfill/sources/colors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -159,6 +162,8 @@ EXPLAINS:
 ---
 
 ## Metamerism
+
+Two surfaces can have different spectral reflectance curves and still match under one illuminant. Under another illuminant, the same surfaces can produce different tristimulus values [@datacolor-metamerism, p. 2].
 
 ```
 DEFINITION:

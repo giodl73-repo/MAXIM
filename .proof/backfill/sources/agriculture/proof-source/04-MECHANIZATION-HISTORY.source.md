@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MECHANIZATION-HISTORY.md or promote .proof/backfill/sources/agriculture/proof-source/04-MECHANIZATION-HISTORY.source.md after review"
 proof_original: "04-MECHANIZATION-HISTORY.md"
+proof_repair_command: "proof backfill 04-MECHANIZATION-HISTORY.md --output-source .proof/backfill/sources/agriculture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Mechanization History — Plow to GPS, Labor Displacement
 
 ## The Big Picture
+
+The USDA dates the start of U.S. farm adoption of gasoline-powered tractors
+to around 1910. That date describes the beginning of adoption, while
+widespread mechanization took place over subsequent decades
+[@usdaFarmMechanization].
 
 Agricultural mechanization is the story of substituting energy (animal, then fossil fuel) and intelligence (GPS, sensors, AI) for human labor. Each wave of mechanization transformed not just agriculture but society — the McCormick reaper freed millions for industrial work; the combine harvester and tractor enabled the massive 20th-century rural-urban migration; precision agriculture is beginning to re-individualize crop management at sub-meter resolution.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Training load can be described by the external work performed and by the athlete's internal response, such as heart rate or perceived effort [@sports-science-source-10].
+
 Performance engineering is sports science viewed through a systems lens. The athlete is a complex adaptive system with measurable inputs (training load, nutrition, sleep), a transfer function (the body's adaptation machinery), and measurable outputs (force, velocity, power, endurance). The job of performance engineering is to optimize the output by controlling the inputs — subject to constraints that break the system if violated.
 
 ```

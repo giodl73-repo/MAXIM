@@ -53,6 +53,8 @@ statistics, and learned priors.
 
 ## The Pipeline: What This Directory Covers
 
+Typical vision tasks range from describing image structure with features to estimating motion, reconstructing shape, and recognizing objects. Which stages are needed depends on the question and the available observations [@szeliski-computer-vision, Image Formation and Structure from Motion].
+
 The guides follow the natural flow from raw photons to scene understanding. Each layer
 below is one or two guides.
 

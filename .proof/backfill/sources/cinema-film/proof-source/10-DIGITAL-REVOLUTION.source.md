@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-DIGITAL-REVOLUTION.md or promote .proof/backfill/sources/cinema-film/proof-source/10-DIGITAL-REVOLUTION.source.md after review"
 proof_original: "10-DIGITAL-REVOLUTION.md"
+proof_repair_command: "proof backfill 10-DIGITAL-REVOLUTION.md --output-source .proof/backfill/sources/cinema-film/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -286,6 +289,8 @@ DOLBY VISION vs HDR10:
 ---
 
 ## Digital Cinema Package (DCP) and Distribution
+
+For digital theatrical delivery, a composition playlist references separate track files and specifies which portions to play for each reel. This allows a composition to assemble synchronized picture, sound, and subtitle material for exhibition [@dci-digital-cinema, section 5.4.3].
 
 ```
 DCP: THE DIGITAL FILM DISTRIBUTION FORMAT

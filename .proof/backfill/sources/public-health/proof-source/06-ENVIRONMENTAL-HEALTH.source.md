@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ENVIRONMENTAL-HEALTH.md or promote .proof/backfill/sources/public-health/proof-source/06-ENVIRONMENTAL-HEALTH.source.md after review"
 proof_original: "06-ENVIRONMENTAL-HEALTH.md"
+proof_repair_command: "proof backfill 06-ENVIRONMENTAL-HEALTH.md --output-source .proof/backfill/sources/public-health/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Environmental Health
 
 ## The Big Picture
+
+Environmental health includes managing sanitation risks across the collection, transport, treatment, and disposal of human waste [@public-health-source-06].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-MEDICAL-DEVICES.md or promote .proof/backfill/sources/biomedical-engineering/proof-source/07-MEDICAL-DEVICES.source.md after review"
 proof_original: "07-MEDICAL-DEVICES.md"
+proof_repair_command: "proof backfill 07-MEDICAL-DEVICES.md --output-source .proof/backfill/sources/biomedical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ understanding anything about medical device development.
 ---
 
 ## 510(k) Pathway in Depth
+
+A 510(k) submission supports a finding of substantial equivalence by comparing a device with a legally marketed predicate [@fda-premarket-notification-510k].
 
 ### Substantial Equivalence Framework
 

@@ -285,13 +285,13 @@ than distant things."
 
 | Module | Topic | Key Concepts |
 |--------|-------|-------------|
-| `01-PHYSICAL-GEOGRAPHY` | Tectonics, geomorphology, rock cycle, soils | Plate boundaries, landform types, soil orders, volcanism |
-| `02-CLIMATE-ZONES` | Köppen classification, climate controls, biomes | A/B/C/D/E zones, ITCZ, orographic effect, biome distribution |
-| `03-OCEAN-ATMOSPHERE` | Thermohaline circulation, ENSO, monsoons | AMOC, gyres, El Niño/La Niña, teleconnections |
-| `04-BIOGEOGRAPHY` | Species distributions, island biogeography, range shifts | Wallace Line, MacArthur-Wilson, NPP, invasive species |
-| `05-POPULATION-URBAN` | Demographic transition, urbanization, migration | DTM stages, Zipf's Law, megacities, migration flows |
-| `06-GEOPOLITICS-RESOURCES` | Oil, water, rare earths, chokepoints, Arctic | Hormuz/Malacca, aquifer stress, REE supply chains |
-| `07-ECONOMIC-GEOGRAPHY` | Agglomeration, core-periphery, GVCs, ports | Marshall districts, world-systems, smile curve, TEU |
+| [Physical geography](01-PHYSICAL-GEOGRAPHY.md) | Tectonics, geomorphology, rock cycle, soils | Plate boundaries, landform types, soil orders, volcanism |
+| [Climate zones](02-CLIMATE-ZONES.md) | Köppen classification, climate controls, biomes | A/B/C/D/E zones, ITCZ, orographic effect, biome distribution |
+| [Ocean and atmosphere](03-OCEAN-ATMOSPHERE.md) | Thermohaline circulation, ENSO, monsoons | AMOC, gyres, El Niño/La Niña, teleconnections |
+| [Biogeography](04-BIOGEOGRAPHY.md) | Species distributions, island biogeography, range shifts | Wallace Line, MacArthur-Wilson, NPP, invasive species |
+| [Population and urbanization](05-POPULATION-URBAN.md) | Demographic transition, urbanization, migration | DTM stages, Zipf's Law, megacities, migration flows |
+| [Geopolitics and resources](06-GEOPOLITICS-RESOURCES.md) | Oil, water, rare earths, chokepoints, Arctic | Hormuz/Malacca, aquifer stress, REE supply chains |
+| [Economic geography](07-ECONOMIC-GEOGRAPHY.md) | Agglomeration, core-periphery, GVCs, ports | Marshall districts, world-systems, smile curve, TEU |
 
 ---
 
@@ -324,6 +324,7 @@ Always ask: at what scale was this finding established, and does it transfer?
 crest, or 49th parallel were not foreordained as national borders. States chose
 geographic features as convenient lines. Geography creates friction, not destiny.
 
-**Megacity ≠ rich city**: Tokyo and Lagos are both megacities. Size is driven by
-population growth + migration, not development level. The governance challenges
-are fundamentally different.
+**Megacity is a population category.** The UN uses a threshold of 10 million
+residents for a city under its harmonized definition. To compare income or
+service provision across cities, use separate measures and check the
+boundaries used [@unWup2025, Key message 2].

@@ -55,6 +55,8 @@ ML theory has made enormous progress, yet a chasm remains between what theory ca
 
 ## Open Problem 1: Generalization of Deep Networks
 
+Zhang and colleagues showed that the convolutional networks in their experiments could fit randomly assigned training labels, illustrating the gap between fitting capacity and generalization [@mlt-zhang-generalization].
+
 ```
 THE PROBLEM
 ────────────

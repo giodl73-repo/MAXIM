@@ -21,6 +21,8 @@ updated: null
 
 ## Gas Lines, Hydronic Heating, Radiant Floor, Fire Suppression, Medical Gas
 
+A demand-initiated hot-water recirculation system runs when hot water is requested and can reduce water sent down the drain while waiting for it [@plumbing-source-08].
+
 ## The Big Picture
 
 ```

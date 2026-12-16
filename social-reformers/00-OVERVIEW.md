@@ -21,6 +21,8 @@ updated: null
 
 ## The Landscape
 
+U.S. Progressive Era reformers organized around problems they associated with rapid industrialization, urbanization, and political corruption [@social-reformers-source-00].
+
 Social reform targets the conditions of ordinary life rather than the formal structure of political power: who can own property, who gets healthcare, who goes to school, who breathes clean air, whether workers can organize, whether women can vote or own property, whether children labor in mines. These reforms often precede political change, or outlast political upheaval, or happen while political structures remain unchanged.
 
 ```

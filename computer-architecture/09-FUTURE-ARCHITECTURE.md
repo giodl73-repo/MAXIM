@@ -110,6 +110,8 @@ The most immediately impactful trend. Instead of designing one monolithic die, b
 
 ## CXL: Compute Express Link
 
+A CXL Type 3 device supports CXL.io for functions such as configuration and CXL.mem for host access to device-attached memory. The Linux kernel documentation distinguishes this device class from accelerators that also use CXL.cache [@linux-cxl-devices, CXL Device Types].
+
 CXL (Compute Express Link) is a PCIe 5.0-based open interconnect standard enabling cache-coherent memory and device expansion.
 
 ```

@@ -25,6 +25,8 @@ updated: null
 
 ## Type System Snapshot
 
+The F# compiler can infer many types from how values and functions are used [@languages-fsharp-infer].
+
 | Axis | F# |
 |------|-----|
 | Binding | Early (static) + .NET vtable for OOP interop |

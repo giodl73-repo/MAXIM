@@ -179,7 +179,7 @@ RESULT: Normal-case operation requires only 1 round-trip to a quorum
 
 ## Raft: Understandable Consensus
 
-Diego Ongaro designed Raft (2014) specifically to be understandable — decomposing consensus into three relatively independent subproblems: leader election, log replication, and safety.
+Diego Ongaro and John Ousterhout presented Raft in 2014. They organized the protocol around leader election, log replication, and safety to make it easier to understand [@ongaro2014raft, §5].
 
 ### Structure
 

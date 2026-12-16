@@ -57,6 +57,8 @@ Logical positivism was the attempt to make philosophy scientific by applying the
 
 ## The Vienna Circle
 
+Members of the Vienna Circle shared an interest in using modern logic to clarify empirical knowledge, while differing over how to formulate their empiricism [@sep-vienna-circle].
+
 ### Membership and Context
 
 The Circle formed around Moritz Schlick at the University of Vienna in 1922, though the informal group began meeting circa 1907 around Ernst Mach's ideas. Key figures:

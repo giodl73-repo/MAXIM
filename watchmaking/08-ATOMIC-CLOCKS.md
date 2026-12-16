@@ -20,6 +20,8 @@ updated: null
 # Watchmaking — 08 Atomic Clocks
 ## The Cesium-133 Hyperfine Transition, Timescales, GPS, and Optical Lattice Frontiers
 
+The SI second is defined by fixing the unperturbed cesium-133 ground-state hyperfine transition frequency at exactly 9,192,631,770 hertz [@watchmaking-source-08].
+
 ---
 
 ## The Big Picture

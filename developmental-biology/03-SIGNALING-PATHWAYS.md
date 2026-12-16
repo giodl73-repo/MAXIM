@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A signal can induce different responses depending on the receiving tissue’s competence. Earlier interactions can help establish that competence [@gilbert-inductive-communication].
+
 Three signaling pathways — Wnt, Notch, and Hedgehog — are deployed repeatedly throughout development. Understanding their core mechanics is essential; their biology is re-used in nearly every organ context and all three are cancer-relevant.
 
 ```

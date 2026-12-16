@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-BACTERIAL.md or promote .proof/backfill/sources/disease/proof-source/01-BACTERIAL.source.md after review"
 proof_original: "01-BACTERIAL.md"
+proof_repair_command: "proof backfill 01-BACTERIAL.md --output-source .proof/backfill/sources/disease/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Bacterial Disease
 
 ## The Big Picture
+
+Antibiotics treat certain bacterial infections, and some bacterial infections resolve without them [@disease-source-01].
 
 ```
 BACTERIA

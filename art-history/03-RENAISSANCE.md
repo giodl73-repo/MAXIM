@@ -70,6 +70,8 @@ RENAISSANCE ART: GEOGRAPHY AND CHRONOLOGY
 
 ## Linear Perspective: The Technical Breakthrough
 
+In Masaccio's *Trinity*, painted architecture creates the impression of recession behind the wall. Trace the receding edges to see how the vanishing point organizes the fictive space [@ngaMasaccioTrinity].
+
 ### Brunelleschi's Demonstration Panel (~1413)
 
 Filippo Brunelleschi (architect, Florence) demonstrated linear perspective with an

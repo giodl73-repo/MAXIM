@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-EROSION-DEGRADATION.md or promote .proof/backfill/sources/soil-science/proof-source/08-EROSION-DEGRADATION.source.md after review"
 proof_original: "08-EROSION-DEGRADATION.md"
+proof_repair_command: "proof backfill 08-EROSION-DEGRADATION.md --output-source .proof/backfill/sources/soil-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,11 @@ SOIL DEGRADATION — MECHANISMS AND INTERACTIONS
 ---
 
 ## Section 1 — Water Erosion
+
+Sheet erosion removes thin layers of soil through rainfall and runoff.
+Rills are small channels cut by concentrated runoff. Recurring channels
+in areas of concentrated flow can become ephemeral gullies
+[@nrcsAgronomyManualErosion, §501.10].
 
 ### USLE / RUSLE
 

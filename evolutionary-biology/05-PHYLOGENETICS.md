@@ -50,6 +50,8 @@ tree of relationships (phylogeny) from molecular or morphological data.
 
 ## Reading a Phylogenetic Tree
 
+On a rooted phylogenetic tree, shared ancestry is read from branching order. Rotating the branches around a node preserves those relationships [@openstaxPhylogeneticTrees].
+
 ```
   Internal nodes = common ancestors
   Tips (leaves) = sampled taxa (species, individuals, sequences)

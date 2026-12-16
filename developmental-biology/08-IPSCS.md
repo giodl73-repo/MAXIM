@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The discovery that mature cells can return to a pluripotent state showed that differentiation does not permanently fix a cell’s developmental potential [@nobel-cell-reprogramming-2012].
+
 In 2006, Shinya Yamanaka demonstrated that fully differentiated adult fibroblasts could be converted to pluripotent stem cells by introducing just four transcription factors. This was one of the most surprising discoveries in modern biology — it proved that developmental commitment is not irreversible.
 
 ```

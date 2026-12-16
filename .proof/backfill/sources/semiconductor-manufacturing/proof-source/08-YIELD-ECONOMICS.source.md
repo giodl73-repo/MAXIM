@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-YIELD-ECONOMICS.md or promote .proof/backfill/sources/semiconductor-manufacturing/proof-source/08-YIELD-ECONOMICS.source.md after review"
 proof_original: "08-YIELD-ECONOMICS.md"
+proof_repair_command: "proof backfill 08-YIELD-ECONOMICS.md --output-source .proof/backfill/sources/semiconductor-manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,11 @@ TYPICAL NUMBERS (3 nm node, 1 cm² die, 2024):
 The yield ramp follows the same learning curve as software reliability: high early defect rate (new process, D0 high), rapid improvement as defect modes are characterized and resolved, then steady-state. Die binning by measured speed/power grade is SLA-tier provisioning for silicon — the same wafer produces premium and budget SKUs based on measured performance, just as cloud instances are tiered by measured latency and availability characteristics.
 
 ## Yield Models
+
+Fabs measure and inspect wafers at multiple points during production
+[@asmlChipManufacturing, Metrology & inspection]. The yield models below
+estimate how defects affect the share of working dies. A prediction is
+only as useful as its assumptions about how defects are distributed.
 
 ```
 DEFECT DENSITY BASICS

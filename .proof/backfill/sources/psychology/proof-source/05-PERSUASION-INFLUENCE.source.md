@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PERSUASION-INFLUENCE.md or promote .proof/backfill/sources/psychology/proof-source/05-PERSUASION-INFLUENCE.source.md after review"
 proof_original: "05-PERSUASION-INFLUENCE.md"
+proof_repair_command: "proof backfill 05-PERSUASION-INFLUENCE.md --output-source .proof/backfill/sources/psychology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ mechanisms with identified neural correlates and measurable effect sizes.
 ---
 
 ## Section 1: Cialdini's Six Principles
+
+The original six-principle framework preceded Cialdini’s later inclusion of unity as a seventh principle [@psych-cialdini-influence].
 
 Robert Cialdini's *Influence* (1984) identified six universal persuasion principles
 through field research. Each has a mechanism — not just a label.

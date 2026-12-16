@@ -4,7 +4,7 @@
   "registry_id": "maxim-ecology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.ecology.source-corpus.pebble",
+      "id": "maxim.ecology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-ecology-source-corpus",
+          "to": "maxim.ecology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-source-corpus.json",
             "module": "ecology",
+            "guide": "ecology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ecology.population-dynamics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ecology",
+            "guide": "ecology/01-POPULATION-DYNAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ecology.community-ecology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ecology",
+            "guide": "ecology/02-COMMUNITY-ECOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ecology.ecosystem-energetics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ecology",
+            "guide": "ecology/03-ECOSYSTEM-ENERGETICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ecology.biogeochemical-cycles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ecology",
+            "guide": "ecology/04-BIOGEOCHEMICAL-CYCLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ecology.succession-stability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ecology",
+            "guide": "ecology/05-SUCCESSION-STABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ecology.biogeography.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ecology",
+            "guide": "ecology/06-BIOGEOGRAPHY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ecology.aquatic-ecosystems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ecology",
+            "guide": "ecology/07-AQUATIC-ECOSYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ecology.disturbance-ecology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ecology",
+            "guide": "ecology/08-DISTURBANCE-ECOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ecology.conservation-biology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ecology",
+            "guide": "ecology/09-CONSERVATION-BIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "ecology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.source-corpus.pebble",
+          "to": "maxim.ecology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ecology",
             "guide": "ecology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.ecology.overview.pebble",
+      "id": "maxim.ecology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.overview.view",
+          "to": "maxim.ecology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ecology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ecology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-overview.json",
-            "module": "ecology",
+            "guide": "ecology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ecology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.source-corpus.pebble",
+          "to": "maxim.ecology.population-dynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ecology",
             "guide": "ecology/01-POPULATION-DYNAMICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.ecology.population-dynamics.pebble",
+      "id": "maxim.ecology.population-dynamics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.population-dynamics.view",
+          "to": "maxim.ecology.population-dynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ecology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ecology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-population-dynamics.json",
-            "module": "ecology",
+            "guide": "ecology/01-POPULATION-DYNAMICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ecology-population-dynamics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.source-corpus.pebble",
+          "to": "maxim.ecology.community-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ecology",
             "guide": "ecology/02-COMMUNITY-ECOLOGY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.ecology.community-ecology.pebble",
+      "id": "maxim.ecology.community-ecology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.community-ecology.view",
+          "to": "maxim.ecology.community-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ecology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ecology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-community-ecology.json",
-            "module": "ecology",
+            "guide": "ecology/02-COMMUNITY-ECOLOGY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ecology-community-ecology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.source-corpus.pebble",
+          "to": "maxim.ecology.ecosystem-energetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ecology",
             "guide": "ecology/03-ECOSYSTEM-ENERGETICS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.ecology.ecosystem-energetics.pebble",
+      "id": "maxim.ecology.ecosystem-energetics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.ecosystem-energetics.view",
+          "to": "maxim.ecology.ecosystem-energetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ecology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ecology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-ecosystem-energetics.json",
-            "module": "ecology",
+            "guide": "ecology/03-ECOSYSTEM-ENERGETICS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ecology-ecosystem-energetics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.source-corpus.pebble",
+          "to": "maxim.ecology.biogeochemical-cycles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ecology",
             "guide": "ecology/04-BIOGEOCHEMICAL-CYCLES.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.ecology.biogeochemical-cycles.pebble",
+      "id": "maxim.ecology.biogeochemical-cycles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.biogeochemical-cycles.view",
+          "to": "maxim.ecology.biogeochemical-cycles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ecology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ecology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-biogeochemical-cycles.json",
-            "module": "ecology",
+            "guide": "ecology/04-BIOGEOCHEMICAL-CYCLES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ecology-biogeochemical-cycles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.source-corpus.pebble",
+          "to": "maxim.ecology.succession-stability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ecology",
             "guide": "ecology/05-SUCCESSION-STABILITY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.ecology.succession-stability.pebble",
+      "id": "maxim.ecology.succession-stability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.succession-stability.view",
+          "to": "maxim.ecology.succession-stability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ecology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ecology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-succession-stability.json",
-            "module": "ecology",
+            "guide": "ecology/05-SUCCESSION-STABILITY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ecology-succession-stability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.source-corpus.pebble",
+          "to": "maxim.ecology.biogeography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ecology",
             "guide": "ecology/06-BIOGEOGRAPHY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.ecology.biogeography.pebble",
+      "id": "maxim.ecology.biogeography.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.biogeography.view",
+          "to": "maxim.ecology.biogeography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ecology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ecology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-biogeography.json",
-            "module": "ecology",
+            "guide": "ecology/06-BIOGEOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ecology-biogeography.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.source-corpus.pebble",
+          "to": "maxim.ecology.aquatic-ecosystems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ecology",
             "guide": "ecology/07-AQUATIC-ECOSYSTEMS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.ecology.aquatic-ecosystems.pebble",
+      "id": "maxim.ecology.aquatic-ecosystems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.aquatic-ecosystems.view",
+          "to": "maxim.ecology.aquatic-ecosystems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ecology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ecology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-aquatic-ecosystems.json",
-            "module": "ecology",
+            "guide": "ecology/07-AQUATIC-ECOSYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ecology-aquatic-ecosystems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.source-corpus.pebble",
+          "to": "maxim.ecology.disturbance-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ecology",
             "guide": "ecology/08-DISTURBANCE-ECOLOGY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.ecology.disturbance-ecology.pebble",
+      "id": "maxim.ecology.disturbance-ecology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.disturbance-ecology.view",
+          "to": "maxim.ecology.disturbance-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ecology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ecology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-disturbance-ecology.json",
-            "module": "ecology",
+            "guide": "ecology/08-DISTURBANCE-ECOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ecology-disturbance-ecology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.source-corpus.pebble",
+          "to": "maxim.ecology.conservation-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ecology",
             "guide": "ecology/09-CONSERVATION-BIOLOGY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.ecology.conservation-biology.pebble",
+      "id": "maxim.ecology.conservation-biology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ecology.conservation-biology.view",
+          "to": "maxim.ecology.conservation-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ecology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ecology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ecology-conservation-biology.json",
-            "module": "ecology",
+            "guide": "ecology/09-CONSERVATION-BIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ecology-conservation-biology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

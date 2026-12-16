@@ -140,6 +140,8 @@ Same dye + different mordant = different color:
 
 ## The Color Fastness Problem
 
+Before wet cleaning a textile, conservators test whether its dyes transfer onto a blotter. A separate test is needed for each color and for components such as sewing threads [@cci-colourfastness].
+
 Not all dyes are equal in permanence. Two main fastness criteria:
 
 ```

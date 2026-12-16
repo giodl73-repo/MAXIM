@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-ATMOSPHERE-CLIMATE.md or promote .proof/backfill/sources/natural-sciences/proof-source/14-ATMOSPHERE-CLIMATE.source.md after review"
 proof_original: "14-ATMOSPHERE-CLIMATE.md"
+proof_repair_command: "proof backfill 14-ATMOSPHERE-CLIMATE.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## The Big Picture
+
+Weather describes atmospheric conditions over short periods, while climate describes patterns over longer periods [@ns-nasa-climate].
 
 ```
 LAYER          HEIGHT (km)   TEMP PROFILE   KEY PROCESSES

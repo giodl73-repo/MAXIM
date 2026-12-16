@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+Systems biology studies how interactions among components give rise to the behavior of a biological system [@ns-nih-systems].
+
 ```
 REDUCTIONIST VIEW:           SYSTEMS VIEW:
   Gene X → Protein X          Network of interactions

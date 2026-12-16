@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-IMPRESSIONISM-POST.md or promote .proof/backfill/sources/art-history/proof-source/06-IMPRESSIONISM-POST.source.md after review"
 proof_original: "06-IMPRESSIONISM-POST.md"
+proof_repair_command: "proof backfill 06-IMPRESSIONISM-POST.md --output-source .proof/backfill/sources/art-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ IMPRESSIONISM AND POST-IMPRESSIONISM
 ---
 
 ## Technical Innovations of Impressionism
+
+The independent Paris exhibition of 1874 helps explain the name Impressionism. The works in the exhibition reflected varied approaches, even where artists shared interests in modern life or the effects of light [@metImpressionismModernity].
 
 ### Broken Brushwork and Painting Light
 

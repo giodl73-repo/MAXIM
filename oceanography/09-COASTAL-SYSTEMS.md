@@ -48,6 +48,8 @@ Estuary mixing is a two-fluid stratified flow problem from fluid dynamics: the s
 
 ## Estuaries — Mixing Zones
 
+Less dense river water can flow seaward above denser salt water moving inland. How clearly the layers persist depends on the balance of freshwater input and mixing [@noaaEstuaryCirculation].
+
 ```
 DEFINITION: Semi-enclosed coastal body where freshwater from rivers
   meets and mixes with seawater from the ocean

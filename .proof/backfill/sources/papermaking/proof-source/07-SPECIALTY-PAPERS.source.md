@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SPECIALTY-PAPERS.md or promote .proof/backfill/sources/papermaking/proof-source/07-SPECIALTY-PAPERS.source.md after review"
 proof_original: "07-SPECIALTY-PAPERS.md"
+proof_repair_command: "proof backfill 07-SPECIALTY-PAPERS.md --output-source .proof/backfill/sources/papermaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -211,6 +214,10 @@ oriented polypropylene) substrate with window features:
 ---
 
 ## Filter Paper
+
+The filtration medium is part of a test method. For example, the USGS
+gravimetric method defines suspended solids operationally as material
+retained on the specified glass-fiber filter [@usgsSuspendedSolids].
 
 Filter paper must have precise, reproducible pore structures and well-
 controlled flow rates.

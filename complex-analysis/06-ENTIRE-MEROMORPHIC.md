@@ -214,6 +214,8 @@ HIERARCHY:
 
 ## Meromorphic Functions
 
+A meromorphic function is holomorphic away from its isolated poles. An isolated essential singularity cannot be included as a pole in its meromorphic domain [@dlmfComplexVariables].
+
 A **meromorphic function** on a domain Ω is holomorphic on Ω except at a set of isolated poles.
 
 **Quotient structure**: f is meromorphic on Ω iff f = g/h where g, h are holomorphic on Ω with h not identically zero.

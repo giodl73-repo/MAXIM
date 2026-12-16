@@ -21,6 +21,8 @@ updated: null
 
 ## Big Picture: The NISQ Landscape
 
+Without fault-tolerant error correction, accumulated gate noise limits the size of circuits that a device can execute reliably [@quantum-computing-source-07].
+
 ```
 
                       NISQ ERA (2019 – ~2030?)

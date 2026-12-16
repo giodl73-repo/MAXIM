@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PRECIPITATION-CLOUDS.md or promote .proof/backfill/sources/meteorology/proof-source/05-PRECIPITATION-CLOUDS.source.md after review"
 proof_original: "05-PRECIPITATION-CLOUDS.md"
+proof_repair_command: "proof backfill 05-PRECIPITATION-CLOUDS.md --output-source .proof/backfill/sources/meteorology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -88,6 +91,8 @@ SATURATION VAPOR PRESSURE:
 ---
 
 ## Collision-Coalescence — Warm Cloud Process
+
+In warm clouds, droplets falling at different speeds can collide and merge. Repeated collisions can grow some droplets large enough to fall as rain [@nwsCloudDevelopment].
 
 In tropical clouds where cloud tops stay above 0°C (all-liquid clouds):
 

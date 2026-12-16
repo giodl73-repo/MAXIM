@@ -48,6 +48,8 @@ updated: null
 
 ## Normal Subgroups
 
+Normality is exactly the condition that lets multiplication of cosets be defined independently of representatives. The quotient map then has the normal subgroup as its kernel [@judsonAbstractAlgebra, ch. 10].
+
 ```
 DEFINITION: N ◁ G (N is normal in G) iff:
   gNg^{-1} = N  for all g ∈ G.

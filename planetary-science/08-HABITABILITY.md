@@ -49,6 +49,8 @@ Habitability as a scientific concept is sharply defined: conditions permitting l
 
 ## The Habitable Zone: Definition
 
+A star’s habitable zone is the range of orbital distances where a rocky planet with a suitable atmosphere could sustain surface liquid water [@planet-nasa-habitable].
+
 ### Classical HZ (Kopparapu et al. 2013)
 
 The HZ is calculated by 1D radiative-convective climate models for a rocky planet with CO₂-H₂O greenhouse atmosphere. The boundaries are defined by specific climate limits.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-POLICY-GRADIENTS.md or promote .proof/backfill/sources/reinforcement-learning/proof-source/06-POLICY-GRADIENTS.source.md after review"
 proof_original: "06-POLICY-GRADIENTS.md"
+proof_repair_command: "proof backfill 06-POLICY-GRADIENTS.md --output-source .proof/backfill/sources/reinforcement-learning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ return. The actor-critic column is where the field actually lives.
 ---
 
 ## Why Policy Gradients At All?
+
+Policy-gradient methods optimize the parameters of a policy directly using estimates of the gradient of expected return [@rl-source-06].
 
 ```
 +------------------------------------------------------------------+

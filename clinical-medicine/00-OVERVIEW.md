@@ -45,6 +45,8 @@ examples are attributed and dated as illustrations of how the field is structure
 
 ## The Big Picture: Medicine as a Decision-and-Care Pipeline
 
+Clinical diagnosis is iterative: clinicians gather information, interpret it, and revise a working diagnosis as new evidence arrives [@clinical-medicine-source-00].
+
 The novice model of medicine is a lookup table: symptom → disease → drug. The expert
 model is a **pipeline that runs under uncertainty**, with belief updated at each stage
 and decisions gated by what would actually change management. This module owns the

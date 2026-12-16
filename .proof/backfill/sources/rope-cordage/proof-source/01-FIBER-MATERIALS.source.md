@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-FIBER-MATERIALS.md or promote .proof/backfill/sources/rope-cordage/proof-source/01-FIBER-MATERIALS.source.md after review"
 proof_original: "01-FIBER-MATERIALS.md"
+proof_repair_command: "proof backfill 01-FIBER-MATERIALS.md --output-source .proof/backfill/sources/rope-cordage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Fiber Materials: Natural and Synthetic Rope Fibers
 
 ## The Fiber Landscape
+
+Manila hemp is another name for abaca, a fiber crop in the banana family [@rope-cordage-source-01].
 
 All rope starts as a fiber. The fiber determines everything downstream: the achievable strength, elongation behavior, chemical resistance, UV stability, and cost. Natural fibers dominated for 5,000 years; synthetic fibers have been displacing them since DuPont's nylon in 1938. Modern high-performance applications use exclusively synthetic.
 

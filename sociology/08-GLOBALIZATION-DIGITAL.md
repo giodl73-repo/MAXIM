@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The International Telecommunication Union estimated that in 2024, 83 percent of urban residents used the internet worldwide, compared with 48 percent of rural residents [@sociology-source-08].
+
 Globalization is the **compression of time and space** through intensification of cross-border flows of capital, goods, information, people, and culture. The digital revolution has accelerated every dimension of globalization while creating new asymmetries — a "network society" (Castells) in which power flows through informational networks, and a "surveillance capitalism" (Zuboff) in which human behavioral data becomes the raw material of a new economic logic.
 
 ```

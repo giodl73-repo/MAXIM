@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-LINEAR-SYSTEMS.md or promote .proof/backfill/sources/numerical-methods/proof-source/02-LINEAR-SYSTEMS.source.md after review"
 proof_original: "02-LINEAR-SYSTEMS.md"
+proof_repair_command: "proof backfill 02-LINEAR-SYSTEMS.md --output-source .proof/backfill/sources/numerical-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -330,6 +333,8 @@ Preconditioning transforms the system to improve convergence:
 ---
 
 ## Condition Number and Backward Stability
+
+For Ax = b with A fixed and nonsingular, the relative error of an approximate solution is bounded by the relative residual multiplied by the condition number in a consistent norm [@driscollBraunNumerical, ch. 2].
 
 ```
   CONDITION NUMBER OF A:

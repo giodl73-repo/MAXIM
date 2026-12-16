@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The SOLAS convention sets minimum safety standards for ship construction, equipment, and operation [@transportation-source-03].
+
 Maritime shipping moves ~80% of global trade by volume and ~70% by value. It is the backbone of globalization — not the internet, not aviation. Every container of electronics, every tonne of iron ore, every barrel of crude oil crossing an ocean moves by ship. The economics are extraordinary: shipping a 40-foot container from Shanghai to Rotterdam costs roughly $1,500-3,000 in normal markets — less than the cost of a domestic courier delivery.
 
 ```

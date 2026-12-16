@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-DARKROOM.md or promote .proof/backfill/sources/photography/proof-source/03-DARKROOM.source.md after review"
 proof_original: "03-DARKROOM.md"
+proof_repair_command: "proof backfill 03-DARKROOM.md --output-source .proof/backfill/sources/photography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -149,6 +152,11 @@ PRACTICAL:
 ---
 
 ## Making a Test Strip and Print
+
+Test strips compare several exposure times while keeping enlarger and paper
+settings fixed. Judge the processed strip under viewing light and use the
+step that gives the desired tone as the starting point for the full print
+[@ilfordFirstPrint].
 
 ```
 PRINT WORKFLOW:

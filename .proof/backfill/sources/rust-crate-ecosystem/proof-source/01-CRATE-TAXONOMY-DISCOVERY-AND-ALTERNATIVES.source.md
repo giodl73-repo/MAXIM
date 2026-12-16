@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CRATE-TAXONOMY-DISCOVERY-AND-ALTERNATIVES.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/01-CRATE-TAXONOMY-DISCOVERY-AND-ALTERNATIVES.source.md after review"
 proof_original: "01-CRATE-TAXONOMY-DISCOVERY-AND-ALTERNATIVES.md"
+proof_repair_command: "proof backfill 01-CRATE-TAXONOMY-DISCOVERY-AND-ALTERNATIVES.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/01-CRATE-TAXONOMY-DISCOVERY-AND-ALTERNATIVES.md
 canonical_path: rust-crate-ecosystem/01-CRATE-TAXONOMY-DISCOVERY-AND-ALTERNATIVES.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:01-crate-taxonomy-discovery-alternatives]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:01-crate-taxonomy-discovery-alternatives, git-history:rust-crate-ecosystem:01-crate-taxonomy-discovery-alternatives]
 concepts: [crate taxonomy, crate discovery, dependency alternatives, facade crate, sys crate]
 root_concepts: [crate discovery]
 index_roles: [guide, root-concept]
@@ -72,6 +75,8 @@ dependency edges. A crate called "core" can be a framework; a crate called
 "client" can re-export an entire runtime.
 
 ## Discovery Funnel
+
+`cargo info` can show the available package metadata and features for a particular version. Record the version you evaluated so the comparison can be repeated [@cargoInfoCommand].
 
 Use broad signals only to create a candidate set, then switch to primary
 evidence.

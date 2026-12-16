@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-GREEK-ROMAN.md or promote .proof/backfill/sources/mythology/proof-source/01-GREEK-ROMAN.source.md after review"
 proof_original: "01-GREEK-ROMAN.md"
+proof_repair_command: "proof backfill 01-GREEK-ROMAN.md --output-source .proof/backfill/sources/mythology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ Greek mythology is the most extensively documented polytheistic tradition in the
 ---
 
 ## The Twelve Olympians
+
+In Greek tradition, the major gods were associated with Mount Olympus, and Zeus was their ruler [@myth-met-greek].
 
 The canonical twelve (though lists varied by source and city-state):
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Measured shear strength parameters can vary with the loading conditions, confinement, and density of the material [@fhwa-aggregate-strength].
+
 Soil fails in shear — not compression or tension. When you push soil to its limit (under a footing, inside a slope, behind a retaining wall), it mobilizes shearing resistance along a failure surface. Understanding what governs that resistance — and how it changes with drainage conditions and stress history — is the core of geotechnical strength analysis.
 
 ```

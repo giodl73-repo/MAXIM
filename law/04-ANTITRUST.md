@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: Antitrust Framework
 
+The FTC identifies the Sherman Act, the Federal Trade Commission Act, and the Clayton Act as the three core federal antitrust laws in the United States [@law-ftc-antitrust].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                      ANTITRUST FRAMEWORK                                 │

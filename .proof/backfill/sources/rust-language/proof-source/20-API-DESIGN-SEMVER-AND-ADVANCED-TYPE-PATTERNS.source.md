@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 20-API-DESIGN-SEMVER-AND-ADVANCED-TYPE-PATTERNS.md or promote .proof/backfill/sources/rust-language/proof-source/20-API-DESIGN-SEMVER-AND-ADVANCED-TYPE-PATTERNS.source.md after review"
 proof_original: "20-API-DESIGN-SEMVER-AND-ADVANCED-TYPE-PATTERNS.md"
+proof_repair_command: "proof backfill 20-API-DESIGN-SEMVER-AND-ADVANCED-TYPE-PATTERNS.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/20-API-DESIGN-SEMVER-AND-ADVANCED-TYPE-PATTERNS.md
 canonical_path: rust-language/20-API-DESIGN-SEMVER-AND-ADVANCED-TYPE-PATTERNS.md
-backsource_ids: [proof-backfill:rust-language:20-api-design-semver-and-advanced-type-patterns]
+backsource_ids: [proof-backfill:rust-language:20-api-design-semver-and-advanced-type-patterns, git-history:rust-language:20-api-design-semver-and-advanced-type-patterns]
 concepts: [API design, semver, sealed traits, non_exhaustive, typestate, newtype, builders, HRTB, GAT, const generics, phantom types]
 root_concepts: [api design]
 index_roles: [guide, root-concept]
@@ -56,6 +59,8 @@ library authors reach for.
 ```
 
 ## Cargo SemVer: What Breaks
+
+Adding a variant to a public enum can break exhaustive downstream matches. Marking the enum `#[non_exhaustive]` before publishing it requires downstream code to handle future variants [@cargoSemver].
 
 Cargo uses SemVer-compatible ranges during dependency resolution; it cannot
 verify that a published release actually preserves compatibility. Use these

@@ -53,6 +53,8 @@ Together they are the intellectual roots of modernity and its discontents.
 
 ## Charles Darwin: Evolution by Natural Selection
 
+The joint publication of Darwin’s and Wallace’s work in 1858 places Wallace alongside Darwin in the history of natural selection [@nhm-natural-selection].
+
 ### The Argument
 
 ```

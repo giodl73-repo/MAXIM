@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-KINEMATICS.md or promote .proof/backfill/sources/robotics/proof-source/01-KINEMATICS.source.md after review"
 proof_original: "01-KINEMATICS.md"
+proof_repair_command: "proof backfill 01-KINEMATICS.md --output-source .proof/backfill/sources/robotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Robotics — Kinematics
 
 ## The Big Picture
+
+The manipulator Jacobian relates joint rates to the velocity of the end effector [@robotics-source-01].
 
 Kinematics answers one question: given joint angles, where is the end-effector?
 And its inverse: given a desired end-effector pose, what joint angles achieve it?

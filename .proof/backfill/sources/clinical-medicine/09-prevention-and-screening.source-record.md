@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/clinical-medicine/09-prevention-and-screening.source-record.md
 canonical_path: .proof/backfill/sources/clinical-medicine/09-prevention-and-screening.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:clinical-medicine:09-prevention-and-screening]
 concepts: [prevention, screening, overdiagnosis, lead-time-bias, length-time-bias, natural-frequencies, shared-decision-making]
 root_concepts: [care-architecture]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `6` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

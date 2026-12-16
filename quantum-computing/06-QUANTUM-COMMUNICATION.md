@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The no-cloning theorem rules out a universal operation that perfectly copies an unknown quantum state [@quantum-computing-source-06].
+
 ```
 
                QUANTUM KEY DISTRIBUTION — PROTOCOL FAMILY

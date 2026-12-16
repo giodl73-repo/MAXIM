@@ -117,6 +117,8 @@ MUNSELL vs OTHER SYSTEMS:
 
 ## CIE 1931 Standard Observer
 
+The CIE publishes the 2-degree standard observer’s three color-matching functions at 1 nm wavelength intervals [@cie-1931-observer-data]. In the Munsell system, a surface-color sample is instead described by hue, value, and chroma [@iccrom-colour-handbook, Munsell Book of Color].
+
 ### The Color Matching Experiment
 
 ```

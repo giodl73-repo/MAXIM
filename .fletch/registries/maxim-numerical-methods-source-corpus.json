@@ -4,7 +4,7 @@
   "registry_id": "maxim-numerical-methods-source-corpus",
   "fletches": [
     {
-      "id": "maxim.numerical-methods.source-corpus.pebble",
+      "id": "maxim.numerical-methods.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-numerical-methods-source-corpus",
+          "to": "maxim.numerical-methods.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-source-corpus.json",
             "module": "numerical-methods",
+            "guide": "numerical-methods/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.numerical-methods.floating-point.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "numerical-methods",
+            "guide": "numerical-methods/01-FLOATING-POINT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.numerical-methods.linear-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "numerical-methods",
+            "guide": "numerical-methods/02-LINEAR-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.numerical-methods.eigenvalue-methods.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "numerical-methods",
+            "guide": "numerical-methods/03-EIGENVALUE-METHODS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.numerical-methods.interpolation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "numerical-methods",
+            "guide": "numerical-methods/04-INTERPOLATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.numerical-methods.numerical-integration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "numerical-methods",
+            "guide": "numerical-methods/05-NUMERICAL-INTEGRATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.numerical-methods.odes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "numerical-methods",
+            "guide": "numerical-methods/06-ODES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.numerical-methods.pdes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "numerical-methods",
+            "guide": "numerical-methods/07-PDES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.numerical-methods.optimization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "numerical-methods",
+            "guide": "numerical-methods/08-OPTIMIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.numerical-methods.scientific-computing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "numerical-methods",
+            "guide": "numerical-methods/09-SCIENTIFIC-COMPUTING.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "numerical-methods",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
+          "to": "maxim.numerical-methods.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "numerical-methods",
             "guide": "numerical-methods/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.numerical-methods.overview.pebble",
+      "id": "maxim.numerical-methods.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.overview.view",
+          "to": "maxim.numerical-methods.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "numerical-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-overview.json",
-            "module": "numerical-methods",
+            "guide": "numerical-methods/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-numerical-methods-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
+          "to": "maxim.numerical-methods.floating-point.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "numerical-methods",
             "guide": "numerical-methods/01-FLOATING-POINT.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.numerical-methods.floating-point.pebble",
+      "id": "maxim.numerical-methods.floating-point.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.floating-point.view",
+          "to": "maxim.numerical-methods.floating-point.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "numerical-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-floating-point.json",
-            "module": "numerical-methods",
+            "guide": "numerical-methods/01-FLOATING-POINT.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-numerical-methods-floating-point.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
+          "to": "maxim.numerical-methods.linear-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "numerical-methods",
             "guide": "numerical-methods/02-LINEAR-SYSTEMS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.numerical-methods.linear-systems.pebble",
+      "id": "maxim.numerical-methods.linear-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.linear-systems.view",
+          "to": "maxim.numerical-methods.linear-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "numerical-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-linear-systems.json",
-            "module": "numerical-methods",
+            "guide": "numerical-methods/02-LINEAR-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-numerical-methods-linear-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
+          "to": "maxim.numerical-methods.eigenvalue-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "numerical-methods",
             "guide": "numerical-methods/03-EIGENVALUE-METHODS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.numerical-methods.eigenvalue-methods.pebble",
+      "id": "maxim.numerical-methods.eigenvalue-methods.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.eigenvalue-methods.view",
+          "to": "maxim.numerical-methods.eigenvalue-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "numerical-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-eigenvalue-methods.json",
-            "module": "numerical-methods",
+            "guide": "numerical-methods/03-EIGENVALUE-METHODS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-numerical-methods-eigenvalue-methods.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
+          "to": "maxim.numerical-methods.interpolation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "numerical-methods",
             "guide": "numerical-methods/04-INTERPOLATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.numerical-methods.interpolation.pebble",
+      "id": "maxim.numerical-methods.interpolation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.interpolation.view",
+          "to": "maxim.numerical-methods.interpolation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "numerical-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-interpolation.json",
-            "module": "numerical-methods",
+            "guide": "numerical-methods/04-INTERPOLATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-numerical-methods-interpolation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
+          "to": "maxim.numerical-methods.numerical-integration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "numerical-methods",
             "guide": "numerical-methods/05-NUMERICAL-INTEGRATION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.numerical-methods.numerical-integration.pebble",
+      "id": "maxim.numerical-methods.numerical-integration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.numerical-integration.view",
+          "to": "maxim.numerical-methods.numerical-integration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "numerical-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-numerical-integration.json",
-            "module": "numerical-methods",
+            "guide": "numerical-methods/05-NUMERICAL-INTEGRATION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-numerical-methods-numerical-integration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
+          "to": "maxim.numerical-methods.odes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "numerical-methods",
             "guide": "numerical-methods/06-ODES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.numerical-methods.odes.pebble",
+      "id": "maxim.numerical-methods.odes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.odes.view",
+          "to": "maxim.numerical-methods.odes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "numerical-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-odes.json",
-            "module": "numerical-methods",
+            "guide": "numerical-methods/06-ODES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-numerical-methods-odes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
+          "to": "maxim.numerical-methods.pdes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "numerical-methods",
             "guide": "numerical-methods/07-PDES.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.numerical-methods.pdes.pebble",
+      "id": "maxim.numerical-methods.pdes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.pdes.view",
+          "to": "maxim.numerical-methods.pdes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "numerical-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-pdes.json",
-            "module": "numerical-methods",
+            "guide": "numerical-methods/07-PDES.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-numerical-methods-pdes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
+          "to": "maxim.numerical-methods.optimization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "numerical-methods",
             "guide": "numerical-methods/08-OPTIMIZATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.numerical-methods.optimization.pebble",
+      "id": "maxim.numerical-methods.optimization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.optimization.view",
+          "to": "maxim.numerical-methods.optimization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "numerical-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-optimization.json",
-            "module": "numerical-methods",
+            "guide": "numerical-methods/08-OPTIMIZATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-numerical-methods-optimization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
+          "to": "maxim.numerical-methods.scientific-computing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "numerical-methods",
             "guide": "numerical-methods/09-SCIENTIFIC-COMPUTING.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.numerical-methods.scientific-computing.pebble",
+      "id": "maxim.numerical-methods.scientific-computing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.numerical-methods.scientific-computing.view",
+          "to": "maxim.numerical-methods.scientific-computing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "numerical-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.numerical-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-numerical-methods-scientific-computing.json",
-            "module": "numerical-methods",
+            "guide": "numerical-methods/09-SCIENTIFIC-COMPUTING.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-numerical-methods-scientific-computing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

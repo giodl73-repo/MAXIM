@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SOIL-FORMATION.md or promote .proof/backfill/sources/soil-science/proof-source/01-SOIL-FORMATION.source.md after review"
 proof_original: "01-SOIL-FORMATION.md"
+proof_repair_command: "proof backfill 01-SOIL-FORMATION.md --output-source .proof/backfill/sources/soil-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -195,6 +198,10 @@ Weathering is the breakdown of rock and primary minerals into smaller particles 
 ---
 
 ## Section 3 — CLORPT in Detail
+
+The five factors interact. For example, two soils can develop differently
+from similar parent material if they form under different climates
+[@nrcsSoilFormation, Soil Formation].
 
 ### Climate Effects on Soil Development
 

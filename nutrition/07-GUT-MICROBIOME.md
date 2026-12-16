@@ -120,6 +120,8 @@ FUNCTIONAL ROLES:
 
 ## Gut Flora Diversity
 
+The Human Microbiome Project found substantial variation in microbial community composition among apparently healthy participants [@nut-hmp-diversity].
+
 ### Diversity Metrics
 
 ```

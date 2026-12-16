@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MESOZOIC.md or promote .proof/backfill/sources/paleontology/proof-source/05-MESOZOIC.source.md after review"
 proof_original: "05-MESOZOIC.md"
+proof_repair_command: "proof backfill 05-MESOZOIC.md --output-source .proof/backfill/sources/paleontology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ updated: null
 ---
 
 ## Triassic (252–201 Ma) — Recovery and New Players
+
+The earliest widely accepted dinosaur fossils date to the Late Triassic [@paleo-nhm-dinos].
 
 ```
 P-T RECOVERY:

@@ -4,7 +4,7 @@
   "registry_id": "maxim-economics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.economics.source-corpus.pebble",
+      "id": "maxim.economics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,52 @@
       ],
       "edges": [
         {
-          "to": "maxim-economics-source-corpus",
+          "to": "maxim.economics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-economics-source-corpus.json",
             "module": "economics",
+            "guide": "economics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economics.microeconomics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economics",
+            "guide": "economics/01-MICROECONOMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economics.game-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economics",
+            "guide": "economics/02-GAME-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economics.mechanism-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economics",
+            "guide": "economics/03-MECHANISM-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economics.macroeconomics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economics",
+            "guide": "economics/04-MACROECONOMICS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +75,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "economics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +98,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economics.source-corpus.pebble",
+          "to": "maxim.economics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economics",
             "guide": "economics/00-OVERVIEW.md",
@@ -91,7 +132,7 @@
       }
     },
     {
-      "id": "maxim.economics.overview.pebble",
+      "id": "maxim.economics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +142,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economics.overview.view",
+          "to": "maxim.economics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economics-overview.json",
-            "module": "economics",
+            "guide": "economics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +158,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +319,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economics.source-corpus.pebble",
+          "to": "maxim.economics.microeconomics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economics",
             "guide": "economics/01-MICROECONOMICS.md",
@@ -320,7 +353,7 @@
       }
     },
     {
-      "id": "maxim.economics.microeconomics.pebble",
+      "id": "maxim.economics.microeconomics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +363,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economics.microeconomics.view",
+          "to": "maxim.economics.microeconomics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economics-microeconomics.json",
-            "module": "economics",
+            "guide": "economics/01-MICROECONOMICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +379,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economics-microeconomics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +540,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economics.source-corpus.pebble",
+          "to": "maxim.economics.game-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economics",
             "guide": "economics/02-GAME-THEORY.md",
@@ -549,7 +574,7 @@
       }
     },
     {
-      "id": "maxim.economics.game-theory.pebble",
+      "id": "maxim.economics.game-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +584,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economics.game-theory.view",
+          "to": "maxim.economics.game-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economics-game-theory.json",
-            "module": "economics",
+            "guide": "economics/02-GAME-THEORY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +600,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economics-game-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +761,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economics.source-corpus.pebble",
+          "to": "maxim.economics.mechanism-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economics",
             "guide": "economics/03-MECHANISM-DESIGN.md",
@@ -778,7 +795,7 @@
       }
     },
     {
-      "id": "maxim.economics.mechanism-design.pebble",
+      "id": "maxim.economics.mechanism-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +805,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economics.mechanism-design.view",
+          "to": "maxim.economics.mechanism-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economics-mechanism-design.json",
-            "module": "economics",
+            "guide": "economics/03-MECHANISM-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -813,13 +821,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economics-mechanism-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +982,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economics.source-corpus.pebble",
+          "to": "maxim.economics.macroeconomics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economics",
             "guide": "economics/04-MACROECONOMICS.md",
@@ -1007,7 +1016,7 @@
       }
     },
     {
-      "id": "maxim.economics.macroeconomics.pebble",
+      "id": "maxim.economics.macroeconomics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1026,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economics.macroeconomics.view",
+          "to": "maxim.economics.macroeconomics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economics-macroeconomics.json",
-            "module": "economics",
+            "guide": "economics/04-MACROECONOMICS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1042,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economics-macroeconomics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

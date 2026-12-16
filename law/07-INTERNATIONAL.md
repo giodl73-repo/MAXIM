@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: International Law Landscape
 
+Article 26 of the Vienna Convention states that a treaty in force is binding on its parties and must be performed in good faith [@law-un-vienna].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                    INTERNATIONAL LAW FRAMEWORK                           │

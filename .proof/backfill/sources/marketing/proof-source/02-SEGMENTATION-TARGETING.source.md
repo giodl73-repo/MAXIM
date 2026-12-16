@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SEGMENTATION-TARGETING.md or promote .proof/backfill/sources/marketing/proof-source/02-SEGMENTATION-TARGETING.source.md after review"
 proof_original: "02-SEGMENTATION-TARGETING.md"
+proof_repair_command: "proof backfill 02-SEGMENTATION-TARGETING.md --output-source .proof/backfill/sources/marketing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ allocation (target), and a service contract / SLA differentiated from competitor
 ---
 
 ## Step 1: Segmentation — Bases for Dividing a Market
+
+A consumer market can be segmented by geography, demographics, psychographics, or behavior [@mkt-os-segmentation].
 
 Segmentation groups buyers who respond similarly to a given marketing mix. The
 art is choosing the **basis** — the variable(s) you cut on. Four families,

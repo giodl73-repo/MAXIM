@@ -110,12 +110,15 @@ UNIVERSAL TURING MACHINE
   U loops iff M loops on w.
 
   This is literally: program = data.
-  Von Neumann saw this and built it in silicon.
+  The stored-program design is a related idea in computer architecture.
 ```
 
 ### The Halting Problem
 
-**Theorem (Turing, 1936)**: There is no Turing Machine that decides, for arbitrary M and input w, whether M halts on w.
+There is no Turing machine that decides, for every machine M and input w,
+whether M halts on w. Turing's 1936 paper establishes related
+undecidability results in its own terminology. The proof below gives the
+modern halting-problem formulation [@turing1936Computable].
 
 **Proof by contradiction (diagonalization)**:
 

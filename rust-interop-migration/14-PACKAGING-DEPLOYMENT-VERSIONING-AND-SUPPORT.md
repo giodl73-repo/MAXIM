@@ -56,6 +56,8 @@ contract.
 
 ## Artifact Types
 
+Rust's `cdylib` output is intended for loading from a foreign language, while `rlib` is a Rust library artifact used by the Rust compiler [@rustRefLinkage].
+
 | Rust crate type | Consumer | Interop posture |
 |-----------------|----------|-----------------|
 | `cdylib` | Foreign dynamic loader | Export explicit C/system ABI only |

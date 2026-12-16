@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-AGE-OF-EXPLORATION.md or promote .proof/backfill/sources/cartography/proof-source/03-AGE-OF-EXPLORATION.source.md after review"
 proof_original: "03-AGE-OF-EXPLORATION.md"
+proof_repair_command: "proof backfill 03-AGE-OF-EXPLORATION.md --output-source .proof/backfill/sources/cartography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -231,6 +234,8 @@ The intelligence value of a map was concrete. A Spanish chart showing the coastl
 ---
 
 ## Waldseemüller's Universalis Cosmographia (1507)
+
+The Library of Congress copy shows the name America on the southern landmass. The catalog associates the name with Amerigo Vespucci [@locWaldseemullerMap].
 
 The Waldseemüller map is the birth certificate of the Americas. Martin Waldseemüller, a German cartographer at Saint-Dié-des-Vosges, printed 12 sheets that, when assembled, produced the first world map to:
 

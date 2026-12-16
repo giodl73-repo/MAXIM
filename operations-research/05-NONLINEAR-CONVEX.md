@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Every local minimum of a convex optimization problem is a global minimum [@boydVandenbergheConvex].
+
 Once the objective or constraints become nonlinear, the clean vertex story of LP (file 01) is gone — but a deeper structure replaces it: **convexity**. For convex problems, local optimality implies global optimality, the **KKT conditions** certify optima (generalizing LP's complementary slackness), and **interior-point methods** solve them in polynomial time. Nonconvex problems lose all of this and you settle for stationary points.
 
 ```
@@ -219,15 +221,9 @@ For constrained convex problems, two dominant families:
    Solve for increasing t (barrier vanishes); iterates trace the
    CENTRAL PATH to the boundary optimum.
 
-      feasible region
-      +---------------+
-      | t small  o    |   o = current iterate (deep interior)
-      |          |    |
-      | t large  o    |   path follows central path
-      |          v    |
-      | t -> inf  *<--+   * = optimum on the boundary
-      +---------------+
 ```
+
+A log-barrier method adds a penalty that grows as the iterate approaches a constraint boundary. Solving the barrier problems with progressively smaller penalty weights traces the central path toward the constrained optimum.
 
 **Complexity (precise):** for **self-concordant barriers** (Nesterov–Nemirovski theory), a primal-dual interior-point method reaches an $\epsilon$-accurate solution in $O(\sqrt{\nu}\,\log(1/\epsilon))$ Newton iterations, where $\nu$ is the barrier parameter (e.g., $\nu = m$ for $m$ linear inequalities). Each Newton step solves a linear system. This is the **polynomial-time** guarantee for LP (file 01) and convex programming — Karmarkar's 1984 method is an interior-point method.
 

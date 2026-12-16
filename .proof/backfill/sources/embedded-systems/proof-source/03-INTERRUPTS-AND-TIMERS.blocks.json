@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 185,
+      "line": 187,
       "heading_context": "## ISR Discipline — Rules That Are Not Optional",
       "confidence": "candidate",
       "text": "+-----------------------------------------------------------------------+\n|                       ISR COMMANDMENTS                                |\n|                                                                       |\n|  DO                              DO NOT                               |\n|  --                              ------                               |\n|  Keep it short (us, not ms)      Call blocking functions              |\n|  Clear the interrupt flag        Busy-wait / poll / delay()           |\n|  Read/stash data, set a flag     malloc / free (heap, nondeterm.)     |\n|  Use ISR-safe RTOS API          Call normal RTOS API (use ...FromISR) |\n|  Defer real work to mainline     printf (slow, may block/reenter)     |\n|  Mark shared vars volatile       Long loops over data                 |\n|  Re-enter? design for it         Assume single-entry without nesting  |\n+-----------------------------------------------------------------------+",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 204,
+      "line": 206,
       "heading_context": "## ISR Discipline — Rules That Are Not Optional",
       "confidence": "candidate",
       "text": "  TOP HALF (ISR)            BOTTOM HALF (mainline / task)\n  --------------            -----------------------------\n  byte = UART->DR;          while(buffer_has_data){\n  ringbuf_push(byte);   ->     parse_message();\n  clear RXNE flag;             dispatch();\n  // <2 us, returns          }",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 234,
+      "line": 236,
       "heading_context": "## Timers — Manufacturing Time",
       "confidence": "candidate",
       "text": "+-----------------------------------------------------------------------+\n|                       HOW A TIMER COUNTS                              |\n|                                                                       |\n|  system clock (e.g. 84 MHz)                                           |\n|        |                                                              |\n|        v                                                              |\n|  .-----------.   divides clock    .------------.                      |\n|  | PRESCALER |------------------->| COUNTER    | counts 0..ARR        |\n|  | (PSC)     |   tick = clk/(PSC+1)| (CNT)     | then overflows       |\n|  '-----------'                    '-----'------'                      |\n|                                         |                             |\n|                            reaches ARR  v                             |\n|                            .------------------------.                 |\n|                            | UPDATE EVENT -> IRQ    |                 |\n|                            | (and/or reload to 0)   |                 |\n|                            '------------------------'                 |\n|                                                                       |\n|  period = (PSC+1) * (ARR+1) / f_clk                                   |\n+-----------------------------------------------------------------------+",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 288,
+      "line": 290,
       "heading_context": "## PWM — Driving the Analog World Digitally",
       "confidence": "candidate",
       "text": "  100% duty   ____________________  full power\n              |                  |\n   75% duty   ______      ______    3/4 average\n              |    |______|    |__\n   50% duty   ___    ___    ___     half average\n              | |___| |___| |___\n   25% duty   _    _    _           1/4 average\n              |_|__|_|__|_|__\n\n  duty = CCR / (ARR+1)        period fixed by ARR, level set by CCR",

@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+The Chartres Cathedral record describes the building's architecture and
+decoration as a unified ensemble. Use it to study Gothic structure
+alongside sculpture and stained glass.
+[@unescoChartresArchitecture].
+
 The Gothic cathedral is one of the most audacious structural achievements in human
 history. A system of stone, lime mortar, and gravity creates a self-supporting
 machine for light — walls that are mostly glass, supported by external stone armatures.

@@ -60,6 +60,8 @@ results are valuable counterexamples. Neither should be generalized silently.
 
 ## Miri: Dynamic Rust Semantics
 
+Miri interprets Rust MIR and can detect classes of undefined behavior during execution. A successful run speaks to the explored executions and tool configuration [@miriDocumentation].
+
 Pin a nightly because Miri is distributed with nightly toolchains. From a crate
 or workspace root:
 

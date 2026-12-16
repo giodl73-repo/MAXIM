@@ -199,6 +199,8 @@ TOPOLOGICAL NETWORK PROPERTIES:
 
 ## Watershed Delineation
 
+A raster watershed consists of cells whose modeled flow paths reach a specified outlet. Snapping the outlet to a high-accumulation cell can help align it with the drainage network derived from the elevation grid [@esriWatershedModel].
+
 ```
 DELINEATION ALGORITHM:
   Given outlet point (pour point) on DEM:

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/pathology/00-overview.source-record.md
 canonical_path: .proof/backfill/sources/pathology/00-overview.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:pathology:00-overview]
 concepts: [discipline-map, mechanism-result-diagnosis-spine, ownership-boundaries, non-advice-contract, reading-order]
 root_concepts: [pathology]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `8` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

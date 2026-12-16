@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Language Family Tree
 
+Glottolog classifies languages into families using published research on their historical relationships [@world-languages-source-00].
+
 Every language has a family. ~7,000 living languages fall into ~130 families.
 The top 10 families cover the vast majority of native speakers.
 

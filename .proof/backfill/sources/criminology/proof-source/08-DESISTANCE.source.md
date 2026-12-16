@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-DESISTANCE.md or promote .proof/backfill/sources/criminology/proof-source/08-DESISTANCE.source.md after review"
 proof_original: "08-DESISTANCE.md"
+proof_repair_command: "proof backfill 08-DESISTANCE.md --output-source .proof/backfill/sources/criminology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ Desistance is the process by which people stop offending. Understanding it is th
 ---
 
 ## The Age-Crime Curve
+
+The age-crime curve describes a population pattern: the prevalence of offending tends to rise during adolescence and decline afterward [@nij-youth-delinquency].
 
 The single most replicated finding in criminology: crime peaks in adolescence and early adulthood, then declines with age. This is true across cultures, historical periods, and crime types.
 

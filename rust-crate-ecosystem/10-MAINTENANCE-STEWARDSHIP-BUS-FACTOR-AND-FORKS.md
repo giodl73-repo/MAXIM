@@ -60,6 +60,8 @@ can respond when the ecosystem, compiler, target, or security context changes.
 
 ## Stewardship Review
 
+Cargo distinguishes individual owners and team owners. Individual owners can manage ownership, so a team listed as an owner does not by itself establish that someone can add a successor [@cargoOwnerCommand].
+
 ```
 Who can merge?
 Who can publish?

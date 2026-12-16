@@ -67,6 +67,8 @@ NAT traversal.
 
 ## Why NAT Exists
 
+Network address and port translation lets multiple internal endpoints share a public IPv4 address by translating transport identifiers as well as addresses [@net-rfc3022].
+
 ```
    IPv4 = 32 bits = ~4.29 billion addresses. The Internet has FAR more
    devices than that. The stopgap (since the mid-1990s):

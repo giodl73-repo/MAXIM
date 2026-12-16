@@ -4,7 +4,7 @@
   "registry_id": "maxim-economic-history-source-corpus",
   "fletches": [
     {
-      "id": "maxim.economic-history.source-corpus.pebble",
+      "id": "maxim.economic-history.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-economic-history-source-corpus",
+          "to": "maxim.economic-history.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-source-corpus.json",
             "module": "economic-history",
+            "guide": "economic-history/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economic-history.ancient-medieval-trade.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economic-history",
+            "guide": "economic-history/01-ANCIENT-MEDIEVAL-TRADE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economic-history.commercial-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economic-history",
+            "guide": "economic-history/02-COMMERCIAL-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economic-history.colonial-extraction.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economic-history",
+            "guide": "economic-history/03-COLONIAL-EXTRACTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economic-history.industrial-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economic-history",
+            "guide": "economic-history/04-INDUSTRIAL-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economic-history.financial-capitalism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economic-history",
+            "guide": "economic-history/05-FINANCIAL-CAPITALISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economic-history.world-wars-depression.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economic-history",
+            "guide": "economic-history/06-WORLD-WARS-DEPRESSION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economic-history.bretton-woods.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economic-history",
+            "guide": "economic-history/07-BRETTON-WOODS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economic-history.postwar-globalization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economic-history",
+            "guide": "economic-history/08-POSTWAR-GLOBALIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.economic-history.contemporary-economy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "economic-history",
+            "guide": "economic-history/09-CONTEMPORARY-ECONOMY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "economic-history",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.source-corpus.pebble",
+          "to": "maxim.economic-history.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economic-history",
             "guide": "economic-history/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.economic-history.overview.pebble",
+      "id": "maxim.economic-history.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.overview.view",
+          "to": "maxim.economic-history.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economic-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economic-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-overview.json",
-            "module": "economic-history",
+            "guide": "economic-history/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economic-history-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.source-corpus.pebble",
+          "to": "maxim.economic-history.ancient-medieval-trade.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economic-history",
             "guide": "economic-history/01-ANCIENT-MEDIEVAL-TRADE.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.economic-history.ancient-medieval-trade.pebble",
+      "id": "maxim.economic-history.ancient-medieval-trade.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.ancient-medieval-trade.view",
+          "to": "maxim.economic-history.ancient-medieval-trade.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economic-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economic-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-ancient-medieval-trade.json",
-            "module": "economic-history",
+            "guide": "economic-history/01-ANCIENT-MEDIEVAL-TRADE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economic-history-ancient-medieval-trade.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.source-corpus.pebble",
+          "to": "maxim.economic-history.commercial-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economic-history",
             "guide": "economic-history/02-COMMERCIAL-REVOLUTION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.economic-history.commercial-revolution.pebble",
+      "id": "maxim.economic-history.commercial-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.commercial-revolution.view",
+          "to": "maxim.economic-history.commercial-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economic-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economic-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-commercial-revolution.json",
-            "module": "economic-history",
+            "guide": "economic-history/02-COMMERCIAL-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economic-history-commercial-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.source-corpus.pebble",
+          "to": "maxim.economic-history.colonial-extraction.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economic-history",
             "guide": "economic-history/03-COLONIAL-EXTRACTION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.economic-history.colonial-extraction.pebble",
+      "id": "maxim.economic-history.colonial-extraction.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.colonial-extraction.view",
+          "to": "maxim.economic-history.colonial-extraction.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economic-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economic-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-colonial-extraction.json",
-            "module": "economic-history",
+            "guide": "economic-history/03-COLONIAL-EXTRACTION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economic-history-colonial-extraction.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.source-corpus.pebble",
+          "to": "maxim.economic-history.industrial-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economic-history",
             "guide": "economic-history/04-INDUSTRIAL-REVOLUTION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.economic-history.industrial-revolution.pebble",
+      "id": "maxim.economic-history.industrial-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.industrial-revolution.view",
+          "to": "maxim.economic-history.industrial-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economic-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economic-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-industrial-revolution.json",
-            "module": "economic-history",
+            "guide": "economic-history/04-INDUSTRIAL-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economic-history-industrial-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.source-corpus.pebble",
+          "to": "maxim.economic-history.financial-capitalism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economic-history",
             "guide": "economic-history/05-FINANCIAL-CAPITALISM.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.economic-history.financial-capitalism.pebble",
+      "id": "maxim.economic-history.financial-capitalism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.financial-capitalism.view",
+          "to": "maxim.economic-history.financial-capitalism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economic-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economic-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-financial-capitalism.json",
-            "module": "economic-history",
+            "guide": "economic-history/05-FINANCIAL-CAPITALISM.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economic-history-financial-capitalism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.source-corpus.pebble",
+          "to": "maxim.economic-history.world-wars-depression.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economic-history",
             "guide": "economic-history/06-WORLD-WARS-DEPRESSION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.economic-history.world-wars-depression.pebble",
+      "id": "maxim.economic-history.world-wars-depression.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.world-wars-depression.view",
+          "to": "maxim.economic-history.world-wars-depression.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economic-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economic-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-world-wars-depression.json",
-            "module": "economic-history",
+            "guide": "economic-history/06-WORLD-WARS-DEPRESSION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economic-history-world-wars-depression.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.source-corpus.pebble",
+          "to": "maxim.economic-history.bretton-woods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economic-history",
             "guide": "economic-history/07-BRETTON-WOODS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.economic-history.bretton-woods.pebble",
+      "id": "maxim.economic-history.bretton-woods.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.bretton-woods.view",
+          "to": "maxim.economic-history.bretton-woods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economic-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economic-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-bretton-woods.json",
-            "module": "economic-history",
+            "guide": "economic-history/07-BRETTON-WOODS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economic-history-bretton-woods.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.source-corpus.pebble",
+          "to": "maxim.economic-history.postwar-globalization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economic-history",
             "guide": "economic-history/08-POSTWAR-GLOBALIZATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.economic-history.postwar-globalization.pebble",
+      "id": "maxim.economic-history.postwar-globalization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.postwar-globalization.view",
+          "to": "maxim.economic-history.postwar-globalization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economic-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economic-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-postwar-globalization.json",
-            "module": "economic-history",
+            "guide": "economic-history/08-POSTWAR-GLOBALIZATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economic-history-postwar-globalization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.source-corpus.pebble",
+          "to": "maxim.economic-history.contemporary-economy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "economic-history",
             "guide": "economic-history/09-CONTEMPORARY-ECONOMY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.economic-history.contemporary-economy.pebble",
+      "id": "maxim.economic-history.contemporary-economy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.economic-history.contemporary-economy.view",
+          "to": "maxim.economic-history.contemporary-economy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "economic-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.economic-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-economic-history-contemporary-economy.json",
-            "module": "economic-history",
+            "guide": "economic-history/09-CONTEMPORARY-ECONOMY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-economic-history-contemporary-economy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

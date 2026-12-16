@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-IDENTITY-ACCESS.md or promote .proof/backfill/sources/security-engineering/proof-source/05-IDENTITY-ACCESS.source.md after review"
 proof_original: "05-IDENTITY-ACCESS.md"
+proof_repair_command: "proof backfill 05-IDENTITY-ACCESS.md --output-source .proof/backfill/sources/security-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Identity and Access: OAuth 2.0, OIDC, RBAC, PAM, Service Accounts
 
 ## The Big Picture
+
+OpenID Connect builds on OAuth 2.0 to let applications verify a user's identity [@computing-source-10].
 
 Identity and access management (IAM) is the enforcement point for the principle of least privilege. It answers two questions: who are you (authentication), and what are you allowed to do (authorization).
 

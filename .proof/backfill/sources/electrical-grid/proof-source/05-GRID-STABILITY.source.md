@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-GRID-STABILITY.md or promote .proof/backfill/sources/electrical-grid/proof-source/05-GRID-STABILITY.source.md after review"
 proof_original: "05-GRID-STABILITY.md"
+proof_repair_command: "proof backfill 05-GRID-STABILITY.md --output-source .proof/backfill/sources/electrical-grid/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ GRID STABILITY TAXONOMY:
 ---
 
 ## Frequency: The Grid's Universal Consensus Variable
+
+Primary frequency response adjusts a resource’s power output when it senses a frequency deviation, helping counter the imbalance that caused it [@nerc-frequency-control].
 
 Every synchronized generator in the Eastern Interconnection operates around the same electrical frequency and phase relationship. This is not a protocol choice -- it is physics. If machines drift too far apart, synchronizing torque and protection systems determine whether they remain stable or trip.
 

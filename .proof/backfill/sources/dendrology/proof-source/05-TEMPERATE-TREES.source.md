@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TEMPERATE-TREES.md or promote .proof/backfill/sources/dendrology/proof-source/05-TEMPERATE-TREES.source.md after review"
 proof_original: "05-TEMPERATE-TREES.md"
+proof_repair_command: "proof backfill 05-TEMPERATE-TREES.md --output-source .proof/backfill/sources/dendrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ TEMPERATE TREE TAXONOMY MAP
 ---
 
 ## Section 1 — Gymnosperm vs. Angiosperm Wood Anatomy
+
+Most hardwoods have water-conducting vessels as well as fibers. In conifers, tracheids account for much of both conduction and mechanical support [@woodHandbookStructure].
 
 | Feature | Gymnosperm (Softwood) | Angiosperm (Hardwood) |
 |---------|----------------------|----------------------|

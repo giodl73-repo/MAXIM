@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-APPLICATIONS-PRODUCT-UX.md or promote .proof/backfill/sources/behavioral-economics/proof-source/10-APPLICATIONS-PRODUCT-UX.source.md after review"
 proof_original: "10-APPLICATIONS-PRODUCT-UX.md"
+proof_repair_command: "proof backfill 10-APPLICATIONS-PRODUCT-UX.md --output-source .proof/backfill/sources/behavioral-economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Behavioral Economics in Product and UX
 
 ## The Product Design Spectrum: From Helpful to Harmful
+
+The FTC staff report documents interfaces that obscure terms or make
+cancellation hard. These cases help distinguish reducing effort for the
+user from adding barriers to a choice.
+[@ftcDarkPatternsReport].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

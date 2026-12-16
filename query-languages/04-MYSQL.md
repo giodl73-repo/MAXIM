@@ -25,6 +25,8 @@ MySQL is the most widely deployed RDBMS on the planet by install count (LAMP sta
 
 ## Ecosystem Position
 
+InnoDB is the default storage engine in MySQL 8.4 and supports transactions and row-level locking [@ql-mysql-innodb].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                       MySQL / MariaDB Architecture                          │

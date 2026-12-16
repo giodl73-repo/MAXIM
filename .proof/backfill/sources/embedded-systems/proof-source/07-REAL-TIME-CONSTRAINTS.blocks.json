@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 115,
+      "line": 117,
       "heading_context": "## WCET — Worst-Case Execution Time",
       "confidence": "candidate",
       "text": "  THE WCET DISTRIBUTION\n  frequency\n     |        .-.\n     |       /   \\      <- typical (what you usually measure)\n     |      /     \\\n     |     /       \\________\n     |    /                 \\____  rare slow paths\n     +---|-------------------|----|--------> execution time\n        BCET              measured  WCET (true bound -- you may\n        (best case)        max       never have OBSERVED it)\n                                      ^ this is what must fit the deadline",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "chart_like",
-      "line": 164,
+      "line": 166,
       "heading_context": "## Schedulability — Proving the Task Set Fits",
       "confidence": "candidate",
       "text": "### Level 1: the utilization bound (quick, sufficient)",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 169,
+      "line": 171,
       "heading_context": "### Level 1: the utilization bound (quick, sufficient)",
       "confidence": "candidate",
       "text": "  n\n  SUM (C_i / T_i)  <=  n * (2^(1/n) - 1)     -> 0.693 as n grows\n  i=1",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "chart_like",
-      "line": 179,
+      "line": 181,
       "heading_context": "### Level 1: the utilization bound (quick, sufficient)",
       "confidence": "candidate",
       "text": "### Level 2: response-time analysis (exact, necessary-and-sufficient)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 198,
+      "line": 200,
       "heading_context": "### Level 2: response-time analysis (exact, necessary-and-sufficient)",
       "confidence": "candidate",
       "text": "  R_C^(0) = C_C = 2\n  R_C^(1) = 2 + ceil(2/2)*0.5 + ceil(2/5)*1\n          = 2 + 1*0.5 + 1*1 = 3.5\n  R_C^(2) = 2 + ceil(3.5/2)*0.5 + ceil(3.5/5)*1\n          = 2 + 2*0.5 + 1*1 = 4.0\n  R_C^(3) = 2 + ceil(4.0/2)*0.5 + ceil(4.0/5)*1\n          = 2 + 2*0.5 + 1*1 = 4.0   <- converged\n  R_C = 4.0 ms <= D_C = 10 ms.  Task C meets its deadline. Schedulable.",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 232,
+      "line": 234,
       "heading_context": "## Jitter — The Variance Enemy",
       "confidence": "candidate",
       "text": "  IDEAL (no jitter)        JITTERY\n  every 1.000 ms           1.02, 0.97, 1.05, 0.94 ms ...\n  |   |   |   |   |         |    |  |     |   |\n  +---+---+---+---+         +----+--+-----+---+\n  metronome-steady         varies -> control noise, sampling error",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "ascii_table_candidate",
-      "line": 261,
+      "line": 263,
       "heading_context": "## Putting It Together — A Real-Time Design Checklist",
       "confidence": "candidate",
       "text": "  +------------------------------------------------------------+\n  | 1. List every periodic/aperiodic timed activity.           |\n  | 2. Classify each: hard / firm / soft.                      |\n  | 3. Bound each one's WCET (C_i) -- defensibly.              |\n  | 4. Assign priorities: rate-monotonic for periodic (04).    |\n  | 5. Quick check: utilization <= n(2^(1/n)-1)?               |\n  | 6. If above the bound, run response-time analysis.         |\n  | 7. Add blocking terms for shared mutexes (priority         |\n  |    inheritance to bound them, 04).                         |\n  | 8. Drive jitter-sensitive actions from hardware timers.    |\n  | 9. Leave headroom -- never design to 100% on hard RT.      |\n  +------------------------------------------------------------+",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "chart_like",
-      "line": 295,
+      "line": 297,
       "heading_context": "### \"I measured the max execution time — that's my WCET, right?\"",
       "confidence": "candidate",
       "text": "### \"My utilization is 60% — am I definitely fine?\"",

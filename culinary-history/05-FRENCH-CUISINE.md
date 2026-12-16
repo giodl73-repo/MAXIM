@@ -99,6 +99,8 @@ CARÊME'S SYSTEM
 
 ## Auguste Escoffier (1846–1935): The Engineer
 
+The Bibliothèque nationale de France records the first edition of Escoffier’s *Le guide culinaire* in Paris in 1903 and credits contributions from Philéas Gilbert, Émile Fétu, and other collaborators [@escoffier-guide-1903].
+
 Escoffier's achievement was not invention but systematization at scale. He turned the kitchen from a craftsman's domain into an engineered production system.
 
 ### The Brigade de Cuisine

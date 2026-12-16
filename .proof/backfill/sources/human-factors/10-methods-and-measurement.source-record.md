@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-factors/10-methods-and-measurement.source-record.md
 canonical_path: .proof/backfill/sources/human-factors/10-methods-and-measurement.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-factors:10-methods-and-measurement]
 concepts: [task-analysis, hierarchical-task-analysis, cognitive-task-analysis, observation-methods, simulation-fidelity, physiological-instrumentation, coverage-sampling, usability-for-safety]
 root_concepts: [methods-and-measurement]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

@@ -184,6 +184,8 @@ Direction: circles the wire, right-hand rule.
 
 ## Ampere's Law — The Magnetostatic Shortcut
 
+For steady currents, the magnetic circulation around an oriented loop equals the permeability of free space multiplied by the signed current threading the loop. The right-hand rule ties the sign of the current to the orientation of the loop [@openstaxAmpereLaw].
+
 Just as Gauss's law is the shortcut for symmetric charge distributions,
 Ampere's law is the shortcut for symmetric current distributions.
 

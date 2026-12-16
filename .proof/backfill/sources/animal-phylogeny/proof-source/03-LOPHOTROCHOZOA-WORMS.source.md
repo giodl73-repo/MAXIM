@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-LOPHOTROCHOZOA-WORMS.md or promote .proof/backfill/sources/animal-phylogeny/proof-source/03-LOPHOTROCHOZOA-WORMS.source.md after review"
 proof_original: "03-LOPHOTROCHOZOA-WORMS.md"
+proof_repair_command: "proof backfill 03-LOPHOTROCHOZOA-WORMS.md --output-source .proof/backfill/sources/animal-phylogeny/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Lophotrochozoa — Worms & Lophophore Feeders
 
 ## The Big Picture
+
+Flatworms and annelids both belong to lophotrochozoan lineages. Annelids have
+repeated body segments, one reason the everyday label 'worm' is too broad to
+describe a single body plan [@openstaxInvertebratesSummary, §§28.3–28.4].
 
 ```
 LOPHOTROCHOZOA — defined by two synapomorphies:

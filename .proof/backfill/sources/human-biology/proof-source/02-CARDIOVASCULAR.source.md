@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CARDIOVASCULAR.md or promote .proof/backfill/sources/human-biology/proof-source/02-CARDIOVASCULAR.source.md after review"
 proof_original: "02-CARDIOVASCULAR.md"
+proof_repair_command: "proof backfill 02-CARDIOVASCULAR.md --output-source .proof/backfill/sources/human-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cardiovascular System
 
 ## The Big Picture: Dual-Circuit Pump
+
+The right ventricle sends blood to the lungs through the pulmonary circuit. The left ventricle sends blood through the systemic circuit to the rest of the body [@openstax-ap-20-5-circulatory-pathways].
 
 ```
 PULMONARY CIRCUIT                    SYSTEMIC CIRCUIT

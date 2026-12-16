@@ -119,6 +119,8 @@ Grand Staff (piano):
 
 ## Note Values and Duration
 
+In standard rhythmic notation, a dot adds half the preceding note or rest’s undotted value. A dotted quarter note therefore lasts as long as three eighth notes [@omt-rhythmic-values].
+
 ### Note Head Shapes and Stems
 
 ```

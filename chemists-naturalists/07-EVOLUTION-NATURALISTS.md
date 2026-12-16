@@ -21,6 +21,8 @@ updated: null
 
 ## The Question: Why Do Species Exist Where They Do, and How Did They Get There?
 
+Darwin and Wallace jointly published work on natural selection in 1858 [@nhm-natural-selection].
+
 Natural history had accumulated millions of observations by 1800. The
 classification of species (Linnaeus), the identification of biogeographic
 patterns (Buffon), and the fossil record (Cuvier, Agassiz) all demanded

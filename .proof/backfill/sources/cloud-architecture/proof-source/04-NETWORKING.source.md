@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-NETWORKING.md or promote .proof/backfill/sources/cloud-architecture/proof-source/04-NETWORKING.source.md after review"
 proof_original: "04-NETWORKING.md"
+proof_repair_command: "proof backfill 04-NETWORKING.md --output-source .proof/backfill/sources/cloud-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -132,6 +135,8 @@ EXPRESSROUTE:
 ---
 
 ## Hub-Spoke Network Topology
+
+In Azure’s hub-and-spoke pattern, the hub hosts shared networking services while spoke virtual networks host individual workloads [@azure-hub-spoke].
 
 The standard enterprise pattern for Azure networking:
 

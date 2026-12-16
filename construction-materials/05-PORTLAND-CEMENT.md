@@ -145,6 +145,8 @@ ABRAMS' LAW: compressive strength = A / B^(w/c)
 
 ## Supplementary Cementitious Materials (SCMs)
 
+Fly ash, slag cement, and silica fume can replace part of the portland cement in a concrete mixture. Their use changes fresh and hardened properties, which depend on the material and mixture [@fhwa-concrete-scm].
+
 ```
 SCM COMPARISON
 ┌──────────────────────────────────────────────────────────────────────────────┐

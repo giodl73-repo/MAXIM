@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-REQUIREMENTS.md or promote .proof/backfill/sources/systems-engineering/proof-source/02-REQUIREMENTS.source.md after review"
 proof_original: "02-REQUIREMENTS.md"
+proof_repair_command: "proof backfill 02-REQUIREMENTS.md --output-source .proof/backfill/sources/systems-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Requirements Engineering and Management
 
 ## The Big Picture
+
+A requirement should be verifiable and traceable to a higher-level requirement or an identified mission need [@systems-engineering-source-02].
 
 Requirements engineering (RE) defines what a system must do and the constraints it must satisfy. It is the highest-leverage SE activity — errors found in requirements are 100× cheaper to fix than errors found after deployment. It is also where most systems fail: not because of bad engineering, but because the wrong thing was built.
 

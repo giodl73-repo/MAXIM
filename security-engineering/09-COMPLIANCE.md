@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+ISO/IEC 27001 specifies requirements for an information security management system that addresses an organization's risks [@security-engineering-source-09].
+
 Security compliance frameworks define minimum standards that organizations must meet to operate in regulated markets, handle sensitive data, or sell to certain customers. Understanding the difference between compliance (meeting the standard) and security (actually being hard to compromise) is essential.
 
 ```

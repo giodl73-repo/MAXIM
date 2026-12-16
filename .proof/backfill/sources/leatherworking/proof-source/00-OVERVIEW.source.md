@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/leatherworking/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/leatherworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ TERMINOLOGY:
 ---
 
 ## The Tanning Spectrum
+
+Industrial production includes mineral and organic tannages, and processing can combine agents, as when chromium-tanned leather is retanned with vegetable agents [@leather-jrc-tanning].
 
 The most important buying decision in leather: what tanning method was used.
 

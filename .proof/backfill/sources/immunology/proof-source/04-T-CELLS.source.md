@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-T-CELLS.md or promote .proof/backfill/sources/immunology/proof-source/04-T-CELLS.source.md after review"
 proof_original: "04-T-CELLS.md"
+proof_repair_command: "proof backfill 04-T-CELLS.md --output-source .proof/backfill/sources/immunology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # T Cells
 
 ## The Big Picture
+
+Cytotoxic CD8 T cells can kill target cells, while different CD4 helper T-cell subsets support other immune cells [@immunology-source-04].
 
 ```
 T CELLS: CELLULAR IMMUNITY COORDINATORS AND KILLERS

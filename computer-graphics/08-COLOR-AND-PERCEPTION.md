@@ -145,6 +145,10 @@ the renderer just needs to know that matching three responses, not spectra, is t
 
 ## Layer 3: Color Spaces and Gamuts
 
+RGB coordinates describe a color relative to specific primaries and
+a white point. The same triplet can denote different colors in
+different RGB color spaces [@pbrtColor, §4.6.3].
+
 A **color space** is a choice of primaries (which red/green/blue), a white point, and a
 transfer function (gamma curve). Same RGB triple, different space → different physical color.
 

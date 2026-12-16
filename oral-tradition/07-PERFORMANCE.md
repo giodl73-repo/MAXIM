@@ -58,6 +58,8 @@ SPECIALIST PERFORMER                   NON-SPECIALIST PERFORMER
 
 ## The Griot (Jeli): West African Hereditary Praise-Singer
 
+In West African settings, griots can act as custodians of genealogies and histories as well as musicians and praise performers [@oral-uwl-griot].
+
 ### Role and Function
 
 The **griot** (Wolof term; **jeli** in Mande languages) is among the most studied oral performer roles in the world:

@@ -88,6 +88,8 @@ ORIENTABILITY:
 
 ## Charts, Atlases, and Smooth Structure
 
+On overlapping smooth charts, the maps between their coordinate descriptions must be smooth in both directions [@leeSmoothManifolds, ch. 1].
+
 ### Charts and Coordinate Systems
 
 ```

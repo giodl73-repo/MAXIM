@@ -271,6 +271,8 @@ Maxwell's equations take the same coordinate-free form in curved spacetime.
 
 ## Divergence Theorem
 
+For a continuously differentiable vector field on a region with a piecewise smooth closed boundary, the theorem equates the volume integral of divergence with flux through the outward-oriented boundary [@openstaxDivergence].
+
 ```
   ∫∫∫_V (∇·F) dV  =  ∮∮_S F·dA
 

@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 210,
+      "line": 215,
       "heading_context": "### Skolemization",
       "confidence": "candidate",
       "text": "  Forall x. Exists y. P(x, y)\n\n  Replace y with f(x) where f is a new function symbol:\n  Forall x. P(x, f(x))\n\n  Rule: the Skolem function takes all universally quantified variables\n        in scope as arguments.\n\n  Forall x. Forall z. Exists y. P(x, y, z)\n  =>  Forall x. Forall z. P(x, f(x,z), z)",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 256,
+      "line": 261,
       "heading_context": "## Unification",
       "confidence": "candidate",
       "text": "  Problem: find substitution sigma such that sigma(t1) = sigma(t2)\n\n  Examples:\n    f(x, a)  and  f(b, y)\n    MGU: {x -> b, y -> a}\n    Result: f(b, a)\n\n    f(x, x)  and  f(a, b)\n    FAIL: x would need to be both a and b\n\n    f(x, g(x))  and  f(g(y), y)\n    Naive: {x -> g(y)} then {y -> g(y)} but then y = g(g(y)) = ...\n    FAIL (occur check): x appears in g(x), so x -> g(x) would be circular",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 274,
+      "line": 279,
       "heading_context": "### Robinson's Unification Algorithm",
       "confidence": "candidate",
       "text": "  unify(s, t):\n    if s = t: return {} (empty substitution)\n    if s is variable x:\n      if x in vars(t): FAIL (occur check)\n      return {x -> t}\n    if t is variable x:\n      if x in vars(s): FAIL (occur check)\n      return {x -> s}\n    if s = f(s1..sk), t = f(t1..tk):\n      sigma1 = unify(s1, t1)\n      sigma2 = unify(sigma1(s2), sigma1(t2))\n      ...\n      return sigma_k o ... o sigma1\n    else: FAIL (different function symbols or arities)",

@@ -61,6 +61,8 @@ dense fuel, why protein isn't a primary fuel) and to `medicine/`/`disease/`
 
 ## Beta-Oxidation — Burning Fat
 
+Fatty acid breakdown produces acetyl-CoA, which can feed into the citric acid cycle [@openstax-bio2e-7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways].
+
 Fatty acids are long hydrocarbon chains. **β-oxidation** dismantles them two carbons
 at a time, in the mitochondrial matrix, producing acetyl-CoA plus reducing power
 each cycle.

@@ -24,6 +24,8 @@ updated: null
 
 ## The Big Picture: Intelligence Layered on the Physical Grid
 
+A virtual power plant coordinates devices such as batteries and flexible EV chargers so their combined changes in production or demand can provide grid services [@doe-resource-adequacy].
+
 ```
 SMART GRID STACK:
 

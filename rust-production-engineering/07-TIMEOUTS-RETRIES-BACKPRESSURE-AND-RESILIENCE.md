@@ -70,6 +70,8 @@ total budget: 1,000 ms
 
 ## Retry Preconditions
 
+A timeout leaves the result of a side-effecting operation uncertain. Retry only when its contract makes repetition safe, for example through an idempotency token honored by the server [@brooker2019retries].
+
 Retry only when all are true:
 
 1. The failure is plausibly transient.

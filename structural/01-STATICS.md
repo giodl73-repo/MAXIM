@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Static equilibrium requires both the net force and the net moment on a rigid body to be zero [@structural-source-01].
+
 ### Equilibrium, Free Bodies, Trusses, Frames, Distributed Loads
 
 ```

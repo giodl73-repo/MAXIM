@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Spacecraft thermal control can use passive components to keep equipment within its operating temperature range without drawing electrical power [@space-exploration-source-05].
+
 A spacecraft is an integrated system of subsystems, each serving a specific function. The challenge is that every subsystem must work perfectly in an environment of vacuum, extreme temperatures, radiation, and microgravity — with no possibility of repair on most missions.
 
 ```

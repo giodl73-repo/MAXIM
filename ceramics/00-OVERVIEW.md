@@ -43,6 +43,8 @@ This irreversibility is load-bearing for everything that follows: why ceramics s
 
 ## The Big Picture
 
+The ceramic body and its surface finish describe different features of an object. For example, earthenware can remain porous beneath a glazed surface [@vamCeramicsGlossary].
+
 Ceramics is the oldest synthetic material. The transformation is irreversible: clay minerals + heat → ceramic. Unlike metals, you cannot remelt and recast. This permanence makes ceramic the primary evidence of human civilization for the last 20,000 years.
 
 ```

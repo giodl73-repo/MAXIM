@@ -114,6 +114,8 @@ their own compatibility burden.
 
 ## Two-Stage Lexing and Symbol Interning
 
+The compiler separates low-level tokenization in `rustc_lexer` from the higher-level lexer that supplies tokens to the parser [@rustcParser].
+
 Rustc separates raw lexical recognition from the richer parser token stream.
 `rustc_lexer` identifies low-level token kinds without owning the full compiler
 context. `rustc_parse` then builds tokens with spans, delimiter structure, and

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-TOOLCHAIN-AND-WORKFLOW.md or promote .proof/backfill/sources/rust-language/proof-source/01-TOOLCHAIN-AND-WORKFLOW.source.md after review"
 proof_original: "01-TOOLCHAIN-AND-WORKFLOW.md"
+proof_repair_command: "proof backfill 01-TOOLCHAIN-AND-WORKFLOW.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/01-TOOLCHAIN-AND-WORKFLOW.md
 canonical_path: rust-language/01-TOOLCHAIN-AND-WORKFLOW.md
-backsource_ids: [proof-backfill:rust-language:01-toolchain-and-workflow]
+backsource_ids: [proof-backfill:rust-language:01-toolchain-and-workflow, git-history:rust-language:01-toolchain-and-workflow]
 concepts: [rustup, cargo, rustc, rustfmt, clippy, rust-analyzer, rustdoc, toolchain]
 root_concepts: [rust toolchain]
 index_roles: [guide]
@@ -85,6 +88,8 @@ targets = ["wasm32-unknown-unknown"]
 stable project; you invoke them per-command with `cargo +nightly ...`.
 
 ## Layer 2: cargo — The Build Tool You Live In
+
+A Cargo workspace shares a lockfile and, by default, a build output directory across its member packages [@cargoWorkspaces].
 
 Cargo is build system, package manager, test runner, and doc builder in one. It
 is the `dotnet` CLI plus MSBuild plus NuGet, unified.

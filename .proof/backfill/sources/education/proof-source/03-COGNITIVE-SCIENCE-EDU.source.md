@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-COGNITIVE-SCIENCE-EDU.md or promote .proof/backfill/sources/education/proof-source/03-COGNITIVE-SCIENCE-EDU.source.md after review"
 proof_original: "03-COGNITIVE-SCIENCE-EDU.md"
+proof_repair_command: "proof backfill 03-COGNITIVE-SCIENCE-EDU.md --output-source .proof/backfill/sources/education/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -152,6 +155,8 @@ The spacing effect is one of the oldest and most replicated findings in experime
 ---
 
 ## Retrieval Practice (The Testing Effect)
+
+A review of ten learning techniques rated practice testing and distributed practice as high utility across a range of learners, materials, and assessment tasks [@dunlosky-learning-techniques].
 
 ### Core Finding
 

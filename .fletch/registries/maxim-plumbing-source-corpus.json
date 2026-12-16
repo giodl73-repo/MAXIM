@@ -4,7 +4,7 @@
   "registry_id": "maxim-plumbing-source-corpus",
   "fletches": [
     {
-      "id": "maxim.plumbing.source-corpus.pebble",
+      "id": "maxim.plumbing.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-plumbing-source-corpus",
+          "to": "maxim.plumbing.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-source-corpus.json",
             "module": "plumbing",
+            "guide": "plumbing/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plumbing.history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plumbing",
+            "guide": "plumbing/01-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plumbing.pipe-materials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plumbing",
+            "guide": "plumbing/02-PIPE-MATERIALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plumbing.fittings-joints.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plumbing",
+            "guide": "plumbing/03-FITTINGS-JOINTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plumbing.supply-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plumbing",
+            "guide": "plumbing/04-SUPPLY-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plumbing.drain-waste-vent.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plumbing",
+            "guide": "plumbing/05-DRAIN-WASTE-VENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plumbing.fixtures.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plumbing",
+            "guide": "plumbing/06-FIXTURES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plumbing.water-quality.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plumbing",
+            "guide": "plumbing/07-WATER-QUALITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plumbing.specialty.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plumbing",
+            "guide": "plumbing/08-SPECIALTY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plumbing.codes-standards.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plumbing",
+            "guide": "plumbing/09-CODES-STANDARDS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "plumbing",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.source-corpus.pebble",
+          "to": "maxim.plumbing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plumbing",
             "guide": "plumbing/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.plumbing.overview.pebble",
+      "id": "maxim.plumbing.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.overview.view",
+          "to": "maxim.plumbing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plumbing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plumbing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-overview.json",
-            "module": "plumbing",
+            "guide": "plumbing/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plumbing-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.source-corpus.pebble",
+          "to": "maxim.plumbing.history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plumbing",
             "guide": "plumbing/01-HISTORY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.plumbing.history.pebble",
+      "id": "maxim.plumbing.history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.history.view",
+          "to": "maxim.plumbing.history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plumbing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plumbing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-history.json",
-            "module": "plumbing",
+            "guide": "plumbing/01-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plumbing-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.source-corpus.pebble",
+          "to": "maxim.plumbing.pipe-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plumbing",
             "guide": "plumbing/02-PIPE-MATERIALS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.plumbing.pipe-materials.pebble",
+      "id": "maxim.plumbing.pipe-materials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.pipe-materials.view",
+          "to": "maxim.plumbing.pipe-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plumbing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plumbing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-pipe-materials.json",
-            "module": "plumbing",
+            "guide": "plumbing/02-PIPE-MATERIALS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plumbing-pipe-materials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.source-corpus.pebble",
+          "to": "maxim.plumbing.fittings-joints.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plumbing",
             "guide": "plumbing/03-FITTINGS-JOINTS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.plumbing.fittings-joints.pebble",
+      "id": "maxim.plumbing.fittings-joints.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.fittings-joints.view",
+          "to": "maxim.plumbing.fittings-joints.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plumbing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plumbing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-fittings-joints.json",
-            "module": "plumbing",
+            "guide": "plumbing/03-FITTINGS-JOINTS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plumbing-fittings-joints.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.source-corpus.pebble",
+          "to": "maxim.plumbing.supply-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plumbing",
             "guide": "plumbing/04-SUPPLY-SYSTEMS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.plumbing.supply-systems.pebble",
+      "id": "maxim.plumbing.supply-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.supply-systems.view",
+          "to": "maxim.plumbing.supply-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plumbing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plumbing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-supply-systems.json",
-            "module": "plumbing",
+            "guide": "plumbing/04-SUPPLY-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plumbing-supply-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.source-corpus.pebble",
+          "to": "maxim.plumbing.drain-waste-vent.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plumbing",
             "guide": "plumbing/05-DRAIN-WASTE-VENT.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.plumbing.drain-waste-vent.pebble",
+      "id": "maxim.plumbing.drain-waste-vent.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.drain-waste-vent.view",
+          "to": "maxim.plumbing.drain-waste-vent.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plumbing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plumbing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-drain-waste-vent.json",
-            "module": "plumbing",
+            "guide": "plumbing/05-DRAIN-WASTE-VENT.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plumbing-drain-waste-vent.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.source-corpus.pebble",
+          "to": "maxim.plumbing.fixtures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plumbing",
             "guide": "plumbing/06-FIXTURES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.plumbing.fixtures.pebble",
+      "id": "maxim.plumbing.fixtures.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.fixtures.view",
+          "to": "maxim.plumbing.fixtures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plumbing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plumbing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-fixtures.json",
-            "module": "plumbing",
+            "guide": "plumbing/06-FIXTURES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plumbing-fixtures.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.source-corpus.pebble",
+          "to": "maxim.plumbing.water-quality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plumbing",
             "guide": "plumbing/07-WATER-QUALITY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.plumbing.water-quality.pebble",
+      "id": "maxim.plumbing.water-quality.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.water-quality.view",
+          "to": "maxim.plumbing.water-quality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plumbing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plumbing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-water-quality.json",
-            "module": "plumbing",
+            "guide": "plumbing/07-WATER-QUALITY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plumbing-water-quality.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.source-corpus.pebble",
+          "to": "maxim.plumbing.specialty.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plumbing",
             "guide": "plumbing/08-SPECIALTY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.plumbing.specialty.pebble",
+      "id": "maxim.plumbing.specialty.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.specialty.view",
+          "to": "maxim.plumbing.specialty.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plumbing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plumbing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-specialty.json",
-            "module": "plumbing",
+            "guide": "plumbing/08-SPECIALTY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plumbing-specialty.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.source-corpus.pebble",
+          "to": "maxim.plumbing.codes-standards.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plumbing",
             "guide": "plumbing/09-CODES-STANDARDS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.plumbing.codes-standards.pebble",
+      "id": "maxim.plumbing.codes-standards.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plumbing.codes-standards.view",
+          "to": "maxim.plumbing.codes-standards.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plumbing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plumbing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plumbing-codes-standards.json",
-            "module": "plumbing",
+            "guide": "plumbing/09-CODES-STANDARDS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plumbing-codes-standards.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

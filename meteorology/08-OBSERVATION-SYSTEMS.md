@@ -52,6 +52,8 @@ An NWP model is only as good as its initial conditions. Observations fill the at
 
 ## Radiosonde — Upper-Air Observation Workhorse
 
+A balloon-borne radiosonde measures pressure, temperature, and humidity during ascent. Tracking its motion provides estimates of wind speed and direction [@nwsRadiosonde].
+
 A radiosonde is an instrument package attached to a helium/hydrogen weather balloon:
 
 ```

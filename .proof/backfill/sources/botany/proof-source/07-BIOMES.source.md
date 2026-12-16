@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-BIOMES.md or promote .proof/backfill/sources/botany/proof-source/07-BIOMES.source.md after review"
 proof_original: "07-BIOMES.md"
+proof_repair_command: "proof backfill 07-BIOMES.md --output-source .proof/backfill/sources/botany/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Biomes — Tropical, Temperate, Boreal, Mediterranean, Grassland, Desert
 
 ## The Big Picture
+
+Temperature and precipitation help explain broad vegetation patterns. Similar climates can support the same biome on different continents [@openstaxTerrestrialBiomes].
 
 A biome is a major ecological community defined primarily by climate. The same climate conditions anywhere on Earth produce the same suite of adaptations — convergent evolution drives plants toward similar solutions under similar selective pressures.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-EMPLOYMENT.md or promote .proof/backfill/sources/law/proof-source/06-EMPLOYMENT.source.md after review"
 proof_original: "06-EMPLOYMENT.md"
+proof_repair_command: "proof backfill 06-EMPLOYMENT.md --output-source .proof/backfill/sources/law/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Big Picture: Employment Law Framework
+
+Title VII bars covered employers from making employment decisions on the basis of race, color, religion, sex, or national origin, subject to the statute's terms [@law-eeoc-title7].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Mixed-integer linear programming adds integrality requirements to some or all of the variables in a linear model [@or-google-mip].
+
 An integer program (IP) is a linear program with the extra demand that some variables take **integer** values. That single requirement destroys convexity, makes the problem **NP-hard**, and forces a search strategy: solve the easy **LP relaxation** to get a bound, then systematically rule out fractional possibilities by **branching** and **cutting**.
 
 ```

@@ -40,9 +40,10 @@
       "topology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-topology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-topology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-topology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-topology-source-corpus.mdport.json",
+    "mdport_pack_sections": 174,
     "guide_packs": [
       ".mdport/packs/maxim-topology-overview.mdport.json",
       ".mdport/packs/maxim-topology-metric-spaces.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-topology-manifolds.mdport.json",
       ".mdport/packs/maxim-topology-applications.mdport.json"
     ],
+    "guide_pack_sections": {
+      "topology/00-OVERVIEW.md": 10,
+      "topology/01-METRIC-SPACES.md": 12,
+      "topology/02-TOPOLOGICAL-SPACES.md": 11,
+      "topology/03-CONTINUITY-HOMEOMORPHISM.md": 13,
+      "topology/04-COMPACTNESS.md": 15,
+      "topology/05-CONNECTEDNESS.md": 12,
+      "topology/06-FUNDAMENTAL-GROUP.md": 14,
+      "topology/07-HOMOLOGY.md": 21,
+      "topology/08-COHOMOLOGY.md": 21,
+      "topology/09-MANIFOLDS.md": 20,
+      "topology/10-APPLICATIONS.md": 25
+    },
     "fletch_registry": ".fletch/registries/maxim-topology-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

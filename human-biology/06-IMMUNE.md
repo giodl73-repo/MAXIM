@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Innate defenses respond rapidly through barriers and other mechanisms. Adaptive responses use antigen-specific recognition and can produce immunological memory [@openstax-ap-21-2-barrier-defenses-and-the-innate-immune-response].
+
 ```
 IMMUNE SYSTEM
 ┌──────────────────────────────────────────────────────────────────┐

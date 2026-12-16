@@ -103,6 +103,8 @@ executes inside.
 
 ## The Three-Phase Split — Why It Exists
 
+Clang’s driver makes some stage boundaries visible through its stop options. For instance, `-fsyntax-only` runs preprocessing, parsing, and semantic analysis without generating code [@clang-driver-stages].
+
 The frontend/middle/backend partition is the load-bearing architecture of every
 production compiler. Each phase has a different *reason to change*.
 

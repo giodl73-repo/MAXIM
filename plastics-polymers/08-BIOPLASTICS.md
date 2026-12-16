@@ -50,6 +50,8 @@ Global bioplastics capacity: ~2.4 million t/yr (2023, European Bioplastics)
 
 ## Polylactic Acid (PLA)
 
+An industrial compostability claim applies to specified treatment conditions and does not imply that a product will break down in home compost or the open environment [@plast-eea-compostable].
+
 The dominant bio-based biodegradable polymer.
 
 ### Production Chain

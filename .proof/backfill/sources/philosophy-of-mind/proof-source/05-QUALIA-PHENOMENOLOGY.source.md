@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-QUALIA-PHENOMENOLOGY.md or promote .proof/backfill/sources/philosophy-of-mind/proof-source/05-QUALIA-PHENOMENOLOGY.source.md after review"
 proof_original: "05-QUALIA-PHENOMENOLOGY.md"
+proof_repair_command: "proof backfill 05-QUALIA-PHENOMENOLOGY.md --output-source .proof/backfill/sources/philosophy-of-mind/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ updated: null
 ---
 
 ## Qualia: Definition and Properties
+
+In a broad use of the word, qualia are the phenomenal features that characterize what an experience feels like [@philmind-sep-qualia].
 
 ```
 QUALIA DEFINED

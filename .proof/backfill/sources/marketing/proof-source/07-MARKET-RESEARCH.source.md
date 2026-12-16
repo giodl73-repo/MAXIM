@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-MARKET-RESEARCH.md or promote .proof/backfill/sources/marketing/proof-source/07-MARKET-RESEARCH.source.md after review"
 proof_original: "07-MARKET-RESEARCH.md"
+proof_repair_command: "proof backfill 07-MARKET-RESEARCH.md --output-source .proof/backfill/sources/marketing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ machinery lives in `statistics-applied/`; this guide is the *applied design*.
 ---
 
 ## Qualitative vs Quantitative
+
+Focus groups can explore how participants describe a problem, while structured surveys can collect comparable responses across a sample [@mkt-os-research].
 
 The first fork. They answer different questions and are usually *sequenced*, not
 chosen between.

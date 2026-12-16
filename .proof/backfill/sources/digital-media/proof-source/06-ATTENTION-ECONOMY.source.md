@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ATTENTION-ECONOMY.md or promote .proof/backfill/sources/digital-media/proof-source/06-ATTENTION-ECONOMY.source.md after review"
 proof_original: "06-ATTENTION-ECONOMY.md"
+proof_repair_command: "proof backfill 06-ATTENTION-ECONOMY.md --output-source .proof/backfill/sources/digital-media/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -152,6 +155,8 @@ WHY THIS MATTERS:
 ---
 
 ## Dark Patterns in Engagement Design
+
+The FTC staff report identifies interfaces that hide important costs or make cancellation harder than enrollment. These patterns change what users can see or how much effort a choice requires [@ftc-dark-patterns].
 
 Dark patterns (Harry Brignull coined the term, 2010): UI/UX designs that trick users into actions against their interests.
 

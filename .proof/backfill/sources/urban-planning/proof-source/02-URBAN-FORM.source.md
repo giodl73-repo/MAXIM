@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-URBAN-FORM.md or promote .proof/backfill/sources/urban-planning/proof-source/02-URBAN-FORM.source.md after review"
 proof_original: "02-URBAN-FORM.md"
+proof_repair_command: "proof backfill 02-URBAN-FORM.md --output-source .proof/backfill/sources/urban-planning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Urban Form and Morphology
 
 ## The Big Picture
+
+In Conzen's approach to urban morphology, a town plan can be analyzed through its streets, plots, and building footprints [@urban-planning-source-02].
 
 Urban morphology is the study of city form — how streets, plots, and buildings combine to create the physical fabric of cities. Form shapes behavior: where people walk, whether retail survives, whether streets feel safe, how heat builds up. Understanding form is understanding the hidden geometry that produces urban life.
 

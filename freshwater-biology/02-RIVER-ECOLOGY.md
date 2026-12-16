@@ -52,6 +52,8 @@ RIVER ECOLOGY — THREE DIMENSIONS
 
 ## Section 1 — River Continuum Concept (Vannote et al. 1980)
 
+The river continuum concept links changes in stream communities and resource use to physical gradients from headwaters downstream [@vannote-river-continuum].
+
 The RCC is the most influential theoretical framework in stream ecology. Its central claim: communities in streams are predictably structured by longitudinal gradients in physical conditions.
 
 ### Stream Order (Strahler System)

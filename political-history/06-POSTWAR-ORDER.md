@@ -66,6 +66,8 @@ THE POSTWAR LIBERAL INTERNATIONAL ORDER — ARCHITECTURE
 
 ## Bretton Woods Architecture (1944)
 
+Delegates at Bretton Woods drew up agreements for the International Monetary Fund and the International Bank for Reconstruction and Development in 1944 [@phist-wb-bretton].
+
 The Bretton Woods Conference (July 1944, New Hampshire) designed the postwar international monetary system while WWII was still ongoing. The designers knew what they were doing: prevent the competitive devaluations and protectionism of the 1930s that contributed to the Great Depression and political radicalization.
 
 ```

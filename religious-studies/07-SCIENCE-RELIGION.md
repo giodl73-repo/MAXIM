@@ -54,6 +54,8 @@ produce religion, and what does that imply?"
 
 ## The Conflict Thesis — and Its Historical Dismantling
 
+Historians of science and religion have challenged the idea of a single, enduring conflict, emphasizing how relationships vary across settings and periods [@rs-sep-science-religion].
+
 ### The Thesis
 
 John William Draper's "History of the Conflict Between Religion and Science" (1874)

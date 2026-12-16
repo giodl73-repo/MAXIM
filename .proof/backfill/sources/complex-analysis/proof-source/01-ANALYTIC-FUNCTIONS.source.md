@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANALYTIC-FUNCTIONS.md or promote .proof/backfill/sources/complex-analysis/proof-source/01-ANALYTIC-FUNCTIONS.source.md after review"
 proof_original: "01-ANALYTIC-FUNCTIONS.md"
+proof_repair_command: "proof backfill 01-ANALYTIC-FUNCTIONS.md --output-source .proof/backfill/sources/complex-analysis/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ Write z = x + iy = re^{iθ}; multiplication by z rotates by θ = arg(z) and scal
 ---
 
 ## Cauchy-Riemann Equations — Derivation
+
+Continuous first partial derivatives and the Cauchy–Riemann equations throughout an open set suffice for holomorphicity there [@dlmfComplexVariables].
 
 Write f(z) = u(x,y) + iv(x,y). For f to be complex-differentiable at z₀ = x₀ + iy₀, the limit
 

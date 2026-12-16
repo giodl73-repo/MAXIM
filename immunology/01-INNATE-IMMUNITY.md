@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Innate defenses include epithelial barriers, cells such as macrophages, and soluble proteins such as complement [@immunology-source-01].
+
 ```
 INNATE IMMUNITY: THE ALWAYS-ON FIREWALL
 =========================================

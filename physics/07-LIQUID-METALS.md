@@ -266,6 +266,8 @@ by an air jet.
 
 ## Liquid Metal Batteries
 
+In the published lithium–antimony–lead cell, the negative electrode, molten salt electrolyte, and positive alloy electrode form three layers by density. The adjacent phases remain separate because the salt and metal are immiscible [@wangLiquidMetalBattery, abstract].
+
 Sadoway group (MIT), commercialized by Ambri.
 
 Three liquid layers at operating temperature (450-700°C), separated by

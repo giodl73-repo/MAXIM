@@ -64,6 +64,8 @@ POSTWAR ART: SEQUENCE AND LOGIC
 
 ## Pop Art (1956–1970)
 
+Warhol's *Campbell's Soup Cans* comprises 32 canvases, one for each soup variety represented in the series. The repeated format makes the changing labels legible as differences within a familiar commercial image [@momaCampbellsSoup].
+
 ### The Context: Consumer Culture and Mass Media
 
 ```

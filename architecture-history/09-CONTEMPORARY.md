@@ -303,6 +303,11 @@ LIVING BUILDING CHALLENGE (LBC):
 
 ## Embodied Carbon and Adaptive Reuse
 
+Reusing an existing structure can avoid some emissions from producing
+new materials. Compare reuse and replacement over the same study period
+and include both embodied and operational emissions.
+[@historicEnglandEmbodiedCarbon].
+
 ### The Carbon Accounting Problem
 
 ```

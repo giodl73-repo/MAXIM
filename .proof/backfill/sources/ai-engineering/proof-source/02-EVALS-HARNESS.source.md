@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-EVALS-HARNESS.md or promote .proof/backfill/sources/ai-engineering/proof-source/02-EVALS-HARNESS.source.md after review"
 proof_original: "02-EVALS-HARNESS.md"
+proof_repair_command: "proof backfill 02-EVALS-HARNESS.md --output-source .proof/backfill/sources/ai-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -187,8 +190,9 @@ Use deterministic where possible. Add LLM-as-judge for semantic/subjective dimen
 
 ### LLM-as-Judge
 
-The key insight: use a capable model (Claude Opus, GPT-4o) to score outputs from a
-weaker/faster model. The judge receives:
+A model judge applies a rubric to candidate outputs. In pairwise comparisons it can prefer whichever answer appears in a particular position. Check whether the verdict survives swapping the answers, and compare the judge with human ratings on a held-out sample before relying on it for regression decisions [@zheng2023judge].
+
+The judge receives the materials it needs to apply the rubric:
 - The original prompt (or just the user query)
 - The model's output
 - A rubric defining what "good" means

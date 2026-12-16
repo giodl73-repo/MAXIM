@@ -357,6 +357,8 @@ THEORY (Palmer & Schloss, 2010):
 
 ## WCAG Color Contrast and Accessibility
 
+WCAG success criterion 1.4.3 specifies a minimum contrast ratio of 4.5:1 for ordinary text and 3:1 for large text, subject to the criterion’s stated exceptions [@w3c-contrast-minimum].
+
 ```
 WCAG 2.1 CONTRAST REQUIREMENTS:
   AA (minimum): 4.5:1 for normal text, 3:1 for large text (≥18pt or 14pt bold)

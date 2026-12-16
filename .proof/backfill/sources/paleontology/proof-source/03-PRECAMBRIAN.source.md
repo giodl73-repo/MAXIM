@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PRECAMBRIAN.md or promote .proof/backfill/sources/paleontology/proof-source/03-PRECAMBRIAN.source.md after review"
 proof_original: "03-PRECAMBRIAN.md"
+proof_repair_command: "proof backfill 03-PRECAMBRIAN.md --output-source .proof/backfill/sources/paleontology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,7 +55,9 @@ updated: null
 
 ---
 
-## The Hadean Eon (4600–4000 Ma)
+## The Hadean Eon (about 4600–4000 Ma)
+
+The December 2024 international chart dates the Hadean from about 4,567 Ma to 4,031 ± 3 Ma [@icsChart202412].
 
 ```
 PHYSICAL ENVIRONMENT:

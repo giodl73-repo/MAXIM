@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Connective tissue organizes skeletal muscle fibers into bundles and helps transmit the force of muscle contraction to tendons [@openstax-ap-10-2-skeletal-muscle].
+
 ```
 MUSCULOSKELETAL SYSTEM
 ┌──────────────────────────────────────────────────────────┐

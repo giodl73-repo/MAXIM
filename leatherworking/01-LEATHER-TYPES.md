@@ -64,6 +64,8 @@ DESCRIPTION:
 
 ## Full-Grain Leather — Subcategories
 
+Full-grain leather retains the original grain surface without corrective mechanical removal [@leather-lwg-terms].
+
 ```
 FULL-GRAIN VARIATIONS
 ======================

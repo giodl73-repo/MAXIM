@@ -55,6 +55,8 @@ WHY PUMPED HYDRO DOMINATES:
 
 ## Physics
 
+Charging moves water to the higher reservoir. During discharge the water flows back down through a turbine to generate electricity [@doe-pumped-hydropower].
+
 ### Basic Energy Equation
 
 ```

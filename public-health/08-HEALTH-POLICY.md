@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The CDC policy analysis framework evaluates options by health impact, feasibility, and economic and budgetary consequences [@public-health-source-08].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    HEALTH SYSTEM ARCHETYPES                                 │

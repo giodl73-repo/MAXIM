@@ -62,6 +62,8 @@ is `min(rwnd, cwnd)`; this guide is about the `cwnd` half.
 
 ## Flow Control vs. Congestion Control (Recap)
 
+TCP limits outstanding data using the smaller of the sender’s congestion window and the receiver’s advertised window [@net-rfc5681].
+
 Worth restating because it is *the* prerequisite distinction (see 03):
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-DISCRETE-MAPS.md or promote .proof/backfill/sources/dynamical-systems/proof-source/08-DISCRETE-MAPS.source.md after review"
 proof_original: "08-DISCRETE-MAPS.md"
+proof_repair_command: "proof backfill 08-DISCRETE-MAPS.md --output-source .proof/backfill/sources/dynamical-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -213,6 +216,8 @@ pendulum — all contain horseshoes in their homoclinic tangles.
 ---
 
 ## Sharkovskii and "Period 3 Implies Chaos"
+
+For a continuous map from a real interval into itself, an orbit of least period three guarantees periodic points of every positive integer period. Li and Yorke also show the existence of an uncountable scrambled set under these hypotheses [@li-yorke-period-three, theorem 1].
 
 A startling order theorem for *continuous 1D maps* — purely about which periods can coexist.
 

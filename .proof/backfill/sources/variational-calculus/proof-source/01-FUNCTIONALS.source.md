@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-FUNCTIONALS.md or promote .proof/backfill/sources/variational-calculus/proof-source/01-FUNCTIONALS.source.md after review"
 proof_original: "01-FUNCTIONALS.md"
+proof_repair_command: "proof backfill 01-FUNCTIONALS.md --output-source .proof/backfill/sources/variational-calculus/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Functionals and the Variational Derivative
 
 ## The Big Picture
+
+A functional assigns a scalar to an entire candidate function. An
+integral functional does this by accumulating a quantity along the
+candidate curve [@liberzonVariationalControl, §2.2].
 
 ## Functionals: From Functions to Numbers
 

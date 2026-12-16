@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-AMPHIBIA.md or promote .proof/backfill/sources/animal-phylogeny/proof-source/10-AMPHIBIA.source.md after review"
 proof_original: "10-AMPHIBIA.md"
+proof_repair_command: "proof backfill 10-AMPHIBIA.md --output-source .proof/backfill/sources/animal-phylogeny/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Amphibia — The Water-to-Land Transition
 
 ## The Big Picture
+
+Living amphibians include frogs and toads, salamanders, and caecilians. Many
+amphibians have aquatic larvae followed by metamorphosis, with variation
+across the group [@openstaxVertebratesSummary, §29.3].
 
 ```
 THE TETRAPOD TRANSITION

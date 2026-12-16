@@ -4,7 +4,7 @@
   "registry_id": "maxim-social-reformers-source-corpus",
   "fletches": [
     {
-      "id": "maxim.social-reformers.source-corpus.pebble",
+      "id": "maxim.social-reformers.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-social-reformers-source-corpus",
+          "to": "maxim.social-reformers.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-source-corpus.json",
             "module": "social-reformers",
+            "guide": "social-reformers/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-reformers.abolitionists.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-reformers",
+            "guide": "social-reformers/01-ABOLITIONISTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-reformers.womens-rights-suffrage.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-reformers",
+            "guide": "social-reformers/02-WOMENS-RIGHTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-reformers.labor-movement.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-reformers",
+            "guide": "social-reformers/03-LABOR-MOVEMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-reformers.public-health-medicine.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-reformers",
+            "guide": "social-reformers/04-PUBLIC-HEALTH-MEDICINE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-reformers.education-reformers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-reformers",
+            "guide": "social-reformers/05-EDUCATION-REFORMERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-reformers.civil-liberties.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-reformers",
+            "guide": "social-reformers/06-CIVIL-LIBERTIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-reformers.environmental.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-reformers",
+            "guide": "social-reformers/07-ENVIRONMENTAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-reformers.poverty-development.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-reformers",
+            "guide": "social-reformers/08-POVERTY-DEVELOPMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-reformers.modern-movements.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-reformers",
+            "guide": "social-reformers/09-MODERN-MOVEMENTS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "social-reformers",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.source-corpus.pebble",
+          "to": "maxim.social-reformers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-reformers",
             "guide": "social-reformers/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.social-reformers.overview.pebble",
+      "id": "maxim.social-reformers.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.overview.view",
+          "to": "maxim.social-reformers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-overview.json",
-            "module": "social-reformers",
+            "guide": "social-reformers/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-reformers-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.source-corpus.pebble",
+          "to": "maxim.social-reformers.abolitionists.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-reformers",
             "guide": "social-reformers/01-ABOLITIONISTS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.social-reformers.abolitionists.pebble",
+      "id": "maxim.social-reformers.abolitionists.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.abolitionists.view",
+          "to": "maxim.social-reformers.abolitionists.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-abolitionists.json",
-            "module": "social-reformers",
+            "guide": "social-reformers/01-ABOLITIONISTS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-reformers-abolitionists.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.source-corpus.pebble",
+          "to": "maxim.social-reformers.womens-rights-suffrage.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-reformers",
             "guide": "social-reformers/02-WOMENS-RIGHTS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.social-reformers.womens-rights-suffrage.pebble",
+      "id": "maxim.social-reformers.womens-rights-suffrage.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.womens-rights-suffrage.view",
+          "to": "maxim.social-reformers.womens-rights-suffrage.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-womens-rights-suffrage.json",
-            "module": "social-reformers",
+            "guide": "social-reformers/02-WOMENS-RIGHTS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-reformers-womens-rights-suffrage.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.source-corpus.pebble",
+          "to": "maxim.social-reformers.labor-movement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-reformers",
             "guide": "social-reformers/03-LABOR-MOVEMENT.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.social-reformers.labor-movement.pebble",
+      "id": "maxim.social-reformers.labor-movement.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.labor-movement.view",
+          "to": "maxim.social-reformers.labor-movement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-labor-movement.json",
-            "module": "social-reformers",
+            "guide": "social-reformers/03-LABOR-MOVEMENT.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-reformers-labor-movement.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.source-corpus.pebble",
+          "to": "maxim.social-reformers.public-health-medicine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-reformers",
             "guide": "social-reformers/04-PUBLIC-HEALTH-MEDICINE.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.social-reformers.public-health-medicine.pebble",
+      "id": "maxim.social-reformers.public-health-medicine.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.public-health-medicine.view",
+          "to": "maxim.social-reformers.public-health-medicine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-public-health-medicine.json",
-            "module": "social-reformers",
+            "guide": "social-reformers/04-PUBLIC-HEALTH-MEDICINE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-reformers-public-health-medicine.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.source-corpus.pebble",
+          "to": "maxim.social-reformers.education-reformers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-reformers",
             "guide": "social-reformers/05-EDUCATION-REFORMERS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.social-reformers.education-reformers.pebble",
+      "id": "maxim.social-reformers.education-reformers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.education-reformers.view",
+          "to": "maxim.social-reformers.education-reformers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-education-reformers.json",
-            "module": "social-reformers",
+            "guide": "social-reformers/05-EDUCATION-REFORMERS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-reformers-education-reformers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.source-corpus.pebble",
+          "to": "maxim.social-reformers.civil-liberties.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-reformers",
             "guide": "social-reformers/06-CIVIL-LIBERTIES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.social-reformers.civil-liberties.pebble",
+      "id": "maxim.social-reformers.civil-liberties.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.civil-liberties.view",
+          "to": "maxim.social-reformers.civil-liberties.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-civil-liberties.json",
-            "module": "social-reformers",
+            "guide": "social-reformers/06-CIVIL-LIBERTIES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-reformers-civil-liberties.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.source-corpus.pebble",
+          "to": "maxim.social-reformers.environmental.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-reformers",
             "guide": "social-reformers/07-ENVIRONMENTAL.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.social-reformers.environmental.pebble",
+      "id": "maxim.social-reformers.environmental.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.environmental.view",
+          "to": "maxim.social-reformers.environmental.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-environmental.json",
-            "module": "social-reformers",
+            "guide": "social-reformers/07-ENVIRONMENTAL.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-reformers-environmental.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.source-corpus.pebble",
+          "to": "maxim.social-reformers.poverty-development.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-reformers",
             "guide": "social-reformers/08-POVERTY-DEVELOPMENT.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.social-reformers.poverty-development.pebble",
+      "id": "maxim.social-reformers.poverty-development.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.poverty-development.view",
+          "to": "maxim.social-reformers.poverty-development.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-poverty-development.json",
-            "module": "social-reformers",
+            "guide": "social-reformers/08-POVERTY-DEVELOPMENT.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-reformers-poverty-development.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.source-corpus.pebble",
+          "to": "maxim.social-reformers.modern-movements.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-reformers",
             "guide": "social-reformers/09-MODERN-MOVEMENTS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.social-reformers.modern-movements.pebble",
+      "id": "maxim.social-reformers.modern-movements.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-reformers.modern-movements.view",
+          "to": "maxim.social-reformers.modern-movements.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-reformers-modern-movements.json",
-            "module": "social-reformers",
+            "guide": "social-reformers/09-MODERN-MOVEMENTS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-reformers-modern-movements.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

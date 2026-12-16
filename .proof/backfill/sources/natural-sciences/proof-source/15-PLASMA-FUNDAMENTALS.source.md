@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-PLASMA-FUNDAMENTALS.md or promote .proof/backfill/sources/natural-sciences/proof-source/15-PLASMA-FUNDAMENTALS.source.md after review"
 proof_original: "15-PLASMA-FUNDAMENTALS.md"
+proof_repair_command: "proof backfill 15-PLASMA-FUNDAMENTALS.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## What is a Plasma?
+
+A plasma contains mobile charged particles, including electrons and ions [@ns-doe-plasma].
 
 ```
 A plasma is a quasi-neutral gas of charged particles that exhibits COLLECTIVE behavior.

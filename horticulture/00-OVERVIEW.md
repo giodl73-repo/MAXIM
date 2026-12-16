@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Horticulture includes the production and improvement of fruits, vegetables, herbs, flowers, and ornamental plants [@ashs-horticulture].
+
 Horticulture is the science and practice of growing plants for human use and enjoyment — at a scale smaller and more diverse than agriculture, but more intensive and technically demanding per unit area.
 
 ```

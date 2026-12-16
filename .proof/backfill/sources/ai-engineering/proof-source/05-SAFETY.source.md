@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SAFETY.md or promote .proof/backfill/sources/ai-engineering/proof-source/05-SAFETY.source.md after review"
 proof_original: "05-SAFETY.md"
+proof_repair_command: "proof backfill 05-SAFETY.md --output-source .proof/backfill/sources/ai-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -366,8 +369,10 @@ high-risk use cases.
 
 ## Red-Teaming
 
-Red-teaming is systematic adversarial testing — structured attempts to find safety
-failures before deployment.
+Pair adversarial testing with evaluations of the specific intended use and records of observed failures. NIST's Generative AI Profile is a voluntary companion to the AI Risk Management Framework and gives organizations a starting point for assessing risks across the system lifecycle [@autio2024genai].
+
+Red-teaming uses structured adversarial tests to find safety failures. Repeat
+the tests when deployment conditions change or new failure modes emerge.
 
 ### Red-Team Process
 

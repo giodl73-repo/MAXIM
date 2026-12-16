@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 17-GRAPH-ML.md or promote .proof/backfill/sources/data-science/proof-source/17-GRAPH-ML.source.md after review"
 proof_original: "17-GRAPH-ML.md"
+proof_repair_command: "proof backfill 17-GRAPH-ML.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -196,6 +199,8 @@ Standard: SQL                            Standard: emerging (ISO GQL 2024)
 ---
 
 ## 4. Graph Convolutional Network (GCN)
+
+Kipf and Welling’s graph convolution aggregates features from neighboring nodes and the node itself using a degree-normalized adjacency matrix with self-loops [@kipf-welling-gcn, section 2].
 
 **Kipf & Welling (2017)**: first-order approximation of ChebNet:
 

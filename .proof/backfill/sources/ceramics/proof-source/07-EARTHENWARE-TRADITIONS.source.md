@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-EARTHENWARE-TRADITIONS.md or promote .proof/backfill/sources/ceramics/proof-source/07-EARTHENWARE-TRADITIONS.source.md after review"
 proof_original: "07-EARTHENWARE-TRADITIONS.md"
+proof_repair_command: "proof backfill 07-EARTHENWARE-TRADITIONS.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -217,6 +220,8 @@ ITALIAN/FRENCH "FAIENCE" (completely different):
 ---
 
 ## Tin-Glazed Earthenware: The Family
+
+Tin oxide can make a glaze opaque and white. On earthenware, this produces a light surface for painted decoration [@vamCeramicsGlossary].
 
 One technological lineage: Islamic potters applying tin oxide to create a white opaque glaze, spreading through trade and conquest across the Mediterranean.
 

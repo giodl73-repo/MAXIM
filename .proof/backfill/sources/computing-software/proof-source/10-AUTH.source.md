@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-AUTH.md or promote .proof/backfill/sources/computing-software/proof-source/10-AUTH.source.md after review"
 proof_original: "10-AUTH.md"
+proof_repair_command: "proof backfill 10-AUTH.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Auth & Security — A Layered Guide
 
 ## The Big Picture
+
+OpenID Connect adds an identity layer to OAuth 2.0 so a client can verify a user's identity [@computing-source-10].
 
 Auth has two distinct problems that are often conflated. Get the distinction clear first — everything else follows from it.
 

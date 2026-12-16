@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-interop-migration/10-databases-files-schemas-data-formats.source-record.md
 canonical_path: .proof/backfill/sources/rust-interop-migration/10-databases-files-schemas-data-formats.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-interop-migration:10-databases-files-schemas-data-formats]
 concepts: [database migration, schema evolution, file format, serialization, protobuf, Arrow, Parquet, expand contract, data compatibility]
 root_concepts: [data boundary]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

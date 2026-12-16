@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CONTEMPORARY-MOVEMENTS.md or promote .proof/backfill/sources/architecture/proof-source/06-CONTEMPORARY-MOVEMENTS.source.md after review"
 proof_original: "06-CONTEMPORARY-MOVEMENTS.md"
+proof_repair_command: "proof backfill 06-CONTEMPORARY-MOVEMENTS.md --output-source .proof/backfill/sources/architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -208,6 +211,11 @@ A different parametric approach: not formal complexity, but diagrammatic logic. 
 ## Biomimicry and Structural Form-Finding
 
 ### Frei Otto
+
+Frei Otto's studio used physical form-finding models to develop shapes
+for lightweight structures. The models also supplied data for
+computer-based structural analysis.
+[@pritzkerFreiOtto].
 
 Frei Otto (1925–2015) developed physical form-finding experiments that presaged computational form-finding by 40 years.
 

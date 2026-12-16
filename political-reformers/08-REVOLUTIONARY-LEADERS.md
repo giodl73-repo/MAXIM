@@ -68,6 +68,8 @@ updated: null
 
 ## Vladimir Ilyich Lenin (1870–1924)
 
+In an October 1921 report, Lenin described the New Economic Policy as an abrupt departure from the Soviet government’s previous economic approach [@reform-lenin-nep].
+
 ### The Theory: Vanguard Party
 
 Marxism predicted that the working class (*proletariat*) would develop "class consciousness" — understand their exploitation and organize politically. In practice, Russian workers were developing trade union consciousness (better wages and conditions) rather than revolutionary consciousness (overthrow of capitalism). Lenin's *What Is to Be Done?* (1902) argued that left to themselves, workers would only achieve "trade union consciousness." The revolution required a *vanguard party* of professional revolutionaries — intellectuals who understood Marxist theory and could lead the workers.

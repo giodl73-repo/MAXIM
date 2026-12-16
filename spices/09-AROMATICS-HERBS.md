@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Rosemary belongs to the mint family, Lamiaceae, and its leaves and flowers contain aromatic essential oil [@spices-source-09].
+
 ```
 +------------------------------------------------------------------+
 |              THE HERB LANDSCAPE                                  |

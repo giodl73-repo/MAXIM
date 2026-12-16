@@ -192,6 +192,8 @@ TURACIN (turacos only):
 
 ## Structural Color — The Physics of Nanostructure
 
+The blue morpho butterfly illustrates structural color. Microscopic features on its wing scales favor reflection of blue wavelengths [@smithsonian-structural-blue].
+
 ```
 THE MORPHO BUTTERFLY (detailed):
   Wing scales have microscopic ridges with lamellar "Christmas tree" structure

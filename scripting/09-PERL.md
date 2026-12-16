@@ -61,6 +61,8 @@ SCRIPTING LANGUAGE LANDSCAPE
 
 ## Language Snapshot
 
+In Perl, scalar and list context can change the value an expression returns [@scripting-source-09].
+
 | Attribute | Value |
 |-----------|-------|
 | Platform | All Unix/Linux/macOS (built-in on most distros); Windows via Strawberry Perl |

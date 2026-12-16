@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INSECT-ECOLOGY.md or promote .proof/backfill/sources/entomology/proof-source/07-INSECT-ECOLOGY.source.md after review"
 proof_original: "07-INSECT-ECOLOGY.md"
+proof_repair_command: "proof backfill 07-INSECT-ECOLOGY.md --output-source .proof/backfill/sources/entomology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ ECOSYSTEM:
 ---
 
 ## Life History Strategies
+
+Insects can enter diapause at different life stages depending on the species. This dormancy allows development or reproduction to pause through unfavorable conditions [@ncsu-insect-survival].
 
 ```
 r vs K SELECTION IN INSECTS

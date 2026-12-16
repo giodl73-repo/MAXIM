@@ -171,6 +171,8 @@ this machinery.
 
 ## Worked: Liveness
 
+Liveness is a backward analysis. A value may be live on exit when any successor needs it on entry, so the transfer across outgoing edges combines successor facts by union [@cornell-dataflow, Dataflow analysis for liveness].
+
 "Is the value in this variable used on some path before being overwritten?" Backward,
 union. The defining analysis for register allocation (guide 07).
 

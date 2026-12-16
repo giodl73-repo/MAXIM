@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SE-PROCESS.md or promote .proof/backfill/sources/systems-engineering/proof-source/01-SE-PROCESS.source.md after review"
 proof_original: "01-SE-PROCESS.md"
+proof_repair_command: "proof backfill 01-SE-PROCESS.md --output-source .proof/backfill/sources/systems-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Systems Engineering Process and Lifecycle
 
 ## The Big Picture
+
+NASA project life-cycle reviews assess whether the work is mature enough to proceed to the next phase [@systems-engineering-source-01].
 
 SE process is the structured sequence of activities that transforms stakeholder needs into a verified, validated system and sustains it through its lifecycle. ISO 15288 defines the canonical framework; it is process-agnostic (works with waterfall, agile, iterative).
 

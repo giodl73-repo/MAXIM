@@ -82,7 +82,7 @@ First law:                   Continuity:                   Hooke's law:
   dU = δQ − δW                ∂ρ/∂t + ∇·(ρv) = 0           σ = Eε
 
 Second law:                  Navier-Stokes:                Equilibrium:
-  dS ≥ δQ/T                   ρ(∂v/∂t + v·∇v) =            ∇·σ + f = 0
+  ΔS_isolated ≥ 0             ρ(∂v/∂t + v·∇v) =            ∇·σ + f = 0
                                −∇p + μ∇²v + ρg
 Ideal gas:                                                 von Mises:
   pV = nRT                   Bernoulli:                      σ_vm = √(σ₁²+σ₂²-σ₁σ₂)
@@ -91,6 +91,14 @@ Carnot limit:
   η_max = 1 − Tc/Th          Reynolds number:
                                Re = ρvL/μ
 ```
+
+The Carnot efficiency applies to a reversible heat engine operating between two
+reservoirs. Use absolute temperatures for Tc and Th. The entropy inequality in
+the table refers to an isolated system. [@openstaxThermo, §§4.5–4.6]
+
+The Bernoulli expression shown is constant along a streamline in steady,
+incompressible, inviscid flow under gravity. Use an energy balance that includes
+losses when pipe friction matters. [@openstaxBernoulli, §14.6]
 
 ---
 
@@ -116,26 +124,52 @@ Carnot limit:
 ZEROTH LAW: If A≡B and B≡C thermally, then A≡C → temperature as property
 
 FIRST LAW:  Energy is conserved
-            dU = δQ − δW       (closed system)
-            ṁΔh + ΔKE + ΔPE = Q̇ − Ẇ   (steady-flow open system)
+            dE = δQ − δW       (closed system)
 
-SECOND LAW: Entropy of isolated system ≥ 0
+SECOND LAW: Entropy change of an isolated system ≥ 0
             dS_universe ≥ 0   (equality only for reversible)
 
 THIRD LAW:  S → 0 as T → 0 K  (perfect crystal)
             → absolute entropy reference exists
 ```
 
+For a closed system, total energy `E` includes internal, kinetic, and
+potential energy. For steady flow through a fixed control volume with one
+inlet, one outlet, and uniform conditions at each port, use this rate
+balance. [@mitControlVolumeEnergy, §2.5]
+
+```
+  Q̇ − Ẇ = ṁ [ (h₂ − h₁) + (V₂² − V₁²)/2 + g(z₂ − z₁) ]
+```
+
+Heat into the control volume and non-flow work out are positive. Specific
+enthalpy `h` already includes pressure work associated with mass crossing
+the boundary. Each term in brackets has units of J/kg, so multiplying by
+mass flow in kg/s gives watts.
+
+**Example.** An adiabatic nozzle has no shaft work and negligible elevation
+change. If its inlet speed is 20 m/s and its specific enthalpy falls by
+1.0 kJ/kg, its outlet speed is about 49 m/s. The increase in kinetic energy
+per kilogram equals the loss in enthalpy per kilogram.
+
 ---
 
 ## Continuum Hypothesis
 
-All of ME rests on treating matter as a **continuous field**, not discrete atoms.
-Valid when Knudsen number Kn = λ/L ≪ 1, where λ = mean free path.
+Continuum mechanics models properties such as density and velocity as
+fields. For a gas, the Knudsen number `Kn = λ/L` compares the molecular
+mean free path `λ` with a characteristic flow length `L`, such as a
+channel width. The usual no-slip continuum model is a starting point when
+`Kn` is below about 0.01. Slip corrections can matter as `Kn` rises, and
+more rarefied flow can call for a kinetic model. [@nasaRarefiedGasRegimes, PDF p. 18]
 
-- Air at STP: λ ≈ 68 nm → continuum valid down to ~1 μm features
-- Micro/nano flows (MEMS): Kn > 0.01 → need slip conditions or DSMC
-- Plasma: Debye length, not continuum → see physics/06-MHD.md
+**Example.** Using a mean free path of about 70 nm for room-temperature
+air at atmospheric pressure, a 1 μm channel gives `Kn ≈ 0.07`. A 100 μm
+channel gives `Kn ≈ 0.0007` under the same gas conditions. Check wall slip
+in the smaller channel. [@cernVacuumSystems, slide 8]
+
+For a fluid model of a conducting plasma, see
+[Magnetohydrodynamics](../physics/06-MHD.md).
 
 ---
 

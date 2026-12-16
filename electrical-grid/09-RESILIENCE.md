@@ -24,6 +24,8 @@ updated: null
 
 ## The Big Picture: Resilience Layers
 
+After a widespread outage, black start resources can help establish small electrically isolated areas that operators expand as restoration proceeds [@nerc-emerging-large-loads].
+
 ```
 RESILIENCE ARCHITECTURE (defense in depth):
 

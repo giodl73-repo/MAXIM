@@ -53,6 +53,8 @@ HEAT TREATMENT TAXONOMY
 
 ## Annealing Processes
 
+Annealing a cold-worked metal can produce recovery, recrystallization, and subsequent grain growth [@mp-asm-recrystallization].
+
 ### Full Anneal
 
 ```

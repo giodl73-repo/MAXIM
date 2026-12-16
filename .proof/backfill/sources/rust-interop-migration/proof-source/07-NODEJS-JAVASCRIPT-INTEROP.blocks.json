@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 104,
+      "line": 106,
       "heading_context": "## Event Loop, Workers, and Callbacks",
       "confidence": "candidate",
       "text": "  JS event-loop thread\n      |\n      +-- quick native call ----------> return value\n      |\n      +-- schedule Rust work ---------> worker/runtime\n                                          |\n                                          v\n                                      completion\n                                          |\n                                          v\n                              settle Promise on JS-safe path",

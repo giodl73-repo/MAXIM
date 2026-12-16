@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-NATO-PHONETIC.md or promote .proof/backfill/sources/codes/proof-source/05-NATO-PHONETIC.source.md after review"
 proof_original: "05-NATO-PHONETIC.md"
+proof_repair_command: "proof backfill 05-NATO-PHONETIC.md --output-source .proof/backfill/sources/codes/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ The NATO/ICAO phonetic alphabet is a **noise-robust spelling alphabet**: each le
 ---
 
 ## The 26-Word Alphabet
+
+The official international radiotelephony alphabet spells the words for A and J as Alfa and Juliett [@icao-spelling-alphabet].
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐

@@ -56,6 +56,8 @@ CHEMOSYNTHETIC REACTIONS (examples):
 
 ## Discovery: Galapagos Rift 1977
 
+The 1977 Galápagos Rift expedition documented hydrothermal vents and unexpectedly dense communities of animals around them [@marbio-whoi-vents].
+
 ```
 HYDROTHERMAL VENT DISCOVERY TIMELINE
 ======================================

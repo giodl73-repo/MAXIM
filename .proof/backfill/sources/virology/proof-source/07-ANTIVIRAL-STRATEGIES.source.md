@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ANTIVIRAL-STRATEGIES.md or promote .proof/backfill/sources/virology/proof-source/07-ANTIVIRAL-STRATEGIES.source.md after review"
 proof_original: "07-ANTIVIRAL-STRATEGIES.md"
+proof_repair_command: "proof backfill 07-ANTIVIRAL-STRATEGIES.md --output-source .proof/backfill/sources/virology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Antiviral Drugs and Resistance Mechanisms
 
 ## The Big Picture
+
+Prescription antivirals can shorten influenza illness and may reduce some complications [@virology-source-07].
 
 Antiviral drug development faces a core challenge: viruses use host machinery for
 most steps of replication. Selectively targeting the virus without harming the host

@@ -50,6 +50,8 @@ updated: null
 
 ## Titanium White (TiO₂) — The Universal White
 
+Titanium whites use titanium dioxide, including the anatase and rutile crystal forms [@pig-mfa-titanium].
+
 ### Discovery and Commercial Production
 
 ```

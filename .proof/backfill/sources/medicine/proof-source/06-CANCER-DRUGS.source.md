@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CANCER-DRUGS.md or promote .proof/backfill/sources/medicine/proof-source/06-CANCER-DRUGS.source.md after review"
 proof_original: "06-CANCER-DRUGS.md"
+proof_repair_command: "proof backfill 06-CANCER-DRUGS.md --output-source .proof/backfill/sources/medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 06 — Cancer Drugs
 
 ## Cytotoxics, Targeted Therapy (Kinase Inhibitors, mAbs), Immunotherapy, ADCs, Hormone Therapy
+
+Chemotherapy can affect rapidly dividing healthy cells as well as cancer cells, which helps explain some of its side effects [@medicine-source-06].
 
 ---
 

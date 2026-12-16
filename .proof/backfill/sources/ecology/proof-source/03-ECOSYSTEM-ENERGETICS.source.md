@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ECOSYSTEM-ENERGETICS.md or promote .proof/backfill/sources/ecology/proof-source/03-ECOSYSTEM-ENERGETICS.source.md after review"
 proof_original: "03-ECOSYSTEM-ENERGETICS.md"
+proof_repair_command: "proof backfill 03-ECOSYSTEM-ENERGETICS.md --output-source .proof/backfill/sources/ecology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ Ecosystems are open thermodynamic systems: energy flows in (solar radiation or c
 ---
 
 ## Primary Production — Capturing Solar Energy
+
+Net primary production is gross primary production less the respiration of the primary producers. It describes production remaining for growth and transfer to other parts of the food web [@openstaxEcoEnergy].
 
 ### Gross vs Net Primary Production
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 17-CLOUD-NATIVE.md or promote .proof/backfill/sources/computing-software/proof-source/17-CLOUD-NATIVE.source.md after review"
 proof_original: "17-CLOUD-NATIVE.md"
+proof_repair_command: "proof backfill 17-CLOUD-NATIVE.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 17 — Cloud-Native Patterns
 
 ## The Big Picture
+
+CNCF's definition describes cloud-native systems as loosely coupled and lists containers, serverless, and declarative APIs among common approaches [@computing-source-17].
 
 ```
 Cloud-Native: What It Actually Means

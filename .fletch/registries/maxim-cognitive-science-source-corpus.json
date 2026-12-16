@@ -4,7 +4,7 @@
   "registry_id": "maxim-cognitive-science-source-corpus",
   "fletches": [
     {
-      "id": "maxim.cognitive-science.source-corpus.pebble",
+      "id": "maxim.cognitive-science.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-cognitive-science-source-corpus",
+          "to": "maxim.cognitive-science.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-source-corpus.json",
             "module": "cognitive-science",
+            "guide": "cognitive-science/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cognitive-science.perception.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cognitive-science",
+            "guide": "cognitive-science/01-PERCEPTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cognitive-science.attention-memory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cognitive-science",
+            "guide": "cognitive-science/02-ATTENTION-MEMORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cognitive-science.reasoning-judgment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cognitive-science",
+            "guide": "cognitive-science/03-REASONING-JUDGMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cognitive-science.language-thought.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cognitive-science",
+            "guide": "cognitive-science/04-LANGUAGE-THOUGHT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cognitive-science.problem-solving.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cognitive-science",
+            "guide": "cognitive-science/05-PROBLEM-SOLVING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cognitive-science.development.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cognitive-science",
+            "guide": "cognitive-science/06-DEVELOPMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cognitive-science.consciousness.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cognitive-science",
+            "guide": "cognitive-science/07-CONSCIOUSNESS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cognitive-science.computational-models.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cognitive-science",
+            "guide": "cognitive-science/08-COMPUTATIONAL-MODELS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cognitive-science.applied-bridge.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cognitive-science",
+            "guide": "cognitive-science/09-APPLIED-BRIDGE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "cognitive-science",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
+          "to": "maxim.cognitive-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cognitive-science",
             "guide": "cognitive-science/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.cognitive-science.overview.pebble",
+      "id": "maxim.cognitive-science.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.overview.view",
+          "to": "maxim.cognitive-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cognitive-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-overview.json",
-            "module": "cognitive-science",
+            "guide": "cognitive-science/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cognitive-science-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
+          "to": "maxim.cognitive-science.perception.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cognitive-science",
             "guide": "cognitive-science/01-PERCEPTION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.cognitive-science.perception.pebble",
+      "id": "maxim.cognitive-science.perception.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.perception.view",
+          "to": "maxim.cognitive-science.perception.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cognitive-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-perception.json",
-            "module": "cognitive-science",
+            "guide": "cognitive-science/01-PERCEPTION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cognitive-science-perception.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
+          "to": "maxim.cognitive-science.attention-memory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cognitive-science",
             "guide": "cognitive-science/02-ATTENTION-MEMORY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.cognitive-science.attention-memory.pebble",
+      "id": "maxim.cognitive-science.attention-memory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.attention-memory.view",
+          "to": "maxim.cognitive-science.attention-memory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cognitive-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-attention-memory.json",
-            "module": "cognitive-science",
+            "guide": "cognitive-science/02-ATTENTION-MEMORY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cognitive-science-attention-memory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
+          "to": "maxim.cognitive-science.reasoning-judgment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cognitive-science",
             "guide": "cognitive-science/03-REASONING-JUDGMENT.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.cognitive-science.reasoning-judgment.pebble",
+      "id": "maxim.cognitive-science.reasoning-judgment.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.reasoning-judgment.view",
+          "to": "maxim.cognitive-science.reasoning-judgment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cognitive-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-reasoning-judgment.json",
-            "module": "cognitive-science",
+            "guide": "cognitive-science/03-REASONING-JUDGMENT.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cognitive-science-reasoning-judgment.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
+          "to": "maxim.cognitive-science.language-thought.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cognitive-science",
             "guide": "cognitive-science/04-LANGUAGE-THOUGHT.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.cognitive-science.language-thought.pebble",
+      "id": "maxim.cognitive-science.language-thought.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.language-thought.view",
+          "to": "maxim.cognitive-science.language-thought.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cognitive-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-language-thought.json",
-            "module": "cognitive-science",
+            "guide": "cognitive-science/04-LANGUAGE-THOUGHT.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cognitive-science-language-thought.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
+          "to": "maxim.cognitive-science.problem-solving.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cognitive-science",
             "guide": "cognitive-science/05-PROBLEM-SOLVING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.cognitive-science.problem-solving.pebble",
+      "id": "maxim.cognitive-science.problem-solving.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.problem-solving.view",
+          "to": "maxim.cognitive-science.problem-solving.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cognitive-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-problem-solving.json",
-            "module": "cognitive-science",
+            "guide": "cognitive-science/05-PROBLEM-SOLVING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cognitive-science-problem-solving.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
+          "to": "maxim.cognitive-science.development.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cognitive-science",
             "guide": "cognitive-science/06-DEVELOPMENT.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.cognitive-science.development.pebble",
+      "id": "maxim.cognitive-science.development.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.development.view",
+          "to": "maxim.cognitive-science.development.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cognitive-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-development.json",
-            "module": "cognitive-science",
+            "guide": "cognitive-science/06-DEVELOPMENT.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cognitive-science-development.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
+          "to": "maxim.cognitive-science.consciousness.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cognitive-science",
             "guide": "cognitive-science/07-CONSCIOUSNESS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.cognitive-science.consciousness.pebble",
+      "id": "maxim.cognitive-science.consciousness.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.consciousness.view",
+          "to": "maxim.cognitive-science.consciousness.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cognitive-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-consciousness.json",
-            "module": "cognitive-science",
+            "guide": "cognitive-science/07-CONSCIOUSNESS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cognitive-science-consciousness.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
+          "to": "maxim.cognitive-science.computational-models.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cognitive-science",
             "guide": "cognitive-science/08-COMPUTATIONAL-MODELS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.cognitive-science.computational-models.pebble",
+      "id": "maxim.cognitive-science.computational-models.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.computational-models.view",
+          "to": "maxim.cognitive-science.computational-models.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cognitive-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-computational-models.json",
-            "module": "cognitive-science",
+            "guide": "cognitive-science/08-COMPUTATIONAL-MODELS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cognitive-science-computational-models.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
+          "to": "maxim.cognitive-science.applied-bridge.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cognitive-science",
             "guide": "cognitive-science/09-APPLIED-BRIDGE.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.cognitive-science.applied-bridge.pebble",
+      "id": "maxim.cognitive-science.applied-bridge.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cognitive-science.applied-bridge.view",
+          "to": "maxim.cognitive-science.applied-bridge.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cognitive-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cognitive-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cognitive-science-applied-bridge.json",
-            "module": "cognitive-science",
+            "guide": "cognitive-science/09-APPLIED-BRIDGE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cognitive-science-applied-bridge.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

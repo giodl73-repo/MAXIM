@@ -64,6 +64,8 @@ SPJ CODE OF ETHICS — FOUR PRINCIPLES
 
 ## Objectivity: History, Critique, and Alternatives
 
+Michael Schudson traces the emergence of objectivity as a U.S. professional norm to changes in the occupation in the late nineteenth and early twentieth centuries [@journalism-schudson-objectivity].
+
 ```
 OBJECTIVITY — THREE ERAS
 =========================

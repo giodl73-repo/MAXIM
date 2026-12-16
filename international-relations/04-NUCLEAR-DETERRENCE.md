@@ -63,6 +63,8 @@ NUCLEAR DETERRENCE — CONCEPTUAL MAP
 
 ## Origins: Hiroshima and the Strategic Revolution
 
+The International Committee of the Red Cross describes the long-term health consequences for survivors of the Hiroshima and Nagasaki bombings [@ir-icrc-hiroshima].
+
 The Manhattan Project (1939-45) produced the first nuclear weapons. The decision to drop atomic bombs on Hiroshima (August 6, 1945) and Nagasaki (August 9, 1945) is one of the most debated in modern history.
 
 **Official US rationale** (Stimson/Truman): Japanese military planned to fight to the last man in the home islands; invasion would have cost 500,000-1,000,000 American and millions of Japanese casualties. The bombs ended the war quickly.

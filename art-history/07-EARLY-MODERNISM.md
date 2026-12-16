@@ -181,6 +181,8 @@ Wassily Kandinsky and Franz Marc — spiritually oriented, theoretical:
 
 ## Cubism (1908–1921): The Central Revolution
 
+Collage expanded the materials Cubist artists could use. In the Met's account, Braque and Picasso incorporated paper into work associated with Synthetic Cubism, bringing everyday printed or patterned material into the composition [@metCubism].
+
 ### Preconditions
 
 1. **Cézanne's retrospective (Salon d'Automne, 1907)**: 56 paintings, a year after

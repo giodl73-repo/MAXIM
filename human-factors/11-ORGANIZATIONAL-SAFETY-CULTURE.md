@@ -84,6 +84,8 @@ usually makes the organization *less* safe while the number improves.
 
 ## 1. High-Reliability Organizations (HRO)
 
+In high-reliability organizations, sensitivity to everyday operations helps teams notice emerging problems, and deference to expertise brings frontline knowledge into the response [@ahrq-high-reliability].
+
 Some organizations — aircraft carriers, air-traffic control, some power grids — run hazardous
 technology with **far fewer accidents than expected**. The Berkeley HRO researchers (La Porte,
 Roberts, Rochlin, **1980s–90s**) and **Weick & Sutcliffe** (*Managing the Unexpected*, **2001**;

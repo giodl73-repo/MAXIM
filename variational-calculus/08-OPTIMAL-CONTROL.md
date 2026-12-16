@@ -77,6 +77,11 @@ The transition arises when the control is constrained:
 
 ## Pontryagin Maximum Principle (PMP)
 
+The maximum principle gives necessary conditions on an optimal state
+and control. It introduces an adjoint and a Hamiltonian condition,
+with the sign convention set by the formulation of the objective
+[@liberzonVariationalControl, Chapter 4].
+
 Lev Pontryagin (1956) — one of the major results of 20th-century mathematics.
 
 ```

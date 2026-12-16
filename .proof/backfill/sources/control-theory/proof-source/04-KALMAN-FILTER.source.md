@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-KALMAN-FILTER.md or promote .proof/backfill/sources/control-theory/proof-source/04-KALMAN-FILTER.source.md after review"
 proof_original: "04-KALMAN-FILTER.md"
+proof_repair_command: "proof backfill 04-KALMAN-FILTER.md --output-source .proof/backfill/sources/control-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -78,6 +81,8 @@ FOR LINEAR GAUSSIAN SYSTEMS: This posterior is exactly Gaussian.
 ---
 
 ## Kalman Filter Algorithm
+
+Kalman’s state-transition formulation recursively estimates the state from noisy observations. The optimal linear estimator’s gain is computed using the evolving prediction-error covariance [@kalman1960-filtering].
 
 Two phases: predict and update.
 

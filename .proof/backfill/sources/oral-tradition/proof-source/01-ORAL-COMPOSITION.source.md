@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ORAL-COMPOSITION.md or promote .proof/backfill/sources/oral-tradition/proof-source/01-ORAL-COMPOSITION.source.md after review"
 proof_original: "01-ORAL-COMPOSITION.md"
+proof_repair_command: "proof backfill 01-ORAL-COMPOSITION.md --output-source .proof/backfill/sources/oral-tradition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ in real-time performance         variable length
 ---
 
 ## Milman Parry: The Fieldwork and the Theory
+
+Harvard’s Parry collection preserves recordings and texts of South Slavic oral song gathered during fieldwork in the 1930s [@oral-harvard-parry].
 
 ### Background
 

@@ -95,7 +95,10 @@ COVERT PRESTIGE:
 
 ## Part II: Labov and Quantitative Variationist Sociolinguistics
 
-William Labov transformed sociolinguistics into a quantitative science.
+Labov's department-store study compared postvocalic /r/ across three stores
+selected as proxies for social stratification. He also compared initial and
+repeated responses. The design supports a comparison by store and elicitation
+condition [@labovDepartmentStores].
 
 ### The New York Department Store Study (1966)
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-METAPHYSICS.md or promote .proof/backfill/sources/philosophy/proof-source/03-METAPHYSICS.source.md after review"
 proof_original: "03-METAPHYSICS.md"
+proof_repair_command: "proof backfill 03-METAPHYSICS.md --output-source .proof/backfill/sources/philosophy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Big Picture: Metaphysics Landscape
+
+Contemporary metaphysics includes questions about what exists and about the nature of modality, time, and persistence [@phil-sep-metaphysics].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Azure availability zones are physically separate groups of datacenters within an Azure region [@computing-source-20].
+
 ```
 Azure at a Glance — Service Categories
 ========================================

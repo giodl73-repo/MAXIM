@@ -63,6 +63,8 @@ updated: null
 
 ## Formal Definitions
 
+Gilbert and Lynch formalize CAP for a read/write object. Their availability condition requires every request received by a non-failing node to eventually receive a response. The theorem specifies no latency bound [@gilbertLynch2002, §§2–3].
+
 ### Consistency (the C in CAP)
 
 This is **linearizability** — not to be confused with ACID consistency.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MARINE-SYSTEMS.md or promote .proof/backfill/sources/naval-architecture/proof-source/06-MARINE-SYSTEMS.source.md after review"
 proof_original: "06-MARINE-SYSTEMS.md"
+proof_repair_command: "proof backfill 06-MARINE-SYSTEMS.md --output-source .proof/backfill/sources/naval-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ designs and runs them.
 ---
 
 ## Layer 1: Shipboard Electrical Power
+
+SOLAS specifies an emergency source of electrical power for cargo ships covered by Regulation 43, with arrangements to preserve emergency supply after a casualty affecting the main source [@nav-solas-emergency].
 
 A ship runs an isolated electrical grid — its own generation, distribution, and protection,
 with no infinite bus behind it. Power comes from **diesel generators** (gensets), a

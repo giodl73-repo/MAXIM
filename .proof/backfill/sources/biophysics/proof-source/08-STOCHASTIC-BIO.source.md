@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-STOCHASTIC-BIO.md or promote .proof/backfill/sources/biophysics/proof-source/08-STOCHASTIC-BIO.source.md after review"
 proof_original: "08-STOCHASTIC-BIO.md"
+proof_repair_command: "proof backfill 08-STOCHASTIC-BIO.md --output-source .proof/backfill/sources/biophysics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Stochastic Biology — Noise, Langevin Equation, and Fluctuation Theorems
 
 ## The Big Picture
+
+Gene-expression variability can reflect randomness in the expression process and changes in other cellular components [@elowitz-stochastic-expression].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

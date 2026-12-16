@@ -49,6 +49,8 @@ VC dimension (Vapnik-Chervonenkis, 1971) is the combinatorial measure of hypothe
 
 ## Shattering: Step by Step
 
+A binary hypothesis class shatters a set if its restrictions to that set realize every binary labeling [@mlt-shalev-learning].
+
 **Example 1: Intervals on the real line**
 
 Hypothesis class H = {[a,b] : a ≤ b} (classify positive iff inside interval)

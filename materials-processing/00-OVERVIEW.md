@@ -59,6 +59,8 @@ RAW MATERIAL                PROCESSING                TARGET PROPERTY
 
 ## The Microstructure–Property Relationship
 
+Processing can change a material’s structure and thereby alter its properties [@mp-matedu-processing].
+
 Every processing decision ultimately manipulates microstructure, which determines properties.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CRYSTALLOGRAPHY.md or promote .proof/backfill/sources/chemistry/proof-source/08-CRYSTALLOGRAPHY.source.md after review"
 proof_original: "08-CRYSTALLOGRAPHY.md"
+proof_repair_command: "proof backfill 08-CRYSTALLOGRAPHY.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ X-RAY STRUCTURE = INVERSE FOURIER OF A DIFFRACTION PATTERN
 ---
 
 ## Bragg's Law and the Structure Factor
+
+Bragg’s law uses the angle between the incident beam and the lattice planes. When a powder pattern labels the horizontal axis 2θ, halve the reported angle before substituting it into the equation [@iucrBraggLaw].
 
 A crystal is a 3D grating; constructive interference occurs when path differences are
 integer wavelengths — **Bragg's law**:

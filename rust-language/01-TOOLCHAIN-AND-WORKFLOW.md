@@ -80,6 +80,8 @@ stable project; you invoke them per-command with `cargo +nightly ...`.
 
 ## Layer 2: cargo — The Build Tool You Live In
 
+A Cargo workspace shares a lockfile and, by default, a build output directory across its member packages [@cargoWorkspaces].
+
 Cargo is build system, package manager, test runner, and doc builder in one. It
 is the `dotnet` CLI plus MSBuild plus NuGet, unified.
 

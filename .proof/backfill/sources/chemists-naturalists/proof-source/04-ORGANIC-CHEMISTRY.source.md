@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ORGANIC-CHEMISTRY.md or promote .proof/backfill/sources/chemists-naturalists/proof-source/04-ORGANIC-CHEMISTRY.source.md after review"
 proof_original: "04-ORGANIC-CHEMISTRY.md"
+proof_repair_command: "proof backfill 04-ORGANIC-CHEMISTRY.md --output-source .proof/backfill/sources/chemists-naturalists/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Organic Chemistry — Wöhler, Kekulé, Pasteur, Liebig
 
 ## The Vital Force and Its Death
+
+Wöhler’s preparation of urea in 1828 showed that a substance associated with living organisms could be made from materials then classified as inorganic [@shi-liebig-wohler].
 
 Before 1828, organic compounds (carbon-based compounds from living things) were
 thought to require a special "vital force" — the energy of life — to synthesize

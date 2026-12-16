@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BRAILLE.md or promote .proof/backfill/sources/codes/proof-source/02-BRAILLE.source.md after review"
 proof_original: "02-BRAILLE.md"
+proof_repair_command: "proof backfill 02-BRAILLE.md --output-source .proof/backfill/sources/codes/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -186,6 +189,8 @@ All-caps word: dots 6,6,6 (three capital indicators) — rarely used.
 ---
 
 ## Grade 2: Contracted Braille (UEB)
+
+Unified English Braille defines when contractions can be used. Grade 1 indicators temporarily suppress contraction readings where a cell or sequence could otherwise be ambiguous [@iceb-ueb-rules, sections 5 and 10].
 
 Grade 2 is **not a separate code** — it is Grade 1 with 189 additional contractions layered on top, standardized in **Unified English Braille (UEB)** adopted by most English-speaking countries since 2004–2016.
 

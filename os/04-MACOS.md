@@ -69,6 +69,8 @@ updated: null
 
 ## 1. XNU Architecture
 
+The XNU source tree separates Mach, BSD, and I/O Kit components [@os-apple-xnu].
+
 XNU = "X is Not Unix". Hybrid kernel combining Mach microkernel, BSD layer, and IOKit.
 
 ```

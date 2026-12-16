@@ -4,7 +4,7 @@
   "registry_id": "maxim-oceanography-source-corpus",
   "fletches": [
     {
-      "id": "maxim.oceanography.source-corpus.pebble",
+      "id": "maxim.oceanography.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,122 @@
       ],
       "edges": [
         {
-          "to": "maxim-oceanography-source-corpus",
+          "to": "maxim.oceanography.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-source-corpus.json",
             "module": "oceanography",
+            "guide": "oceanography/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.ocean-physics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/01-OCEAN-PHYSICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.thermohaline-circulation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/02-THERMOHALINE-CIRCULATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.waves-tides.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/03-WAVES-TIDES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.ocean-currents.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/04-OCEAN-CURRENTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.marine-geology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/05-MARINE-GEOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.deep-sea.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/06-DEEP-SEA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.ocean-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/07-OCEAN-CHEMISTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.marine-biology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/08-MARINE-BIOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.coastal-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/09-COASTAL-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.sea-level-climate.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/10-SEA-LEVEL-CLIMATE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oceanography.ocean-exploration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oceanography",
+            "guide": "oceanography/11-OCEAN-EXPLORATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +145,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "oceanography",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +168,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/00-OVERVIEW.md",
@@ -91,7 +202,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.overview.pebble",
+      "id": "maxim.oceanography.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +212,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.overview.view",
+          "to": "maxim.oceanography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-overview.json",
-            "module": "oceanography",
+            "guide": "oceanography/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +228,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +389,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.ocean-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/01-OCEAN-PHYSICS.md",
@@ -320,7 +423,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.ocean-physics.pebble",
+      "id": "maxim.oceanography.ocean-physics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +433,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.ocean-physics.view",
+          "to": "maxim.oceanography.ocean-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-ocean-physics.json",
-            "module": "oceanography",
+            "guide": "oceanography/01-OCEAN-PHYSICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +449,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-ocean-physics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +610,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.thermohaline-circulation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/02-THERMOHALINE-CIRCULATION.md",
@@ -549,7 +644,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.thermohaline-circulation.pebble",
+      "id": "maxim.oceanography.thermohaline-circulation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +654,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.thermohaline-circulation.view",
+          "to": "maxim.oceanography.thermohaline-circulation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-thermohaline-circulation.json",
-            "module": "oceanography",
+            "guide": "oceanography/02-THERMOHALINE-CIRCULATION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +670,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-thermohaline-circulation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +831,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.waves-tides.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/03-WAVES-TIDES.md",
@@ -778,7 +865,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.waves-tides.pebble",
+      "id": "maxim.oceanography.waves-tides.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +875,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.waves-tides.view",
+          "to": "maxim.oceanography.waves-tides.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-waves-tides.json",
-            "module": "oceanography",
+            "guide": "oceanography/03-WAVES-TIDES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +891,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-waves-tides.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1052,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.ocean-currents.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/04-OCEAN-CURRENTS.md",
@@ -1007,7 +1086,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.ocean-currents.pebble",
+      "id": "maxim.oceanography.ocean-currents.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1096,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.ocean-currents.view",
+          "to": "maxim.oceanography.ocean-currents.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-ocean-currents.json",
-            "module": "oceanography",
+            "guide": "oceanography/04-OCEAN-CURRENTS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1112,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-ocean-currents.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1273,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.marine-geology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/05-MARINE-GEOLOGY.md",
@@ -1236,7 +1307,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.marine-geology.pebble",
+      "id": "maxim.oceanography.marine-geology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1317,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.marine-geology.view",
+          "to": "maxim.oceanography.marine-geology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-marine-geology.json",
-            "module": "oceanography",
+            "guide": "oceanography/05-MARINE-GEOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1333,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-marine-geology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1494,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.deep-sea.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/06-DEEP-SEA.md",
@@ -1465,7 +1528,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.deep-sea.pebble",
+      "id": "maxim.oceanography.deep-sea.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1538,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.deep-sea.view",
+          "to": "maxim.oceanography.deep-sea.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-deep-sea.json",
-            "module": "oceanography",
+            "guide": "oceanography/06-DEEP-SEA.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1554,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-deep-sea.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1715,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.ocean-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/07-OCEAN-CHEMISTRY.md",
@@ -1694,7 +1749,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.ocean-chemistry.pebble",
+      "id": "maxim.oceanography.ocean-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1759,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.ocean-chemistry.view",
+          "to": "maxim.oceanography.ocean-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-ocean-chemistry.json",
-            "module": "oceanography",
+            "guide": "oceanography/07-OCEAN-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1775,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-ocean-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1936,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.marine-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/08-MARINE-BIOLOGY.md",
@@ -1923,7 +1970,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.marine-biology.pebble",
+      "id": "maxim.oceanography.marine-biology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1980,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.marine-biology.view",
+          "to": "maxim.oceanography.marine-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-marine-biology.json",
-            "module": "oceanography",
+            "guide": "oceanography/08-MARINE-BIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1996,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-marine-biology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2157,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.coastal-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/09-COASTAL-SYSTEMS.md",
@@ -2152,7 +2191,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.coastal-systems.pebble",
+      "id": "maxim.oceanography.coastal-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2201,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.coastal-systems.view",
+          "to": "maxim.oceanography.coastal-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-coastal-systems.json",
-            "module": "oceanography",
+            "guide": "oceanography/09-COASTAL-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2217,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-coastal-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2378,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.sea-level-climate.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/10-SEA-LEVEL-CLIMATE.md",
@@ -2381,7 +2412,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.sea-level-climate.pebble",
+      "id": "maxim.oceanography.sea-level-climate.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2422,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.sea-level-climate.view",
+          "to": "maxim.oceanography.sea-level-climate.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-sea-level-climate.json",
-            "module": "oceanography",
+            "guide": "oceanography/10-SEA-LEVEL-CLIMATE.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2438,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-sea-level-climate.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2576,9 +2599,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.source-corpus.pebble",
+          "to": "maxim.oceanography.ocean-exploration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oceanography",
             "guide": "oceanography/11-OCEAN-EXPLORATION.md",
@@ -2610,7 +2633,7 @@
       }
     },
     {
-      "id": "maxim.oceanography.ocean-exploration.pebble",
+      "id": "maxim.oceanography.ocean-exploration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2620,21 +2643,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oceanography.ocean-exploration.view",
+          "to": "maxim.oceanography.ocean-exploration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oceanography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oceanography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oceanography-ocean-exploration.json",
-            "module": "oceanography",
+            "guide": "oceanography/11-OCEAN-EXPLORATION.md",
             "custody": "partial"
           }
         }
@@ -2645,13 +2659,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oceanography-ocean-exploration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

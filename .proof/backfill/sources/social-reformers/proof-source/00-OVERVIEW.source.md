@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/social-reformers/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/social-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Social Reformers and Humanitarians — Overview
 
 ## The Landscape
+
+U.S. Progressive Era reformers organized around problems they associated with rapid industrialization, urbanization, and political corruption [@social-reformers-source-00].
 
 Social reform targets the conditions of ordinary life rather than the formal structure of political power: who can own property, who gets healthcare, who goes to school, who breathes clean air, whether workers can organize, whether women can vote or own property, whether children labor in mines. These reforms often precede political change, or outlast political upheaval, or happen while political structures remain unchanged.
 

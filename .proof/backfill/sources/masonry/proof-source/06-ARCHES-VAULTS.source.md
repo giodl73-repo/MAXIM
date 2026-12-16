@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ARCHES-VAULTS.md or promote .proof/backfill/sources/masonry/proof-source/06-ARCHES-VAULTS.source.md after review"
 proof_original: "06-ARCHES-VAULTS.md"
+proof_repair_command: "proof backfill 06-ARCHES-VAULTS.md --output-source .proof/backfill/sources/masonry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ THE ARCH LOGIC
 ---
 
 ## Thrust Line Theory (Hooke 1675)
+
+In the idealized no-tension model, an arch can sustain a load through compression if an equilibrium thrust line can be found within its thickness [@mas-thrust-line].
 
 Robert Hooke's anagram (1675), revealed posthumously: "Ut pendet continuum flexile, sic stabit contiguum rigidum inversum" — As hangs the flexible line, so but inverted stands the rigid arch.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-POST-IMPRESSIONISM.md or promote .proof/backfill/sources/artists-architects/proof-source/05-POST-IMPRESSIONISM.source.md after review"
 proof_original: "05-POST-IMPRESSIONISM.md"
+proof_repair_command: "proof backfill 05-POST-IMPRESSIONISM.md --output-source .proof/backfill/sources/artists-architects/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Post-Impressionism — Cezanne, Van Gogh, Gauguin, Seurat
 
 ## What Post-Impressionism Is
+
+Seurat placed small touches of color side by side in A Sunday on La
+Grande Jatte. The Art Institute’s account relates that procedure to his
+experiments with color theory.
+[@aicSeuratGrandeJatte].
 
 "Post-Impressionism" is not a movement — it's a critical label (coined by Roger Fry, 1910) for four painters who each took Impressionism as their starting point and pushed it in fundamentally different directions. They are united only by what they came after.
 

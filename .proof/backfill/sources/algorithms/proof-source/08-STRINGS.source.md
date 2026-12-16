@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-STRINGS.md or promote .proof/backfill/sources/algorithms/proof-source/08-STRINGS.source.md after review"
 proof_original: "08-STRINGS.md"
+proof_repair_command: "proof backfill 08-STRINGS.md --output-source .proof/backfill/sources/algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,10 @@ a fixed text → a suffix array/tree/automaton.
 ---
 
 ## Layer 1: Why Naive Matching Is O(nm), and the Fix
+
+Knuth–Morris–Pratt preprocessing lets a mismatch reuse the part of the
+matched text that still agrees with a prefix of the pattern. Princeton's
+implementation encodes this in a restart state [@princetonKmp].
 
 ```
    NAIVE: try every alignment, compare up to m chars each -> O(nm) worst.

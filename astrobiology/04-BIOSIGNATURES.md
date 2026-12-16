@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+An atmospheric molecule can be a candidate biosignature. Interpreting it
+requires considering the planet’s environment and whether nonbiological
+processes can explain it.
+[@nasaWebbSearchLife].
+
 ```
 +-----------------------------------------------------------------------+
 |                    BIOSIGNATURE SPACE                                 |

@@ -95,6 +95,8 @@ is only one authority among several.
 
 ## The Three Boundaries That Organize Everything
 
+The compiler is organized around queries that request intermediate results as needed. Some analysis still runs for code that never reaches code generation [@rustcOverview].
+
 The whole module hangs on three separations. Internalize these first.
 
 | Boundary | Left side (contract) | Right side (implementation) |

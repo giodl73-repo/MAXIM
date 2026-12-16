@@ -61,6 +61,8 @@ ECOSYSTEM:
 
 ## Life History Strategies
 
+Insects can enter diapause at different life stages depending on the species. This dormancy allows development or reproduction to pause through unfavorable conditions [@ncsu-insect-survival].
+
 ```
 r vs K SELECTION IN INSECTS
 ==============================

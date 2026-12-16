@@ -59,6 +59,8 @@ MATERIALS REVOLUTION AND GREAT STRUCTURES: 1840–1900
 
 ## Charles Goodyear (1800–1860)
 
+The Smithsonian identifies U.S. patent 3633, issued in 1844, as the patent for Goodyear’s rubber vulcanization process [@smithsonian-charles-goodyear].
+
 ### Bio Snapshot
 
 American inventor from New Haven, Connecticut. Imprisoned multiple times for debt. Obsessed with rubber from the early 1830s — natural rubber was promising but useless: brittle in cold, sticky and smelly in heat. Tested rubber formulations for a decade while going bankrupt repeatedly. Died $200,000 in debt, never profiting from his discovery. The Goodyear Tire company was founded by Frank Seiberling in 1898 — 38 years after Goodyear died — and named in his honor.

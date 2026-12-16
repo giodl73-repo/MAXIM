@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INSAR.md or promote .proof/backfill/sources/remote-sensing/proof-source/07-INSAR.source.md after review"
 proof_original: "07-INSAR.md"
+proof_repair_command: "proof backfill 07-INSAR.md --output-source .proof/backfill/sources/remote-sensing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # InSAR: Interferometric SAR — DEM Generation and Deformation Monitoring
 
 ## The Big Picture
+
+Interferometry compares the phase of radar acquisitions to estimate quantities such as topography or changes in range along the sensor’s line of sight [@remote-sensing-03].
 
 InSAR (Interferometric Synthetic Aperture Radar) exploits the phase of SAR signals. Standard SAR uses amplitude (intensity); InSAR uses phase. Two SAR images of the same area from slightly different positions or times yield a phase difference map — an interferogram — that encodes topography (position difference) or surface deformation (time difference).
 

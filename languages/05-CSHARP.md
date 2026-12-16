@@ -25,6 +25,8 @@ updated: null
 
 ## Type System Snapshot
 
+C# distinguishes value types, whose variables directly contain their data, from reference types, whose variables hold references [@languages-csharp-spec].
+
 | Axis | C# |
 |------|-----|
 | Binding | **Early** (non-virtual default) — unlike Java |

@@ -50,6 +50,8 @@ UK: legally mandatory above minimum weight thresholds
 
 ## Gold Purity: Karat vs Fineness
 
+UK hallmarking guidance lists 750 as the fineness mark for 18-carat gold, meaning 750 parts gold per thousand [@jewelry-uk-hallmarking].
+
 ```
 KARAT     FINENESS     AU %       LEGAL STATUS
 ======    ========     ====       ============

@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Birds share ancestry with theropod dinosaurs. Their position within that
+lineage explains why excluding birds leaves a group that omits some
+descendants of its common ancestor
+[@openstaxVertebratesSummary, §§29.4–29.5].
+
 ```
 AMNIOTA — the land-independent vertebrates
 Defined by: AMNIOTIC EGG (or equivalent live birth)
@@ -34,8 +39,8 @@ Defined by: AMNIOTIC EGG (or equivalent live birth)
         +-- MAMMALIA (next file)
 
 TRADITIONAL "REPTILIA":
-  Turtles + lizards + snakes + tuatara + crocs + birds
-  But excludes mammals (also amniotes)
+  Turtles + lizards + snakes + tuatara + crocs
+  Excludes birds, which descend from within this lineage
   = PARAPHYLETIC (doesn't include all descendants of ancestor)
 
 MODERN PHYLOGENY (Amniota):

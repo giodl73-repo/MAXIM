@@ -54,6 +54,8 @@ whole game.
 
 ## The Cost Model in One Table
 
+An adjacency matrix takes quadratic space in the number of vertices. An adjacency list takes space proportional to the number of vertices and stored edges, and enumerates neighbors in time proportional to the length of the corresponding list [@ericksonAlgorithms, Basic Graph Algorithms].
+
 This is the table to internalize. Density is the deciding variable: a graph is
 **sparse** when E = O(V) and **dense** when E = Θ(V²).
 

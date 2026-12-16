@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/urban-planning/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/urban-planning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Urban Planning — The Landscape
 
 ## The Big Picture
+
+UN-Habitat's planning guidelines connect land-use and infrastructure decisions with goals for accessibility, social inclusion, and climate resilience [@urban-planning-source-00].
 
 Urban planning is the discipline of managing complex adaptive systems where thousands of independent decisions aggregate into city-scale outcomes. It sits at the intersection of law, economics, engineering, politics, and design.
 

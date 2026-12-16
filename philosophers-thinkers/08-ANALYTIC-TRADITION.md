@@ -21,6 +21,8 @@ updated: null
 
 ## Why This Section Is Your Home Base
 
+Frege's 1879 *Begriffsschrift* introduced a system of modern quantificational logic [@philosophers-thinkers-source-08].
+
 The analytic tradition is the one that most directly overlaps with theoretical computer science. The connections are not superficial:
 
 ```

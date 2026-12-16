@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ADDITIVES.md or promote .proof/backfill/sources/plastics-polymers/proof-source/06-ADDITIVES.source.md after review"
 proof_original: "06-ADDITIVES.md"
+proof_repair_command: "proof backfill 06-ADDITIVES.md --output-source .proof/backfill/sources/plastics-polymers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ Units: phr = parts per hundred rubber/resin (mass basis).
 ---
 
 ## Stabilizers
+
+Antioxidant additives slow oxidative degradation during processing or service [@plast-additives-antioxidants].
 
 ### Antioxidants
 

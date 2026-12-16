@@ -56,6 +56,8 @@ KERNEL ARCHITECTURE AT A GLANCE
 
 ## Master Comparison Matrix
 
+Windows normally treats filenames case-insensitively, while Linux normally treats them case-sensitively. NTFS also supports per-directory case sensitivity [@os-ms-case].
+
 | Topic | Windows | Linux (Ubuntu/Debian) | Linux (RHEL/Fedora) | macOS | iOS | Android |
 |-------|---------|-----------------------|---------------------|-------|-----|---------|
 | **Kernel** | NT (hybrid) | Linux 6.x (monolithic) | Linux 6.x | XNU (Mach+BSD hybrid) | XNU (same) | Linux (modified) |

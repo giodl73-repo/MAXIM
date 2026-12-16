@@ -59,6 +59,8 @@ separate compilation across the ecosystem remains decidable.
 
 ## Goals and Obligations
 
+The next-generation solver represents a goal as a predicate together with the parameter environment in which it must hold [@rustcNextSolver].
+
 An **obligation** is a proof request registered during type checking or another
 compiler phase. A **goal** is the solver-facing form of that request. The names
 shift across rustc versions, but the categories are stable enough to orient the

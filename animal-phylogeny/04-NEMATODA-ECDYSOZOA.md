@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Nematodes belong to Ecdysozoa, whose members shed an external covering during
+development. The covering nematodes shed is a cuticle
+[@openstaxInvertebratesSummary, §28.5].
+
 ```
 ECDYSOZOA — defined by one character:
   ECDYSIS (molting of a rigid cuticle)

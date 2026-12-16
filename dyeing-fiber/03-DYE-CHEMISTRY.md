@@ -168,6 +168,8 @@ DISPERSE DYES     Solid solution in     Polyester,        Low-water solubility;
 
 ## Vat Dye Chemistry: Indigo in Detail
 
+The blue form of indigotin is insoluble in water, which is why its chemical form matters when working with an aqueous dye bath [@mfa-indigo].
+
 Indigo is insoluble in water. It must be chemically reduced to a soluble "leuco" (yellow-green) form, absorbed by fiber, then re-oxidized back to the insoluble blue form -- trapped inside the fiber.
 
 ```

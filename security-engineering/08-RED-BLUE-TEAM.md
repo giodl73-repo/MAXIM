@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A tabletop exercise uses a facilitated scenario to examine how participants would apply existing policies and coordinate their response [@security-engineering-source-08].
+
 Red team, blue team, and purple team activities test security controls against real adversarial behavior. They turn "we believe our controls work" into "we have evidence our controls work."
 
 ```

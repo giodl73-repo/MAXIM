@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-STATE.md or promote .proof/backfill/sources/computing-software/proof-source/07-STATE.source.md after review"
 proof_original: "07-STATE.md"
+proof_repair_command: "proof backfill 07-STATE.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # State Management — A Layered Guide
 
 ## The Big Picture
+
+Each React render reads a snapshot of state, so calling a state setter does not change the state value captured by that render [@computing-source-07].
 
 State management is the most over-engineered topic in frontend. Most complexity comes from conflating different *categories* of state and trying to manage them all with one tool.
 

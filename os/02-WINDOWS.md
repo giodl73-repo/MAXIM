@@ -77,6 +77,8 @@ but not a monolith either. Dave Cutler's VAX/VMS heritage shows here.
 
 ## Section 1 — NT Kernel Architecture: Quick Orientation
 
+Windows applications normally run in user mode, and drivers can run in either user mode or kernel mode, depending on the driver model [@os-ms-modes].
+
 You know this. This is the 2-minute calibration of what changed.
 
 ```

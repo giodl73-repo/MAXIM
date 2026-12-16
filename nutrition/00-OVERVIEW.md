@@ -66,6 +66,8 @@ STORAGE OR EXCRETION
 
 ## Nutrient Taxonomy
 
+Carbohydrate, protein, and fat are the three energy-yielding macronutrients [@nut-usda-macros].
+
 ```
 NUTRIENTS
 ├── MACRONUTRIENTS (gram-scale; primary energy and structural substrates)

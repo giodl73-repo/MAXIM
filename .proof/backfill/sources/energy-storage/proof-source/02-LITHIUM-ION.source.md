@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-LITHIUM-ION.md or promote .proof/backfill/sources/energy-storage/proof-source/02-LITHIUM-ION.source.md after review"
 proof_original: "02-LITHIUM-ION.md"
+proof_repair_command: "proof backfill 02-LITHIUM-ION.md --output-source .proof/backfill/sources/energy-storage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ CELL VOLTAGE NOMINAL: ~3.6-3.7 V (NMC); 3.2 V (LFP)
 ---
 
 ## Cathode Chemistries
+
+Common cathode families include LFP, NMC, and NCA. Their different materials yield different voltage, energy density, and cycling characteristics [@doe-lithium-ion-assessment].
 
 ### LFP: Lithium Iron Phosphate (LiFePO4)
 

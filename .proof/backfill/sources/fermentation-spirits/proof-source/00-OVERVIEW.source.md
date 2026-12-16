@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/fermentation-spirits/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/fermentation-spirits/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ process, and regional tradition.
 ---
 
 ## The Core Biochemistry
+
+In alcoholic fermentation, yeast converts pyruvate into ethanol and carbon dioxide and regenerates NAD⁺ so glycolysis can continue [@openstax-anaerobic-metabolism].
 
 ### Glycolysis to Fermentation (Anaerobic)
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Neutral alkaline-earth atoms have two electrons in their outermost s subshell [@pt-os-electronic].
+
 Group 2 elements have two valence electrons in an ns² configuration. Losing both gives a stable
 noble gas configuration — so the chemistry is dominated by **+2 ions**, with reactivity
 increasing down the group (but never reaching the explosive violence of Group 1).

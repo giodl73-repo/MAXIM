@@ -113,6 +113,8 @@ NEWCOMEN ATMOSPHERIC ENGINE — PRINCIPLES
 
 ## James Watt (1736–1819)
 
+An early Newcomen engine repeatedly heated and cooled its working cylinder. Watt’s separate condenser allowed the cylinder to stay hot while steam condensed elsewhere [@smg-watt-condenser].
+
 ### Bio Snapshot
 
 Scottish instrument maker. Glasgow instrument shop. Glasgow University — where he repaired a Newcomen engine model for Professor John Anderson, which inspired his critical insight. Partnership with entrepreneur Matthew Boulton (Boulton & Watt, 1775–1800). Watt had the ideas; Boulton had the capital and manufacturing. Retired wealthy at 56.

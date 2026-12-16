@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DOPING.md or promote .proof/backfill/sources/sports-science/proof-source/07-DOPING.source.md after review"
 proof_original: "07-DOPING.md"
+proof_repair_command: "proof backfill 07-DOPING.md --output-source .proof/backfill/sources/sports-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Doping Biochemistry: Mechanisms and Detection
 
 ## The Big Picture
+
+The anti-doping list distinguishes substances and methods prohibited at all times from those prohibited only in competition [@sports-science-source-07].
 
 Doping in sport is an arms race between performance biochemistry and analytical chemistry. Understanding it requires: knowing what the substances do physiologically, why they work, and why detection is hard. It is also a policy and measurement system — the WADA framework is a global governance structure with its own logic and limitations.
 

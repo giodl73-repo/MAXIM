@@ -72,6 +72,8 @@ WRITING SYSTEM GENEALOGY
 
 ## Cuneiform: The Original Database Entry
 
+The Met dates an administrative tablet recording malt and barley groats to about 3100–2900 BCE. It gives a specific example of early writing used for recordkeeping [@metCuneiformBarley].
+
 Cuneiform (~3200 BCE, Sumer — modern southern Iraq) is the oldest confirmed writing system. Its origin is unromantic: **it was an accounting tool**.
 
 ```

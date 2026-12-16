@@ -99,6 +99,8 @@ with poor discoverability and poor observability; direct manipulation narrows bo
 
 ## 1. Norman's Stages and Gulfs, Applied — The Base Instrument
 
+The gulf of execution concerns figuring out what action will achieve a goal. The gulf of evaluation concerns interpreting the system’s response and judging whether the goal was achieved [@nng-two-ux-gulfs].
+
 Applied to computing, the seven stages give the field its **fault-localization grid**. You do not
 ask "is this usable?"; you ask *at which stage* the user's cycle breaks and *in which gulf*.
 

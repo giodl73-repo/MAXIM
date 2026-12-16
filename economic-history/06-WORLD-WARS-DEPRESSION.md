@@ -317,6 +317,8 @@ STABILIZATION (November 1923):
 
 ## The Great Depression
 
+The stock market crash of 1929 preceded a series of banking panics that began in the fall of 1930. The early panics involved runs and failures across several regions, compounding the downturn [@fed-banking-panics-1930].
+
 ### The Crash of 1929
 
 The stock market crash of October 1929 was the trigger but not the cause of the Depression. The deeper structural problems were overextension of credit, agricultural weakness, and international financial imbalances.

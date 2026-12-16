@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MORTAR-GROUT.md or promote .proof/backfill/sources/masonry/proof-source/02-MORTAR-GROUT.source.md after review"
 proof_original: "02-MORTAR-GROUT.md"
+proof_repair_command: "proof backfill 02-MORTAR-GROUT.md --output-source .proof/backfill/sources/masonry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,11 +68,13 @@ MORTAR FUNCTION DIAGRAM
 
 ---
 
-## ASTM C270: The Five Mortar Types
+## ASTM C270: The Four Mortar Types
+
+ASTM C270 covers four mortar types: M, S, N, and O. The standard provides alternative proportion and property specifications [@mas-astm-c270].
 
 ASTM C270 defines mortar by two methods:
 - **Proportion specification**: fixed volume ratios of ingredients
-- **Property specification**: minimum compressive strength and bond requirements (tested per ASTM C780 field, C109 lab)
+- **Property specification**: laboratory mortar mixed and tested to meet the specified properties.
 
 ```
 MORTAR TYPE COMPARISON (ASTM C270)
@@ -95,15 +100,9 @@ MORTAR TYPE COMPARISON (ASTM C270)
         350 psi               (soft units)  historic restoration matching
                                             old lime-based work; soft brick
 
-  K     Very low  Very high    Very low     Rarely used; historic
-        75 psi                              preservation — extremely
-                                            soft, friable historic units
-
   ──────────────────────────────────────────────────────
   Strength: 28-day compressive strength (ASTM C270 property method)
 ```
-
-**Mnemonic: My Sister Nancy Often Kills** (M, S, N, O, K — decreasing strength order)
 
 ---
 
@@ -127,7 +126,6 @@ MORTAR PROPORTION TABLE (ASTM C270 Table 1)
   N     —         1 (Type N)  —      2¾–3¾
   O     1         —        2½–3½    9+
   O     —         1 (Type O)  —      3–4½
-  K     1         —        3½–4½    Not specified
 
   Notes:
   • Masonry cement = proprietary Portland + plasticizer + air-entrainer blend

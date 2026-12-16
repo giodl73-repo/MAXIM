@@ -130,6 +130,8 @@ priorities correctly*.
 
 ## Interrupt Latency — The Number That Matters
 
+Arm’s published Cortex-M interrupt entry cycle counts assume zero-wait-state memory and favorable conditions. Memory stalls and existing interrupt activity can affect latency in a real system [@arm-cortex-m-latency].
+
 Latency is the time from the hardware asserting the IRQ to the first useful
 instruction of your ISR. For real-time work this is part of your WCET budget
 (`07`). On Cortex-M it is famously low and *deterministic*.

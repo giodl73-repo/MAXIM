@@ -52,6 +52,8 @@ For a TCS background: possible worlds semantics is Kripke semantics for modal lo
 
 ## Kripke Semantics for Modal Logic
 
+In standard relational semantics, necessity at a world requires truth at every world accessible from it [@phillang-sep-logic-modal].
+
 Saul Kripke developed the standard model theory for modal logic in 1959 (at age 18). A Kripke model is a triple M = ⟨W, R, V⟩.
 
 ```

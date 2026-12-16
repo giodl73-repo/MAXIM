@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-IMPRESSIONISM.md or promote .proof/backfill/sources/artists-architects/proof-source/04-IMPRESSIONISM.source.md after review"
 proof_original: "04-IMPRESSIONISM.md"
+proof_repair_command: "proof backfill 04-IMPRESSIONISM.md --output-source .proof/backfill/sources/artists-architects/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: artists-architects/04-IMPRESSIONISM.md
 canonical_path: artists-architects/04-IMPRESSIONISM.md
-backsource_ids: [proof-backfill:artists-architects:04-impressionism, git-history:artists-architects:04-impressionism]
+backsource_ids: [proof-backfill:artists-architects:04-04-impressionism, git-history:artists-architects:04-04-impressionism]
 concepts: [impressionism]
 root_concepts: [impressionism]
 index_roles: [guide, root-concept]
@@ -26,6 +29,11 @@ updated: null
 # Impressionism — Monet, Manet, Degas, Renoir, Cassatt, Pissarro
 
 ## What Impressionism Actually Was
+
+In 1874 a group of artists exhibited independently of the official
+Salon. The Met uses that exhibition to situate Impressionism in the
+institutions of modern Paris.
+[@metImpressionismModernity].
 
 Impressionism is regularly described as "painting what the eye sees." This is correct but incomplete. It was also:
 - A rejection of academic painting's hierarchy of subjects

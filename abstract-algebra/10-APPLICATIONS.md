@@ -53,6 +53,8 @@ updated: null
 
 ## Error-Correcting Codes
 
+For a nonzero linear code, the minimum distance is the smallest Hamming weight among nonzero codewords. Differences of distinct codewords are nonzero codewords, and each nonzero codeword is its own difference from zero [@judsonAbstractAlgebra, §8.2].
+
 ### Why Algebra?
 
 ```

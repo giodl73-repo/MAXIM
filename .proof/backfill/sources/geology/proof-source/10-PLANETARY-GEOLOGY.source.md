@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-PLANETARY-GEOLOGY.md or promote .proof/backfill/sources/geology/proof-source/10-PLANETARY-GEOLOGY.source.md after review"
 proof_original: "10-PLANETARY-GEOLOGY.md"
+proof_repair_command: "proof backfill 10-PLANETARY-GEOLOGY.md --output-source .proof/backfill/sources/geology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -126,6 +129,8 @@ The Late Heavy Bombardment (~3.9 Ga) — spike in impact flux inferred from luna
 ---
 
 ## Mars — A Planet That Had It All
+
+Perseverance images of layered deposits at Jezero provide evidence of sediment deposited where a river entered an ancient lake. The interpretation draws on the arrangement of the layers seen in the delta exposures [@nasaJezeroDelta].
 
 Mars preserves a 4.5 Ga geological record because, unlike Earth, it has had no plate recycling (one-plate planet). The geological history:
 

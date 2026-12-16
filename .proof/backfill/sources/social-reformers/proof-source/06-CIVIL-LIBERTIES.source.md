@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CIVIL-LIBERTIES.md or promote .proof/backfill/sources/social-reformers/proof-source/06-CIVIL-LIBERTIES.source.md after review"
 proof_original: "06-CIVIL-LIBERTIES.md"
+proof_repair_command: "proof backfill 06-CIVIL-LIBERTIES.md --output-source .proof/backfill/sources/social-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Civil Liberties: ACLU, Frankfurter, Thurgood Marshall, Ruth Bader Ginsburg
 
 ## The Big Picture
+
+Thurgood Marshall was lead counsel in the litigation that led to the 1954 *Brown v. Board of Education* decision [@social-reformers-source-06].
 
 ```
   AMERICAN CIVIL LIBERTIES: THE LEGAL ARCHITECTURE

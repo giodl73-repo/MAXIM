@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Button, cremini, and portobello mushrooms sold in grocery stores all belong to *Agaricus bisporus* [@mycology-source-04].
+
 ```
 +------------------------------------------------------------------+
 |                    COMMERCIAL EDIBLE FUNGI                       |

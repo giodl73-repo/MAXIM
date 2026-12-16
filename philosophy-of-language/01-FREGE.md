@@ -50,6 +50,8 @@ For a TCS background: Frege is the source of the predicate calculus you used in 
 
 ## The Sense/Reference Distinction (1892)
 
+Frege distinguishes an expression’s referent from its sense, the way that referent is presented [@mathbio-frege].
+
 Frege's paper "Über Sinn und Bedeutung" (On Sense and Reference) starts with a puzzle about identity.
 
 ### The Puzzle of Informative Identity

@@ -46,6 +46,8 @@ COLD WAR HISTORIOGRAPHY — SCHOOLS OVER TIME
 
 ## Orthodox Interpretation
 
+In 1983, John Lewis Gaddis proposed a post-revisionist synthesis of competing explanations for the Cold War’s origins [@phist-gaddis-origins].
+
 The standard post-WWII American narrative (Truman, Acheson, Dean Rusk; historians Arthur Schlesinger Jr., Herbert Feis):
 
 **Core claim**: The Cold War was caused by Soviet expansionism. Stalin violated wartime agreements (Poland, Eastern Europe), pursued global communist revolution, and forced the democratic world to respond.

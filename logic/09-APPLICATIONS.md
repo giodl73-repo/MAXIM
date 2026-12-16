@@ -64,6 +64,11 @@ The modern successor pipeline: **Dafny** (Rustan Leino, also from MSR) is Spec#'
 
 ### Hoare Triples
 
+For partial correctness, a Hoare triple says that if execution
+starts in a state satisfying the precondition and terminates, the
+resulting state satisfies the postcondition. Total correctness also
+requires termination [@softwareFoundationsHoare, Hoare Triples].
+
 ```
   HOARE TRIPLE: {P} C {Q}
 

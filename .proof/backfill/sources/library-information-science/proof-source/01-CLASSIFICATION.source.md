@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CLASSIFICATION.md or promote .proof/backfill/sources/library-information-science/proof-source/01-CLASSIFICATION.source.md after review"
 proof_original: "01-CLASSIFICATION.md"
+proof_repair_command: "proof backfill 01-CLASSIFICATION.md --output-source .proof/backfill/sources/library-information-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -71,6 +74,8 @@ shelving system.
 ---
 
 ## Dewey Decimal Classification (DDC, 1876)
+
+Dewey organizes knowledge into ten main classes, each subdivided into divisions and sections [@lis-oclc-ddc].
 
 Melvil Dewey's insight: use the **decimal fraction** as the notation so the scheme
 is infinitely subdividable. The top level is exactly **10 main classes**; each

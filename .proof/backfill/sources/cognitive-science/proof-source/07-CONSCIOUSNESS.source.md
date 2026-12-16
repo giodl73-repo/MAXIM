@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CONSCIOUSNESS.md or promote .proof/backfill/sources/cognitive-science/proof-source/07-CONSCIOUSNESS.source.md after review"
 proof_original: "07-CONSCIOUSNESS.md"
+proof_repair_command: "proof backfill 07-CONSCIOUSNESS.md --output-source .proof/backfill/sources/cognitive-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -103,6 +106,8 @@ Implication: No computational system has genuine understanding — only *simulat
 ---
 
 ## Global Workspace Theory (GWT)
+
+The global neuronal workspace model proposes that information becomes consciously accessible when it is made available to multiple brain systems through long-range neural connections [@dehaene-changeux-conscious].
 
 **Baars (1988)**; Dehaene & Changeux ("global neuronal workspace"):
 

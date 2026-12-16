@@ -49,6 +49,8 @@ TEAM / WORKSHOP PRODUCTION ←————————————————�
 
 ## Medieval Stained Glass
 
+Medieval stained-glass windows combined cut pieces of colored and painted glass held by shaped lead strips called cames. The painted decoration and the lead network contribute different parts of the design [@metMedievalStainedGlass].
+
 ```
 STAINED GLASS — TECHNIQUE AND TRADITION
 =========================================

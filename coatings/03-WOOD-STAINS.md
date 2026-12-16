@@ -74,6 +74,8 @@ PURPOSE OF STAINING WOOD:
 
 ## Penetrating Stains (No Surface Film)
 
+The USDA Wood Handbook distinguishes finishes intended to penetrate the wood surface from finishes that protect it with a film. A stain can belong to either group depending on its formulation [@usda-finishing-wood, chapter 16 Exterior Wood Finishes].
+
 ### How They Work
 
 ```

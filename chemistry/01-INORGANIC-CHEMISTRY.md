@@ -57,6 +57,8 @@ COORDINATION COMPLEX: THE OBJECT THIS GUIDE STUDIES
 
 ## A. Crystal Field Theory: Where d-Electron Energies Come From
 
+For octahedral complexes that can adopt either spin state, larger splitting favors pairing in the lower-energy orbitals, while smaller splitting favors occupying the upper orbitals before pairing [@openstaxCrystalField].
+
 Ligand lone pairs approach the metal along fixed directions and **electrostatically
 raise the energy of any d orbital pointing at them**. In an octahedron the six
 ligands lie on the ±x, ±y, ±z axes. The two orbitals pointing *along axes*

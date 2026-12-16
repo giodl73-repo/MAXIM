@@ -59,6 +59,8 @@ An executor worker blocked in a system call cannot poll unrelated tasks.
 
 ## Capacity Model
 
+Tokio's bounded `mpsc` channel applies backpressure by making asynchronous sends wait when there is no capacity. That bound covers queued items. Cap active work separately if receivers spawn tasks [@tokioMpsc].
+
 Little's Law gives a useful first-order check:
 
 ```

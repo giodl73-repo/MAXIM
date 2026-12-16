@@ -61,6 +61,11 @@ sequence is what's guaranteed" structure.
 
 ## Layer 1: The Naive Structure and Why It's Slow
 
+Combining union by rank with path compression bounds the total cost of a
+sequence of union and find operations by a near-linear function. The
+amortized bound describes the sequence's cost per operation
+[@princetonUnionFind].
+
 ```
    NAIVE: union by just pointing one root at the other, no heuristic.
    Adversary unions in a chain:  union(1,2),union(2,3),union(3,4),...

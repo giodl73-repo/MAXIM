@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-HARMONIC-FUNCTIONS.md or promote .proof/backfill/sources/complex-analysis/proof-source/08-HARMONIC-FUNCTIONS.source.md after review"
 proof_original: "08-HARMONIC-FUNCTIONS.md"
+proof_repair_command: "proof backfill 08-HARMONIC-FUNCTIONS.md --output-source .proof/backfill/sources/complex-analysis/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -91,6 +94,8 @@ This integral is path-independent (follows from Green's theorem + harmonicity of
 ---
 
 ## Mean Value Property
+
+A harmonic function’s value at the center of a disk is its average over the boundary circle when the closed disk is contained in its domain of harmonicity [@mitHarmonicNotes].
 
 **Theorem**: If u is harmonic in a disk D(z₀, R), then
 

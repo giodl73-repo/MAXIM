@@ -63,6 +63,8 @@ same contract so the client experiences one coherent system, not a Frankenstein.
 
 ## The Promotion Mix
 
+The promotion mix includes tools such as advertising, sales promotion, public relations, direct marketing, and personal selling [@mkt-os-promotion].
+
 Five (now six, with digital) tools, each with different reach, cost, control, and
 credibility.
 

@@ -107,6 +107,8 @@ A DAG G = (V, E) encodes causal structure:
 
 ## 3. Interventions and the Do-Operator
 
+In a structural causal model, an ideal intervention replaces the equation that normally determines the intervened variable. Conditioning simply selects observations with the given value from the original distribution [@pearl2019causal].
+
 **Observational**: P(Y | X=x) — what Y looks like in the world among those with X=x. Includes selection effects.
 
 **Interventional**: P(Y | do(X=x)) — what Y looks like if we force X=x for everyone. Cuts all incoming edges to X.

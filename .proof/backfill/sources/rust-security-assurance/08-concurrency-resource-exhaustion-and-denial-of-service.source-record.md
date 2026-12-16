@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-security-assurance/08-concurrency-resource-exhaustion-and-denial-of-service.source-record.md
 canonical_path: .proof/backfill/sources/rust-security-assurance/08-concurrency-resource-exhaustion-and-denial-of-service.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-security-assurance:08-concurrency-resource-exhaustion-and-denial-of-service]
 concepts: [concurrency, denial of service, resource exhaustion, backpressure, cancellation]
 root_concepts: [denial of service]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

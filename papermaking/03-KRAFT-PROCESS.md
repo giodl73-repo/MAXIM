@@ -163,6 +163,10 @@ energy self-sufficient and often net electricity exporters.
 
 ## Black Liquor and the Recovery Cycle
 
+Kraft cooking leaves dissolved wood constituents and spent pulping
+chemicals in black liquor. The recovery system uses this stream to recover
+energy and return inorganic chemicals to the pulping cycle [@epaKraftRecovery].
+
 ### What Is Black Liquor?
 
 After cooking, the liquor contains:

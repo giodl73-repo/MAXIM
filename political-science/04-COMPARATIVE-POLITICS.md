@@ -65,6 +65,8 @@ the spread of their ideal points in policy space.
 
 ## Section 1: Electoral Systems
 
+In list proportional representation, voters choose among lists and seats are allocated according to vote shares under the system’s allocation rules [@ps-idea-electoral].
+
 Electoral systems translate votes into seats — and the choice of system shapes
 the entire party system and policy outcomes.
 

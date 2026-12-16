@@ -38,6 +38,8 @@ Step 8:  Economic optimization     → Maximize NPV
 
 ## Process Documentation Hierarchy
 
+Process safety information includes the process chemistry and operating limits. These records help reviewers assess what could happen when operating conditions deviate from those limits [@osha-psm-small-business].
+
 ### Block Flow Diagram (BFD)
 
 ```

@@ -83,6 +83,8 @@ SUGAR TIMELINE
 
 ## Sugarcane (*Saccharum officinarum*): Biology and Chemistry
 
+Crushing the cane stalk extracts a juice whose soluble solids consist mainly of sucrose and reducing sugars [@fao-sugarcane-feeding-manual].
+
 ### Taxonomy and Genetics
 
 ```

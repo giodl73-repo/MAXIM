@@ -21,6 +21,11 @@ updated: null
 
 ## The Product Design Spectrum: From Helpful to Harmful
 
+The FTC staff report documents interfaces that obscure terms or make
+cancellation hard. These cases help distinguish reducing effort for the
+user from adding barriers to a choice.
+[@ftcDarkPatternsReport].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    PRODUCT BEHAVIORAL DESIGN SPECTRUM                       │

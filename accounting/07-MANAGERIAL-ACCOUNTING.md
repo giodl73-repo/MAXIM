@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Managerial accounting provides financial and operational information to
+internal decision makers for planning, control, and evaluation
+[@openstaxManagerialAccounting, §1.2].
+
 Managerial accounting is the **forward-looking, internal** discipline that turns the cost
 data of file 06 into plans (budgets), control (variance analysis), internal pricing
 (transfer pricing), and discrete decisions (relevant costs, capital budgeting). It has no

@@ -4,7 +4,7 @@
   "registry_id": "maxim-epigraphy-source-corpus",
   "fletches": [
     {
-      "id": "maxim.epigraphy.source-corpus.pebble",
+      "id": "maxim.epigraphy.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-epigraphy-source-corpus",
+          "to": "maxim.epigraphy.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-source-corpus.json",
             "module": "epigraphy",
+            "guide": "epigraphy/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.epigraphy.ancient-near-east.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "epigraphy",
+            "guide": "epigraphy/01-ANCIENT-NEAR-EAST.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.epigraphy.greek-latin.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "epigraphy",
+            "guide": "epigraphy/02-GREEK-LATIN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.epigraphy.egyptian.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "epigraphy",
+            "guide": "epigraphy/03-EGYPTIAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.epigraphy.decipherment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "epigraphy",
+            "guide": "epigraphy/04-DECIPHERMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.epigraphy.runic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "epigraphy",
+            "guide": "epigraphy/05-RUNIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.epigraphy.mesoamerican.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "epigraphy",
+            "guide": "epigraphy/06-MESOAMERICAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.epigraphy.indus-undeciphered.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "epigraphy",
+            "guide": "epigraphy/07-INDUS-UNDECIPHERED.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.epigraphy.medieval.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "epigraphy",
+            "guide": "epigraphy/08-MEDIEVAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.epigraphy.modern-methods.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "epigraphy",
+            "guide": "epigraphy/09-MODERN-METHODS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "epigraphy",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.source-corpus.pebble",
+          "to": "maxim.epigraphy.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "epigraphy",
             "guide": "epigraphy/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.epigraphy.overview.pebble",
+      "id": "maxim.epigraphy.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.overview.view",
+          "to": "maxim.epigraphy.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "epigraphy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.epigraphy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-overview.json",
-            "module": "epigraphy",
+            "guide": "epigraphy/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-epigraphy-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.source-corpus.pebble",
+          "to": "maxim.epigraphy.ancient-near-east.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "epigraphy",
             "guide": "epigraphy/01-ANCIENT-NEAR-EAST.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.epigraphy.ancient-near-east.pebble",
+      "id": "maxim.epigraphy.ancient-near-east.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.ancient-near-east.view",
+          "to": "maxim.epigraphy.ancient-near-east.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "epigraphy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.epigraphy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-ancient-near-east.json",
-            "module": "epigraphy",
+            "guide": "epigraphy/01-ANCIENT-NEAR-EAST.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-epigraphy-ancient-near-east.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.source-corpus.pebble",
+          "to": "maxim.epigraphy.greek-latin.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "epigraphy",
             "guide": "epigraphy/02-GREEK-LATIN.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.epigraphy.greek-latin.pebble",
+      "id": "maxim.epigraphy.greek-latin.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.greek-latin.view",
+          "to": "maxim.epigraphy.greek-latin.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "epigraphy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.epigraphy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-greek-latin.json",
-            "module": "epigraphy",
+            "guide": "epigraphy/02-GREEK-LATIN.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-epigraphy-greek-latin.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.source-corpus.pebble",
+          "to": "maxim.epigraphy.egyptian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "epigraphy",
             "guide": "epigraphy/03-EGYPTIAN.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.epigraphy.egyptian.pebble",
+      "id": "maxim.epigraphy.egyptian.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.egyptian.view",
+          "to": "maxim.epigraphy.egyptian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "epigraphy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.epigraphy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-egyptian.json",
-            "module": "epigraphy",
+            "guide": "epigraphy/03-EGYPTIAN.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-epigraphy-egyptian.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.source-corpus.pebble",
+          "to": "maxim.epigraphy.decipherment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "epigraphy",
             "guide": "epigraphy/04-DECIPHERMENT.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.epigraphy.decipherment.pebble",
+      "id": "maxim.epigraphy.decipherment.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.decipherment.view",
+          "to": "maxim.epigraphy.decipherment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "epigraphy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.epigraphy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-decipherment.json",
-            "module": "epigraphy",
+            "guide": "epigraphy/04-DECIPHERMENT.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-epigraphy-decipherment.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.source-corpus.pebble",
+          "to": "maxim.epigraphy.runic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "epigraphy",
             "guide": "epigraphy/05-RUNIC.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.epigraphy.runic.pebble",
+      "id": "maxim.epigraphy.runic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.runic.view",
+          "to": "maxim.epigraphy.runic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "epigraphy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.epigraphy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-runic.json",
-            "module": "epigraphy",
+            "guide": "epigraphy/05-RUNIC.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-epigraphy-runic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.source-corpus.pebble",
+          "to": "maxim.epigraphy.mesoamerican.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "epigraphy",
             "guide": "epigraphy/06-MESOAMERICAN.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.epigraphy.mesoamerican.pebble",
+      "id": "maxim.epigraphy.mesoamerican.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.mesoamerican.view",
+          "to": "maxim.epigraphy.mesoamerican.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "epigraphy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.epigraphy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-mesoamerican.json",
-            "module": "epigraphy",
+            "guide": "epigraphy/06-MESOAMERICAN.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-epigraphy-mesoamerican.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.source-corpus.pebble",
+          "to": "maxim.epigraphy.indus-undeciphered.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "epigraphy",
             "guide": "epigraphy/07-INDUS-UNDECIPHERED.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.epigraphy.indus-undeciphered.pebble",
+      "id": "maxim.epigraphy.indus-undeciphered.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.indus-undeciphered.view",
+          "to": "maxim.epigraphy.indus-undeciphered.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "epigraphy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.epigraphy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-indus-undeciphered.json",
-            "module": "epigraphy",
+            "guide": "epigraphy/07-INDUS-UNDECIPHERED.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-epigraphy-indus-undeciphered.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.source-corpus.pebble",
+          "to": "maxim.epigraphy.medieval.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "epigraphy",
             "guide": "epigraphy/08-MEDIEVAL.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.epigraphy.medieval.pebble",
+      "id": "maxim.epigraphy.medieval.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.medieval.view",
+          "to": "maxim.epigraphy.medieval.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "epigraphy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.epigraphy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-medieval.json",
-            "module": "epigraphy",
+            "guide": "epigraphy/08-MEDIEVAL.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-epigraphy-medieval.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.source-corpus.pebble",
+          "to": "maxim.epigraphy.modern-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "epigraphy",
             "guide": "epigraphy/09-MODERN-METHODS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.epigraphy.modern-methods.pebble",
+      "id": "maxim.epigraphy.modern-methods.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.epigraphy.modern-methods.view",
+          "to": "maxim.epigraphy.modern-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "epigraphy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.epigraphy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-epigraphy-modern-methods.json",
-            "module": "epigraphy",
+            "guide": "epigraphy/09-MODERN-METHODS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-epigraphy-modern-methods.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

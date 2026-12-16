@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DOUBLE-DESCENT.md or promote .proof/backfill/sources/machine-learning-theory/proof-source/07-DOUBLE-DESCENT.source.md after review"
 proof_original: "07-DOUBLE-DESCENT.md"
+proof_repair_command: "proof backfill 07-DOUBLE-DESCENT.md --output-source .proof/backfill/sources/machine-learning-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Double descent (Belkin et al. 2019, Hastie et al. 2019) is the empirical and the
 ---
 
 ## The Interpolation Threshold
+
+Belkin and colleagues use the interpolation threshold to mark the capacity at which a model can fit the training data, and report examples where test risk falls again beyond that threshold [@mlt-belkin-descent].
 
 ```
 KEY DEFINITIONS

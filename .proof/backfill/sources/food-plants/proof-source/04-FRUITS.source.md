@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-FRUITS.md or promote .proof/backfill/sources/food-plants/proof-source/04-FRUITS.source.md after review"
 proof_original: "04-FRUITS.md"
+proof_repair_command: "proof backfill 04-FRUITS.md --output-source .proof/backfill/sources/food-plants/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -95,6 +98,8 @@ ACCESSORY FRUITS (receptacle tissue contributes)
 ---
 
 ## Apple: From Kazakhstan to the World
+
+The Central Asian wild apple *Malus sieversii* is the primary progenitor of cultivated apples. Wild populations retain genetic variation relevant to conservation and breeding [@wild-apple-progenitor].
 
 ### Origin and Wild Ancestor
 

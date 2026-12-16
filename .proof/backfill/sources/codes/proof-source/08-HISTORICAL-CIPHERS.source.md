@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-HISTORICAL-CIPHERS.md or promote .proof/backfill/sources/codes/proof-source/08-HISTORICAL-CIPHERS.source.md after review"
 proof_original: "08-HISTORICAL-CIPHERS.md"
+proof_repair_command: "proof backfill 08-HISTORICAL-CIPHERS.md --output-source .proof/backfill/sources/codes/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -264,6 +267,8 @@ Used by the Imperial German Army in the final months of WWI. Combines substituti
 ---
 
 ## One-Time Pad / Vernam Cipher (1917)
+
+Shannon’s definition of perfect secrecy requires the ciphertext to leave the probability distribution over possible messages unchanged. A one-time pad achieves this under its assumptions, including a uniformly random key independent of the message and used only once [@shannon1949-secrecy, section 10].
 
 The **only provably secure cipher**. Gilbert Vernam's 1917 patent; Claude Shannon proved its perfect secrecy in 1949.
 

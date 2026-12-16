@@ -69,6 +69,10 @@ min/max → heap. The right structure is the one whose contract matches your que
 
 ## Layer 1: Heaps (the priority-queue engine)
 
+A binary min-heap orders each parent before its children by key. The minimum
+is at the root, even though keys in different branches need not be sorted
+relative to each other [@mitIntroAlgorithms, Lecture 8].
+
 A binary heap is a complete binary tree (stored in an array) with the heap property:
 parent ≤ children (min-heap). It is the standard priority queue.
 

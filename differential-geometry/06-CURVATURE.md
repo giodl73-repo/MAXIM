@@ -54,6 +54,10 @@ Curvature measures how much a Riemannian manifold deviates from being flat. The 
 
 ## The Riemann Curvature Tensor
 
+The curvature tensor compares the two orders of covariant
+differentiation, correcting for the Lie bracket of the differentiating
+fields [@leeRiemannianManifolds, Curvature].
+
 **Definition**: The curvature measures the failure of parallel transport around infinitesimal loops:
 
 ```

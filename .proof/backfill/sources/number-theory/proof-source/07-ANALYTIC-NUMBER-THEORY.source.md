@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ANALYTIC-NUMBER-THEORY.md or promote .proof/backfill/sources/number-theory/proof-source/07-ANALYTIC-NUMBER-THEORY.source.md after review"
 proof_original: "07-ANALYTIC-NUMBER-THEORY.md"
+proof_repair_command: "proof backfill 07-ANALYTIC-NUMBER-THEORY.md --output-source .proof/backfill/sources/number-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -88,6 +91,8 @@ KEY IDENTITY:
 ---
 
 ## The Riemann Zeta Function
+
+In the half-plane Re(s) > 1, the zeta series equals the Euler product of reciprocal factors over primes [@dlmfZetaDefinitions, §25.2].
 
 ### Definition and Euler Product
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 16-CORE-ALLOC-STD-PANIC-AND-PLATFORM-LAYERS.md or promote .proof/backfill/sources/rust-architecture/proof-source/16-CORE-ALLOC-STD-PANIC-AND-PLATFORM-LAYERS.source.md after review"
 proof_original: "16-CORE-ALLOC-STD-PANIC-AND-PLATFORM-LAYERS.md"
+proof_repair_command: "proof backfill 16-CORE-ALLOC-STD-PANIC-AND-PLATFORM-LAYERS.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/16-CORE-ALLOC-STD-PANIC-AND-PLATFORM-LAYERS.md
 canonical_path: rust-architecture/16-CORE-ALLOC-STD-PANIC-AND-PLATFORM-LAYERS.md
-backsource_ids: [proof-backfill:rust-architecture:16-core-alloc-std-platform]
+backsource_ids: [proof-backfill:rust-architecture:16-core-alloc-std-platform, git-history:rust-architecture:16-core-alloc-std-platform]
 concepts: [core, alloc, std, no_std, lang items, panic runtime, global allocator, platform abstraction]
 root_concepts: [standard library]
 index_roles: [guide, root-concept]
@@ -74,6 +77,8 @@ The stable contract is the public library API marked stable. The implementation 
 ---
 
 ## `core`: The Freestanding Base
+
+A `no_std` crate can use heap-backed types from `alloc` on targets with suitable allocator support. `alloc` supplies types such as `Box`, `Vec`, and `String` [@rustAlloc].
 
 `core` is the Rust library you get when there is no heap and no operating system. It is not a miniature `std`; it is the semantic substrate for Rust programs.
 

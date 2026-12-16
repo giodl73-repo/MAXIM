@@ -52,6 +52,8 @@ Result determines:
 
 ## Nucleation in Solidification
 
+A mold wall or a suspended particle can provide a site for heterogeneous nucleation, reducing the energy barrier compared with homogeneous nucleation [@mp-nptel-nucleation].
+
 ### Undercooling and Nucleation
 
 ```

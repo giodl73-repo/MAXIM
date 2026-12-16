@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-EMBODIED-COGNITION.md or promote .proof/backfill/sources/philosophy-of-mind/proof-source/08-EMBODIED-COGNITION.source.md after review"
 proof_original: "08-EMBODIED-COGNITION.md"
+proof_repair_command: "proof backfill 08-EMBODIED-COGNITION.md --output-source .proof/backfill/sources/philosophy-of-mind/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ updated: null
 ---
 
 ## The Classical Cognitive Science Target
+
+Embodied approaches to cognition ask how the body’s capacities and interactions with its surroundings contribute to cognitive processes [@philmind-sep-embodied-cognition].
 
 ```
 GOFAI: GOOD OLD-FASHIONED AI (Haugeland's term)

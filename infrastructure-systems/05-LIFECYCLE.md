@@ -62,6 +62,8 @@ ISO 55000 CORE CONCEPTS:
 
 ## Asset Inventory and Register
 
+An asset management system connects information about assets and their condition to agency performance goals and investment decisions [@fhwa-transportation-asset-management].
+
 ```
 ASSET REGISTER REQUIREMENTS
 ==============================

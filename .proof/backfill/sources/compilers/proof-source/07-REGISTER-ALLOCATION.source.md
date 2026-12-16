@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-REGISTER-ALLOCATION.md or promote .proof/backfill/sources/compilers/proof-source/07-REGISTER-ALLOCATION.source.md after review"
 proof_original: "07-REGISTER-ALLOCATION.md"
+proof_repair_command: "proof backfill 07-REGISTER-ALLOCATION.md --output-source .proof/backfill/sources/compilers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -179,6 +182,8 @@ deep loop is paid every iteration, so allocators weight use/def counts by `10^de
 ---
 
 ## Linear Scan — The JIT Allocator
+
+Poletto and Sarkar’s allocator processes live intervals in order of their start points. Intervals that end before the next interval starts are removed from the active set, making their registers available again [@poletto-sarkar-linear-scan, section 3].
 
 Graph coloring is too slow for a JIT compiling on the program's critical path.
 Linear scan (Poletto-Sarkar, 1999) abandons the graph for a single sweep over live

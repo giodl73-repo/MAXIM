@@ -108,6 +108,8 @@ A **vector space** V over field F satisfies:
 
 ## 2. Matrices as Linear Maps
 
+A matrix with independent columns maps distinct coefficient vectors to distinct outputs. In least squares this gives a unique minimizing coefficient vector, even when the target is outside the column space [@illinoisLeastSquares].
+
 ### 2.1 The Fundamental View
 
 ```

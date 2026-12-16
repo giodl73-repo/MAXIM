@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-RUSSIA-RUTHENIAN.md or promote .proof/backfill/sources/historical-geography/proof-source/10-RUSSIA-RUTHENIAN.source.md after review"
 proof_original: "10-RUSSIA-RUTHENIAN.md"
+proof_repair_command: "proof backfill 10-RUSSIA-RUTHENIAN.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Kievan Rus to Muscovy — Russia's Medieval Arc
 
 ## The Big Picture
+
+Christianity reached parts of Kyivan Rus before its official adoption under Volodymyr in the late tenth century [@historical-geography-source-10].
 
 ```
 EASTERN EUROPE — RIVER NETWORKS, TRADE ROUTES, POLITICAL CONTROL

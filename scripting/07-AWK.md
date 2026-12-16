@@ -23,6 +23,8 @@ updated: null
 
 ## The Text-Processing Tool Landscape
 
+By default, awk separates fields at runs of whitespace within a record [@scripting-source-07].
+
 ```
 Unix text-processing tool space — by capability level:
 

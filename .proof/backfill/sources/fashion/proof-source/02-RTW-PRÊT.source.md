@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-RTW-PRÊT.md or promote .proof/backfill/sources/fashion/proof-source/02-RTW-PRÊT.source.md after review"
 proof_original: "02-RTW-PRÊT.md"
+proof_repair_command: "proof backfill 02-RTW-PRÊT.md --output-source .proof/backfill/sources/fashion/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ updated: null
 ---
 
 ## Historical Development of Ready-to-Wear
+
+Yves Saint Laurent opened the Rive Gauche ready-to-wear boutique in 1966, bringing a couture designer’s line to a retail boutique [@ysl-rive-gauche].
 
 ### Pre-History: Standardized Clothing
 

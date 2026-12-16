@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/geochemistry/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/geochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ SUBDISCIPLINES
 ---
 
 ## Goldschmidt Classification
+
+Goldschmidt’s scheme groups elements by the phases with which they tend to associate, such as silicates, metal, sulfides, or gases [@usgs-goldschmidt].
 
 Victor Goldschmidt's 1937 classification places elements into four groups based on their affinity for different chemical phases during planetary differentiation:
 

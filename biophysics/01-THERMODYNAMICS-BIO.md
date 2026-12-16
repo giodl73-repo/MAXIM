@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Coupling an unfavorable cellular reaction to favorable ATP hydrolysis can make the combined process thermodynamically favorable [@openstax-atp].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │              BIOLOGICAL THERMODYNAMICS LANDSCAPE                         │

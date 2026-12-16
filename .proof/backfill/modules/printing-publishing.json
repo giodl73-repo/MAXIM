@@ -39,9 +39,10 @@
       "printing-publishing/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-printing-publishing-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-printing-publishing-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-printing-publishing-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-printing-publishing-source-corpus.mdport.json",
+    "mdport_pack_sections": 109,
     "guide_packs": [
       ".mdport/packs/maxim-printing-publishing-overview.mdport.json",
       ".mdport/packs/maxim-printing-publishing-ancient-writing-materials.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-printing-publishing-book-trade-history.mdport.json",
       ".mdport/packs/maxim-printing-publishing-digital-publishing.mdport.json"
     ],
+    "guide_pack_sections": {
+      "printing-publishing/00-OVERVIEW.md": 9,
+      "printing-publishing/01-ANCIENT-WRITING-MATERIALS.md": 15,
+      "printing-publishing/02-PAPER-TECHNOLOGY.md": 11,
+      "printing-publishing/03-MOVABLE-TYPE-EAST-ASIA.md": 11,
+      "printing-publishing/04-GUTENBERG-REVOLUTION.md": 11,
+      "printing-publishing/05-PRINT-TRADE-SPREAD.md": 10,
+      "printing-publishing/06-NEWSPAPERS-PERIODICALS.md": 11,
+      "printing-publishing/07-INDUSTRIAL-PRINTING.md": 11,
+      "printing-publishing/08-BOOK-TRADE-HISTORY.md": 10,
+      "printing-publishing/09-DIGITAL-PUBLISHING.md": 10
+    },
     "fletch_registry": ".fletch/registries/maxim-printing-publishing-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

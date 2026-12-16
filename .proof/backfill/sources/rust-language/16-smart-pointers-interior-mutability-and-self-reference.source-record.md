@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/16-smart-pointers-interior-mutability-and-self-reference.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/16-smart-pointers-interior-mutability-and-self-reference.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:16-smart-pointers-interior-mutability-and-self-reference]
 concepts: [Box, Rc, Arc, Weak, Cell, RefCell, UnsafeCell, Cow, interior mutability, self-reference]
 root_concepts: [smart pointers, interior mutability]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

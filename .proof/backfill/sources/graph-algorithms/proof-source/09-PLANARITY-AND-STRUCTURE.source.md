@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PLANARITY-AND-STRUCTURE.md or promote .proof/backfill/sources/graph-algorithms/proof-source/09-PLANARITY-AND-STRUCTURE.source.md after review"
 proof_original: "09-PLANARITY-AND-STRUCTURE.md"
+proof_repair_command: "proof backfill 09-PLANARITY-AND-STRUCTURE.md --output-source .proof/backfill/sources/graph-algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ decompositional (treewidth) — unified at the bottom by the graph-minors theory
 ---
 
 ## Euler's Formula — The Backbone of Planar Graphs
+
+For a connected plane graph, Euler’s formula counts the unbounded region as a face alongside the bounded regions [@mitCountingText, planar graphs].
 
 For any **connected planar** graph drawn without crossings, with V vertices, E
 edges, and F faces (regions, including the unbounded outer one):

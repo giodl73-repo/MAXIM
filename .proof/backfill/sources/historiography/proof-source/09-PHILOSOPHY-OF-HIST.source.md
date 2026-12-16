@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PHILOSOPHY-OF-HIST.md or promote .proof/backfill/sources/historiography/proof-source/09-PHILOSOPHY-OF-HIST.source.md after review"
 proof_original: "09-PHILOSOPHY-OF-HIST.md"
+proof_repair_command: "proof backfill 09-PHILOSOPHY-OF-HIST.md --output-source .proof/backfill/sources/historiography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ PHILOSOPHY OF HISTORY: TWO BRANCHES
 ---
 
 ## Causation in History
+
+The covering-law model sought to explain events by subsuming them under general laws. Later accounts have given greater attention to the roles of agents, mechanisms, and contingent circumstances [@sep-history].
 
 Historical causation is not the same as physical causation. A physical law says: given conditions C, event E always follows. Historical explanations rarely invoke general laws; they cite specific conditions and mechanisms:
 

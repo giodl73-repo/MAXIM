@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CONNECTIONS.md or promote .proof/backfill/sources/differential-geometry/proof-source/05-CONNECTIONS.source.md after review"
 proof_original: "05-CONNECTIONS.md"
+proof_repair_command: "proof backfill 05-CONNECTIONS.md --output-source .proof/backfill/sources/differential-geometry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -150,6 +153,10 @@ A connection has an associated **torsion tensor**:
 ---
 
 ## Levi-Civita Connection
+
+A Riemannian metric determines a unique connection on the tangent
+bundle that preserves the metric and has zero torsion
+[@leeRiemannianManifolds, The Levi-Civita Connection].
 
 **Fundamental theorem of Riemannian geometry**: On a Riemannian manifold (M,g), there exists a unique connection nabla that is:
 1. **Torsion-free**: nabla_X Y - nabla_Y X = [X,Y]

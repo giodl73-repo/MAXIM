@@ -74,6 +74,8 @@ enzyme only accelerates reactions that are already thermodynamically allowed.
 
 ## How Catalysis Works — The Active Site
 
+An enzyme lowers the activation energy for a reaction. It changes the rate of approach to equilibrium while leaving the equilibrium position unchanged [@openstaxBioEnzymes].
+
 ```
 +------------------------------------------------------------------------+
 |   ENZYME (E) + SUBSTRATE (S)  ->  ES complex  ->  E + PRODUCT (P)      |

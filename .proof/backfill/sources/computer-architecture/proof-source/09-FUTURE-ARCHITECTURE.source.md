@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-FUTURE-ARCHITECTURE.md or promote .proof/backfill/sources/computer-architecture/proof-source/09-FUTURE-ARCHITECTURE.source.md after review"
 proof_original: "09-FUTURE-ARCHITECTURE.md"
+proof_repair_command: "proof backfill 09-FUTURE-ARCHITECTURE.md --output-source .proof/backfill/sources/computer-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -115,6 +118,8 @@ The most immediately impactful trend. Instead of designing one monolithic die, b
 ---
 
 ## CXL: Compute Express Link
+
+A CXL Type 3 device supports CXL.io for functions such as configuration and CXL.mem for host access to device-attached memory. The Linux kernel documentation distinguishes this device class from accelerators that also use CXL.cache [@linux-cxl-devices, CXL Device Types].
 
 CXL (Compute Express Link) is a PCIe 5.0-based open interconnect standard enabling cache-coherent memory and device expansion.
 

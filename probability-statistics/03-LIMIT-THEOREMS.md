@@ -117,7 +117,9 @@ Requires only E|X_1| < inf. The proof uses truncation and characteristic functio
 
 ## Central Limit Theorem
 
-**Setup**: X_1, X_2, ... i.i.d. with E[X_1] = mu, Var(X_1) = sigma^2 < inf.
+**Setup**: X_1, X_2, ... i.i.d. with E[X_1] = mu and
+0 < Var(X_1) = sigma^2 < inf. Positive variance is needed for the
+standardization. [@knillProbability, ch. 2]
 
 **CLT**:
 
@@ -147,7 +149,8 @@ Requires only E|X_1| < inf. The proof uses truncation and characteristic functio
 
   phi_{S_n}(t) = [1 - t^2/(2n) + o(1/n)]^n  ->  e^{-t^2/2}
 
-  And e^{-t^2/2} is the CF of Normal(0,1). QED.
+  The limit e^{-t^2/2} is the CF of Normal(0,1).
+  Levy's continuity theorem gives convergence in distribution.
 ```
 
 **What the CLT says geometrically**: No matter what shape the original distribution has, summing n i.i.d. copies and centering/scaling produces something that looks increasingly Normal. The Normal is the attractor of the convolution semigroup.
@@ -156,21 +159,17 @@ Requires only E|X_1| < inf. The proof uses truncation and characteristic functio
 
 ## Berry-Esseen Theorem — Quantifying CLT Error
 
-The CLT says convergence happens; Berry-Esseen says how fast:
+For the i.i.d. setup above, the Berry–Esseen inequality bounds the
+maximum absolute CDF error. Shevtsova's bound makes 0.4748 a valid
+choice of C. [@shevtsova2011berry, theorem 2]
 
 ```
-  If E|X_1|^3 = rho < inf, then:
+  Let S_n = sqrt(n) (X_bar_n - mu) / sigma.
+  If E|X_1 - mu|^3 = rho < inf, then:
 
   sup_x |P(S_n <= x) - Phi(x)| <= C * rho / (sigma^3 * sqrt(n))
 
-  Where C is a universal constant (best known: C < 0.4748).
-
-  Rate: O(1/sqrt(n)).
-
-  For n=100 with typical distributions: error ~ 0.05 or less.
-  For n=1000: error ~ 0.015.
-
-  This quantifies when CLT-based confidence intervals are accurate.
+  For a fixed summand law, the bound decreases as 1/sqrt(n).
 ```
 
 ---
@@ -469,13 +468,17 @@ The MIT TCS background makes this precise:
 ## Common Confusion Points
 
 **"The CLT says everything is Normal."**
-The CLT applies to *sums* (or means) of many i.i.d. terms with finite variance. Individual observations need not be Normal. The sum of 30+ Poisson, exponential, or binomial r.v.s will be approximately Normal; a single observation will not be.
+The i.i.d. CLT describes the limit for a standardized sum or mean.
+Approximation quality at a particular sample size depends on the summand
+distribution. [@knillProbability, ch. 2] [@shevtsova2011berry, theorem 2]
 
 **"Strong LLN is strictly stronger than weak LLN."**
 Yes: a.s. convergence implies convergence in probability, but not vice versa. The distinction matters for dependent observations and processes — a sample path that converges a.s. is qualitatively different from one that merely converges in probability.
 
-**"The Berry-Esseen rate means CLT is slow."**
-O(1/sqrt(n)) is actually quite fast in practice. For n=100, the CLT approximation is accurate to within ~5% in the tails. For n=1000, it's ~1.5%. The bound is worst-case; for symmetric distributions the error is often much smaller.
+**"A CDF error bound gives a relative tail error bound."**
+For equally likely −1 and +1 summands, rho/sigma^3 = 1, so at n = 100
+the bound is 0.04748 in absolute CDF probability. The same absolute
+error can be large relative to a rare tail probability.
 
 **"Slutsky applies to any sequence."**
 The c in Slutsky must be a constant, not a random variable. If Y_n -d-> Y for a non-degenerate random variable Y, you cannot simply write X_n + Y_n -d-> X + Y (this would need joint convergence of (X_n, Y_n)).

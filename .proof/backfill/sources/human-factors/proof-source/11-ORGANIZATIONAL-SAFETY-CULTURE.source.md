@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-ORGANIZATIONAL-SAFETY-CULTURE.md or promote .proof/backfill/sources/human-factors/proof-source/11-ORGANIZATIONAL-SAFETY-CULTURE.source.md after review"
 proof_original: "11-ORGANIZATIONAL-SAFETY-CULTURE.md"
+proof_repair_command: "proof backfill 11-ORGANIZATIONAL-SAFETY-CULTURE.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/11-ORGANIZATIONAL-SAFETY-CULTURE.md
 canonical_path: human-factors/11-ORGANIZATIONAL-SAFETY-CULTURE.md
-backsource_ids: [proof-backfill:human-factors:11-organizational-safety-culture]
+backsource_ids: [proof-backfill:human-factors:11-organizational-safety-culture, git-history:human-factors:11-organizational-safety-culture]
 concepts: [safety-culture, high-reliability-organizations, just-culture, safety-i-safety-ii, resilience-engineering, reporting-systems, normalization-of-deviance]
 root_concepts: [organizational-safety-culture]
 index_roles: [guide, root-concept]
@@ -89,6 +92,8 @@ usually makes the organization *less* safe while the number improves.
 ---
 
 ## 1. High-Reliability Organizations (HRO)
+
+In high-reliability organizations, sensitivity to everyday operations helps teams notice emerging problems, and deference to expertise brings frontline knowledge into the response [@ahrq-high-reliability].
 
 Some organizations — aircraft carriers, air-traffic control, some power grids — run hazardous
 technology with **far fewer accidents than expected**. The Berkeley HRO researchers (La Porte,

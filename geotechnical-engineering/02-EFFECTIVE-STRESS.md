@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In saturated soil, effective normal stress is total normal stress minus pore-water pressure [@fhwa-soils-foundations-vol1].
+
 Effective stress is the single most important concept in soil mechanics. Everything that matters about a soil — its strength, its compressibility, its tendency to consolidate — is governed by the effective stress acting between soil particles, not by the total stress applied from above. Understanding pore water pressure and its relationship to effective stress is the key to understanding why soils behave as they do.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-LEGUMES.md or promote .proof/backfill/sources/food-plants/proof-source/02-LEGUMES.source.md after review"
 proof_original: "02-LEGUMES.md"
+proof_repair_command: "proof backfill 02-LEGUMES.md --output-source .proof/backfill/sources/food-plants/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -87,6 +90,8 @@ KEY CROPS:
 ---
 
 ## Nitrogen Fixation: The Chemistry
+
+Most legumes form a symbiosis with rhizobia. The bacteria live in root nodules, where they convert atmospheric nitrogen into a form the plants can use [@ahdb-rhizobia-fixation].
 
 This is the most important biochemical pathway in agriculture. Most crop plants cannot access atmospheric N₂ directly. Legumes have a bacterial partner that does.
 

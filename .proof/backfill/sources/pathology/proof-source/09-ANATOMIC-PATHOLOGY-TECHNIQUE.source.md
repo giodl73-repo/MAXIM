@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-ANATOMIC-PATHOLOGY-TECHNIQUE.md or promote .proof/backfill/sources/pathology/proof-source/09-ANATOMIC-PATHOLOGY-TECHNIQUE.source.md after review"
 proof_original: "09-ANATOMIC-PATHOLOGY-TECHNIQUE.md"
+proof_repair_command: "proof backfill 09-ANATOMIC-PATHOLOGY-TECHNIQUE.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/09-ANATOMIC-PATHOLOGY-TECHNIQUE.md
 canonical_path: pathology/09-ANATOMIC-PATHOLOGY-TECHNIQUE.md
-backsource_ids: [proof-backfill:pathology:09-anatomic-pathology-technique]
+backsource_ids: [proof-backfill:pathology:09-anatomic-pathology-technique, git-history:pathology:09-anatomic-pathology-technique]
 concepts: [gross-examination, fixation-and-processing, microtomy, staining-principles, immunohistochemistry-substrate, frozen-section, cytology-preparation, molecular-and-digital-substrate]
 root_concepts: [anatomic-pathology-technique]
 index_roles: [guide, root-concept]
@@ -80,6 +83,8 @@ personal-specimen interpretation, never forensic/legal advice.*
 ---
 
 ## The Big Picture: The Slide Is a Lossy, Irreversible Compile of the Specimen
+
+In routine surgical pathology, paraffin-embedded tissue can be cut into thin sections and mounted on glass slides for microscopy [@pathology-source-09].
 
 The novice mental model is "cut a piece, put it on glass, look at it." The expert model is
 a **staged, lossy, largely irreversible compilation**: a large three-dimensional biological

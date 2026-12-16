@@ -59,6 +59,8 @@ Two questions that look similar but are distinct: (1) What is causation? (2) Wha
 
 ## Hempel's Deductive-Nomological (DN) Model
 
+In the deductive-nomological model, the explanandum follows deductively from premises that include at least one law essential to the derivation [@philsci-sep-explanation].
+
 ### The Model
 
 Carl Hempel (1948, with Oppenheim) proposed that scientific explanation is deduction from laws plus initial conditions:

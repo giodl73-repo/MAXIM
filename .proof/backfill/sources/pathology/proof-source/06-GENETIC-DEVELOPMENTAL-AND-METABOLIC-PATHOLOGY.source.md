@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-GENETIC-DEVELOPMENTAL-AND-METABOLIC-PATHOLOGY.md or promote .proof/backfill/sources/pathology/proof-source/06-GENETIC-DEVELOPMENTAL-AND-METABOLIC-PATHOLOGY.source.md after review"
 proof_original: "06-GENETIC-DEVELOPMENTAL-AND-METABOLIC-PATHOLOGY.md"
+proof_repair_command: "proof backfill 06-GENETIC-DEVELOPMENTAL-AND-METABOLIC-PATHOLOGY.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/06-GENETIC-DEVELOPMENTAL-AND-METABOLIC-PATHOLOGY.md
 canonical_path: pathology/06-GENETIC-DEVELOPMENTAL-AND-METABOLIC-PATHOLOGY.md
-backsource_ids: [proof-backfill:pathology:06-genetic-developmental-and-metabolic-pathology]
+backsource_ids: [proof-backfill:pathology:06-genetic-developmental-and-metabolic-pathology, git-history:pathology:06-genetic-developmental-and-metabolic-pathology]
 concepts: [genetic-disorder-classes, mutation-to-lesion, inborn-errors, storage-diseases, malformation-mechanisms, genotype-phenotype]
 root_concepts: [genetic-pathology]
 index_roles: [guide, root-concept]
@@ -61,6 +64,8 @@ mechanism; the catalog is `disease/` and the gene mechanism is `genomics/`.*
 ---
 
 ## The Big Picture: A Lesion Is a Genotype (or a Developmental Error) Compiled Into Tissue
+
+Phenylalanine hydroxylase helps metabolize phenylalanine, and reduced enzyme activity can cause phenylketonuria [@pathology-source-06].
 
 The novice mental model is "genetic disease = a bad gene → a sick person." The expert model is
 a **causal compilation**: a change in the genome (or an error during development) alters a

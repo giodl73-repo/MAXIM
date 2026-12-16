@@ -21,6 +21,8 @@ updated: null
 
 ## Laboratory Panels, Imaging Physics and Clinical Applications, Diagnostic Reasoning
 
+CT uses X-rays, while MRI and ultrasound produce images without ionizing radiation [@medicine-source-10].
+
 ---
 
 ## Big Picture: Diagnostics Stack

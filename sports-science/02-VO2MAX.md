@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Maximal oxygen uptake depends in part on the capacity of the heart and lungs to deliver oxygen to working muscles [@sports-science-source-02].
+
 Three physiological variables predict endurance performance: VO2max (oxygen ceiling), lactate threshold (the fraction of that ceiling you can sustain), and running/cycling economy (efficiency). Understanding what each is, what limits it, and how it's trained is the foundation of endurance sports science.
 
 ```

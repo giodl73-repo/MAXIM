@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-REHABILITATION.md or promote .proof/backfill/sources/sports-science/proof-source/09-REHABILITATION.source.md after review"
 proof_original: "09-REHABILITATION.md"
+proof_repair_command: "proof backfill 09-REHABILITATION.md --output-source .proof/backfill/sources/sports-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Injury, Rehabilitation, and Return-to-Play
 
 ## The Big Picture
+
+The Bern consensus treats return after injury as a continuum from participation to return to sport and then return to performance [@sports-science-source-09].
 
 Sports injury rehabilitation is applied tissue biology constrained by competitive timelines. The framework: understand how tissue heals, what the clinical injury spectrum looks like, and how to progress loading to restore function without re-injury. Return-to-sport decision-making is a probability problem — the goal is not zero risk (impossible) but acceptable, quantified risk.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Historical Landscape
 
+Inka khipus used knotted cords of cotton or alpaca fiber to record information [@rope-cordage-source-06].
+
 Rope is the oldest manufactured composite material. Every major civilization independently developed spinning and twisting techniques. The fundamental constraint — only plant and animal fibers available until 1938 — shaped everything: the maximum strength achievable, the maintenance requirements, and the strategic importance of fiber supply.
 
 ```

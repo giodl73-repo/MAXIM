@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-WIRELESS-STANDARDS.md or promote .proof/backfill/sources/telecommunications/proof-source/08-WIRELESS-STANDARDS.source.md after review"
 proof_original: "08-WIRELESS-STANDARDS.md"
+proof_repair_command: "proof backfill 08-WIRELESS-STANDARDS.md --output-source .proof/backfill/sources/telecommunications/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Wireless Standards — A Layered Guide
 
 ## The Big Picture
+
+The IEEE 802.11 family specifies wireless LAN behavior at the medium access control and physical layers [@telecommunications-source-08].
 
 Short-range wireless standards cover the space from Bluetooth earbuds to LoRa covering
 entire cities. Each standard occupies a distinct niche defined by range, power, and data rate.

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+The balance sheet reports assets, liabilities, and equity at a particular
+date. Equity is the residual after subtracting liabilities from assets
+[@secFinancialStatementGuide, Balance Sheets].
+
 The balance sheet is a **snapshot of the firm's state at one instant** — "as of Dec 31."
 It is the accounting equation made literal: everything the firm controls (assets) equals the
 claims against it (liabilities + equity). It is the **persistent state** of the ledger; the

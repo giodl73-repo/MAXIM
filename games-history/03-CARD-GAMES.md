@@ -119,6 +119,8 @@ DIRECT DESCENDANTS:
 
 ## Section 2: European Transformation — Suits and Courts
 
+The complete fifty-two-card Cloisters deck uses hunting-themed suits. Its imagery documents a European suit system different from the familiar hearts, diamonds, clubs, and spades [@metCloistersDeck].
+
 ### German Innovation: Stencil Printing
 
 The critical mechanical change that democratized cards: German cardmakers (~1400-1430) developed stencil printing techniques that reduced the cost of card manufacturing by roughly an order of magnitude. Before this, cards were hand-painted luxury objects (surviving Italian hand-painted tarot decks are museum pieces). After, a deck cost what a day's bread cost.

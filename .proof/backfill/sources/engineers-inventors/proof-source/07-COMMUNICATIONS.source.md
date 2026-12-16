@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-COMMUNICATIONS.md or promote .proof/backfill/sources/engineers-inventors/proof-source/07-COMMUNICATIONS.source.md after review"
 proof_original: "07-COMMUNICATIONS.md"
+proof_repair_command: "proof backfill 07-COMMUNICATIONS.md --output-source .proof/backfill/sources/engineers-inventors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ THE COMMUNICATIONS REVOLUTION: 1837–1950
 ---
 
 ## Samuel Morse (1791–1872) and Alfred Vail (1807–1859)
+
+The Library of Congress holds the outgoing paper tape from the May 24, 1844 demonstration, when Morse sent a message from Washington to Vail in Baltimore [@loc-first-telegraph-message].
 
 ### Bio Snapshot
 

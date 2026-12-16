@@ -61,6 +61,8 @@ EFFECTS ON NETWORK TV:
 
 ## CATV Origins — Community Antenna Television
 
+Early community antenna systems used a shared antenna to receive broadcast signals and distributed them by cable to subscribers in areas with poor reception [@rtv-fcc-catv].
+
 ```
 CATV (COMMUNITY ANTENNA TELEVISION) ORIGINS
 

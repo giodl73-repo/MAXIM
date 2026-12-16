@@ -50,6 +50,8 @@ CHALLENGE HIERARCHY:
 
 ## Solid-State Batteries
 
+A solid electrolyte must conduct ions and maintain contact with the electrodes. One manufacturing challenge is getting that material into gaps between cathode particles [@argonne-solid-state-batteries].
+
 ### Why Solid State?
 
 ```

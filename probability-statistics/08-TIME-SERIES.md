@@ -57,7 +57,10 @@ Time series analysis handles data where observations are ordered in time and may
 
 ## Stationarity
 
-**Strict stationarity**: The joint distribution of (Y_t, Y_{t+1}, ..., Y_{t+k}) is the same for all t and all k.
+Strict stationarity means that every finite joint distribution is invariant
+under a common shift of its time indices. Weak stationarity concerns only
+the first two moments and requires finite second moments
+[@mitTimeSeries2024, pp. 6–7].
 
 **Weak (covariance) stationarity**:
 

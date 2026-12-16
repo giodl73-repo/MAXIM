@@ -86,6 +86,8 @@ and backend implementation are part of the observation.
 
 ## PGO: Optimize for an Observed Workload
 
+Rustc's PGO workflow first builds an instrumented binary, collects profile data from representative runs, and then rebuilds using the profile. Keep a separate workload to check how well the gains generalize [@rustcPgo].
+
 Profile-guided optimization has three stages:
 
 ```

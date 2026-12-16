@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-MONOREPO-AND-MULTI-WORKSPACE-APPLICATION.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/14-MONOREPO-AND-MULTI-WORKSPACE-APPLICATION.source.md after review"
 proof_original: "14-MONOREPO-AND-MULTI-WORKSPACE-APPLICATION.md"
+proof_repair_command: "proof backfill 14-MONOREPO-AND-MULTI-WORKSPACE-APPLICATION.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/14-MONOREPO-AND-MULTI-WORKSPACE-APPLICATION.md
 canonical_path: rust-application-blueprints/14-MONOREPO-AND-MULTI-WORKSPACE-APPLICATION.md
-backsource_ids: [proof-backfill:rust-application-blueprints:14-monorepo-and-multi-workspace-application]
+backsource_ids: [proof-backfill:rust-application-blueprints:14-monorepo-and-multi-workspace-application, git-history:rust-application-blueprints:14-monorepo-and-multi-workspace-application]
 concepts: [monorepo, cargo workspace, multi-workspace, dependency graph, release train, repository ownership, affected testing]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -51,6 +54,8 @@ boundary. They often coincide, but they are not synonyms. A repository may hold
 one workspace, several workspaces, or Rust plus other build systems.
 
 ## One-Workspace Layout
+
+A workspace shares its root `Cargo.lock` and, by default, its target directory. That gives the collection of packages a common resolution and build location even when packages are released separately [@cargoWorkspaces].
 
 ```
 platform/

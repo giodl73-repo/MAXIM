@@ -54,6 +54,8 @@ DIGITAL HISTORY TOOLKIT
 
 ## Text Mining and Computational Reading
 
+Topic modeling can surface patterns worth investigating across a collection. Researchers still need to interpret the word groups and examine the passages that contribute to them [@indiana-text-analysis].
+
 ### The N-Gram Viewer and Distant Reading
 
 Google Books Ngram Viewer (Michel et al., Science, 2011): popularized "culturomics" -- the study of cultural trends through word frequency in digitized books:

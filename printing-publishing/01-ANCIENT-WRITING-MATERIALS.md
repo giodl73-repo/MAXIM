@@ -74,6 +74,8 @@ Paper            |  MED    |   YES    |  LOW  |    NO    |    Fast     | Global
 
 ## Clay Tablets — Mesopotamia and Beyond
 
+Mesopotamian scribes made wedge-shaped cuneiform marks by pressing a stylus into soft clay [@print-bm-cuneiform].
+
 The earliest writing medium, used from ~3400 BCE through the end of cuneiform script (~100 CE). Not chosen for its convenience — chosen because it was literally everywhere in river-delta civilizations.
 
 ```

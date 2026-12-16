@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-RATE-DISTORTION.md or promote .proof/backfill/sources/information-theory/proof-source/05-RATE-DISTORTION.source.md after review"
 proof_original: "05-RATE-DISTORTION.md"
+proof_repair_command: "proof backfill 05-RATE-DISTORTION.md --output-source .proof/backfill/sources/information-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ Source X ──[Encoder]──> codeword (R bits/symbol) ──[Decoder]──> 
 ---
 
 ## 1. Formal Definition
+
+A rate–distortion function gives the minimum rate needed to describe a source subject to an average distortion constraint [@mit-information-theory-2016].
 
 **Distortion measure**: d(x, x̂) ≥ 0 with d(x,x) = 0. Common choices:
 

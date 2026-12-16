@@ -54,6 +54,8 @@ trade-off — exactly the embedded-vs-cloud compute decision.
 
 ## Energy In — Digestive Physiology Across Strategies
 
+Cattle and other ruminants have four stomach compartments, including the rumen, where microbes help ferment feed [@veterinary-medicine-source-02].
+
 The anatomy (where fermentation happens) was covered in file 01. Here we care about the
 *throughput and chemistry* — what the animal actually runs on — because it dictates feeding,
 toxicology, and metabolic disease.

@@ -40,9 +40,10 @@
       "behavioral-economics/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-behavioral-economics-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-behavioral-economics-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-behavioral-economics-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-behavioral-economics-source-corpus.mdport.json",
+    "mdport_pack_sections": 127,
     "guide_packs": [
       ".mdport/packs/maxim-behavioral-economics-overview.mdport.json",
       ".mdport/packs/maxim-behavioral-economics-rational-choice-critique.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-behavioral-economics-applications-policy.mdport.json",
       ".mdport/packs/maxim-behavioral-economics-applications-product-ux.mdport.json"
     ],
+    "guide_pack_sections": {
+      "behavioral-economics/00-OVERVIEW.md": 11,
+      "behavioral-economics/01-RATIONAL-CHOICE-CRITIQUE.md": 11,
+      "behavioral-economics/02-PROSPECT-THEORY.md": 13,
+      "behavioral-economics/03-HEURISTICS-BIASES.md": 12,
+      "behavioral-economics/04-MENTAL-ACCOUNTING.md": 9,
+      "behavioral-economics/05-SOCIAL-PREFERENCES.md": 13,
+      "behavioral-economics/06-INTERTEMPORAL-CHOICE.md": 10,
+      "behavioral-economics/07-NUDGE-CHOICE-ARCHITECTURE.md": 11,
+      "behavioral-economics/08-MARKET-ANOMALIES.md": 11,
+      "behavioral-economics/09-APPLICATIONS-POLICY.md": 11,
+      "behavioral-economics/10-APPLICATIONS-PRODUCT-UX.md": 15
+    },
     "fletch_registry": ".fletch/registries/maxim-behavioral-economics-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

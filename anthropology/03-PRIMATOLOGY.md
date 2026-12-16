@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Field observation can reveal behavior that is difficult to study in isolated
+encounters. OpenStax describes how long-term orangutan research in Sumatra
+documented tool use [@openstaxAnthroFourFields, §1.2].
+
 ```
 +--------------------------------------------------------------------+
 |                         PRIMATE ORDER                              |

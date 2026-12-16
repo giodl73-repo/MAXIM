@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+In the employer plan that Madrian and Shea studied, automatic enrollment
+increased participation and many employees retained the default
+contribution rate and fund allocation.
+[@madrianSheaSuggestion2000].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    CHOICE ARCHITECTURE LANDSCAPE                            │

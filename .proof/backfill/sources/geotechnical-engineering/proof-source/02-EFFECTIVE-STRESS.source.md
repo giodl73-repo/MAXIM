@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-EFFECTIVE-STRESS.md or promote .proof/backfill/sources/geotechnical-engineering/proof-source/02-EFFECTIVE-STRESS.source.md after review"
 proof_original: "02-EFFECTIVE-STRESS.md"
+proof_repair_command: "proof backfill 02-EFFECTIVE-STRESS.md --output-source .proof/backfill/sources/geotechnical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Effective Stress: Terzaghi Principle, Pore Pressure, Stress Paths, Seepage
 
 ## The Big Picture
+
+In saturated soil, effective normal stress is total normal stress minus pore-water pressure [@fhwa-soils-foundations-vol1].
 
 Effective stress is the single most important concept in soil mechanics. Everything that matters about a soil — its strength, its compressibility, its tendency to consolidate — is governed by the effective stress acting between soil particles, not by the total stress applied from above. Understanding pore water pressure and its relationship to effective stress is the key to understanding why soils behave as they do.
 

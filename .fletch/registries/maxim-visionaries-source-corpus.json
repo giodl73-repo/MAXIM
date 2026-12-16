@@ -4,7 +4,7 @@
   "registry_id": "maxim-visionaries-source-corpus",
   "fletches": [
     {
-      "id": "maxim.visionaries.source-corpus.pebble",
+      "id": "maxim.visionaries.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-visionaries-source-corpus",
+          "to": "maxim.visionaries.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-source-corpus.json",
             "module": "visionaries",
+            "guide": "visionaries/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.visionaries.utopian-thinkers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "visionaries",
+            "guide": "visionaries/01-UTOPIAN-THINKERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.visionaries.social-visionaries.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "visionaries",
+            "guide": "visionaries/02-SOCIAL-VISIONARIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.visionaries.scientific-visionaries.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "visionaries",
+            "guide": "visionaries/03-SCIENTIFIC-VISIONARIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.visionaries.futurists-early.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "visionaries",
+            "guide": "visionaries/04-FUTURISTS-EARLY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.visionaries.systems-thinkers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "visionaries",
+            "guide": "visionaries/05-SYSTEMS-THINKERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.visionaries.communication-visionaries.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "visionaries",
+            "guide": "visionaries/06-COMMUNICATION-VISIONARIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.visionaries.ecological-cosmic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "visionaries",
+            "guide": "visionaries/07-ECOLOGICAL-COSMIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.visionaries.technological-visionaries.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "visionaries",
+            "guide": "visionaries/08-TECHNOLOGICAL-VISIONARIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.visionaries.space-civilization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "visionaries",
+            "guide": "visionaries/09-SPACE-CIVILIZATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "visionaries",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.source-corpus.pebble",
+          "to": "maxim.visionaries.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "visionaries",
             "guide": "visionaries/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.visionaries.overview.pebble",
+      "id": "maxim.visionaries.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.overview.view",
+          "to": "maxim.visionaries.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "visionaries",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.visionaries.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-overview.json",
-            "module": "visionaries",
+            "guide": "visionaries/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-visionaries-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.source-corpus.pebble",
+          "to": "maxim.visionaries.utopian-thinkers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "visionaries",
             "guide": "visionaries/01-UTOPIAN-THINKERS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.visionaries.utopian-thinkers.pebble",
+      "id": "maxim.visionaries.utopian-thinkers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.utopian-thinkers.view",
+          "to": "maxim.visionaries.utopian-thinkers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "visionaries",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.visionaries.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-utopian-thinkers.json",
-            "module": "visionaries",
+            "guide": "visionaries/01-UTOPIAN-THINKERS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-visionaries-utopian-thinkers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.source-corpus.pebble",
+          "to": "maxim.visionaries.social-visionaries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "visionaries",
             "guide": "visionaries/02-SOCIAL-VISIONARIES.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.visionaries.social-visionaries.pebble",
+      "id": "maxim.visionaries.social-visionaries.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.social-visionaries.view",
+          "to": "maxim.visionaries.social-visionaries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "visionaries",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.visionaries.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-social-visionaries.json",
-            "module": "visionaries",
+            "guide": "visionaries/02-SOCIAL-VISIONARIES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-visionaries-social-visionaries.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.source-corpus.pebble",
+          "to": "maxim.visionaries.scientific-visionaries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "visionaries",
             "guide": "visionaries/03-SCIENTIFIC-VISIONARIES.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.visionaries.scientific-visionaries.pebble",
+      "id": "maxim.visionaries.scientific-visionaries.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.scientific-visionaries.view",
+          "to": "maxim.visionaries.scientific-visionaries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "visionaries",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.visionaries.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-scientific-visionaries.json",
-            "module": "visionaries",
+            "guide": "visionaries/03-SCIENTIFIC-VISIONARIES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-visionaries-scientific-visionaries.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.source-corpus.pebble",
+          "to": "maxim.visionaries.futurists-early.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "visionaries",
             "guide": "visionaries/04-FUTURISTS-EARLY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.visionaries.futurists-early.pebble",
+      "id": "maxim.visionaries.futurists-early.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.futurists-early.view",
+          "to": "maxim.visionaries.futurists-early.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "visionaries",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.visionaries.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-futurists-early.json",
-            "module": "visionaries",
+            "guide": "visionaries/04-FUTURISTS-EARLY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-visionaries-futurists-early.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.source-corpus.pebble",
+          "to": "maxim.visionaries.systems-thinkers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "visionaries",
             "guide": "visionaries/05-SYSTEMS-THINKERS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.visionaries.systems-thinkers.pebble",
+      "id": "maxim.visionaries.systems-thinkers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.systems-thinkers.view",
+          "to": "maxim.visionaries.systems-thinkers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "visionaries",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.visionaries.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-systems-thinkers.json",
-            "module": "visionaries",
+            "guide": "visionaries/05-SYSTEMS-THINKERS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-visionaries-systems-thinkers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.source-corpus.pebble",
+          "to": "maxim.visionaries.communication-visionaries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "visionaries",
             "guide": "visionaries/06-COMMUNICATION-VISIONARIES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.visionaries.communication-visionaries.pebble",
+      "id": "maxim.visionaries.communication-visionaries.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.communication-visionaries.view",
+          "to": "maxim.visionaries.communication-visionaries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "visionaries",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.visionaries.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-communication-visionaries.json",
-            "module": "visionaries",
+            "guide": "visionaries/06-COMMUNICATION-VISIONARIES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-visionaries-communication-visionaries.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.source-corpus.pebble",
+          "to": "maxim.visionaries.ecological-cosmic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "visionaries",
             "guide": "visionaries/07-ECOLOGICAL-COSMIC.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.visionaries.ecological-cosmic.pebble",
+      "id": "maxim.visionaries.ecological-cosmic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.ecological-cosmic.view",
+          "to": "maxim.visionaries.ecological-cosmic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "visionaries",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.visionaries.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-ecological-cosmic.json",
-            "module": "visionaries",
+            "guide": "visionaries/07-ECOLOGICAL-COSMIC.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-visionaries-ecological-cosmic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.source-corpus.pebble",
+          "to": "maxim.visionaries.technological-visionaries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "visionaries",
             "guide": "visionaries/08-TECHNOLOGICAL-VISIONARIES.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.visionaries.technological-visionaries.pebble",
+      "id": "maxim.visionaries.technological-visionaries.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.technological-visionaries.view",
+          "to": "maxim.visionaries.technological-visionaries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "visionaries",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.visionaries.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-technological-visionaries.json",
-            "module": "visionaries",
+            "guide": "visionaries/08-TECHNOLOGICAL-VISIONARIES.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-visionaries-technological-visionaries.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.source-corpus.pebble",
+          "to": "maxim.visionaries.space-civilization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "visionaries",
             "guide": "visionaries/09-SPACE-CIVILIZATION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.visionaries.space-civilization.pebble",
+      "id": "maxim.visionaries.space-civilization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.visionaries.space-civilization.view",
+          "to": "maxim.visionaries.space-civilization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "visionaries",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.visionaries.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-visionaries-space-civilization.json",
-            "module": "visionaries",
+            "guide": "visionaries/09-SPACE-CIVILIZATION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-visionaries-space-civilization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

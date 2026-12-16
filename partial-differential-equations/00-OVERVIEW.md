@@ -61,6 +61,8 @@ how information propagates through the domain, and which numerical methods work.
 
 ## Classification Axes
 
+For a scalar linear second-order PDE, the highest-order terms determine the elliptic, parabolic, or hyperbolic classification [@pde-unige-classification].
+
 ### Order and Linearity
 
 ```

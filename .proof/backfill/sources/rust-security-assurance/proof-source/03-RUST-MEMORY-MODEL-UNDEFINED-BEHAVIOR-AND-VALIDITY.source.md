@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RUST-MEMORY-MODEL-UNDEFINED-BEHAVIOR-AND-VALIDITY.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/03-RUST-MEMORY-MODEL-UNDEFINED-BEHAVIOR-AND-VALIDITY.source.md after review"
 proof_original: "03-RUST-MEMORY-MODEL-UNDEFINED-BEHAVIOR-AND-VALIDITY.md"
+proof_repair_command: "proof backfill 03-RUST-MEMORY-MODEL-UNDEFINED-BEHAVIOR-AND-VALIDITY.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/03-RUST-MEMORY-MODEL-UNDEFINED-BEHAVIOR-AND-VALIDITY.md
 canonical_path: rust-security-assurance/03-RUST-MEMORY-MODEL-UNDEFINED-BEHAVIOR-AND-VALIDITY.md
-backsource_ids: [proof-backfill:rust-security-assurance:03-rust-memory-model-undefined-behavior-and-validity]
+backsource_ids: [proof-backfill:rust-security-assurance:03-rust-memory-model-undefined-behavior-and-validity, git-history:rust-security-assurance:03-rust-memory-model-undefined-behavior-and-validity]
 concepts: [rust memory model, undefined behavior, validity, provenance, aliasing, initialization]
 root_concepts: [undefined behavior]
 index_roles: [guide, root-concept]
@@ -60,6 +63,8 @@ The optimizer may assume UB never occurs. A defect can therefore manifest far
 from the unsafe line, vary by optimization level, or disappear under logging.
 
 ## Validity Is Type-Specific
+
+The Rust Reference gives validity requirements for individual types. For example, a `bool` must have a valid Boolean representation, and references must satisfy alignment and validity requirements [@rustRefUndefined].
 
 | Type/value | Validity condition |
 |------------|--------------------|

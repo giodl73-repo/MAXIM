@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-DISTRIBUTION.md or promote .proof/backfill/sources/electrical-grid/proof-source/04-DISTRIBUTION.source.md after review"
 proof_original: "04-DISTRIBUTION.md"
+proof_repair_command: "proof backfill 04-DISTRIBUTION.md --output-source .proof/backfill/sources/electrical-grid/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ TRANSMISSION GRID (69–500 kV)
 ---
 
 ## Distribution Substation: The Grid Gateway
+
+Substation transformers reduce voltage for delivery through local distribution networks to homes and businesses [@eia-grid-delivery].
 
 The distribution substation is where transmission ends and distribution begins. It's the most common substation type by count (thousands in a US utility territory vs dozens of transmission substations).
 

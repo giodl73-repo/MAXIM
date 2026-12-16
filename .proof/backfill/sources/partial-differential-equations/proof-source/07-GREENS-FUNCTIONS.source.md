@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-GREENS-FUNCTIONS.md or promote .proof/backfill/sources/partial-differential-equations/proof-source/07-GREENS-FUNCTIONS.source.md after review"
 proof_original: "07-GREENS-FUNCTIONS.md"
+proof_repair_command: "proof backfill 07-GREENS-FUNCTIONS.md --output-source .proof/backfill/sources/partial-differential-equations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ and are exactly the **impulse response** / **convolution kernel** from signal pr
 ---
 
 ## Distributions: Mathematical Foundation
+
+The Dirac delta at the origin acts on a test function by evaluating it at zero [@pde-dlmf-distributions].
 
 To work rigorously with Green's functions requires the theory of distributions
 (generalized functions), developed by Laurent Schwartz in the 1940s.

@@ -142,6 +142,8 @@ annoying — again a formative-evaluation posture (§1).
 
 ## 4. Conversational and Agentic UI — Interaction in Language
 
+The human–AI interaction guidelines recommend giving users a straightforward way to edit, refine, or recover from an incorrect system result [@amershi-human-ai-guidelines].
+
 Interaction in natural language, and delegation to software **agents**. As an *interaction paradigm*
 (the model internals — LLMs, ASR, dialogue — are `ai-engineering/`'s):
 

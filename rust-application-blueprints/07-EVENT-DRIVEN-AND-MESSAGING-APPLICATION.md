@@ -78,6 +78,8 @@ Consumers outside the workspace do not receive a Rust type update atomically.
 
 ## Message Semantics and Authority
 
+CloudEvents 1.0.2 requires the combination of `source` and `id` to identify a distinct event. Use both fields when applying that identity rule across multiple producers [@cloudEvents102].
+
 | Message kind | Naming | Authority |
 |--------------|--------|-----------|
 | Command | imperative: `ReserveInventory` | receiving capability owner |

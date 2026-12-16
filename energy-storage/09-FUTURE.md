@@ -56,6 +56,8 @@ GAP: 2-6x cost reduction needed
 
 ## ARPA-E DAYS Program (Duration Addition to Electricity Storage)
 
+DAYS targeted technologies capable of discharging at rated power for 10 to approximately 100 hours [@arpa-e-days-overview].
+
 ```
 ARPA-E DAYS PROGRAM
 =====================

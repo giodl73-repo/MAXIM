@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+SysML can represent requirements, structure, behavior, and relationships among system parameters [@systems-engineering-source-05].
+
 SysML (Systems Modeling Language) is a general-purpose visual modeling language for systems engineering. It is a profile (restricted extension) of UML 2.x adapted for SE — retaining some UML diagrams, modifying others, and adding new ones specific to systems engineering.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-EXOPLANETS.md or promote .proof/backfill/sources/planetary-science/proof-source/07-EXOPLANETS.source.md after review"
 proof_original: "07-EXOPLANETS.md"
+proof_repair_command: "proof backfill 07-EXOPLANETS.md --output-source .proof/backfill/sources/planetary-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ updated: null
 ---
 
 ## Detection Methods
+
+Transits reveal periodic dips in starlight, while radial-velocity measurements detect motion of the star along the line of sight [@planet-nasa-detection].
 
 The two dominant detection techniques are direct applications of physics you already own:
 

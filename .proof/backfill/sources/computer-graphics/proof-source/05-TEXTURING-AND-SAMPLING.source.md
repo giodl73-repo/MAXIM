@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TEXTURING-AND-SAMPLING.md or promote .proof/backfill/sources/computer-graphics/proof-source/05-TEXTURING-AND-SAMPLING.source.md after review"
 proof_original: "05-TEXTURING-AND-SAMPLING.md"
+proof_repair_command: "proof backfill 05-TEXTURING-AND-SAMPLING.md --output-source .proof/backfill/sources/computer-graphics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: computer-graphics/05-TEXTURING-AND-SAMPLING.md
 canonical_path: computer-graphics/05-TEXTURING-AND-SAMPLING.md
-backsource_ids: [proof-backfill:computer-graphics:05-texturing, git-history:computer-graphics:05-texturing]
+backsource_ids: [proof-backfill:computer-graphics:05-texturing-and-sampling, git-history:computer-graphics:05-texturing-and-sampling]
 concepts: [UV mapping, texture filtering, mipmaps, aliasing, antialiasing, sampling theorem, MSAA, SSAA]
 root_concepts: [texturing, sampling]
 index_roles: [guide]
@@ -93,6 +96,10 @@ must *not* be gamma-decoded. Mixing this up is a pervasive bug — see `08`.
 ---
 
 ## Layer 2: The Sampling Problem
+
+A texture may have more detail than the screen samples can resolve.
+Filtering over the area that contributes to a sample reduces the
+aliasing caused by undersampling [@pbrtTextureAntialiasing, §10.1.4].
 
 A texture is a discrete grid of texels; the screen is a discrete grid of pixels; they
 rarely line up. Two regimes:

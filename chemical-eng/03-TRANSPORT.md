@@ -46,6 +46,8 @@ The BSL unification has a structural parallel in distributed systems: throughput
 
 ## Molecular Transport (Constitutive Laws)
 
+Fick’s law relates diffusive mass flux to a concentration gradient, and Fourier’s law relates conductive heat flux to a temperature gradient [@epfl-transport-phenomena].
+
 ### Newton's Law of Viscosity
 ```
 τ_yx = −μ (dv_x/dy)    [Pa = N/m²]

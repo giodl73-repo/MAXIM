@@ -60,6 +60,8 @@ Karl Popper's core move: flip the positivists' question. They asked "what makes 
 
 ## The Problem of Induction
 
+Popper distinguishes the logical asymmetry between verifying universal claims and falsifying them from the practical difficulty of deciding whether a particular observation is reliable [@philsci-sep-popper].
+
 ### Hume's Challenge
 
 David Hume (1739): No inference from "All observed Fs have been G" to "All Fs are G" is logically valid. The future need not resemble the past. The problem of induction: induction cannot be justified by logic (circular) or by experience (that experience confirms induction is itself an inductive claim).

@@ -50,6 +50,8 @@ CFRP specifically: ~$35 billion, growing faster than glass
 
 ## The Matrix + Reinforcement Model
 
+In a fiber-reinforced composite, the matrix holds the fibers in place and transfers load to them. The orientation of the fibers partly determines how the material responds in different loading directions [@royLance-composite-materials, Introduction and Stiffness].
+
 ```
    WHY COMPOSITES OUTPERFORM EITHER CONSTITUENT:
    ──────────────────────────────────────────────

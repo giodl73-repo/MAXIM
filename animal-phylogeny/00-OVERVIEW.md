@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+An animal phylogeny is a hypothesis about shared ancestry. Researchers
+compare evidence from anatomy, development, and molecular data when inferring
+where lineages branch [@openstaxAnimalPhylogeny].
+
 ```
 DOMAINS OF LIFE:
 

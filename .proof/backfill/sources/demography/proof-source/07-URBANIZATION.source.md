@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-URBANIZATION.md or promote .proof/backfill/sources/demography/proof-source/07-URBANIZATION.source.md after review"
 proof_original: "07-URBANIZATION.md"
+proof_repair_command: "proof backfill 07-URBANIZATION.md --output-source .proof/backfill/sources/demography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,12 @@ updated: null
 # Urbanization
 
 ## The Urban Transition
+
+The UN's 2025 harmonized series separates cities, towns and semi-dense
+areas, and rural areas. Older national-definition urban shares combine
+settlements differently. Check the definition and edition before
+comparing those figures with the city share
+[@unWup2025, Key message 1].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

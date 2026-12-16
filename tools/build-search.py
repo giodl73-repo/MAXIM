@@ -5,10 +5,11 @@ Only numbered, published guide pages are included, never hidden governance files
 """
 import argparse
 import json
-import re
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+
+from guide_routes import guide_module
 
 
 class PlainText(HTMLParser):
@@ -31,13 +32,10 @@ def entries_from_docs(docs, site):
     seen = set()
     for doc in docs:
         location = doc["location"]
-        url = urlsplit(location)
-        parts = unquote(url.path).strip("/").split("/")
-        if (url.scheme or url.netloc or location.startswith("/") or ".." in parts
-                or len(parts) != 2 or not re.match(r"^\d{2}-", parts[1])
-                or not re.fullmatch(r"[a-z][a-z0-9-]*", parts[0])):
+        module = guide_module(location)
+        if module is None:
             continue
-        target = site / unquote(url.path)
+        target = site / unquote(urlsplit(location).path)
         if not target.suffix:
             target = target / "index.html"
         if not target.is_file():
@@ -46,7 +44,7 @@ def entries_from_docs(docs, site):
             continue
         seen.add(location)
         entries.append({"title": plain(doc["title"]), "url": location,
-                        "section": parts[0], "text": plain(doc["text"])})
+                        "section": module, "text": plain(doc["text"])})
     return sorted(entries, key=lambda entry: entry["url"])
 
 

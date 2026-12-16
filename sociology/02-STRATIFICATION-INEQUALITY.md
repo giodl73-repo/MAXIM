@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Class systems generally permit more movement between social ranks than caste systems do [@sociology-source-02].
+
 Social stratification is **the structural ranking of social groups in a hierarchy of unequal access to valued resources** — income, wealth, power, status, education, health. Unlike individual differences in resources, stratification is systematic, institutionalized, and transmitted across generations.
 
 ```

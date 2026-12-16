@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-RUSSELL.md or promote .proof/backfill/sources/philosophy-of-language/proof-source/02-RUSSELL.source.md after review"
 proof_original: "02-RUSSELL.md"
+proof_repair_command: "proof backfill 02-RUSSELL.md --output-source .proof/backfill/sources/philosophy-of-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ Russell is also responsible for discovering the paradox in Frege's system and fo
 ---
 
 ## The Theory of Definite Descriptions
+
+Russell’s analysis of a sentence of the form ‘The F is G’ requires an F to exist, no more than one thing to be F, and that thing to be G [@phillang-sep-descriptions].
 
 The 1905 paper "On Denoting" is one of the most influential papers in 20th century philosophy. The question it answers: what do definite descriptions ("the X") contribute to meaning?
 

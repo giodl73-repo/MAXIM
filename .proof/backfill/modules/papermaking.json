@@ -39,9 +39,10 @@
       "papermaking/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-papermaking-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-papermaking-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-papermaking-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-papermaking-source-corpus.mdport.json",
+    "mdport_pack_sections": 201,
     "guide_packs": [
       ".mdport/packs/maxim-papermaking-overview.mdport.json",
       ".mdport/packs/maxim-papermaking-history.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-papermaking-digital-disruption.mdport.json",
       ".mdport/packs/maxim-papermaking-sustainability.mdport.json"
     ],
+    "guide_pack_sections": {
+      "papermaking/00-OVERVIEW.md": 12,
+      "papermaking/01-HISTORY.md": 24,
+      "papermaking/02-RAW-MATERIALS.md": 21,
+      "papermaking/03-KRAFT-PROCESS.md": 23,
+      "papermaking/04-PAPER-MACHINE.md": 21,
+      "papermaking/05-PAPER-CHEMISTRY.md": 20,
+      "papermaking/06-ARCHIVAL-PAPER.md": 20,
+      "papermaking/07-SPECIALTY-PAPERS.md": 20,
+      "papermaking/08-DIGITAL-DISRUPTION.md": 20,
+      "papermaking/09-SUSTAINABILITY.md": 20
+    },
     "fletch_registry": ".fletch/registries/maxim-papermaking-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

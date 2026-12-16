@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-AVIONICS.md or promote .proof/backfill/sources/aeronautics/proof-source/04-AVIONICS.source.md after review"
 proof_original: "04-AVIONICS.md"
+proof_repair_command: "proof backfill 04-AVIONICS.md --output-source .proof/backfill/sources/aeronautics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,10 @@ updated: null
 ---
 
 ## Big Picture: Avionics Architecture
+
+In a conventional pitot-static system, the airspeed indicator uses
+pitot and static pressure. The altimeter and vertical speed indicator
+use static pressure [@faaPilotHandbook25c, Chapter 8].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐

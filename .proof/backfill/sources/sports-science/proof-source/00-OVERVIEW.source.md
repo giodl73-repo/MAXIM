@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/sports-science/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/sports-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Sports Science — Landscape and Taxonomy
 
 ## The Big Picture
+
+Sport and exercise science draws on physiology, biomechanics, and psychology to study movement and performance [@sports-science-source-00].
 
 Sports science is the application of scientific disciplines to athletic performance, health, and injury prevention. It is fundamentally a systems optimization problem: the human body as a complex adaptive system being tuned for a specific output.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Judo first appeared on the Olympic program at the 1964 Tokyo Games [@sports-history-source-06].
+
 ```
 +------------------------------------------------------------------+
 |                   COMBAT SPORTS LANDSCAPE                        |

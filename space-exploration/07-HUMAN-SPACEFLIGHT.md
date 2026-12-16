@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In microgravity, reduced loading can cause bone loss in weight-bearing regions such as the hips and spine [@space-exploration-source-07].
+
 Human spaceflight is not just an engineering challenge — it's a biomedical engineering challenge. The human body did not evolve for microgravity, radiation, or sealed life support systems. Every system that keeps humans alive in space must work 100% of the time.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/clinical-medicine/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/00-OVERVIEW.md
 canonical_path: clinical-medicine/00-OVERVIEW.md
-backsource_ids: [proof-backfill:clinical-medicine:00-overview]
+backsource_ids: [proof-backfill:clinical-medicine:00-overview, git-history:clinical-medicine:00-overview]
 concepts: [clinical-medicine, clinical-reasoning, care-architecture, competency-frameworks, non-advice-contract]
 root_concepts: [clinical-medicine]
 index_roles: [guide, root-concept]
@@ -50,6 +53,8 @@ examples are attributed and dated as illustrations of how the field is structure
 ---
 
 ## The Big Picture: Medicine as a Decision-and-Care Pipeline
+
+Clinical diagnosis is iterative: clinicians gather information, interpret it, and revise a working diagnosis as new evidence arrives [@clinical-medicine-source-00].
 
 The novice model of medicine is a lookup table: symptom → disease → drug. The expert
 model is a **pipeline that runs under uncertainty**, with belief updated at each stage

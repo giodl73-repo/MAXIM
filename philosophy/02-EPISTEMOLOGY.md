@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: Epistemology Landscape
 
+Gettier’s examples challenge the sufficiency of justified true belief for knowledge by showing how a belief can be justified and true through luck [@phil-gettier-knowledge].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                         EPISTEMOLOGY                                     │

@@ -64,6 +64,8 @@ This guide is the map. Each numbered guide drills into one layer.
 
 ## The Marketing Concept (and what it replaced)
 
+The marketing concept starts with customer needs and uses them to guide decisions about what the organization offers [@mkt-os-concept].
+
 The single most important idea in modern marketing is also the oldest debate:
 *what orients the firm?* The field evolved through distinct orientations.
 

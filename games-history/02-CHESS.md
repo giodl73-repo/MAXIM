@@ -61,6 +61,8 @@ WORLD CHAMPIONS (select):
 
 ## Section 1: Origins — Chaturanga to Shatranj
 
+The Lewis hoard, found in 1831, includes medieval chess pieces carved from walrus ivory. The pieces preserve evidence of the design of medieval sets [@metLewisChessmen].
+
 ### Chaturanga (India, ~600 CE)
 
 Chaturanga (Sanskrit: "four-armed," referring to the four divisions of the Indian army) appears in the Gupta Empire period (~600 CE), though some researchers argue for origins 200+ years earlier. The Harshacharita (~625 CE) is among the earliest textual references.

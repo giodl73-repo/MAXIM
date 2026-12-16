@@ -120,14 +120,16 @@ broken by col2, then col3. This is exactly a phone book sorted by (last name, fi
    WHERE last_name = 'Adams' AND first_name = 'Ben'       -> SEEK (uses col1,col2)
    WHERE last_name = 'Adams' AND first_name='Ben'
          AND city = 'Tulsa'                               -> SEEK (full key)
-   WHERE first_name = 'Ben'                               -> NO SEEK (col1 missing) -> scan
+   WHERE first_name = 'Ben'                               -> no leading-key equality
    WHERE last_name = 'Adams' AND city = 'Tulsa'           -> SEEK on col1, then FILTER city
                                                               (col2 gap breaks the seek on city)
 ```
 
-Design rule: put **equality predicates first, then the range/sort column last**. An index on
-`(status, created_at)` serves `WHERE status='open' ORDER BY created_at` perfectly; the reverse
-order does not. This single principle resolves most "why isn't my index used" tickets.
+An index on `(status, created_at)` can narrow the scan to a particular status
+and provide the requested order within it. For PostgreSQL 18, a B-tree skip
+scan can also use a constraint on a later column by probing distinct leading
+values when the planner expects that to save work. Check the actual plan
+before designing around either access pattern. [@postgres18Multicolumn]
 
 ---
 

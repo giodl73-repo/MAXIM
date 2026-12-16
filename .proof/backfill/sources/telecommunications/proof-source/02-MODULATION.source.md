@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MODULATION.md or promote .proof/backfill/sources/telecommunications/proof-source/02-MODULATION.source.md after review"
 proof_original: "02-MODULATION.md"
+proof_repair_command: "proof backfill 02-MODULATION.md --output-source .proof/backfill/sources/telecommunications/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Modulation — A Layered Guide
 
 ## The Big Picture
+
+In amplitude modulation, the message changes the amplitude of a carrier wave [@telecommunications-source-02].
 
 Modulation encodes information onto a carrier wave. Choose modulation based on
 the channel's SNR, available bandwidth, and required robustness.

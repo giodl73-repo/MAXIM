@@ -133,6 +133,8 @@ Units in Z[√2]:
 
 ## Ideal Factorization
 
+Every nonzero proper ideal in the ring of integers of a number field factors uniquely into prime ideals, even in fields whose rings of integers lack unique factorization of elements [@steinAlgebraicNumberTheory].
+
 ### Why Elements Fail
 
 ```

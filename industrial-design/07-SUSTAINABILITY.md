@@ -58,6 +58,8 @@ product's environmental impact, so design is where sustainability either happens
 
 ## Planned Obsolescence: History and Forms
 
+The EU ecodesign framework identifies premature obsolescence as an issue and provides for product requirements that can address durability and repairability [@eu-ecodesign-2024].
+
 **Definition:** Designing products to fail, go out of fashion, or become technically superseded
 within a planned timeframe, generating replacement purchases.
 

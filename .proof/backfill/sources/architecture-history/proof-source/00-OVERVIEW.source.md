@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/architecture-history/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/architecture-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Architecture History — Overview: Frozen Technology
 
 ## The Big Picture
+
+Read a historic building in its urban setting. UNESCO's Florence record
+brings together buildings, public spaces, and works from different
+periods within the same city.
+[@unescoFlorenceArchitecture].
 
 Architecture is the most legible artifact of a civilization. Every building is a frozen
 snapshot of what its builders knew how to do, what they believed, whom they feared, and

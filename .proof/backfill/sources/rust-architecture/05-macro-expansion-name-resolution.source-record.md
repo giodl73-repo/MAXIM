@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/05-macro-expansion-name-resolution.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/05-macro-expansion-name-resolution.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:05-macro-expansion-name-resolution]
 concepts: [macro expansion, hygiene, name resolution, modules, imports, proc macros]
 root_concepts: [macro expansion]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `6` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

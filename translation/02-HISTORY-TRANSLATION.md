@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In Letter 57, Jerome defends translating by sense and makes an exception for the particular demands of scripture [@translation-source-02].
+
 ```
 TRANSLATION HISTORY — TIMELINE
 ════════════════════════════════════════════════════════════════════

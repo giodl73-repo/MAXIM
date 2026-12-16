@@ -157,6 +157,8 @@ The clock error elimination is elegant: by adding a 4th satellite, the system so
 
 ## Selective Availability and the Clinton Decision
 
+Selective Availability intentionally degraded civilian GPS accuracy. The United States discontinued it in May 2000 [@gpsSelectiveAvailability].
+
 ```
 SELECTIVE AVAILABILITY — INTENTIONAL DEGRADATION
 ══════════════════════════════════════════════════════════════════════

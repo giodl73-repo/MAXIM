@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/chemistry/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,7 +62,7 @@ CHEMISTRY AS A DISCIPLINE (ACS "ABIOP" core)
 ```
 
 The ACS certified-degree core is five areas — **A**nalytical, **B**iochemistry,
-**I**norganic, **O**rganic, **P**hysical (ABIOP). MAXIM already owns the **B** in
+**I**norganic, **O**rganic, **P**hysical (ABIOP) [@acsCertifiedChemistry, §1.3]. MAXIM already owns the **B** in
 depth (`biochemistry/`), so this module is *ABIOP minus B*, plus the two tracks
 every modern curriculum treats as required: **computational chemistry** and
 **laboratory measurement/safety**. That is six intellectual clusters mapped onto

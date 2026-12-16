@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/17-cargo-resolution-workspaces.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/17-cargo-resolution-workspaces.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:17-cargo-resolution-workspaces]
 concepts: [cargo, dependency resolution, lockfile, workspaces, feature unification, fingerprinting]
 root_concepts: [cargo]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `7` markdown tables, `3` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-HARDWARE-ASSEMBLY.md or promote .proof/backfill/sources/leatherworking/proof-source/08-HARDWARE-ASSEMBLY.source.md after review"
 proof_original: "08-HARDWARE-ASSEMBLY.md"
+proof_repair_command: "proof backfill 08-HARDWARE-ASSEMBLY.md --output-source .proof/backfill/sources/leatherworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ MATERIAL MATCHING RULE: All hardware on a piece should be same finish
 ---
 
 ## Rivets
+
+For the cap-and-post rivets in Tandy's guide, a setter and anvil seat the cap on the post [@leather-tandy-hardware].
 
 ```
 RIVET TYPES AND SETTING

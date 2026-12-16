@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PROCESS-INTEGRATION.md or promote .proof/backfill/sources/semiconductor-manufacturing/proof-source/06-PROCESS-INTEGRATION.source.md after review"
 proof_original: "06-PROCESS-INTEGRATION.md"
+proof_repair_command: "proof backfill 06-PROCESS-INTEGRATION.md --output-source .proof/backfill/sources/semiconductor-manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Process Integration — A Layered Guide
 
 ## The Big Picture
+
+Fabrication repeats sequences of deposition, patterning, and material
+removal as structures accumulate on the wafer. Inspection and metrology
+take place throughout the process [@asmlChipManufacturing, Metrology & inspection].
 
 Process integration orchestrates hundreds of individual unit process steps into
 a coherent manufacturing flow. The key division: FEOL (front end of line) builds

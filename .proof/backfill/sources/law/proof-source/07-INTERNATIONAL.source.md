@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INTERNATIONAL.md or promote .proof/backfill/sources/law/proof-source/07-INTERNATIONAL.source.md after review"
 proof_original: "07-INTERNATIONAL.md"
+proof_repair_command: "proof backfill 07-INTERNATIONAL.md --output-source .proof/backfill/sources/law/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Big Picture: International Law Landscape
+
+Article 26 of the Vienna Convention states that a treaty in force is binding on its parties and must be performed in good faith [@law-un-vienna].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PLANT-EVOLUTION.md or promote .proof/backfill/sources/paleontology/proof-source/09-PLANT-EVOLUTION.source.md after review"
 proof_original: "09-PLANT-EVOLUTION.md"
+proof_repair_command: "proof backfill 09-PLANT-EVOLUTION.md --output-source .proof/backfill/sources/paleontology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ The plant world is fundamentally about solving the same problem at each step: ho
 ---
 
 ## Algae — The Aquatic Foundation
+
+Phylogenomic studies identify the Zygnematophyceae as the closest living algal relatives of land plants [@paleo-land-plant-origins].
 
 ```
 ALGAE IS NOT A NATURAL GROUP:

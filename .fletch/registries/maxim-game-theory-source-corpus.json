@@ -4,7 +4,7 @@
   "registry_id": "maxim-game-theory-source-corpus",
   "fletches": [
     {
-      "id": "maxim.game-theory.source-corpus.pebble",
+      "id": "maxim.game-theory.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,62 @@
       ],
       "edges": [
         {
-          "to": "maxim-game-theory-source-corpus",
+          "to": "maxim.game-theory.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-game-theory-source-corpus.json",
             "module": "game-theory",
+            "guide": "game-theory/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.game-theory.normal-form.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "game-theory",
+            "guide": "game-theory/01-NORMAL-FORM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.game-theory.extensive-form.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "game-theory",
+            "guide": "game-theory/02-EXTENSIVE-FORM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.game-theory.mechanism-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "game-theory",
+            "guide": "game-theory/03-MECHANISM-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.game-theory.cooperative.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "game-theory",
+            "guide": "game-theory/04-COOPERATIVE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.game-theory.evolutionary.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "game-theory",
+            "guide": "game-theory/05-EVOLUTIONARY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +85,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "game-theory",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +108,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.source-corpus.pebble",
+          "to": "maxim.game-theory.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "game-theory",
             "guide": "game-theory/00-OVERVIEW.md",
@@ -91,7 +142,7 @@
       }
     },
     {
-      "id": "maxim.game-theory.overview.pebble",
+      "id": "maxim.game-theory.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +152,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.overview.view",
+          "to": "maxim.game-theory.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "game-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.game-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-game-theory-overview.json",
-            "module": "game-theory",
+            "guide": "game-theory/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +168,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-game-theory-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +329,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.source-corpus.pebble",
+          "to": "maxim.game-theory.normal-form.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "game-theory",
             "guide": "game-theory/01-NORMAL-FORM.md",
@@ -320,7 +363,7 @@
       }
     },
     {
-      "id": "maxim.game-theory.normal-form.pebble",
+      "id": "maxim.game-theory.normal-form.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +373,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.normal-form.view",
+          "to": "maxim.game-theory.normal-form.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "game-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.game-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-game-theory-normal-form.json",
-            "module": "game-theory",
+            "guide": "game-theory/01-NORMAL-FORM.md",
             "custody": "partial"
           }
         }
@@ -355,13 +389,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-game-theory-normal-form.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +550,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.source-corpus.pebble",
+          "to": "maxim.game-theory.extensive-form.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "game-theory",
             "guide": "game-theory/02-EXTENSIVE-FORM.md",
@@ -549,7 +584,7 @@
       }
     },
     {
-      "id": "maxim.game-theory.extensive-form.pebble",
+      "id": "maxim.game-theory.extensive-form.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +594,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.extensive-form.view",
+          "to": "maxim.game-theory.extensive-form.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "game-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.game-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-game-theory-extensive-form.json",
-            "module": "game-theory",
+            "guide": "game-theory/02-EXTENSIVE-FORM.md",
             "custody": "partial"
           }
         }
@@ -584,13 +610,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-game-theory-extensive-form.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +771,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.source-corpus.pebble",
+          "to": "maxim.game-theory.mechanism-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "game-theory",
             "guide": "game-theory/03-MECHANISM-DESIGN.md",
@@ -778,7 +805,7 @@
       }
     },
     {
-      "id": "maxim.game-theory.mechanism-design.pebble",
+      "id": "maxim.game-theory.mechanism-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +815,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.mechanism-design.view",
+          "to": "maxim.game-theory.mechanism-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "game-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.game-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-game-theory-mechanism-design.json",
-            "module": "game-theory",
+            "guide": "game-theory/03-MECHANISM-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -813,13 +831,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-game-theory-mechanism-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +992,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.source-corpus.pebble",
+          "to": "maxim.game-theory.cooperative.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "game-theory",
             "guide": "game-theory/04-COOPERATIVE.md",
@@ -1007,7 +1026,7 @@
       }
     },
     {
-      "id": "maxim.game-theory.cooperative.pebble",
+      "id": "maxim.game-theory.cooperative.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1036,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.cooperative.view",
+          "to": "maxim.game-theory.cooperative.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "game-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.game-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-game-theory-cooperative.json",
-            "module": "game-theory",
+            "guide": "game-theory/04-COOPERATIVE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1052,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-game-theory-cooperative.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1213,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.source-corpus.pebble",
+          "to": "maxim.game-theory.evolutionary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "game-theory",
             "guide": "game-theory/05-EVOLUTIONARY.md",
@@ -1236,7 +1247,7 @@
       }
     },
     {
-      "id": "maxim.game-theory.evolutionary.pebble",
+      "id": "maxim.game-theory.evolutionary.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1257,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.game-theory.evolutionary.view",
+          "to": "maxim.game-theory.evolutionary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "game-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.game-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-game-theory-evolutionary.json",
-            "module": "game-theory",
+            "guide": "game-theory/05-EVOLUTIONARY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1273,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-game-theory-evolutionary.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

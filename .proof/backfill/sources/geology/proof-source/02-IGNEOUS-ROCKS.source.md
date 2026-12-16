@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-IGNEOUS-ROCKS.md or promote .proof/backfill/sources/geology/proof-source/02-IGNEOUS-ROCKS.source.md after review"
 proof_original: "02-IGNEOUS-ROCKS.md"
+proof_repair_command: "proof backfill 02-IGNEOUS-ROCKS.md --output-source .proof/backfill/sources/geology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ Igneous rocks record the cooling history of melts. The entire compositional rang
 ---
 
 ## Bowen's Reaction Series — Crystallization Order
+
+Bowen's series describes a typical order of crystallization as magma cools. The minerals that can form also depend on the composition of the melt [@earleCrystallization].
 
 N.L. Bowen (1922) experimentally determined the order minerals crystallize as basaltic magma cools:
 

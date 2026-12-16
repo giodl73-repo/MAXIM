@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-RANA-PLAZA.md or promote .proof/backfill/sources/fashion/proof-source/06-RANA-PLAZA.source.md after review"
 proof_original: "06-RANA-PLAZA.md"
+proof_repair_command: "proof backfill 06-RANA-PLAZA.md --output-source .proof/backfill/sources/fashion/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ updated: null
 ---
 
 ## The Sequence of Events
+
+The ILO chronology dates the Rana Plaza collapse to 24 April 2013 and records the subsequent expansion of Bangladesh’s fire and structural safety efforts [@ilo-rana-plaza-chronology].
 
 ### The Day Before
 

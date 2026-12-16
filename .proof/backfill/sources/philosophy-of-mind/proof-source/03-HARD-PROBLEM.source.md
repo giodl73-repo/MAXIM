@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-HARD-PROBLEM.md or promote .proof/backfill/sources/philosophy-of-mind/proof-source/03-HARD-PROBLEM.source.md after review"
 proof_original: "03-HARD-PROBLEM.md"
+proof_repair_command: "proof backfill 03-HARD-PROBLEM.md --output-source .proof/backfill/sources/philosophy-of-mind/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ Chalmers' 1995 paper "Facing Up to the Problem of Consciousness" named a distinc
 ---
 
 ## The Easy Problems in Detail
+
+Chalmers distinguishes explaining cognitive functions from explaining why their operation is accompanied by subjective experience [@philmind-sep-consciousness].
 
 ```
 WHAT THE "EASY PROBLEMS" ASK

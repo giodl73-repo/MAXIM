@@ -55,6 +55,8 @@ RIEMANN SURFACES — CONCEPTUAL MAP
 
 ## What is a Riemann Surface?
 
+On overlaps of charts, the coordinate changes of a Riemann surface are holomorphic, and interchanging the charts gives the holomorphic inverse [@mitRiemannSurfaceNotes, p. 4].
+
 **Definition**: A Riemann surface S is a connected Hausdorff topological space equipped with a **complex analytic atlas**: a collection of homeomorphisms (charts) φᵢ: Uᵢ → Vᵢ ⊂ ℂ covering S, such that all transition maps φⱼ ∘ φᵢ⁻¹ are holomorphic where defined.
 
 This means: S looks like a piece of ℂ near every point (local coordinate charts), and the ways charts overlap are holomorphic (not just smooth or continuous).

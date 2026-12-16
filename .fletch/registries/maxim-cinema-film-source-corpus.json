@@ -4,7 +4,7 @@
   "registry_id": "maxim-cinema-film-source-corpus",
   "fletches": [
     {
-      "id": "maxim.cinema-film.source-corpus.pebble",
+      "id": "maxim.cinema-film.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-cinema-film-source-corpus",
+          "to": "maxim.cinema-film.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-source-corpus.json",
             "module": "cinema-film",
+            "guide": "cinema-film/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cinema-film.optical-persistence.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cinema-film",
+            "guide": "cinema-film/01-OPTICAL-PERSISTENCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cinema-film.silent-era.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cinema-film",
+            "guide": "cinema-film/02-SILENT-ERA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cinema-film.narrative-grammar.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cinema-film",
+            "guide": "cinema-film/03-NARRATIVE-GRAMMAR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cinema-film.sound-color.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cinema-film",
+            "guide": "cinema-film/04-SOUND-COLOR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cinema-film.classical-hollywood.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cinema-film",
+            "guide": "cinema-film/05-CLASSICAL-HOLLYWOOD.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cinema-film.world-cinema.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cinema-film",
+            "guide": "cinema-film/06-WORLD-CINEMA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cinema-film.cinematography-optics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cinema-film",
+            "guide": "cinema-film/07-CINEMATOGRAPHY-OPTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cinema-film.editing-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cinema-film",
+            "guide": "cinema-film/08-EDITING-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cinema-film.industry-economics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cinema-film",
+            "guide": "cinema-film/09-INDUSTRY-ECONOMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.cinema-film.digital-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cinema-film",
+            "guide": "cinema-film/10-DIGITAL-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "cinema-film",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.overview.pebble",
+      "id": "maxim.cinema-film.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.overview.view",
+          "to": "maxim.cinema-film.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-overview.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.optical-persistence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/01-OPTICAL-PERSISTENCE.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.optical-persistence.pebble",
+      "id": "maxim.cinema-film.optical-persistence.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.optical-persistence.view",
+          "to": "maxim.cinema-film.optical-persistence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-optical-persistence.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/01-OPTICAL-PERSISTENCE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-optical-persistence.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.silent-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/02-SILENT-ERA.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.silent-era.pebble",
+      "id": "maxim.cinema-film.silent-era.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.silent-era.view",
+          "to": "maxim.cinema-film.silent-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-silent-era.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/02-SILENT-ERA.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-silent-era.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.narrative-grammar.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/03-NARRATIVE-GRAMMAR.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.narrative-grammar.pebble",
+      "id": "maxim.cinema-film.narrative-grammar.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.narrative-grammar.view",
+          "to": "maxim.cinema-film.narrative-grammar.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-narrative-grammar.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/03-NARRATIVE-GRAMMAR.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-narrative-grammar.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.sound-color.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/04-SOUND-COLOR.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.sound-color.pebble",
+      "id": "maxim.cinema-film.sound-color.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.sound-color.view",
+          "to": "maxim.cinema-film.sound-color.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-sound-color.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/04-SOUND-COLOR.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-sound-color.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.classical-hollywood.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/05-CLASSICAL-HOLLYWOOD.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.classical-hollywood.pebble",
+      "id": "maxim.cinema-film.classical-hollywood.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.classical-hollywood.view",
+          "to": "maxim.cinema-film.classical-hollywood.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-classical-hollywood.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/05-CLASSICAL-HOLLYWOOD.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-classical-hollywood.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.world-cinema.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/06-WORLD-CINEMA.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.world-cinema.pebble",
+      "id": "maxim.cinema-film.world-cinema.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.world-cinema.view",
+          "to": "maxim.cinema-film.world-cinema.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-world-cinema.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/06-WORLD-CINEMA.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-world-cinema.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.cinematography-optics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/07-CINEMATOGRAPHY-OPTICS.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.cinematography-optics.pebble",
+      "id": "maxim.cinema-film.cinematography-optics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.cinematography-optics.view",
+          "to": "maxim.cinema-film.cinematography-optics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-cinematography-optics.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/07-CINEMATOGRAPHY-OPTICS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-cinematography-optics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.editing-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/08-EDITING-THEORY.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.editing-theory.pebble",
+      "id": "maxim.cinema-film.editing-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.editing-theory.view",
+          "to": "maxim.cinema-film.editing-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-editing-theory.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/08-EDITING-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-editing-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.industry-economics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/09-INDUSTRY-ECONOMICS.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.industry-economics.pebble",
+      "id": "maxim.cinema-film.industry-economics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.industry-economics.view",
+          "to": "maxim.cinema-film.industry-economics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-industry-economics.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/09-INDUSTRY-ECONOMICS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-industry-economics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.source-corpus.pebble",
+          "to": "maxim.cinema-film.digital-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "cinema-film",
             "guide": "cinema-film/10-DIGITAL-REVOLUTION.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.cinema-film.digital-revolution.pebble",
+      "id": "maxim.cinema-film.digital-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.cinema-film.digital-revolution.view",
+          "to": "maxim.cinema-film.digital-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "cinema-film",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.cinema-film.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-cinema-film-digital-revolution.json",
-            "module": "cinema-film",
+            "guide": "cinema-film/10-DIGITAL-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-cinema-film-digital-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

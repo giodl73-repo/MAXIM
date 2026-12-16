@@ -14,7 +14,7 @@
     root · stem · flower
 
     Animal:   fish · bird · mammal · insect
-    Plant:    test before eating anything new
+    Plant:    eat only positively identified edible species
 
   You can survive about 3 weeks without food.
   Food is important. It is not the first thing.
@@ -39,172 +39,11 @@ Know what kills in what order:
 
 ---
 
-## A rule about eating plants you do not know
+## Wild plants and mushrooms
 
-**Never eat a plant you do not recognize without testing it first.**
+Eat wild plants or mushrooms only when their species and edible parts have been positively identified [@read-this-first-source-04].
 
-Many plants that look edible are poisonous. Some can kill quickly.
-This section gives you a test to use, and a list of plants that are
-safe in most of the world without the test.
-
----
-
-## The Universal Edibility Test
-
-Use this when you must eat something you do not recognize and no other
-food is available. The test takes about 24 hours. It tests one plant
-part at a time.
-
-**Important rules before you begin:**
-
-```
-  ○ Test only ONE plant at a time.
-  ○ Test only ONE part of the plant at a time.
-     (Root, stem, leaf, and seed may differ — test each separately.)
-  ○ Eat nothing else during the 8-hour waiting period.
-  ○ If you feel sick at any point: stop, induce vomiting with
-     a tablespoon of salt dissolved in water, and discard that plant.
-```
-
-**The test:**
-
-```
-  STEP 1 — SMELL
-    Crush a small piece. Smell it.
-    If it smells like: bitter almonds · rotten · chemical · harsh
-    → DISCARD. Do not eat.
-
-  STEP 2 — SKIN CONTACT (15 minutes)
-    Rub crushed plant on the inside of your forearm or wrist.
-    Wait 15 minutes.
-    If skin becomes: red · itchy · burning · blistered
-    → DISCARD. Do not eat.
-
-  STEP 3 — LIP CONTACT (3 minutes)
-    Touch a small piece to your lower lip.
-    Wait 3 minutes.
-    If you feel: burning · tingling · numbness
-    → DISCARD. Do not eat.
-
-  STEP 4 — TONGUE CONTACT (15 minutes)
-    Place a small piece on your tongue.
-    Do NOT swallow.
-    Wait 15 minutes.
-    Any burning, tingling, or numbing → DISCARD. Spit it out.
-
-  STEP 5 — CHEW, DO NOT SWALLOW (15 minutes)
-    Chew a small piece.
-    Do NOT swallow.
-    Wait 15 minutes.
-    Any reaction → DISCARD. Spit it out, rinse mouth.
-
-  STEP 6 — SWALLOW A SMALL AMOUNT (8 hours)
-    Swallow a thumbnail-sized piece.
-    Eat nothing else.
-    Wait 8 hours.
-    If you feel sick: induce vomiting, drink water, discard plant.
-
-  STEP 7 — EAT A SMALL AMOUNT (8 more hours)
-    If no reaction, eat a small handful.
-    Wait 8 more hours.
-    If no reaction: this plant part is probably safe in this amount.
-
-  The full test takes about 24 hours. In that time, do not eat
-  anything else during the waiting periods.
-```
-
----
-
-## Plants that are safe in most parts of the world
-
-These plants are found almost everywhere. They do not need the full
-test. Learn to recognize them — they will feed you without testing.
-
-**Cattail** *(tall reed with brown sausage-shaped top, grows in water)*
-```
-         ○ ← brown cylindrical seed head
-         |
-         | ← tall flat leaves
-    ≈≈≈≈≈|≈≈≈≈≈  ← water's edge
-         | ← roots in mud
-
-  ALL PARTS ARE EDIBLE:
-  ○ Young shoots (spring): eat raw or boil, like asparagus
-  ○ Pollen (summer): yellow, shake into container, use as flour
-  ○ Roots (any time): wash, roast or boil, starchy like potato
-  ○ Found at edges of ponds, streams, and marshes worldwide
-```
-
-**Dandelion** *(yellow flower, jagged leaves, white puff seed head)*
-```
-  ○ ← yellow flower (eat)
-  |
-  ))) ← jagged leaves pointing like teeth (eat)
-  |
-  ○ ← root (eat)
-
-  ○ Leaves: eat raw or boil (bitter raw — boiling helps)
-  ○ Flowers: eat raw
-  ○ Root: roast and eat, or roast and grind as coffee substitute
-  ○ Found in fields, roadsides, disturbed ground worldwide
-```
-
-**Pine and most conifer trees** *(needle-leaved trees with cones)*
-```
-  /\  /\  /\
- /  \/  \/  \   ← tree shape
-
-  ○ Inner bark (cambium): scrape from under the rough outer bark.
-    White or greenish layer. Eat raw or dry and grind to flour.
-    Best in spring when sap runs.
-  ○ Young needles: make tea (vitamin C — prevents scurvy).
-    Boil a handful in water, drink the liquid.
-  ○ Seeds in cones: edible, small but nutritious.
-  ○ Found widely in temperate and cold climates worldwide.
-```
-
-**Acorns** *(from oak trees — rounded leaves or lobed leaves, round nuts)*
-```
-  Bitter raw — must be prepared:
-  1. Shell the acorns.
-  2. Crush or grind the inner nut.
-  3. Soak the crushed meal in running water for several hours,
-     or change the water 3–4 times.
-  4. Taste: if still very bitter, soak more.
-  5. When mild or tasteless: safe to cook.
-  ○ Grind into flour, make flat cakes cooked on hot rock.
-  ○ A reliable, storable, high-calorie food where oaks grow.
-```
-
----
-
-## Warning signs — plants to avoid without careful testing
-
-```
-  HIGH RISK — test very carefully or avoid:
-
-  ✗  White milky sap when stem is broken
-     (many highly toxic plants have this)
-
-  ✗  Umbrella-shaped clusters of small white or yellow flowers
-     (hemlock family — some of the most poisonous plants known)
-     These look like wild carrot but can be fatal in small amounts.
-
-  ✗  Shiny leaves in groups of three
-     ("leaves of three, let it be" — poison ivy/oak/sumac)
-     Causes severe skin rash; smoke from burning it causes lung damage.
-
-  ✗  Bitter almond smell when crushed
-     (indicates cyanide compounds)
-
-  ✗  Colorful berries on unknown plants
-     (most white, yellow, and red berries are toxic or risky)
-     Exception: some are fine. Test carefully. Do not assume.
-
-  ✗  Bulbs and roots that smell strongly onion-like
-     UNLESS you are certain it is a true onion or garlic.
-     If it doesn't smell like onion: it might be death camas (fatal).
-```
+A small taste, smell, skin test, or symptom-free waiting period cannot establish that an unknown plant or mushroom is edible. If you may have eaten something poisonous, contact a poison center promptly. Do not induce vomiting [@read-this-first-source-poisoning].
 
 ---
 
@@ -265,7 +104,7 @@ and bacteria. A few minutes over fire makes it safe.
   Three sticks arranged to trigger a heavy flat rock:
 
       ┌──────────────────────┐
-      │      heavy rock      │  ← will fall and trap animal
+      │      heavy rock      │
       └────────────┬─────────┘
                    │  \
                    │   \ ← diagonal brace
@@ -397,7 +236,7 @@ Food that lasts lets you survive winter, drought, and bad harvests.
 
 ```
   1. Water, shelter, fire before food. You have 3 weeks.
-  2. Never eat an unknown plant without the full edibility test.
+  2. Eat wild plants only after confirming the species and edible parts.
   3. Safe plants everywhere: cattail, dandelion, pine, acorns.
   4. Avoid: milky sap, umbrella white flowers, shiny three-part leaves.
   5. Cook all animal food.

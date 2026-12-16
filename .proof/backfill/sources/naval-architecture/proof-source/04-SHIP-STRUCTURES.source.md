@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SHIP-STRUCTURES.md or promote .proof/backfill/sources/naval-architecture/proof-source/04-SHIP-STRUCTURES.source.md after review"
 proof_original: "04-SHIP-STRUCTURES.md"
+proof_repair_command: "proof backfill 04-SHIP-STRUCTURES.md --output-source .proof/backfill/sources/naval-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ ship. Everything else is bookkeeping on that idea.
 ---
 
 ## Layer 1: Longitudinal Strength — Hogging and Sagging
+
+The hull-girder model treats a ship as a beam, with bending caused by the difference between longitudinal distributions of weight and buoyancy [@nav-usna-hull].
 
 Sum weight and buoyancy at each station along the length. Their difference is the **load
 curve** q(x). Integrate q(x) once to get the **shear force** Q(x); integrate again to get

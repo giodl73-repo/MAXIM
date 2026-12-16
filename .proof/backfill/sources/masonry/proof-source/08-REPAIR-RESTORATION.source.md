@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-REPAIR-RESTORATION.md or promote .proof/backfill/sources/masonry/proof-source/08-REPAIR-RESTORATION.source.md after review"
 proof_original: "08-REPAIR-RESTORATION.md"
+proof_repair_command: "proof backfill 08-REPAIR-RESTORATION.md --output-source .proof/backfill/sources/masonry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ REPAIR DECISION FRAMEWORK
 ---
 
 ## Repointing Procedure
+
+For historic masonry, the National Park Service recommends a repair mortar softer and more vapor permeable than the masonry units and at least as soft and permeable as the historic mortar [@mas-nps-repointing].
 
 Repointing is the most common masonry repair — removing deteriorated mortar from joints and replacing with new mortar. Done wrong, it's one of the most damaging interventions possible.
 

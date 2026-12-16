@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MARINE-ECOLOGY.md or promote .proof/backfill/sources/marine-biology/proof-source/08-MARINE-ECOLOGY.source.md after review"
 proof_original: "08-MARINE-ECOLOGY.md"
+proof_repair_command: "proof backfill 08-MARINE-ECOLOGY.md --output-source .proof/backfill/sources/marine-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,7 +69,9 @@ TROPHIC EFFICIENCY: ~10% rule (Lindeman, 1942)
 
 ## Trophic Efficiency and the 10% Rule
 
-The 10% rule is an approximation. Actual values range from 3-20% depending on:
+Trophic transfer efficiency varies across marine ecosystems, making the 10% rule a rough teaching approximation [@marbio-transfer-efficiency].
+
+Several factors influence transfer efficiency:
 
 ```
 TROPHIC EFFICIENCY VARIATION

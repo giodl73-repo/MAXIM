@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-UX-WRITING.md or promote .proof/backfill/sources/digital-media/proof-source/04-UX-WRITING.source.md after review"
 proof_original: "04-UX-WRITING.md"
+proof_repair_command: "proof backfill 04-UX-WRITING.md --output-source .proof/backfill/sources/digital-media/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -106,6 +109,8 @@ POSITIVE CTA IN ALERTS:
 ---
 
 ## Error Message Architecture
+
+When a form automatically detects an input error, WCAG 3.3.1 calls for identifying the affected item and describing the error in text. A visual highlight alone leaves the explanation unavailable to some readers [@w3c-error-identification].
 
 Error messages are the most important microcopy — they appear when the system and the user are misaligned.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-HOUSING.md or promote .proof/backfill/sources/urban-planning/proof-source/03-HOUSING.source.md after review"
 proof_original: "03-HOUSING.md"
+proof_repair_command: "proof backfill 03-HOUSING.md --output-source .proof/backfill/sources/urban-planning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Housing Markets and Policy
 
 ## The Big Picture
+
+In U.S. housing statistics, a household is generally considered cost-burdened when housing costs exceed 30 percent of household income [@urban-planning-source-03].
 
 Housing markets are economically unusual: inelastic supply (building takes years), inelastic demand (people need shelter), durable assets (buildings last 50-100+ years), and location-specific (you cannot move a unit to where demand is higher). These characteristics combine to make housing markets volatile and policy interventions frequently counterproductive.
 

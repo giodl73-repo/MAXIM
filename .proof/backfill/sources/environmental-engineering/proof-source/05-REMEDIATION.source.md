@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-REMEDIATION.md or promote .proof/backfill/sources/environmental-engineering/proof-source/05-REMEDIATION.source.md after review"
 proof_original: "05-REMEDIATION.md"
+proof_repair_command: "proof backfill 05-REMEDIATION.md --output-source .proof/backfill/sources/environmental-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -77,6 +80,8 @@ at reasonable cost.
 ---
 
 ## CERCLA Liability
+
+CERCLA liability can apply to conduct before enactment and can arise without a showing of negligence. A responsible party may face liability for the entire cleanup when the harm attributable to multiple parties cannot be separated [@epa-superfund-liability].
 
 The liability structure is critical to understand — it determines why Superfund cleanup
 is contentious and expensive.

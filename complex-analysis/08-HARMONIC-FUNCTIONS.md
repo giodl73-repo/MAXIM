@@ -86,6 +86,8 @@ This integral is path-independent (follows from Green's theorem + harmonicity of
 
 ## Mean Value Property
 
+A harmonic function’s value at the center of a disk is its average over the boundary circle when the closed disk is contained in its domain of harmonicity [@mitHarmonicNotes].
+
 **Theorem**: If u is harmonic in a disk D(z₀, R), then
 
     u(z₀) = (1/2π) ∫_0^{2π} u(z₀ + re^{iθ}) dθ    for all r < R

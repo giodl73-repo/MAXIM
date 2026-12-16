@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-GROUND-IMPROVEMENT.md or promote .proof/backfill/sources/geotechnical-engineering/proof-source/09-GROUND-IMPROVEMENT.source.md after review"
 proof_original: "09-GROUND-IMPROVEMENT.md"
+proof_repair_command: "proof backfill 09-GROUND-IMPROVEMENT.md --output-source .proof/backfill/sources/geotechnical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Ground Improvement: Preloading, Stone Columns, Grouting, Deep Soil Mixing
 
 ## The Big Picture
+
+Deep mixing can raise the strength and lower the compressibility of soft soils that support embankments or foundations [@fhwa-ground-modification-vol2].
 
 When the natural ground is inadequate for the proposed structure, you can either: (a) avoid it (deep foundations), (b) improve it in place, or (c) replace it. Ground improvement covers option (b) — densifying, strengthening, or modifying the in-situ soil to make it suitable for shallow foundations, embankments, or other uses.
 

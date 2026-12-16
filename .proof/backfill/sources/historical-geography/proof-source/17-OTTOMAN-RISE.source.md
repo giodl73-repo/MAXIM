@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 17-OTTOMAN-RISE.md or promote .proof/backfill/sources/historical-geography/proof-source/17-OTTOMAN-RISE.source.md after review"
 proof_original: "17-OTTOMAN-RISE.md"
+proof_repair_command: "proof backfill 17-OTTOMAN-RISE.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Ottoman Rise — From Anatolian Beylik to World Empire
 
 ## The Big Picture
+
+The Ottoman dynasty takes its name from its founder, Osman Gazi [@historical-geography-source-17].
 
 ```
 OTTOMAN SPATIAL EXPANSION — FROM BEYLIK TO THREE-CONTINENT EMPIRE

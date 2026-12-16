@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-ERRORS-RESULT-OPTION-AND-PANIC.md or promote .proof/backfill/sources/rust-language/proof-source/11-ERRORS-RESULT-OPTION-AND-PANIC.source.md after review"
 proof_original: "11-ERRORS-RESULT-OPTION-AND-PANIC.md"
+proof_repair_command: "proof backfill 11-ERRORS-RESULT-OPTION-AND-PANIC.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/11-ERRORS-RESULT-OPTION-AND-PANIC.md
 canonical_path: rust-language/11-ERRORS-RESULT-OPTION-AND-PANIC.md
-backsource_ids: [proof-backfill:rust-language:11-errors-result-option-and-panic]
+backsource_ids: [proof-backfill:rust-language:11-errors-result-option-and-panic, git-history:rust-language:11-errors-result-option-and-panic]
 concepts: [Result, Option, panic, error propagation, question-mark operator, From conversion, custom errors, anyhow, thiserror]
 root_concepts: [error handling]
 index_roles: [guide, root-concept]
@@ -91,9 +94,9 @@ fn read_config(path: &str) -> Result<String, std::io::Error> {
 
 ## The `?` Operator and `From` Conversion
 
-`?` is the whole ergonomic story. On `Ok(v)` it unwraps to `v`; on `Err(e)` it
-`return Err(e.into())` — converting the error via the `From` trait
-([06](06-TRAITS-GENERICS-AND-ASSOCIATED-ITEMS.md)). That auto-conversion is why a
+On a `Result`, `?` extracts the value from `Ok`. For `Err`, it returns early
+and converts the error using `From` when required by the enclosing return
+type [@rustRefTryPropagation]. That conversion is why a
 function returning your `AppError` can `?` an `io::Error`, a `ParseIntError`, and
 a `serde` error in the same body, as long as each has a `From` impl into
 `AppError`.

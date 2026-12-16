@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANCIENT-RENAISSANCE.md or promote .proof/backfill/sources/engineers-inventors/proof-source/01-ANCIENT-RENAISSANCE.source.md after review"
 proof_original: "01-ANCIENT-RENAISSANCE.md"
+proof_repair_command: "proof backfill 01-ANCIENT-RENAISSANCE.md --output-source .proof/backfill/sources/engineers-inventors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -179,6 +182,8 @@ ARCHIMEDES' π CALCULATION
 ---
 
 ## Vitruvius (80–15 BCE)
+
+Daniele Barbaro’s Renaissance translation of Vitruvius, illustrated in part by Andrea Palladio, shows how Roman architectural writing reached later generations of designers [@met-vitruvius-barbaro].
 
 ### Bio Snapshot
 

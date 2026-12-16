@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DIGITAL-PUBLISHING.md or promote .proof/backfill/sources/printing-publishing/proof-source/09-DIGITAL-PUBLISHING.source.md after review"
 proof_original: "09-DIGITAL-PUBLISHING.md"
+proof_repair_command: "proof backfill 09-DIGITAL-PUBLISHING.md --output-source .proof/backfill/sources/printing-publishing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -83,6 +86,8 @@ PRE-1985: Professional prepress workflow
 ---
 
 ## PostScript: A Programming Language for Pages
+
+PostScript represents a page as instructions that a compatible interpreter can execute to render text and graphics [@print-adobe-postscript].
 
 PostScript (Adobe Systems, 1984) is the technological foundation of desktop publishing. It is not a file format — it is a programming language.
 

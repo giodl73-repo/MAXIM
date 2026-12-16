@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 116,
+      "line": 118,
       "heading_context": "## rmeta: Metadata Is the Rust Dependency Interface",
       "confidence": "candidate",
       "text": "Dependency crate:\n  rustc --emit=metadata --------------> libdep.rmeta\n              |                              |\n              |                              v\n              |                  dependent crate can type-check\n              |                  before dependency codegen finishes\n              v\n  backend codegen still running",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 143,
+      "line": 145,
       "heading_context": "## Rust ABI, C ABI, and Distribution Reality",
       "confidence": "candidate",
       "text": "Do not publish this as a stable Rust ABI contract:\n    libfoo.rlib  or  libfoo.dylib   -> arbitrary future Rust toolchain\n\nDo publish this when you need a binary boundary:\n    extern \"C\" API + cdylib/staticlib -> C/Python/.NET/PInvoke/host program",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 157,
+      "line": 159,
       "heading_context": "## Linking: rustc Delegates to the Platform Toolchain",
       "confidence": "candidate",
       "text": "+-------------------+      +-------------------+      +-------------------+\n| backend object    | ---> | rustc link driver | ---> | platform linker   |\n| files + archives  |      | selects args      |      | link.exe/lld/ld   |\n+-------------------+      +-------------------+      +-------------------+\n          |                         |                          |\n          |                         | -L, -l, #[link]          | CRT, libc, SDK libs\n          |                         | -C linker, link-arg      | relocations, image\n          v                         v                          v\n                    final executable / dylib / cdylib",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 210,
+      "line": 212,
       "heading_context": "## Debug Info: DWARF, PDB, and Source Spans",
       "confidence": "candidate",
       "text": "`rust-gdb` and `rust-lldb` are wrappers that load Rust pretty-printers and make Rust names/types less hostile in native debuggers. On MSVC Windows, PDB is not an alien layer; it is the same debug-information universe a .NET/VC++ veteran already knows, except the code is native Rust rather than IL or managed code.",

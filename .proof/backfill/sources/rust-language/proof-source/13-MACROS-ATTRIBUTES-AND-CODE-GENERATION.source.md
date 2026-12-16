@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-MACROS-ATTRIBUTES-AND-CODE-GENERATION.md or promote .proof/backfill/sources/rust-language/proof-source/13-MACROS-ATTRIBUTES-AND-CODE-GENERATION.source.md after review"
 proof_original: "13-MACROS-ATTRIBUTES-AND-CODE-GENERATION.md"
+proof_repair_command: "proof backfill 13-MACROS-ATTRIBUTES-AND-CODE-GENERATION.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/13-MACROS-ATTRIBUTES-AND-CODE-GENERATION.md
 canonical_path: rust-language/13-MACROS-ATTRIBUTES-AND-CODE-GENERATION.md
-backsource_ids: [proof-backfill:rust-language:13-macros-attributes-and-code-generation]
+backsource_ids: [proof-backfill:rust-language:13-macros-attributes-and-code-generation, git-history:rust-language:13-macros-attributes-and-code-generation]
 concepts: [macro_rules, declarative macros, hygiene, fragment specifiers, attributes, derive, procedural macros, build scripts, code generation]
 root_concepts: [macros]
 index_roles: [guide]
@@ -58,6 +61,8 @@ custom `#[derive]` macros used by `serde`, `clap`, and friends).
 ```
 
 ## Declarative Macros: `macro_rules!`
+
+`macro_rules!` tries its rules in declaration order and transcribes the first successful match. If transcription fails, it does not try subsequent rules [@rustRefMacroRules].
 
 A declarative macro matches input token patterns and expands to a template. It is
 "macro by example": you write the shape of the call and the shape of the output.

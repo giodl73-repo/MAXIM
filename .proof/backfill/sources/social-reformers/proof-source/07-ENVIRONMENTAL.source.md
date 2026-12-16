@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ENVIRONMENTAL.md or promote .proof/backfill/sources/social-reformers/proof-source/07-ENVIRONMENTAL.source.md after review"
 proof_original: "07-ENVIRONMENTAL.md"
+proof_repair_command: "proof backfill 07-ENVIRONMENTAL.md --output-source .proof/backfill/sources/social-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Environmental Reformers: Muir, Pinchot, Carson, Brundtland, Maathai
 
 ## The Big Picture
+
+Rachel Carson's 1962 book *Silent Spring* warned about the ecological effects of indiscriminate insecticide use [@social-reformers-source-07].
 
 ```
   ENVIRONMENTAL REFORM: THREE PHILOSOPHICAL TRADITIONS

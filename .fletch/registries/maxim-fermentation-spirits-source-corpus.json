@@ -4,7 +4,7 @@
   "registry_id": "maxim-fermentation-spirits-source-corpus",
   "fletches": [
     {
-      "id": "maxim.fermentation-spirits.source-corpus.pebble",
+      "id": "maxim.fermentation-spirits.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-fermentation-spirits-source-corpus",
+          "to": "maxim.fermentation-spirits.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-source-corpus.json",
             "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fermentation-spirits.beer.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/01-BEER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fermentation-spirits.wine.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/02-WINE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fermentation-spirits.distillation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/03-DISTILLATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fermentation-spirits.whiskey.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/04-WHISKEY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fermentation-spirits.brandy-cognac.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/05-BRANDY-COGNAC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fermentation-spirits.gin-vodka.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/06-GIN-VODKA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fermentation-spirits.rum-sugarcane.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/07-RUM-SUGARCANE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fermentation-spirits.sake-rice-spirits.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/08-SAKE-RICE-SPIRITS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fermentation-spirits.cocktail-culture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/09-COCKTAIL-CULTURE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "fermentation-spirits",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
+          "to": "maxim.fermentation-spirits.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fermentation-spirits",
             "guide": "fermentation-spirits/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.fermentation-spirits.overview.pebble",
+      "id": "maxim.fermentation-spirits.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.overview.view",
+          "to": "maxim.fermentation-spirits.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fermentation-spirits",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-overview.json",
-            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fermentation-spirits-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
+          "to": "maxim.fermentation-spirits.beer.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fermentation-spirits",
             "guide": "fermentation-spirits/01-BEER.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.fermentation-spirits.beer.pebble",
+      "id": "maxim.fermentation-spirits.beer.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.beer.view",
+          "to": "maxim.fermentation-spirits.beer.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fermentation-spirits",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-beer.json",
-            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/01-BEER.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fermentation-spirits-beer.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
+          "to": "maxim.fermentation-spirits.wine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fermentation-spirits",
             "guide": "fermentation-spirits/02-WINE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.fermentation-spirits.wine.pebble",
+      "id": "maxim.fermentation-spirits.wine.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.wine.view",
+          "to": "maxim.fermentation-spirits.wine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fermentation-spirits",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-wine.json",
-            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/02-WINE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fermentation-spirits-wine.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
+          "to": "maxim.fermentation-spirits.distillation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fermentation-spirits",
             "guide": "fermentation-spirits/03-DISTILLATION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.fermentation-spirits.distillation.pebble",
+      "id": "maxim.fermentation-spirits.distillation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.distillation.view",
+          "to": "maxim.fermentation-spirits.distillation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fermentation-spirits",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-distillation.json",
-            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/03-DISTILLATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fermentation-spirits-distillation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
+          "to": "maxim.fermentation-spirits.whiskey.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fermentation-spirits",
             "guide": "fermentation-spirits/04-WHISKEY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.fermentation-spirits.whiskey.pebble",
+      "id": "maxim.fermentation-spirits.whiskey.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.whiskey.view",
+          "to": "maxim.fermentation-spirits.whiskey.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fermentation-spirits",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-whiskey.json",
-            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/04-WHISKEY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fermentation-spirits-whiskey.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
+          "to": "maxim.fermentation-spirits.brandy-cognac.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fermentation-spirits",
             "guide": "fermentation-spirits/05-BRANDY-COGNAC.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.fermentation-spirits.brandy-cognac.pebble",
+      "id": "maxim.fermentation-spirits.brandy-cognac.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.brandy-cognac.view",
+          "to": "maxim.fermentation-spirits.brandy-cognac.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fermentation-spirits",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-brandy-cognac.json",
-            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/05-BRANDY-COGNAC.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fermentation-spirits-brandy-cognac.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
+          "to": "maxim.fermentation-spirits.gin-vodka.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fermentation-spirits",
             "guide": "fermentation-spirits/06-GIN-VODKA.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.fermentation-spirits.gin-vodka.pebble",
+      "id": "maxim.fermentation-spirits.gin-vodka.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.gin-vodka.view",
+          "to": "maxim.fermentation-spirits.gin-vodka.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fermentation-spirits",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-gin-vodka.json",
-            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/06-GIN-VODKA.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fermentation-spirits-gin-vodka.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
+          "to": "maxim.fermentation-spirits.rum-sugarcane.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fermentation-spirits",
             "guide": "fermentation-spirits/07-RUM-SUGARCANE.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.fermentation-spirits.rum-sugarcane.pebble",
+      "id": "maxim.fermentation-spirits.rum-sugarcane.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.rum-sugarcane.view",
+          "to": "maxim.fermentation-spirits.rum-sugarcane.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fermentation-spirits",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-rum-sugarcane.json",
-            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/07-RUM-SUGARCANE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fermentation-spirits-rum-sugarcane.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
+          "to": "maxim.fermentation-spirits.sake-rice-spirits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fermentation-spirits",
             "guide": "fermentation-spirits/08-SAKE-RICE-SPIRITS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.fermentation-spirits.sake-rice-spirits.pebble",
+      "id": "maxim.fermentation-spirits.sake-rice-spirits.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.sake-rice-spirits.view",
+          "to": "maxim.fermentation-spirits.sake-rice-spirits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fermentation-spirits",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-sake-rice-spirits.json",
-            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/08-SAKE-RICE-SPIRITS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fermentation-spirits-sake-rice-spirits.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
+          "to": "maxim.fermentation-spirits.cocktail-culture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fermentation-spirits",
             "guide": "fermentation-spirits/09-COCKTAIL-CULTURE.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.fermentation-spirits.cocktail-culture.pebble",
+      "id": "maxim.fermentation-spirits.cocktail-culture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fermentation-spirits.cocktail-culture.view",
+          "to": "maxim.fermentation-spirits.cocktail-culture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fermentation-spirits",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fermentation-spirits.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fermentation-spirits-cocktail-culture.json",
-            "module": "fermentation-spirits",
+            "guide": "fermentation-spirits/09-COCKTAIL-CULTURE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fermentation-spirits-cocktail-culture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

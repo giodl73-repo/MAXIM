@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-PSYCHOLOGY-CULTURE.md or promote .proof/backfill/sources/colors/proof-source/07-PSYCHOLOGY-CULTURE.source.md after review"
 proof_original: "07-PSYCHOLOGY-CULTURE.md"
+proof_repair_command: "proof backfill 07-PSYCHOLOGY-CULTURE.md --output-source .proof/backfill/sources/colors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -362,6 +365,8 @@ THEORY (Palmer & Schloss, 2010):
 ---
 
 ## WCAG Color Contrast and Accessibility
+
+WCAG success criterion 1.4.3 specifies a minimum contrast ratio of 4.5:1 for ordinary text and 3:1 for large text, subject to the criterion’s stated exceptions [@w3c-contrast-minimum].
 
 ```
 WCAG 2.1 CONTRAST REQUIREMENTS:

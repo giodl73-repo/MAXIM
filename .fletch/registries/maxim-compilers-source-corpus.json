@@ -4,7 +4,7 @@
   "registry_id": "maxim-compilers-source-corpus",
   "fletches": [
     {
-      "id": "maxim.compilers.source-corpus.pebble",
+      "id": "maxim.compilers.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-compilers-source-corpus",
+          "to": "maxim.compilers.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-source-corpus.json",
             "module": "compilers",
+            "guide": "compilers/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.compilers.lexing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "compilers",
+            "guide": "compilers/01-LEXING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.compilers.parsing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "compilers",
+            "guide": "compilers/02-PARSING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.compilers.semantic-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "compilers",
+            "guide": "compilers/03-SEMANTIC-ANALYSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.compilers.intermediate-representation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "compilers",
+            "guide": "compilers/04-INTERMEDIATE-REPRESENTATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.compilers.dataflow-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "compilers",
+            "guide": "compilers/05-DATAFLOW-ANALYSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.compilers.optimization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "compilers",
+            "guide": "compilers/06-OPTIMIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.compilers.register-allocation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "compilers",
+            "guide": "compilers/07-REGISTER-ALLOCATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.compilers.code-generation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "compilers",
+            "guide": "compilers/08-CODE-GENERATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.compilers.runtime-and-gc.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "compilers",
+            "guide": "compilers/09-RUNTIME-AND-GC.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "compilers",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.source-corpus.pebble",
+          "to": "maxim.compilers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "compilers",
             "guide": "compilers/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.compilers.overview.pebble",
+      "id": "maxim.compilers.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.overview.view",
+          "to": "maxim.compilers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "compilers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.compilers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-overview.json",
-            "module": "compilers",
+            "guide": "compilers/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-compilers-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.source-corpus.pebble",
+          "to": "maxim.compilers.lexing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "compilers",
             "guide": "compilers/01-LEXING.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.compilers.lexing.pebble",
+      "id": "maxim.compilers.lexing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.lexing.view",
+          "to": "maxim.compilers.lexing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "compilers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.compilers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-lexing.json",
-            "module": "compilers",
+            "guide": "compilers/01-LEXING.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-compilers-lexing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.source-corpus.pebble",
+          "to": "maxim.compilers.parsing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "compilers",
             "guide": "compilers/02-PARSING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.compilers.parsing.pebble",
+      "id": "maxim.compilers.parsing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.parsing.view",
+          "to": "maxim.compilers.parsing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "compilers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.compilers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-parsing.json",
-            "module": "compilers",
+            "guide": "compilers/02-PARSING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-compilers-parsing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.source-corpus.pebble",
+          "to": "maxim.compilers.semantic-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "compilers",
             "guide": "compilers/03-SEMANTIC-ANALYSIS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.compilers.semantic-analysis.pebble",
+      "id": "maxim.compilers.semantic-analysis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.semantic-analysis.view",
+          "to": "maxim.compilers.semantic-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "compilers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.compilers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-semantic-analysis.json",
-            "module": "compilers",
+            "guide": "compilers/03-SEMANTIC-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-compilers-semantic-analysis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.source-corpus.pebble",
+          "to": "maxim.compilers.intermediate-representation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "compilers",
             "guide": "compilers/04-INTERMEDIATE-REPRESENTATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.compilers.intermediate-representation.pebble",
+      "id": "maxim.compilers.intermediate-representation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.intermediate-representation.view",
+          "to": "maxim.compilers.intermediate-representation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "compilers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.compilers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-intermediate-representation.json",
-            "module": "compilers",
+            "guide": "compilers/04-INTERMEDIATE-REPRESENTATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-compilers-intermediate-representation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.source-corpus.pebble",
+          "to": "maxim.compilers.dataflow-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "compilers",
             "guide": "compilers/05-DATAFLOW-ANALYSIS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.compilers.dataflow-analysis.pebble",
+      "id": "maxim.compilers.dataflow-analysis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.dataflow-analysis.view",
+          "to": "maxim.compilers.dataflow-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "compilers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.compilers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-dataflow-analysis.json",
-            "module": "compilers",
+            "guide": "compilers/05-DATAFLOW-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-compilers-dataflow-analysis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.source-corpus.pebble",
+          "to": "maxim.compilers.optimization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "compilers",
             "guide": "compilers/06-OPTIMIZATION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.compilers.optimization.pebble",
+      "id": "maxim.compilers.optimization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.optimization.view",
+          "to": "maxim.compilers.optimization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "compilers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.compilers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-optimization.json",
-            "module": "compilers",
+            "guide": "compilers/06-OPTIMIZATION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-compilers-optimization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.source-corpus.pebble",
+          "to": "maxim.compilers.register-allocation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "compilers",
             "guide": "compilers/07-REGISTER-ALLOCATION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.compilers.register-allocation.pebble",
+      "id": "maxim.compilers.register-allocation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.register-allocation.view",
+          "to": "maxim.compilers.register-allocation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "compilers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.compilers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-register-allocation.json",
-            "module": "compilers",
+            "guide": "compilers/07-REGISTER-ALLOCATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-compilers-register-allocation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.source-corpus.pebble",
+          "to": "maxim.compilers.code-generation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "compilers",
             "guide": "compilers/08-CODE-GENERATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.compilers.code-generation.pebble",
+      "id": "maxim.compilers.code-generation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.code-generation.view",
+          "to": "maxim.compilers.code-generation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "compilers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.compilers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-code-generation.json",
-            "module": "compilers",
+            "guide": "compilers/08-CODE-GENERATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-compilers-code-generation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.source-corpus.pebble",
+          "to": "maxim.compilers.runtime-and-gc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "compilers",
             "guide": "compilers/09-RUNTIME-AND-GC.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.compilers.runtime-and-gc.pebble",
+      "id": "maxim.compilers.runtime-and-gc.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.compilers.runtime-and-gc.view",
+          "to": "maxim.compilers.runtime-and-gc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "compilers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.compilers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-compilers-runtime-and-gc.json",
-            "module": "compilers",
+            "guide": "compilers/09-RUNTIME-AND-GC.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-compilers-runtime-and-gc.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

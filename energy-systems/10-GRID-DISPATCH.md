@@ -74,6 +74,8 @@ Demand response (flexible load)      Elastic compute / spot instances
 
 ## Merit Order Dispatch — The Stack
 
+Organized wholesale markets use economic dispatch to meet demand with lower-cost resources subject to grid conditions. Transmission congestion and losses can make the marginal price vary by location [@ferc-understanding-energy-markets].
+
 The merit order is the fundamental dispatch algorithm: rank all available generators by
 marginal cost ($/MWh), dispatch from cheapest to most expensive until supply meets demand.
 

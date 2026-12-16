@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-LAPLACE-POISSON.md or promote .proof/backfill/sources/partial-differential-equations/proof-source/05-LAPLACE-POISSON.source.md after review"
 proof_original: "05-LAPLACE-POISSON.md"
+proof_repair_command: "proof backfill 05-LAPLACE-POISSON.md --output-source .proof/backfill/sources/partial-differential-equations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ elliptic PDEs and appears in electrostatics, gravitation, steady heat, and irrot
 ---
 
 ## Harmonic Functions: Core Properties
+
+At the center of any ball whose closure lies in the domain, a harmonic function equals its average over the sphere bounding that ball [@pde-stanford-mean-value].
 
 A function u satisfying ∇²u = 0 in an open set Ω is called **harmonic**.
 

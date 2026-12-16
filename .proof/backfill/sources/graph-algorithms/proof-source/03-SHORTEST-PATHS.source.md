@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SHORTEST-PATHS.md or promote .proof/backfill/sources/graph-algorithms/proof-source/03-SHORTEST-PATHS.source.md after review"
 proof_original: "03-SHORTEST-PATHS.md"
+proof_repair_command: "proof backfill 03-SHORTEST-PATHS.md --output-source .proof/backfill/sources/graph-algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -92,6 +95,8 @@ the lens for all four proofs below.
 ---
 
 ## Dijkstra — REQUIRES Non-Negative Weights
+
+The guarantee that an extracted minimum tentative distance is final relies on nonnegative edge weights. A later extension through a negative edge can invalidate that guarantee [@ericksonAlgorithms, Shortest Paths].
 
 Dijkstra grows a set of *finalized* vertices, always finalizing the closest
 unfinalized one, then relaxing its out-edges. With a binary heap it is

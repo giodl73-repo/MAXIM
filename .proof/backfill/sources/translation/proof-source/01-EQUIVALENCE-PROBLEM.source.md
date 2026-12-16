@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-EQUIVALENCE-PROBLEM.md or promote .proof/backfill/sources/translation/proof-source/01-EQUIVALENCE-PROBLEM.source.md after review"
 proof_original: "01-EQUIVALENCE-PROBLEM.md"
+proof_repair_command: "proof backfill 01-EQUIVALENCE-PROBLEM.md --output-source .proof/backfill/sources/translation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Equivalence Problem: What Is Translation?
 
 ## The Big Picture
+
+Roman Jakobson argues that a translated message can convey meaning even where individual units in two languages lack exact equivalents [@translation-source-01].
 
 ```
 THE EQUIVALENCE PROBLEM — THEORETICAL MAP

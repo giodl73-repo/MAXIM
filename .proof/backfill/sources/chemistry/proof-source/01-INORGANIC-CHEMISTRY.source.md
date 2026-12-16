@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-INORGANIC-CHEMISTRY.md or promote .proof/backfill/sources/chemistry/proof-source/01-INORGANIC-CHEMISTRY.source.md after review"
 proof_original: "01-INORGANIC-CHEMISTRY.md"
+proof_repair_command: "proof backfill 01-INORGANIC-CHEMISTRY.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ COORDINATION COMPLEX: THE OBJECT THIS GUIDE STUDIES
 ---
 
 ## A. Crystal Field Theory: Where d-Electron Energies Come From
+
+For octahedral complexes that can adopt either spin state, larger splitting favors pairing in the lower-energy orbitals, while smaller splitting favors occupying the upper orbitals before pairing [@openstaxCrystalField].
 
 Ligand lone pairs approach the metal along fixed directions and **electrostatically
 raise the energy of any d orbital pointing at them**. In an octahedron the six

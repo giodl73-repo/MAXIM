@@ -4,7 +4,7 @@
   "registry_id": "maxim-philosophy-source-corpus",
   "fletches": [
     {
-      "id": "maxim.philosophy.source-corpus.pebble",
+      "id": "maxim.philosophy.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,72 @@
       ],
       "edges": [
         {
-          "to": "maxim-philosophy-source-corpus",
+          "to": "maxim.philosophy.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-source-corpus.json",
             "module": "philosophy",
+            "guide": "philosophy/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy.logic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/01-LOGIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy.epistemology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/02-EPISTEMOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy.metaphysics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/03-METAPHYSICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy.philosophy-of-mind.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/04-PHILOSOPHY-OF-MIND.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy.ethics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/05-ETHICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy.philosophy-of-science.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy",
+            "guide": "philosophy/06-PHILOSOPHY-OF-SCIENCE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +95,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "philosophy",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +118,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.source-corpus.pebble",
+          "to": "maxim.philosophy.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy",
             "guide": "philosophy/00-OVERVIEW.md",
@@ -91,7 +152,7 @@
       }
     },
     {
-      "id": "maxim.philosophy.overview.pebble",
+      "id": "maxim.philosophy.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +162,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.overview.view",
+          "to": "maxim.philosophy.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-overview.json",
-            "module": "philosophy",
+            "guide": "philosophy/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +178,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +339,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.source-corpus.pebble",
+          "to": "maxim.philosophy.logic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy",
             "guide": "philosophy/01-LOGIC.md",
@@ -320,7 +373,7 @@
       }
     },
     {
-      "id": "maxim.philosophy.logic.pebble",
+      "id": "maxim.philosophy.logic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +383,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.logic.view",
+          "to": "maxim.philosophy.logic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-logic.json",
-            "module": "philosophy",
+            "guide": "philosophy/01-LOGIC.md",
             "custody": "partial"
           }
         }
@@ -355,13 +399,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-logic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +560,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.source-corpus.pebble",
+          "to": "maxim.philosophy.epistemology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy",
             "guide": "philosophy/02-EPISTEMOLOGY.md",
@@ -549,7 +594,7 @@
       }
     },
     {
-      "id": "maxim.philosophy.epistemology.pebble",
+      "id": "maxim.philosophy.epistemology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +604,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.epistemology.view",
+          "to": "maxim.philosophy.epistemology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-epistemology.json",
-            "module": "philosophy",
+            "guide": "philosophy/02-EPISTEMOLOGY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +620,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-epistemology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +781,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.source-corpus.pebble",
+          "to": "maxim.philosophy.metaphysics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy",
             "guide": "philosophy/03-METAPHYSICS.md",
@@ -778,7 +815,7 @@
       }
     },
     {
-      "id": "maxim.philosophy.metaphysics.pebble",
+      "id": "maxim.philosophy.metaphysics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +825,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.metaphysics.view",
+          "to": "maxim.philosophy.metaphysics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-metaphysics.json",
-            "module": "philosophy",
+            "guide": "philosophy/03-METAPHYSICS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +841,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-metaphysics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1002,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.source-corpus.pebble",
+          "to": "maxim.philosophy.philosophy-of-mind.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy",
             "guide": "philosophy/04-PHILOSOPHY-OF-MIND.md",
@@ -1007,7 +1036,7 @@
       }
     },
     {
-      "id": "maxim.philosophy.philosophy-of-mind.pebble",
+      "id": "maxim.philosophy.philosophy-of-mind.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1046,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.philosophy-of-mind.view",
+          "to": "maxim.philosophy.philosophy-of-mind.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-philosophy-of-mind.json",
-            "module": "philosophy",
+            "guide": "philosophy/04-PHILOSOPHY-OF-MIND.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1062,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-philosophy-of-mind.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1223,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.source-corpus.pebble",
+          "to": "maxim.philosophy.ethics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy",
             "guide": "philosophy/05-ETHICS.md",
@@ -1236,7 +1257,7 @@
       }
     },
     {
-      "id": "maxim.philosophy.ethics.pebble",
+      "id": "maxim.philosophy.ethics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1267,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.ethics.view",
+          "to": "maxim.philosophy.ethics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-ethics.json",
-            "module": "philosophy",
+            "guide": "philosophy/05-ETHICS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1283,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-ethics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1444,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.source-corpus.pebble",
+          "to": "maxim.philosophy.philosophy-of-science.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy",
             "guide": "philosophy/06-PHILOSOPHY-OF-SCIENCE.md",
@@ -1465,7 +1478,7 @@
       }
     },
     {
-      "id": "maxim.philosophy.philosophy-of-science.pebble",
+      "id": "maxim.philosophy.philosophy-of-science.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1488,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy.philosophy-of-science.view",
+          "to": "maxim.philosophy.philosophy-of-science.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-philosophy-of-science.json",
-            "module": "philosophy",
+            "guide": "philosophy/06-PHILOSOPHY-OF-SCIENCE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1504,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-philosophy-of-science.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

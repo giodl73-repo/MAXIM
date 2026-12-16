@@ -54,6 +54,8 @@ the primitive layer holds no surprises.
 
 ## Bindings: Immutable by Default, Shadowing, Mutability
 
+`let mut` permits updates to the same binding within its type. A new `let` can shadow the name with a new binding of a different type [@rustBookBindings, §3.1].
+
 `let x = 5` creates an **immutable** binding. This is the reverse of C#/C++/Java,
 where `int x = 5` is mutable and you add `const`/`readonly`/`final` to lock it.
 In Rust you add `mut` to *unlock*:

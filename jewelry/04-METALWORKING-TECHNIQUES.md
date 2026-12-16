@@ -51,6 +51,8 @@ casting
 
 ## Lost Wax Casting (Cire Perdue)
 
+The Met's Zenú ear ornaments illustrate lost-wax casting, in which an investment mold forms around a wax model that is removed before casting [@jewelry-met-zenu].
+
 5,000+ years of continuous use. The Harappan "Dancing Girl" (~2500 BCE) is the oldest identified example. Pre-Columbian Americas (Mixtec, Inca) arrived at the same process independently.
 
 ### Process Flow

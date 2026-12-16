@@ -45,6 +45,8 @@ All three: global spread driven by European colonial trade networks
 
 ## Coffee (*Coffea arabica*, *C. canephora*)
 
+Wild Arabica populations occur in humid forests in Ethiopia and neighboring South Sudan [@kew-ethiopia-coffee-forests].
+
 ### Origins
 
 ```

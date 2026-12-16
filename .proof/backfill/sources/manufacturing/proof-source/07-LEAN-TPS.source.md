@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-LEAN-TPS.md or promote .proof/backfill/sources/manufacturing/proof-source/07-LEAN-TPS.source.md after review"
 proof_original: "07-LEAN-TPS.md"
+proof_repair_command: "proof backfill 07-LEAN-TPS.md --output-source .proof/backfill/sources/manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Lean Manufacturing and the Toyota Production System
 
 ## The Big Picture
+
+Toyota describes just-in-time production and jidoka, which stops the process when an abnormality occurs, as the two pillars of its production system [@mfg-toyota-tps].
 
 The Toyota Production System (TPS) is a production philosophy developed by Taiichi Ohno and Shigeo Shingo at Toyota from the 1950s–1970s. "Lean Manufacturing" is the Western formalization of TPS by Womack and Jones (1990 MIT study, "The Machine That Changed the World"). They are operationally the same framework with different vocabulary.
 

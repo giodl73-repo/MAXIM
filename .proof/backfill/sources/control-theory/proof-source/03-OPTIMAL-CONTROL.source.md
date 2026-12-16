@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-OPTIMAL-CONTROL.md or promote .proof/backfill/sources/control-theory/proof-source/03-OPTIMAL-CONTROL.source.md after review"
 proof_original: "03-OPTIMAL-CONTROL.md"
+proof_repair_command: "proof backfill 03-OPTIMAL-CONTROL.md --output-source .proof/backfill/sources/control-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -170,6 +173,8 @@ CURSE OF DIMENSIONALITY:
 ---
 
 ## LQR — Linear Quadratic Regulator
+
+For the continuous-time infinite-horizon LQR problem, with a stabilizable linear model and suitable quadratic weights, the stabilizing algebraic Riccati solution gives a constant linear state-feedback gain [@tedrake-lqr, Basic Derivation].
 
 The most important optimal control result: closed-form solution for linear systems.
 

@@ -57,6 +57,8 @@ TRANSMISSION GRID (69–500 kV)
 
 ## Distribution Substation: The Grid Gateway
 
+Substation transformers reduce voltage for delivery through local distribution networks to homes and businesses [@eia-grid-delivery].
+
 The distribution substation is where transmission ends and distribution begins. It's the most common substation type by count (thousands in a US utility territory vs dozens of transmission substations).
 
 ### Typical Configuration

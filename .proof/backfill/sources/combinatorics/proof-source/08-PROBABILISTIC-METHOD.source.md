@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PROBABILISTIC-METHOD.md or promote .proof/backfill/sources/combinatorics/proof-source/08-PROBABILISTIC-METHOD.source.md after review"
 proof_original: "08-PROBABILISTIC-METHOD.md"
+proof_repair_command: "proof backfill 08-PROBABILISTIC-METHOD.md --output-source .proof/backfill/sources/combinatorics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ the combinatorial *method*.
 ---
 
 ## Layer 1 — The First Moment Method
+
+If the expected number of failures is less than one, there is an outcome with zero failures. Otherwise the count would be at least one in every outcome [@mitCountingText, ch. 18].
 
 ```
    TWO COMPLEMENTARY FORMS (X a nonnegative integer random variable):

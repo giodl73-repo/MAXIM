@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Dolores Huerta and César Chavez founded the National Farm Workers Association in 1962, and it later joined with the Agricultural Workers Organizing Committee to form United Farm Workers [@social-reformers-source-03].
+
 ```
   THE LABOR MOVEMENT: 1810–1980
   ================================

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-HISTORICAL-GLASSMAKING.md or promote .proof/backfill/sources/glassmaking/proof-source/08-HISTORICAL-GLASSMAKING.source.md after review"
 proof_original: "08-HISTORICAL-GLASSMAKING.md"
+proof_repair_command: "proof backfill 08-HISTORICAL-GLASSMAKING.md --output-source .proof/backfill/sources/glassmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -81,6 +84,8 @@ Early glass properties:
 ---
 
 ## Core-Formed Glass (~1,550 BCE – 100 BCE, then revival)
+
+The Met places early core-formed and cast glass vessels in Egypt and Mesopotamia by the fifteenth century BCE. This dates evidence for vessels and should be distinguished from the history of glass beads or other small objects [@metRomanGlass].
 
 ```
 CORE-FORMING TECHNIQUE

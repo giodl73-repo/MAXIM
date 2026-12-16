@@ -40,9 +40,10 @@
       "spices/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-spices-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-spices-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-spices-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-spices-source-corpus.mdport.json",
+    "mdport_pack_sections": 163,
     "guide_packs": [
       ".mdport/packs/maxim-spices-overview.mdport.json",
       ".mdport/packs/maxim-spices-pepper-salt.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-spices-aromatics-herbs.mdport.json",
       ".mdport/packs/maxim-spices-chemistry.mdport.json"
     ],
+    "guide_pack_sections": {
+      "spices/00-OVERVIEW.md": 15,
+      "spices/01-PEPPER-SALT.md": 13,
+      "spices/02-CINNAMON-CASSIA.md": 13,
+      "spices/03-TURMERIC-GINGER-GALANGAL.md": 15,
+      "spices/04-SAFFRON-VANILLA.md": 16,
+      "spices/05-NUTMEG-CLOVES-MACE.md": 16,
+      "spices/06-CAPSICUM-CHILI.md": 11,
+      "spices/07-CUMIN-CORIANDER-FENNEL.md": 19,
+      "spices/08-CARDAMOM-STAR-ANISE.md": 17,
+      "spices/09-AROMATICS-HERBS.md": 15,
+      "spices/10-CHEMISTRY.md": 13
+    },
     "fletch_registry": ".fletch/registries/maxim-spices-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

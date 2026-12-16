@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-SMALL-BODIES.md or promote .proof/backfill/sources/astronomy/proof-source/11-SMALL-BODIES.source.md after review"
 proof_original: "11-SMALL-BODIES.md"
+proof_repair_command: "proof backfill 11-SMALL-BODIES.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -136,6 +139,8 @@ NEOs: a < 1.3 AU, perihelion q < 1.3 AU.
 ---
 
 ## 3. Comets — Structure and Dynamics
+
+As a comet approaches the Sun, volatile ice can release gas and lift dust from the nucleus. The surrounding coma supplies material to the tail, which extends away from the Sun [@openstaxCometSummary].
 
 ### Nucleus Structure
 

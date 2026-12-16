@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/clinical-medicine/10-ethics-consent-capacity.source-record.md
 canonical_path: .proof/backfill/sources/clinical-medicine/10-ethics-consent-capacity.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:clinical-medicine:10-ethics-consent-capacity]
 concepts: [bioethics, informed-consent, decision-making-capacity, surrogate-decision-making, confidentiality, justice]
 root_concepts: [clinical-ethics]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `3` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

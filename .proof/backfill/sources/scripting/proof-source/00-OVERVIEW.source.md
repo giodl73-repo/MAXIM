@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/scripting/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/scripting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -28,6 +31,8 @@ updated: null
 ---
 
 ## 0. Object Pipeline → Text Stream: The Fundamental Shift
+
+PowerShell cmdlets pass objects through the pipeline so downstream commands can inspect their properties [@scripting-source-00].
 
 The single most disorienting aspect of moving from PowerShell (or NuShell, or any object-pipeline shell) to Bash/Zsh/Fish is not the syntax — it is the pipeline model. Everything else follows from this.
 

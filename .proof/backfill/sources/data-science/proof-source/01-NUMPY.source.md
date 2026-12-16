@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-NUMPY.md or promote .proof/backfill/sources/data-science/proof-source/01-NUMPY.source.md after review"
 proof_original: "01-NUMPY.md"
+proof_repair_command: "proof backfill 01-NUMPY.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -99,6 +102,8 @@ SQL aggregate on multiple columns:
 ---
 
 ## The ndarray Memory Model
+
+NumPy strides give byte increments for each axis. The byte offset for a valid index tuple is the sum of each index multiplied by its axis stride [@numpy-array-strides].
 
 This is the thing that actually matters. Once you understand the memory layout,
 broadcasting, views, copies, and performance characteristics all follow.

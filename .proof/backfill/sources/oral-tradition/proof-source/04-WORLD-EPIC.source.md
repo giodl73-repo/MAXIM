@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-WORLD-EPIC.md or promote .proof/backfill/sources/oral-tradition/proof-source/04-WORLD-EPIC.source.md after review"
 proof_original: "04-WORLD-EPIC.md"
+proof_repair_command: "proof backfill 04-WORLD-EPIC.md --output-source .proof/backfill/sources/oral-tradition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ Kyrgyz Manas          Mahabharata (core)       Lusiad (Camoens)
 ---
 
 ## Comparative Table: Major Epic Traditions
+
+The Kyrgyz epic trilogy of Manas, Semetey, and Seytek is transmitted through performances by specialist narrators [@oral-unesco-manas].
 
 | Epic | Language | Date (approx.) | Length | Oral markers | Status |
 |------|----------|----------------|--------|--------------|--------|

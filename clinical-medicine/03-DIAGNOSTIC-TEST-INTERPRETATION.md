@@ -69,6 +69,8 @@ value below is illustrative and dated/attributed where it names a real instrumen
 
 ## The Big Picture: A Test Is a Belief-Update Operator, Not an Oracle
 
+Multiplying the pretest odds by the likelihood ratio for an observed result gives the post-test odds [@clinical-medicine-source-03].
+
 The novice mental model is "order test → test says yes/no → that is the answer." The
 expert model is a control loop: a test is an *operator* that transforms a **prior
 belief** (pretest probability) into a **posterior belief** (posttest probability),

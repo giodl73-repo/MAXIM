@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 248,
+      "line": 250,
       "heading_context": "## Cache Coherence on MCUs — The DMA Trap",
       "confidence": "candidate",
       "text": "+-----------------------------------------------------------------------+\n|              THE CACHE/DMA COHERENCE HAZARD (Cortex-M7)               |\n|                                                                       |\n|  CASE 1: CPU writes a TX buffer, then starts DMA                      |\n|    CPU writes land in the D-CACHE, not yet in SRAM (write-back).      |\n|    DMA reads SRAM -> gets STALE old data. Garbage transmitted.        |\n|    FIX: SCB_CleanDCache_by_Addr(buf) BEFORE starting DMA              |\n|         (flush cache -> SRAM so DMA sees fresh data)                  |\n|                                                                       |\n|  CASE 2: DMA fills an RX buffer in SRAM, then CPU reads it            |\n|    CPU reads from D-CACHE -> gets STALE pre-DMA data.                 |\n|    FIX: SCB_InvalidateDCache_by_Addr(buf) AFTER DMA completes         |\n|         (drop cached copy -> CPU re-reads fresh SRAM)                 |\n+-----------------------------------------------------------------------+",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "chart_like",
-      "line": 285,
+      "line": 287,
       "heading_context": "## Common Confusion Points",
       "confidence": "candidate",
       "text": "### \"My code worked on the M4 but corrupts data on the M7\"",

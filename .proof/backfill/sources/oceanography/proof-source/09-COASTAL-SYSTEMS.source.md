@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-COASTAL-SYSTEMS.md or promote .proof/backfill/sources/oceanography/proof-source/09-COASTAL-SYSTEMS.source.md after review"
 proof_original: "09-COASTAL-SYSTEMS.md"
+proof_repair_command: "proof backfill 09-COASTAL-SYSTEMS.md --output-source .proof/backfill/sources/oceanography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ updated: null
 Estuary mixing is a two-fluid stratified flow problem from fluid dynamics: the salt wedge is a stable density-stratified two-layer flow (heavier salt water below lighter fresh water), with the Richardson number determining whether the interface is stable or goes turbulent. The transition from salt wedge → partially mixed → well-mixed estuary maps directly to increasing Reynolds/Richardson regime mixing. The sediment budget (inputs − outputs = net accumulation) is a mass balance equation — the same conservation-of-mass framework used in chemical engineering process design. The Bruun rule (shoreline retreat = SLR × [profile width / vertical range]) is a geometric scaling law derived by assuming the active profile shape is conserved: it's a first-order dimensional analysis result that predicts ~50–100 m of shoreline retreat per meter of sea level rise.
 
 ## Estuaries — Mixing Zones
+
+Less dense river water can flow seaward above denser salt water moving inland. How clearly the layers persist depends on the balance of freshwater input and mixing [@noaaEstuaryCirculation].
 
 ```
 DEFINITION: Semi-enclosed coastal body where freshwater from rivers

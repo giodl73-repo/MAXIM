@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-COMPUTING-HARDWARE.md or promote .proof/backfill/sources/engineers-inventors/proof-source/06-COMPUTING-HARDWARE.source.md after review"
 proof_original: "06-COMPUTING-HARDWARE.md"
+proof_repair_command: "proof backfill 06-COMPUTING-HARDWARE.md --output-source .proof/backfill/sources/engineers-inventors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ FROM GEARS TO SILICON: 1820–1970
 ---
 
 ## Babbage — Engineering Challenges
+
+The Science Museum completed the calculating section of Difference Engine No. 2 in 1991, using Babbage’s original designs as the basis for the reconstruction [@science-museum-difference-engine].
 
 **See also: `computing-pioneers/01-MECHANICAL-ERA.md`**
 

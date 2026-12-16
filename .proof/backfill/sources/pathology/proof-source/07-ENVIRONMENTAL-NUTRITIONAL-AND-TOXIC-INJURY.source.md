@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ENVIRONMENTAL-NUTRITIONAL-AND-TOXIC-INJURY.md or promote .proof/backfill/sources/pathology/proof-source/07-ENVIRONMENTAL-NUTRITIONAL-AND-TOXIC-INJURY.source.md after review"
 proof_original: "07-ENVIRONMENTAL-NUTRITIONAL-AND-TOXIC-INJURY.md"
+proof_repair_command: "proof backfill 07-ENVIRONMENTAL-NUTRITIONAL-AND-TOXIC-INJURY.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/07-ENVIRONMENTAL-NUTRITIONAL-AND-TOXIC-INJURY.md
 canonical_path: pathology/07-ENVIRONMENTAL-NUTRITIONAL-AND-TOXIC-INJURY.md
-backsource_ids: [proof-backfill:pathology:07-environmental-nutritional-and-toxic-injury]
+backsource_ids: [proof-backfill:pathology:07-environmental-nutritional-and-toxic-injury, git-history:pathology:07-environmental-nutritional-and-toxic-injury]
 concepts: [physical-injury, chemical-toxic-injury, environmental-exposure, nutritional-deficiency, nutritional-overload, dose-response]
 root_concepts: [environmental-pathology]
 index_roles: [guide, root-concept]
@@ -60,6 +63,8 @@ diseases are named only to illustrate a mechanism; the catalog is `disease/`/`ph
 ---
 
 ## The Big Picture: Tissue Is the Interface With a Hostile Environment, and Dose Makes the Poison
+
+Young children are particularly vulnerable to the effects of lead on nervous system development [@pathology-source-07].
 
 The novice mental model is "toxins are poisonous; deficiencies cause weakness." The expert model
 is a **dose-at-target problem**: an external agent must be *delivered* to a tissue, reach an

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In the Mars Climate Orbiter mishap, ground software supplied values in pound-force seconds where the interface specification called for newton-seconds [@systems-engineering-source-09].
+
 SE failures and successes teach the discipline's most durable lessons. These cases span aerospace failures, software disasters, and successful complex system deliveries. Each illustrates specific SE principles with real consequences.
 
 ```

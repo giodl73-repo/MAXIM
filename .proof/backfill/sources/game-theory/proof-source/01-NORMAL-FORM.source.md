@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-NORMAL-FORM.md or promote .proof/backfill/sources/game-theory/proof-source/01-NORMAL-FORM.source.md after review"
 proof_original: "01-NORMAL-FORM.md"
+proof_repair_command: "proof backfill 01-NORMAL-FORM.md --output-source .proof/backfill/sources/game-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -193,6 +196,8 @@ supp(σᵢ*) is a pure best response to σ*₋ᵢ.
 ---
 
 ## Nash Equilibrium
+
+A Nash equilibrium rules out profitable unilateral deviations while the other players keep their strategies fixed. Every finite game has an equilibrium in mixed strategies, though it may have no equilibrium in pure strategies [@osborneRubinsteinGameTheory, chs. 2–3].
 
 ### Definition
 

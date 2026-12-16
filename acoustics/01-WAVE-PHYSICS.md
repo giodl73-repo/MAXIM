@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+A longitudinal sound wave in air travels as alternating compressions and
+rarefactions. The particle motion is along the direction of propagation
+[@openstaxSoundWaves, §17.1].
+
 All acoustic phenomena derive from the wave equation. The solutions predict how sound propagates,
 reflects, diffracts, and forms standing wave patterns.
 

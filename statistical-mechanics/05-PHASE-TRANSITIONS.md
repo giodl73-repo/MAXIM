@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Systems with different microscopic interactions can share critical behavior near a continuous phase transition [@statistical-mechanics-source-05].
+
 A phase transition is a non-analyticity of the free energy as a function of thermodynamic
 variables. First-order transitions have discontinuous first derivatives (latent heat, density
 jump); second-order transitions have continuous first derivatives but divergent or discontinuous

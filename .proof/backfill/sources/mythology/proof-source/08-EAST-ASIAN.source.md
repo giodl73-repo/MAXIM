@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-EAST-ASIAN.md or promote .proof/backfill/sources/mythology/proof-source/08-EAST-ASIAN.source.md after review"
 proof_original: "08-EAST-ASIAN.md"
+proof_repair_command: "proof backfill 08-EAST-ASIAN.md --output-source .proof/backfill/sources/mythology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ East Asian mythology divides into two major streams — Chinese and Japanese —
 ---
 
 ## Chinese Creation: Pangu and Nu Wa
+
+One Chinese creation account describes Pangu separating heaven and earth, while stories of Nüwa associate her with the creation of humans [@myth-beijing-creation].
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐

@@ -52,6 +52,8 @@ Double descent (Belkin et al. 2019, Hastie et al. 2019) is the empirical and the
 
 ## The Interpolation Threshold
 
+Belkin and colleagues use the interpolation threshold to mark the capacity at which a model can fit the training data, and report examples where test risk falls again beyond that threshold [@mlt-belkin-descent].
+
 ```
 KEY DEFINITIONS
 ────────────────

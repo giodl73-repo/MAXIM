@@ -66,6 +66,8 @@ cost-per-request and SLOs, applied to customers.
 
 ## CAC: Customer Acquisition Cost
 
+A basic CAC calculation divides acquisition-related sales and marketing costs by the number of new customers acquired in the same period [@mkt-shopify-cac].
+
 The denominator of the whole model.
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## PWR, BWR, CANDU, Advanced Designs, SMRs, Gen IV
 
+Pressurized water reactors and boiling water reactors are the two types used in the operating U.S. commercial nuclear fleet [@nuclear-wave-04].
+
 ```
 REACTOR CLASSIFICATION MATRIX
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-REDIS.md or promote .proof/backfill/sources/query-languages/proof-source/11-REDIS.source.md after review"
 proof_original: "11-REDIS.md"
+proof_repair_command: "proof backfill 11-REDIS.md --output-source .proof/backfill/sources/query-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ Redis is not a query language in the SQL sense — it's a command-based interfac
 ---
 
 ## 1. Big Picture — Where Redis Sits
+
+Redis exposes different operations for types such as strings, hashes, lists, sets, and sorted sets [@ql-redis-types].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐

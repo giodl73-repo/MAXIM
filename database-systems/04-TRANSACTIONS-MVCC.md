@@ -120,6 +120,11 @@ the loser retries.
 
 ## Optimistic Concurrency: MVCC mechanics
 
+PostgreSQL 18 uses snapshots to decide which row versions a statement may see.
+It also has table and row locks. Conflicting writers can wait, and a query
+that explicitly locks a row interacts with other transactions differently
+from a plain snapshot read. [@postgres18Mvcc] [@postgres18Locks]
+
 MVCC keeps **multiple versions of each row**. A write doesn't overwrite — it creates a new
 version stamped with the writing transaction's id. A reader sees the version that was committed
 as of *its* snapshot, ignoring anything newer. Readers therefore never block and are never

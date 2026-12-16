@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Amtrak runs some passenger services on tracks owned by host railroads, including freight railroads [@transportation-source-01].
+
 Rail is the oldest large-scale transportation technology still dominant in its niches. It wins on energy efficiency (steel wheel on steel rail rolling resistance is ~10x lower than rubber on asphalt), capacity (one track lane moves far more people or freight than one road lane), and safety. It loses on flexibility, capital cost, and the chicken-and-egg demand problem.
 
 ```

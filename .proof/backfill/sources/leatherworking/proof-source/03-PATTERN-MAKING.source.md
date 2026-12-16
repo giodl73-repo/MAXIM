@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PATTERN-MAKING.md or promote .proof/backfill/sources/leatherworking/proof-source/03-PATTERN-MAKING.source.md after review"
 proof_original: "03-PATTERN-MAKING.md"
+proof_repair_command: "proof backfill 03-PATTERN-MAKING.md --output-source .proof/backfill/sources/leatherworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ CUT
 ---
 
 ## Seam Allowance in Leather vs. Fabric
+
+In leather shoe uppers, the cut edge generally does not require turning under to prevent fraying, though a design may call for a folded edge [@leather-algeos-uppers].
 
 ```
 SEAM ALLOWANCE COMPARISON

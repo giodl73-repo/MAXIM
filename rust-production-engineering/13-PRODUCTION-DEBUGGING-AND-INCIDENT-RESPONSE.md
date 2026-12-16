@@ -48,6 +48,8 @@ found after avoidable user harm is a failed incident process.
 
 ## First Questions
 
+Establish who coordinates the incident and who makes operational changes. A shared incident document keeps status and decisions visible while responders investigate [@sreIncidentManagement].
+
 | Question | Evidence |
 |---|---|
 | What is the user-visible symptom? | SLI, support signal, failed operation |

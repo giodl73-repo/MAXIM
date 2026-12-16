@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 145,
+      "line": 147,
       "heading_context": "## Cross-Cutting Concerns as Explicit Policy",
       "confidence": "candidate",
       "text": "load raw config\n      |\n      v\nparse + validate ----invalid----> fail before admission\n      |\n      v\nconstruct typed Settings\n      |\n      +----> entrypoint lifecycle\n      +----> adapter constructors\n      `----> redacted diagnostic summary",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 175,
+      "line": 177,
       "heading_context": "## Completion, Retry, and Idempotency",
       "confidence": "candidate",
       "text": "attempt(identity)\n    |\n    +--> no prior result --> execute --> record result --> return\n    |\n    `--> prior result ----> return same semantic result",

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Microorganisms help cycle carbon, nitrogen, and sulfur between living organisms and the environment [@microbiology-source-05].
+
 ```
 MICROBIAL ECOLOGY: MICROBES AS ECOSYSTEM ENGINEERS
 ====================================================

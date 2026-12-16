@@ -21,6 +21,8 @@ updated: null
 
 ## Intellectual Lineage
 
+Socrates is a central speaker in many of Plato's dialogues, where his questions test the claims of other speakers [@philosophers-thinkers-source-01].
+
 ```
 PRE-SOCRATICS (600–400 BCE)
 What is the world made of?

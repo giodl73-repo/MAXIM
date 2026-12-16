@@ -56,6 +56,8 @@ THE HOMERIC QUESTION LANDSCAPE
 
 ## Evidence for Oral Composition in Homer
 
+Parry argued that recurring groups of Homeric expressions fit particular positions in the verse and form part of a traditional system [@oral-parry-homer].
+
 ### 1. Formula Density and Economy
 
 The noun-epithet system shows **economy** — a property that could not result from individual invention.

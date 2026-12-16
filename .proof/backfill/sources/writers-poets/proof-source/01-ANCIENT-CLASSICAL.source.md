@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANCIENT-CLASSICAL.md or promote .proof/backfill/sources/writers-poets/proof-source/01-ANCIENT-CLASSICAL.source.md after review"
 proof_original: "01-ANCIENT-CLASSICAL.md"
+proof_repair_command: "proof backfill 01-ANCIENT-CLASSICAL.md --output-source .proof/backfill/sources/writers-poets/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Ancient Classical Literature — Homer, Sappho, Virgil, Ovid, Horace
 
 ## The Foundation of Western Literature
+
+The *Odyssey* follows Odysseus on his journey home after the Trojan War [@writers-poets-source-01].
 
 Ancient Greek and Latin literature established the forms and conventions that Western literature has been responding to ever since:
 

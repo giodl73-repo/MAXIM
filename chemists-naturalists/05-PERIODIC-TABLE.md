@@ -21,6 +21,8 @@ updated: null
 
 ## The Problem: Organizing 60+ Elements
 
+Mendeleev used recurring chemical properties to organize known elements and left gaps where the pattern suggested an undiscovered element [@rsc-periodic-table-development].
+
 By 1860 (after Cannizzaro's Karlsruhe lecture settled atomic weights),
 chemists had a list of ~60 elements with reasonably accurate atomic masses
 and known chemical behaviors. The question: is there a pattern?

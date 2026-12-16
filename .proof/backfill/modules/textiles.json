@@ -43,9 +43,10 @@
       "textiles/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-textiles-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-textiles-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-textiles-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-textiles-source-corpus.mdport.json",
+    "mdport_pack_sections": 237,
     "guide_packs": [
       ".mdport/packs/maxim-textiles-overview.mdport.json",
       ".mdport/packs/maxim-textiles-natural-fibers-plant.mdport.json",
@@ -62,6 +63,22 @@
       ".mdport/packs/maxim-textiles-technical-fabrics.mdport.json",
       ".mdport/packs/maxim-textiles-fashion-industry.mdport.json"
     ],
+    "guide_pack_sections": {
+      "textiles/00-OVERVIEW.md": 14,
+      "textiles/01-NATURAL-FIBERS-PLANT.md": 19,
+      "textiles/02-NATURAL-FIBERS-ANIMAL.md": 15,
+      "textiles/03-SYNTHETIC-FIBERS.md": 23,
+      "textiles/04-YARN-SPINNING.md": 13,
+      "textiles/05-FABRIC-CONSTRUCTION.md": 19,
+      "textiles/06-WEAVE-STRUCTURES.md": 15,
+      "textiles/07-DYEING-FINISHING.md": 23,
+      "textiles/08-HISTORICAL-TRADE.md": 21,
+      "textiles/09-LEATHERWORKING.md": 14,
+      "textiles/10-PATTERN-MAKING.md": 17,
+      "textiles/11-CLOTHESMAKING.md": 14,
+      "textiles/12-TECHNICAL-FABRICS.md": 16,
+      "textiles/13-FASHION-INDUSTRY.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-textiles-source-corpus.json"
   },
   "source_custody": {
@@ -70,7 +87,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 14 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 14 guides; Git provenance is recorded for 14 guides and pending for 0.",
+      "All 14 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -221,7 +239,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

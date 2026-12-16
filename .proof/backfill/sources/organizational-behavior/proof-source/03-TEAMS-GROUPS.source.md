@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-TEAMS-GROUPS.md or promote .proof/backfill/sources/organizational-behavior/proof-source/03-TEAMS-GROUPS.source.md after review"
 proof_original: "03-TEAMS-GROUPS.md"
+proof_repair_command: "proof backfill 03-TEAMS-GROUPS.md --output-source .proof/backfill/sources/organizational-behavior/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ KEY FINDING: Process quality depends heavily on emergent states.
 ---
 
 ## Group vs Team and Task Interdependence
+
+Work groups differ in how much members depend on one another to perform their tasks [@ob-openstax-groups].
 
 ```
 GROUP vs TEAM DISTINCTION

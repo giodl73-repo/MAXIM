@@ -73,6 +73,8 @@ FOR LINEAR GAUSSIAN SYSTEMS: This posterior is exactly Gaussian.
 
 ## Kalman Filter Algorithm
 
+Kalman’s state-transition formulation recursively estimates the state from noisy observations. The optimal linear estimator’s gain is computed using the evolving prediction-error covariance [@kalman1960-filtering].
+
 Two phases: predict and update.
 
 ```

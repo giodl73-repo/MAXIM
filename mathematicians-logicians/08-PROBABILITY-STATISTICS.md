@@ -58,6 +58,8 @@ ERA 5 — DECISION THEORY (1940–1970)
 
 ## Thomas Bayes (~1702–1761)
 
+Richard Price communicated Bayes’s essay on inverse probability to the Royal Society after Bayes’s death [@mathbio-bayes].
+
 ### Who He Was
 
 English minister and amateur mathematician. Published no mathematics in his

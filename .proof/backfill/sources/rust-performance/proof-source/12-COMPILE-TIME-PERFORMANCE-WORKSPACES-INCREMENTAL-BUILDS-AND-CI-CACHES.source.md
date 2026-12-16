@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-COMPILE-TIME-PERFORMANCE-WORKSPACES-INCREMENTAL-BUILDS-AND-CI-CACHES.md or promote .proof/backfill/sources/rust-performance/proof-source/12-COMPILE-TIME-PERFORMANCE-WORKSPACES-INCREMENTAL-BUILDS-AND-CI-CACHES.source.md after review"
 proof_original: "12-COMPILE-TIME-PERFORMANCE-WORKSPACES-INCREMENTAL-BUILDS-AND-CI-CACHES.md"
+proof_repair_command: "proof backfill 12-COMPILE-TIME-PERFORMANCE-WORKSPACES-INCREMENTAL-BUILDS-AND-CI-CACHES.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/12-COMPILE-TIME-PERFORMANCE-WORKSPACES-INCREMENTAL-BUILDS-AND-CI-CACHES.md
 canonical_path: rust-performance/12-COMPILE-TIME-PERFORMANCE-WORKSPACES-INCREMENTAL-BUILDS-AND-CI-CACHES.md
-backsource_ids: [proof-backfill:rust-performance:12-compile-time-performance-workspaces-incremental-builds-and-ci-caches]
+backsource_ids: [proof-backfill:rust-performance:12-compile-time-performance-workspaces-incremental-builds-and-ci-caches, git-history:rust-performance:12-compile-time-performance-workspaces-incremental-builds-and-ci-caches]
 concepts: [compile time, cargo workspaces, incremental compilation, ci caches, sccache, build timings]
 root_concepts: [compile-time performance]
 index_roles: [guide, root-concept]
@@ -65,6 +68,8 @@ Script the edit so comparisons touch the same file and semantic surface. A clean
 build improvement can regress the daily leaf-edit loop, and vice versa.
 
 ## Cargo Timings
+
+`cargo build --timings` generates an HTML report with compilation unit durations and concurrency. Use it to find units worth investigating before opening a compiler pass profile [@cargoTimings].
 
 ```
 # Stable HTML timings report on current Cargo.

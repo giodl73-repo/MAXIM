@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 257,
+      "line": 261,
       "heading_context": "### Four Levels",
       "confidence": "candidate",
       "text": "PRIMARY: amino acid sequence (linear chain)\n  20 amino acids, encoded by genetic code\n  Connected by peptide bonds (-CO-NH-)\n  Sequence determines structure determines function\n\nSECONDARY: local regular structures\n  α-HELIX:\n    3.6 residues per turn, pitch = 0.54 nm\n    H-bond: i → i+4 (backbone C=O to backbone N-H)\n    Right-handed; hydrophobic residues on one face → membrane anchors\n\n  β-SHEET (parallel or antiparallel):\n    Extended strands H-bonded between adjacent chains\n    Antiparallel: more stable (H-bonds perpendicular to strand)\n    β-barrels: formed by β-sheets → membrane protein pores (porin)\n\n  LOOPS (turns): connect helices and sheets\n    No regular structure; often at protein surface; often functional sites\n    Ramachandran plot: φ, ψ backbone dihedral angles cluster in allowed regions\n\nTERTIARY: overall 3D fold of single chain\n  Hydrophobic core (nonpolar residues buried)\n  Disulfide bonds (Cys-Cys): stabilize extracellular proteins\n  Metal ions: Zn²⁺ fingers (DNA binding), Fe-S clusters (electron transport)\n  Domains: independently folding units (50-200 aa) with distinct function\n\nQUATERNARY: assembly of multiple polypeptide chains\n  Homodimer (2 identical) → collagen (trimer) → hemoglobin (α₂β₂ tetramer)\n  Subunit cooperativity (hemoglobin): binding O₂ to one subunit increases affinity in others",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "diagram_like",
-      "line": 291,
+      "line": 295,
       "heading_context": "### Protein Folding",
       "confidence": "candidate",
       "text": "LEVINTHAL'S PARADOX:\n  If 100-aa protein samples all conformations: 3^100 ≈ 10^47 states\n  At 10^13 conformations/sec: ~10^34 years → impossible\n  YET: proteins fold in microseconds to seconds\n  Solution: folding proceeds by guided pathway, not random search\n\nFOLDING FUNNEL:\n  Energy landscape shaped like funnel → funnels toward native state\n  Small proteins: 2-state (unfolded ↔ folded)\n  Large proteins: kinetic intermediates, possible misfolding\n  Chaperones (HSP70, HSP90, GroEL): prevent aggregation during folding\n    → Provide folding chamber (GroEL/GroES: \"Anfinsen cage\")\n    → Especially important for large, multidomain proteins\n\nALPHAFOLD2 (DeepMind, 2021):\n  Input: amino acid sequence\n  Output: 3D atomic coordinates (predicted per-residue accuracy pLDDT)\n  Architecture: transformer-based with equivariant geometry module\n  Performance: CASP14 TM-score ~0.9 (near experimental accuracy)\n  Impact: 200M+ protein structures predicted (covers entire known proteome)\n  Nobel Chemistry 2024: Hassabis + Jumper (AlphaFold2); shared with Baker (de novo design)\n\nPROTEIN MISFOLDING DISEASES:\n  Amyloid β / Tau (Alzheimer's): β-sheet aggregates\n  PrP prion (prion diseases): misfolded PrP templates normal PrP to misfold\n  α-synuclein (Parkinson's): Lewy bodies\n  Huntingtin (Huntington's): polyQ repeat expansion → aggregation",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "diagram_like",
-      "line": 325,
+      "line": 329,
       "heading_context": "## Gene Regulation",
       "confidence": "candidate",
       "text": "TRANSCRIPTION FACTORS (TFs): proteins that bind specific DNA sequences → control transcription\n  Activation domain: recruits RNAP or chromatin remodelers (HATs)\n  Repressor domain: recruits HDACs, PRC complexes\n  DBD (DNA-binding domain): zinc finger, bHLH, homeobox, leucine zipper\n\nCIS-REGULATORY ELEMENTS:\n  Promoter: immediately upstream of TSS (transcription start site)\n  Enhancer: distal (10s kb - 1 Mb away), loops to promoter\n    → Super-enhancers: multiple enhancers cluster → drive cell-identity genes\n  Silencer: represses transcription\n  Insulator (CTCF sites): block enhancer-promoter interactions\n\nSIGNAL TRANSDUCTION → GENE REGULATION:\n  Extracellular signal → receptor → cascade → TF modification → gene expression\n  Examples:\n    Wnt: β-catenin stabilized → enters nucleus → activates Wnt target genes\n    MAPK: Ras → Raf → MEK → ERK → phosphorylates Elk1 → immediate early genes\n    NF-κB: IκB degraded → NF-κB enters nucleus → inflammatory genes\n    p53 (tumor suppressor): DNA damage → p53 stabilized → cell cycle arrest or apoptosis\n\nEPIGENETIC REGULATION:\n  DNA methylation: CpG methylation → transcription repression\n    Maintained by DNMT1 (maintenance) and DNMT3A/B (de novo)\n    Demethylation: TET enzymes (5mC → 5hmC → 5fC → 5caC → unmodified C)\n  Histone modifications: post-translational modifications of histone tails\n    Writers: HAT (histone acetyltransferase), HMT (histone methyltransferase)\n    Erasers: HDAC (deacetylase), KDM (demethylase)\n    Readers: BRD (bromodomain binds acetyl-lys), PHD (binds methyl-lys)\n  Chromatin remodeling: SWI/SNF, ISWI complexes → move/eject nucleosomes",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "diagram_like",
-      "line": 361,
+      "line": 365,
       "heading_context": "## Non-Coding RNAs",
       "confidence": "candidate",
       "text": "miRNA (microRNA): ~22 nt, regulates mRNA stability/translation\n  Processed from hairpin precursor (Drosha → Dicer → RISC)\n  Partial complementarity to 3'UTR → mRNA degradation or translational repression\n  ~2500 human miRNAs; each regulates dozens to hundreds of mRNAs\n  Development, differentiation, cancer (e.g., miR-21 oncomiR)\n\nsiRNA (small interfering RNA): ~21 nt, perfect complementarity → mRNA cleavage\n  Natural: viral defense; therapeutic: RNAi knockdown (Alnylam drugs, Nobel 2006)\n  RNAi therapeutics: siRNA packaged in LNP → liver delivery → knockdown target gene\n\nlncRNA (long non-coding RNA): >200 nt, diverse functions\n  XIST: X chromosome inactivation (coats X chromosome, recruits PRC2 → H3K27me3)\n  MALAT1: pre-mRNA splicing regulation\n  NEAT1: nuclear paraspeckle formation\n  ~20,000 human lncRNAs (comparable to protein-coding genes!)\n\nrRNA (ribosomal RNA): 28S, 18S, 5.8S, 5S — structural + catalytic in ribosome\n  28S/5.8S = peptidyl transferase activity (true ribozyme!)\n  Most abundant RNA in cell (~80% of total RNA)\n\ntRNA: adaptor between codon and amino acid (~45 species in human)\n\nsnRNA: spliceosome components (U1, U2, U4, U5, U6)\nsnoRNA: guide RNA modification in nucleolus (rRNA 2'-O-methylation, pseudouridylation)",

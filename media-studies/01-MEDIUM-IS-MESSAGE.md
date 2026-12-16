@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+McLuhan's argument directs attention to how a medium changes the scale, pace, or pattern of human activity [@media-mcluhan-medium].
+
 Marshall McLuhan (1911-1980) argued that the medium of communication is more consequential than the content it carries -- the medium shapes human perception, social organization, and consciousness in ways that the content cannot. This is a radical technological determinism: the *form* of information transmission reconfigures humanity, independent of what is transmitted.
 
 ```

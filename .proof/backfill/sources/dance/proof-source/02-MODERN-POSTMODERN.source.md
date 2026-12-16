@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MODERN-POSTMODERN.md or promote .proof/backfill/sources/dance/proof-source/02-MODERN-POSTMODERN.source.md after review"
 proof_original: "02-MODERN-POSTMODERN.md"
+proof_repair_command: "proof backfill 02-MODERN-POSTMODERN.md --output-source .proof/backfill/sources/dance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -220,6 +223,8 @@ Cunningham developed Event format: works from repertoire presented in any order,
 ---
 
 ## Judson Dance Theater (1962-1964): The Demolition
+
+MoMA’s retrospective traces Judson Dance Theater to interdisciplinary workshops at Judson Memorial Church in New York. Participants built performances around familiar gestures, games, and ordinary tasks [@moma-judson-dance].
 
 The Judson Church (Washington Square, NYC) workshop became the most concentrated explosion of dance theory in the 20th century.
 

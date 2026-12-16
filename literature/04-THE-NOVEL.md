@@ -48,6 +48,8 @@ The novel is the dominant literary form of modernity. It emerged in the 18th cen
 
 ## Layer 1: What Is a Novel?
 
+The novel typically takes the form of extended prose fiction, with exceptions that include verse novels [@lit-baldick-terms].
+
 The question sounds trivial but has generated serious disagreement:
 
 ```

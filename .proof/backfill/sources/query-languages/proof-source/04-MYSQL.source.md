@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MYSQL.md or promote .proof/backfill/sources/query-languages/proof-source/04-MYSQL.source.md after review"
 proof_original: "04-MYSQL.md"
+proof_repair_command: "proof backfill 04-MYSQL.md --output-source .proof/backfill/sources/query-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ MySQL is the most widely deployed RDBMS on the planet by install count (LAMP sta
 ---
 
 ## Ecosystem Position
+
+InnoDB is the default storage engine in MySQL 8.4 and supports transactions and row-level locking [@ql-mysql-innodb].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

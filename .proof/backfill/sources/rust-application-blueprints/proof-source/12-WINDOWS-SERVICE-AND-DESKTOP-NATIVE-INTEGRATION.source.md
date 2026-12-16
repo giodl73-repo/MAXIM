@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-WINDOWS-SERVICE-AND-DESKTOP-NATIVE-INTEGRATION.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/12-WINDOWS-SERVICE-AND-DESKTOP-NATIVE-INTEGRATION.source.md after review"
 proof_original: "12-WINDOWS-SERVICE-AND-DESKTOP-NATIVE-INTEGRATION.md"
+proof_repair_command: "proof backfill 12-WINDOWS-SERVICE-AND-DESKTOP-NATIVE-INTEGRATION.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/12-WINDOWS-SERVICE-AND-DESKTOP-NATIVE-INTEGRATION.md
 canonical_path: rust-application-blueprints/12-WINDOWS-SERVICE-AND-DESKTOP-NATIVE-INTEGRATION.md
-backsource_ids: [proof-backfill:rust-application-blueprints:12-windows-service-and-desktop-native-integration]
+backsource_ids: [proof-backfill:rust-application-blueprints:12-windows-service-and-desktop-native-integration, git-history:rust-application-blueprints:12-windows-service-and-desktop-native-integration]
 concepts: [windows service, desktop application, win32, com, scm, native integration, installer rollback]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -93,6 +96,8 @@ module-wide dependency promise; pin the repository-selected binding and only the
 API feature sets it uses.
 
 ## Service Lifecycle
+
+A Windows service registers its control handler with the Service Control Manager and reports service status during initialization. Keep those lifecycle responsibilities in the service adapter [@windowsServiceMain].
 
 ```
 SCM start

@@ -281,6 +281,8 @@ DOLBY VISION vs HDR10:
 
 ## Digital Cinema Package (DCP) and Distribution
 
+For digital theatrical delivery, a composition playlist references separate track files and specifies which portions to play for each reel. This allows a composition to assemble synchronized picture, sound, and subtitle material for exhibition [@dci-digital-cinema, section 5.4.3].
+
 ```
 DCP: THE DIGITAL FILM DISTRIBUTION FORMAT
 

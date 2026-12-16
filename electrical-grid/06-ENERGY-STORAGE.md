@@ -75,6 +75,8 @@ Power (MW)        Discharge Duration → 0.01s ... 1s ... 1min ... 1h ... 4h ...
 
 ## Pumped Hydro: The Dominant Grid Storage Technology
 
+Pumped storage uses electricity to move water to a higher reservoir, then generates electricity by releasing it through a turbine toward the lower reservoir [@doe-pumped-hydropower].
+
 ### By the Numbers
 
 Pumped hydro accounts for the large majority of worldwide grid-scale energy storage capacity (roughly 90%+ by energy capacity in recent surveys). It is the storage technology with the longest operating record at GW scale, though new projects are highly site- and permitting-constrained.

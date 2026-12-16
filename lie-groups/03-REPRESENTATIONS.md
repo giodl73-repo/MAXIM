@@ -58,6 +58,8 @@ for compact groups is completely understood and beautiful. For non-compact group
 
 ## Basic Definitions
 
+A finite-dimensional complex representation of a Lie group is a smooth homomorphism into the group of invertible complex linear maps on the representation space [@lie-etingof].
+
 **Representation:** A Lie group representation is a Lie group homomorphism:
 ```
 rho: G -> GL(V)

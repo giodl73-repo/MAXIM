@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-POPULATION-PROJECTIONS.md or promote .proof/backfill/sources/demography/proof-source/08-POPULATION-PROJECTIONS.source.md after review"
 proof_original: "08-POPULATION-PROJECTIONS.md"
+proof_repair_command: "proof backfill 08-POPULATION-PROJECTIONS.md --output-source .proof/backfill/sources/demography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -87,49 +90,17 @@ STEP-BY-STEP ALGORITHM:
 
 ## UN World Population Prospects Methodology
 
-```
-UN WPP (World Population Prospects):
-  Published every 2 years by UN Population Division, DESA.
-  WPP2022: latest major revision.
-  Coverage: 237 countries/territories.
+The 2024 revision covers 237 countries or areas. The UN advances a
+base population by age and sex in one-year steps using the cohort-component
+method. Births add new cohorts, survival moves existing cohorts forward,
+and net migration adjusts their size [@unWpp2024Methodology, Cohort-component method].
 
-DATA SOURCES:
-  Fertility: UNPD synthesis from census, survey, vital registration
-  Mortality: similar synthesis + special methods for child mortality
-    (UN IGME: Inter-Agency Group on Child Mortality Estimation)
-    cause-of-death models for LMICs
-  Migration: synthesis of bilateral flow data + residual estimation
-
-KEY MODELS:
-  Fertility projection (Alkema et al. 2011; UN methodology):
-    Bayesian hierarchical time series model for TFR
-    Phase I (TFR > 5): fertility decline modeled as logistic function of time
-    Phase II (TFR in transition): rate of decline modeled as random walk
-    Phase III (TFR < 2.1): autoregressive model around 1.85-2.1 range
-    Implemented as probabilistic forecast with credible intervals
-
-  Mortality projection (UN mortality model):
-    Life expectancy projection using Coherent Kannisto-Thatcher method
-    Sex-specific projections; convergence modeled at very high LE
-    Country-specific adjustments for HIV/AIDS, tobacco
-
-SCENARIO VARIANTS:
-  Deterministic scenarios (WPP):
-    Medium: central estimate
-    Low:    Medium TFR − 0.5 children
-    High:   Medium TFR + 0.5 children
-    Zero migration: Medium fertility/mortality, no net migration
-    Constant fertility: Current period fertility throughout
-    Constant mortality: Current mortality throughout
-    Instant replacement: Fertility immediately → replacement
-
-  Probabilistic forecast (since WPP2015):
-    Bayesian hierarchical models → 80% and 95% prediction intervals
-    UN 2100 projection (WPP2022):
-      Median: 10.4B
-      80% CI: 9.4B – 12.7B
-      95% CI: 8.9B – 12.4B  ← enormous uncertainty
-```
+The revision uses probabilistic models for fertility, mortality, and
+international migration. It also publishes scenarios with alternative
+assumptions. A scenario answers what happens under a specified
+assumption. A prediction interval summarizes uncertainty under a
+probabilistic model [@unWpp2024Methodology, Population projections].
+The 2022 examples farther down this guide illustrate an earlier revision.
 
 ## Uncertainty in Long-Run Projections
 

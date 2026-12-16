@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SOIL-SCIENCE.md or promote .proof/backfill/sources/horticulture/proof-source/04-SOIL-SCIENCE.source.md after review"
 proof_original: "04-SOIL-SCIENCE.md"
+proof_repair_command: "proof backfill 04-SOIL-SCIENCE.md --output-source .proof/backfill/sources/horticulture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Soil Science for Horticulture
 
 ## The Big Picture
+
+Soil texture describes the relative proportions of sand, silt, and clay in the fraction smaller than two millimeters [@nrcs-irrigation-guide-soils].
 
 Soil is a three-phase system — solid (minerals + organic matter), liquid (soil water + dissolved nutrients), and gas (air) — inhabited by a community of organisms. Horticultural practice is fundamentally about managing these phases to optimize plant growth.
 

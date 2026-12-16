@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 288,
+      "line": 290,
       "heading_context": "## Divergence Theorem",
       "confidence": "candidate",
       "text": "  INSIDE V:              AT BOUNDARY S:\n\n  · · ·                  ↑   ↑   ↑\n  · ⊕ ·   sources  ───>  →   ·   →    outward flux\n  · · ·                  ↓   ↓   ↓\n\n  ∫∫∫ ∇·F dV      =      ∮∮ F·dA\n  (count sources inside)  (measure outflow at surface)",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "diagram_like",
-      "line": 349,
+      "line": 351,
       "heading_context": "## Stokes' Theorem",
       "confidence": "candidate",
       "text": "  INTERIOR CANCELS:        BOUNDARY REMAINS:\n\n  ↻ | ↻ | ↻               →  →  →\n  ──+───+──                         ↓\n  ↻ | ↻ | ↻    ─────>     ↑        ↓\n  ──+───+──                         ↓\n  ↻ | ↻ | ↻               ←  ←  ←\n\n  shared edges cancel      net boundary circulation",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "ascii_table_candidate",
-      "line": 399,
+      "line": 401,
       "heading_context": "## Maxwell: Complete Translation Table",
       "confidence": "candidate",
       "text": "+──────────────────────────────────────────────────────────────────────+\n|         DIFFERENTIAL              INTEGRAL          VIA              |\n+──────────────────────────────────────────────────────────────────────+\n|                                                                      |\n|  ∇·E = ρ/ε₀          ∮∮ E·dA = Q_enc/ε₀         Divergence thm    |\n|                                                                      |\n|  \"E diverges from      \"Net E flux through         ∇· integrated    |\n|   charges\"             closed surface =             over volume      |\n|                         charge inside\"                               |\n+──────────────────────────────────────────────────────────────────────+\n|                                                                      |\n|  ∇·B = 0              ∮∮ B·dA = 0                Divergence thm      |\n|                                                                      |\n|  \"B has no             \"Net B flux through                           |\n|   monopoles\"           any closed surface = 0\"                       |\n+──────────────────────────────────────────────────────────────────────+\n|                                                                      |\n|  ∇×E = -∂B/∂t         ∮ E·dl = -dΦ_B/dt         Stokes' thm       |\n|                                                                      |\n|  \"Changing B           \"EMF around a loop =                         |\n|   curls E\"              rate of flux change\"                         |\n|                        ← generator equation →                       |\n+──────────────────────────────────────────────────────────────────────+\n|                                                                      |\n|  ∇×B = μ₀J            ∮ B·dl = μ₀I_enc           Stokes' thm         |\n|       +μ₀ε₀∂E/∂t            + μ₀ε₀dΦ_E/dt                            |\n|                                                                      |\n|  \"Current and          \"B circulation around                         |\n|   changing E curl B\"    loop = enclosed current                      |\n|                         + displacement current\"                      |\n+──────────────────────────────────────────────────────────────────────+",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "diagram_like",
-      "line": 533,
+      "line": 535,
       "heading_context": "## De Rham Cohomology — Topology from Analysis",
       "confidence": "candidate",
       "text": "  H^k_dR(M) = {closed k-forms} / {exact k-forms}\n             = ker(d: Ω^k → Ω^(k+1)) / im(d: Ω^(k-1) → Ω^k)\n\n  If H^k_dR(M) = 0: every closed k-form is exact\n  If H^k_dR(M) ≠ 0: there exist closed forms that are NOT exact\n                      → the domain has a topological obstruction",
@@ -137,7 +137,7 @@
     {
       "id": "block-13",
       "kind": "ascii_table_candidate",
-      "line": 547,
+      "line": 549,
       "heading_context": "## De Rham Cohomology — Topology from Analysis",
       "confidence": "candidate",
       "text": "  Simply connected domain (no holes): H¹_dR = 0 → every curl-free F = ∇f\n\n  Domain with a hole (e.g., R²\\{0}):  H¹_dR ≅ R\n    The 1-form ω = (−y dx + x dy)/(x²+y²) has dω = 0 everywhere\n    but ∮_C ω = 2π for any loop C encircling the origin\n    → ω is closed but NOT exact; the hole makes F ≠ ∇f globally.",
@@ -148,7 +148,7 @@
     {
       "id": "block-14",
       "kind": "diagram_like",
-      "line": 563,
+      "line": 565,
       "heading_context": "## De Rham Cohomology — Topology from Analysis",
       "confidence": "candidate",
       "text": "  H²_dR(M) ≠ 0: closed 2-forms (div-free vector fields) that aren't\n                  curls of 1-forms → detects enclosed 2D surfaces (voids)\n\n  Example: R³\\{0} has H²_dR ≅ R, generated by the solid angle form\n           ω = r̂·dA / r². This is ∇·(r̂/r²) = 4πδ³(0) — the Coulomb field\n           has non-trivial second cohomology because of the point singularity.",

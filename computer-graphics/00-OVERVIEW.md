@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture: Scene to Pixels
 
+Rasterization turns projected primitives into fragments. Ray tracing
+works from rays and their intersections with scene geometry. Both methods
+can contribute to the same frame [@khronosOpenGlPipeline, Rasterization]
+[@pbrtRayTracing].
+
 Every rendered image is the answer to one question: *given a description of a 3D
 world and a virtual camera, what color is each pixel?* Everything in this directory
 is a stage in answering it.

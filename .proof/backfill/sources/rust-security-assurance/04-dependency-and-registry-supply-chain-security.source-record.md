@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-security-assurance/04-dependency-and-registry-supply-chain-security.source-record.md
 canonical_path: .proof/backfill/sources/rust-security-assurance/04-dependency-and-registry-supply-chain-security.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-security-assurance:04-dependency-and-registry-supply-chain-security]
 concepts: [cargo dependencies, crates.io, registries, lockfiles, advisories, supply chain]
 root_concepts: [software supply chain]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

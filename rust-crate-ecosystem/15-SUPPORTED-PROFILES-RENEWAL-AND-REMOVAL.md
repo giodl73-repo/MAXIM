@@ -41,6 +41,8 @@ optimization table.
 
 ## Supported Profile Record
 
+The manifest's `rust-version` declares the supported minimum toolchain. For a supported profile, record the tested compiler alongside the target and enabled features [@cargoRustVersion].
+
 ```text
 Dependency: example-crate
 Purpose/boundary: HTTP header parsing behind adapter-http

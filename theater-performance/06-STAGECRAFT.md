@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Stage lighting supports visibility and can shape the composition and mood of a scene [@theater-performance-source-06].
+
 Stagecraft is the technical art of making theater happen: scene design, lighting, sound, costume, and the organizational structure (production management, dramaturgy) that integrates them. It is simultaneously art (vision), engineering (execution), and project management (coordination).
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MACROEVOLUTION.md or promote .proof/backfill/sources/evolutionary-biology/proof-source/09-MACROEVOLUTION.source.md after review"
 proof_original: "09-MACROEVOLUTION.md"
+proof_repair_command: "proof backfill 09-MACROEVOLUTION.md --output-source .proof/backfill/sources/evolutionary-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Macroevolution, Mass Extinctions, and the Fossil Record
 
 ## The Big Picture
+
+Adaptive radiation involves diversification from a common ancestor into multiple related species. The term describes branching, rather than change confined to one lineage [@openstaxAdaptiveRadiation].
 
 Macroevolution encompasses evolutionary processes above the species level: clade
 diversification, mass extinctions, evolutionary trends, and the origin of body plans.

@@ -48,6 +48,8 @@ CHROMATIC EXPANSION TIMELINE:
 
 ## Modulation Types
 
+A diatonic pivot chord can be interpreted in both the departing key and the destination key [@music-omt-modulation].
+
 A modulation is a change of tonal center — the music establishes a new key as home.
 
 ### Pivot Chord Modulation

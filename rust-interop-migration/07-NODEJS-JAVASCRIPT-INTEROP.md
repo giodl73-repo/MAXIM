@@ -85,6 +85,8 @@ trait implementation.
 
 ## Node-API versus WebAssembly
 
+Node-API gives addons ABI stability when they restrict themselves to its supported ABI surface. The guarantees do not automatically extend to separate native libraries that an addon links [@nodeAddonApi].
+
 | Criterion | Node-API native addon | WebAssembly |
 |-----------|-----------------------|-------------|
 | Node integration | Strong: Buffer, Promise, classes, threadsafe functions | Through JS glue/runtime |

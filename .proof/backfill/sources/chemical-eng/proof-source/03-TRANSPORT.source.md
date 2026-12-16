@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-TRANSPORT.md or promote .proof/backfill/sources/chemical-eng/proof-source/03-TRANSPORT.source.md after review"
 proof_original: "03-TRANSPORT.md"
+proof_repair_command: "proof backfill 03-TRANSPORT.md --output-source .proof/backfill/sources/chemical-eng/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ The BSL unification has a structural parallel in distributed systems: throughput
 ---
 
 ## Molecular Transport (Constitutive Laws)
+
+Fick’s law relates diffusive mass flux to a concentration gradient, and Fourier’s law relates conductive heat flux to a temperature gradient [@epfl-transport-phenomena].
 
 ### Newton's Law of Viscosity
 ```

@@ -299,6 +299,8 @@ THE ANALOGY:
 
 ## Accessibility as Design Practice
 
+WCAG’s Use of Color criterion calls for a visible cue alongside color when conveying information or prompting a response. A status label can provide that cue alongside its color [@w3cWcag22Design, SC 1.4.1].
+
 ```
 EVOLUTION OF ACCESSIBILITY IN DESIGN
 --------------------------------------

@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Europa is a candidate for habitability studies because of evidence for a
+subsurface ocean. Europa Clipper examines the ice shell, ocean,
+composition, and geology to assess conditions.
+[@nasaEuropaClipperScience].
+
 ```
 +-----------------------------------------------------------------------+
 |              SOLAR SYSTEM HABITABILITY MAP                            |

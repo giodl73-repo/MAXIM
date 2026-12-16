@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In a mycorrhizal association, a fungus can help plant roots acquire nutrients while receiving carbon compounds from the plant [@mycology-source-03].
+
 ```
 +------------------------------------------------------------------+
 |                    FUNGI IN THE ECOSYSTEM                        |

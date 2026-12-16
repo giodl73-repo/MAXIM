@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-HASKELL.md or promote .proof/backfill/sources/languages/proof-source/11-HASKELL.source.md after review"
 proof_original: "11-HASKELL.md"
+proof_repair_command: "proof backfill 11-HASKELL.md --output-source .proof/backfill/sources/languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Type System Snapshot
+
+The Haskell 2010 report describes Haskell as a purely functional language with non-strict semantics [@languages-haskell-report].
 
 | Axis | Haskell |
 |------|---------|

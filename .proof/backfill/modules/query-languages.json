@@ -42,9 +42,10 @@
       "query-languages/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-query-languages-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-query-languages-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-query-languages-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-query-languages-source-corpus.mdport.json",
+    "mdport_pack_sections": 633,
     "guide_packs": [
       ".mdport/packs/maxim-query-languages-overview.mdport.json",
       ".mdport/packs/maxim-query-languages-sql-core.mdport.json",
@@ -60,6 +61,21 @@
       ".mdport/packs/maxim-query-languages-redis.mdport.json",
       ".mdport/packs/maxim-query-languages-graphql.mdport.json"
     ],
+    "guide_pack_sections": {
+      "query-languages/00-OVERVIEW.md": 15,
+      "query-languages/01-SQL-CORE.md": 27,
+      "query-languages/02-POSTGRESQL.md": 29,
+      "query-languages/03-TSQL.md": 34,
+      "query-languages/04-MYSQL.md": 34,
+      "query-languages/05-SQLITE.md": 30,
+      "query-languages/06-KQL.md": 33,
+      "query-languages/07-ANALYTICAL.md": 40,
+      "query-languages/08-SPARKSQL.md": 72,
+      "query-languages/09-DUCKDB.md": 35,
+      "query-languages/10-MONGODB.md": 26,
+      "query-languages/11-REDIS.md": 147,
+      "query-languages/12-GRAPHQL.md": 111
+    },
     "fletch_registry": ".fletch/registries/maxim-query-languages-source-corpus.json"
   },
   "source_custody": {
@@ -68,7 +84,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 13 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 13 guides; Git provenance is recorded for 13 guides and pending for 0.",
+      "All 13 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -209,7 +226,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

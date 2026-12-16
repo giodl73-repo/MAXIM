@@ -56,6 +56,8 @@ untreatable infection.
 
 ## Food Safety — The Largest Quiet Mandate
 
+In U.S. meat inspection, public health veterinarians examine livestock carcasses retained after inspectors find abnormalities [@veterinary-medicine-source-09].
+
 A huge share of veterinary public-health work is keeping the animal-source food supply safe.
 The hazards split into pathogens, residues, and the structural defenses against them.
 

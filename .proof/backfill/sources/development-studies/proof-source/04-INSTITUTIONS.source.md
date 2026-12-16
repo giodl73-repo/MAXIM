@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-INSTITUTIONS.md or promote .proof/backfill/sources/development-studies/proof-source/04-INSTITUTIONS.source.md after review"
 proof_original: "04-INSTITUTIONS.md"
+proof_repair_command: "proof backfill 04-INSTITUTIONS.md --output-source .proof/backfill/sources/development-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ The institutional turn in development economics (1990s–2000s) produced the fie
 ---
 
 ## 1. North's Institutional Theory
+
+North treats constitutions and property rights as formal rules, and customs and codes of conduct as informal constraints. Both shape the incentives people face [@north-institutions-1991].
 
 Douglass North (*Institutions, Institutional Change and Economic Performance*, 1990; Nobel 1993):
 

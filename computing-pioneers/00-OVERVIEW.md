@@ -115,7 +115,7 @@ These ideas built on each other in identifiable chains:
                       └─→ Every digital circuit ever built
 
   Babbage (Analytical Engine, 1837)
-      └─→ Lovelace (first algorithm, Note G)
+      └─→ Lovelace (published Bernoulli-number procedure, Note G)
       └─→ Hollerith (punched cards at census scale)
               └─→ IBM (Tabulating Machine Company, 1896)
 
@@ -209,8 +209,12 @@ No. Turing proved theoretical limits of computation (1936) before any computer e
 **"Von Neumann stole Eckert and Mauchly's ideas."**
 The "First Draft of a Report on the EDVAC" (1945) bore only Von Neumann's name on a working draft, causing a priority dispute that lasted decades. Eckert and Mauchly held the stored-program concept prior to Von Neumann's involvement; the architecture is genuinely collaborative.
 
-**"Ada Lovelace wrote the first program."**
-Lovelace translated Menabrea's article on Babbage's Analytical Engine and added extensive notes, including Note G — an algorithm for computing Bernoulli numbers. It was never run (the Engine was never completed). Whether she conceived it independently or Babbage gave it to her is disputed, but the algorithm is mathematically real and non-trivial.
+**What did Lovelace publish?**
+Lovelace appended notes to her 1843 translation of Menabrea's account of
+Babbage's Analytical Engine. Note G tabulates operations and intermediate
+values for computing Bernoulli numbers on the proposed machine. The
+publication documents the procedure, while running it would have required
+a completed engine. [@lovelace1843noteG]
 
 **"Shannon invented binary."**
 Leibniz (1703), Boole (1854). Shannon's 1937 master's thesis proved that Boolean algebra maps directly to electrical switching circuits — the insight that made digital computing practical. He named it, not invented it.

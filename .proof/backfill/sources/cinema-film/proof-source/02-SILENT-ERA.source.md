@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SILENT-ERA.md or promote .proof/backfill/sources/cinema-film/proof-source/02-SILENT-ERA.source.md after review"
 proof_original: "02-SILENT-ERA.md"
+proof_repair_command: "proof backfill 02-SILENT-ERA.md --output-source .proof/backfill/sources/cinema-film/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -102,6 +105,8 @@ SILENT ERA TIMELINE AND KEY DEVELOPMENTS
 ---
 
 ## Edison vs Lumières: Two Business Models
+
+The Edison laboratory’s Kinetograph recorded successive images, while the Kinetoscope presented the resulting film to one viewer at a time [@loc-edison-origins]. The Cinématographe made a different exhibition model practical by projecting the film for a room of viewers [@bfi-cinema-origins].
 
 ```
 THE TWO MODELS OF EARLY CINEMA
@@ -440,9 +445,9 @@ a precedent directly applied to platform ecosystem cases a century later.
 
 **"Silent films were silent."** They were not silent in exhibition. Virtually all theatrical screenings had musical accompaniment — piano at minimum, orchestra at major theaters. Some early films had narrators (benshi in Japan, very important cultural figures). What was "silent" was the recording/playback: no sync sound on the film itself.
 
-**"The Jazz Singer (1927) introduced sound to movies."** Synchronized sound had been demonstrated and attempted for decades before 1927 (Edison's 1896 Kinetophone, De Forest's Phonofilm 1923). The Jazz Singer was the first commercially successful sound feature that convinced the industry to convert. It happened to have sync-sound dialogue for about 350 words; the rest was synchronized music. It's a threshold event, not an invention.
+**"The Jazz Singer (1927) introduced sound to movies."** Synchronized sound had been demonstrated and attempted for decades before 1927 (Edison's 1896 Kinetophone, De Forest's Phonofilm 1923). The Jazz Singer was the first commercially successful sound feature that convinced the industry to convert. It combined sequences of synchronized dialogue and song with recorded music and effects for the largely silent action [@loc-jazz-singer, p. 2].
 
-**"The Lumières invented cinema."** They invented the specific Cinématographe device and conducted the first commercially successful public projection. The invention of cinema involved multiple contributors: Muybridge (decomposition), Marey (film strip), Dickson/Edison (Kinetoscope), Lumières (projection system), and numerous contemporaries in multiple countries working in parallel.
+**"The Lumières invented cinema."** They invented the specific Cinématographe device and gave a landmark paid public screening in Paris in 1895 [@bfi-cinema-origins]. The invention of cinema involved multiple contributors: Muybridge (decomposition), Marey (film strip), Dickson/Edison (Kinetoscope), Lumières (projection system), and numerous contemporaries in multiple countries working in parallel.
 
 **"Griffith invented everything he's credited with."** Many of the techniques attributed to Griffith (crosscutting, close-ups, tracking shots) appear in films by other directors before Griffith used them. What Griffith did was systematize and combine these elements into a coherent, reliable grammar of narrative film — and demonstrate the techniques' full potential in commercially successful films. The invention vs systematization distinction matters.
 

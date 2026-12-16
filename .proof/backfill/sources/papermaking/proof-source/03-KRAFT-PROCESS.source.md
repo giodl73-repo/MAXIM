@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-KRAFT-PROCESS.md or promote .proof/backfill/sources/papermaking/proof-source/03-KRAFT-PROCESS.source.md after review"
 proof_original: "03-KRAFT-PROCESS.md"
+proof_repair_command: "proof backfill 03-KRAFT-PROCESS.md --output-source .proof/backfill/sources/papermaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -168,6 +171,10 @@ energy self-sufficient and often net electricity exporters.
 ---
 
 ## Black Liquor and the Recovery Cycle
+
+Kraft cooking leaves dissolved wood constituents and spent pulping
+chemicals in black liquor. The recovery system uses this stream to recover
+energy and return inorganic chemicals to the pulping cycle [@epaKraftRecovery].
 
 ### What Is Black Liquor?
 

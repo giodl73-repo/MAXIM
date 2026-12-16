@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ROAD-HIGHWAY.md or promote .proof/backfill/sources/transportation/proof-source/02-ROAD-HIGHWAY.source.md after review"
 proof_original: "02-ROAD-HIGHWAY.md"
+proof_repair_command: "proof backfill 02-ROAD-HIGHWAY.md --output-source .proof/backfill/sources/transportation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Road and Highway Engineering
 
 ## The Big Picture
+
+Stopping sight distance includes the distance traveled while the driver reacts and the distance traveled while braking [@transportation-source-02].
 
 Roads are the default transportation infrastructure of the 20th and 21st centuries. Every other mode feeds into the road network at origin and destination. Understanding the engineering determines what roads can and cannot do — and why adding capacity often fails to solve congestion.
 

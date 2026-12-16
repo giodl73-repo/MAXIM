@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-PRUSSIAN-BLUE-ERA.md or promote .proof/backfill/sources/pigments/proof-source/07-PRUSSIAN-BLUE-ERA.source.md after review"
 proof_original: "07-PRUSSIAN-BLUE-ERA.md"
+proof_repair_command: "proof backfill 07-PRUSSIAN-BLUE-ERA.md --output-source .proof/backfill/sources/pigments/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ updated: null
 ---
 
 ## Prussian Blue (1704) — The Accident That Changed Everything
+
+Prussian blue entered artists’ palettes in the early eighteenth century, and historical reports already recorded changes in its color [@pig-ng-prussian].
 
 ```
 FULL STORY: see 04-BLUE-RARITY.md for full blue-pigment context.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MINERALS.md or promote .proof/backfill/sources/nutrition/proof-source/05-MINERALS.source.md after review"
 proof_original: "05-MINERALS.md"
+proof_repair_command: "proof backfill 05-MINERALS.md --output-source .proof/backfill/sources/nutrition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ TRACE MINERALS (<100 mg/day required):
 ---
 
 ## Macrominerals
+
+Macrominerals include calcium, phosphorus, magnesium, sodium, potassium, chloride, and sulfur [@nut-medline-minerals].
 
 ### Calcium
 

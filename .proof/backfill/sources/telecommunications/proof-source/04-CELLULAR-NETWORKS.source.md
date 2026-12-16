@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CELLULAR-NETWORKS.md or promote .proof/backfill/sources/telecommunications/proof-source/04-CELLULAR-NETWORKS.source.md after review"
 proof_original: "04-CELLULAR-NETWORKS.md"
+proof_repair_command: "proof backfill 04-CELLULAR-NETWORKS.md --output-source .proof/backfill/sources/telecommunications/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cellular Networks — A Layered Guide
 
 ## The Big Picture
+
+Cellular handover lets a mobile device change its serving cell while maintaining a connection [@telecommunications-source-04].
 
 Cellular networks divide a geographic area into cells, reuse frequencies between non-adjacent
 cells, and hand off mobiles between cells. Each generation fundamentally changed the radio

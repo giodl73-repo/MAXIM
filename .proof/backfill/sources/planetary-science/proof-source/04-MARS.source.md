@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MARS.md or promote .proof/backfill/sources/planetary-science/proof-source/04-MARS.source.md after review"
 proof_original: "04-MARS.md"
+proof_repair_command: "proof backfill 04-MARS.md --output-source .proof/backfill/sources/planetary-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -49,6 +52,8 @@ Mars is the most studied planet besides Earth, yet also the most surprising: ove
 ---
 
 ## Geological Timescale
+
+The USGS global geologic map of Mars distinguishes Noachian, Hesperian, and Amazonian units to organize the planet’s geologic history [@planet-usgs-mars].
 
 Mars has no confirmed rock record with absolute ages (no sample return yet). Ages are estimated from crater densities tied to the lunar calibration curve.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-TYPE-CLASSIFICATION.md or promote .proof/backfill/sources/typography/proof-source/04-TYPE-CLASSIFICATION.source.md after review"
 proof_original: "04-TYPE-CLASSIFICATION.md"
+proof_repair_command: "proof backfill 04-TYPE-CLASSIFICATION.md --output-source .proof/backfill/sources/typography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,7 +61,10 @@ SERIF STYLE PROGRESSION:
 ────────────────────────────────────────────────────────────────────────────────
 ```
 
-The Vox-ATypI classification was developed by French typographer Maximilien Vox in 1954 and adopted by the Association Typographique Internationale (ATypI) in 1962. It remains the standard professional reference system.
+The Vox classification was adopted by ATypI in 1962. ATypI withdrew its
+endorsement in 2021, citing limitations that include the treatment of
+writing systems beyond Latin. Read the categories as one historical
+classification [@atypiVoxWithdrawal].
 
 ---
 

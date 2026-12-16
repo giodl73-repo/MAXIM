@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-COMPARATIVE-ANATOMY.md or promote .proof/backfill/sources/veterinary-medicine/proof-source/01-COMPARATIVE-ANATOMY.source.md after review"
 proof_original: "01-COMPARATIVE-ANATOMY.md"
+proof_repair_command: "proof backfill 01-COMPARATIVE-ANATOMY.md --output-source .proof/backfill/sources/veterinary-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ human anatomy as the baseline, see `human-biology/`.
 ---
 
 ## The Digestive Tract — The Single Biggest Divergence
+
+Birds have lungs connected to air sacs that help ventilate the respiratory system [@veterinary-medicine-source-01].
 
 Nothing separates the species more clinically than how they extract energy from food. The
 core split is **where** microbial fermentation happens: nowhere much (monogastric carnivore),

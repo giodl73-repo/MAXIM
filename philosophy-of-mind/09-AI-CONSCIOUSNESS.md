@@ -47,6 +47,8 @@ updated: null
 
 ## Turing's Original Proposal
 
+Turing recasts the question of machine thinking through an imitation game in which a judge interacts through written messages [@philmind-sep-turing-test].
+
 ```
 TURING'S IMITATION GAME (1950)
 ================================

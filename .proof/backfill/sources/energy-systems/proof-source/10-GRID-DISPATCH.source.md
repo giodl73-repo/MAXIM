@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-GRID-DISPATCH.md or promote .proof/backfill/sources/energy-systems/proof-source/10-GRID-DISPATCH.source.md after review"
 proof_original: "10-GRID-DISPATCH.md"
+proof_repair_command: "proof backfill 10-GRID-DISPATCH.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -79,6 +82,8 @@ Demand response (flexible load)      Elastic compute / spot instances
 ---
 
 ## Merit Order Dispatch — The Stack
+
+Organized wholesale markets use economic dispatch to meet demand with lower-cost resources subject to grid conditions. Transmission congestion and losses can make the marginal price vary by location [@ferc-understanding-energy-markets].
 
 The merit order is the fundamental dispatch algorithm: rank all available generators by
 marginal cost ($/MWh), dispatch from cheapest to most expensive until supply meets demand.

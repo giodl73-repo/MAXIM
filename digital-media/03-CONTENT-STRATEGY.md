@@ -53,6 +53,8 @@ CONTENT STRATEGY SCOPE
 
 ## Halvorson's Content Strategy Framework
 
+Halvorson treats content strategy as planning for how useful content is created, published, and governed. The work includes decisions about whether existing content needs revision, continued maintenance, or removal [@halvorson-content-strategy].
+
 Kristina Halvorson's *Content Strategy for the Web* (2008, 2nd ed. 2012) is the foundational text of the discipline:
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-EXTREMAL-AND-DESIGN.md or promote .proof/backfill/sources/combinatorics/proof-source/09-EXTREMAL-AND-DESIGN.source.md after review"
 proof_original: "09-EXTREMAL-AND-DESIGN.md"
+proof_repair_command: "proof backfill 09-EXTREMAL-AND-DESIGN.md --output-source .proof/backfill/sources/combinatorics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ same mathematics as error-correcting codes. Both lean on finite-field algebra
 ---
 
 ## Layer 1 — Turán's Theorem (the foundational extremal result)
+
+Among n-vertex graphs with no clique of size r + 1, the balanced complete r-partite graph has the maximum number of edges. Its part sizes differ by at most one [@zhaoExtremalGraphs].
 
 ```
    QUESTION: max # of edges in an n-vertex graph with NO clique K_{r+1}?

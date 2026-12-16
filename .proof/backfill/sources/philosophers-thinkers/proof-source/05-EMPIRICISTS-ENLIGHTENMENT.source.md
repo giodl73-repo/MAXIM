@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-EMPIRICISTS-ENLIGHTENMENT.md or promote .proof/backfill/sources/philosophers-thinkers/proof-source/05-EMPIRICISTS-ENLIGHTENMENT.source.md after review"
 proof_original: "05-EMPIRICISTS-ENLIGHTENMENT.md"
+proof_repair_command: "proof backfill 05-EMPIRICISTS-ENLIGHTENMENT.md --output-source .proof/backfill/sources/philosophers-thinkers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Empiricists and the Enlightenment — Locke, Berkeley, Hume, Rousseau
 
 ## The Big Picture
+
+Locke traces ideas to sensation, reflection on the mind's operations, or a combination of the two [@philosophers-thinkers-source-05].
 
 The Empiricists reject the Rationalist starting point. There are no innate ideas; the mind at birth is a tabula rasa (blank slate). All knowledge derives from experience — from sensory impressions. This isn't just epistemology; it's a political and moral program: if ideas come from experience, then human nature is malleable, education matters, and authority cannot appeal to innate natural hierarchy.
 

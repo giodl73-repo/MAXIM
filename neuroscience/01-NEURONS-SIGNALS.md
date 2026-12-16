@@ -63,6 +63,8 @@ updated: null
 
 ## Ion Gradients and Electrochemical Equilibrium
 
+At an ion’s equilibrium potential, the electrical force and concentration gradient balance, producing no net movement of that ion through open channels [@neuro-purves-potentials].
+
 ### Ion Concentration Gradients
 
 ```

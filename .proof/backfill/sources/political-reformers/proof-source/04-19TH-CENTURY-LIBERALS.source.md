@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-19TH-CENTURY-LIBERALS.md or promote .proof/backfill/sources/political-reformers/proof-source/04-19TH-CENTURY-LIBERALS.source.md after review"
 proof_original: "04-19TH-CENTURY-LIBERALS.md"
+proof_repair_command: "proof backfill 04-19TH-CENTURY-LIBERALS.md --output-source .proof/backfill/sources/political-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ updated: null
 ---
 
 ## Simón Bolívar (1783–1830)
+
+Bolívar addressed the Venezuelan Congress at Angostura on February 15, 1819 [@reform-csic-angostura].
 
 ### Context
 

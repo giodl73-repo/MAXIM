@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-NON-WESTERN.md or promote .proof/backfill/sources/art-history/proof-source/10-NON-WESTERN.source.md after review"
 proof_original: "10-NON-WESTERN.md"
+proof_repair_command: "proof backfill 10-NON-WESTERN.md --output-source .proof/backfill/sources/art-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ NON-WESTERN ART: THE STRUCTURAL PROBLEM
 ---
 
 ## Chinese Literati Painting (Wenrenhua)
+
+The Met attributes *Night-Shining White* to Han Gan and describes the subject as a Tang emperor's horse [@metNightShiningWhite]. Read this court-associated subject with the [Tang reading path](../docs/art-history-reading-paths.md#tang-china-what-did-later-viewers-add-to-a-painting) before comparing it with the later scholar-painting tradition.
 
 ### The Ideal and Its Origins
 

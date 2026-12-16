@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PITCH-SCALES.md or promote .proof/backfill/sources/music-theory/proof-source/01-PITCH-SCALES.source.md after review"
 proof_original: "01-PITCH-SCALES.md"
+proof_repair_command: "proof backfill 01-PITCH-SCALES.md --output-source .proof/backfill/sources/music-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ Rule: each semitone = multiply by ¹²√2 = 1.05946...
 ---
 
 ## 12-TET Mathematics
+
+In twelve-tone equal temperament, each semitone multiplies the frequency by the twelfth root of two [@music-mit-temperament].
 
 ### The Fundamental Formula
 

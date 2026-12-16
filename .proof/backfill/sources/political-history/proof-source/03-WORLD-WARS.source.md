@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-WORLD-WARS.md or promote .proof/backfill/sources/political-history/proof-source/03-WORLD-WARS.source.md after review"
 proof_original: "03-WORLD-WARS.md"
+proof_repair_command: "proof backfill 03-WORLD-WARS.md --output-source .proof/backfill/sources/political-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ THE WORLD WARS AS HISTORICAL RUPTURE
 ---
 
 ## WWI: Causation Debates
+
+The July Crisis involved a sequence of political decisions after the assassination at Sarajevo, through which a regional crisis became a wider European war [@phist-july-crisis].
 
 ### The July Crisis as Complexity Problem
 

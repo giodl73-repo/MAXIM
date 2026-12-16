@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-GRAPHQL.md or promote .proof/backfill/sources/query-languages/proof-source/12-GRAPHQL.source.md after review"
 proof_original: "12-GRAPHQL.md"
+proof_repair_command: "proof backfill 12-GRAPHQL.md --output-source .proof/backfill/sources/query-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ GraphQL is a typed API query language and runtime. This guide covers it at the l
 ---
 
 ## 1. Big Picture — GraphQL vs REST vs tRPC vs OData
+
+A GraphQL query names the requested fields in a selection set, which determines the shape of the corresponding response data [@ql-graphql-2025].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

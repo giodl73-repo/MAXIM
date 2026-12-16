@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-THEMATIC-MAPS.md or promote .proof/backfill/sources/cartography/proof-source/06-THEMATIC-MAPS.source.md after review"
 proof_original: "06-THEMATIC-MAPS.md"
+proof_repair_command: "proof backfill 06-THEMATIC-MAPS.md --output-source .proof/backfill/sources/cartography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -187,6 +190,8 @@ Minard made several other flow maps (cotton trade, wine exports) using the same 
 ---
 
 ## Choropleth Maps
+
+Use a denominator that matches the comparison, such as population for a per-person rate or area for density. Totals can be shown with proportional symbols instead [@psuChoroplethStandardization].
 
 The most common thematic map type, and the most frequently misused.
 

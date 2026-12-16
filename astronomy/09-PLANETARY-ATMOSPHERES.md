@@ -302,6 +302,8 @@ P level    Layer            Feature
 
 ## 7. Biosignatures in Spectra
 
+Atmospheric oxygen can accumulate through nonbiological processes. Interpreting a spectral oxygen detection requires other observations and a model of the planet’s atmosphere and environment [@schwietermanBiosignatureOverview].
+
 ### The Thermodynamic Argument
 
 A lifeless atmosphere equilibrates to its lowest free-energy state. Life maintains disequilibrium by continuously regenerating thermodynamically unstable combinations.

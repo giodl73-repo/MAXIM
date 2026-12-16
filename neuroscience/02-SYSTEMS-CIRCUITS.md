@@ -61,6 +61,8 @@ updated: null
 
 ## Visual System
 
+In the main visual pathway to cortex, signals from the retina relay through the lateral geniculate nucleus of the thalamus to primary visual cortex [@neuro-ncbi-visual].
+
 ### Retina
 
 ```

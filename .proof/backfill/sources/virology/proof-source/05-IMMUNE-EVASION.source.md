@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-IMMUNE-EVASION.md or promote .proof/backfill/sources/virology/proof-source/05-IMMUNE-EVASION.source.md after review"
 proof_original: "05-IMMUNE-EVASION.md"
+proof_repair_command: "proof backfill 05-IMMUNE-EVASION.md --output-source .proof/backfill/sources/virology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Immune Evasion Strategies
 
 ## The Big Picture
+
+Immune memory helps the body respond more quickly after a later encounter with an antigen it has previously recognized [@public-health-source-04].
 
 Every successful human pathogen has evolved mechanisms to defeat or evade at least
 some arm of the immune response. Understanding evasion explains why some viruses

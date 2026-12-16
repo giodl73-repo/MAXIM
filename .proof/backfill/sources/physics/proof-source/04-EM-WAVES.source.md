@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-EM-WAVES.md or promote .proof/backfill/sources/physics/proof-source/04-EM-WAVES.source.md after review"
 proof_original: "04-EM-WAVES.md"
+proof_repair_command: "proof backfill 04-EM-WAVES.md --output-source .proof/backfill/sources/physics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -98,6 +101,8 @@ the same mathematics, different physical domain.
 ---
 
 ## Plane Wave Solution — Full Structure
+
+For a traveling plane electromagnetic wave in vacuum, the electric and magnetic fields are perpendicular to one another and to the propagation direction. Their magnitudes obey E = cB [@openstaxPlaneEmWaves].
 
 A **plane wave** has planar wavefronts — constant phase everywhere on a plane
 perpendicular to the direction of travel. The general solution:

@@ -94,6 +94,8 @@ sum(&[4, 5, 6]);
 
 ## Iterators: Lazy, Composable, Zero-Cost
 
+Constructing a `map` adapter does not call its mapping function. The work happens as a consumer requests items from the iterator [@rustStdIterator].
+
 Everything hangs off one method: `fn next(&mut self) -> Option<Self::Item>`.
 Adapters are lazy wrappers; consumers pull. Because each adapter is a distinct
 monomorphized type, optimized builds can usually fuse a

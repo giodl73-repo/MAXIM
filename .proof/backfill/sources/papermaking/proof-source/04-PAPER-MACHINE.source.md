@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-PAPER-MACHINE.md or promote .proof/backfill/sources/papermaking/proof-source/04-PAPER-MACHINE.source.md after review"
 proof_original: "04-PAPER-MACHINE.md"
+proof_repair_command: "proof backfill 04-PAPER-MACHINE.md --output-source .proof/backfill/sources/papermaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -134,6 +137,10 @@ Controls the uniformity of fiber distribution across the machine width.
 ---
 
 ## Forming Section
+
+The forming surface lets water drain from the stock while retaining fibers
+as a wet sheet. Pressing and drying remove further water after the sheet
+has formed [@epaPapermaking].
 
 ### The Classic Fourdrinier
 

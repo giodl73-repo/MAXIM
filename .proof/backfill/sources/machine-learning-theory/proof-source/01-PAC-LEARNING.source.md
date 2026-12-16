@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PAC-LEARNING.md or promote .proof/backfill/sources/machine-learning-theory/proof-source/01-PAC-LEARNING.source.md after review"
 proof_original: "01-PAC-LEARNING.md"
+proof_repair_command: "proof backfill 01-PAC-LEARNING.md --output-source .proof/backfill/sources/machine-learning-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ PAC learning (Probably Approximately Correct, Valiant 1984) is the foundational 
 ---
 
 ## Bridge: Hypothesis Testing and Minimax Estimation → PAC Learning
+
+In the realizable PAC setting, the guarantee requires a learner to attain error at most ε with probability at least 1 − δ over the training sample, given enough independent examples [@mlt-shalev-learning].
 
 PAC learning is minimax estimation with a specific loss structure. The vocabulary translates directly:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-FORMING.md or promote .proof/backfill/sources/ceramics/proof-source/02-FORMING.source.md after review"
 proof_original: "02-FORMING.md"
+proof_repair_command: "proof backfill 02-FORMING.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -237,6 +240,8 @@ Electric wheel: 1940s+ ; variable speed rheostat; consistent
 ---
 
 ## Slip Casting
+
+A porous mold draws water from liquid slip, building up a layer of clay against the mold wall. For hollow casting, the excess slip is drained after the wall has formed [@vamCeramicsGlossary].
 
 Enables complex 3D forms impossible on the wheel. Industrial production standard for sanitary ware, figurines, teapots.
 

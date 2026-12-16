@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PLANNING.md or promote .proof/backfill/sources/robotics/proof-source/05-PLANNING.source.md after review"
 proof_original: "05-PLANNING.md"
+proof_repair_command: "proof backfill 05-PLANNING.md --output-source .proof/backfill/sources/robotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Robotics — Motion Planning
 
 ## The Big Picture
+
+A configuration-space obstacle consists of robot configurations that would cause a collision [@robotics-source-05].
 
 Planning is a hierarchy: abstract goals get refined into geometry, then into time-parameterized
 trajectories, then into control references.

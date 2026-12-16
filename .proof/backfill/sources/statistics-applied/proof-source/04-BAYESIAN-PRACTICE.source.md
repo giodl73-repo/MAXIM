@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BAYESIAN-PRACTICE.md or promote .proof/backfill/sources/statistics-applied/proof-source/04-BAYESIAN-PRACTICE.source.md after review"
 proof_original: "04-BAYESIAN-PRACTICE.md"
+proof_repair_command: "proof backfill 04-BAYESIAN-PRACTICE.md --output-source .proof/backfill/sources/statistics-applied/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -221,19 +224,28 @@ NUTS ADVANTAGES:
 
 ### Convergence Diagnostics
 
+Use rank-normalized split R̂ and the folded variant to look for differences
+between chains, including differences in scale. Bulk ESS summarizes
+sampling efficiency in the center of the posterior, while tail ESS helps
+assess the precision of tail quantiles. Inspect diagnostics for the quantities
+that drive your conclusion. Passing a diagnostic threshold does not
+establish convergence. [@vehtari2021rhat, §§3–4]
+
 ```
 R̂ (Rhat / potential scale reduction factor):
   Compare within-chain vs between-chain variance
   R̂ = √(estimated posterior variance / within-chain variance)
-  R̂ ≈ 1: chains agree → convergence (to same target)
-  R̂ > 1.01 (modern strict threshold; old: 1.1): suspect non-convergence
+  R̂ ≈ 1: chains agree according to this diagnostic
+  R̂ > 1.01: investigate mixing or convergence problems
   Run multiple chains (4 standard); if not mixed: rethink model
 
 EFFECTIVE SAMPLE SIZE (ESS):
   MCMC draws are autocorrelated; each draw not independent
   ESS = N_draws / (1 + 2 × Σ autocorrelations)
-  ESS = 1000 from 4000 draws: autocorrelation = 3× redundancy
-  Target: ESS > 400 bulk ESS + ESS_tail > 400
+  ESS = 1000 from 4000 draws: roughly the precision of 1000 independent
+        draws for the corresponding estimand
+  Initial check: about 100 effective draws per chain for bulk and tail ESS
+  Increase precision if the estimate's Monte Carlo error is too large
   Low ESS → longer chains, better initialization, reparameterize
 
 TRACE PLOTS:

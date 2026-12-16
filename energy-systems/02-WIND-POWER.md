@@ -142,6 +142,8 @@ The derivation is actuator disk theory — a classic fluid mechanics result.
 
 ## Turbine Architecture
 
+A wind turbine can drive its generator directly or use a gearbox to raise the generator’s rotational speed relative to the rotor [@doe-wind-turbine-operation].
+
 ### Rotor and Blades
 
 ```

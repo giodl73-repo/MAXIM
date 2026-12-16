@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-HYDROGEN.md or promote .proof/backfill/sources/periodic-table/proof-source/01-HYDROGEN.source.md after review"
 proof_original: "01-HYDROGEN.md"
+proof_repair_command: "proof backfill 01-HYDROGEN.md --output-source .proof/backfill/sources/periodic-table/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ Standard state: colorless, odorless diatomic gas (H₂), bp = −252.9°C
 ---
 
 ## Isotopes
+
+Hydrogen’s isotopes share one proton and differ in the number of neutrons [@pt-ciaaw-h].
 
 | Isotope | Symbol | Composition | Natural abundance | Notes |
 |---------|--------|-------------|------------------|-------|

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CARDIOVASCULAR.md or promote .proof/backfill/sources/pharmacology/proof-source/06-CARDIOVASCULAR.source.md after review"
 proof_original: "06-CARDIOVASCULAR.md"
+proof_repair_command: "proof backfill 06-CARDIOVASCULAR.md --output-source .proof/backfill/sources/pharmacology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cardiovascular Pharmacology
 
 ## The Big Picture
+
+Beta blockers can slow the heart rate and lower blood pressure [@pharmacology-source-06].
 
 Cardiovascular (CV) pharmacology targets the heart, vasculature, kidneys, and the hormonal systems that regulate them. Understanding CV drugs requires a working model of cardiac physiology: preload, afterload, contractility, and the renin-angiotensin-aldosterone system (RAAS).
 

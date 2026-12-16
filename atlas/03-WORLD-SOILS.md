@@ -6,6 +6,9 @@
 
 ## Soil Formation — The Five Factors
 
+Soils develop through the interaction of climate, organisms, topography,
+parent material, and time [@nrcsSoilFormation, Soil Formation].
+
 ```
 WHAT MAKES SOIL — JENNY'S EQUATION (1941)
 
@@ -61,45 +64,20 @@ SOIL PROFILE — CROSS-SECTION
 
 ## Major Soil Orders by Latitude
 
-```
-GLOBAL SOIL DISTRIBUTION — LATITUDE BANDS
+Climate helps explain broad geographic patterns. At a given latitude,
+soils can differ with topography, drainage, parent material, and the time
+they have had to develop [@nrcsSoilFormation, Soil Formation]. The table
+shows selected associations. Use the USDA maps for the actual distribution
+of all twelve orders [@nrcsSoilOrders].
 
-  90N ┌─────────────────────────────────────────────────────┐
-      │  GELISOLS — permafrost soils                        │
-      │  Frozen year-round below surface. Thawing releases  │
-      │  methane. Found: Siberia, Alaska, N. Canada.        │
-  60N ├─────────────────────────────────────────────────────┤
-      │  SPODOSOLS — acidic conifer forest soils            │
-      │  Leached, sandy, acidic. Boreal forests (taiga).    │
-      │  Poor for crops without heavy amendment.            │
-      │  Found: Scandinavia, N. Russia, N. Canada.          │
-  50N ├─────────────────────────────────────────────────────┤
-      │  ★ MOLLISOLS — grassland soils (BEST FOR FARMING) ★ │
-      │  Deep, dark, organic-rich topsoil. Prairie grasses  │
-      │  built them over 10,000+ years. Naturally fertile.  │
-      │  Found: US Great Plains, Ukrainian steppe, Pampas.  │
-      │  → World's breadbaskets sit on mollisols.           │
-      ├─────────────────────────────────────────────────────┤
-      │  ALFISOLS — temperate deciduous forest soils        │
-      │  Moderate fertility, good with management.          │
-      │  Found: E. US, W. Europe, E. China.                 │
-  30N ├─────────────────────────────────────────────────────┤
-      │  ARIDISOLS — desert soils                           │
-      │  Thin, mineral-rich but no organic matter. Dry.     │
-      │  Can be productive WITH irrigation (fragile).       │
-      │  Found: Sahara, Arabian, Sonoran, Gobi, Outback.   │
-  15N ├─────────────────────────────────────────────────────┤
-      │  OXISOLS — tropical rainforest soils                │
-      │  Deeply weathered, RED, nutrient-poor (leached).    │
-      │  All nutrients are in the living biomass, not soil. │
-      │  Cut the forest → nutrients wash away → laterite.   │
-      │  Found: Amazon, Congo, SE Asia.                     │
-   EQ ├─────────────────────────────────────────────────────┤
-      │  (Mirror: Oxisols → Aridisols → Alfisols → etc.)   │
-  30S ├─────────────────────────────────────────────────────┤
-      │  ★ MOLLISOLS again — Pampas, S. Africa grasslands ★ │
-  45S └─────────────────────────────────────────────────────┘
-```
+| Soil order | Common setting |
+| --- | --- |
+| Gelisols | Permafrost terrain, including parts of Alaska and Siberia. |
+| Spodosols | Often sandy, acidic settings, including boreal forests. |
+| Mollisols | Grassland soils with a thick, dark surface horizon, such as in the Great Plains and Pampas. |
+| Alfisols | Many temperate forests, with clay accumulation in the subsoil. |
+| Aridisols | Dry regions, including deserts of western North America and Central Asia. |
+| Oxisols | Highly weathered landscapes in the tropics, including parts of the Amazon and Congo basins. |
 
 ---
 
@@ -394,7 +372,7 @@ TROPICAL RAINFOREST =/= FERTILE SOIL
 ## Cross-References
 
 - **Soil science detail** → [agriculture/](../agriculture/00-OVERVIEW.md)
-- **Climate zones** → [atlas/30-CLIMATE-CLASSIFICATION.md](30-CLIMATE-CLASSIFICATION.md) *(planned)*
+- [Climate zones](../geography/02-CLIMATE-ZONES.md)
 - **Biomes** → [atlas/05-GLOBAL-BIOMES.md](05-GLOBAL-BIOMES.md) *(planned)*
 - **Water systems** → [atlas/06-WATERSHEDS-RIVERS.md](06-WATERSHEDS-RIVERS.md) *(planned)*
-- **Spread of agriculture** → [atlas/22-SPREAD-OF-AGRICULTURE.md](22-SPREAD-OF-AGRICULTURE.md) *(planned)*
+- [Spread of agriculture](../archaeology/04-PREHISTORY.md)

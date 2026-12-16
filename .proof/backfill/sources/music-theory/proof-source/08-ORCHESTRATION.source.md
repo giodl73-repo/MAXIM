@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ORCHESTRATION.md or promote .proof/backfill/sources/music-theory/proof-source/08-ORCHESTRATION.source.md after review"
 proof_original: "08-ORCHESTRATION.md"
+proof_repair_command: "proof backfill 08-ORCHESTRATION.md --output-source .proof/backfill/sources/music-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ SCORE READING ORDER (top to bottom in full score):
 **Timbre as spectral envelope:** Every timbre description below maps to a Fourier spectrum. Strings: rich, even harmonic series (many partials at comparable amplitudes). Flute: strong fundamental, weak overtones (nearly sinusoidal — hence "pure"). Oboe: strong odd harmonics (approaching square wave — hence "reedy/nasal"). Clarinet: cylindrical closed bore means it overblows to the 3rd harmonic (not 2nd), producing mainly odd harmonics — the "hollow" chalumeau register is the sound of a missing even-harmonic series. When you read "dark" below, think "fewer high-frequency partials"; "brilliant" means "strong upper partials."
 
 ## String Family
+
+The standard bowed orchestral string section includes violins, violas, cellos, and double basses [@music-vsl-strings].
 
 The backbone of the orchestra — provide homogeneous, blending texture:
 

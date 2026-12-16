@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+For a protein-coding gene, the genetic code specifies how nucleotide sequences correspond to amino acids [@microbiology-source-08].
+
 ```
 MICROBIAL GENETICS: REGULATION AS COMPUTATION
 ===============================================

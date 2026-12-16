@@ -46,6 +46,8 @@ Open: general IC capacity region (decades-old open problem)
 
 ## 1. Multiple Access Channel (MAC)
 
+A multiple-access channel has multiple senders feeding one receiver. Its capacity is described by a region of achievable rate combinations [@mit-information-theory-2016].
+
 Two independent senders, one receiver.
 
 ```

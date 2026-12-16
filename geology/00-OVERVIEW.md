@@ -121,11 +121,15 @@ Three rock families, connected by processes operating on vastly different timesc
 
 ## Geologic Time — Deep Time Intuition
 
+Use the International Chronostratigraphic Chart for calibrated boundary ages.
+For example, its December 2024 version places the base of the Cambrian at
+about 538.8 Ma [@icsChart202412].
+
 ```
 EON           ERA          PERIOD           START (Ma)   KEY EVENT
 -----------   ----------   --------------   ----------   ----------------------------
 PHANEROZOIC   CENOZOIC     Quaternary       2.6          Ice ages; Homo ~0.3 Ma
-(541–now)                  Neogene          23           Grasses; C4 expansion
+(~539–now)                 Neogene          23           Grasses; C4 expansion
                            Paleogene        66           K-Pg extinction; mammal radiation
               MESOZOIC     Cretaceous       145          Angiosperms; chalk seas
                            Jurassic         200          Dinosaur peak; Pangea breakup
@@ -135,7 +139,7 @@ PHANEROZOIC   CENOZOIC     Quaternary       2.6          Ice ages; Homo ~0.3 Ma
                            Devonian         419          First forests; fish diversify
                            Silurian         444          Land plants; O-S recovery
                            Ordovician       485          Marine invertebrate diversity peak
-                           Cambrian         541          Cambrian explosion — body plans
+                           Cambrian         ~539         Cambrian explosion — body plans
 
 PROTEROZOIC                                 2500         Eukaryotes; snowball Earth
 ARCHEAN                                     4000         First life ~3.8 Ga
@@ -226,7 +230,11 @@ RIDGE                 SUBDUCTION ZONE            COLLISION
 
 ## Common Confusion Points
 
-**"Continental drift" vs plate tectonics** — Wegener (1912) proposed drift based on coastline fit + fossil correlations. The mechanism (seafloor spreading, slab pull) wasn't established until the 1960s. Plate tectonics is the complete theory; continental drift was just the observational puzzle.
+**Continental drift and plate tectonics.** Wegener drew on the fit of continental
+margins and similarities in fossils and rocks to argue that continents had
+moved. Later evidence from the ocean floor helped explain that movement.
+New oceanic crust forms at ridges, and oceanic lithosphere can sink at trenches.
+[@usgsTectonicsDeveloping]
 
 **Crust vs lithosphere** — The lithosphere = crust + uppermost brittle mantle (~100 km total). Plates are lithospheric plates, not just crustal plates. The ductile asthenosphere below is where flow happens on million-year timescales.
 

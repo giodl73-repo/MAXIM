@@ -57,6 +57,8 @@ states, stronger metal-metal bonds, relativistic effects, and the rarest/most va
 
 ## Relativistic Effects — Why Au Is Yellow and Hg Is Liquid
 
+Relativistic changes in gold’s electronic structure contribute to its distinctive optical absorption and yellow color [@pt-pyykko-gold].
+
 Heavy elements (Z > ~70) require relativistic quantum mechanics to explain their properties.
 The "standard" chemistry intuition fails here.
 

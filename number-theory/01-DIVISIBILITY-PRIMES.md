@@ -101,6 +101,8 @@ Application: Find modular inverse of a mod n.
 
 ## GCD, LCM, and Bezout
 
+Bézout’s identity expresses the greatest common divisor of two integers as an integer linear combination of them [@steinElementaryNumberTheory].
+
 ### Key Properties
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A capacitive MEMS accelerometer detects changes in capacitance as a suspended proof mass moves [@nanotechnology-source-04].
+
 MEMS (Microelectromechanical Systems) integrate mechanical structures with electronics
 at the micrometer scale. NEMS (Nanoelectromechanical Systems) extend this to sub-100 nm.
 MEMS is a mature industry; NEMS is largely still research.

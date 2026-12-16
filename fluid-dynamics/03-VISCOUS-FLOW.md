@@ -50,6 +50,8 @@ NAVIER-STOKES — FULL STRUCTURE
 
 ## Physical Interpretation of Viscosity
 
+In simple shear, the shear stress of a Newtonian fluid is proportional to the velocity gradient, with dynamic viscosity as the proportionality constant [@mit-transport-viscosity].
+
 The constitutive law tau = mu (du/dy) is the starting point. The quantity that matters in the equations and in Re is **kinematic viscosity** nu = mu/rho [m^2/s] — the diffusivity of momentum, directly analogous to thermal diffusivity alpha = k/(rho c_p) and mass diffusivity D.
 
 ```

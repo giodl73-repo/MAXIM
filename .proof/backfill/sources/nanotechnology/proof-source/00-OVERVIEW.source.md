@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/nanotechnology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/nanotechnology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Nanotechnology — Landscape Overview
 
 ## The Big Picture
+
+Around 1 to 100 nanometers, some materials exhibit physical or chemical properties that differ from those of the bulk material [@nanotechnology-source-00].
 
 Nanotechnology operates in the 1–100 nm regime where quantum mechanics, surface chemistry,
 and thermal fluctuations dominate over classical mechanics. This is not just "small engineering"

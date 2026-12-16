@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-COMMUNITY-ECOLOGY.md or promote .proof/backfill/sources/ecology/proof-source/02-COMMUNITY-ECOLOGY.source.md after review"
 proof_original: "02-COMMUNITY-ECOLOGY.md"
+proof_repair_command: "proof backfill 02-COMMUNITY-ECOLOGY.md --output-source .proof/backfill/sources/ecology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Community Ecology — Interactions, Keystone Species, Trophic Cascades
 
 ## The Big Picture
+
+Species can compete when they share a limiting resource. Resource partitioning can reduce overlap by changing where, when, or how they use it [@openstaxEcoCommunity].
 
 A community is the set of species coexisting in a place, connected by interactions. The interactions range from predation (one benefits, one harmed) through competition (both harmed) to mutualism (both benefit). Understanding how these interactions shape community structure — who's present, at what abundance — is the core question of community ecology.
 

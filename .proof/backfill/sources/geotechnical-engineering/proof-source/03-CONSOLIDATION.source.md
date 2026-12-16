@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CONSOLIDATION.md or promote .proof/backfill/sources/geotechnical-engineering/proof-source/03-CONSOLIDATION.source.md after review"
 proof_original: "03-CONSOLIDATION.md"
+proof_repair_command: "proof backfill 03-CONSOLIDATION.md --output-source .proof/backfill/sources/geotechnical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Consolidation: Primary Settlement, Terzaghi 1D Theory, Time Rates, PVDs
 
 ## The Big Picture
+
+Under sustained loading, excess pore-water pressure dissipates as water drains. The soil skeleton progressively carries more of the load [@fhwa-site-characterization-consolidation].
 
 When a saturated, low-permeability soil (clay, silt) is loaded, it cannot immediately expel its pore water. The load is temporarily carried by increased pore pressure. Over time, the excess pore pressure dissipates, the effective stress increases, and the soil skeleton compresses — this is consolidation. The settlement can be large (meters for soft clay) and slow (years to decades). Understanding both magnitude and time rate is essential for foundation design.
 

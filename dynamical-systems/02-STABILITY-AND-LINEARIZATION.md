@@ -56,6 +56,8 @@ The rule in one line:
 
 ## The Jacobian and the Linearization Theorem
 
+Near a hyperbolic equilibrium, the Hartman–Grobman theorem relates the nonlinear local phase portrait to its linearization by a homeomorphism. In continuous time, hyperbolicity excludes eigenvalues with zero real part [@merry-sixty-lectures, lecture 32].
+
 Near a fixed point `x*`, write `u = x − x*`. Taylor-expanding `f`:
 
 ```

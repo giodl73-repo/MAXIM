@@ -167,7 +167,7 @@ AZURE MONITOR METRICS (push model):
 
 ## Distributed Tracing
 
-Traces show the complete journey of a single request through multiple services.
+A distributed trace links the spans captured for a request. W3C Trace Context defines `traceparent` and `tracestate` headers for propagating trace context across HTTP service boundaries [@w3c2021tracecontext, §3].
 
 ### Trace Anatomy
 

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Biological anthropology studies human biological variation and evolution.
+Its approaches include paleoanthropology, primatology, and bioarchaeology
+[@openstaxBiologicalAnthropology, §4.1].
+
 ```
 +------------------------------------------------------------------+
 |               BIOLOGICAL / PHYSICAL ANTHROPOLOGY                 |

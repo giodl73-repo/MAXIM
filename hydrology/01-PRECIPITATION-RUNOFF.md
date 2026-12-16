@@ -196,6 +196,8 @@ EXAMPLE:
 
 ## Unit Hydrograph Theory
 
+A unit hydrograph describes direct runoff from a unit depth of excess precipitation of a specified duration. Scaling and summing responses assumes linearity [@hecUnitHydrograph].
+
 ```
 UNIT HYDROGRAPH (UH) — Sherman (1932)
 

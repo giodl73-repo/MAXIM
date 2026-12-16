@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-WEAVING.md or promote .proof/backfill/sources/dyeing-fiber/proof-source/06-WEAVING.source.md after review"
 proof_original: "06-WEAVING.md"
+proof_repair_command: "proof backfill 06-WEAVING.md --output-source .proof/backfill/sources/dyeing-fiber/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -130,6 +133,8 @@ EXAMPLE SETTS by yarn weight:
 ---
 
 ## The Three Primary Weave Structures
+
+In plain weave, the weft passes over and under alternate warp threads, reversing the sequence on the next pass [@gwu-textile-terms].
 
 All weave structures are variations on three parent structures:
 

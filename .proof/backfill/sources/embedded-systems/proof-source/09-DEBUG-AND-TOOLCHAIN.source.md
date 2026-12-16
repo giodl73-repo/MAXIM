@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DEBUG-AND-TOOLCHAIN.md or promote .proof/backfill/sources/embedded-systems/proof-source/09-DEBUG-AND-TOOLCHAIN.source.md after review"
 proof_original: "09-DEBUG-AND-TOOLCHAIN.md"
+proof_repair_command: "proof backfill 09-DEBUG-AND-TOOLCHAIN.md --output-source .proof/backfill/sources/embedded-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ host-side gdb halt and inspect a chip with no console of its own.
 ---
 
 ## Cross-Compilation — Building for a Machine You're Not On
+
+GCC distinguishes the build machine that builds the compiler, the host machine that runs it, and the target for which it produces code [@gcc-configure-terms].
 
 You compile on x86-64 (or ARM Mac) and produce ARM Cortex-M machine code. The
 toolchain is a *cross*-toolchain: it runs on the host but targets a different

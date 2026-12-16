@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-NODEJS-JAVASCRIPT-INTEROP.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/07-NODEJS-JAVASCRIPT-INTEROP.source.md after review"
 proof_original: "07-NODEJS-JAVASCRIPT-INTEROP.md"
+proof_repair_command: "proof backfill 07-NODEJS-JAVASCRIPT-INTEROP.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/07-NODEJS-JAVASCRIPT-INTEROP.md
 canonical_path: rust-interop-migration/07-NODEJS-JAVASCRIPT-INTEROP.md
-backsource_ids: [proof-backfill:rust-interop-migration:07-nodejs-javascript-interop]
+backsource_ids: [proof-backfill:rust-interop-migration:07-nodejs-javascript-interop, git-history:rust-interop-migration:07-nodejs-javascript-interop]
 concepts: [Node.js interop, JavaScript interop, Node-API, napi-rs, wasm-bindgen, event loop, native addon, npm packaging]
 root_concepts: [Node.js interop]
 index_roles: [guide, root-concept]
@@ -90,6 +93,8 @@ The `#[napi]` attribute belongs on the exported function, not on the `Task`
 trait implementation.
 
 ## Node-API versus WebAssembly
+
+Node-API gives addons ABI stability when they restrict themselves to its supported ABI surface. The guarantees do not automatically extend to separate native libraries that an addon links [@nodeAddonApi].
 
 | Criterion | Node-API native addon | WebAssembly |
 |-----------|-----------------------|-------------|

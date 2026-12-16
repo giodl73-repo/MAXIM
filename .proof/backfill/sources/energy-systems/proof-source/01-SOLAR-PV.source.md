@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SOLAR-PV.md or promote .proof/backfill/sources/energy-systems/proof-source/01-SOLAR-PV.source.md after review"
 proof_original: "01-SOLAR-PV.md"
+proof_repair_command: "proof backfill 01-SOLAR-PV.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -86,6 +89,8 @@ SOLAR PV STACK — From Photon to Grid
 ---
 
 ## The Photovoltaic Effect — Physics
+
+The semiconductor absorbs light and transfers energy to charge carriers. Metal contacts collect the resulting current [@doe-pv-cell-basics].
 
 The p-n junction is the core. For an MIT TCS grad: this is carrier physics in a semiconductor,
 not exotic. The engineering challenge is maximizing photon absorption and minimizing recombination.

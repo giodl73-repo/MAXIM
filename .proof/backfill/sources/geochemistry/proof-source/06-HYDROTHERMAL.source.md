@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-HYDROTHERMAL.md or promote .proof/backfill/sources/geochemistry/proof-source/06-HYDROTHERMAL.source.md after review"
 proof_original: "06-HYDROTHERMAL.md"
+proof_repair_command: "proof backfill 06-HYDROTHERMAL.md --output-source .proof/backfill/sources/geochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ HYDROTHERMAL SYSTEMS: SCHEMATIC CROSS-SECTION (continental arc)
 ---
 
 ## Mid-Ocean Ridge Hydrothermal Systems
+
+Seawater enters fractures in oceanic crust, warms as it circulates through hot rock, and can emerge at the seafloor carrying dissolved minerals [@noaa-hydrothermal-vents].
 
 ```
 BLACK SMOKER ANATOMY

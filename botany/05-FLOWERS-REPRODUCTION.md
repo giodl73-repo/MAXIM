@@ -151,6 +151,8 @@ ENDOSPERM in food:
 
 ## Pollination Syndromes
 
+Pollination transfers pollen to the stigma. Fertilization follows only if compatible pollen grows a tube and delivers sperm to the ovule [@openstaxPollination].
+
 Co-evolution between flowers and pollinators has produced convergent suites of traits ("syndromes") that reliably attract specific pollinator types.
 
 ```

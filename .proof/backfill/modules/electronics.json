@@ -39,9 +39,10 @@
       "electronics/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-electronics-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-electronics-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-electronics-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-electronics-source-corpus.mdport.json",
+    "mdport_pack_sections": 254,
     "guide_packs": [
       ".mdport/packs/maxim-electronics-overview.mdport.json",
       ".mdport/packs/maxim-electronics-circuits.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-electronics-digital-logic.mdport.json",
       ".mdport/packs/maxim-electronics-embedded-vlsi.mdport.json"
     ],
+    "guide_pack_sections": {
+      "electronics/00-OVERVIEW.md": 18,
+      "electronics/01-CIRCUITS.md": 24,
+      "electronics/02-REACTIVE.md": 22,
+      "electronics/03-FILTERS.md": 23,
+      "electronics/04-AMPLIFIERS.md": 25,
+      "electronics/05-SIGNALS-SYSTEMS.md": 20,
+      "electronics/06-DSP.md": 24,
+      "electronics/07-2D-DSP.md": 39,
+      "electronics/08-DIGITAL-LOGIC.md": 43,
+      "electronics/09-EMBEDDED-VLSI.md": 16
+    },
     "fletch_registry": ".fletch/registries/maxim-electronics-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -4,7 +4,7 @@
   "registry_id": "maxim-combinatorics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.combinatorics.source-corpus.pebble",
+      "id": "maxim.combinatorics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-combinatorics-source-corpus",
+          "to": "maxim.combinatorics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-source-corpus.json",
             "module": "combinatorics",
+            "guide": "combinatorics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.combinatorics.counting-basics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "combinatorics",
+            "guide": "combinatorics/01-COUNTING-BASICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.combinatorics.binomial-and-identities.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "combinatorics",
+            "guide": "combinatorics/02-BINOMIAL-AND-IDENTITIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.combinatorics.generating-functions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "combinatorics",
+            "guide": "combinatorics/03-GENERATING-FUNCTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.combinatorics.inclusion-exclusion.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "combinatorics",
+            "guide": "combinatorics/04-INCLUSION-EXCLUSION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.combinatorics.recurrences.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "combinatorics",
+            "guide": "combinatorics/05-RECURRENCES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.combinatorics.pigeonhole-and-ramsey.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "combinatorics",
+            "guide": "combinatorics/06-PIGEONHOLE-AND-RAMSEY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.combinatorics.special-numbers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "combinatorics",
+            "guide": "combinatorics/07-SPECIAL-NUMBERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.combinatorics.probabilistic-method.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "combinatorics",
+            "guide": "combinatorics/08-PROBABILISTIC-METHOD.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.combinatorics.extremal-and-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "combinatorics",
+            "guide": "combinatorics/09-EXTREMAL-AND-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "combinatorics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.source-corpus.pebble",
+          "to": "maxim.combinatorics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "combinatorics",
             "guide": "combinatorics/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.combinatorics.overview.pebble",
+      "id": "maxim.combinatorics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.overview.view",
+          "to": "maxim.combinatorics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "combinatorics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.combinatorics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-overview.json",
-            "module": "combinatorics",
+            "guide": "combinatorics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-combinatorics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.source-corpus.pebble",
+          "to": "maxim.combinatorics.counting-basics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "combinatorics",
             "guide": "combinatorics/01-COUNTING-BASICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.combinatorics.counting-basics.pebble",
+      "id": "maxim.combinatorics.counting-basics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.counting-basics.view",
+          "to": "maxim.combinatorics.counting-basics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "combinatorics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.combinatorics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-counting-basics.json",
-            "module": "combinatorics",
+            "guide": "combinatorics/01-COUNTING-BASICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-combinatorics-counting-basics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.source-corpus.pebble",
+          "to": "maxim.combinatorics.binomial-and-identities.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "combinatorics",
             "guide": "combinatorics/02-BINOMIAL-AND-IDENTITIES.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.combinatorics.binomial-and-identities.pebble",
+      "id": "maxim.combinatorics.binomial-and-identities.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.binomial-and-identities.view",
+          "to": "maxim.combinatorics.binomial-and-identities.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "combinatorics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.combinatorics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-binomial-and-identities.json",
-            "module": "combinatorics",
+            "guide": "combinatorics/02-BINOMIAL-AND-IDENTITIES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-combinatorics-binomial-and-identities.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.source-corpus.pebble",
+          "to": "maxim.combinatorics.generating-functions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "combinatorics",
             "guide": "combinatorics/03-GENERATING-FUNCTIONS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.combinatorics.generating-functions.pebble",
+      "id": "maxim.combinatorics.generating-functions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.generating-functions.view",
+          "to": "maxim.combinatorics.generating-functions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "combinatorics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.combinatorics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-generating-functions.json",
-            "module": "combinatorics",
+            "guide": "combinatorics/03-GENERATING-FUNCTIONS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-combinatorics-generating-functions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.source-corpus.pebble",
+          "to": "maxim.combinatorics.inclusion-exclusion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "combinatorics",
             "guide": "combinatorics/04-INCLUSION-EXCLUSION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.combinatorics.inclusion-exclusion.pebble",
+      "id": "maxim.combinatorics.inclusion-exclusion.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.inclusion-exclusion.view",
+          "to": "maxim.combinatorics.inclusion-exclusion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "combinatorics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.combinatorics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-inclusion-exclusion.json",
-            "module": "combinatorics",
+            "guide": "combinatorics/04-INCLUSION-EXCLUSION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-combinatorics-inclusion-exclusion.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.source-corpus.pebble",
+          "to": "maxim.combinatorics.recurrences.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "combinatorics",
             "guide": "combinatorics/05-RECURRENCES.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.combinatorics.recurrences.pebble",
+      "id": "maxim.combinatorics.recurrences.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.recurrences.view",
+          "to": "maxim.combinatorics.recurrences.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "combinatorics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.combinatorics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-recurrences.json",
-            "module": "combinatorics",
+            "guide": "combinatorics/05-RECURRENCES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-combinatorics-recurrences.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.source-corpus.pebble",
+          "to": "maxim.combinatorics.pigeonhole-and-ramsey.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "combinatorics",
             "guide": "combinatorics/06-PIGEONHOLE-AND-RAMSEY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.combinatorics.pigeonhole-and-ramsey.pebble",
+      "id": "maxim.combinatorics.pigeonhole-and-ramsey.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.pigeonhole-and-ramsey.view",
+          "to": "maxim.combinatorics.pigeonhole-and-ramsey.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "combinatorics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.combinatorics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-pigeonhole-and-ramsey.json",
-            "module": "combinatorics",
+            "guide": "combinatorics/06-PIGEONHOLE-AND-RAMSEY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-combinatorics-pigeonhole-and-ramsey.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.source-corpus.pebble",
+          "to": "maxim.combinatorics.special-numbers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "combinatorics",
             "guide": "combinatorics/07-SPECIAL-NUMBERS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.combinatorics.special-numbers.pebble",
+      "id": "maxim.combinatorics.special-numbers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.special-numbers.view",
+          "to": "maxim.combinatorics.special-numbers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "combinatorics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.combinatorics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-special-numbers.json",
-            "module": "combinatorics",
+            "guide": "combinatorics/07-SPECIAL-NUMBERS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-combinatorics-special-numbers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.source-corpus.pebble",
+          "to": "maxim.combinatorics.probabilistic-method.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "combinatorics",
             "guide": "combinatorics/08-PROBABILISTIC-METHOD.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.combinatorics.probabilistic-method.pebble",
+      "id": "maxim.combinatorics.probabilistic-method.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.probabilistic-method.view",
+          "to": "maxim.combinatorics.probabilistic-method.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "combinatorics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.combinatorics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-probabilistic-method.json",
-            "module": "combinatorics",
+            "guide": "combinatorics/08-PROBABILISTIC-METHOD.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-combinatorics-probabilistic-method.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.source-corpus.pebble",
+          "to": "maxim.combinatorics.extremal-and-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "combinatorics",
             "guide": "combinatorics/09-EXTREMAL-AND-DESIGN.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.combinatorics.extremal-and-design.pebble",
+      "id": "maxim.combinatorics.extremal-and-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.combinatorics.extremal-and-design.view",
+          "to": "maxim.combinatorics.extremal-and-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "combinatorics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.combinatorics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-combinatorics-extremal-and-design.json",
-            "module": "combinatorics",
+            "guide": "combinatorics/09-EXTREMAL-AND-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-combinatorics-extremal-and-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

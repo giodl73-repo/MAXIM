@@ -172,6 +172,11 @@ Sobolev spaces provide the natural habitat for variational problems:
 
 ## The Fundamental Theorem of Direct Methods
 
+The direct method extracts a convergent subsequence from a minimizing
+sequence, checks that its limit remains admissible, and uses lower
+semicontinuity to show that the limit attains the infimum
+[@struweVariationalDirectMethod, §1.1].
+
 ```
   THEOREM: J[u] has a minimizer on V = {u ∈ W^{1,p}: u|_{∂Ω} = g} if:
 

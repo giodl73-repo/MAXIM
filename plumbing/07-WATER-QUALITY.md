@@ -21,6 +21,8 @@ updated: null
 
 ## Hardness, Scaling, Softeners, Filtration, Lead Pipes
 
+Lead can enter tap water when lead-bearing service lines, solder, or plumbing fixtures corrode [@plumbing-source-07].
+
 ## The Big Picture
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A container runs an application in an isolated environment using the contents of a container image [@computing-source-11].
+
 ```
 The Packaging Problem
 =====================

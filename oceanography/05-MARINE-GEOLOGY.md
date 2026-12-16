@@ -335,6 +335,8 @@ USING SEISMIC REFLECTION TO READ SEDIMENT ARCHIVES:
 
 ## Magnetic Anomalies and Seafloor Spreading
 
+Alternating magnetic stripes on either side of a ridge record reversals of Earth’s magnetic field as new ocean crust forms and moves away from the ridge [@usgsSpreadingEvidence].
+
 Magnetic stripe reversals recorded in oceanic crust are the decisive evidence for seafloor spreading and plate tectonics. When magma erupts at a mid-ocean ridge and cools below the Curie point (~580°C for magnetite), the iron oxide minerals lock in the orientation of Earth's ambient magnetic field. Earth's field reverses polarity on timescales of 100 kyr–10 Myr (irregularly), recording a sequence of normal and reversed epochs.
 
 ```

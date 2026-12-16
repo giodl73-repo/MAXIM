@@ -179,14 +179,16 @@ MODERN STRUCTURE (Post-1948 / Post-Streaming):
 
 ## Key Inflection Points
 
+Early commercial exhibition took several forms. Edison’s Kinetoscope served individual viewers, while the Lumières’ Cinématographe enabled screenings for a paying audience. Other inventors also pursued recorded motion and screen projection [@bfi-cinema-origins].
+
 | Year | Event | Significance |
 |------|-------|-------------|
-| 1872 | Muybridge horse photographs | Proved motion can be captured/decomposed |
+| 1878 | Muybridge’s horse sequence | Recorded successive positions in a stride |
 | 1891 | Edison Kinetoscope | First commercial motion picture device (peep show) |
 | 1895 | Lumière Cinématographe | First public projection; cinema as shared experience |
 | 1903 | The Great Train Robbery (Porter) | Narrative editing: cross-cutting, close-ups |
 | 1915 | The Birth of a Nation (Griffith) | Full-length narrative film grammar established |
-| 1927 | The Jazz Singer | Synchronized sound destroys silent film industry |
+| 1927 | The Jazz Singer | Synchronized dialogue reaches feature audiences |
 | 1932 | Technicolor 3-strip | Commercial color film becomes viable |
 | 1948 | Paramount Decree | Break up of studio vertical integration |
 | 1953 | CinemaScope/widescreen | TV threat drives aspect ratio expansion |
@@ -247,7 +249,7 @@ MODERN STRUCTURE (Post-1948 / Post-Streaming):
 
 **"Persistence of vision explains cinema."** This is the most common misconception in film theory. Persistence of vision (retinal afterimages persisting after stimulus removed) is not what makes cinema work. The actual mechanism is the phi phenomenon (apparent motion between discrete stimuli) and beta movement — psychological perceptual phenomena, not optical afterimages. The "persistence of vision" explanation was proposed by Peter Mark Roget in 1824 and has been disproven; it persists in film textbooks through inertia.
 
-**"The Lumières invented cinema."** They invented the Cinématographe (combined camera/projector) and gave the first commercial public projection (December 28, 1895). But Dickson/Edison had the Kinetoscope (1891), Marey had chronophotography (1882), and Le Prince had a working motion picture camera (1888). The Lumières are first in the specific combination of public projection + film transport + commercial exhibition.
+**"The Lumières invented cinema."** The Lumières gave a landmark paid screening in Paris on December 28, 1895. Earlier experiments and competing systems contributed to the emergence of projected motion pictures [@bfi-cinema-origins].
 
 **"CGI replaced practical effects."** High-end productions use both extensively. Practical effects (physical models, pyrotechnics, prosthetics) are still preferred for many situations: they're cheaper, they interact with real light naturally, and they give actors something to react to. CGI is essential for elements that can't practically exist: space battles, scale miniature destruction, digital crowd duplication. Modern blockbusters are a hybrid.
 

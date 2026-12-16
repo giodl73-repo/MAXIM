@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MULTI-CLOUD.md or promote .proof/backfill/sources/cloud-architecture/proof-source/09-MULTI-CLOUD.source.md after review"
 proof_original: "09-MULTI-CLOUD.md"
+proof_repair_command: "proof backfill 09-MULTI-CLOUD.md --output-source .proof/backfill/sources/cloud-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -95,6 +98,8 @@ PREMATURE OPTIMIZATION RISKS:
 ---
 
 ## Azure Arc
+
+Azure Arc-enabled servers represent machines outside Azure as Azure resources. The Connected Machine agent enables management through Azure without moving the workload [@azure-arc-servers].
 
 Azure Arc extends Azure Resource Manager to resources outside Azure — on-premises VMs, Kubernetes clusters, SQL servers, and PostgreSQL databases running anywhere.
 

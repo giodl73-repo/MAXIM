@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-FRENCH-CUISINE.md or promote .proof/backfill/sources/culinary-history/proof-source/05-FRENCH-CUISINE.source.md after review"
 proof_original: "05-FRENCH-CUISINE.md"
+proof_repair_command: "proof backfill 05-FRENCH-CUISINE.md --output-source .proof/backfill/sources/culinary-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -104,6 +107,8 @@ CARÊME'S SYSTEM
 ---
 
 ## Auguste Escoffier (1846–1935): The Engineer
+
+The Bibliothèque nationale de France records the first edition of Escoffier’s *Le guide culinaire* in Paris in 1903 and credits contributions from Philéas Gilbert, Émile Fétu, and other collaborators [@escoffier-guide-1903].
 
 Escoffier's achievement was not invention but systematization at scale. He turned the kitchen from a craftsman's domain into an engineered production system.
 

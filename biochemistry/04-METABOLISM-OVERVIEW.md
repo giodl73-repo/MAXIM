@@ -63,6 +63,8 @@ subgraphs.
 
 ## Energy Coupling — The Central Trick
 
+Cells can couple ATP hydrolysis to a reaction that would otherwise be energetically unfavorable [@openstax-bio2e-6-4-atp-adenosine-triphosphate].
+
 How does a cell run a reaction that wants to go the *wrong* way (ΔG > 0)? It
 **couples** it to ATP hydrolysis (strongly ΔG < 0). If the sum of the two ΔGs is
 negative, the combined reaction proceeds.

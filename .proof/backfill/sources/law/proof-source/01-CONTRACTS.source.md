@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CONTRACTS.md or promote .proof/backfill/sources/law/proof-source/01-CONTRACTS.source.md after review"
 proof_original: "01-CONTRACTS.md"
+proof_repair_command: "proof backfill 01-CONTRACTS.md --output-source .proof/backfill/sources/law/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## The Big Picture: Contract Law Landscape
+
+Article 2 of the model UCC applies to transactions in goods, subject to the scope limits in section 2-102 [@law-ucc-article2]. For a specific transaction, consult the applicable state's enactment.
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

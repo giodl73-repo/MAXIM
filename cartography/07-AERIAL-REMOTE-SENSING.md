@@ -227,6 +227,8 @@ CORONA SATELLITE PROGRAM
 
 ## Landsat — Multispectral Civil Monitoring
 
+Landsat 1 began acquiring imagery in 1972. Its Multispectral Scanner recorded visible and near-infrared bands, giving analysts more than a single brightness measurement [@usgsLandsatOne].
+
 Landsat 1 (launched 1972, originally ERTS-1: Earth Resources Technology Satellite) was the first civilian Earth observation satellite. It established the paradigm of multispectral scanning that dominates satellite remote sensing today.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONNECTIONS.md or promote .proof/backfill/sources/statistical-mechanics/proof-source/09-CONNECTIONS.source.md after review"
 proof_original: "09-CONNECTIONS.md"
+proof_repair_command: "proof backfill 09-CONNECTIONS.md --output-source .proof/backfill/sources/statistical-mechanics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Connections: Statistical Mechanics, Information Theory, and Machine Learning
 
 ## The Big Picture
+
+Shannon entropy averages the negative logarithm of an outcome's probability over the possible outcomes [@shannon-communication-1948].
 
 Statistical mechanics, information theory, and machine learning share a deep mathematical
 identity. Boltzmann entropy and Shannon entropy are the same object. The maximum entropy

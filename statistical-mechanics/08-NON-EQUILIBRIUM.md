@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The Jarzynski equality relates an equilibrium free-energy difference to an exponential average of work measured during nonequilibrium transformations [@statistical-mechanics-source-08].
+
 Equilibrium statistical mechanics is about systems that have reached their steady state.
 Non-equilibrium statistical mechanics is about everything else: transport, fluctuations,
 relaxation, driven systems. The key bridge between equilibrium and non-equilibrium is the

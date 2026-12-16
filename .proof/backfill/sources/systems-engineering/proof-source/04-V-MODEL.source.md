@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-V-MODEL.md or promote .proof/backfill/sources/systems-engineering/proof-source/04-V-MODEL.source.md after review"
 proof_original: "04-V-MODEL.md"
+proof_repair_command: "proof backfill 04-V-MODEL.md --output-source .proof/backfill/sources/systems-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The V-Model and Verification/Validation
 
 ## The Big Picture
+
+Verification checks whether a product meets its specified requirements, while validation checks whether it serves its intended purpose under realistic conditions [@systems-engineering-source-04].
 
 The V-model visualizes the relationship between development activities (left side: decompose) and integration/verification activities (right side: integrate and verify). Each level on the left side has a corresponding level on the right — ensuring every design decision is tested at the appropriate level.
 

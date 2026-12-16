@@ -63,6 +63,8 @@ TEXT-PROCESSING TOOL LANDSCAPE
 
 ## Language Snapshot
 
+In a normal processing cycle, sed reads a line into pattern space and applies editing commands to it [@scripting-source-08].
+
 | Attribute | Value |
 |-----------|-------|
 | Platform | All Unix/Linux/macOS; Windows via WSL/Git Bash |

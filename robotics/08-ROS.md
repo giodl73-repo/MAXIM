@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+ROS 2 nodes can publish messages to a named topic and receive messages by subscribing to that topic [@robotics-source-08].
+
 ROS 2 is the middleware layer that wires all robot subsystems together. It is not a
 framework, not an OS, and not a monolith. It is a communication layer + tooling ecosystem.
 

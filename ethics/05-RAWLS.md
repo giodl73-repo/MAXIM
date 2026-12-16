@@ -49,6 +49,8 @@ updated: null
 
 ## The Original Position and Veil of Ignorance
 
+Rawls models impartial choice by withholding information about the parties’ personal characteristics, social positions, and conceptions of the good [@sep-original-position].
+
 ```
 THE ORIGINAL POSITION (Rawls 1971)
 =====================================

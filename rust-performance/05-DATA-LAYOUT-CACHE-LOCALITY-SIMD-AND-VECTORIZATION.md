@@ -44,6 +44,8 @@ language implementation's needs and is not a stable external ABI.
 
 ## Layout Contracts
 
+The default Rust representation permits fields to be reordered. Use an explicit representation when layout is part of an external interface, and check each field type against that interface's layout contract [@rustRefTypeLayout].
+
 | Representation | Contract | Use |
 |----------------|----------|-----|
 | Default `repr(Rust)` | Field/layout details may change; compiler controls layout | Internal Rust data |

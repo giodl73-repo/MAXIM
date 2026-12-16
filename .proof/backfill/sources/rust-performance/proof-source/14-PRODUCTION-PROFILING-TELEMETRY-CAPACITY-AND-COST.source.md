@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-PRODUCTION-PROFILING-TELEMETRY-CAPACITY-AND-COST.md or promote .proof/backfill/sources/rust-performance/proof-source/14-PRODUCTION-PROFILING-TELEMETRY-CAPACITY-AND-COST.source.md after review"
 proof_original: "14-PRODUCTION-PROFILING-TELEMETRY-CAPACITY-AND-COST.md"
+proof_repair_command: "proof backfill 14-PRODUCTION-PROFILING-TELEMETRY-CAPACITY-AND-COST.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/14-PRODUCTION-PROFILING-TELEMETRY-CAPACITY-AND-COST.md
 canonical_path: rust-performance/14-PRODUCTION-PROFILING-TELEMETRY-CAPACITY-AND-COST.md
-backsource_ids: [proof-backfill:rust-performance:14-production-profiling-telemetry-capacity-and-cost]
+backsource_ids: [proof-backfill:rust-performance:14-production-profiling-telemetry-capacity-and-cost, git-history:rust-performance:14-production-profiling-telemetry-capacity-and-cost]
 concepts: [production profiling, telemetry, capacity planning, cost efficiency, observability, canary]
 root_concepts: [production performance]
 index_roles: [guide, root-concept]
@@ -67,6 +70,8 @@ Use RED (rate, errors, duration) for request-oriented services and USE
 metrics say when and how much; profiles say where.
 
 ## Instrumentation Without Cardinality Collapse
+
+The OpenTelemetry metrics SDK specifies cardinality limits and an overflow aggregation for measurements that would create excess attribute combinations. Keep dimensions bounded and check how overflow affects the view you use for diagnosis [@otelMetricsSdk].
 
 High-cardinality labels such as user ID, URL, file name, or arbitrary error text
 can overwhelm telemetry systems and leak data.

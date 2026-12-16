@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-FISH.md or promote .proof/backfill/sources/scripting/proof-source/06-FISH.source.md after review"
 proof_original: "06-FISH.md"
+proof_repair_command: "proof backfill 06-FISH.md --output-source .proof/backfill/sources/scripting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -28,6 +31,8 @@ updated: null
 > Friendly Interactive SHell — breaks POSIX intentionally to achieve discoverability and consistency. Your interactive shell; not for scripts others will run.
 
 ## The Shell Landscape
+
+Fish provides interactive autosuggestions and tab completion as distinct features [@scripting-source-06].
 
 ```
 Shell Space: POSIX Compatibility vs Interactive UX Quality

@@ -56,6 +56,8 @@ The central debate in development trade policy is whether countries should indus
 
 ## 1. Comparative Advantage and Its Limits
 
+Comparative advantage depends on relative costs. A country can gain from specialization and trade even when another country is more productive at making both goods [@imf-commerce-among-nations].
+
 **Ricardo (1817)**: Even if one country is absolutely better at everything, both countries gain from specializing in what they have comparative advantage in.
 
 ```

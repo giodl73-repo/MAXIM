@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PLANETARY-INTERIORS.md or promote .proof/backfill/sources/astronomy/proof-source/08-PLANETARY-INTERIORS.source.md after review"
 proof_original: "08-PLANETARY-INTERIORS.md"
+proof_repair_command: "proof backfill 08-PLANETARY-INTERIORS.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -182,6 +185,8 @@ The inner core solidifies not because it's cold by absolute measure, but because
 ---
 
 ## 3. Seismology — Reading the Interior from Waves
+
+Direct shear waves do not propagate through the liquid outer core. Compressional waves can traverse it and refract at its boundary, so the two kinds of waves produce different shadow patterns [@usgsEarthInteriorWaves].
 
 ### Wave Types
 

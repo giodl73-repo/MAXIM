@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-DYNAMIC-PROGRAMMING.md or promote .proof/backfill/sources/reinforcement-learning/proof-source/02-DYNAMIC-PROGRAMMING.source.md after review"
 proof_original: "02-DYNAMIC-PROGRAMMING.md"
+proof_repair_command: "proof backfill 02-DYNAMIC-PROGRAMMING.md --output-source .proof/backfill/sources/reinforcement-learning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ function. Iterate and you climb to the optimum.
 ---
 
 ## Building Block 1: Policy Evaluation
+
+Given a model and a fixed policy, iterative policy evaluation applies the Bellman expectation update to estimate the policy’s value function [@sutton-barto-reinforcement].
 
 Given a fixed policy `pi`, compute `v_pi`. Two routes:
 

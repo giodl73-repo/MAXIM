@@ -4,7 +4,7 @@
   "registry_id": "maxim-transportation-source-corpus",
   "fletches": [
     {
-      "id": "maxim.transportation.source-corpus.pebble",
+      "id": "maxim.transportation.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,92 @@
       ],
       "edges": [
         {
-          "to": "maxim-transportation-source-corpus",
+          "to": "maxim.transportation.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-transportation-source-corpus.json",
             "module": "transportation",
+            "guide": "transportation/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.transportation.rail.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "transportation",
+            "guide": "transportation/01-RAIL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.transportation.road-highway.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "transportation",
+            "guide": "transportation/02-ROAD-HIGHWAY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.transportation.maritime.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "transportation",
+            "guide": "transportation/03-MARITIME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.transportation.aviation-infra.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "transportation",
+            "guide": "transportation/04-AVIATION-INFRA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.transportation.logistics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "transportation",
+            "guide": "transportation/05-LOGISTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.transportation.urban-transit.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "transportation",
+            "guide": "transportation/06-URBAN-TRANSIT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.transportation.autonomous-vehicles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "transportation",
+            "guide": "transportation/07-AUTONOMOUS-VEHICLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.transportation.transportation-econ.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "transportation",
+            "guide": "transportation/08-TRANSPORTATION-ECON.md",
             "custody": "partial"
           }
         }
@@ -35,14 +115,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "transportation",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +138,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.source-corpus.pebble",
+          "to": "maxim.transportation.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "transportation",
             "guide": "transportation/00-OVERVIEW.md",
@@ -91,7 +172,7 @@
       }
     },
     {
-      "id": "maxim.transportation.overview.pebble",
+      "id": "maxim.transportation.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +182,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.overview.view",
+          "to": "maxim.transportation.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "transportation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.transportation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-transportation-overview.json",
-            "module": "transportation",
+            "guide": "transportation/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +198,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-transportation-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +359,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.source-corpus.pebble",
+          "to": "maxim.transportation.rail.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "transportation",
             "guide": "transportation/01-RAIL.md",
@@ -320,7 +393,7 @@
       }
     },
     {
-      "id": "maxim.transportation.rail.pebble",
+      "id": "maxim.transportation.rail.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +403,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.rail.view",
+          "to": "maxim.transportation.rail.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "transportation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.transportation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-transportation-rail.json",
-            "module": "transportation",
+            "guide": "transportation/01-RAIL.md",
             "custody": "partial"
           }
         }
@@ -355,13 +419,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-transportation-rail.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +580,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.source-corpus.pebble",
+          "to": "maxim.transportation.road-highway.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "transportation",
             "guide": "transportation/02-ROAD-HIGHWAY.md",
@@ -549,7 +614,7 @@
       }
     },
     {
-      "id": "maxim.transportation.road-highway.pebble",
+      "id": "maxim.transportation.road-highway.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +624,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.road-highway.view",
+          "to": "maxim.transportation.road-highway.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "transportation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.transportation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-transportation-road-highway.json",
-            "module": "transportation",
+            "guide": "transportation/02-ROAD-HIGHWAY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +640,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-transportation-road-highway.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +801,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.source-corpus.pebble",
+          "to": "maxim.transportation.maritime.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "transportation",
             "guide": "transportation/03-MARITIME.md",
@@ -778,7 +835,7 @@
       }
     },
     {
-      "id": "maxim.transportation.maritime.pebble",
+      "id": "maxim.transportation.maritime.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +845,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.maritime.view",
+          "to": "maxim.transportation.maritime.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "transportation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.transportation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-transportation-maritime.json",
-            "module": "transportation",
+            "guide": "transportation/03-MARITIME.md",
             "custody": "partial"
           }
         }
@@ -813,13 +861,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-transportation-maritime.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1022,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.source-corpus.pebble",
+          "to": "maxim.transportation.aviation-infra.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "transportation",
             "guide": "transportation/04-AVIATION-INFRA.md",
@@ -1007,7 +1056,7 @@
       }
     },
     {
-      "id": "maxim.transportation.aviation-infra.pebble",
+      "id": "maxim.transportation.aviation-infra.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1066,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.aviation-infra.view",
+          "to": "maxim.transportation.aviation-infra.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "transportation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.transportation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-transportation-aviation-infra.json",
-            "module": "transportation",
+            "guide": "transportation/04-AVIATION-INFRA.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1082,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-transportation-aviation-infra.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1243,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.source-corpus.pebble",
+          "to": "maxim.transportation.logistics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "transportation",
             "guide": "transportation/05-LOGISTICS.md",
@@ -1236,7 +1277,7 @@
       }
     },
     {
-      "id": "maxim.transportation.logistics.pebble",
+      "id": "maxim.transportation.logistics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1287,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.logistics.view",
+          "to": "maxim.transportation.logistics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "transportation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.transportation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-transportation-logistics.json",
-            "module": "transportation",
+            "guide": "transportation/05-LOGISTICS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1303,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-transportation-logistics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1464,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.source-corpus.pebble",
+          "to": "maxim.transportation.urban-transit.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "transportation",
             "guide": "transportation/06-URBAN-TRANSIT.md",
@@ -1465,7 +1498,7 @@
       }
     },
     {
-      "id": "maxim.transportation.urban-transit.pebble",
+      "id": "maxim.transportation.urban-transit.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1508,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.urban-transit.view",
+          "to": "maxim.transportation.urban-transit.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "transportation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.transportation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-transportation-urban-transit.json",
-            "module": "transportation",
+            "guide": "transportation/06-URBAN-TRANSIT.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1524,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-transportation-urban-transit.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1685,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.source-corpus.pebble",
+          "to": "maxim.transportation.autonomous-vehicles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "transportation",
             "guide": "transportation/07-AUTONOMOUS-VEHICLES.md",
@@ -1694,7 +1719,7 @@
       }
     },
     {
-      "id": "maxim.transportation.autonomous-vehicles.pebble",
+      "id": "maxim.transportation.autonomous-vehicles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1729,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.autonomous-vehicles.view",
+          "to": "maxim.transportation.autonomous-vehicles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "transportation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.transportation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-transportation-autonomous-vehicles.json",
-            "module": "transportation",
+            "guide": "transportation/07-AUTONOMOUS-VEHICLES.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1745,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-transportation-autonomous-vehicles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1906,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.source-corpus.pebble",
+          "to": "maxim.transportation.transportation-econ.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "transportation",
             "guide": "transportation/08-TRANSPORTATION-ECON.md",
@@ -1923,7 +1940,7 @@
       }
     },
     {
-      "id": "maxim.transportation.transportation-econ.pebble",
+      "id": "maxim.transportation.transportation-econ.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1950,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.transportation.transportation-econ.view",
+          "to": "maxim.transportation.transportation-econ.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "transportation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.transportation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-transportation-transportation-econ.json",
-            "module": "transportation",
+            "guide": "transportation/08-TRANSPORTATION-ECON.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1966,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-transportation-transportation-econ.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

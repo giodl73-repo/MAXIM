@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+EPA ranks source reduction and reuse above recycling and composting, energy recovery, and treatment and disposal in its hierarchy for nonhazardous materials [@epa-waste-management-hierarchy].
+
 Solid waste management is a hierarchy: prevention first, disposal last. The engineering
 challenge is designing systems that divert material from landfills while remaining
 operationally and economically viable.

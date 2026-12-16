@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ORBITAL-MECHANICS.md or promote .proof/backfill/sources/space-exploration/proof-source/01-ORBITAL-MECHANICS.source.md after review"
 proof_original: "01-ORBITAL-MECHANICS.md"
+proof_repair_command: "proof backfill 01-ORBITAL-MECHANICS.md --output-source .proof/backfill/sources/space-exploration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Orbital Mechanics and the Rocket Equation
 
 ## The Big Picture
+
+Kepler's second law says that a line from the Sun to an orbiting planet sweeps out equal areas in equal times [@space-exploration-source-01].
 
 Orbital mechanics is the application of Newtonian gravity and classical mechanics to spacecraft trajectories. The Tsiolkovsky rocket equation is the fundamental constraint; Kepler's laws govern orbits; the Hohmann transfer is the minimum-energy path between orbits.
 

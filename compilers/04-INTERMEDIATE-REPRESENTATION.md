@@ -174,6 +174,8 @@ span its edges.
 
 ## SSA — Static Single Assignment
 
+In LLVM IR, a `phi` pairs each incoming value with a predecessor block. It takes the value associated with the predecessor through which execution entered the current block [@llvm-phi].
+
 In SSA, **every variable is assigned exactly once**. Reassignments become fresh
 versioned names, and where control-flow paths merge, a **φ (phi) function** selects
 the right version based on which predecessor executed.

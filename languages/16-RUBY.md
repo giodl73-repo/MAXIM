@@ -38,6 +38,8 @@ updated: null
 
 ## Ruby Method Lookup & Object Model Landscape
 
+Ruby’s method call syntax allows parentheses around arguments to be omitted in many calls [@languages-ruby-lookup].
+
 ```
 METHOD LOOKUP: obj.some_method
 ─────────────────────────────────────────────────────────────────────────

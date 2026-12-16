@@ -54,6 +54,8 @@ PROCESS HIERARCHY:
 
 ## Hot Rolling
 
+Hot working takes place at a temperature high enough for recrystallization, with the applicable temperature depending on the material and process [@metal-asm-deformation].
+
 ### Process Mechanics
 
 ```

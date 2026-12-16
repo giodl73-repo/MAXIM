@@ -39,9 +39,10 @@
       "combinatorics/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-combinatorics-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-combinatorics-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-combinatorics-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-combinatorics-source-corpus.mdport.json",
+    "mdport_pack_sections": 155,
     "guide_packs": [
       ".mdport/packs/maxim-combinatorics-overview.mdport.json",
       ".mdport/packs/maxim-combinatorics-counting-basics.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-combinatorics-probabilistic-method.mdport.json",
       ".mdport/packs/maxim-combinatorics-extremal-and-design.mdport.json"
     ],
+    "guide_pack_sections": {
+      "combinatorics/00-OVERVIEW.md": 15,
+      "combinatorics/01-COUNTING-BASICS.md": 16,
+      "combinatorics/02-BINOMIAL-AND-IDENTITIES.md": 16,
+      "combinatorics/03-GENERATING-FUNCTIONS.md": 14,
+      "combinatorics/04-INCLUSION-EXCLUSION.md": 14,
+      "combinatorics/05-RECURRENCES.md": 15,
+      "combinatorics/06-PIGEONHOLE-AND-RAMSEY.md": 16,
+      "combinatorics/07-SPECIAL-NUMBERS.md": 16,
+      "combinatorics/08-PROBABILISTIC-METHOD.md": 16,
+      "combinatorics/09-EXTREMAL-AND-DESIGN.md": 17
+    },
     "fletch_registry": ".fletch/registries/maxim-combinatorics-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

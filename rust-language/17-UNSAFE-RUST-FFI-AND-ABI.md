@@ -53,16 +53,13 @@ for it. This is the layer where a C/C++ background is a genuine advantage.
 
 ## The Five Powers (and What `unsafe` Does *Not* Do)
 
-Inside an `unsafe { }` block you may: (1) dereference raw pointers `*const
-T`/`*mut T`; (2) call `unsafe fn`s (including all FFI functions); (3) read/write a
-`static mut`; (4) implement an `unsafe trait` (like `Send`/`Sync`); (5) read
-`union` fields. That is the **entire** list.
+An `unsafe fn` defines obligations for its callers. An `unsafe` block asserts that the obligations of the unsafe operations it contains have been satisfied [@rustRefUnsafe].
 
-Critically, `unsafe` does **not** disable the borrow checker, type checker, or
-lifetime rules on the surrounding safe code. It only unlocks those five
-operations. The mental model that trips up newcomers: `unsafe` is a *smaller*
-hole than they fear — it does not make Rust into C; it lets you do five audited
-things while everything else stays checked.
+Examples of operations that require an unsafe context include dereferencing a
+raw pointer, calling an `unsafe fn`, accessing a mutable static, and reading a
+union field. Implementing an unsafe trait uses `unsafe impl` and is a separate
+assertion about the guarantees that the implementation provides. The compiler
+continues to enforce Rust's type and lifetime rules [@rustRefUnsafe].
 
 ## Raw Pointers and Sound Abstractions
 

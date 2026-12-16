@@ -21,6 +21,12 @@ updated: null
 
 ## The Big Picture
 
+In variational inference, an optimization problem over approximate
+distributions replaces direct posterior inference. Kingma and Welling
+use a reparameterization to estimate gradients of the variational
+lower bound for continuous latent variables
+[@kingmaWellingVariationalBayes, §2].
+
 Variational calculus is not just classical mechanics and optimal control. It is the hidden
 mathematical substrate of modern machine learning. Gradient descent is a discretized gradient
 flow in function space. Neural ODEs are continuous-depth networks whose dynamics obey the

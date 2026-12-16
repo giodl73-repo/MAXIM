@@ -209,6 +209,8 @@ No magic, just charges being pushed by the magnetic force on them as they move.
 
 ## AC Generator (Alternator)
 
+For a coil turning at constant angular speed in a uniform magnetic field, the flux and induced emf are sinusoidal and a quarter cycle out of phase. The emf peaks as the flux passes through zero, where its rate of change is greatest [@openstaxElectricGenerators].
+
 Without a commutator — just slip rings that maintain continuous contact
 without reversing the current. Output is pure sinusoidal AC.
 

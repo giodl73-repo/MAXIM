@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-OCEAN-PHYSICS.md or promote .proof/backfill/sources/oceanography/proof-source/01-OCEAN-PHYSICS.source.md after review"
 proof_original: "01-OCEAN-PHYSICS.md"
+proof_repair_command: "proof backfill 01-OCEAN-PHYSICS.md --output-source .proof/backfill/sources/oceanography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ updated: null
 ---
 
 ## Density of Seawater — The Equation of State
+
+TEOS-10 uses Absolute Salinity for thermodynamic calculations. Density depends on salinity, temperature, and pressure, so a comparison of water parcels should specify the pressure used [@teosSeawaterStandard].
 
 The seawater equation of state ρ(T, S, P) is a thermodynamic PVT surface — the same concept as any equation of state in engineering thermodynamics, but parameterized empirically for seawater (TEOS-10: 44-coefficient polynomial). The Brunt-Väisälä frequency N = √[−(g/ρ₀)(∂ρ/∂z)] is directly analogous to a spring-mass oscillator: a water parcel displaced vertically experiences a restoring buoyancy force proportional to the density gradient, oscillating at frequency N (imaginary N means the restoring force is destabilizing — convective instability). The SOFAR channel is a waveguide: sound refracts toward the velocity minimum exactly as light refracts toward the refractive-index maximum in a graded-index optical fiber, producing long-range acoustic propagation with cylindrical rather than spherical spreading loss (1/r instead of 1/r²).
 

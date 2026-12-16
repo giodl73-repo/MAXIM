@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-APPLICATIONS.md or promote .proof/backfill/sources/logic/proof-source/09-APPLICATIONS.source.md after review"
 proof_original: "09-APPLICATIONS.md"
+proof_repair_command: "proof backfill 09-APPLICATIONS.md --output-source .proof/backfill/sources/logic/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,11 @@ The modern successor pipeline: **Dafny** (Rustan Leino, also from MSR) is Spec#'
 ## Hoare Logic and Program Verification
 
 ### Hoare Triples
+
+For partial correctness, a Hoare triple says that if execution
+starts in a state satisfying the precondition and terminates, the
+resulting state satisfies the postcondition. Total correctness also
+requires termination [@softwareFoundationsHoare, Hoare Triples].
 
 ```
   HOARE TRIPLE: {P} C {Q}

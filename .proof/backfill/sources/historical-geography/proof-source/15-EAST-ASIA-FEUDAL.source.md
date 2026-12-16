@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-EAST-ASIA-FEUDAL.md or promote .proof/backfill/sources/historical-geography/proof-source/15-EAST-ASIA-FEUDAL.source.md after review"
 proof_original: "15-EAST-ASIA-FEUDAL.md"
+proof_repair_command: "proof backfill 15-EAST-ASIA-FEUDAL.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # East Asia — China's Dynastic Cycle, Japanese Feudalism, Korean Kingdoms
 
 ## The Big Picture
+
+Minamoto no Yoritomo established his base at Kamakura and was appointed shogun in 1192 [@historical-geography-source-15].
 
 ```
 EAST ASIA POLITICAL MAP (c. 1200 CE):

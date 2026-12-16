@@ -42,9 +42,10 @@
       "astronomy/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-astronomy-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-astronomy-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-astronomy-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-astronomy-source-corpus.mdport.json",
+    "mdport_pack_sections": 412,
     "guide_packs": [
       ".mdport/packs/maxim-astronomy-overview.mdport.json",
       ".mdport/packs/maxim-astronomy-earth-motions.mdport.json",
@@ -60,6 +61,21 @@
       ".mdport/packs/maxim-astronomy-small-bodies.mdport.json",
       ".mdport/packs/maxim-astronomy-astrobiology.mdport.json"
     ],
+    "guide_pack_sections": {
+      "astronomy/00-OVERVIEW.md": 19,
+      "astronomy/01-EARTH-MOTIONS.md": 30,
+      "astronomy/02-MILANKOVITCH.md": 26,
+      "astronomy/03-CELESTIAL-MECHANICS.md": 38,
+      "astronomy/04-STELLAR-PHYSICS.md": 25,
+      "astronomy/05-COSMOLOGY.md": 29,
+      "astronomy/06-GALACTIC-STRUCTURE.md": 58,
+      "astronomy/07-SOLAR-SYSTEM-FORMATION.md": 28,
+      "astronomy/08-PLANETARY-INTERIORS.md": 39,
+      "astronomy/09-PLANETARY-ATMOSPHERES.md": 29,
+      "astronomy/10-EXOPLANETS.md": 31,
+      "astronomy/11-SMALL-BODIES.md": 28,
+      "astronomy/12-ASTROBIOLOGY.md": 32
+    },
     "fletch_registry": ".fletch/registries/maxim-astronomy-source-corpus.json"
   },
   "source_custody": {
@@ -68,7 +84,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 13 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 13 guides; Git provenance is recorded for 13 guides and pending for 0.",
+      "All 13 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -209,7 +226,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

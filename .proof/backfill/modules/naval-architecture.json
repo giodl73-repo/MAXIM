@@ -39,9 +39,10 @@
       "naval-architecture/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-naval-architecture-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-naval-architecture-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-naval-architecture-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-naval-architecture-source-corpus.mdport.json",
+    "mdport_pack_sections": 147,
     "guide_packs": [
       ".mdport/packs/maxim-naval-architecture-overview.mdport.json",
       ".mdport/packs/maxim-naval-architecture-hydrostatics-and-stability.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-naval-architecture-ship-types.mdport.json",
       ".mdport/packs/maxim-naval-architecture-offshore-and-marine-engineering.mdport.json"
     ],
+    "guide_pack_sections": {
+      "naval-architecture/00-OVERVIEW.md": 14,
+      "naval-architecture/01-HYDROSTATICS-AND-STABILITY.md": 17,
+      "naval-architecture/02-HULL-FORM-AND-RESISTANCE.md": 14,
+      "naval-architecture/03-PROPULSION.md": 15,
+      "naval-architecture/04-SHIP-STRUCTURES.md": 15,
+      "naval-architecture/05-SEAKEEPING.md": 15,
+      "naval-architecture/06-MARINE-SYSTEMS.md": 14,
+      "naval-architecture/07-SHIPBUILDING.md": 14,
+      "naval-architecture/08-SHIP-TYPES.md": 15,
+      "naval-architecture/09-OFFSHORE-AND-MARINE-ENGINEERING.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-naval-architecture-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-GEOPOLITICS-RESOURCES.md or promote .proof/backfill/sources/geography/proof-source/06-GEOPOLITICS-RESOURCES.source.md after review"
 proof_original: "06-GEOPOLITICS-RESOURCES.md"
+proof_repair_command: "proof backfill 06-GEOPOLITICS-RESOURCES.md --output-source .proof/backfill/sources/geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -47,7 +50,7 @@ creating new critical mineral concentrations even as it reduces oil dependency.
 |                                                                      |
 |  CRITICAL MINERALS            FOOD SECURITY                          |
 |  ─────────────────            ────────────                           |
-|  REE: China 60% production    Breadbasket concentration (7 countries)|
+|  REE: mining and refining     Breadbasket concentration (7 countries)|
 |  Lithium Triangle (S America) Food export weapon (Russia 2022)       |
 |  Cobalt: DRC 70%              Price shocks → political instability   |
 |  Energy transition dependency                                        |
@@ -274,25 +277,19 @@ creating new critical mineral concentrations even as it reduces oil dependency.
 
 ## Section 4: Rare Earth & Critical Mineral Geography
 
+For rare earth elements used in permanent magnets, the IEA estimates
+that China accounted for 60% of global mine output and 91% of refined
+output in 2024. These shares measure production at two different stages
+[@ieaCriticalMinerals2025, Outlook for key minerals]. The USGS publishes
+a broader rare-earth mine production series in rare-earth oxide equivalents.
+Check the source's material scope, year, and production stage before
+comparing shares [@usgsRareEarths2026, World Mine Production and Reserves].
+
 ```
   RARE EARTH ELEMENTS (REEs):
   17 elements (lanthanides + Sc + Y)
   Uses: permanent magnets (EVs, wind turbines), electronics,
     defense (guided missiles, radar, night vision)
-
-  ┌────────────────────────────────────────────────────────────────┐
-  │ CHINA'S MONOPOLY:                                              │
-  │ Mining: ~60% of global production                              │
-  │ Processing/refining: ~90% global capacity (key chokepoint)     │
-  │ Mountain Pass (California): major deposit; China buys          │
-  │   processing capacity; US revived mining but not processing    │
-  │                                                                │
-  │ CHINA'S USE OF THIS LEVERAGE:                                  │
-  │ 2010: Japan row (Senkaku/Diaoyu Islands) → China cut REE       │
-  │   exports to Japan → rare earth price spike → WTO challenge    │
-  │ 2023-2024: gallium/germanium export controls vs US chip policy │
-  │ Leverage against European critical mineral supply chains       │
-  └────────────────────────────────────────────────────────────────┘
 
   ENERGY TRANSITION CRITICAL MINERALS:
   ┌──────────────────────────────────────────────────────────────┐
@@ -477,7 +474,7 @@ creating new critical mineral concentrations even as it reduces oil dependency.
 | Resource Geopolitics Question | Key Answer |
 |---|---|
 | What is the most critical oil chokepoint? | Strait of Hormuz (21M bbl/day, ~20% global oil supply) |
-| Why does China control rare earths? | Historical investment in processing infrastructure; 90% of refining capacity despite 60% of mining |
+| Where was magnet rare-earth supply most concentrated in 2024? | Refining. China's share of refined output was higher than its share of mine output. |
 | What is virtual water trade? | Water embedded in food/goods trade; water-scarce countries effectively import water via food imports |
 | What is the resource curse? | Dutch disease + rentier state dynamics → can be avoided with institutional quality (Norway) |
 | Where is the lithium for batteries? | Lithium Triangle (Chile/Argentina/Bolivia) + Australia hard rock |

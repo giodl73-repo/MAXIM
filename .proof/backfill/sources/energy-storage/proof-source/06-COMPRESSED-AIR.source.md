@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-COMPRESSED-AIR.md or promote .proof/backfill/sources/energy-storage/proof-source/06-COMPRESSED-AIR.source.md after review"
 proof_original: "06-COMPRESSED-AIR.md"
+proof_repair_command: "proof backfill 06-COMPRESSED-AIR.md --output-source .proof/backfill/sources/energy-storage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -72,6 +75,8 @@ GRAVITY (WEIGHTS):
 ---
 
 ## Compressed Air Energy Storage (CAES): Thermodynamics
+
+Compression warms the air, and expansion cools it. Some designs retain compression heat to reheat the air during discharge, while others reject that heat and use an external heat source [@doe-caes-assessment].
 
 ### The Compression Heat Problem
 

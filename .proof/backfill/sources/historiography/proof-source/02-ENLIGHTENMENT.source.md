@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ENLIGHTENMENT.md or promote .proof/backfill/sources/historiography/proof-source/02-ENLIGHTENMENT.source.md after review"
 proof_original: "02-ENLIGHTENMENT.md"
+proof_repair_command: "proof backfill 02-ENLIGHTENMENT.md --output-source .proof/backfill/sources/historiography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ ENLIGHTENMENT HISTORIOGRAPHY MAP
 ---
 
 ## Voltaire (1694-1778)
+
+Voltaire argued that historians should study the customs and manners of societies as well as the reigns and wars of their rulers [@cambridge-national-character].
 
 Voltaire's historical works -- Siecle de Louis XIV (1751), Essay on the Customs and the Spirit of Nations (Essai sur les moeurs, 1756) -- established the genre of cultural history as distinct from political chronicle:
 

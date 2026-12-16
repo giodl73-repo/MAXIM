@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+FIR and IIR filters are distinguished by whether their impulse responses have finite or infinite duration [@signal-processing-source-03].
+
 A digital filter is a discrete-time LTI system that modifies the frequency content of a signal.
 All filters are either FIR (finite impulse response) or IIR (infinite impulse response).
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-WEAVE-STRUCTURES.md or promote .proof/backfill/sources/textiles/proof-source/06-WEAVE-STRUCTURES.source.md after review"
 proof_original: "06-WEAVE-STRUCTURES.md"
+proof_repair_command: "proof backfill 06-WEAVE-STRUCTURES.md --output-source .proof/backfill/sources/textiles/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Weave Structures
 
 ## Plain, Twill, Satin, Pile, Jacquard — The Grammar of Woven Fabric
+
+Plain weave alternates over and under at successive crossings, giving it more interlacings than the basic twill and satin structures [@textiles-source-06].
 
 ```
 WEAVE STRUCTURE TAXONOMY

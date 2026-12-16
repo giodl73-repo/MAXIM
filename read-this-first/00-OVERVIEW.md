@@ -49,6 +49,8 @@ LESEN SIE DIES ZUERST     Deutsch (formal)
 
 ## A letter to whoever finds this
 
+A basic emergency kit includes drinking water, nonperishable food, and a way to receive emergency information [@read-this-first-source-00].
+
 You found a set of books.
 
 This is the one to read first.

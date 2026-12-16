@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/clinical-medicine/07-care-transitions.source-record.md
 canonical_path: .proof/backfill/sources/clinical-medicine/07-care-transitions.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:clinical-medicine:07-care-transitions]
 concepts: [care-transitions, handoff, medication-reconciliation, problem-list, continuity-of-care]
 root_concepts: [care-architecture]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `4` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

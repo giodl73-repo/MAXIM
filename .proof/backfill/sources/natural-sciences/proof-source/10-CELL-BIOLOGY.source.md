@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-CELL-BIOLOGY.md or promote .proof/backfill/sources/natural-sciences/proof-source/10-CELL-BIOLOGY.source.md after review"
 proof_original: "10-CELL-BIOLOGY.md"
+proof_repair_command: "proof backfill 10-CELL-BIOLOGY.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## The Big Picture
+
+The plasma membrane consists of a phospholipid bilayer with associated proteins [@openstaxBioMembranes].
 
 ```
 Feature              Prokaryote                Eukaryote

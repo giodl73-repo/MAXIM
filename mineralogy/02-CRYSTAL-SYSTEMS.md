@@ -48,6 +48,8 @@ This is a theorem from finite group theory applied to 3D geometry. The 230 space
 
 ## The Seven Crystal Systems
 
+The seven crystal systems are distinct from the fourteen Bravais-lattice types [@jewelry-iucr-crystal].
+
 ```
 CRYSTAL SYSTEMS: UNIT CELL PARAMETERS
 +------------------------------------------------------------------+

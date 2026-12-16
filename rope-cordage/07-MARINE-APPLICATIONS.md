@@ -21,6 +21,8 @@ updated: null
 
 ## The Marine Rigging System
 
+Standing rigging supports the spars, while running rigging includes lines used to hoist or adjust sails [@rope-cordage-source-07].
+
 A sailing vessel's rope/wire system divides into two categories with different structural requirements: standing rigging (holds the mast static) and running rigging (controls sails and adjusts dynamically). These require opposite mechanical properties.
 
 ```

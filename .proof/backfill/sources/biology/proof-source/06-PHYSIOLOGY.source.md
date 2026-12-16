@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PHYSIOLOGY.md or promote .proof/backfill/sources/biology/proof-source/06-PHYSIOLOGY.source.md after review"
 proof_original: "06-PHYSIOLOGY.md"
+proof_repair_command: "proof backfill 06-PHYSIOLOGY.md --output-source .proof/backfill/sources/biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,10 @@ updated: null
 ---
 
 ## The Big Picture
+
+Homeostasis keeps internal conditions within a workable range.
+Negative feedback counteracts a change, as when rising body temperature
+prompts cooling responses such as sweating [@openstaxBioHomeostasis, Negative Feedback].
 
 ```
 PHYSIOLOGY: How the body's organs work individually and together

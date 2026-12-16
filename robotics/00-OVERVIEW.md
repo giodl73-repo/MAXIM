@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In mobile robotics, sensing, localization, planning, and control address different parts of autonomous navigation [@robotics-source-00].
+
 Robotics is a systems integration discipline. A robot is a closed-loop cyber-physical system:
 sense → plan → act, continuously. Every subsystem maps to a well-defined engineering domain.
 

@@ -43,6 +43,12 @@ updated: null
 
 ## The Life Table — Full Specification
 
+Period life expectancy applies the age-specific mortality rates of one
+period throughout a hypothetical lifetime. Cohort life expectancy
+applies rates for the successive years as a birth cohort ages and can
+include projected rates for future ages
+[@onsPeriodCohortLifeExpectancy].
+
 ```
 LIFE TABLE COLUMNS:
 

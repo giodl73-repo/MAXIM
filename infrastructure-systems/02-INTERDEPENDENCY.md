@@ -60,6 +60,8 @@ MOST DANGEROUS CYCLES:
 
 ## Rinaldi-Peerenboom-Kelly Taxonomy (2001)
 
+A logical dependency can arise from decisions or institutional rules. Its mechanism differs from dependencies through material flows, information exchange, or geographic proximity [@infrastructure-logical-interdependencies].
+
 The foundational academic framework for infrastructure interdependency.
 Published in IEEE Control Systems Magazine, 2001.
 

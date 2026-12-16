@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-NUCLEAR-PARTICLE.md or promote .proof/backfill/sources/physicists-astronomers/proof-source/08-NUCLEAR-PARTICLE.source.md after review"
 proof_original: "08-NUCLEAR-PARTICLE.md"
+proof_repair_command: "proof backfill 08-NUCLEAR-PARTICLE.md --output-source .proof/backfill/sources/physicists-astronomers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -128,6 +131,8 @@ meaningful sense (though not fission).
 ---
 
 ## James Chadwick (1891–1974)
+
+Chadwick’s Nobel lecture recounts how measurements of recoil from the radiation emitted by beryllium supported a neutral particle with a mass close to the proton’s [@chadwickNobelNeutron].
 
 ### Who He Was
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BIOSIGNATURES.md or promote .proof/backfill/sources/astrobiology/proof-source/04-BIOSIGNATURES.source.md after review"
 proof_original: "04-BIOSIGNATURES.md"
+proof_repair_command: "proof backfill 04-BIOSIGNATURES.md --output-source .proof/backfill/sources/astrobiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Biosignatures: What to Look For
 
 ## The Big Picture
+
+An atmospheric molecule can be a candidate biosignature. Interpreting it
+requires considering the planet’s environment and whether nonbiological
+processes can explain it.
+[@nasaWebbSearchLife].
 
 ```
 +-----------------------------------------------------------------------+

@@ -135,6 +135,8 @@ but a changing electric field that acts as a source of B exactly as current does
 
 ## The Four Equations — Each One
 
+In a charging capacitor, a surface spanning an Ampèrian loop can pass between the plates, where no conduction current crosses it. Including the changing electric flux gives the same circulation as a surface cutting the wire [@openstaxMaxwellEquations].
+
 ### Equation 1: ∇·E = ρ/ε₀ (Gauss's Law for E)
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ELASTOMERS.md or promote .proof/backfill/sources/plastics-polymers/proof-source/04-ELASTOMERS.source.md after review"
 proof_original: "04-ELASTOMERS.md"
+proof_repair_command: "proof backfill 04-ELASTOMERS.md --output-source .proof/backfill/sources/plastics-polymers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ reduces chain conformational entropy, which drives elastic recovery.
 ---
 
 ## The Physics of Rubber Elasticity
+
+In an entropic model of rubber elasticity, stretching reduces the number of configurations available to the network chains, contributing to the restoring force [@plast-weizmann-elasticity].
 
 ```
    UNSTRETCHED                 STRETCHED

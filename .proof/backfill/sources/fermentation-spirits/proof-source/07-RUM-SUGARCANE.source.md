@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-RUM-SUGARCANE.md or promote .proof/backfill/sources/fermentation-spirits/proof-source/07-RUM-SUGARCANE.source.md after review"
 proof_original: "07-RUM-SUGARCANE.md"
+proof_repair_command: "proof backfill 07-RUM-SUGARCANE.md --output-source .proof/backfill/sources/fermentation-spirits/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ updated: null
 ---
 
 ## Sugarcane: The Raw Material
+
+The U.S. standard recognizes fermented sugarcane juice, syrup, molasses, and other cane by-products as possible sources for rum [@cfr-rum-definition].
 
 ### Origin and Spread
 

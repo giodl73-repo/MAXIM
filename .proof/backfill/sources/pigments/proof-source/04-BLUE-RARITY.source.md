@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BLUE-RARITY.md or promote .proof/backfill/sources/pigments/proof-source/04-BLUE-RARITY.source.md after review"
 proof_original: "04-BLUE-RARITY.md"
+proof_repair_command: "proof backfill 04-BLUE-RARITY.md --output-source .proof/backfill/sources/pigments/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -84,6 +87,8 @@ THE MINERAL DEFICIT:
 ---
 
 ## Lapis Lazuli and Natural Ultramarine
+
+Natural ultramarine was prepared from lapis lazuli and was prized for its intense blue [@pig-ng-colour].
 
 ### The Sar-e-Sang Mine
 

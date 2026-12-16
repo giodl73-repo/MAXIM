@@ -212,6 +212,8 @@ governing all observations" is the key step into modern science.
 
 ## Galileo Galilei (1564–1642)
 
+The observed phases of Venus ruled out the traditional Ptolemaic arrangement. They were consistent with both the Copernican and Tychonic systems, since both put Venus in orbit around the Sun [@oxfordVenus].
+
 ### Who He Was
 
 Italian physicist and astronomer. Developed the telescope (improved a Dutch
@@ -270,8 +272,8 @@ Jupiter's moons (Io, Europa, Ganymede, Callisto — now "Galilean moons"):
 Phases of Venus:
   Venus shows full phases (full, crescent, gibbous).
   In Ptolemy's model (Venus always between Earth and Sun), Venus could
-  only show crescent phases. The FULL phases are impossible in geocentrism.
-  Direct observational proof of heliocentrism.
+  only show a narrow range of phases. Gibbous phases rule out that arrangement.
+  The Tychonic system also predicts the observed range of phases.
 
 Sunspots:
   The Sun is not perfect. Aristotle said celestial objects are perfect.
@@ -321,7 +323,7 @@ is Galileo's. It is the founding statement of mathematical physics.
 | Free fall (d = ½gt²) | Galileo | Also Harriot independently |
 | Principle of inertia | Galileo | Newton formalized as First Law |
 | Galilean relativity | Galileo | Foundation for Einstein's SR |
-| Phases of Venus as proof of heliocentrism | Galileo | 1610 |
+| Phases of Venus as evidence against the Ptolemaic arrangement | Galileo | 1610 |
 
 ---
 
@@ -350,7 +352,7 @@ are approximate: each planet perturbs the others slightly. These perturbations
 were calculated by Laplace, Lagrange, and Gauss (File 03). GR also adds tiny
 corrections (Mercury's perihelion precession, explained by Einstein in 1915).
 
-**"Galileo proved Earth moves"** — He proved it is NOT the center of everything
-(phases of Venus, Jupiter's moons). The actual proof that Earth moves (stellar
-parallax) came in 1838 (Friedrich Bessel), after telescopes became precise enough
-to measure the tiny apparent shifts of nearby stars.
+**"Galileo proved Earth moves"** — Galileo's observations challenged specific
+Ptolemaic predictions and were also compatible with a stationary Earth in the
+Tychonic system. Bessel's stellar parallax result in 1838 gave geometric
+evidence of Earth's orbital motion [@openstaxStellarParallax].

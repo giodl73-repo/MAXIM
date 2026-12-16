@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MODES-PENTATONIC.md or promote .proof/backfill/sources/music-theory/proof-source/02-MODES-PENTATONIC.source.md after review"
 proof_original: "02-MODES-PENTATONIC.md"
+proof_repair_command: "proof backfill 02-MODES-PENTATONIC.md --output-source .proof/backfill/sources/music-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ Rotate the starting point → 7 different modes, same pitch content:
 ---
 
 ## The Seven Church Modes in Detail
+
+Relative diatonic modes can share a pitch collection while using different tonal centers [@music-omt-modes].
 
 ### Ionian (Major) — W W H W W W H
 

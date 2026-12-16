@@ -290,6 +290,8 @@ bank of learned finite-impulse-response (FIR) filters applied in parallel.
 
 ## 5. Vision Transformer (ViT)
 
+The original Vision Transformer paper compares a patch-based Transformer with convolutional approaches on image classification. Its strong results rely on the training and transfer settings evaluated in the paper [@dosovitskiy-vit].
+
 **Architecture** (Dosovitskiy et al. 2020):
 ```
   Image x ∈ ℝ^{H×W×C}

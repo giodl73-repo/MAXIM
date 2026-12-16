@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 17-CARGO-RESOLUTION-WORKSPACES-AND-FINGERPRINTING.md or promote .proof/backfill/sources/rust-architecture/proof-source/17-CARGO-RESOLUTION-WORKSPACES-AND-FINGERPRINTING.source.md after review"
 proof_original: "17-CARGO-RESOLUTION-WORKSPACES-AND-FINGERPRINTING.md"
+proof_repair_command: "proof backfill 17-CARGO-RESOLUTION-WORKSPACES-AND-FINGERPRINTING.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/17-CARGO-RESOLUTION-WORKSPACES-AND-FINGERPRINTING.md
 canonical_path: rust-architecture/17-CARGO-RESOLUTION-WORKSPACES-AND-FINGERPRINTING.md
-backsource_ids: [proof-backfill:rust-architecture:17-cargo-resolution-workspaces]
+backsource_ids: [proof-backfill:rust-architecture:17-cargo-resolution-workspaces, git-history:rust-architecture:17-cargo-resolution-workspaces]
 concepts: [cargo, dependency resolution, lockfile, workspaces, feature unification, fingerprinting]
 root_concepts: [cargo]
 index_roles: [guide, root-concept]
@@ -110,6 +113,8 @@ flags after Cargo has made that decision.
 ---
 
 ## Resolution, Lockfiles, and Workspaces
+
+Packages in a single workspace share a `Cargo.lock` at the workspace root [@cargoWorkspaces].
 
 The resolver chooses concrete package versions satisfying all requirements. The
 important contrast with NuGet/Maven-style mental models is that Cargo allows

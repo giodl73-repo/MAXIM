@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-THERMAL-OPTICAL.md or promote .proof/backfill/sources/materials/proof-source/08-THERMAL-OPTICAL.source.md after review"
 proof_original: "08-THERMAL-OPTICAL.md"
+proof_repair_command: "proof backfill 08-THERMAL-OPTICAL.md --output-source .proof/backfill/sources/materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -77,6 +80,8 @@ THERMAL & OPTICAL PROPERTIES LANDSCAPE
 ---
 
 ## Part 1: Thermal Properties
+
+Thermal diffusivity equals thermal conductivity divided by volumetric heat capacity [@mat-aalborg-diffusivity].
 
 ### Heat Capacity — From Einstein to Debye
 

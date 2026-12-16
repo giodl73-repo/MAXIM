@@ -25,6 +25,8 @@ MongoDB is the dominant document database. The query language is not SQL — it'
 
 ## 1. Relational → Document Mapping
 
+MongoDB can represent relationships by embedding related data in a document or storing references to separate documents [@ql-mongodb-modeling].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │               SQL (relational)         MongoDB (document)                    │

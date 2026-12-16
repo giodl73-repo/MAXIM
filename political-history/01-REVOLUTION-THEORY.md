@@ -53,6 +53,8 @@ REVOLUTION THEORY — LANDSCAPE
 
 ## Defining Revolution
 
+Political revolutions seek fundamental changes in political institutions or authority, though accounts differ on how to distinguish them from other forms of change [@phist-sep-revolution].
+
 Not all upheaval is revolution. The scholarly definition requires two things:
 
 1. **Forcible transfer of state power** from one group to another

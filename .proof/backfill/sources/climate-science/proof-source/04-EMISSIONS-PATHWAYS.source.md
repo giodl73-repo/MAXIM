@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-EMISSIONS-PATHWAYS.md or promote .proof/backfill/sources/climate-science/proof-source/04-EMISSIONS-PATHWAYS.source.md after review"
 proof_original: "04-EMISSIONS-PATHWAYS.md"
+proof_repair_command: "proof backfill 04-EMISSIONS-PATHWAYS.md --output-source .proof/backfill/sources/climate-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -135,6 +138,8 @@ EMISSIONS → TEMPERATURE: THE CAUSAL CHAIN
 ---
 
 ## Carbon Budget Mathematics
+
+Each additional increment of cumulative CO₂ emissions adds warming. A remaining budget depends on the warming limit, the chosen probability of staying below it, and assumptions about future non-CO₂ warming [@ipcc-ar6-wgi-summary, D.1 and Table SPM.2].
 
 ```
   CARBON BUDGET = cumulative CO₂ emissions consistent with

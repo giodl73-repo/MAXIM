@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-HYDROGEN.md or promote .proof/backfill/sources/energy-systems/proof-source/04-HYDROGEN.source.md after review"
 proof_original: "04-HYDROGEN.md"
+proof_repair_command: "proof backfill 04-HYDROGEN.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -105,6 +108,8 @@ and misused in policy discussions. Know the carbon intensity per unit.
 ---
 
 ## Production — Electrolysis Technologies
+
+The electrolyte distinguishes several electrolyzer families. Proton exchange membranes carry protons, alkaline systems carry hydroxide ions, and solid oxide systems carry oxide ions [@doe-hydrogen-electrolysis].
 
 The electrolyzer converts electrical energy to chemical energy (H₂ bond energy).
 Three main technologies with different maturity, cost, and operational characteristics.

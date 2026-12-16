@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-OPTICAL-FIBER.md or promote .proof/backfill/sources/glassmaking/proof-source/07-OPTICAL-FIBER.source.md after review"
 proof_original: "07-OPTICAL-FIBER.md"
+proof_repair_command: "proof backfill 07-OPTICAL-FIBER.md --output-source .proof/backfill/sources/glassmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ NETWORK CONTEXT:
 
 ## Total Internal Reflection (TIR) — The Physics
 
+Fiber guidance depends on the core–cladding interface. The core has the higher refractive index, so the relevant critical angle inside the fiber differs from the one calculated for glass against air [@foaOpticalFiber].
+
 ```
 TIR FUNDAMENTALS
 =================
@@ -87,6 +92,7 @@ FIBER GEOMETRY:
    Or: pure silica cladding + Ge-doped core (most common SMF)
 
 NUMERICAL APERTURE (NA):
+ For a step-index fiber in air:
  NA = sin(half-angle of acceptance cone) = √(n₁² - n₂²)
  SMF typical NA: 0.12-0.14
  MMF typical NA: 0.20-0.30

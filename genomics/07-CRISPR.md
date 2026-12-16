@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Casgevy is an example of an FDA-approved gene-editing therapy for sickle cell disease [@genomics-source-07].
+
 ```
 CRISPR: PROGRAMMABLE GENOME EDITING
 =====================================

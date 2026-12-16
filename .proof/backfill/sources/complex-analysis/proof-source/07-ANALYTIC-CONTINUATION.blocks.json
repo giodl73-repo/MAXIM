@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 66,
+      "line": 68,
       "heading_context": "## Identity Theorem — Proof and Implications",
       "confidence": "candidate",
       "text": "IDENTITY THEOREM IN ACTION:\n  Two different formulas that agree on a small open set\n  or an infinite sequence with accumulation point\n  MUST be the same holomorphic function\n\n  Examples:\n  1) sin(z) and its Taylor series agree on ℝ ∩ D(0,ε)\n     ⟹ sin(z) = Σ (-1)^n z^{2n+1}/(2n+1)!  everywhere on ℂ\n  2) Γ(n+1) = n! for positive integers\n     ⟹ Γ is the UNIQUE holomorphic extension of factorial\n  3) ζ(s) = Σ n^{-s} for Re(s) > 1 has at most one continuation",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 92,
+      "line": 94,
       "heading_context": "## Power Series Continuation",
       "confidence": "candidate",
       "text": "CHAIN OF DISKS:\n\n    D(z₀,R) ──z₁──→ D(z₁,R₁) ──z₂──→ D(z₂,R₂) ──→ ...\n\n    Each new disk may extend beyond the previous one.\n    Keep going to reach any point connected to z₀ by a path\n    not hitting a singularity.",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 137,
+      "line": 139,
       "heading_context": "## Schwarz Reflection Principle",
       "confidence": "candidate",
       "text": "SCHWARZ REFLECTION PRINCIPLE:\n\n       Upper half-plane          Lower half-plane\n       ┌─────────────────┐       ┌─────────────────┐\n       │     Ω ⊂ ℍ       │       │      Ω*         │\n       │   f defined     │       │  f(z̄) = f̄(z)    │\n       └─────────────────┘       └─────────────────┘\n              │                        │\n              └──────── I (real axis) ──┘\n                          f real here\n\nCONDITION: f real on I  ↔  f takes ℝ to ℝ  ↔  f satisfies the \"reflection\"",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 191,
+      "line": 193,
       "heading_context": "## From Continuation to the Prime Number Theorem",
       "confidence": "candidate",
       "text": "**Dirichlet L-functions and primes in progressions.** L(s, χ) = Σ χ(n) n^{−s} generalizes ζ to arithmetic progressions. For non-trivial characters χ, L(s, χ) continues to an *entire* function (no pole at s = 1 — the character orthogonality annihilates the divergence). The key step for Dirichlet's theorem: L(1, χ) ≠ 0 for all non-trivial χ mod q. This non-vanishing, proved via the same complex-analytic machinery (functional equation + zero-free region), gives: every arithmetic progression {a, a+q, a+2q, ...} with gcd(a,q) = 1 contains infinitely many primes.",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "chart_like",
-      "line": 199,
+      "line": 201,
       "heading_context": "## Analytic Continuation in Practice — The Riemann Zeta Function",
       "confidence": "candidate",
       "text": "### Step 1: Dirichlet Series Definition (Re(s) > 1)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 201,
+      "line": 203,
       "heading_context": "### Step 1: Dirichlet Series Definition (Re(s) > 1)",
       "confidence": "candidate",
       "text": "    ζ(s) = Σ_{n=1}^∞ n^{-s} = 1 + 2^{-s} + 3^{-s} + ...",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "chart_like",
-      "line": 205,
+      "line": 207,
       "heading_context": "### Step 1: Dirichlet Series Definition (Re(s) > 1)",
       "confidence": "candidate",
       "text": "### Step 2: Continuation to Re(s) > 0 (Step 1)",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "chart_like",
-      "line": 213,
+      "line": 215,
       "heading_context": "### Step 2: Continuation to Re(s) > 0 (Step 1)",
       "confidence": "candidate",
       "text": "### Step 3: Continuation to all of ℂ (Riemann's Method)",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "ascii_table_candidate",
-      "line": 314,
+      "line": 316,
       "heading_context": "## Common Confusion Points",
       "confidence": "candidate",
       "text": "**ζ(−1) = −1/12 does not mean Σ n = −1/12**: The series 1+2+3+... diverges. ζ(−1) is the value of the CONTINUED zeta function at s=−1. It is a well-defined complex number but it is NOT the sum of 1+2+3+... in the usual sense. The equality ζ(s) = Σ n^{-s} holds only for Re(s) > 1.",

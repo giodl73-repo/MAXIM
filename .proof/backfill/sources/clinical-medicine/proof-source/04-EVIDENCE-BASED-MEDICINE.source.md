@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-EVIDENCE-BASED-MEDICINE.md or promote .proof/backfill/sources/clinical-medicine/proof-source/04-EVIDENCE-BASED-MEDICINE.source.md after review"
 proof_original: "04-EVIDENCE-BASED-MEDICINE.md"
+proof_repair_command: "proof backfill 04-EVIDENCE-BASED-MEDICINE.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/04-EVIDENCE-BASED-MEDICINE.md
 canonical_path: clinical-medicine/04-EVIDENCE-BASED-MEDICINE.md
-backsource_ids: [proof-backfill:clinical-medicine:04-evidence-based-medicine]
+backsource_ids: [proof-backfill:clinical-medicine:04-evidence-based-medicine, git-history:clinical-medicine:04-evidence-based-medicine]
 concepts: [evidence-based-medicine, pico, grade, number-needed-to-treat, external-validity, surrogate-endpoints]
 root_concepts: [evidence-appraisal]
 index_roles: [guide, root-concept]
@@ -56,6 +59,8 @@ dated.*
 ---
 
 ## The Big Picture: Evidence Is an Input to a Decision, Not the Decision
+
+Evidence-based medicine integrates research findings with clinical expertise and the patient's values [@clinical-medicine-source-04].
 
 The novice model is "the trial said it works, so use it." The expert model treats a study
 as **one input** — a population-average effect, of some certainty, on some outcome, in some

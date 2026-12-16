@@ -184,6 +184,8 @@ End of message Both arms crossed overhead
 
 ## Chappe Optical Telegraph (1793)
 
+The Musée des Arts et Métiers records that Chappe presented the system to France’s National Convention in 1792 and that the Paris–Lille line was operational in 1794 [@arts-metiers-chappe].
+
 Claude Chappe built the first telecommunications network in history — not electric, but mechanical:
 
 ```

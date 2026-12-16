@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CONVOLUTION-CORRELATION.md or promote .proof/backfill/sources/signal-processing/proof-source/04-CONVOLUTION-CORRELATION.source.md after review"
 proof_original: "04-CONVOLUTION-CORRELATION.md"
+proof_repair_command: "proof backfill 04-CONVOLUTION-CORRELATION.md --output-source .proof/backfill/sources/signal-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Convolution and Correlation — A Layered Guide
 
 ## The Big Picture
+
+For a linear time-invariant system, convolving the input with the impulse response gives the output [@signal-processing-source-04].
 
 Convolution and correlation are the fundamental operations of LTI signal processing.
 Convolution IS filtering. Correlation IS similarity measurement.

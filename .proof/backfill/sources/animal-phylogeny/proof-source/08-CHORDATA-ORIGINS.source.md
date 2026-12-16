@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CHORDATA-ORIGINS.md or promote .proof/backfill/sources/animal-phylogeny/proof-source/08-CHORDATA-ORIGINS.source.md after review"
 proof_original: "08-CHORDATA-ORIGINS.md"
+proof_repair_command: "proof backfill 08-CHORDATA-ORIGINS.md --output-source .proof/backfill/sources/animal-phylogeny/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Chordata Origins — Tunicates, Lancelets, and the Vertebrate Spark
 
 ## The Big Picture
+
+A notochord and a dorsal hollow nerve cord are two chordate features. Compare
+these traits at the developmental stage when each is present
+[@openstaxVertebratesSummary, §29.1].
 
 ```
 PHYLUM CHORDATA — ~60,000 species

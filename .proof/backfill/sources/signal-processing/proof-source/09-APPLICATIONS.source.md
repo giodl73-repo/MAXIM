@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-APPLICATIONS.md or promote .proof/backfill/sources/signal-processing/proof-source/09-APPLICATIONS.source.md after review"
 proof_original: "09-APPLICATIONS.md"
+proof_repair_command: "proof backfill 09-APPLICATIONS.md --output-source .proof/backfill/sources/signal-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # DSP Applications — A Layered Guide
 
 ## The Big Picture
+
+Polyphase filtering can convert a sampled signal to a new rate given by a ratio of two integers [@signal-processing-source-09].
 
 DSP is the invisible infrastructure of modern technology. Every domain from audio to radar
 to medicine to ML uses the same mathematical toolkit — just different signals and targets.

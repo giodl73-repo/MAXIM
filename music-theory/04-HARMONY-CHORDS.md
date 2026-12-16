@@ -50,6 +50,8 @@ PROGRESSION Chain of chords with directed motion → musical narrative
 
 ## Triads
 
+A triad’s quality depends on the intervals from its root to its third and fifth [@music-omt-triads].
+
 A triad = root + third + fifth. Four qualities:
 
 ```

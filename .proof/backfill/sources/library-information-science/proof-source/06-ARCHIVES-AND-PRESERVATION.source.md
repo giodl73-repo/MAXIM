@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ARCHIVES-AND-PRESERVATION.md or promote .proof/backfill/sources/library-information-science/proof-source/06-ARCHIVES-AND-PRESERVATION.source.md after review"
 proof_original: "06-ARCHIVES-AND-PRESERVATION.md"
+proof_repair_command: "proof backfill 06-ARCHIVES-AND-PRESERVATION.md --output-source .proof/backfill/sources/library-information-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/06-ARCHIVES-AND-PRESERVATION.md
 canonical_path: library-information-science/06-ARCHIVES-AND-PRESERVATION.md
-backsource_ids: [proof-backfill:library-information-science:06-archives, git-history:library-information-science:06-archives]
+backsource_ids: [proof-backfill:library-information-science:06-archives-and-preservation, git-history:library-information-science:06-archives-and-preservation]
 concepts: [archives, provenance, original order, respect des fonds, digital preservation, OAIS, fixity, migration, emulation]
 root_concepts: [archival science]
 index_roles: [guide]
@@ -106,6 +109,8 @@ folder, then occasionally the document.
 ---
 
 ## The Preservation Threat Model
+
+The NDSA Levels of Digital Preservation provide a matrix for building and assessing a digital preservation program [@lis-ndsa-levels].
 
 Preservation is a threat model. Three distinct failure modes attack a record over
 time, and they need different defenses.

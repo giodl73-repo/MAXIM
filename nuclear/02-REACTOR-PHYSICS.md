@@ -21,6 +21,8 @@ updated: null
 
 ## Criticality, Neutron Transport, Neutron Economy, Kinetics
 
+In civilian reactor operation, criticality means the fission chain reaction is self-sustaining [@nuclear-wave-02].
+
 ```
 NEUTRON LIFE CYCLE IN A THERMAL REACTOR
 

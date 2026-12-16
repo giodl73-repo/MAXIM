@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Capsaicin produces a burning sensation by activating sensory neurons through a receptor that also responds to noxious heat [@spices-source-10].
+
 ```
 +------------------------------------------------------------------+
 |              WHY PLANTS MAKE THESE COMPOUNDS                     |

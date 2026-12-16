@@ -112,6 +112,10 @@ Evo-devo insight: morphological change ≈ regulatory rewiring, not new proteins
 
 ## Natural Selection
 
+Selection changes the frequencies of heritable variants in a population
+when those variants affect reproductive success in a given environment
+[@openstaxBioAdaptiveEvolution].
+
 ```
 DARWINIAN REQUIREMENTS (all three must hold):
   1. Variation: individuals differ in a trait

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+OpenID Connect builds on OAuth 2.0 to let applications verify a user's identity [@computing-source-10].
+
 Identity and access management (IAM) is the enforcement point for the principle of least privilege. It answers two questions: who are you (authentication), and what are you allowed to do (authorization).
 
 ```

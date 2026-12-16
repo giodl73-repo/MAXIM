@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SHADING-AND-LIGHTING.md or promote .proof/backfill/sources/computer-graphics/proof-source/04-SHADING-AND-LIGHTING.source.md after review"
 proof_original: "04-SHADING-AND-LIGHTING.md"
+proof_repair_command: "proof backfill 04-SHADING-AND-LIGHTING.md --output-source .proof/backfill/sources/computer-graphics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: computer-graphics/04-SHADING-AND-LIGHTING.md
 canonical_path: computer-graphics/04-SHADING-AND-LIGHTING.md
-backsource_ids: [proof-backfill:computer-graphics:04-shading, git-history:computer-graphics:04-shading]
+backsource_ids: [proof-backfill:computer-graphics:04-shading-and-lighting, git-history:computer-graphics:04-shading-and-lighting]
 concepts: [rendering equation, BRDF, energy conservation, phong, physically based rendering, global illumination]
 root_concepts: [shading, lighting]
 index_roles: [guide]
@@ -58,6 +61,10 @@ attempts the recursive integral. The equation itself is the spec.
 ---
 
 ## Layer 1: The Rendering Equation, Term by Term
+
+For an opaque surface, the outgoing radiance in a direction combines
+emission with reflected incident light. The surface's reflection model
+weights incoming light by direction [@pbrtLightTransport, §13.1].
 
 ```
    Lo(x, wo)  =  Le(x, wo)  +  INTEGRAL over hemisphere Ω of:

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-LIFE-NONMETALS.md or promote .proof/backfill/sources/periodic-table/proof-source/06-LIFE-NONMETALS.source.md after review"
 proof_original: "06-LIFE-NONMETALS.md"
+proof_repair_command: "proof backfill 06-LIFE-NONMETALS.md --output-source .proof/backfill/sources/periodic-table/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -48,6 +51,8 @@ Together these 5 elements make up >96% of living cell mass (by atom count, even 
 ---
 
 ## Carbon (C, Z=6) — The Framework Element
+
+Carbon can form four covalent bonds and link to other carbon atoms to make chains and rings [@pt-os-carbon].
 
 ### Allotropes
 

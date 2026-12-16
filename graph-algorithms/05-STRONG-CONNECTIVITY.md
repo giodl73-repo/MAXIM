@@ -58,6 +58,8 @@ trick worth owning; everything here is a corollary of it.
 
 ## Strongly Connected Components (SCCs)
 
+Contracting each strongly connected component of a directed graph to one vertex gives an acyclic graph after dropping internal edges. A cycle between components would make all of them mutually reachable [@ericksonAlgorithms, Depth-First Search].
+
 In a **directed** graph, an SCC is a maximal set of vertices that are *mutually
 reachable*: for every pair u, v in the SCC, there is a path u→v *and* a path v→u.
 SCCs partition the vertices. Contracting each SCC to a single super-node yields

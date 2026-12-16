@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-STRUCTURALISM.md or promote .proof/backfill/sources/semiotics/proof-source/03-STRUCTURALISM.source.md after review"
 proof_original: "03-STRUCTURALISM.md"
+proof_repair_command: "proof backfill 03-STRUCTURALISM.md --output-source .proof/backfill/sources/semiotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Structuralism and the Prague School
 
 ## What Structuralism Is
+
+Trubetzkoy and Jakobson helped develop the Prague School account of phonemic oppositions and distinctive features [@semiotics-source-03].
 
 Structuralism is the application of Saussure's linguistic methodology — the study of signs as relational systems of differences — to domains beyond language: myth, kinship, unconscious, literature, culture. Its core claim is that beneath the surface of phenomena lies an underlying structure (a system of oppositions and rules) that generates the surface forms.
 

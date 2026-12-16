@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-STRENGTH-POWER.md or promote .proof/backfill/sources/sports-science/proof-source/03-STRENGTH-POWER.source.md after review"
 proof_original: "03-STRENGTH-POWER.md"
+proof_repair_command: "proof backfill 03-STRENGTH-POWER.md --output-source .proof/backfill/sources/sports-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Strength and Power: Neuromuscular Adaptations
 
 ## The Big Picture
+
+Resistance training can improve muscular strength, muscle size, and physical performance in healthy adults [@sports-science-source-03].
 
 Strength and power training adapts both the nervous system and the muscle. Early gains are neural; later gains are structural. Understanding this distinction drives programming decisions.
 

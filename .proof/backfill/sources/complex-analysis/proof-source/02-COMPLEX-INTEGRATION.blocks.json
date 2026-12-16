@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 219,
+      "line": 221,
       "heading_context": "## Simply Connected vs Multiply Connected",
       "confidence": "candidate",
       "text": "SIMPLY CONNECTED (no holes)          MULTIPLY CONNECTED (has holes)\n┌────────────────────┐                ┌────────────────────┐\n│                    │                │   ┌──┐      ┌──┐   │\n│   any closed curve │                │   │h₁│      │h₂│  │\n│   bounds a disk    │                │   └──┘      └──┘  │\n│   inside the domain │                │  holes = topological │\n│                    │                │  obstacles to shrinking│\n└────────────────────┘                └────────────────────┘\n  ∮_C f dz = 0 always                ∮_C f dz depends on which\n  for holomorphic f                   holes C encircles\n                                      → need residue theorem",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 245,
+      "line": 247,
       "heading_context": "## Contour Deformation",
       "confidence": "candidate",
       "text": "ORIGINAL CONTOUR C1\n\n  +----------+\n  |    D     |\n  |  no sgts |\n  |          |\n  +----------+\n\nf holomorphic in between  ==>  DEFORMED CONTOUR C2 (smaller)\n\n  +--+\n  |  |\n  |  |\n  +--+\n\n  Int_{C1} = Int_{C2}                    same integral\n\nIf you deform ACROSS a singularity at a:\n  The integral changes by ±2πi · Res(f, a)",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 281,
+      "line": 283,
       "heading_context": "### Closing in the Upper Half-Plane",
       "confidence": "candidate",
       "text": "     Im\n      |         large semicircle\n      |     ,-----------------,\n      |   ,-'                 '-,\n      |  ,'      x x             ',     <- residues contribute\n      |--+-----------------------+----- Re\n           -R                   R\n           '---------------------'\n                real axis path",

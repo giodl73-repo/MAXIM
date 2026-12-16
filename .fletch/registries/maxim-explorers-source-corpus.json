@@ -4,7 +4,7 @@
   "registry_id": "maxim-explorers-source-corpus",
   "fletches": [
     {
-      "id": "maxim.explorers.source-corpus.pebble",
+      "id": "maxim.explorers.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-explorers-source-corpus",
+          "to": "maxim.explorers.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-source-corpus.json",
             "module": "explorers",
+            "guide": "explorers/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.explorers.silk-road-medieval.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "explorers",
+            "guide": "explorers/01-SILK-ROAD-MEDIEVAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.explorers.age-of-exploration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "explorers",
+            "guide": "explorers/02-AGE-OF-EXPLORATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.explorers.circumnavigation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "explorers",
+            "guide": "explorers/03-CIRCUMNAVIGATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.explorers.pacific-exploration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "explorers",
+            "guide": "explorers/04-PACIFIC-EXPLORATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.explorers.arctic-antarctic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "explorers",
+            "guide": "explorers/05-ARCTIC-ANTARCTIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.explorers.scientific-expeditions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "explorers",
+            "guide": "explorers/06-SCIENTIFIC-EXPEDITIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.explorers.continental-interiors.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "explorers",
+            "guide": "explorers/07-CONTINENTAL-INTERIORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.explorers.vertical-frontiers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "explorers",
+            "guide": "explorers/08-VERTICAL-FRONTIERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.explorers.modern-frontiers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "explorers",
+            "guide": "explorers/09-MODERN-FRONTIERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.explorers.navigation-and-ships.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "explorers",
+            "guide": "explorers/10-NAVIGATION-AND-SHIPS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "explorers",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.explorers.overview.pebble",
+      "id": "maxim.explorers.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.overview.view",
+          "to": "maxim.explorers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-overview.json",
-            "module": "explorers",
+            "guide": "explorers/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.silk-road-medieval.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/01-SILK-ROAD-MEDIEVAL.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.explorers.silk-road-medieval.pebble",
+      "id": "maxim.explorers.silk-road-medieval.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.silk-road-medieval.view",
+          "to": "maxim.explorers.silk-road-medieval.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-silk-road-medieval.json",
-            "module": "explorers",
+            "guide": "explorers/01-SILK-ROAD-MEDIEVAL.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-silk-road-medieval.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.age-of-exploration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/02-AGE-OF-EXPLORATION.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.explorers.age-of-exploration.pebble",
+      "id": "maxim.explorers.age-of-exploration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.age-of-exploration.view",
+          "to": "maxim.explorers.age-of-exploration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-age-of-exploration.json",
-            "module": "explorers",
+            "guide": "explorers/02-AGE-OF-EXPLORATION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-age-of-exploration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.circumnavigation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/03-CIRCUMNAVIGATION.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.explorers.circumnavigation.pebble",
+      "id": "maxim.explorers.circumnavigation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.circumnavigation.view",
+          "to": "maxim.explorers.circumnavigation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-circumnavigation.json",
-            "module": "explorers",
+            "guide": "explorers/03-CIRCUMNAVIGATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-circumnavigation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.pacific-exploration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/04-PACIFIC-EXPLORATION.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.explorers.pacific-exploration.pebble",
+      "id": "maxim.explorers.pacific-exploration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.pacific-exploration.view",
+          "to": "maxim.explorers.pacific-exploration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-pacific-exploration.json",
-            "module": "explorers",
+            "guide": "explorers/04-PACIFIC-EXPLORATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-pacific-exploration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.arctic-antarctic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/05-ARCTIC-ANTARCTIC.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.explorers.arctic-antarctic.pebble",
+      "id": "maxim.explorers.arctic-antarctic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.arctic-antarctic.view",
+          "to": "maxim.explorers.arctic-antarctic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-arctic-antarctic.json",
-            "module": "explorers",
+            "guide": "explorers/05-ARCTIC-ANTARCTIC.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-arctic-antarctic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.scientific-expeditions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/06-SCIENTIFIC-EXPEDITIONS.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.explorers.scientific-expeditions.pebble",
+      "id": "maxim.explorers.scientific-expeditions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.scientific-expeditions.view",
+          "to": "maxim.explorers.scientific-expeditions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-scientific-expeditions.json",
-            "module": "explorers",
+            "guide": "explorers/06-SCIENTIFIC-EXPEDITIONS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-scientific-expeditions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.continental-interiors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/07-CONTINENTAL-INTERIORS.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.explorers.continental-interiors.pebble",
+      "id": "maxim.explorers.continental-interiors.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.continental-interiors.view",
+          "to": "maxim.explorers.continental-interiors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-continental-interiors.json",
-            "module": "explorers",
+            "guide": "explorers/07-CONTINENTAL-INTERIORS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-continental-interiors.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.vertical-frontiers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/08-VERTICAL-FRONTIERS.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.explorers.vertical-frontiers.pebble",
+      "id": "maxim.explorers.vertical-frontiers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.vertical-frontiers.view",
+          "to": "maxim.explorers.vertical-frontiers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-vertical-frontiers.json",
-            "module": "explorers",
+            "guide": "explorers/08-VERTICAL-FRONTIERS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-vertical-frontiers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.modern-frontiers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/09-MODERN-FRONTIERS.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.explorers.modern-frontiers.pebble",
+      "id": "maxim.explorers.modern-frontiers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.modern-frontiers.view",
+          "to": "maxim.explorers.modern-frontiers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-modern-frontiers.json",
-            "module": "explorers",
+            "guide": "explorers/09-MODERN-FRONTIERS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-modern-frontiers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.source-corpus.pebble",
+          "to": "maxim.explorers.navigation-and-ships.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "explorers",
             "guide": "explorers/10-NAVIGATION-AND-SHIPS.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.explorers.navigation-and-ships.pebble",
+      "id": "maxim.explorers.navigation-and-ships.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.explorers.navigation-and-ships.view",
+          "to": "maxim.explorers.navigation-and-ships.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "explorers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.explorers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-explorers-navigation-and-ships.json",
-            "module": "explorers",
+            "guide": "explorers/10-NAVIGATION-AND-SHIPS.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-explorers-navigation-and-ships.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SLAVIC.md or promote .proof/backfill/sources/mythology/proof-source/04-SLAVIC.source.md after review"
 proof_original: "04-SLAVIC.md"
+proof_repair_command: "proof backfill 04-SLAVIC.md --output-source .proof/backfill/sources/mythology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Slavic mythology is the hardest major tradition to reconstruct. Unlike Norse, Gr
 ---
 
 ## The Cosmic Conflict: Perun vs. Veles
+
+The Perun–Veles combat narrative is a scholarly reconstruction that draws on dispersed folklore and comparative evidence [@myth-zrc-slavic].
 
 The **central myth** of Slavic religion is a cosmic combat between two great forces. This is the most securely reconstructed element, supported by widespread folkore, comparative linguistics, and parallels in Baltic mythology:
 

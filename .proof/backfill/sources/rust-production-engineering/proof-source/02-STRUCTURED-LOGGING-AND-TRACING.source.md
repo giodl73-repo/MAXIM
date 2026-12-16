@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-STRUCTURED-LOGGING-AND-TRACING.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/02-STRUCTURED-LOGGING-AND-TRACING.source.md after review"
 proof_original: "02-STRUCTURED-LOGGING-AND-TRACING.md"
+proof_repair_command: "proof backfill 02-STRUCTURED-LOGGING-AND-TRACING.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/02-STRUCTURED-LOGGING-AND-TRACING.md
 canonical_path: rust-production-engineering/02-STRUCTURED-LOGGING-AND-TRACING.md
-backsource_ids: [proof-backfill:rust-production-engineering:02-structured-logging-tracing]
+backsource_ids: [proof-backfill:rust-production-engineering:02-structured-logging-tracing, git-history:rust-production-engineering:02-structured-logging-tracing]
 concepts: [structured logging, distributed tracing, spans, correlation, context propagation, sampling, redaction]
 root_concepts: [observability]
 index_roles: [guide]
@@ -134,6 +137,8 @@ On PowerShell, run `cargo generate-lockfile`, then
 `$env:RUST_LOG = "info"; cargo run --locked`.
 
 ## Context Propagation
+
+W3C Trace Context specifies the HTTP headers `traceparent` and `tracestate` for passing trace context among services. Keep the propagation contract consistent across boundaries [@w3c2021tracecontext].
 
 ```
 same function stack     span guard / instrumentation

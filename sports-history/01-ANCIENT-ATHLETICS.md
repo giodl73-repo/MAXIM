@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The ancient Olympic Games took place at Olympia as part of a festival honoring Zeus [@sports-history-source-01].
+
 ```
 +------------------------------------------------------------------+
 |                ANCIENT ATHLETIC TRADITIONS                       |

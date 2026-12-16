@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANTIBIOTICS.md or promote .proof/backfill/sources/medicine/proof-source/01-ANTIBIOTICS.source.md after review"
 proof_original: "01-ANTIBIOTICS.md"
+proof_repair_command: "proof backfill 01-ANTIBIOTICS.md --output-source .proof/backfill/sources/medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 01 — Antibiotics
 
 ## Antibiotic Targets, Drug Classes, Resistance Mechanisms, Stewardship
+
+Antibiotics treat certain bacterial infections, and whether they are needed depends on the infection [@disease-source-01].
 
 ---
 

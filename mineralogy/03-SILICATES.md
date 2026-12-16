@@ -52,6 +52,8 @@ The Si:O ratio drops systematically as connectivity increases: isolated (1:4) â†
 
 ## The SiOâ‚„ Tetrahedron
 
+Silicate tetrahedra can share oxygen atoms at their corners, linking into structures such as chains, sheets, and frameworks [@min-ou-silicates].
+
 ```
       O
       |

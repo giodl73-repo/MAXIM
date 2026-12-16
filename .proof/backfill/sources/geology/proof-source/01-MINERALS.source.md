@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MINERALS.md or promote .proof/backfill/sources/geology/proof-source/01-MINERALS.source.md after review"
 proof_original: "01-MINERALS.md"
+proof_repair_command: "proof backfill 01-MINERALS.md --output-source .proof/backfill/sources/geology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ The crystal system determines cleavage directions, optical properties, and habit
 ---
 
 ## Silicate Structure — The Fundamental Framework
+
+The silicon–oxygen tetrahedron is the structural unit for the silicates discussed here. Olivine has isolated tetrahedra, while minerals such as pyroxenes and micas link tetrahedra into chains or sheets [@earleSilicateMinerals].
 
 The silicate tetrahedron [SiO₄]⁴⁻ is the basic structural unit. How tetrahedra link together determines mineral class:
 

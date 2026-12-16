@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CHESS.md or promote .proof/backfill/sources/games-history/proof-source/02-CHESS.source.md after review"
 proof_original: "02-CHESS.md"
+proof_repair_command: "proof backfill 02-CHESS.md --output-source .proof/backfill/sources/games-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ WORLD CHAMPIONS (select):
 ---
 
 ## Section 1: Origins — Chaturanga to Shatranj
+
+The Lewis hoard, found in 1831, includes medieval chess pieces carved from walrus ivory. The pieces preserve evidence of the design of medieval sets [@metLewisChessmen].
 
 ### Chaturanga (India, ~600 CE)
 

@@ -4,7 +4,7 @@
   "registry_id": "maxim-typography-source-corpus",
   "fletches": [
     {
-      "id": "maxim.typography.source-corpus.pebble",
+      "id": "maxim.typography.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-typography-source-corpus",
+          "to": "maxim.typography.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-typography-source-corpus.json",
             "module": "typography",
+            "guide": "typography/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.typography.writing-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "typography",
+            "guide": "typography/01-WRITING-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.typography.gutenberg-moveable-type.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "typography",
+            "guide": "typography/02-GUTENBERG-MOVEABLE-TYPE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.typography.typeface-anatomy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "typography",
+            "guide": "typography/03-TYPEFACE-ANATOMY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.typography.type-classification.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "typography",
+            "guide": "typography/04-TYPE-CLASSIFICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.typography.hot-metal.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "typography",
+            "guide": "typography/05-HOT-METAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.typography.phototypesetting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "typography",
+            "guide": "typography/06-PHOTOTYPESETTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.typography.digital-fonts.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "typography",
+            "guide": "typography/07-DIGITAL-FONTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.typography.layout-readability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "typography",
+            "guide": "typography/08-LAYOUT-READABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.typography.variable-fonts.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "typography",
+            "guide": "typography/09-VARIABLE-FONTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.typography.type-industry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "typography",
+            "guide": "typography/10-TYPE-INDUSTRY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "typography",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.typography.overview.pebble",
+      "id": "maxim.typography.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.overview.view",
+          "to": "maxim.typography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-overview.json",
-            "module": "typography",
+            "guide": "typography/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.writing-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/01-WRITING-SYSTEMS.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.typography.writing-systems.pebble",
+      "id": "maxim.typography.writing-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.writing-systems.view",
+          "to": "maxim.typography.writing-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-writing-systems.json",
-            "module": "typography",
+            "guide": "typography/01-WRITING-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-writing-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.gutenberg-moveable-type.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/02-GUTENBERG-MOVEABLE-TYPE.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.typography.gutenberg-moveable-type.pebble",
+      "id": "maxim.typography.gutenberg-moveable-type.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.gutenberg-moveable-type.view",
+          "to": "maxim.typography.gutenberg-moveable-type.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-gutenberg-moveable-type.json",
-            "module": "typography",
+            "guide": "typography/02-GUTENBERG-MOVEABLE-TYPE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-gutenberg-moveable-type.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.typeface-anatomy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/03-TYPEFACE-ANATOMY.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.typography.typeface-anatomy.pebble",
+      "id": "maxim.typography.typeface-anatomy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.typeface-anatomy.view",
+          "to": "maxim.typography.typeface-anatomy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-typeface-anatomy.json",
-            "module": "typography",
+            "guide": "typography/03-TYPEFACE-ANATOMY.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-typeface-anatomy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.type-classification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/04-TYPE-CLASSIFICATION.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.typography.type-classification.pebble",
+      "id": "maxim.typography.type-classification.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.type-classification.view",
+          "to": "maxim.typography.type-classification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-type-classification.json",
-            "module": "typography",
+            "guide": "typography/04-TYPE-CLASSIFICATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-type-classification.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.hot-metal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/05-HOT-METAL.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.typography.hot-metal.pebble",
+      "id": "maxim.typography.hot-metal.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.hot-metal.view",
+          "to": "maxim.typography.hot-metal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-hot-metal.json",
-            "module": "typography",
+            "guide": "typography/05-HOT-METAL.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-hot-metal.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.phototypesetting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/06-PHOTOTYPESETTING.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.typography.phototypesetting.pebble",
+      "id": "maxim.typography.phototypesetting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.phototypesetting.view",
+          "to": "maxim.typography.phototypesetting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-phototypesetting.json",
-            "module": "typography",
+            "guide": "typography/06-PHOTOTYPESETTING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-phototypesetting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.digital-fonts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/07-DIGITAL-FONTS.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.typography.digital-fonts.pebble",
+      "id": "maxim.typography.digital-fonts.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.digital-fonts.view",
+          "to": "maxim.typography.digital-fonts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-digital-fonts.json",
-            "module": "typography",
+            "guide": "typography/07-DIGITAL-FONTS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-digital-fonts.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.layout-readability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/08-LAYOUT-READABILITY.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.typography.layout-readability.pebble",
+      "id": "maxim.typography.layout-readability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.layout-readability.view",
+          "to": "maxim.typography.layout-readability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-layout-readability.json",
-            "module": "typography",
+            "guide": "typography/08-LAYOUT-READABILITY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-layout-readability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.variable-fonts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/09-VARIABLE-FONTS.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.typography.variable-fonts.pebble",
+      "id": "maxim.typography.variable-fonts.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.variable-fonts.view",
+          "to": "maxim.typography.variable-fonts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-variable-fonts.json",
-            "module": "typography",
+            "guide": "typography/09-VARIABLE-FONTS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-variable-fonts.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.source-corpus.pebble",
+          "to": "maxim.typography.type-industry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "typography",
             "guide": "typography/10-TYPE-INDUSTRY.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.typography.type-industry.pebble",
+      "id": "maxim.typography.type-industry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.typography.type-industry.view",
+          "to": "maxim.typography.type-industry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "typography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.typography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-typography-type-industry.json",
-            "module": "typography",
+            "guide": "typography/10-TYPE-INDUSTRY.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-typography-type-industry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

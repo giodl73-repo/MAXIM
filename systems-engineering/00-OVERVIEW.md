@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+NASA's systems engineering handbook groups technical processes into system design, product realization, and crosscutting technical management [@systems-engineering-source-00].
+
 Systems engineering (SE) is the interdisciplinary field that orchestrates the design, integration, and management of complex engineered systems over their entire lifecycle. It exists because no single engineering discipline can own the interactions between disciplines — and those interactions are where systems fail.
 
 ```

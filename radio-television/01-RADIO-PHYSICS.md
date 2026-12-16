@@ -54,6 +54,8 @@ KEY RELATIONSHIPS:
 
 ## Radio Wave Propagation Modes
 
+The ionosphere can bend some high-frequency radio waves back toward the surface, allowing reception beyond the line of sight [@rtv-noaa-hf].
+
 Different frequency bands propagate differently. This is physics, not policy, and it determines what frequencies are useful for which applications.
 
 ```

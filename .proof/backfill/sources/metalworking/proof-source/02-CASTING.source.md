@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CASTING.md or promote .proof/backfill/sources/metalworking/proof-source/02-CASTING.source.md after review"
 proof_original: "02-CASTING.md"
+proof_repair_command: "proof backfill 02-CASTING.md --output-source .proof/backfill/sources/metalworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ Feed form: LIQUID METAL
 ---
 
 ## Sand Casting
+
+A reusable pattern can form the cavity of a sand mold, which is then broken to free the solidified casting [@mfg-asm-expendable].
 
 ### Process Mechanics
 

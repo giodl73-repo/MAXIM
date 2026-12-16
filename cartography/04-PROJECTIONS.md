@@ -150,6 +150,8 @@ PROJECTION FAMILIES — CLASSIFICATION TREE
 
 ## Mercator Projection (1569) — The Navigator's Solution
 
+A straight line on a Mercator map represents a constant-bearing route. Area distortion increases toward the poles despite the projection’s preservation of local angles [@snyderProjections, Mercator].
+
 Gerardus Mercator's 1569 world map introduced the projection that bears his name. The driving requirement was navigational: a sailor needed to be able to plot a constant compass bearing as a straight line on the chart.
 
 ```

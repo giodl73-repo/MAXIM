@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ENVIRONMENTAL.md or promote .proof/backfill/sources/plastics-polymers/proof-source/07-ENVIRONMENTAL.source.md after review"
 proof_original: "07-ENVIRONMENTAL.md"
+proof_repair_command: "proof backfill 07-ENVIRONMENTAL.md --output-source .proof/backfill/sources/plastics-polymers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ updated: null
 ---
 
 ## Plastic Degradation in the Environment
+
+Plastic debris can fragment into microplastics that persist in the environment [@plast-noaa-debris].
 
 ### What "Biodegradable" Actually Means
 

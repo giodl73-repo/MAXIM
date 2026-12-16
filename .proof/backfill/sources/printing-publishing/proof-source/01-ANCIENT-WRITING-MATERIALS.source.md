@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANCIENT-WRITING-MATERIALS.md or promote .proof/backfill/sources/printing-publishing/proof-source/01-ANCIENT-WRITING-MATERIALS.source.md after review"
 proof_original: "01-ANCIENT-WRITING-MATERIALS.md"
+proof_repair_command: "proof backfill 01-ANCIENT-WRITING-MATERIALS.md --output-source .proof/backfill/sources/printing-publishing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -79,6 +82,8 @@ Paper            |  MED    |   YES    |  LOW  |    NO    |    Fast     | Global
 ---
 
 ## Clay Tablets — Mesopotamia and Beyond
+
+Mesopotamian scribes made wedge-shaped cuneiform marks by pressing a stylus into soft clay [@print-bm-cuneiform].
 
 The earliest writing medium, used from ~3400 BCE through the end of cuneiform script (~100 CE). Not chosen for its convenience — chosen because it was literally everywhere in river-delta civilizations.
 

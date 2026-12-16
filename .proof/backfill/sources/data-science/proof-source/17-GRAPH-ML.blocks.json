@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 196,
+      "line": 198,
       "heading_context": "## 4. Graph Convolutional Network (GCN)",
       "confidence": "candidate",
       "text": "  Setting K=1 and λmax≈2:\n    g_θ * f ≈ θ₀ f + θ₁ (L̃) f = θ₀ f - θ₁ D^{-1/2} A D^{-1/2} f\n\n  Constraint θ = θ₀ = -θ₁ (reduce to one parameter):\n    g_θ * f = θ (I + D^{-1/2} A D^{-1/2}) f\n\n  Renormalization: Ã = A + I (add self-loops), D̃ᵢᵢ = Σⱼ Ãᵢⱼ\n\n  GCN layer:\n    H^{(l+1)} = σ( D̃^{-1/2} Ã D̃^{-1/2} H^{(l)} W^{(l)} )\n                ↑                               ↑         ↑\n           normalized adjacency          features    weights\n\n  For node i: h^{(l+1)}_i = σ( W^{(l)} Σ_{j∈N(i)∪{i}} h^{(l)}_j / √(d̃ᵢd̃ⱼ) )\n              ← normalized mean aggregation over neighbors + self",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 215,
+      "line": 217,
       "heading_context": "## 4. Graph Convolutional Network (GCN)",
       "confidence": "candidate",
       "text": "  D̃^{-1/2} Ã D̃^{-1/2} = I - L̃_sym   ← smoothing operator\n  Applying k times → progressively smoother features\n  This is spectral graph convolution with a specific filter (1 - λ̃)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 222,
+      "line": 224,
       "heading_context": "## 4. Graph Convolutional Network (GCN)",
       "confidence": "candidate",
       "text": "  L GCN layers → features are (D̃^{-1/2}Ã D̃^{-1/2})^L x → principal eigenvector of Ã\n\n  Practical: 2-3 GCN layers typically optimal. Deeper = worse.\n  Solutions: skip connections (residual), JK-Net (jumping knowledge), PairNorm, DropEdge",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 236,
+      "line": 238,
       "heading_context": "## 5. Message Passing Neural Networks (MPNN)",
       "confidence": "candidate",
       "text": "  For each node v, at each layer:\n\n  1. MESSAGE:   mᵛₜ = Σ_{u∈N(v)} M_t(hᵛₜ, hᵘₜ, eᵛᵘ)\n\n  2. AGGREGATE: aᵛₜ = AGG({mᵛₜ for u ∈ N(v)})\n\n  3. UPDATE:    hᵛₜ₊₁ = U_t(hᵛₜ, aᵛₜ)\n\n  M: message function (can use edge features eᵛᵘ)\n  AGG: aggregation — must be permutation invariant (sum, mean, max)\n  U: update function (often GRU or MLP)\n\n  4. READOUT (for graph-level tasks):\n     ŷ = R({hᵛT | v ∈ G})   ← permutation invariant aggregation over all nodes",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 268,
+      "line": 270,
       "heading_context": "## 6. Graph Attention Networks (GAT)",
       "confidence": "candidate",
       "text": "  Unnormalized attention (additive):\n    eᵢⱼ = LeakyReLU( aᵀ [W hᵢ ‖ W hⱼ] )    ← shared attention vector a, weight matrix W\n\n  Normalized:\n    αᵢⱼ = exp(eᵢⱼ) / Σ_{k∈N(i)} exp(eᵢₖ)    ← softmax over neighbors of i\n\n  Aggregation:\n    h'ᵢ = σ( Σ_{j∈N(i)} αᵢⱼ W hⱼ )\n\n  Multi-head: K heads, concatenate (intermediate layers) or average (final layer):\n    h'ᵢ = ‖_{k=1}^K σ( Σ_{j∈N(i)} αᵏᵢⱼ Wᵏ hⱼ )",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "diagram_like",
-      "line": 283,
+      "line": 285,
       "heading_context": "## 6. Graph Attention Networks (GAT)",
       "confidence": "candidate",
       "text": "  eᵢⱼ = aᵀ LeakyReLU( W [hᵢ ‖ hⱼ] )    ← attention is truly dynamic (joint function)",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "diagram_like",
-      "line": 294,
+      "line": 296,
       "heading_context": "## 7. GraphSAGE — Inductive Learning",
       "confidence": "candidate",
       "text": "  SAMPLE: for each node, sample fixed-size neighborhood (not all neighbors)\n  AGGREGATE: aggregate sampled neighbors' features\n  COMBINE: concatenate node's own features with aggregated representation\n\n  h^k_v = UPDATE^k( h^{k-1}_v, AGG^k({h^{k-1}_u | u ∈ N_k(v)}) )\n\n  Three aggregators:\n    Mean:  h_N(v) = mean({h^{k-1}_u | u ∈ N(v)})     ← cheap, isotropic\n    LSTM:  apply LSTM on shuffled neighbors            ← more expressive, order matters\n    Max:   h_N(v) = max({σ(W h^{k-1}_u) | u ∈ N(v)}) ← selects most salient",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "ascii_table_candidate",
-      "line": 327,
+      "line": 329,
       "heading_context": "## 8. Expressive Power of GNNs",
       "confidence": "candidate",
       "text": "  Any GNN with mean/max aggregation ≤ 1-WL in power.\n  GIN (Graph Isomorphism Network) achieves 1-WL:\n\n  h^k_v = MLP^k( (1 + ε^k) h^{k-1}_v + Σ_{u∈N(v)} h^{k-1}_u )\n                  ↑\n          learned or fixed; injective aggregation\n\n  Key: SUM aggregation is injective (unlike MEAN which conflates cardinality)\n  GIN with SUM is as powerful as 1-WL.",
@@ -137,7 +137,7 @@
     {
       "id": "block-13",
       "kind": "diagram_like",
-      "line": 348,
+      "line": 350,
       "heading_context": "## 9. Graph Transformers",
       "confidence": "candidate",
       "text": "  Attention with graph structure:\n    Aᵢⱼ = softmax( (QᵢKⱼᵀ/√d) + bias(eᵢⱼ) )    ← edge features as attention bias\n    If (i,j) ∉ E: bias = -∞ (or learned absence embedding)",
@@ -148,7 +148,7 @@
     {
       "id": "block-14",
       "kind": "chart_like",
-      "line": 371,
+      "line": 373,
       "heading_context": "## 10. Graph Construction from Tabular Data",
       "confidence": "candidate",
       "text": "### Strategy 1 — Explicit Relational Edges",
@@ -159,7 +159,7 @@
     {
       "id": "block-15",
       "kind": "chart_like",
-      "line": 405,
+      "line": 407,
       "heading_context": "# SQL edge table → NetworkX or PyG",
       "confidence": "candidate",
       "text": "### Strategy 2 — k-NN Graph (Feature Similarity)",
@@ -170,7 +170,7 @@
     {
       "id": "block-16",
       "kind": "chart_like",
-      "line": 429,
+      "line": 431,
       "heading_context": "# metric = 'euclidean' (continuous features), 'cosine' (text/embeddings), 'jaccard' (binary)",
       "confidence": "candidate",
       "text": "### Strategy 3 — Threshold Graph (ε-Radius)",
@@ -181,7 +181,7 @@
     {
       "id": "block-17",
       "kind": "chart_like",
-      "line": 447,
+      "line": 449,
       "heading_context": "### Strategy 3 — Threshold Graph (ε-Radius)",
       "confidence": "candidate",
       "text": "### Strategy 4 — Co-occurrence / Entity Projection",
@@ -192,7 +192,7 @@
     {
       "id": "block-18",
       "kind": "chart_like",
-      "line": 468,
+      "line": 470,
       "heading_context": "# PyG has built-in bipartite support via heterogeneous graphs (HeteroData)",
       "confidence": "candidate",
       "text": "### Strategy 5 — Domain-Specific Graphs",
@@ -203,7 +203,7 @@
     {
       "id": "block-19",
       "kind": "diagram_like",
-      "line": 470,
+      "line": 472,
       "heading_context": "### Strategy 5 — Domain-Specific Graphs",
       "confidence": "candidate",
       "text": "Domain          Graph construction\n─────────────   ────────────────────────────────────────────────────────\nMolecular       Atoms = nodes, bonds = edges; 3D coordinates as features\nTime series     Sliding window → lag graph; or DTW distance → k-NN graph\nText            Sentence co-occurrence; or semantic similarity (embeddings k-NN)\nImages          Superpixels → k-NN on spatial features (SLIC + k-NN)\nCode            AST nodes + edges; call graphs; dependency graphs\nTabular (fraud) Transactions → bipartite (accounts × transactions)\n                Accounts share IP → edge; accounts share card → edge",
@@ -214,7 +214,7 @@
     {
       "id": "block-20",
       "kind": "diagram_like",
-      "line": 503,
+      "line": 505,
       "heading_context": "### Molecular Property Prediction",
       "confidence": "candidate",
       "text": "  Atoms = nodes, bonds = edges\n  Node features: atom type, charge, hybridization\n  Edge features: bond type, bond order\n\n  Task: predict drug properties (toxicity, solubility, binding affinity)\n  MPNN → QM9 quantum chemistry, ZINC drug discovery\n  GNN trained on molecules generalizes across chemical space\n\n  AlphaFold 2 (protein structure): not a GNN per se, but uses pair representation\n  and triangle updates that are structurally similar to message passing",

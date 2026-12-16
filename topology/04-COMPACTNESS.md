@@ -104,6 +104,8 @@ FAILURE IN INFINITE DIMENSIONS:
 
 ## Properties of Compact Spaces
 
+To see why a continuous image of a compact space is compact, pull an open cover back to the domain, choose a finite subcover there, then use the corresponding sets to cover the image [@leinsterGeneralTopology, Lemma B6.1].
+
 ### Continuous Images
 
 ```

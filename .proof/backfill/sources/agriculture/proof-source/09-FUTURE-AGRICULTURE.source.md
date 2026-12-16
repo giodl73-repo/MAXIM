@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-FUTURE-AGRICULTURE.md or promote .proof/backfill/sources/agriculture/proof-source/09-FUTURE-AGRICULTURE.source.md after review"
 proof_original: "09-FUTURE-AGRICULTURE.md"
+proof_repair_command: "proof backfill 09-FUTURE-AGRICULTURE.md --output-source .proof/backfill/sources/agriculture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Future Agriculture — Precision Farming, Vertical, Cellular, CRISPR, Regenerative
 
 ## The Big Picture
+
+The FAO climate-smart agriculture framework considers productivity and
+incomes, adaptation and resilience, and greenhouse-gas mitigation where
+possible [@faoClimateSmartAgriculture].
 
 The constraints are clear: feed 10 billion by 2050 while using less water, less land, fewer synthetic inputs, and producing dramatically fewer GHG emissions — all in a changing climate. No single technology or approach can accomplish this. The plausible pathways involve combining precision agriculture (get more from the same land), alternative proteins (decouple food production from livestock land use), crop biotechnology (breed faster for resilience), and regenerative principles (rebuild the soil capital the last century depleted). This is not an either/or debate; all these tracks are developing in parallel.
 

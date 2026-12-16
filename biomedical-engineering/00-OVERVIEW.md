@@ -63,6 +63,8 @@ international equivalents.
 
 ## FDA Device Classification — Risk-Stratified Regulation
 
+FDA device classes correspond to increasing levels of regulatory control, from the general controls applied to Class I devices to the more stringent controls applied to Class III devices [@fda-regulatory-controls].
+
 The FDA classifies medical devices by risk. Same technology, different risk profile = different
 class and different regulatory pathway.
 

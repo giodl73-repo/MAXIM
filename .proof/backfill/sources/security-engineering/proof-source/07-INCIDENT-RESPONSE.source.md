@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INCIDENT-RESPONSE.md or promote .proof/backfill/sources/security-engineering/proof-source/07-INCIDENT-RESPONSE.source.md after review"
 proof_original: "07-INCIDENT-RESPONSE.md"
+proof_repair_command: "proof backfill 07-INCIDENT-RESPONSE.md --output-source .proof/backfill/sources/security-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Incident Response: Detection, Containment, Eradication, Post-Mortem
 
 ## The Big Picture
+
+NIST's incident response guidance aligns detection, response, and recovery with the organization's broader cybersecurity risk management [@security-engineering-source-07].
 
 Incident response is the structured process for detecting, analyzing, containing, and recovering from security incidents. The goal is not just to stop the current attack but to learn from it and improve the security posture.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-TRANSPORT.md or promote .proof/backfill/sources/networking/proof-source/03-TRANSPORT.source.md after review"
 proof_original: "03-TRANSPORT.md"
+proof_repair_command: "proof backfill 03-TRANSPORT.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ demultiplex an incoming packet to the right open socket.
 ---
 
 ## Ports and Sockets
+
+A TCP connection is identified by its two endpoints, each consisting of an IP address and a port [@net-rfc9293].
 
 A **port** is a 16-bit number (0–65535) identifying a process endpoint on a host.
 It is the L4 address. The kernel demultiplexes incoming segments to sockets by the

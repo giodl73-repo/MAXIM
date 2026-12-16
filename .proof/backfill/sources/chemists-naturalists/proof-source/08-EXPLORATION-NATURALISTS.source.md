@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-EXPLORATION-NATURALISTS.md or promote .proof/backfill/sources/chemists-naturalists/proof-source/08-EXPLORATION-NATURALISTS.source.md after review"
 proof_original: "08-EXPLORATION-NATURALISTS.md"
+proof_repair_command: "proof backfill 08-EXPLORATION-NATURALISTS.md --output-source .proof/backfill/sources/chemists-naturalists/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Exploration Naturalists — Humboldt, Banks, Bates, Cook (Scientific), Wallace
 
 ## The Program: Science by Going There
+
+The Smithsonian holds an English translation by Helen Maria Williams of Humboldt’s account of his travels with Aimé Bonpland from 1799 to 1804 [@smithsonian-humboldt-bonpland].
 
 Natural history was transformed in the 18th and 19th centuries by
 systematic collection voyages. The combination of global travel,

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-TANGENT-BUNDLES.md or promote .proof/backfill/sources/differential-geometry/proof-source/02-TANGENT-BUNDLES.source.md after review"
 proof_original: "02-TANGENT-BUNDLES.md"
+proof_repair_command: "proof backfill 02-TANGENT-BUNDLES.md --output-source .proof/backfill/sources/differential-geometry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,10 @@ The tangent bundle TM packages all tangent spaces into one smooth manifold. Sect
 ---
 
 ## Tangent Bundle TM
+
+The tangent bundle collects the tangent spaces into one space. Its
+projection sends each tangent vector to its base point, and its fiber
+over that point is the tangent space [@leeSmoothManifolds, Tangent Vectors].
 
 **Definition**: TM = Union_{p in M} T_p M (disjoint union of all tangent spaces).
 

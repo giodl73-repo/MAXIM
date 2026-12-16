@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Life on Earth occupies environments that vary widely in temperature,
+acidity, and salinity. Those examples help researchers think about which
+environments elsewhere might merit study.
+[@nasaConditionsLifeSurvives].
+
 ```
 +-----------------------------------------------------------------------+
 |                    THE ENVELOPE OF LIFE                               |

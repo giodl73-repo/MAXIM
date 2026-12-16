@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-BIONANOTECHNOLOGY.md or promote .proof/backfill/sources/nanotechnology/proof-source/08-BIONANOTECHNOLOGY.source.md after review"
 proof_original: "08-BIONANOTECHNOLOGY.md"
+proof_repair_command: "proof backfill 08-BIONANOTECHNOLOGY.md --output-source .proof/backfill/sources/nanotechnology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Bionanotechnology: Drug Delivery, Biosensors, and Theranostics
 
 ## The Big Picture
+
+Researchers study nanoparticle probes as contrast agents for imaging tumors [@nanotechnology-source-09].
 
 Bionanotechnology applies nanoscale structures to biological and medical problems.
 The field's central insight: nanoscale particles (10-200 nm) interact with biology at

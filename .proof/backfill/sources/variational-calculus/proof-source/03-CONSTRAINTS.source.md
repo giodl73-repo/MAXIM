@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CONSTRAINTS.md or promote .proof/backfill/sources/variational-calculus/proof-source/03-CONSTRAINTS.source.md after review"
 proof_original: "03-CONSTRAINTS.md"
+proof_repair_command: "proof backfill 03-CONSTRAINTS.md --output-source .proof/backfill/sources/variational-calculus/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,10 @@ conditions in addition to the boundary conditions.
 ---
 
 ## Isoperimetric Problems
+
+An isoperimetric constraint fixes an integral over the entire curve.
+In Dido's problem, the objective is enclosed area and the constraint
+fixes the length of the enclosing curve [@liberzonVariationalControl, §2.1.1].
 
 The classical isoperimetric problem: among all closed curves of length L, find the one
 enclosing maximum area.

@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: The Legal Landscape
 
+Article VI identifies the U.S. Constitution, federal statutes enacted pursuant to it, and treaties made under U.S. authority as the supreme law of the land [@law-us-supremacy].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                      LEGAL SYSTEM MAP                                    │

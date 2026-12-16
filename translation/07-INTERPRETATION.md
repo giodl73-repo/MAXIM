@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Simultaneous interpreters render a message as the speaker delivers it, while consecutive interpreters speak after the speaker pauses [@translation-source-07].
+
 ```
 INTERPRETATION MODES — OVERVIEW
 ════════════════════════════════════════════════════════════════════

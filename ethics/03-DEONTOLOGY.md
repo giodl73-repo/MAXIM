@@ -45,6 +45,8 @@ updated: null
 
 ## Kant's Ethics: The Groundwork
 
+Kant’s universal-law formulation asks whether the maxim behind an action could be willed as a law for everyone [@sep-kant-moral].
+
 ```
 KANT: "GROUNDWORK FOR THE METAPHYSICS OF MORALS" (1785)
 =========================================================

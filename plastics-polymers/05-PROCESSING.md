@@ -46,6 +46,8 @@ The difference is how the shaping step is done.
 
 ## Melt Rheology — The Foundation
 
+Many polymer melts shear-thin, so their apparent viscosity decreases as shear rate increases [@mp-annual-polymer-rheology].
+
 Processing forces depend on how polymer melts flow. Polymer melts are
 non-Newtonian (shear-thinning) — viscosity decreases with shear rate.
 

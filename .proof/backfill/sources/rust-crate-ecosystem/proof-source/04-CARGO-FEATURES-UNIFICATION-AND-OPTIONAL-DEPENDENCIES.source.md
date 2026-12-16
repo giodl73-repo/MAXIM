@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CARGO-FEATURES-UNIFICATION-AND-OPTIONAL-DEPENDENCIES.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/04-CARGO-FEATURES-UNIFICATION-AND-OPTIONAL-DEPENDENCIES.source.md after review"
 proof_original: "04-CARGO-FEATURES-UNIFICATION-AND-OPTIONAL-DEPENDENCIES.md"
+proof_repair_command: "proof backfill 04-CARGO-FEATURES-UNIFICATION-AND-OPTIONAL-DEPENDENCIES.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/04-CARGO-FEATURES-UNIFICATION-AND-OPTIONAL-DEPENDENCIES.md
 canonical_path: rust-crate-ecosystem/04-CARGO-FEATURES-UNIFICATION-AND-OPTIONAL-DEPENDENCIES.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:04-cargo-features-unification-optional-dependencies]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:04-cargo-features-unification-optional-dependencies, git-history:rust-crate-ecosystem:04-cargo-features-unification-optional-dependencies]
 concepts: [cargo features, feature unification, optional dependencies, default features, resolver]
 root_concepts: [cargo features]
 index_roles: [guide, root-concept]
@@ -84,6 +87,8 @@ large mutually-exclusive matrix is usually evidence that separate crates,
 backends, or runtime configuration would model the system better.
 
 ## Feature Unification
+
+A dependency can receive features from more than one edge in the graph. Disabling its defaults on one edge still allows another edge to enable them [@cargoFeatures].
 
 Suppose two dependents request different features:
 

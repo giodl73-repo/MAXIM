@@ -55,6 +55,8 @@ PLANT CELL ANATOMY
 
 ## The Cell Wall
 
+Cellulose forms a major structural component of the plant cell wall, which supports the cell and helps maintain its shape [@openstaxPlantCellWall].
+
 ### Composition and Layering
 
 ```

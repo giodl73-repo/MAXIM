@@ -51,6 +51,8 @@ deliberately out of scope.*
 
 ## The Big Picture: An Interrupt Handler and a Control Loop
 
+Chronic conditions often require ongoing management across multiple encounters, while services organized for acute illness typically handle individual episodes [@clinical-medicine-source-05].
+
 The novice model is one undifferentiated "treatment." The expert model runs **two different
 control systems** with opposite priorities. Acute care is an **interrupt handler**: a
 deadline-driven, worst-case-first response that acts *before* a full diagnosis. Chronic care

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-HISTORIOGRAPHY.md or promote .proof/backfill/sources/political-history/proof-source/09-HISTORIOGRAPHY.source.md after review"
 proof_original: "09-HISTORIOGRAPHY.md"
+proof_repair_command: "proof backfill 09-HISTORIOGRAPHY.md --output-source .proof/backfill/sources/political-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ HISTORIOGRAPHY — HOW HISTORIANS KNOW WHAT THEY KNOW
 ---
 
 ## The Rankean Tradition
+
+Ranke’s historical practice depended on documentary research and on judgments about which records counted as historical evidence [@muir-ranke-library].
 
 Leopold von Ranke (1795-1886) established professional historiography's methodological foundations:
 

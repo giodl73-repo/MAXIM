@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The common cold is an example of a viral illness affecting the upper respiratory tract [@disease-source-02].
+
 ```
 BALTIMORE CLASSIFICATION: THE FORMAL VIRAL TAXONOMY
 =====================================================

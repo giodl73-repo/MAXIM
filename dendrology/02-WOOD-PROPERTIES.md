@@ -177,6 +177,8 @@ JANKA HARDNESS SCALE (side-grain, approximate):
 
 ## Section 4 — Moisture Content, EMC, and the Fiber Saturation Point
 
+Below fiber saturation, changes in bound water in the cell walls can change dimensions. The fiber saturation point varies, so a typical value is an approximation [@woodHandbookMoisture].
+
 Wood is hygroscopic — its water content and consequently its dimensions respond continuously to ambient humidity.
 
 ### Moisture Content Definition

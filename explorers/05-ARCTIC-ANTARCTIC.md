@@ -54,6 +54,8 @@ POLAR EXPLORATION: 1845–1922
 
 ## John Franklin (1786–1847)
 
+Parks Canada documents the 2014 search that located the wreck of HMS Erebus in Canadian Arctic waters [@parks-canada-finding-erebus].
+
 ### Bio Snapshot
 
 British Royal Navy officer. Veteran of the Battle of Trafalgar. Two previous Arctic expeditions (1819–22, 1825–27) which were partly disastrous. Governor of Tasmania (Van Diemen's Land) 1836–43. Sent to find the Northwest Passage in 1845 at age 59.

@@ -56,6 +56,8 @@ HYDROTHERMAL SYSTEMS: SCHEMATIC CROSS-SECTION (continental arc)
 
 ## Mid-Ocean Ridge Hydrothermal Systems
 
+Seawater enters fractures in oceanic crust, warms as it circulates through hot rock, and can emerge at the seafloor carrying dissolved minerals [@noaa-hydrothermal-vents].
+
 ```
 BLACK SMOKER ANATOMY
 =====================

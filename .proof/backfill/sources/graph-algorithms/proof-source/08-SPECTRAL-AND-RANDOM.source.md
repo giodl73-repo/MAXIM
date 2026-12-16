@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SPECTRAL-AND-RANDOM.md or promote .proof/backfill/sources/graph-algorithms/proof-source/08-SPECTRAL-AND-RANDOM.source.md after review"
 proof_original: "08-SPECTRAL-AND-RANDOM.md"
+proof_repair_command: "proof backfill 08-SPECTRAL-AND-RANDOM.md --output-source .proof/backfill/sources/graph-algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ is where graph theory and matrix analysis become the same subject.
 ---
 
 ## The Laplacian — The Central Object
+
+For the unnormalized Laplacian of an undirected graph with positive edge weights, its zero eigenspace consists of vectors constant on each connected component [@spielmanSpectralGraph].
 
 The graph Laplacian **L = D − A** (degree matrix minus adjacency) is the single
 most important matrix in spectral graph theory. Its eigenvalues encode global

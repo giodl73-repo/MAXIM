@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "chart_like",
-      "line": 125,
+      "line": 127,
       "heading_context": "## Computing Residues",
       "confidence": "candidate",
       "text": "### At a Simple Pole (order 1)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 127,
+      "line": 129,
       "heading_context": "### At a Simple Pole (order 1)",
       "confidence": "candidate",
       "text": "    Res(f, a) = lim_{z→a} (z − a) f(z)",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 134,
+      "line": 136,
       "heading_context": "### At a Pole of Order n",
       "confidence": "candidate",
       "text": "    Res(f, a) = (1/(n−1)!) lim_{z→a} d^{n-1}/dz^{n-1} [(z−a)^n f(z)]",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 142,
+      "line": 144,
       "heading_context": "### Summary Table",
       "confidence": "candidate",
       "text": "SINGULARITY TYPE    RESIDUE FORMULA\n─────────────────────────────────────────────────────────\nSimple pole         lim_{z→a} (z−a)f(z)\nf = g/h, h'(a)≠0   g(a)/h'(a)\nPole of order n     (1/(n−1)!) lim_{z→a} d^{n-1}/dz^{n-1}[(z−a)ⁿf(z)]\nEssential           Compute Laurent series, read off c_{-1}",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "chart_like",
-      "line": 171,
+      "line": 173,
       "heading_context": "## Evaluating Real Integrals — Main Techniques",
       "confidence": "candidate",
       "text": "### Type 1: ∫_{-∞}^{∞} R(x) dx, R rational",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "ascii_table_candidate",
-      "line": 178,
+      "line": 180,
       "heading_context": "### Type 1: ∫_{-∞}^{∞} R(x) dx, R rational",
       "confidence": "candidate",
       "text": "    ∫_{-∞}^{∞} dx/(1+x²) = 2πi · Res(1/(1+z²), z=i) = 2πi · 1/(2i) = π",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "chart_like",
-      "line": 182,
+      "line": 184,
       "heading_context": "### Type 1: ∫_{-∞}^{∞} R(x) dx, R rational",
       "confidence": "candidate",
       "text": "### Type 2: ∫_{-∞}^{∞} R(x)e^{iax} dx, a > 0 real",
@@ -137,7 +137,7 @@
     {
       "id": "block-13",
       "kind": "chart_like",
-      "line": 190,
+      "line": 192,
       "heading_context": "### Type 2: ∫_{-∞}^{∞} R(x)e^{iax} dx, a > 0 real",
       "confidence": "candidate",
       "text": "### Type 3: ∫_0^{2π} R(cos θ, sin θ) dθ (rational in trig)",
@@ -148,7 +148,7 @@
     {
       "id": "block-14",
       "kind": "chart_like",
-      "line": 198,
+      "line": 200,
       "heading_context": "### Type 3: ∫_0^{2π} R(cos θ, sin θ) dθ (rational in trig)",
       "confidence": "candidate",
       "text": "### Type 4: ∫_0^∞ x^{α-1} R(x) dx (Mellin-type)",
@@ -159,7 +159,7 @@
     {
       "id": "block-15",
       "kind": "diagram_like",
-      "line": 202,
+      "line": 204,
       "heading_context": "### Type 4: ∫_0^∞ x^{α-1} R(x) dx (Mellin-type)",
       "confidence": "candidate",
       "text": "KEYHOLE CONTOUR\n        Im\n         │\n         │   large circle (radius R)\n    ─────│──╭────────────────────────────╮\n         │ ╭╯  × (pole)                  ╰╮\n         │─┼──────────────────────────────── Re\n    ─────│ ╰╮                            ╭╯\n         │   ╰────────────────────────────╯\n                 (small circle, radius ε)\n                 ↑\n         branch cut along positive real axis",

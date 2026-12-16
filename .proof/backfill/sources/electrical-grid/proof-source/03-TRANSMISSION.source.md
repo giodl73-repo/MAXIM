@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-TRANSMISSION.md or promote .proof/backfill/sources/electrical-grid/proof-source/03-TRANSMISSION.source.md after review"
 proof_original: "03-TRANSMISSION.md"
+proof_repair_command: "proof backfill 03-TRANSMISSION.md --output-source .proof/backfill/sources/electrical-grid/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ WITH 500 kV TRANSMISSION:
 ---
 
 ## Why High Voltage: The I²R Mathematics
+
+Grid operators use high voltages to make long-distance transmission more efficient. For a given power transfer and power factor, raising the voltage reduces the current and therefore the resistive loss [@eia-grid-delivery].
 
 The governing equation: **P_loss = I² × R**
 

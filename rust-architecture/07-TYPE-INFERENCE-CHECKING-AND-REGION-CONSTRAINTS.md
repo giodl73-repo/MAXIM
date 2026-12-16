@@ -97,6 +97,8 @@ function boundary. Genericity is declared in the item signature.
 
 ## InferCtxt, Unification, and Fallback
 
+Inference uses variables for types that are still unknown. Equality and subtyping constraints gradually narrow what those variables can represent [@rustcInference].
+
 `InferCtxt` is the rustc context that owns inference variables, unification
 state, snapshots, obligations, and error reporting hooks for a type-checking
 operation. The implementation uses unification tables and related machinery for

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-COMPUTER-VISION.md or promote .proof/backfill/sources/data-science/proof-source/15-COMPUTER-VISION.source.md after review"
 proof_original: "15-COMPUTER-VISION.md"
+proof_repair_command: "proof backfill 15-COMPUTER-VISION.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -295,6 +298,8 @@ bank of learned finite-impulse-response (FIR) filters applied in parallel.
 ---
 
 ## 5. Vision Transformer (ViT)
+
+The original Vision Transformer paper compares a patch-based Transformer with convolutional approaches on image classification. Its strong results rely on the training and transfer settings evaluated in the paper [@dosovitskiy-vit].
 
 **Architecture** (Dosovitskiy et al. 2020):
 ```

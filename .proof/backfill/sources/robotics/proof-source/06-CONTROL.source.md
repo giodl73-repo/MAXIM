@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CONTROL.md or promote .proof/backfill/sources/robotics/proof-source/06-CONTROL.source.md after review"
 proof_original: "06-CONTROL.md"
+proof_repair_command: "proof backfill 06-CONTROL.md --output-source .proof/backfill/sources/robotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Robotics — Robot Control
 
 ## The Big Picture
+
+In feedback motion control, tracking error describes how the actual motion differs from the desired motion [@robotics-source-06].
 
 Control is what closes the loop between the desired trajectory and the actual motion.
 Every other subsystem (kinematics, dynamics, planning) feeds into the control layer.

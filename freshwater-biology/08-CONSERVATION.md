@@ -40,6 +40,8 @@ FRESHWATER CONSERVATION - THREAT MATRIX
 
 ## Section 1 — Invasive Species
 
+Zebra mussels filter plankton from the water, which can reduce the food available to native species [@fws-zebra-mussel].
+
 ### Zebra and Quagga Mussels (Dreissena polymorpha / D. bugensis)
 
 The most ecologically significant freshwater invasives in North America and Europe.

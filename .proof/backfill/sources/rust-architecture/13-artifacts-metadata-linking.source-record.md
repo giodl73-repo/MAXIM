@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/13-artifacts-metadata-linking.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/13-artifacts-metadata-linking.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:13-artifacts-metadata-linking]
 concepts: [crate types, rlib, rmeta, dylib, staticlib, cdylib, linking, debug info]
 root_concepts: [rust artifacts]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `12` markdown tables, `6` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

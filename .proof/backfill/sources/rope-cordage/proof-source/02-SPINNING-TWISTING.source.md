@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SPINNING-TWISTING.md or promote .proof/backfill/sources/rope-cordage/proof-source/02-SPINNING-TWISTING.source.md after review"
 proof_original: "02-SPINNING-TWISTING.md"
+proof_repair_command: "proof backfill 02-SPINNING-TWISTING.md --output-source .proof/backfill/sources/rope-cordage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Spinning and Twisting: S-Twist, Z-Twist, Lay, and Construction
 
 ## The Big Picture
+
+S and Z identify the direction of twist by the slope of the strands relative to the middle stroke of each letter [@textiles-source-04].
 
 Twist is the fundamental operation that converts a bundle of fibers into a coherent yarn, and yarns into rope. Twist direction — S or Z — and the rule of alternating direction at successive construction levels are what prevent the finished rope from self-untwisting or kinking under load.
 

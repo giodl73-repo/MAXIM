@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/distributed-systems/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/distributed-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -168,6 +171,8 @@ DISTRIBUTED SYSTEM CHALLENGES
 ---
 
 ## Theory Meets Practice: Key Papers → Production Systems
+
+Dynamo and Spanner illustrate different design choices. Dynamo accepted weaker consistency in some failure scenarios to serve shopping-cart workloads [@decandia2007dynamo, §2]. Spanner used bounded clock uncertainty and commit wait to provide externally consistent transactions [@corbett2012spanner, §4.1.2].
 
 | Paper | Year | Key Idea | Production Use |
 |-------|------|----------|----------------|

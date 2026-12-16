@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In Conzen's approach to urban morphology, a town plan can be analyzed through its streets, plots, and building footprints [@urban-planning-source-02].
+
 Urban morphology is the study of city form — how streets, plots, and buildings combine to create the physical fabric of cities. Form shapes behavior: where people walk, whether retail survives, whether streets feel safe, how heat builds up. Understanding form is understanding the hidden geometry that produces urban life.
 
 ```

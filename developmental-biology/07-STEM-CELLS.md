@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Stem cells can renew themselves and generate differentiated cells. The range of cell types they can produce varies with the kind of stem cell [@nih-stem-cell-basics].
+
 Stem cells are defined by two properties: self-renewal (can make more stem cells) and potency (can generate differentiated cell types). The hierarchy from totipotent zygote to committed progenitor is a one-way cascade under normal conditions — until reprogramming broke that assumption.
 
 ```

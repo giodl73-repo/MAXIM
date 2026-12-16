@@ -46,6 +46,11 @@ SOIL DEGRADATION — MECHANISMS AND INTERACTIONS
 
 ## Section 1 — Water Erosion
 
+Sheet erosion removes thin layers of soil through rainfall and runoff.
+Rills are small channels cut by concentrated runoff. Recurring channels
+in areas of concentrated flow can become ephemeral gullies
+[@nrcsAgronomyManualErosion, §501.10].
+
 ### USLE / RUSLE
 
 The Universal Soil Loss Equation (Wischmeier & Smith, 1965) and its Revised version (Renard et al., 1997) are the most widely used erosion prediction tools.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-STONEWORK.md or promote .proof/backfill/sources/masonry/proof-source/04-STONEWORK.source.md after review"
 proof_original: "04-STONEWORK.md"
+proof_repair_command: "proof backfill 04-STONEWORK.md --output-source .proof/backfill/sources/masonry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ STONE MASONRY CLASSIFICATION
 ---
 
 ## Ashlar Masonry
+
+Ashlar masonry uses accurately dressed stone blocks, usually with thin and regular joints [@mas-scotland-stone].
 
 Ashlar means stone cut and dressed to specified dimensions. The face is smooth (sawn or tooled), the bed and joints are flat (true plane contact), allowing tight joints and predictable structural behavior.
 

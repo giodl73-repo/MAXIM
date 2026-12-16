@@ -56,6 +56,8 @@ NETWORK     None       None       None      None       None       BBs/serial Non
 
 ## Section 1: Origins — The Hacker Culture Incubator
 
+Spacewar! was conceived in 1961 and implemented on the PDP-1 at MIT. The Computer History Museum makes the 1962 code available to run through an emulator [@chmSpacewarOriginal].
+
 ### Spacewar! (1962) — MIT, PDP-1, Steve Russell
 
 The first canonical video game was not made by a corporation. It was made by MIT graduate students with unauthorized night access to a $120,000 PDP-1 — the first commercial computer with a real-time CRT display.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CONFORMAL-MAPS.md or promote .proof/backfill/sources/complex-analysis/proof-source/04-CONFORMAL-MAPS.source.md after review"
 proof_original: "04-CONFORMAL-MAPS.md"
+proof_repair_command: "proof backfill 04-CONFORMAL-MAPS.md --output-source .proof/backfill/sources/complex-analysis/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ CONFORMAL MAPS — LANDSCAPE
 ---
 
 ## Conformal Maps — Definition and Basic Properties
+
+Where a holomorphic function has nonzero derivative, its first-order action is multiplication by a nonzero complex number. This scales lengths locally and preserves oriented angles [@mitComplexLectureNotes, lecture 6].
 
 A holomorphic map f: Ω → ℂ is **conformal at z₀** if f'(z₀) ≠ 0. It is conformal (on Ω) if conformal at every point.
 

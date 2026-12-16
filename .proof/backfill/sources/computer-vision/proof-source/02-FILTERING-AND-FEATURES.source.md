@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-FILTERING-AND-FEATURES.md or promote .proof/backfill/sources/computer-vision/proof-source/02-FILTERING-AND-FEATURES.source.md after review"
 proof_original: "02-FILTERING-AND-FEATURES.md"
+proof_repair_command: "proof backfill 02-FILTERING-AND-FEATURES.md --output-source .proof/backfill/sources/computer-vision/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -239,6 +242,8 @@ must *detect the scale itself*. SIFT does this by searching for extrema in a
 ---
 
 ## Layer 6: SIFT — The Canonical Descriptor
+
+SIFT describes the image neighborhood in a coordinate frame defined by each keypoint’s location, scale, and assigned orientation. This makes the description less sensitive to changes in image scale and rotation [@lowe2004-sift, sections 5–6].
 
 SIFT (Lowe, 1999/2004) produces keypoints that are invariant to scale and rotation and
 robust to illumination and small viewpoint change. It is the reference against which all

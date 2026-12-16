@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PALEOANTHROPOLOGY.md or promote .proof/backfill/sources/anthropology/proof-source/02-PALEOANTHROPOLOGY.source.md after review"
 proof_original: "02-PALEOANTHROPOLOGY.md"
+proof_repair_command: "proof backfill 02-PALEOANTHROPOLOGY.md --output-source .proof/backfill/sources/anthropology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Paleoanthropology
 
 ## The Big Picture
+
+Fossil anatomy records aspects of movement. Pelvis and thigh bones, for
+example, give clues about upright walking in early hominins
+[@smithsonianWalkingUpright].
 
 ```
 +------------------------------------------------------------------+

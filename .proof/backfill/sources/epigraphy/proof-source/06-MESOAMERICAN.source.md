@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MESOAMERICAN.md or promote .proof/backfill/sources/epigraphy/proof-source/06-MESOAMERICAN.source.md after review"
 proof_original: "06-MESOAMERICAN.md"
+proof_repair_command: "proof backfill 06-MESOAMERICAN.md --output-source .proof/backfill/sources/epigraphy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ MESOAMERICAN WRITING SYSTEMS
 ---
 
 ## Maya Writing: System Architecture
+
+A Maya word can be written with a logogram or assembled from syllabic signs. In some spellings, syllabic signs help indicate the reading of a logogram [@bmMayaGlyphs].
 
 ### Sign Count and Script Type
 

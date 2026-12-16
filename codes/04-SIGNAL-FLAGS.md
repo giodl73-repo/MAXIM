@@ -50,6 +50,8 @@ Signal flags are the maritime lingua franca: a standardized visual communication
 
 ## Single-Letter Flag Meanings (ICS A–Z)
 
+The International Code of Signals reserves single-letter groups for frequent, important, or urgent messages. Its single-letter table lists the meaning and any conditions on the use of each signal [@nga-international-code-signals, chapter 1].
+
 Each letter flag has a **single-letter procedural signal** — a meaning when flown alone. These are the most important signals; memorized by all mariners.
 
 ### Critical Safety Flags

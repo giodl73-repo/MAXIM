@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-NEOCLASSICISM-ROMANTICISM.md or promote .proof/backfill/sources/art-history/proof-source/05-NEOCLASSICISM-ROMANTICISM.source.md after review"
 proof_original: "05-NEOCLASSICISM-ROMANTICISM.md"
+proof_repair_command: "proof backfill 05-NEOCLASSICISM-ROMANTICISM.md --output-source .proof/backfill/sources/art-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -114,6 +117,8 @@ BURKE'S CATEGORIES
 ---
 
 ## Neoclassicism
+
+Eighteenth-century studies of ancient art and archaeological discoveries helped shape Neoclassicism. Compare which features of a work borrow from an ancient model with how the artist uses them in a contemporary setting [@metNeoclassicism].
 
 ### David: Political Painting as Republican Instrument
 

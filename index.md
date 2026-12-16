@@ -9,7 +9,7 @@ See [TRACKER.md](TRACKER.md) for full status, session history, and coverage map.
 ## Sections
 
 ### Computing & Software
-[Computing](computing/01-PACKAGE.md) · [AI Engineering](ai-engineering/01-LLM-CONCEPTS.md) · [Data Science](data-science/01-NUMPY.md) · [Languages](languages/00-OVERVIEW.md) · [Query Languages](query-languages/00-OVERVIEW.md) · [Scripting](scripting/00-OVERVIEW.md) · [Operating Systems](os/00-OVERVIEW.md) · [Cryptography](cryptography/00-OVERVIEW.md)
+[Computing](computing/01-PACKAGE.md) · [AI Engineering](ai-engineering/00-OVERVIEW.md) · [Data Science](data-science/01-NUMPY.md) · [Languages](languages/00-OVERVIEW.md) · [Query Languages](query-languages/00-OVERVIEW.md) · [Scripting](scripting/00-OVERVIEW.md) · [Operating Systems](os/00-OVERVIEW.md) · [Cryptography](cryptography/00-OVERVIEW.md)
 
 ### Mathematics & Physics
 [Mathematics](mathematics/01-VECTOR-CALC.md) · [Physics](physics/01-ELECTROSTATICS.md) · [Electronics](electronics/01-CIRCUITS.md) · [Materials](materials/00-OVERVIEW.md) · [Quantum Computing](quantum-computing/00-OVERVIEW.md) · [Control Theory](control-theory/00-OVERVIEW.md) · [Signal Processing](signal-processing/00-OVERVIEW.md) · [Information Theory](information-theory/00-OVERVIEW.md)

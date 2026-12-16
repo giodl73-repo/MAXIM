@@ -39,9 +39,10 @@
       "biochemistry/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-biochemistry-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-biochemistry-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-biochemistry-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-biochemistry-source-corpus.mdport.json",
+    "mdport_pack_sections": 132,
     "guide_packs": [
       ".mdport/packs/maxim-biochemistry-overview.mdport.json",
       ".mdport/packs/maxim-biochemistry-biomolecules.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-biochemistry-photosynthesis-and-carbon.mdport.json",
       ".mdport/packs/maxim-biochemistry-molecular-and-regulation.mdport.json"
     ],
+    "guide_pack_sections": {
+      "biochemistry/00-OVERVIEW.md": 12,
+      "biochemistry/01-BIOMOLECULES.md": 15,
+      "biochemistry/02-PROTEIN-STRUCTURE.md": 14,
+      "biochemistry/03-ENZYMES-AND-KINETICS.md": 14,
+      "biochemistry/04-METABOLISM-OVERVIEW.md": 13,
+      "biochemistry/05-GLYCOLYSIS-AND-GLUCONEOGENESIS.md": 13,
+      "biochemistry/06-TCA-AND-OXIDATIVE-PHOSPHORYLATION.md": 14,
+      "biochemistry/07-LIPID-AND-AMINO-ACID-METABOLISM.md": 12,
+      "biochemistry/08-PHOTOSYNTHESIS-AND-CARBON.md": 12,
+      "biochemistry/09-MOLECULAR-AND-REGULATION.md": 13
+    },
     "fletch_registry": ".fletch/registries/maxim-biochemistry-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

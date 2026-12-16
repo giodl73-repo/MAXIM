@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SOLAR-SYSTEM-FORMATION.md or promote .proof/backfill/sources/planetary-science/proof-source/01-SOLAR-SYSTEM-FORMATION.source.md after review"
 proof_original: "01-SOLAR-SYSTEM-FORMATION.md"
+proof_repair_command: "proof backfill 01-SOLAR-SYSTEM-FORMATION.md --output-source .proof/backfill/sources/planetary-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ The solar system formed from a collapsing molecular cloud ~4.567 billion years a
 
 ## Stage 1: The Protoplanetary Disk
 
+As the solar nebula collapsed, material settled into a disk around the growing Sun, and solids in the disk accreted into larger bodies [@planet-nasa-formation].
+
 A collapsing molecular cloud conserves angular momentum → flattens into a disk. The proto-Sun sits at the center; temperature decreases outward.
 
 ```
@@ -94,7 +99,7 @@ The "meter-size barrier" is the crux of planet formation theory. Grain growth fr
 SIZE PROGRESSION AND BARRIERS
 ==============================
 
-  Dust grains    Mdports      Meter-size    Planetesimals   Embryos
+  Dust grains    Pebbles      Meter-size    Planetesimals   Embryos
   (microns)  --> (cm-dm)  --> BARRIER   --> (km-100s km) --> (Moon-Mars)
                               |
                               Problem: meter-size bodies drift inward
@@ -103,7 +108,7 @@ SIZE PROGRESSION AND BARRIERS
 
   RESOLUTION: Streaming Instability
   ----------------------------------
-  Mdports concentrate in pressure bumps in the disk.
+  Pebbles concentrate in pressure bumps in the disk.
   Local solid/gas density ratio exceeds ~1.
   Self-gravity of the pebble cloud collapses directly to ~100 km body.
   Bypasses the meter-size barrier entirely.
@@ -137,12 +142,12 @@ OLIGARCHIC ACCRETION               GIANT IMPACT PHASE
                                     → Moon
 ```
 
-**Mdport accretion** (post-2012 mechanism): gas-drag assisted capture of cm-dm pebbles. Far more efficient than planetesimal accretion for growing giant planet cores fast enough before disk gas dissipates.
+**Pebble accretion** (post-2012 mechanism): gas-drag assisted capture of cm-dm pebbles. Far more efficient than planetesimal accretion for growing giant planet cores fast enough before disk gas dissipates.
 
 ```
-MDPORT ACCRETION ADVANTAGE
+PEBBLE ACCRETION ADVANTAGE
 ===========================
-  Mdports experience gas drag → slow down relative to the growing body
+  Pebbles experience gas drag → slow down relative to the growing body
   → huge capture cross-section (orders of magnitude > geometric)
   → Jupiter's core (~10-20 M_Earth) can form in ~1 Myr (fast enough!)
 
@@ -339,7 +344,7 @@ CAIs (calcium-aluminum-rich inclusions) in carbonaceous chondrites are the oldes
 | Solar-system age marker | CAIs at 4.567 Ga | CAIs date first solids, not fully formed planets. |
 | Jupiter metallicity enrichment | Core accretion plus gas capture | Interior models infer, not directly observe, heavy elements. |
 | Earth water delivery | C-type asteroid D/H match | Comets and nebular sources remain constrained alternatives. |
-| Fast giant-core growth | Mdport accretion | Mdport isolation and disk timing cap growth. |
+| Fast giant-core growth | Pebble accretion | Pebble isolation and disk timing cap growth. |
 
 ---
 

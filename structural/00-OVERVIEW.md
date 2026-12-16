@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A continuous load path transfers forces through the structure to the foundation and supporting ground [@femaContinuousLoadPath].
+
 Structural engineering asks one question: **will this hold?** Given applied loads, a structure must
 neither collapse nor deform excessively. The discipline spans from fundamental mechanics (force,
 stress, strain) to design codes (ACI 318, AISC, Eurocodes) to geotechnical behavior of the ground

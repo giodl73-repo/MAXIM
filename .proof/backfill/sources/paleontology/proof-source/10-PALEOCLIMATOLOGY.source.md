@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-PALEOCLIMATOLOGY.md or promote .proof/backfill/sources/paleontology/proof-source/10-PALEOCLIMATOLOGY.source.md after review"
 proof_original: "10-PALEOCLIMATOLOGY.md"
+proof_repair_command: "proof backfill 10-PALEOCLIMATOLOGY.md --output-source .proof/backfill/sources/paleontology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ updated: null
 ---
 
 ## Oxygen Isotope Paleothermometry — The Master Proxy
+
+Oxygen-isotope ratios in marine foraminiferal carbonate reflect both calcification temperature and changes in seawater isotopic composition associated with ice volume [@paleo-noaa-isotopes].
 
 ```
 OXYGEN ISOTOPES:

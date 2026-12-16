@@ -102,6 +102,10 @@ ANISOTROPIC WET ETCHING (Si only):
 
 ## Reactive Ion Etching (RIE)
 
+RIE combines directional ion bombardment with chemical reactions at the
+surface. These two mechanisms help control both the etch profile and
+which materials are preferentially removed [@mitOcwEtching, slide 3].
+
 ```
 RIE — REACTIVE ION ETCHING
 

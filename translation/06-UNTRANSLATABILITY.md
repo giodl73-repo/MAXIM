@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Jakobson notes that languages differ in what their grammar requires speakers to specify. Translators may need to make implicit information explicit [@translation-source-06].
+
 ```
 UNTRANSLATABILITY — CONCEPTUAL MAP
 ════════════════════════════════════════════════════════════════════

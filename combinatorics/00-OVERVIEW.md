@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A bijection transfers a count from the objects in the question to another set whose size is easier to determine [@mitCountingText, ch. 14].
+
 ```
 +============================================================================+
 |                  COMBINATORICS — FOUR PILLARS                              |

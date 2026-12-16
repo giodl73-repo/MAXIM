@@ -23,6 +23,8 @@
 
 ## 1. Fire in a closed space — carbon monoxide
 
+Carbon monoxide is a colorless, odorless gas. Keep charcoal grills and fuel-burning generators outdoors and away from doors, windows, and vents [@read-this-first-source-12].
+
 This kills more people than almost any other fire-related mistake.
 It is silent. It has no smell. You fall asleep and do not wake up.
 
@@ -76,7 +78,7 @@ can kill a family overnight.
 
 ## 2. Mushrooms — the edibility test does not work
 
-Chapter 04 gives a universal edibility test for plants.
+Chapter 04 explains why taste-testing cannot establish whether an unknown plant or mushroom is edible.
 **That test does not work for mushrooms.**
 
 This is the most important exception in this book.
@@ -109,7 +111,7 @@ It tastes mild. It gives no warning.
     Just do not eat it.
 
   There is no safe way to test an unknown mushroom.
-  The edibility test does not apply.
+  Eat only positively identified edible species.
 ```
 
 **Learning mushrooms safely:**

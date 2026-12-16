@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DANCE-SCIENCE.md or promote .proof/backfill/sources/dance/proof-source/07-DANCE-SCIENCE.source.md after review"
 proof_original: "07-DANCE-SCIENCE.md"
+proof_repair_command: "proof backfill 07-DANCE-SCIENCE.md --output-source .proof/backfill/sources/dance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ Dance science applies exercise physiology, biomechanics, anatomy, nutrition, and
 ---
 
 ## Energy Systems: What Powers Dance
+
+A review of physiological studies describes dance as often intermittent, with demand varying across genres, repertoire, class, rehearsal, and performance. That variability matters when interpreting averages or comparing studies [@dance-energy-demand-review].
 
 Dance simultaneously demands aerobic and anaerobic energy across a single performance:
 

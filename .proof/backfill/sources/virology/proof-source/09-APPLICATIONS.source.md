@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-APPLICATIONS.md or promote .proof/backfill/sources/virology/proof-source/09-APPLICATIONS.source.md after review"
 proof_original: "09-APPLICATIONS.md"
+proof_repair_command: "proof backfill 09-APPLICATIONS.md --output-source .proof/backfill/sources/virology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Viruses as Tools: Phage Therapy and Gene Delivery
 
 ## The Big Picture
+
+Voretigene neparvovec is an FDA-approved gene therapy for retinal dystrophy associated with confirmed biallelic variants in *RPE65* [@virology-source-09].
 
 Viruses are sophisticated molecular machines that evolved to efficiently: find
 target cells, enter them, and deliver genetic material. These same properties

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SMART-INFRA.md or promote .proof/backfill/sources/infrastructure-systems/proof-source/06-SMART-INFRA.source.md after review"
 proof_original: "06-SMART-INFRA.md"
+proof_repair_command: "proof backfill 06-SMART-INFRA.md --output-source .proof/backfill/sources/infrastructure-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -84,6 +87,8 @@ SMART INFRASTRUCTURE TECHNOLOGY STACK
 ---
 
 ## Digital Twins
+
+A digital twin architecture specifies how a digital representation stays synchronized with the entity it represents [@iso-iec-digital-twin-reference].
 
 ### Definition and Architecture
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-HEURISTICS-BIASES.md or promote .proof/backfill/sources/behavioral-economics/proof-source/03-HEURISTICS-BIASES.source.md after review"
 proof_original: "03-HEURISTICS-BIASES.md"
+proof_repair_command: "proof backfill 03-HEURISTICS-BIASES.md --output-source .proof/backfill/sources/behavioral-economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,12 @@ updated: null
 # Heuristics and Biases
 
 ## The Big Picture
+
+Tversky and Kahneman described representativeness, availability, and
+adjustment from an anchor as shortcuts for judgment under uncertainty.
+Their examples illustrate conditions under which those shortcuts can
+lead to systematic error.
+[@tverskyKahnemanHeuristics1974].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

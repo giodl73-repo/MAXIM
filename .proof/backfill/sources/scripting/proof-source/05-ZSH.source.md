@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ZSH.md or promote .proof/backfill/sources/scripting/proof-source/05-ZSH.source.md after review"
 proof_original: "05-ZSH.md"
+proof_repair_command: "proof backfill 05-ZSH.md --output-source .proof/backfill/sources/scripting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Shell Landscape
+
+Zsh completion uses the current command-line context to decide which candidates to offer [@scripting-source-05].
 
 ```
 Shell Family Tree and Zsh Architecture

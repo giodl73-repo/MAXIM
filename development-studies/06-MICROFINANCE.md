@@ -150,6 +150,8 @@ Works best in dense, stable communities. Fails in:
 
 ## 4. Impact Evidence: The RCT Results
 
+J-PAL’s synthesis of seven randomized evaluations found that expanding access to traditional microcredit rarely produced large average gains in income. Some borrowers, especially experienced entrepreneurs, benefited more than others [@jpal-microcredit-impacts].
+
 The critical RCTs on microfinance came in the 2000s–2010s:
 
 **Banerjee, Duflo, Glennerster, Kinnan (2015)** — Hyderabad, India:

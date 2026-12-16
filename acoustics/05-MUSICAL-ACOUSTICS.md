@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+The resonant frequencies of an air column depend on its end conditions. An
+ideal pipe open at both ends has a different set of modes from one closed at
+one end [@openstaxSoundModes, §17.4].
+
 Musical instruments are physical systems that convert mechanical energy into structured
 acoustic radiation. The physics determines timbre, pitch stability, and playing technique.
 

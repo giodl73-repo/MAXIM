@@ -21,6 +21,8 @@ updated: null
 
 ## The Project of Narrative Semiotics
 
+Propp analyzes folktales by comparing the functions of characters' actions across stories [@semiotics-source-06].
+
 Narrative semiotics asks: is there a deep structure underlying all narratives? If signs function through relational systems of differences (Saussure), do narratives have an analogous underlying grammar that generates surface stories?
 
 This field draws on: Vladimir Propp's morphology of folk tales (1928), Algirdas Julien Greimas's structural semantics and actantial model (1966–1987), the structuralist tradition in anthropology (Lévi-Strauss), and later extensions toward discourse and social semiotics.

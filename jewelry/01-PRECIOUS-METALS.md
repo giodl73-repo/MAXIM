@@ -51,6 +51,8 @@ PALLADIUM: Group 10, Period 5 — Pd, Z=46, density 12.0 g/cm³
 
 ## Gold (Au)
 
+Gold has chemical symbol Au and atomic number 79 [@jewelry-pubchem-gold].
+
 ### Physical Properties
 
 | Property | Value | Significance |

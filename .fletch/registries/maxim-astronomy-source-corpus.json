@@ -4,7 +4,7 @@
   "registry_id": "maxim-astronomy-source-corpus",
   "fletches": [
     {
-      "id": "maxim.astronomy.source-corpus.pebble",
+      "id": "maxim.astronomy.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,132 @@
       ],
       "edges": [
         {
-          "to": "maxim-astronomy-source-corpus",
+          "to": "maxim.astronomy.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-source-corpus.json",
             "module": "astronomy",
+            "guide": "astronomy/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.earth-motions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/01-EARTH-MOTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.milankovitch.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/02-MILANKOVITCH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.celestial-mechanics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/03-CELESTIAL-MECHANICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.stellar-physics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/04-STELLAR-PHYSICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.cosmology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/05-COSMOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.galactic-structure.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/06-GALACTIC-STRUCTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.solar-system-formation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/07-SOLAR-SYSTEM-FORMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.planetary-interiors.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/08-PLANETARY-INTERIORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.planetary-atmospheres.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/09-PLANETARY-ATMOSPHERES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.exoplanets.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/10-EXOPLANETS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.small-bodies.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/11-SMALL-BODIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astronomy.astrobiology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astronomy",
+            "guide": "astronomy/12-ASTROBIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +155,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "astronomy",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +178,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/00-OVERVIEW.md",
@@ -91,7 +212,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.overview.pebble",
+      "id": "maxim.astronomy.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +222,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.overview.view",
+          "to": "maxim.astronomy.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-overview.json",
-            "module": "astronomy",
+            "guide": "astronomy/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +238,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +399,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.earth-motions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/01-EARTH-MOTIONS.md",
@@ -320,7 +433,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.earth-motions.pebble",
+      "id": "maxim.astronomy.earth-motions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +443,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.earth-motions.view",
+          "to": "maxim.astronomy.earth-motions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-earth-motions.json",
-            "module": "astronomy",
+            "guide": "astronomy/01-EARTH-MOTIONS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +459,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-earth-motions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +620,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.milankovitch.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/02-MILANKOVITCH.md",
@@ -549,7 +654,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.milankovitch.pebble",
+      "id": "maxim.astronomy.milankovitch.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +664,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.milankovitch.view",
+          "to": "maxim.astronomy.milankovitch.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-milankovitch.json",
-            "module": "astronomy",
+            "guide": "astronomy/02-MILANKOVITCH.md",
             "custody": "partial"
           }
         }
@@ -584,13 +680,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-milankovitch.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +841,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.celestial-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/03-CELESTIAL-MECHANICS.md",
@@ -778,7 +875,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.celestial-mechanics.pebble",
+      "id": "maxim.astronomy.celestial-mechanics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +885,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.celestial-mechanics.view",
+          "to": "maxim.astronomy.celestial-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-celestial-mechanics.json",
-            "module": "astronomy",
+            "guide": "astronomy/03-CELESTIAL-MECHANICS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +901,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-celestial-mechanics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1062,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.stellar-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/04-STELLAR-PHYSICS.md",
@@ -1007,7 +1096,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.stellar-physics.pebble",
+      "id": "maxim.astronomy.stellar-physics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1106,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.stellar-physics.view",
+          "to": "maxim.astronomy.stellar-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-stellar-physics.json",
-            "module": "astronomy",
+            "guide": "astronomy/04-STELLAR-PHYSICS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1122,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-stellar-physics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1283,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.cosmology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/05-COSMOLOGY.md",
@@ -1236,7 +1317,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.cosmology.pebble",
+      "id": "maxim.astronomy.cosmology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1327,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.cosmology.view",
+          "to": "maxim.astronomy.cosmology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-cosmology.json",
-            "module": "astronomy",
+            "guide": "astronomy/05-COSMOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1343,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-cosmology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1504,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.galactic-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/06-GALACTIC-STRUCTURE.md",
@@ -1465,7 +1538,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.galactic-structure.pebble",
+      "id": "maxim.astronomy.galactic-structure.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1548,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.galactic-structure.view",
+          "to": "maxim.astronomy.galactic-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-galactic-structure.json",
-            "module": "astronomy",
+            "guide": "astronomy/06-GALACTIC-STRUCTURE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1564,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-galactic-structure.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1725,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.solar-system-formation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/07-SOLAR-SYSTEM-FORMATION.md",
@@ -1694,7 +1759,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.solar-system-formation.pebble",
+      "id": "maxim.astronomy.solar-system-formation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1769,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.solar-system-formation.view",
+          "to": "maxim.astronomy.solar-system-formation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-solar-system-formation.json",
-            "module": "astronomy",
+            "guide": "astronomy/07-SOLAR-SYSTEM-FORMATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1785,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-solar-system-formation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1946,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.planetary-interiors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/08-PLANETARY-INTERIORS.md",
@@ -1923,7 +1980,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.planetary-interiors.pebble",
+      "id": "maxim.astronomy.planetary-interiors.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1990,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.planetary-interiors.view",
+          "to": "maxim.astronomy.planetary-interiors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-planetary-interiors.json",
-            "module": "astronomy",
+            "guide": "astronomy/08-PLANETARY-INTERIORS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +2006,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-planetary-interiors.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2167,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.planetary-atmospheres.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/09-PLANETARY-ATMOSPHERES.md",
@@ -2152,7 +2201,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.planetary-atmospheres.pebble",
+      "id": "maxim.astronomy.planetary-atmospheres.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2211,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.planetary-atmospheres.view",
+          "to": "maxim.astronomy.planetary-atmospheres.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-planetary-atmospheres.json",
-            "module": "astronomy",
+            "guide": "astronomy/09-PLANETARY-ATMOSPHERES.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2227,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-planetary-atmospheres.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2388,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.exoplanets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/10-EXOPLANETS.md",
@@ -2381,7 +2422,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.exoplanets.pebble",
+      "id": "maxim.astronomy.exoplanets.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2432,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.exoplanets.view",
+          "to": "maxim.astronomy.exoplanets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-exoplanets.json",
-            "module": "astronomy",
+            "guide": "astronomy/10-EXOPLANETS.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2448,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-exoplanets.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2576,9 +2609,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.small-bodies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/11-SMALL-BODIES.md",
@@ -2610,7 +2643,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.small-bodies.pebble",
+      "id": "maxim.astronomy.small-bodies.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2620,21 +2653,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.small-bodies.view",
+          "to": "maxim.astronomy.small-bodies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-small-bodies.json",
-            "module": "astronomy",
+            "guide": "astronomy/11-SMALL-BODIES.md",
             "custody": "partial"
           }
         }
@@ -2645,13 +2669,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-small-bodies.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2805,9 +2830,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.source-corpus.pebble",
+          "to": "maxim.astronomy.astrobiology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astronomy",
             "guide": "astronomy/12-ASTROBIOLOGY.md",
@@ -2839,7 +2864,7 @@
       }
     },
     {
-      "id": "maxim.astronomy.astrobiology.pebble",
+      "id": "maxim.astronomy.astrobiology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2849,21 +2874,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astronomy.astrobiology.view",
+          "to": "maxim.astronomy.astrobiology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astronomy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astronomy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astronomy-astrobiology.json",
-            "module": "astronomy",
+            "guide": "astronomy/12-ASTROBIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -2874,13 +2890,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astronomy-astrobiology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

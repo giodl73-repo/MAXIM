@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MODERN-INNOVATORS.md or promote .proof/backfill/sources/engineers-inventors/proof-source/09-MODERN-INNOVATORS.source.md after review"
 proof_original: "09-MODERN-INNOVATORS.md"
+proof_repair_command: "proof backfill 09-MODERN-INNOVATORS.md --output-source .proof/backfill/sources/engineers-inventors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -74,6 +77,8 @@ THE SEMICONDUCTOR AND DIGITAL ERA: 1947–PRESENT
 ---
 
 ## William Shockley (1910–1989) and Silicon Valley's Origin
+
+Bardeen and Brattain demonstrated the point-contact transistor in 1947. Shockley’s subsequent junction design was a distinct contribution, with a working device built in 1951 [@chm-early-transistors].
 
 ### Bio Snapshot
 

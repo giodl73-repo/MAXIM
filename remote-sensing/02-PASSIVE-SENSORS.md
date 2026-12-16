@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Passive sensors measure naturally available radiation, such as reflected sunlight or thermal emission [@remote-sensing-02].
+
 Passive optical sensors record reflected solar energy (shortwave: 0.4-2.5 um) and/or thermally emitted energy (longwave TIR: 8-14 um). The fundamental question is spectral design: how many bands, where, and how wide? The answer determines what science is possible.
 
 ```

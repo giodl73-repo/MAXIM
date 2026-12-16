@@ -251,6 +251,8 @@ and emit a warning.
 
 ## Parser Generators
 
+GNU Bison defaults to LALR(1) tables. Its `lr.type` setting also supports IELR and canonical LR, which can avoid conflicts introduced by LALR table construction [@bison-parser-tables, section 5.8.1].
+
 ```
    LALR(1) generators                  LL / PEG / GLR generators
    ==================                  =========================

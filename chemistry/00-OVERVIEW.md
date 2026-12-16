@@ -53,7 +53,7 @@ CHEMISTRY AS A DISCIPLINE (ACS "ABIOP" core)
 ```
 
 The ACS certified-degree core is five areas — **A**nalytical, **B**iochemistry,
-**I**norganic, **O**rganic, **P**hysical (ABIOP). MAXIM already owns the **B** in
+**I**norganic, **O**rganic, **P**hysical (ABIOP) [@acsCertifiedChemistry, §1.3]. MAXIM already owns the **B** in
 depth (`biochemistry/`), so this module is *ABIOP minus B*, plus the two tracks
 every modern curriculum treats as required: **computational chemistry** and
 **laboratory measurement/safety**. That is six intellectual clusters mapped onto

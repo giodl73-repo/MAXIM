@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Lamport's happened-before relation gives a partial order on events in a distributed system [@computing-source-27].
+
 Distributed systems are fundamentally about **coordinating processes that can fail independently**. Every interesting property you want — consistency, availability, fault tolerance — trades off against something else. Nancy Lynch's "Distributed Algorithms" is the theory bedrock; this guide bridges that theory to Paxos, Raft, CRDTs, and the systems that run at scale today.
 
 ```

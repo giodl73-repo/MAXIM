@@ -21,6 +21,8 @@ updated: null
 
 ## The Frame
 
+In a standard type-safety proof, progress says a well-typed closed term is a value or can take a step, and preservation says the step retains its type [@computing-source-23].
+
 The theory lives in the textbooks. This guide maps it to the production languages you interact with and the design decisions embedded in their type systems. Lambda calculus, the Curry-Howard correspondence, Hindley-Milner, subtyping, linear types — all of it is assumed known. The question is: where does it appear, what does it explain, and what does it predict?
 
 ```

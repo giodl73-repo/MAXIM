@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CNS-DRUGS.md or promote .proof/backfill/sources/medicine/proof-source/04-CNS-DRUGS.source.md after review"
 proof_original: "04-CNS-DRUGS.md"
+proof_repair_command: "proof backfill 04-CNS-DRUGS.md --output-source .proof/backfill/sources/medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 04 — CNS Drugs
 
 ## Antidepressants, Antipsychotics, Mood Stabilizers, Anxiolytics, Opioids, Anticonvulsants
+
+Antidepressants usually take several weeks to have their full effect, and patients can respond differently to the same medicine [@medicine-source-04].
 
 ---
 

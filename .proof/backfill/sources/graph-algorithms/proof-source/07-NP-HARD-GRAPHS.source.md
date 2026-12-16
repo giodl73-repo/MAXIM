@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-NP-HARD-GRAPHS.md or promote .proof/backfill/sources/graph-algorithms/proof-source/07-NP-HARD-GRAPHS.source.md after review"
 proof_original: "07-NP-HARD-GRAPHS.md"
+proof_repair_command: "proof backfill 07-NP-HARD-GRAPHS.md --output-source .proof/backfill/sources/graph-algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -94,6 +97,8 @@ asymmetry is the interesting part.
 ---
 
 ## Approximation — How Close Can Polynomial Time Get?
+
+The endpoints of any maximal matching form a vertex cover. Every cover needs at least one vertex per matching edge, so this construction uses at most twice the optimal number of vertices [@ericksonAlgorithms, Approximation Algorithms].
 
 NP-hardness forbids exact polynomial solutions (unless P=NP), but *approximation*
 algorithms with provable ratios often exist. The ratios are wildly uneven across

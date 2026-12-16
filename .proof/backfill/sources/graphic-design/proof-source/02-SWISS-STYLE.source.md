@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SWISS-STYLE.md or promote .proof/backfill/sources/graphic-design/proof-source/02-SWISS-STYLE.source.md after review"
 proof_original: "02-SWISS-STYLE.md"
+proof_repair_command: "proof backfill 02-SWISS-STYLE.md --output-source .proof/backfill/sources/graphic-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -139,6 +142,8 @@ Result: Proportional harmony. Nothing is arbitrary.
 ---
 
 ## Helvetica: The Typeface as Ideology
+
+MoMA’s collection includes a 36-point Helvetica Bold set in lead, dated 1956–1957 and credited to Max Miedinger and Edouard Hoffmann [@momaHelveticaBold].
 
 Helvetica (1957, Max Miedinger + Eduard Hoffmann, Haas Type Foundry, Switzerland)
 was not just a typeface -- it was a thesis made visible.

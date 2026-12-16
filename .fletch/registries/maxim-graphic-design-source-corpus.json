@@ -4,7 +4,7 @@
   "registry_id": "maxim-graphic-design-source-corpus",
   "fletches": [
     {
-      "id": "maxim.graphic-design.source-corpus.pebble",
+      "id": "maxim.graphic-design.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-graphic-design-source-corpus",
+          "to": "maxim.graphic-design.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-source-corpus.json",
             "module": "graphic-design",
+            "guide": "graphic-design/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.graphic-design.bauhaus.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "graphic-design",
+            "guide": "graphic-design/01-BAUHAUS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.graphic-design.swiss-style.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "graphic-design",
+            "guide": "graphic-design/02-SWISS-STYLE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.graphic-design.american-modernism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "graphic-design",
+            "guide": "graphic-design/03-AMERICAN-MODERNISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.graphic-design.grid-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "graphic-design",
+            "guide": "graphic-design/04-GRID-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.graphic-design.typography-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "graphic-design",
+            "guide": "graphic-design/05-TYPOGRAPHY-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.graphic-design.color-in-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "graphic-design",
+            "guide": "graphic-design/06-COLOR-IN-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.graphic-design.brand-identity.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "graphic-design",
+            "guide": "graphic-design/07-BRAND-IDENTITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.graphic-design.digital-transition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "graphic-design",
+            "guide": "graphic-design/08-DIGITAL-TRANSITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.graphic-design.contemporary.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "graphic-design",
+            "guide": "graphic-design/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "graphic-design",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.source-corpus.pebble",
+          "to": "maxim.graphic-design.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "graphic-design",
             "guide": "graphic-design/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.graphic-design.overview.pebble",
+      "id": "maxim.graphic-design.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.overview.view",
+          "to": "maxim.graphic-design.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "graphic-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.graphic-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-overview.json",
-            "module": "graphic-design",
+            "guide": "graphic-design/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-graphic-design-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.source-corpus.pebble",
+          "to": "maxim.graphic-design.bauhaus.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "graphic-design",
             "guide": "graphic-design/01-BAUHAUS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.graphic-design.bauhaus.pebble",
+      "id": "maxim.graphic-design.bauhaus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.bauhaus.view",
+          "to": "maxim.graphic-design.bauhaus.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "graphic-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.graphic-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-bauhaus.json",
-            "module": "graphic-design",
+            "guide": "graphic-design/01-BAUHAUS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-graphic-design-bauhaus.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.source-corpus.pebble",
+          "to": "maxim.graphic-design.swiss-style.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "graphic-design",
             "guide": "graphic-design/02-SWISS-STYLE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.graphic-design.swiss-style.pebble",
+      "id": "maxim.graphic-design.swiss-style.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.swiss-style.view",
+          "to": "maxim.graphic-design.swiss-style.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "graphic-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.graphic-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-swiss-style.json",
-            "module": "graphic-design",
+            "guide": "graphic-design/02-SWISS-STYLE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-graphic-design-swiss-style.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.source-corpus.pebble",
+          "to": "maxim.graphic-design.american-modernism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "graphic-design",
             "guide": "graphic-design/03-AMERICAN-MODERNISM.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.graphic-design.american-modernism.pebble",
+      "id": "maxim.graphic-design.american-modernism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.american-modernism.view",
+          "to": "maxim.graphic-design.american-modernism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "graphic-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.graphic-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-american-modernism.json",
-            "module": "graphic-design",
+            "guide": "graphic-design/03-AMERICAN-MODERNISM.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-graphic-design-american-modernism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.source-corpus.pebble",
+          "to": "maxim.graphic-design.grid-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "graphic-design",
             "guide": "graphic-design/04-GRID-SYSTEMS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.graphic-design.grid-systems.pebble",
+      "id": "maxim.graphic-design.grid-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.grid-systems.view",
+          "to": "maxim.graphic-design.grid-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "graphic-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.graphic-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-grid-systems.json",
-            "module": "graphic-design",
+            "guide": "graphic-design/04-GRID-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-graphic-design-grid-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.source-corpus.pebble",
+          "to": "maxim.graphic-design.typography-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "graphic-design",
             "guide": "graphic-design/05-TYPOGRAPHY-DESIGN.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.graphic-design.typography-design.pebble",
+      "id": "maxim.graphic-design.typography-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.typography-design.view",
+          "to": "maxim.graphic-design.typography-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "graphic-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.graphic-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-typography-design.json",
-            "module": "graphic-design",
+            "guide": "graphic-design/05-TYPOGRAPHY-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-graphic-design-typography-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.source-corpus.pebble",
+          "to": "maxim.graphic-design.color-in-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "graphic-design",
             "guide": "graphic-design/06-COLOR-IN-DESIGN.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.graphic-design.color-in-design.pebble",
+      "id": "maxim.graphic-design.color-in-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.color-in-design.view",
+          "to": "maxim.graphic-design.color-in-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "graphic-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.graphic-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-color-in-design.json",
-            "module": "graphic-design",
+            "guide": "graphic-design/06-COLOR-IN-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-graphic-design-color-in-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.source-corpus.pebble",
+          "to": "maxim.graphic-design.brand-identity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "graphic-design",
             "guide": "graphic-design/07-BRAND-IDENTITY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.graphic-design.brand-identity.pebble",
+      "id": "maxim.graphic-design.brand-identity.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.brand-identity.view",
+          "to": "maxim.graphic-design.brand-identity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "graphic-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.graphic-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-brand-identity.json",
-            "module": "graphic-design",
+            "guide": "graphic-design/07-BRAND-IDENTITY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-graphic-design-brand-identity.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.source-corpus.pebble",
+          "to": "maxim.graphic-design.digital-transition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "graphic-design",
             "guide": "graphic-design/08-DIGITAL-TRANSITION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.graphic-design.digital-transition.pebble",
+      "id": "maxim.graphic-design.digital-transition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.digital-transition.view",
+          "to": "maxim.graphic-design.digital-transition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "graphic-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.graphic-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-digital-transition.json",
-            "module": "graphic-design",
+            "guide": "graphic-design/08-DIGITAL-TRANSITION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-graphic-design-digital-transition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.source-corpus.pebble",
+          "to": "maxim.graphic-design.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "graphic-design",
             "guide": "graphic-design/09-CONTEMPORARY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.graphic-design.contemporary.pebble",
+      "id": "maxim.graphic-design.contemporary.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.graphic-design.contemporary.view",
+          "to": "maxim.graphic-design.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "graphic-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.graphic-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-graphic-design-contemporary.json",
-            "module": "graphic-design",
+            "guide": "graphic-design/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-graphic-design-contemporary.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

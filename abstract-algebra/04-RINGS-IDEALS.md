@@ -165,6 +165,8 @@ NILRADICAL of R: nil(R) = rad((0)) = {a : aⁿ=0 for some n}.
 
 ## Quotient Rings
 
+A quotient of a possibly noncommutative ring uses a two-sided ideal. Absorption under multiplication on both sides makes the product of residue classes independent of their representatives [@judsonAbstractAlgebra, ch. 16].
+
 ```
 For ideal I ◁ R:
   R/I = {a+I : a ∈ R} — cosets of I in (R,+).
@@ -175,7 +177,7 @@ For ideal I ◁ R:
 
 QUOTIENT RING EXAMPLES:
   Z/nZ: the standard clock arithmetic.
-  Z[x]/(x²+1) ≅ C (adjoining a root of x²+1=−1 → complex numbers).
+  Z[x]/(x²+1) ≅ Z[i] (Gaussian integers, with integer real and imaginary parts).
   Z[x]/(2, x) ≅ F_2 (forcing 2=0 and x=0 gives just {0,1}).
   R[x]/(x²+1) ≅ C (over R, adjoin i).
   F_p[x]/(f) = GF(p^n) when f is irreducible of degree n.

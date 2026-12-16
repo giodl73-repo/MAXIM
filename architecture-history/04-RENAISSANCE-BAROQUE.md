@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+The historic centre of Florence includes Santa Maria del Fiore and
+buildings associated with Brunelleschi. The site record situates
+Renaissance work within a city built over many centuries.
+[@unescoFlorenceArchitecture].
+
 The Renaissance is first a structural problem solved (Florence Cathedral dome, 1436)
 and then a theoretical project (Vitruvius rediscovered, proportion systematized). The
 Baroque is what happens when the theory is fully internalized and the goal shifts from

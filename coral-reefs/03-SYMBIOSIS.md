@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In light-dependent reef corals, symbiotic algae provide products of photosynthesis, while the host provides shelter and access to nutrients [@noaa-coral-symbiosis].
+
 The coral-zooxanthellae partnership is one of the most consequential symbioses on Earth. It is a nutritional mutualism: the photosynthetic algae supply up to 90% of the coral's energy, and the coral provides a protected cell interior with CO₂ and dissolved inorganic nitrogen. The relationship is also catastrophically fragile — a few degrees of excess heat for a few weeks triggers its breakdown, which is the mechanism behind coral bleaching.
 
 ```

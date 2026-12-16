@@ -97,6 +97,8 @@ struct Node { parent: RefCell<Weak<Node>>, children: RefCell<Vec<Rc<Node>>> }
 
 ## Interior Mutability: Mutate Through `&T`
 
+`RefCell` checks borrowing at runtime. A conflicting `borrow_mut` panics, while `try_borrow_mut` reports the conflict as an error [@rustStdRefCell].
+
 The borrow checker forbids mutating through a shared `&T`. Interior-mutability
 types provide a **safe** hole in that rule by moving the aliasing check to
 runtime (or restricting the API).

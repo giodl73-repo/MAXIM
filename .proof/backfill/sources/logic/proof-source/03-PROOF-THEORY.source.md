@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PROOF-THEORY.md or promote .proof/backfill/sources/logic/proof-source/03-PROOF-THEORY.source.md after review"
 proof_original: "03-PROOF-THEORY.md"
+proof_repair_command: "proof backfill 03-PROOF-THEORY.md --output-source .proof/backfill/sources/logic/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -88,6 +91,11 @@ suffices. Nobody actually writes proofs in them.
 ---
 
 ## Natural Deduction (Gentzen 1935)
+
+In a Fitch-style proof, a subproof records the scope of a temporary
+assumption. For conditional introduction, derive the consequent inside
+a subproof that assumes the antecedent, then discharge that assumption
+to conclude the conditional [@forallxCalgary, chapters 16–17].
 
 Designed to match how mathematicians actually reason. Each connective has introduction
 (how to prove it) and elimination (how to use it) rules.

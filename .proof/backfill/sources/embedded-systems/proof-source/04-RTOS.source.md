@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-RTOS.md or promote .proof/backfill/sources/embedded-systems/proof-source/04-RTOS.source.md after review"
 proof_original: "04-RTOS.md"
+proof_repair_command: "proof backfill 04-RTOS.md --output-source .proof/backfill/sources/embedded-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -119,6 +122,8 @@ CPU — the whole point of an RTOS over a polling super-loop.
 ---
 
 ## The Scheduler — Fixed-Priority Preemptive
+
+Under the default FreeRTOS single-core policy, a higher-priority task that becomes ready preempts the running lower-priority task [@freertos-task-scheduling].
 
 The dominant RTOS scheduling policy. Two rules: (1) always run the
 highest-priority READY task; (2) the instant a higher-priority task becomes

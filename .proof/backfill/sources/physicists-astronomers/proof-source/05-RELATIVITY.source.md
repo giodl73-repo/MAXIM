@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-RELATIVITY.md or promote .proof/backfill/sources/physicists-astronomers/proof-source/05-RELATIVITY.source.md after review"
 proof_original: "05-RELATIVITY.md"
+proof_repair_command: "proof backfill 05-RELATIVITY.md --output-source .proof/backfill/sources/physicists-astronomers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ CONNECTION:
 ---
 
 ## Albert Einstein (1879–1955)
+
+Einstein’s 1905 special relativity paper and his short paper on mass and energy were separate publications. The Library of Congress guide lists both in its survey of the 1905 papers [@locEinstein1905].
 
 ### Who He Was
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Program: Science by Going There
 
+The Smithsonian holds an English translation by Helen Maria Williams of Humboldt’s account of his travels with Aimé Bonpland from 1799 to 1804 [@smithsonian-humboldt-bonpland].
+
 Natural history was transformed in the 18th and 19th centuries by
 systematic collection voyages. The combination of global travel,
 precise measurement, and massive specimen collection changed biology,

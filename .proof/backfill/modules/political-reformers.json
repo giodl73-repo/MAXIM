@@ -40,9 +40,10 @@
       "political-reformers/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-political-reformers-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-political-reformers-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-political-reformers-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-political-reformers-source-corpus.mdport.json",
+    "mdport_pack_sections": 208,
     "guide_packs": [
       ".mdport/packs/maxim-political-reformers-overview.mdport.json",
       ".mdport/packs/maxim-political-reformers-witness-frame.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-political-reformers-revolutionary-leaders.mdport.json",
       ".mdport/packs/maxim-political-reformers-contemporary.mdport.json"
     ],
+    "guide_pack_sections": {
+      "political-reformers/00-OVERVIEW.md": 9,
+      "political-reformers/00-WITNESS-FRAME.md": 9,
+      "political-reformers/01-ANCIENT-REFORMERS.md": 25,
+      "political-reformers/02-MEDIEVAL-EARLY-MODERN.md": 24,
+      "political-reformers/03-REVOLUTIONARY-ERA.md": 26,
+      "political-reformers/04-19TH-CENTURY-LIBERALS.md": 22,
+      "political-reformers/05-ANTI-COLONIAL.md": 22,
+      "political-reformers/06-CIVIL-RIGHTS.md": 20,
+      "political-reformers/07-DEMOCRATIC-REFORMERS.md": 18,
+      "political-reformers/08-REVOLUTIONARY-LEADERS.md": 17,
+      "political-reformers/09-CONTEMPORARY.md": 16
+    },
     "fletch_registry": ".fletch/registries/maxim-political-reformers-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

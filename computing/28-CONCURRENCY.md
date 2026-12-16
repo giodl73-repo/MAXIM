@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The Go memory model uses happens-before to describe ordering constraints on memory operations across goroutines [@computing-source-28].
+
 Concurrency correctness is hard because the interleaving of operations from multiple threads creates an exponential space of possible executions. This guide covers the formal foundations (Herlihy-Shavit territory), hardware memory models, practical synchronization primitives, and the modern concurrency abstractions used in production — from lock-free data structures to async/await.
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## Sentinel Context
 
+NIST's Cybersecurity Framework organizes cybersecurity outcomes under governance, identification, protection, detection, response, and recovery [@security-engineering-source-00].
+
 This directory is one of three in the Sentinel triad (K-Spade C-IV). The thesis: *no single point of truth, no single point of trust, no single point of failure.*
 
 ```

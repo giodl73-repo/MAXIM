@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DEEP-FOUNDATIONS.md or promote .proof/backfill/sources/geotechnical-engineering/proof-source/07-DEEP-FOUNDATIONS.source.md after review"
 proof_original: "07-DEEP-FOUNDATIONS.md"
+proof_repair_command: "proof backfill 07-DEEP-FOUNDATIONS.md --output-source .proof/backfill/sources/geotechnical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Deep Foundations: Driven Piles, Drilled Shafts, Capacity, Lateral Loads
 
 ## The Big Picture
+
+A driven pile’s axial compressive resistance can include contributions from the shaft and the toe [@fhwa-driven-pile-example].
 
 Deep foundations transfer load to soil or rock at depth, bypassing near-surface soils that are too weak, compressible, or unstable to support the structure. The mechanism is either end bearing (load transferred to strong material at pile tip) or skin friction (load transferred along the pile shaft through interface shear) or — usually — both.
 

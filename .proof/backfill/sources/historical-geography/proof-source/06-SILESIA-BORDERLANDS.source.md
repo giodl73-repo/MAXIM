@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SILESIA-BORDERLANDS.md or promote .proof/backfill/sources/historical-geography/proof-source/06-SILESIA-BORDERLANDS.source.md after review"
 proof_original: "06-SILESIA-BORDERLANDS.md"
+proof_repair_command: "proof backfill 06-SILESIA-BORDERLANDS.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Silesia & the Central European Borderlands
 
 ## Why This Region Is the Feudal Mechanics Heartland
+
+In 1742, the Habsburg monarchy ceded most of Silesia to Prussia while retaining districts in the southwest [@historical-geography-source-06].
 
 Central European micro-territories — Silesia, Pomerania, Brandenburg, Lusatia, Meissen, Thuringia, the Palatinates, the Alpine lands — are where feudal mechanics play out in maximum density. Every rule about inheritance, sub-infeudation, title transfer, dynastic extinction, and Habsburg accumulation has its best example here.
 

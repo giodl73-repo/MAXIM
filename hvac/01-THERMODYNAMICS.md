@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A refrigerator’s coefficient of performance divides heat removed from the cold space by the work input. For heating, the numerator is the heat delivered to the warm space [@openstax-refrigerators-and-heat-pumps].
+
 Before selecting any equipment, you need to know the load — how many BTU/hr must be
 moved under design conditions. That requires understanding how heat moves through the
 building envelope and what drives that movement.

@@ -134,6 +134,8 @@ BY CONTENT TYPE:
 
 ## The Attention Economy: Core Model
 
+Goldhaber argued that attention becomes scarce as online information grows more abundant. This is an account of competition for people’s attention, which can inform analysis of how digital publishers and platforms compete for audiences [@goldhaber-attention-economy].
+
 ```
 ATTENTION ECONOMY MECHANICS
 =============================

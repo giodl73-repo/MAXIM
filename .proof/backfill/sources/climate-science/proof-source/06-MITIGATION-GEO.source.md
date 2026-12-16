@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MITIGATION-GEO.md or promote .proof/backfill/sources/climate-science/proof-source/06-MITIGATION-GEO.source.md after review"
 proof_original: "06-MITIGATION-GEO.md"
+proof_repair_command: "proof backfill 06-MITIGATION-GEO.md --output-source .proof/backfill/sources/climate-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -367,6 +370,8 @@ high energy density, zero-operational-carbon. Current context:
 ---
 
 ## 5. Carbon Dioxide Removal (CDR)
+
+In pathways that reach net-zero CO₂, carbon dioxide removal balances residual emissions that are especially difficult to eliminate. The amount of removal needed depends on how deeply and quickly emissions are reduced [@ipcc-ar6-wgiii-summary, C.11.4 and C.11.5].
 
 All credible 1.5-2°C scenarios require both emission reductions AND CDR.
 The math: cumulative CO₂ already in atmosphere requires removal; residual emissions

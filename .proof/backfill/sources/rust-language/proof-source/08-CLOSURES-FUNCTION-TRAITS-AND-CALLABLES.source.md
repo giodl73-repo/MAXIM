@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CLOSURES-FUNCTION-TRAITS-AND-CALLABLES.md or promote .proof/backfill/sources/rust-language/proof-source/08-CLOSURES-FUNCTION-TRAITS-AND-CALLABLES.source.md after review"
 proof_original: "08-CLOSURES-FUNCTION-TRAITS-AND-CALLABLES.md"
+proof_repair_command: "proof backfill 08-CLOSURES-FUNCTION-TRAITS-AND-CALLABLES.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/08-CLOSURES-FUNCTION-TRAITS-AND-CALLABLES.md
 canonical_path: rust-language/08-CLOSURES-FUNCTION-TRAITS-AND-CALLABLES.md
-backsource_ids: [proof-backfill:rust-language:08-closures-function-traits-and-callables]
+backsource_ids: [proof-backfill:rust-language:08-closures-function-traits-and-callables, git-history:rust-language:08-closures-function-traits-and-callables]
 concepts: [closures, capture modes, Fn, FnMut, FnOnce, move closures, function pointers, callbacks, higher-order functions]
 root_concepts: [closures]
 index_roles: [guide]
@@ -93,6 +96,8 @@ one in a struct. Without `move`, the closure borrows locals that will be dropped
 and the borrow checker rejects it.
 
 ## The Three Traits and Why They Form a Hierarchy
+
+Every closure implements `FnOnce`. A closure that neither moves out of nor mutates its captures can also implement `Fn`, including when the closure acquired those captures through `move` [@rustRefClosures].
 
 - **`Fn`** — callable through `&self`; the call does not require moving out of
   or exclusively borrowing the closure environment. It may still perform side

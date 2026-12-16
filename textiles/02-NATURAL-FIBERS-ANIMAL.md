@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Protein Chemistry
 
+A silk filament contains fibroin coated with a second protein called sericin [@textiles-source-02].
+
 ```
 ALL ANIMAL FIBERS = PROTEIN POLYMER
 +------------------------------------------------------------------+

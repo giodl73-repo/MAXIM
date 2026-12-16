@@ -173,6 +173,8 @@ ELDER FUTHARK USES
 
 ## Younger Futhark: The Viking Age Script
 
+The Younger Futhark used in the Viking Age contained sixteen characters. It followed the earlier twenty-four-character futhark [@copenhagenRunology].
+
 ### The Reduction Paradox
 
 ```

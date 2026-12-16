@@ -47,9 +47,10 @@
       "historical-geography/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-historical-geography-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-historical-geography-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-historical-geography-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-historical-geography-source-corpus.mdport.json",
+    "mdport_pack_sections": 322,
     "guide_packs": [
       ".mdport/packs/maxim-historical-geography-overview.mdport.json",
       ".mdport/packs/maxim-historical-geography-feudal-mechanics.mdport.json",
@@ -70,6 +71,26 @@
       ".mdport/packs/maxim-historical-geography-americas-pre-columbian.mdport.json",
       ".mdport/packs/maxim-historical-geography-ottoman-rise.mdport.json"
     ],
+    "guide_pack_sections": {
+      "historical-geography/00-OVERVIEW.md": 14,
+      "historical-geography/01-FEUDAL-MECHANICS.md": 17,
+      "historical-geography/02-TITLE-GLOSSARY.md": 35,
+      "historical-geography/03-WESTERN-EUROPE.md": 19,
+      "historical-geography/04-HOLY-ROMAN-EMPIRE.md": 13,
+      "historical-geography/05-SCANDINAVIA-NORSE.md": 16,
+      "historical-geography/06-SILESIA-BORDERLANDS.md": 13,
+      "historical-geography/07-EASTERN-EUROPE.md": 18,
+      "historical-geography/08-BYZANTINE-EMPIRE.md": 14,
+      "historical-geography/09-ISLAMIC-CALIPHATES.md": 14,
+      "historical-geography/10-RUSSIA-RUTHENIAN.md": 14,
+      "historical-geography/11-MONGOL-EMPIRE.md": 17,
+      "historical-geography/12-CRUSADES-LEVANT.md": 23,
+      "historical-geography/13-AFRICA-KINGDOMS.md": 18,
+      "historical-geography/14-SOUTH-ASIA-MEDIEVAL.md": 21,
+      "historical-geography/15-EAST-ASIA-FEUDAL.md": 16,
+      "historical-geography/16-AMERICAS-PRE-COLUMBIAN.md": 21,
+      "historical-geography/17-OTTOMAN-RISE.md": 19
+    },
     "fletch_registry": ".fletch/registries/maxim-historical-geography-source-corpus.json"
   },
   "source_custody": {
@@ -78,7 +99,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 18 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 18 guides; Git provenance is recorded for 18 guides and pending for 0.",
+      "All 18 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -269,7 +291,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

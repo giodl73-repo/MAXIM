@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-STOCHASTIC-PROCESSES.md or promote .proof/backfill/sources/probability-statistics/proof-source/04-STOCHASTIC-PROCESSES.source.md after review"
 proof_original: "04-STOCHASTIC-PROCESSES.md"
+proof_repair_command: "proof backfill 04-STOCHASTIC-PROCESSES.md --output-source .proof/backfill/sources/probability-statistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -179,7 +182,9 @@ The measure-theoretic setup for processes:
 
 ## Poisson Process
 
-The canonical counting process:
+The homogeneous Poisson process has a constant rate and independent counts
+over disjoint time intervals. For a positive rate, successive interarrival
+times are independent exponentials with that rate [@gallagerPoisson, ch. 2].
 
 ```
   N(t) = number of events in [0, t]
@@ -188,7 +193,7 @@ The canonical counting process:
 
   1. INCREMENTS:
      N(0) = 0
-     Independent increments: N(t+s) - N(t) independent of N(t)
+     Independent increments: counts in disjoint time intervals are independent
      Stationary: N(t+s) - N(t) ~ Poisson(lambda s)
 
   2. WAITING TIMES:

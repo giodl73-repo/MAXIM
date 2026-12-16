@@ -85,6 +85,8 @@ parallel analysis implementation.
 
 ## rustdoc and rustfmt: Documents and Syntax
 
+Rustdoc can extract Rust examples from documentation and run them as tests. A `no_run` example is checked by the compiler without executing its body [@rustdocDocumentationTests].
+
 `rustdoc` is not a Markdown scraper. It runs enough of the compiler front end to
 understand items, names, cfgs, types, intra-doc links, visibility, and examples.
 Doctests are compiled and run as tests; a code block in an API comment can fail

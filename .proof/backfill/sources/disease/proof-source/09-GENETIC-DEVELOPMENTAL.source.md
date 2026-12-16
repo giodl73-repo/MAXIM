@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-GENETIC-DEVELOPMENTAL.md or promote .proof/backfill/sources/disease/proof-source/09-GENETIC-DEVELOPMENTAL.source.md after review"
 proof_original: "09-GENETIC-DEVELOPMENTAL.md"
+proof_repair_command: "proof backfill 09-GENETIC-DEVELOPMENTAL.md --output-source .proof/backfill/sources/disease/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 09 — Genetic & Developmental Disease
 
 ## Chromosomal Abnormalities, Inheritance Patterns, Single-Gene Disorders, Birth Defects
+
+Some genetic conditions result from a new variant and can occur without a family history of that condition [@disease-source-09].
 
 ---
 

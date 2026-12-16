@@ -6,7 +6,10 @@
 
 ## Grain Growing Zones
 
-Five grains feed the world: wheat, rice, maize, barley, and sorghum. Their ranges are set by temperature and moisture — each grain occupies a distinct latitude-climate band.
+This plate compares broad growing regions for wheat, rice, maize, barley,
+and sorghum. The regions overlap. For local planting and harvest seasons,
+use the FAO Crop Calendar to look up the crop and agroecological zone
+[@faoCropCalendar].
 
 <svg viewBox="-185 -90 370 180" width="960" height="480" xmlns="http://www.w3.org/2000/svg" style="background:#faf8f5; font-family: Georgia, serif;">
 
@@ -348,7 +351,7 @@ What you drink depends on what grows where you live.
 
 ## Cross-References
 
-- **Spread of agriculture** → [atlas/22-SPREAD-OF-AGRICULTURE.md](22-SPREAD-OF-AGRICULTURE.md) *(planned)*
+- [Spread of agriculture](../archaeology/04-PREHISTORY.md)
 - **Soils** → [atlas/03-WORLD-SOILS.md](03-WORLD-SOILS.md)
 - **Biomes** → [atlas/05-GLOBAL-BIOMES.md](05-GLOBAL-BIOMES.md)
 - **Agriculture** → [agriculture/](../agriculture/00-OVERVIEW.md)

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SOURCE-CODING.md or promote .proof/backfill/sources/information-theory/proof-source/02-SOURCE-CODING.source.md after review"
 proof_original: "02-SOURCE-CODING.md"
+proof_repair_command: "proof backfill 02-SOURCE-CODING.md --output-source .proof/backfill/sources/information-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -48,6 +51,8 @@ updated: null
 ---
 
 ## Kraft Inequality
+
+The Kraft inequality characterizes which sets of lengths can be realized by a binary prefix code [@mit-information-theory-2010].
 
 For a uniquely decodable (UD) code with D-ary alphabet and codeword lengths l_1,...,l_n:
 

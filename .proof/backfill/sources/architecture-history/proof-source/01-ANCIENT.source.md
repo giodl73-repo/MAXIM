@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANCIENT.md or promote .proof/backfill/sources/architecture-history/proof-source/01-ANCIENT.source.md after review"
 proof_original: "01-ANCIENT.md"
+proof_repair_command: "proof backfill 01-ANCIENT.md --output-source .proof/backfill/sources/architecture-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Ancient Architecture — Egypt, Greece, Rome
 
 ## The Big Picture
+
+The Pantheon, the Roman forums, and Trajan's Column survive within the
+historic centre of Rome. They give readers distinct examples of Roman
+architecture and public monuments.
+[@unescoRomeArchitecture].
 
 Three civilizations, three structural strategies, three worldviews encoded in stone.
 The thread connecting them: how do you create an impressive interior space using

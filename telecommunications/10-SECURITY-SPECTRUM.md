@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+ITU rules classify interference as harmful when it endangers a safety service or seriously degrades, obstructs, or repeatedly interrupts a compliant radio service [@telecommunications-source-10].
+
 Wireless communications are inherently broadcast — anyone with a receiver can hear them.
 Spectrum security encompasses protecting confidentiality, preventing jamming, ensuring
 GPS integrity, and the frontier of cognitive radio and quantum comms.

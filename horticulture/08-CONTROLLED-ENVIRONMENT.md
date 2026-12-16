@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Light is one input in controlled-environment growing. Temperature, humidity, carbon dioxide, water, and nutrients also affect plant growth [@mu-cea-grow-lights].
+
 Controlled environment agriculture (CEA) is the application of engineering systems to manage all or most of the variables that affect plant growth. It represents the convergence of horticulture, HVAC, electrical engineering, and information systems.
 
 ```

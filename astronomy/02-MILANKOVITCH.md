@@ -24,6 +24,8 @@ updated: null
 
 ## 1. The Full Picture — Three Parameters, Three Timescales
 
+The orientation of Earth’s spin axis and the orientation of its elliptical orbit both change. Together they shift the season of closest approach to the Sun, on a cycle averaging about 23,000 years [@nasaMilankovitch].
+
 ```
   THE THREE ORBITAL PARAMETERS THAT DRIVE CLIMATE
 

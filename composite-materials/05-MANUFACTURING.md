@@ -300,6 +300,8 @@ Closed mold process: inject resin into closed mold containing dry fiber preform.
 
 ## Automated Fiber Placement (AFP) and ATL
 
+Automated fiber placement builds a laminate layer by layer by placing prepreg tows along programmed paths. NASA identifies gaps and overlaps between adjacent tows as defects that can be assessed during the process [@nasa-afp-calibration].
+
 AFP and Automated Tape Laying (ATL) are CNC machine methods for large structure layup.
 
 ```

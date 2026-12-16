@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-INFORMATION-RETRIEVAL.md or promote .proof/backfill/sources/library-information-science/proof-source/05-INFORMATION-RETRIEVAL.source.md after review"
 proof_original: "05-INFORMATION-RETRIEVAL.md"
+proof_repair_command: "proof backfill 05-INFORMATION-RETRIEVAL.md --output-source .proof/backfill/sources/library-information-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/05-INFORMATION-RETRIEVAL.md
 canonical_path: library-information-science/05-INFORMATION-RETRIEVAL.md
-backsource_ids: [proof-backfill:library-information-science:05-retrieval, git-history:library-information-science:05-retrieval]
+backsource_ids: [proof-backfill:library-information-science:05-information-retrieval, git-history:library-information-science:05-information-retrieval]
 concepts: [information retrieval, Boolean retrieval, ranked retrieval, precision, recall, relevance, TF-IDF, BM25, inverted index, vector space model]
 root_concepts: [information retrieval]
 index_roles: [guide]
@@ -64,6 +67,8 @@ them into a set; ranked retrieval weights and sums them into a score.
 ---
 
 ## The Inverted Index
+
+An inverted index maps terms to postings lists that identify the documents containing those terms [@lis-stanford-ir].
 
 The substrate of all retrieval. For each term, store the list of documents
 containing it (the postings list). A query touches only the terms it mentions, not

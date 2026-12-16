@@ -21,6 +21,8 @@ updated: null
 
 ## Copper, PEX, PVC, CPVC, Cast Iron — Properties, Ratings, Applications
 
+NSF/ANSI 61 sets health-effects criteria for contaminants that components and materials can contribute to drinking water [@plumbing-source-02].
+
 ## The Selection Matrix
 
 ```

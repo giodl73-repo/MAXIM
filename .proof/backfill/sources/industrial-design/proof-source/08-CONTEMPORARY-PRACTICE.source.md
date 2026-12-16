@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CONTEMPORARY-PRACTICE.md or promote .proof/backfill/sources/industrial-design/proof-source/08-CONTEMPORARY-PRACTICE.source.md after review"
 proof_original: "08-CONTEMPORARY-PRACTICE.md"
+proof_repair_command: "proof backfill 08-CONTEMPORARY-PRACTICE.md --output-source .proof/backfill/sources/industrial-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -71,6 +74,8 @@ also produces specific aesthetic tendencies and new failure modes.
 ---
 
 ## Parametric and Computational Design
+
+Named parameters and equations can drive dimensions and quantities in a model. Changing an input updates the features that depend on it [@autodesk-fusion-parameters].
 
 **Parametric design:** Designs defined not as fixed geometry but as relationships between
 parameters. Change a parameter (wall thickness, hole diameter, mounting distance) and the

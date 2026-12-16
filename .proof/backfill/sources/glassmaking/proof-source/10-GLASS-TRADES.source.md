@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-GLASS-TRADES.md or promote .proof/backfill/sources/glassmaking/proof-source/10-GLASS-TRADES.source.md after review"
 proof_original: "10-GLASS-TRADES.md"
+proof_repair_command: "proof backfill 10-GLASS-TRADES.md --output-source .proof/backfill/sources/glassmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -167,6 +170,8 @@ FLAMEWORK APPLICATIONS:
 ---
 
 ## Glazier
+
+The U.S. Bureau of Labor Statistics describes glaziers as workers who install glass in building fixtures such as windows and skylights. Their duties can include removing existing glass and fitting new panes into prepared frames [@blsGlaziers].
 
 ```
 GLAZIER — FLAT GLASS INSTALLATION

@@ -60,6 +60,8 @@ updated: null
 
 ## 2. The Solar Nebula — Disk Formation and Structure
 
+Rock and metal can condense at higher temperatures than water ice. In the solar nebula model, this let icy solids contribute to the material available for accretion in cooler parts of the disk [@openstaxSolarSystemFormation].
+
 ### 2.1 Collapse and Angular Momentum
 
 A molecular cloud core (T ~ 10 K, n ~ 10⁴ cm⁻³) collapses when its Jeans mass is exceeded:

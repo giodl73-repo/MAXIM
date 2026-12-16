@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-HISTORICAL-CORDAGE.md or promote .proof/backfill/sources/rope-cordage/proof-source/06-HISTORICAL-CORDAGE.source.md after review"
 proof_original: "06-HISTORICAL-CORDAGE.md"
+proof_repair_command: "proof backfill 06-HISTORICAL-CORDAGE.md --output-source .proof/backfill/sources/rope-cordage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Historical Cordage: Ancient Egypt, Inca Quipu, Viking Rigging, Sailmaking
 
 ## The Historical Landscape
+
+Inka khipus used knotted cords of cotton or alpaca fiber to record information [@rope-cordage-source-06].
 
 Rope is the oldest manufactured composite material. Every major civilization independently developed spinning and twisting techniques. The fundamental constraint — only plant and animal fibers available until 1938 — shaped everything: the maximum strength achievable, the maintenance requirements, and the strategic importance of fiber supply.
 

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-application-blueprints/15-blueprint-selection-and-evolution.source-record.md
 canonical_path: .proof/backfill/sources/rust-application-blueprints/15-blueprint-selection-and-evolution.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-application-blueprints:15-blueprint-selection-and-evolution]
 concepts: [architecture selection, blueprint evolution, exit criteria, modular monolith, migration, rollback, decision record]
 root_concepts: [rust-application-blueprints]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `6` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

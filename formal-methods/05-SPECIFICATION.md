@@ -59,6 +59,8 @@ verification: it is design clarity and communication.
 
 ## TLA+: Temporal Logic of Actions
 
+A typical TLA+ specification distinguishes the predicate for initial states from the action describing allowed transitions [@lamport-specifying-systems].
+
 TLA+ (Leslie Lamport, 1994) is the dominant formal specification language for
 distributed systems. The design philosophy: distributed systems ARE state machines,
 so describe them as state machines using mathematics.

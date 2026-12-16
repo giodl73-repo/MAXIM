@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-INVESTIGATIVE.md or promote .proof/backfill/sources/journalism/proof-source/05-INVESTIGATIVE.source.md after review"
 proof_original: "05-INVESTIGATIVE.md"
+proof_repair_command: "proof backfill 05-INVESTIGATIVE.md --output-source .proof/backfill/sources/journalism/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ INVESTIGATIVE vs. BEAT JOURNALISM
 ---
 
 ## Document-First vs. Source-First Methodology
+
+Records can help reporters test each part of an investigation by corroborating, challenging, or adding context to what sources say [@journalism-gijn-sources].
 
 ```
 TWO INVESTIGATIVE STARTING POINTS

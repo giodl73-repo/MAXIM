@@ -21,6 +21,8 @@ updated: null
 
 ## The Industrial Landscape
 
+OSHA requires covered fiber-rope slings to carry legible markings showing rated capacity for the hitch and angle, fiber type, and number of legs when applicable [@rope-cordage-source-08].
+
 Industrial rope use spans lifting, tree work, rescue, and mining. Each has a governing standard and specific capacity requirements. The unifying principle: conservative safety factors because the consequences of failure (dropped loads, fallen workers) are irreversible.
 
 ```

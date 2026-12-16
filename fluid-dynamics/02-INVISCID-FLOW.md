@@ -49,6 +49,8 @@ INVISCID FLOW — CONCEPTUAL STRUCTURE
 
 ## Euler Equations
 
+The Euler equations omit viscous effects while retaining the continuity and momentum equations. They still describe acceleration caused by pressure gradients [@nasa-euler-equations].
+
 **Incompressible inviscid** (μ = 0):
 
     ∂**v**/∂t + (**v**·∇)**v** = −(1/ρ)∇p + **g**

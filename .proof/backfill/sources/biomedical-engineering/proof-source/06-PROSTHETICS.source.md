@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PROSTHETICS.md or promote .proof/backfill/sources/biomedical-engineering/proof-source/06-PROSTHETICS.source.md after review"
 proof_original: "06-PROSTHETICS.md"
+proof_repair_command: "proof backfill 06-PROSTHETICS.md --output-source .proof/backfill/sources/biomedical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ with pattern recognition control, and is advancing toward direct neural integrat
 ---
 
 ## Amputation Levels and Biomechanical Implications
+
+The VA and DoD guideline considers amputation level alongside individual rehabilitation goals and outcomes [@va-dod-lower-limb-amputation].
 
 ### Amputation Level Classification
 

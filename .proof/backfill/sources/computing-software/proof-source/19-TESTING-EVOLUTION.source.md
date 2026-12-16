@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 19-TESTING-EVOLUTION.md or promote .proof/backfill/sources/computing-software/proof-source/19-TESTING-EVOLUTION.source.md after review"
 proof_original: "19-TESTING-EVOLUTION.md"
+proof_repair_command: "proof backfill 19-TESTING-EVOLUTION.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 19 — The Evolution of Testing
 
 ## The Arc
+
+Integration tests occupy the middle layer of the test pyramid, between unit and end-to-end tests [@computing-source-18].
 
 ```
 Testing has evolved through five distinct eras.

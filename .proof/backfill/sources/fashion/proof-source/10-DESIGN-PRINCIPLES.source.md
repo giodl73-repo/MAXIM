@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-DESIGN-PRINCIPLES.md or promote .proof/backfill/sources/fashion/proof-source/10-DESIGN-PRINCIPLES.source.md after review"
 proof_original: "10-DESIGN-PRINCIPLES.md"
+proof_repair_command: "proof backfill 10-DESIGN-PRINCIPLES.md --output-source .proof/backfill/sources/fashion/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ Every garment is a solution to a constraint-satisfaction problem. The body is th
 ---
 
 ## Silhouette — The Primary Signal
+
+Dior’s 1947 collection shows how rounded shoulders, a narrowed waist, and a fuller skirt can work together to reshape a garment’s outline [@museo-traje-dior-new-look].
 
 Silhouette is the outline of the garment on the body when seen in profile or at distance. It is the first thing the eye reads — before color, before fabric, before any detail. A designer who controls silhouette controls the conversation.
 

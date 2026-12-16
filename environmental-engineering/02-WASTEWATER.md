@@ -54,6 +54,8 @@ treatment train must be designed to meet them.
 
 ## Wastewater Characterization
 
+The federal secondary treatment regulation uses five-day biochemical oxygen demand, suspended solids, and pH to describe minimum effluent quality under 40 CFR 133.102 [@cfr-secondary-treatment].
+
 Before sizing any unit process, quantify what you are treating.
 
 ```

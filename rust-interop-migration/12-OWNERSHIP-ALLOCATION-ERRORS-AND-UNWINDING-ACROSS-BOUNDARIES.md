@@ -50,6 +50,8 @@ Make the state machine explicit at the API.
 
 ## Four Ownership Patterns
 
+When a native object has a library-specific allocation and release pair, preserve that pair across language bindings. Expose the release operation alongside the acquisition API so each caller knows which side owns cleanup [@rustNomiconFfi].
+
 | Pattern | Contract | Best use |
 |---------|----------|----------|
 | Call-scoped borrow | Pointer valid and immutable/mutable only during call | Inputs and small synchronous outputs |

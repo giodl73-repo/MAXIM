@@ -49,6 +49,8 @@ tag, or successful pipeline is not the release subject.
 
 ## 1. Freeze the Decision Scope
 
+Identify the artifact by digest and tie build provenance to that identity. That preserves the scope of the release decision when a later build has the same version label [@slsaProvenance11].
+
 Record:
 
 - source revision and repository identity;

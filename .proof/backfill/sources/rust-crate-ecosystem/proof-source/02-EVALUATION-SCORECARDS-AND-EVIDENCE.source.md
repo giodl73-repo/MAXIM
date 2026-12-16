@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-EVALUATION-SCORECARDS-AND-EVIDENCE.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/02-EVALUATION-SCORECARDS-AND-EVIDENCE.source.md after review"
 proof_original: "02-EVALUATION-SCORECARDS-AND-EVIDENCE.md"
+proof_repair_command: "proof backfill 02-EVALUATION-SCORECARDS-AND-EVIDENCE.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/02-EVALUATION-SCORECARDS-AND-EVIDENCE.md
 canonical_path: rust-crate-ecosystem/02-EVALUATION-SCORECARDS-AND-EVIDENCE.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:02-evaluation-scorecards-evidence]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:02-evaluation-scorecards-evidence, git-history:rust-crate-ecosystem:02-evaluation-scorecards-evidence]
 concepts: [crate evaluation, scorecard, dependency evidence, adoption decision, executable spike]
 root_concepts: [dependency evaluation]
 index_roles: [guide, root-concept]
@@ -91,6 +94,8 @@ weighted score = sum(score[1..5] * weight) / sum(weight)
 Keep the raw notes. A final `4.2` without evidence links is false precision.
 
 ## Evidence Ledger
+
+Use `cargo tree -e features` to inspect why features are enabled. Record the target and feature options with that output so the evidence can be reproduced [@cargoTreeCommand].
 
 For each material claim, retain its type and date.
 

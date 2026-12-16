@@ -25,6 +25,8 @@ PostgreSQL is the de facto standard for open-source relational databases. It ext
 
 ## DIALECT SNAPSHOT
 
+PostgreSQL stores `json` as input text and `jsonb` in a decomposed binary representation that supports indexing [@ql-postgres-json].
+
 | Attribute | Value |
 |-----------|-------|
 | Origin | UC Berkeley POSTGRES (1986) → PostgreSQL (1996) |

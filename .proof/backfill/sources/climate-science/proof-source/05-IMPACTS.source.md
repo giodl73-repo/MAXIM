@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-IMPACTS.md or promote .proof/backfill/sources/climate-science/proof-source/05-IMPACTS.source.md after review"
 proof_original: "05-IMPACTS.md"
+proof_repair_command: "proof backfill 05-IMPACTS.md --output-source .proof/backfill/sources/climate-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ RISK FRAMING:
 ---
 
 ## Sea Level Rise
+
+Ocean warming expands seawater, and loss of land ice adds water to the ocean. Both have contributed to the observed rise in global mean sea level [@ipcc-ar6-wgi-summary, A.4.3].
 
 ```
   TWO COMPONENTS:

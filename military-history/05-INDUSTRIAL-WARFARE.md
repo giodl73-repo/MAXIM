@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: The Industrial Military Revolution
 
+Railways and river transport helped move people, equipment, and supplies during the American Civil War [@military-history-source-05].
+
 ```
 +------------------------------------------------------------------+
 |           INDUSTRIAL WARFARE: SEQUENTIAL DISRUPTIONS             |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RANKEAN-POSITIVISM.md or promote .proof/backfill/sources/historiography/proof-source/03-RANKEAN-POSITIVISM.source.md after review"
 proof_original: "03-RANKEAN-POSITIVISM.md"
+proof_repair_command: "proof backfill 03-RANKEAN-POSITIVISM.md --output-source .proof/backfill/sources/historiography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ RANKEAN REVOLUTION
 ---
 
 ## Leopold von Ranke (1795-1886)
+
+Ranke’s library offers evidence of how he assembled and assessed historical sources to pursue his ideal of objective history [@muir-ranke-library].
 
 ```
 RANKE'S FAMOUS FORMULA

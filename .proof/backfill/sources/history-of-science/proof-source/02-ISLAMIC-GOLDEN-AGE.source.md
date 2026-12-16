@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ISLAMIC-GOLDEN-AGE.md or promote .proof/backfill/sources/history-of-science/proof-source/02-ISLAMIC-GOLDEN-AGE.source.md after review"
 proof_original: "02-ISLAMIC-GOLDEN-AGE.md"
+proof_repair_command: "proof backfill 02-ISLAMIC-GOLDEN-AGE.md --output-source .proof/backfill/sources/history-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -120,6 +123,8 @@ Diophantus's arithmetic --> al-Khwarizmi's algebra
 ---
 
 ## Layer 2: al-Khwarizmi — Algebra and the Algorithmic Tradition
+
+The Library of Congress provides a copy of al-Khwarizmi's treatise on calculation by completion and balancing. Distinguish the early medieval composition from the later witness that preserves it [@locAlKhwarizmiAlgebra].
 
 ### Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala
 

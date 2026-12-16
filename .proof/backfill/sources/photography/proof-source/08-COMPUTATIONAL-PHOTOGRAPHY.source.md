@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-COMPUTATIONAL-PHOTOGRAPHY.md or promote .proof/backfill/sources/photography/proof-source/08-COMPUTATIONAL-PHOTOGRAPHY.source.md after review"
 proof_original: "08-COMPUTATIONAL-PHOTOGRAPHY.md"
+proof_repair_command: "proof backfill 08-COMPUTATIONAL-PHOTOGRAPHY.md --output-source .proof/backfill/sources/photography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,10 @@ COMPUTATIONAL PHOTOGRAPHY — TAXONOMY:
 ---
 
 ## HDR — High Dynamic Range
+
+Debevec and Malik use differently exposed photographs of a scene to estimate
+the imaging response and recover a relative radiance map. Tone mapping that
+map for display is a separate step [@debevecMalik1997Hdr].
 
 ### Capture
 

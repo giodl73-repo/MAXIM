@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ITERATORS-GENERICS-DISPATCH-INLINING-AND-CODEGEN.md or promote .proof/backfill/sources/rust-performance/proof-source/06-ITERATORS-GENERICS-DISPATCH-INLINING-AND-CODEGEN.source.md after review"
 proof_original: "06-ITERATORS-GENERICS-DISPATCH-INLINING-AND-CODEGEN.md"
+proof_repair_command: "proof backfill 06-ITERATORS-GENERICS-DISPATCH-INLINING-AND-CODEGEN.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/06-ITERATORS-GENERICS-DISPATCH-INLINING-AND-CODEGEN.md
 canonical_path: rust-performance/06-ITERATORS-GENERICS-DISPATCH-INLINING-AND-CODEGEN.md
-backsource_ids: [proof-backfill:rust-performance:06-iterators-generics-dispatch-inlining-and-codegen]
+backsource_ids: [proof-backfill:rust-performance:06-iterators-generics-dispatch-inlining-and-codegen, git-history:rust-performance:06-iterators-generics-dispatch-inlining-and-codegen]
 concepts: [iterators, generics, dispatch, inlining, monomorphization, code generation, code size]
 root_concepts: [rust code generation]
 index_roles: [guide, root-concept]
@@ -77,6 +80,8 @@ Avoid "rewrite iterators as loops" as a policy. Rewrite only when measurement an
 code inspection show a material issue.
 
 ## Bounds Checks
+
+Iteration over a slice avoids indexing it manually. If indexing is needed, bounds checks may be eliminated when the compiler can prove the index is valid. Check the emitted code before counting on that optimization [@perfBookBounds].
 
 The compiler removes checks when it proves indices are in range. Slice iteration
 usually communicates this well:

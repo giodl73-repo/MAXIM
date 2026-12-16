@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-STRANGLER-ROLLOUT-ROLLBACK-AND-EXIT.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/15-STRANGLER-ROLLOUT-ROLLBACK-AND-EXIT.source.md after review"
 proof_original: "15-STRANGLER-ROLLOUT-ROLLBACK-AND-EXIT.md"
+proof_repair_command: "proof backfill 15-STRANGLER-ROLLOUT-ROLLBACK-AND-EXIT.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/15-STRANGLER-ROLLOUT-ROLLBACK-AND-EXIT.md
 canonical_path: rust-interop-migration/15-STRANGLER-ROLLOUT-ROLLBACK-AND-EXIT.md
-backsource_ids: [proof-backfill:rust-interop-migration:15-strangler-rollout-rollback-exit]
+backsource_ids: [proof-backfill:rust-interop-migration:15-strangler-rollout-rollback-exit, git-history:rust-interop-migration:15-strangler-rollout-rollback-exit]
 concepts: [strangler migration, progressive rollout, rollback, observability, shadow traffic, semantic diff, exit criteria]
 root_concepts: [strangler migration]
 index_roles: [guide, root-concept]
@@ -53,6 +56,8 @@ not an exit criterion.
 ```
 
 ## Phase Gates
+
+Use staged routing to move one part of the system at a time. Define which traffic is eligible and keep the old route available until the new path meets the exit criteria [@fowlerStrangler].
 
 | Phase | Rust authority | Required gate |
 |-------|----------------|---------------|

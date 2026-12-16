@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MODERN-COSMOLOGY.md or promote .proof/backfill/sources/physicists-astronomers/proof-source/09-MODERN-COSMOLOGY.source.md after review"
 proof_original: "09-MODERN-COSMOLOGY.md"
+proof_repair_command: "proof backfill 09-MODERN-COSMOLOGY.md --output-source .proof/backfill/sources/physicists-astronomers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -404,6 +407,8 @@ APPLICATION:
 ---
 
 ## Vera Rubin (1928–2016)
+
+Rubin and Ford’s 1970 study used spectra of emission regions to obtain velocities in Andromeda and compared its optical rotation curve with existing 21-centimeter measurements [@rubinFordAndromeda].
 
 ### Who She Was
 

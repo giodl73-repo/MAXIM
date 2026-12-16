@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Ongoing analysis of surveillance data helps public health teams identify unusual changes and monitor trends over time [@public-health-source-02].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    DISEASE SURVEILLANCE ECOSYSTEM                           │

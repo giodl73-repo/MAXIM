@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MARKETS.md or promote .proof/backfill/sources/electrical-grid/proof-source/08-MARKETS.source.md after review"
 proof_original: "08-MARKETS.md"
+proof_repair_command: "proof backfill 08-MARKETS.md --output-source .proof/backfill/sources/electrical-grid/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -96,6 +99,8 @@ PRE-DEREGULATION (1990):              POST-DEREGULATION (2000+):
 ---
 
 ## ISOs and RTOs: The Market Operators
+
+In areas with organized wholesale markets, the grid operator schedules power in the day-ahead market and adjusts dispatch as conditions change in real time [@ferc-understanding-energy-markets].
 
 ```
 US ISO/RTO MAP:

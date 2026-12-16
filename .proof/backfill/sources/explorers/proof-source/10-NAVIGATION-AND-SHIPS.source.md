@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-NAVIGATION-AND-SHIPS.md or promote .proof/backfill/sources/explorers/proof-source/10-NAVIGATION-AND-SHIPS.source.md after review"
 proof_original: "10-NAVIGATION-AND-SHIPS.md"
+proof_repair_command: "proof backfill 10-NAVIGATION-AND-SHIPS.md --output-source .proof/backfill/sources/explorers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ THE TECHNOLOGY STACK OF EXPLORATION
 ---
 
 ## Part I: Navigation
+
+A marine timekeeper preserves the time at a reference meridian. Comparing it with local time at sea gives a difference that can be converted into longitude [@rmg-harrison-timekeepers].
 
 ### The Core Problem
 

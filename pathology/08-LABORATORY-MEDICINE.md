@@ -83,6 +83,8 @@ they name a real standard, attributed and dated.*
 
 ## The Big Picture: A Result Is a Manufactured Product With a Tolerance
 
+Laboratory testing spans specimen collection and handling, measurement, and result authorization and reporting [@pathology-source-08].
+
 The novice mental model is "blood goes in a machine → a true number comes out." The
 expert model is a **manufacturing pipeline with an error budget**: a result is a
 *product* assembled through many stages, each of which adds variability, and it ships

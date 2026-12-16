@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-POSTWAR-GLOBALIZATION.md or promote .proof/backfill/sources/economic-history/proof-source/08-POSTWAR-GLOBALIZATION.source.md after review"
 proof_original: "08-POSTWAR-GLOBALIZATION.md"
+proof_repair_command: "proof backfill 08-POSTWAR-GLOBALIZATION.md --output-source .proof/backfill/sources/economic-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -370,6 +373,8 @@ LATIN AMERICA COMPARISON:
 ---
 
 ## The Oil Shocks
+
+Arab oil exporters imposed an embargo on the United States and several other countries in 1973. The episode prompted U.S. measures that included creating the Strategic Petroleum Reserve [@us-state-oil-embargo].
 
 ### 1973: The First Shock
 

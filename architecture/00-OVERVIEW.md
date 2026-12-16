@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Whole-building design considers performance objectives together. The
+design team can assess how decisions about form, systems, accessibility,
+and operation affect one another.
+[@wbdgWholeBuilding].
+
 Architecture sits at the intersection of four domains that rarely collaborate well. The tension between them is the discipline.
 
 ```

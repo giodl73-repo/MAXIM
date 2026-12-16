@@ -55,6 +55,8 @@ Operational semantics gives programming languages precise mathematical meaning b
 
 ## 1. Big-Step Semantics (Natural Semantics)
 
+A big-step semantics for an imperative language relates a command and its initial state to the resulting state of a terminating execution [@plt-sf-imp].
+
 Gilles Kahn (1987) formalized big-step semantics. The judgment is `e ⇓ v`: expression e evaluates to value v.
 
 ```

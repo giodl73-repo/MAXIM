@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CNC-CAM.md or promote .proof/backfill/sources/manufacturing/proof-source/03-CNC-CAM.source.md after review"
 proof_original: "03-CNC-CAM.md"
+proof_repair_command: "proof backfill 03-CNC-CAM.md --output-source .proof/backfill/sources/manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ WORKFLOW: DESIGN TO CHIP
 ---
 
 ## CNC Coordinate Systems
+
+LinuxCNC distinguishes machine coordinates from work coordinate systems and uses `G54` through `G59.3` to select among nine work offsets [@mfg-linuxcnc-coordinates].
 
 ### Machine Coordinate System
 

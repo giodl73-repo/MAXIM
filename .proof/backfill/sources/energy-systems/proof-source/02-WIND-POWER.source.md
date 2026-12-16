@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-WIND-POWER.md or promote .proof/backfill/sources/energy-systems/proof-source/02-WIND-POWER.source.md after review"
 proof_original: "02-WIND-POWER.md"
+proof_repair_command: "proof backfill 02-WIND-POWER.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -147,6 +150,8 @@ The derivation is actuator disk theory — a classic fluid mechanics result.
 ---
 
 ## Turbine Architecture
+
+A wind turbine can drive its generator directly or use a gearbox to raise the generator’s rotational speed relative to the rotor [@doe-wind-turbine-operation].
 
 ### Rotor and Blades
 

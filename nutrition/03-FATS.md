@@ -84,6 +84,8 @@ POLYUNSATURATED (≥2 double bonds):
 
 ## Saturated Fatty Acids (SFA)
 
+Saturated fatty acids have no carbon–carbon double bonds [@nut-who-sfa].
+
 ```
 SATURATED FATTY ACIDS — CHAIN LENGTH MATTERS:
 

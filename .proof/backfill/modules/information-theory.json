@@ -39,9 +39,10 @@
       "information-theory/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-information-theory-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-information-theory-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-information-theory-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-information-theory-source-corpus.mdport.json",
+    "mdport_pack_sections": 147,
     "guide_packs": [
       ".mdport/packs/maxim-information-theory-overview.mdport.json",
       ".mdport/packs/maxim-information-theory-entropy-information.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-information-theory-quantum-information.mdport.json",
       ".mdport/packs/maxim-information-theory-information-geometry.mdport.json"
     ],
+    "guide_pack_sections": {
+      "information-theory/00-OVERVIEW.md": 12,
+      "information-theory/01-ENTROPY-INFORMATION.md": 19,
+      "information-theory/02-SOURCE-CODING.md": 16,
+      "information-theory/03-CHANNEL-CODING.md": 18,
+      "information-theory/04-ML-CRYPTOGRAPHY-BRIDGE.md": 19,
+      "information-theory/05-RATE-DISTORTION.md": 12,
+      "information-theory/06-NETWORK-INFORMATION-THEORY.md": 12,
+      "information-theory/07-ALGORITHMIC-INFORMATION.md": 14,
+      "information-theory/08-QUANTUM-INFORMATION.md": 12,
+      "information-theory/09-INFORMATION-GEOMETRY.md": 13
+    },
     "fletch_registry": ".fletch/registries/maxim-information-theory-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

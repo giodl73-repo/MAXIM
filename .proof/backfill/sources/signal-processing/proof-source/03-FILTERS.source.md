@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-FILTERS.md or promote .proof/backfill/sources/signal-processing/proof-source/03-FILTERS.source.md after review"
 proof_original: "03-FILTERS.md"
+proof_repair_command: "proof backfill 03-FILTERS.md --output-source .proof/backfill/sources/signal-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Digital Filters — A Layered Guide
 
 ## The Big Picture
+
+FIR and IIR filters are distinguished by whether their impulse responses have finite or infinite duration [@signal-processing-source-03].
 
 A digital filter is a discrete-time LTI system that modifies the frequency content of a signal.
 All filters are either FIR (finite impulse response) or IIR (infinite impulse response).

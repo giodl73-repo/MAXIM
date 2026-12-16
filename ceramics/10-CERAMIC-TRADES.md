@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The U.S. Bureau of Labor Statistics lists ceramic artists among craft artists and describes techniques including shaping clay on a wheel and firing finished forms [@blsCraftFineArtists].
+
 Ceramics is one of humanity's oldest continuous industries. The trades within it span from the industrial production worker doing one narrow task 500 times a day to the studio artist who controls the entire process from clay to sale. Understanding the trade structure illuminates why certain ceramic traditions look the way they do.
 
 **Software team parallel:** The division of labor in a ceramic factory maps directly onto software team specialization. The thrower (forms the shape) = frontend engineer (produces the visible artifact). The handler (attaches handles, spouts, feet) = integration engineer (connects components). The decorator = UX/design (surface treatment, user-facing aesthetics). The glaze chemist = platform engineer (underlying chemistry that enables surface). The kiln master = DevOps/SRE (controls the irreversible production environment — if the kiln fires wrong, you can't roll back). QC inspector = QA engineer. The studio potter who does all stages is the full-stack developer. Wedgwood's factory is the original microservices architecture: each stage is a discrete service with defined inputs/outputs, and the pipeline is orchestrated by factory management rather than direct coupling between stages. The key insight is the same in both domains: specialization increases throughput but creates coupling dependencies — a bottleneck at the kiln (or deploy pipeline) blocks the entire value stream.

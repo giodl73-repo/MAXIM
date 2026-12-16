@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-HAND-TOOLS.md or promote .proof/backfill/sources/woodworking/proof-source/02-HAND-TOOLS.source.md after review"
 proof_original: "02-HAND-TOOLS.md"
+proof_repair_command: "proof backfill 02-HAND-TOOLS.md --output-source .proof/backfill/sources/woodworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Hand Tools: Planes, Chisels, Saws, Marking Tools — Setup and Use
 
 ## The Big Picture
+
+A hand plane removes a shaving with a cutting iron, and a double iron can help curl the shaving away to reduce torn grain [@woodworking-source-02].
 
 Hand tools are not slower versions of power tools — they are precision instruments for specific operations. The learning curve is steep because the tools require setup and tuning, and because technique is inseparable from the tool. A properly tuned bench plane in skilled hands produces surfaces that no power sander can match and does so quietly, with precise control.
 

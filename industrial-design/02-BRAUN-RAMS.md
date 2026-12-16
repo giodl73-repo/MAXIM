@@ -52,6 +52,8 @@ The Braun-Rams design vocabulary (1955-1995) is the most influential body of ind
 
 ## Braun: The Company and Its Design Program
 
+MoMA credits both Dieter Rams and Hans Gugelot for the SK 4/10 radio-phonograph, manufactured by Braun in 1956 [@moma-braun-sk4].
+
 ### History
 
 ```

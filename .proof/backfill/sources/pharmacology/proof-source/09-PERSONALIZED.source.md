@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PERSONALIZED.md or promote .proof/backfill/sources/pharmacology/proof-source/09-PERSONALIZED.source.md after review"
 proof_original: "09-PERSONALIZED.md"
+proof_repair_command: "proof backfill 09-PERSONALIZED.md --output-source .proof/backfill/sources/pharmacology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Pharmacogenomics and Personalized Medicine
 
 ## The Big Picture
+
+Variants in drug-metabolizing enzymes or transporters can change drug exposure and sometimes alter treatment effects or adverse-event risk [@pharmacology-source-09].
 
 Pharmacogenomics (PGx) is the study of how genetic variation affects drug response. It explains why the same drug and dose causes therapeutic success in one patient, toxicity in another, and no effect in a third. Personalized (precision) medicine uses genetic, genomic, and other molecular data to select the right drug at the right dose.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CORPORATE.md or promote .proof/backfill/sources/law/proof-source/05-CORPORATE.source.md after review"
 proof_original: "05-CORPORATE.md"
+proof_repair_command: "proof backfill 05-CORPORATE.md --output-source .proof/backfill/sources/law/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Big Picture: Corporate Law Landscape
+
+Section 141(a) generally places management of a Delaware corporation's business and affairs under the direction of its board, subject to exceptions in the statute or certificate of incorporation [@law-delaware-board].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

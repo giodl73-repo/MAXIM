@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: computing/06-RENDERING.md
 canonical_path: computing/06-RENDERING.md
-backsource_ids: [proof-backfill:computing-software:06-rendering, git-history:computing-software:06-rendering]
+backsource_ids: [proof-backfill:computing-software:06-rendering-patterns, git-history:computing-software:06-rendering-patterns]
 concepts: [rendering patterns, ssr, ssg, isr, csr, spa, hydration, react server components]
 root_concepts: [rendering patterns, hydration]
 index_roles: [guide, root-concept]
@@ -20,6 +20,8 @@ updated: null
 # Rendering Patterns — A Layered Guide
 
 ## The Big Picture
+
+React can render a component tree to HTML on the server and hydrate that HTML on the client to make it interactive [@computing-source-06].
 
 One question drives all rendering strategy decisions: **where and when is HTML generated?**
 

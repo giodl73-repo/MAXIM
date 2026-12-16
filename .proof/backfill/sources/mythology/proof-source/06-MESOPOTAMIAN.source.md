@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MESOPOTAMIAN.md or promote .proof/backfill/sources/mythology/proof-source/06-MESOPOTAMIAN.source.md after review"
 proof_original: "06-MESOPOTAMIAN.md"
+proof_repair_command: "proof backfill 06-MESOPOTAMIAN.md --output-source .proof/backfill/sources/mythology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ Mesopotamia ("land between the rivers" — Tigris and Euphrates) produced the **
 ---
 
 ## The Sumerian Pantheon: The Great Gods
+
+Enlil’s principal cult center was Nippur, where his temple was the Ekur [@myth-oracc-enlil].
 
 The Sumerian cosmos was administered by a divine bureaucracy. Every city had a patron deity; temples (ziggurats) were literally the god's house and administrative center.
 

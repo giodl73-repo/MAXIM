@@ -52,6 +52,8 @@ Speech act theory answers: what are speakers DOING when they speak? The emphasis
 
 ## Austin: Performatives and Constatives
 
+Austin used examples such as promising to show that a speaker can perform an act by uttering certain words in suitable circumstances [@phillang-sep-speech-acts].
+
 J.L. Austin (1911–1960), Oxford philosopher. His William James Lectures at Harvard (1955) were published posthumously as "How to Do Things with Words" (1962).
 
 ### The Initial Distinction

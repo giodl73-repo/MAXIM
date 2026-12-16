@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MORPHOLOGY.md or promote .proof/backfill/sources/linguistics/proof-source/02-MORPHOLOGY.source.md after review"
 proof_original: "02-MORPHOLOGY.md"
+proof_repair_command: "proof backfill 02-MORPHOLOGY.md --output-source .proof/backfill/sources/linguistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,7 +58,9 @@ Morphology is the study of word structure — how morphemes combine to form word
 
 ## Part I: Morphemes
 
-**Morpheme**: the minimal unit of meaning or grammatical function.
+A morpheme is a minimal pairing of form with meaning or grammatical
+function. Look for a recurring contribution across words when proposing
+a segmentation [@andersonEssentialsLinguistics, §5.1].
 
 ```
 "antidisestablishmentarianism"

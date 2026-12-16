@@ -4,7 +4,7 @@
   "registry_id": "maxim-formal-methods-source-corpus",
   "fletches": [
     {
-      "id": "maxim.formal-methods.source-corpus.pebble",
+      "id": "maxim.formal-methods.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,72 @@
       ],
       "edges": [
         {
-          "to": "maxim-formal-methods-source-corpus",
+          "to": "maxim.formal-methods.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-formal-methods-source-corpus.json",
             "module": "formal-methods",
+            "guide": "formal-methods/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.formal-methods.logic-foundations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "formal-methods",
+            "guide": "formal-methods/01-LOGIC-FOUNDATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.formal-methods.model-checking.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "formal-methods",
+            "guide": "formal-methods/02-MODEL-CHECKING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.formal-methods.theorem-proving.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "formal-methods",
+            "guide": "formal-methods/03-THEOREM-PROVING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.formal-methods.type-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "formal-methods",
+            "guide": "formal-methods/04-TYPE-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.formal-methods.specification.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "formal-methods",
+            "guide": "formal-methods/05-SPECIFICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.formal-methods.program-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "formal-methods",
+            "guide": "formal-methods/06-PROGRAM-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +95,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "formal-methods",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +118,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.source-corpus.pebble",
+          "to": "maxim.formal-methods.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "formal-methods",
             "guide": "formal-methods/00-OVERVIEW.md",
@@ -91,7 +152,7 @@
       }
     },
     {
-      "id": "maxim.formal-methods.overview.pebble",
+      "id": "maxim.formal-methods.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +162,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.overview.view",
+          "to": "maxim.formal-methods.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "formal-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.formal-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-formal-methods-overview.json",
-            "module": "formal-methods",
+            "guide": "formal-methods/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +178,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-formal-methods-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +339,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.source-corpus.pebble",
+          "to": "maxim.formal-methods.logic-foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "formal-methods",
             "guide": "formal-methods/01-LOGIC-FOUNDATIONS.md",
@@ -320,7 +373,7 @@
       }
     },
     {
-      "id": "maxim.formal-methods.logic-foundations.pebble",
+      "id": "maxim.formal-methods.logic-foundations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +383,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.logic-foundations.view",
+          "to": "maxim.formal-methods.logic-foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "formal-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.formal-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-formal-methods-logic-foundations.json",
-            "module": "formal-methods",
+            "guide": "formal-methods/01-LOGIC-FOUNDATIONS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +399,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-formal-methods-logic-foundations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +560,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.source-corpus.pebble",
+          "to": "maxim.formal-methods.model-checking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "formal-methods",
             "guide": "formal-methods/02-MODEL-CHECKING.md",
@@ -549,7 +594,7 @@
       }
     },
     {
-      "id": "maxim.formal-methods.model-checking.pebble",
+      "id": "maxim.formal-methods.model-checking.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +604,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.model-checking.view",
+          "to": "maxim.formal-methods.model-checking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "formal-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.formal-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-formal-methods-model-checking.json",
-            "module": "formal-methods",
+            "guide": "formal-methods/02-MODEL-CHECKING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +620,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-formal-methods-model-checking.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +781,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.source-corpus.pebble",
+          "to": "maxim.formal-methods.theorem-proving.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "formal-methods",
             "guide": "formal-methods/03-THEOREM-PROVING.md",
@@ -778,7 +815,7 @@
       }
     },
     {
-      "id": "maxim.formal-methods.theorem-proving.pebble",
+      "id": "maxim.formal-methods.theorem-proving.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +825,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.theorem-proving.view",
+          "to": "maxim.formal-methods.theorem-proving.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "formal-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.formal-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-formal-methods-theorem-proving.json",
-            "module": "formal-methods",
+            "guide": "formal-methods/03-THEOREM-PROVING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +841,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-formal-methods-theorem-proving.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1002,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.source-corpus.pebble",
+          "to": "maxim.formal-methods.type-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "formal-methods",
             "guide": "formal-methods/04-TYPE-THEORY.md",
@@ -1007,7 +1036,7 @@
       }
     },
     {
-      "id": "maxim.formal-methods.type-theory.pebble",
+      "id": "maxim.formal-methods.type-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1046,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.type-theory.view",
+          "to": "maxim.formal-methods.type-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "formal-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.formal-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-formal-methods-type-theory.json",
-            "module": "formal-methods",
+            "guide": "formal-methods/04-TYPE-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1062,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-formal-methods-type-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1223,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.source-corpus.pebble",
+          "to": "maxim.formal-methods.specification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "formal-methods",
             "guide": "formal-methods/05-SPECIFICATION.md",
@@ -1236,7 +1257,7 @@
       }
     },
     {
-      "id": "maxim.formal-methods.specification.pebble",
+      "id": "maxim.formal-methods.specification.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1267,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.specification.view",
+          "to": "maxim.formal-methods.specification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "formal-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.formal-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-formal-methods-specification.json",
-            "module": "formal-methods",
+            "guide": "formal-methods/05-SPECIFICATION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1283,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-formal-methods-specification.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1444,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.source-corpus.pebble",
+          "to": "maxim.formal-methods.program-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "formal-methods",
             "guide": "formal-methods/06-PROGRAM-ANALYSIS.md",
@@ -1465,7 +1478,7 @@
       }
     },
     {
-      "id": "maxim.formal-methods.program-analysis.pebble",
+      "id": "maxim.formal-methods.program-analysis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1488,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.formal-methods.program-analysis.view",
+          "to": "maxim.formal-methods.program-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "formal-methods",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.formal-methods.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-formal-methods-program-analysis.json",
-            "module": "formal-methods",
+            "guide": "formal-methods/06-PROGRAM-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1504,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-formal-methods-program-analysis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

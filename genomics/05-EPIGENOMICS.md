@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Epigenomic marks such as DNA methylation can influence whether genes are expressed without changing the underlying DNA sequence [@genomics-source-05].
+
 ```
 EPIGENOMICS: THE CHEMICAL LAYER ABOVE THE SEQUENCE
 ====================================================

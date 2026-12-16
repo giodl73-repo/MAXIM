@@ -51,6 +51,8 @@ updated: null
 
 ## Detection Methods
 
+Transits reveal periodic dips in starlight, while radial-velocity measurements detect motion of the star along the line of sight [@planet-nasa-detection].
+
 The two dominant detection techniques are direct applications of physics you already own:
 
 **Radial velocity = Kepler's laws + Doppler spectroscopy.** The star and planet orbit their common center of mass. Kepler's third law (P² ∝ a³/M_star) gives the semi-major axis from the measured period. The star's reflex velocity amplitude K = (2πG/P)^(1/3) × m_p sin(i) / (m_star + m_p)^(2/3) — so measuring K gives m_p sin(i), the minimum planetary mass. The Doppler shift in stellar absorption lines at the ~m/s precision level is the measurement; modern echelle spectrographs achieve this by recording thousands of spectral lines simultaneously and fitting the shift across all of them.

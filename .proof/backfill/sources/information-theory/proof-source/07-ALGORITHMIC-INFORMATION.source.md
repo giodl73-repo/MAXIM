@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ALGORITHMIC-INFORMATION.md or promote .proof/backfill/sources/information-theory/proof-source/07-ALGORITHMIC-INFORMATION.source.md after review"
 proof_original: "07-ALGORITHMIC-INFORMATION.md"
+proof_repair_command: "proof backfill 07-ALGORITHMIC-INFORMATION.md --output-source .proof/backfill/sources/information-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ Kolmogorov = worst case / individual string
 ---
 
 ## 1. Formal Definition
+
+Kolmogorov complexity measures the length of a shortest program that reconstructs the given string on a fixed universal machine [@vitanyi-incomputable-complexity].
 
 Let U be a universal prefix-free TM. The **prefix Kolmogorov complexity** is:
 

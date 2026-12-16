@@ -36,6 +36,8 @@ REACTION ENGINEERING WORKFLOW
 
 ## Rate of Reaction
 
+Reaction rate describes how quickly the reaction proceeds locally. Residence time describes how long material spends in the reactor on average [@csu-intro-reactor-design].
+
 **Definition:** rate of disappearance of A per unit volume [mol/(L·s) or mol/(m³·s)]
 ```
 -r_A = (−1/V)(dN_A/dt)    (batch, intensive, based on volume)

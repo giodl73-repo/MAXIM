@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-THERMODYNAMICS-BIO.md or promote .proof/backfill/sources/biophysics/proof-source/01-THERMODYNAMICS-BIO.source.md after review"
 proof_original: "01-THERMODYNAMICS-BIO.md"
+proof_repair_command: "proof backfill 01-THERMODYNAMICS-BIO.md --output-source .proof/backfill/sources/biophysics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Biological Thermodynamics — Free Energy, ATP, and Non-Equilibrium Life
 
 ## The Big Picture
+
+Coupling an unfavorable cellular reaction to favorable ATP hydrolysis can make the combined process thermodynamically favorable [@openstax-atp].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

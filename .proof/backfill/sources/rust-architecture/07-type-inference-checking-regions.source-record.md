@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/07-type-inference-checking-regions.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/07-type-inference-checking-regions.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:07-type-inference-checking-regions]
 concepts: [type inference, type checking, unification, coercion, method resolution, region constraints]
 root_concepts: [type inference]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `10` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-DAMAGE-INSPECTION.md or promote .proof/backfill/sources/composite-materials/proof-source/08-DAMAGE-INSPECTION.source.md after review"
 proof_original: "08-DAMAGE-INSPECTION.md"
+proof_repair_command: "proof backfill 08-DAMAGE-INSPECTION.md --output-source .proof/backfill/sources/composite-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ updated: null
 ---
 
 ## Damage Mechanisms in Composites
+
+FAA guidance describes barely visible impact damage in relation to the threshold of reliable detection for a selected visual inspection procedure. It calls for considering local structural details and how accessible the impact location is for inspection [@faa-ac20-107b, paragraph 7.f].
 
 ### Impact Damage — Primary Concern
 

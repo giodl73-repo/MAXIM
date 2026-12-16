@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-GLOBAL-HEALTH.md or promote .proof/backfill/sources/public-health/proof-source/07-GLOBAL-HEALTH.source.md after review"
 proof_original: "07-GLOBAL-HEALTH.md"
+proof_repair_command: "proof backfill 07-GLOBAL-HEALTH.md --output-source .proof/backfill/sources/public-health/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Global Health
 
 ## The Big Picture
+
+Universal health coverage combines access to needed quality health services with protection against financial hardship [@public-health-source-07].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

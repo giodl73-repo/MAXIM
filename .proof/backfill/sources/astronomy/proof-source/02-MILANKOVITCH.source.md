@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MILANKOVITCH.md or promote .proof/backfill/sources/astronomy/proof-source/02-MILANKOVITCH.source.md after review"
 proof_original: "02-MILANKOVITCH.md"
+proof_repair_command: "proof backfill 02-MILANKOVITCH.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -29,6 +32,8 @@ updated: null
 ---
 
 ## 1. The Full Picture — Three Parameters, Three Timescales
+
+The orientation of Earth’s spin axis and the orientation of its elliptical orbit both change. Together they shift the season of closest approach to the Sun, on a cycle averaging about 23,000 years [@nasaMilankovitch].
 
 ```
   THE THREE ORBITAL PARAMETERS THAT DRIVE CLIMATE

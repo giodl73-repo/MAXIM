@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture — Why This File Matters to You
 
+Jay Forrester developed system dynamics to model industrial processes over time, and the approach later spread to urban, environmental, and social questions [@visionaries-source-05].
+
 ```
   SYSTEMS THINKING AND SOFTWARE ENGINEERING LEADERSHIP
   ======================================================

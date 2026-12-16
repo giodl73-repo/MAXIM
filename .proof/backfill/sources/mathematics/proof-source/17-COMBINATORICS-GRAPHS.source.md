@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 17-COMBINATORICS-GRAPHS.md or promote .proof/backfill/sources/mathematics/proof-source/17-COMBINATORICS-GRAPHS.source.md after review"
 proof_original: "17-COMBINATORICS-GRAPHS.md"
+proof_repair_command: "proof backfill 17-COMBINATORICS-GRAPHS.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -156,6 +159,8 @@ Number of ways to partition n objects into groups of sizes n₁,...,nₖ.
 ---
 
 ## 2. Generating Functions
+
+In an ordinary generating function the coefficient of xⁿ is the nth sequence term. Treating the function as a formal power series makes coefficient extraction independent of numerical convergence [@stanleyEnumerative].
 
 Generating functions convert combinatorial recurrences into algebraic manipulations.
 The **mental model**: sequences ↔ formal power series — same as z-transforms for

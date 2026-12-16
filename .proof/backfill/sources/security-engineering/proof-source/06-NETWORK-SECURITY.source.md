@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NETWORK-SECURITY.md or promote .proof/backfill/sources/security-engineering/proof-source/06-NETWORK-SECURITY.source.md after review"
 proof_original: "06-NETWORK-SECURITY.md"
+proof_repair_command: "proof backfill 06-NETWORK-SECURITY.md --output-source .proof/backfill/sources/security-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Network Security: Segmentation, Firewall Rules, TLS Pinning, DNSSEC
 
 ## The Big Picture
+
+Firewalls enforce policies that govern which traffic can pass between networks or hosts [@security-engineering-source-06].
 
 Network security controls the flow of traffic between systems, enforcing who can talk to what, how, and under what conditions. The evolution: from perimeter-only (firewall at the edge) to zero trust (authenticate and authorize every flow, everywhere).
 

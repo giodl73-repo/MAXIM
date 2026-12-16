@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TOXIC-FUNGI.md or promote .proof/backfill/sources/mycology/proof-source/05-TOXIC-FUNGI.source.md after review"
 proof_original: "05-TOXIC-FUNGI.md"
+proof_repair_command: "proof backfill 05-TOXIC-FUNGI.md --output-source .proof/backfill/sources/mycology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Toxic Fungi
 
 ## The Big Picture
+
+Symptoms of poisoning from some wild mushrooms can be delayed, so an absence of immediate symptoms does not establish that a mushroom was safe to eat [@read-this-first-source-04].
 
 ```
 +------------------------------------------------------------------+

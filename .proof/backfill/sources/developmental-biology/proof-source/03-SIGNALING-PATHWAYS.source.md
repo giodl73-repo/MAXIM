@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SIGNALING-PATHWAYS.md or promote .proof/backfill/sources/developmental-biology/proof-source/03-SIGNALING-PATHWAYS.source.md after review"
 proof_original: "03-SIGNALING-PATHWAYS.md"
+proof_repair_command: "proof backfill 03-SIGNALING-PATHWAYS.md --output-source .proof/backfill/sources/developmental-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Signaling Pathways: Wnt, Notch, Hedgehog
 
 ## The Big Picture
+
+A signal can induce different responses depending on the receiving tissue’s competence. Earlier interactions can help establish that competence [@gilbert-inductive-communication].
 
 Three signaling pathways — Wnt, Notch, and Hedgehog — are deployed repeatedly throughout development. Understanding their core mechanics is essential; their biology is re-used in nearly every organ context and all three are cancer-relevant.
 

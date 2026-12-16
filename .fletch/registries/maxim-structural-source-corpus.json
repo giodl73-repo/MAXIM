@@ -4,7 +4,7 @@
   "registry_id": "maxim-structural-source-corpus",
   "fletches": [
     {
-      "id": "maxim.structural.source-corpus.pebble",
+      "id": "maxim.structural.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,52 @@
       ],
       "edges": [
         {
-          "to": "maxim-structural-source-corpus",
+          "to": "maxim.structural.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-structural-source-corpus.json",
             "module": "structural",
+            "guide": "structural/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.structural.statics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "structural",
+            "guide": "structural/01-STATICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.structural.mechanics-of-materials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "structural",
+            "guide": "structural/02-MECHANICS-OF-MATERIALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.structural.structural-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "structural",
+            "guide": "structural/03-STRUCTURAL-ANALYSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.structural.geotechnical.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "structural",
+            "guide": "structural/04-GEOTECHNICAL.md",
             "custody": "partial"
           }
         }
@@ -35,14 +75,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "structural",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +98,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.structural.source-corpus.pebble",
+          "to": "maxim.structural.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "structural",
             "guide": "structural/00-OVERVIEW.md",
@@ -91,7 +132,7 @@
       }
     },
     {
-      "id": "maxim.structural.overview.pebble",
+      "id": "maxim.structural.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +142,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.structural.overview.view",
+          "to": "maxim.structural.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "structural",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.structural.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-structural-overview.json",
-            "module": "structural",
+            "guide": "structural/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +158,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-structural-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +319,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.structural.source-corpus.pebble",
+          "to": "maxim.structural.statics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "structural",
             "guide": "structural/01-STATICS.md",
@@ -320,7 +353,7 @@
       }
     },
     {
-      "id": "maxim.structural.statics.pebble",
+      "id": "maxim.structural.statics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +363,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.structural.statics.view",
+          "to": "maxim.structural.statics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "structural",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.structural.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-structural-statics.json",
-            "module": "structural",
+            "guide": "structural/01-STATICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +379,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-structural-statics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +540,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.structural.source-corpus.pebble",
+          "to": "maxim.structural.mechanics-of-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "structural",
             "guide": "structural/02-MECHANICS-OF-MATERIALS.md",
@@ -549,7 +574,7 @@
       }
     },
     {
-      "id": "maxim.structural.mechanics-of-materials.pebble",
+      "id": "maxim.structural.mechanics-of-materials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +584,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.structural.mechanics-of-materials.view",
+          "to": "maxim.structural.mechanics-of-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "structural",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.structural.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-structural-mechanics-of-materials.json",
-            "module": "structural",
+            "guide": "structural/02-MECHANICS-OF-MATERIALS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +600,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-structural-mechanics-of-materials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +761,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.structural.source-corpus.pebble",
+          "to": "maxim.structural.structural-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "structural",
             "guide": "structural/03-STRUCTURAL-ANALYSIS.md",
@@ -778,7 +795,7 @@
       }
     },
     {
-      "id": "maxim.structural.structural-analysis.pebble",
+      "id": "maxim.structural.structural-analysis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +805,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.structural.structural-analysis.view",
+          "to": "maxim.structural.structural-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "structural",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.structural.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-structural-structural-analysis.json",
-            "module": "structural",
+            "guide": "structural/03-STRUCTURAL-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +821,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-structural-structural-analysis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +982,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.structural.source-corpus.pebble",
+          "to": "maxim.structural.geotechnical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "structural",
             "guide": "structural/04-GEOTECHNICAL.md",
@@ -1007,7 +1016,7 @@
       }
     },
     {
-      "id": "maxim.structural.geotechnical.pebble",
+      "id": "maxim.structural.geotechnical.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1026,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.structural.geotechnical.view",
+          "to": "maxim.structural.geotechnical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "structural",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.structural.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-structural-geotechnical.json",
-            "module": "structural",
+            "guide": "structural/04-GEOTECHNICAL.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1042,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-structural-geotechnical.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

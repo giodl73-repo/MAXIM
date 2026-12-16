@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RESIDUES-POLES.md or promote .proof/backfill/sources/complex-analysis/proof-source/03-RESIDUES-POLES.source.md after review"
 proof_original: "03-RESIDUES-POLES.md"
+proof_repair_command: "proof backfill 03-RESIDUES-POLES.md --output-source .proof/backfill/sources/complex-analysis/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -117,6 +120,8 @@ Example: f(z) = e^{1/z} near z=0:
 ---
 
 ## The Residue
+
+At an isolated singularity, the residue is the coefficient of the inverse first power in the Laurent series. Integrating on a small positively oriented circle extracts that coefficient multiplied by 2πi [@dlmfComplexVariables].
 
 **Definition**: Res(f, a) = c_{-1} = the coefficient of (z−a)^{-1} in the Laurent series of f at a.
 

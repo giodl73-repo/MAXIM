@@ -39,9 +39,10 @@
       "fluid-dynamics/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-fluid-dynamics-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-fluid-dynamics-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-fluid-dynamics-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-fluid-dynamics-source-corpus.mdport.json",
+    "mdport_pack_sections": 171,
     "guide_packs": [
       ".mdport/packs/maxim-fluid-dynamics-overview.mdport.json",
       ".mdport/packs/maxim-fluid-dynamics-continuum-mechanics.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-fluid-dynamics-hydrodynamics.mdport.json",
       ".mdport/packs/maxim-fluid-dynamics-cfd.mdport.json"
     ],
+    "guide_pack_sections": {
+      "fluid-dynamics/00-OVERVIEW.md": 15,
+      "fluid-dynamics/01-CONTINUUM-MECHANICS.md": 16,
+      "fluid-dynamics/02-INVISCID-FLOW.md": 25,
+      "fluid-dynamics/03-VISCOUS-FLOW.md": 16,
+      "fluid-dynamics/04-BOUNDARY-LAYERS.md": 16,
+      "fluid-dynamics/05-TURBULENCE.md": 19,
+      "fluid-dynamics/06-COMPRESSIBLE-FLOW.md": 15,
+      "fluid-dynamics/07-AERODYNAMICS.md": 16,
+      "fluid-dynamics/08-HYDRODYNAMICS.md": 16,
+      "fluid-dynamics/09-CFD.md": 17
+    },
     "fletch_registry": ".fletch/registries/maxim-fluid-dynamics-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-GRAINS.md or promote .proof/backfill/sources/food-plants/proof-source/01-GRAINS.source.md after review"
 proof_original: "01-GRAINS.md"
+proof_repair_command: "proof backfill 01-GRAINS.md --output-source .proof/backfill/sources/food-plants/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -97,6 +100,8 @@ White flour = endosperm only. Whole grain = all three layers.
 ---
 
 ## Wheat: The Polyploidy Story
+
+Bread wheat is hexaploid, with six sets of chromosomes. Durum wheat, used for pasta, is tetraploid, with four sets [@oecd-wheat-biology].
 
 Wheat's genetic history is the most interesting in agriculture. It involves two hybridization events that created a plant no one intentionally designed.
 

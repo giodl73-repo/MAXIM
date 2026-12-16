@@ -51,6 +51,8 @@ This module asks: is any of this real, does it matter, and what does it imply?
 
 ## Zero-Point Energy — From First Principles
 
+The quantum harmonic oscillator has ground-state energy ℏω/2 relative to the minimum of its quadratic potential. The spacing between successive energy levels is ℏω [@openstaxQuantumOscillator].
+
 The quantum harmonic oscillator:
 
 ```

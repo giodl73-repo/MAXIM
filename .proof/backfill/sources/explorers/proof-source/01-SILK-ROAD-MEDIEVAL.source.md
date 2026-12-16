@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SILK-ROAD-MEDIEVAL.md or promote .proof/backfill/sources/explorers/proof-source/01-SILK-ROAD-MEDIEVAL.source.md after review"
 proof_original: "01-SILK-ROAD-MEDIEVAL.md"
+proof_repair_command: "proof backfill 01-SILK-ROAD-MEDIEVAL.md --output-source .proof/backfill/sources/explorers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Silk Road and Medieval Explorers — Marco Polo, Ibn Battuta, Zheng He, Rabban Sauma
 
 ## Era Overview
+
+The Silk Roads linked overland and maritime routes. Goods and ideas moved through many trading communities along the way [@unesco-silk-roads-network].
 
 ```
 MEDIEVAL LONG-DISTANCE TRAVEL: 1200–1450

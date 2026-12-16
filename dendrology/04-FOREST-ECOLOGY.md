@@ -75,6 +75,8 @@ FOREST ECOLOGY — ORGANIZING FRAMEWORKS
 
 ## Section 1 — Succession Theory
 
+After disturbance, remaining soil and survivors can influence secondary succession. The starting conditions differ from those on newly exposed surfaces without developed soil [@openstaxEcoCommunity].
+
 ### Clementsian vs. Gleasonian Succession
 
 Two fundamentally different models of how vegetation changes over time following disturbance:

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-COST-OPTIMIZATION.md or promote .proof/backfill/sources/cloud-architecture/proof-source/08-COST-OPTIMIZATION.source.md after review"
 proof_original: "08-COST-OPTIMIZATION.md"
+proof_repair_command: "proof backfill 08-COST-OPTIMIZATION.md --output-source .proof/backfill/sources/cloud-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -268,6 +271,8 @@ CHARGEBACK vs. SHOWBACK:
 ---
 
 ## Azure Cost Management + Budgets
+
+Azure Cost Management budgets can alert on actual or forecast spending. Resources keep running and consumption continues after an alert unless a separate action changes them [@azure-cost-budgets].
 
 ```
 AZURE COST MANAGEMENT FEATURES:

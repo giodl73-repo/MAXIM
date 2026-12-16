@@ -92,6 +92,8 @@ instructions.*
 
 ## The Big Picture: The Unit of Quality Is the Process, Not the Result
 
+Laboratory occurrence management includes investigating the causes of errors and taking corrective action to reduce recurrence [@pathology-source-11].
+
 The novice mental model is "a good laboratory produces correct results." The expert model is
 that **a laboratory is a system whose product is a *process* with bounded, monitored, and
 continuously improved error** — and the unit that quality acts on is not the single number

@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 134,
+      "line": 139,
       "heading_context": "### The Diagonal Lemma (Fixed-Point Theorem)",
       "confidence": "candidate",
       "text": "  DIAGONAL LEMMA (Godel):\n  For any formula phi(x) with one free variable, there exists a sentence G such that:\n    T !- G <-> phi(gn(G))\n\n  G \"talks about itself\" by referring to its own Godel number.",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 149,
+      "line": 154,
       "heading_context": "### Gödel Sentence",
       "confidence": "candidate",
       "text": "  G <-> neg Provable(gn(G))\n\n  G says: \"I am not provable (in T).\"",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "chart_like",
-      "line": 180,
+      "line": 185,
       "heading_context": "### The Argument",
       "confidence": "candidate",
       "text": "### Rosser's Strengthening (1936)",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 185,
+      "line": 190,
       "heading_context": "### Rosser's Strengthening (1936)",
       "confidence": "candidate",
       "text": "  R <-> Forall p. (Proof(p, gn(R)) -> Exists q < p. Proof(q, gn(neg R)))\n\n  R says: \"If I have a proof, there is a shorter proof of my negation.\"\n  This symmetry allows the argument under just T-consistency.",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 209,
+      "line": 214,
       "heading_context": "### The Argument (Sketch)",
       "confidence": "candidate",
       "text": "  T can prove: Con(T) -> neg Provable(gn(G))\n\n  But G <-> neg Provable(gn(G)), so:\n  T can prove: Con(T) -> G\n\n  Now if T !- Con(T), then T !- G (by modus ponens).\n  But G is unprovable in T (by G1, assuming consistency).\n  Contradiction.\n\n  Therefore: T does not prove Con(T).",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 277,
+      "line": 282,
       "heading_context": "## Tarski's Undefinability Theorem",
       "confidence": "candidate",
       "text": "  TARSKI UNDEFINABILITY:\n  There is no formula True(x) in the language of PA such that for all sentences phi:\n    PA !- True(gn(phi))  iff  phi is true in the standard model.\n\n  PROOF:\n  Suppose True(x) exists. By Diagonal Lemma, there exists L with:\n    PA !- L <-> neg True(gn(L))\n  L says \"I am not true\" (Liar Paradox).\n  If L is true: True(gn(L)) holds, so neg True(gn(L)) holds. Contradiction.\n  If L is false: neg True(gn(L)) holds, so True(gn(L)) holds. Contradiction.\n  So no such True(x) can exist.",

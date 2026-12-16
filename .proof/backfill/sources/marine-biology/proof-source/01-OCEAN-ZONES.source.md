@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-OCEAN-ZONES.md or promote .proof/backfill/sources/marine-biology/proof-source/01-OCEAN-ZONES.source.md after review"
 proof_original: "01-OCEAN-ZONES.md"
+proof_repair_command: "proof backfill 01-OCEAN-ZONES.md --output-source .proof/backfill/sources/marine-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -90,6 +93,8 @@ Sea surface ──────────────────────�
 ---
 
 ## Horizontal Zonation
+
+The neritic zone encompasses ocean waters over the continental shelf. The oceanic zone extends beyond the shelf [@marbio-noaa-zones].
 
 Depth is not the only axis. Horizontal distance from shore structures marine biology:
 

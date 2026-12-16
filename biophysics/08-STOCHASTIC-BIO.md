@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Gene-expression variability can reflect randomness in the expression process and changes in other cellular components [@elowitz-stochastic-expression].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │             STOCHASTIC PROCESSES IN BIOLOGY LANDSCAPE                    │

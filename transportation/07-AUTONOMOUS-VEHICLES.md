@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Level 2 driver assistance can control steering and speed together, while the driver remains responsible for supervising the vehicle [@transportation-source-07].
+
 Autonomous vehicles are a real-time embedded systems problem at the intersection of robotics, machine learning, and safety-critical software engineering. The perception-prediction-planning pipeline is well understood; the unsolved problem is long-tail edge cases and the statistical validation challenge of proving safety in a world where rare events matter most.
 
 ```

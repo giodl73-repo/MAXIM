@@ -274,6 +274,8 @@ The wave-orbit interaction has resonances when the orbital response frequency ma
 
 ## 4. Galactic Rotation Curve and the Dark Matter Halo
 
+The Milky Way’s outer rotation speeds remain higher than expected if most of its mass were concentrated in the bright central regions. Under ordinary gravity, the rotation curve supports an extended mass distribution [@openstaxMassOfGalaxy].
+
 ### 4.1 Force Balance and the Rotation Curve
 
 For a test mass in circular orbit in an axisymmetric potential Φ(R, z):

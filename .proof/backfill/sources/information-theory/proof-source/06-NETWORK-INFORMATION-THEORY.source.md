@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NETWORK-INFORMATION-THEORY.md or promote .proof/backfill/sources/information-theory/proof-source/06-NETWORK-INFORMATION-THEORY.source.md after review"
 proof_original: "06-NETWORK-INFORMATION-THEORY.md"
+proof_repair_command: "proof backfill 06-NETWORK-INFORMATION-THEORY.md --output-source .proof/backfill/sources/information-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ Open: general IC capacity region (decades-old open problem)
 ---
 
 ## 1. Multiple Access Channel (MAC)
+
+A multiple-access channel has multiple senders feeding one receiver. Its capacity is described by a region of achievable rate combinations [@mit-information-theory-2016].
 
 Two independent senders, one receiver.
 

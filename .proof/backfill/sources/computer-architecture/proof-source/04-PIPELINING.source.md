@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-PIPELINING.md or promote .proof/backfill/sources/computer-architecture/proof-source/04-PIPELINING.source.md after review"
 proof_original: "04-PIPELINING.md"
+proof_repair_command: "proof backfill 04-PIPELINING.md --output-source .proof/backfill/sources/computer-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -152,6 +155,8 @@ The three types of hazard that break ideal 1-CPI throughput.
 ---
 
 ## Forwarding (Data Bypassing)
+
+In the classic five-stage pipeline, forwarding can supply an arithmetic result before register writeback. A directly dependent instruction still needs a bubble after a load when its operand is needed in the execute stage before memory has returned it [@berkeley-cs61c-hazards, Load Data Hazard].
 
 The key optimization that eliminates most pipeline stalls for data hazards.
 

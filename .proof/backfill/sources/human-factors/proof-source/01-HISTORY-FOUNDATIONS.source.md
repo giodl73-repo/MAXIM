@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-HISTORY-FOUNDATIONS.md or promote .proof/backfill/sources/human-factors/proof-source/01-HISTORY-FOUNDATIONS.source.md after review"
 proof_original: "01-HISTORY-FOUNDATIONS.md"
+proof_repair_command: "proof backfill 01-HISTORY-FOUNDATIONS.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/01-HISTORY-FOUNDATIONS.md
 canonical_path: human-factors/01-HISTORY-FOUNDATIONS.md
-backsource_ids: [proof-backfill:human-factors:01-history-foundations]
+backsource_ids: [proof-backfill:human-factors:01-history-foundations, git-history:human-factors:01-history-foundations]
 concepts: [history-of-human-factors, scientific-management, knobs-and-dials, aviation-psychology, fitts-list, systems-ergonomics, resilience-engineering]
 root_concepts: [history-foundations]
 index_roles: [guide, root-concept]
@@ -103,6 +106,8 @@ guide sits somewhere on this arc.
 ---
 
 ## 1. Turn 1 — Scientific Management: Fit the Person to the Job (~1900–1940)
+
+Taylor proposed studying work movements and timings to develop standardized methods and train workers in their use [@taylor-scientific-management].
 
 The discipline's prehistory is **industrial efficiency**, not safety.
 

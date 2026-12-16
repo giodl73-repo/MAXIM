@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-COGNITION-COMPUTATION.md or promote .proof/backfill/sources/neuroscience/proof-source/03-COGNITION-COMPUTATION.source.md after review"
 proof_original: "03-COGNITION-COMPUTATION.md"
+proof_repair_command: "proof backfill 03-COGNITION-COMPUTATION.md --output-source .proof/backfill/sources/neuroscience/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ updated: null
 ---
 
 ## Attractor Networks: Hopfield as Ising Model
+
+In the original Hopfield model, asynchronous updates with symmetric couplings move the system toward a stable state that can represent a stored pattern [@neuro-hopfield-1982].
 
 ### Hopfield Network
 

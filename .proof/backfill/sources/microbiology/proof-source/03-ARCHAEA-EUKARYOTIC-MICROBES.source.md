@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ARCHAEA-EUKARYOTIC-MICROBES.md or promote .proof/backfill/sources/microbiology/proof-source/03-ARCHAEA-EUKARYOTIC-MICROBES.source.md after review"
 proof_original: "03-ARCHAEA-EUKARYOTIC-MICROBES.md"
+proof_repair_command: "proof backfill 03-ARCHAEA-EUKARYOTIC-MICROBES.md --output-source .proof/backfill/sources/microbiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Archaea and Eukaryotic Microbes
 
 ## The Big Picture
+
+Archaea and bacteria belong to separate domains and both lack the membrane-bound nucleus found in eukaryotic cells [@microbiology-source-03].
 
 ```
 THE FORGOTTEN DOMAINS: ARCHAEA AND MICROBIAL EUKARYOTES

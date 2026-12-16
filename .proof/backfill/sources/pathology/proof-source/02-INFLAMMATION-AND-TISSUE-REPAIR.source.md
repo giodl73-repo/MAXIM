@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-INFLAMMATION-AND-TISSUE-REPAIR.md or promote .proof/backfill/sources/pathology/proof-source/02-INFLAMMATION-AND-TISSUE-REPAIR.source.md after review"
 proof_original: "02-INFLAMMATION-AND-TISSUE-REPAIR.md"
+proof_repair_command: "proof backfill 02-INFLAMMATION-AND-TISSUE-REPAIR.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/02-INFLAMMATION-AND-TISSUE-REPAIR.md
 canonical_path: pathology/02-INFLAMMATION-AND-TISSUE-REPAIR.md
-backsource_ids: [proof-backfill:pathology:02-inflammation-and-tissue-repair]
+backsource_ids: [proof-backfill:pathology:02-inflammation-and-tissue-repair, git-history:pathology:02-inflammation-and-tissue-repair]
 concepts: [acute-inflammation, chemical-mediators, chronic-inflammation, granuloma, tissue-repair, wound-healing-fibrosis]
 root_concepts: [inflammation]
 index_roles: [guide, root-concept]
@@ -60,6 +63,8 @@ advice. Disease entities are named only to illustrate a mechanism; the catalog i
 ---
 
 ## The Big Picture: Inflammation Is a Defense Program With a Repair Back-End
+
+Hemostasis, inflammation, proliferation, and remodeling overlap during wound healing [@pathology-source-02].
 
 The novice mental model is "inflammation = swelling, and swelling is bad." The expert model is
 a **protective response program** with a defined lifecycle: **detect** an injurious agent or

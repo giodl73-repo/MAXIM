@@ -48,6 +48,8 @@ INFLUENCES FEEDING BAUHAUS:
 
 ## The Bauhaus: Structure and History
 
+The Bauhaus moved from Weimar to Dessau in 1925, beginning a new phase of the school’s work [@bauhaus-dessau-move].
+
 ```
 TIMELINE:
   1919: Founded in Weimar, Germany by Walter Gropius

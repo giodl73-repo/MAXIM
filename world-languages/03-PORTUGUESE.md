@@ -21,6 +21,8 @@ updated: null
 
 ## Profile at a Glance
 
+Portuguese is an official language in Portugal, Brazil, Angola, and Mozambique, among other countries [@world-languages-source-03].
+
 ```
 +--------------------------------------------------------------------+
 | PORTUGUESE (Português)                                             |

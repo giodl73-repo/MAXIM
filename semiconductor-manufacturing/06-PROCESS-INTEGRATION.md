@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Fabrication repeats sequences of deposition, patterning, and material
+removal as structures accumulate on the wafer. Inspection and metrology
+take place throughout the process [@asmlChipManufacturing, Metrology & inspection].
+
 Process integration orchestrates hundreds of individual unit process steps into
 a coherent manufacturing flow. The key division: FEOL (front end of line) builds
 transistors; BEOL (back end of line) builds the copper interconnect pyramid

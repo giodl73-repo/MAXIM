@@ -113,6 +113,8 @@ undetermined coefficients for ODEs.
 
 ## Layer 2 — Worked Example: Fibonacci and Tilings
 
+A board covered by unit squares and dominoes ends in exactly one of those two tiles. Removing the last tile leaves a board shorter by one or two, which gives the Fibonacci recurrence [@mitCountingText, ch. 15].
+
 ```
    PROBLEM: # of ways to tile a 1xn strip with 1x1 squares and 1x2 dominoes.
    Condition on the LAST tile:

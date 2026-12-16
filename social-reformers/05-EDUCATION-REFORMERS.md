@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Maria Montessori opened her first Casa dei Bambini in 1907 and brought educational materials she had developed in earlier work [@social-reformers-source-05].
+
 ```
   EDUCATION REFORM: THE RECURRING PARADIGM SHIFTS
   ==================================================

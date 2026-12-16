@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/pharmacology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/pharmacology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Pharmacology — Landscape and Taxonomy
 
 ## The Big Picture
+
+Pharmacokinetics concerns how drug exposure changes over time, while pharmacodynamics concerns how that exposure produces biological effects [@medicine-source-00].
 
 Pharmacology is the science of how drugs interact with biological systems — where "drug" means any chemical that alters a biological process. It bridges chemistry, physiology, and medicine.
 

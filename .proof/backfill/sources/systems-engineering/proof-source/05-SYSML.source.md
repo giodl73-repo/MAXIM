@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SYSML.md or promote .proof/backfill/sources/systems-engineering/proof-source/05-SYSML.source.md after review"
 proof_original: "05-SYSML.md"
+proof_repair_command: "proof backfill 05-SYSML.md --output-source .proof/backfill/sources/systems-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # SysML: Systems Modeling Language
 
 ## The Big Picture
+
+SysML can represent requirements, structure, behavior, and relationships among system parameters [@systems-engineering-source-05].
 
 SysML (Systems Modeling Language) is a general-purpose visual modeling language for systems engineering. It is a profile (restricted extension) of UML 2.x adapted for SE — retaining some UML diagrams, modifying others, and adding new ones specific to systems engineering.
 

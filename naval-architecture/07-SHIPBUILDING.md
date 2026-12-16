@@ -58,6 +58,8 @@ weld done overhead, 30 m up, joining two blocks.
 
 ## Layer 1: Why Block Construction Won
 
+Block construction lets shipbuilders install some equipment and systems in separate sections before joining the sections into the hull [@nav-gao-commercial].
+
 Before ~1940, ships were built keel-up on a slipway: lay the keel, erect frames, hang plates,
 launch the bare hull, then spend a year outfitting the floating shell with engines and
 piping in cramped, dark, vertical spaces. Block (or "modular") construction inverts this.

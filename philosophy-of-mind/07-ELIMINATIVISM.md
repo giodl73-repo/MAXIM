@@ -48,6 +48,8 @@ updated: null
 
 ## Folk Psychology as Theory
 
+One form of eliminative materialism treats everyday explanations in terms of beliefs and desires as a theory whose categories might be displaced by mature neuroscience [@philmind-sep-materialism-eliminative].
+
 ### The Theoretical Character of Belief/Desire Explanation
 
 ```

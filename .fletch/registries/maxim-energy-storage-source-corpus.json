@@ -4,7 +4,7 @@
   "registry_id": "maxim-energy-storage-source-corpus",
   "fletches": [
     {
-      "id": "maxim.energy-storage.source-corpus.pebble",
+      "id": "maxim.energy-storage.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-energy-storage-source-corpus",
+          "to": "maxim.energy-storage.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-source-corpus.json",
             "module": "energy-storage",
+            "guide": "energy-storage/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.energy-storage.electrochemical.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "energy-storage",
+            "guide": "energy-storage/01-ELECTROCHEMICAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.energy-storage.lithium-ion.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "energy-storage",
+            "guide": "energy-storage/02-LITHIUM-ION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.energy-storage.advanced-batteries.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "energy-storage",
+            "guide": "energy-storage/03-ADVANCED-BATTERIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.energy-storage.flow-batteries.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "energy-storage",
+            "guide": "energy-storage/04-FLOW-BATTERIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.energy-storage.pumped-hydro.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "energy-storage",
+            "guide": "energy-storage/05-PUMPED-HYDRO.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.energy-storage.compressed-air.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "energy-storage",
+            "guide": "energy-storage/06-COMPRESSED-AIR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.energy-storage.hydrogen.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "energy-storage",
+            "guide": "energy-storage/07-HYDROGEN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.energy-storage.grid-economics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "energy-storage",
+            "guide": "energy-storage/08-GRID-ECONOMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.energy-storage.future.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "energy-storage",
+            "guide": "energy-storage/09-FUTURE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "energy-storage",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.source-corpus.pebble",
+          "to": "maxim.energy-storage.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "energy-storage",
             "guide": "energy-storage/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.energy-storage.overview.pebble",
+      "id": "maxim.energy-storage.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.overview.view",
+          "to": "maxim.energy-storage.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "energy-storage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.energy-storage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-overview.json",
-            "module": "energy-storage",
+            "guide": "energy-storage/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-energy-storage-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.source-corpus.pebble",
+          "to": "maxim.energy-storage.electrochemical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "energy-storage",
             "guide": "energy-storage/01-ELECTROCHEMICAL.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.energy-storage.electrochemical.pebble",
+      "id": "maxim.energy-storage.electrochemical.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.electrochemical.view",
+          "to": "maxim.energy-storage.electrochemical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "energy-storage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.energy-storage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-electrochemical.json",
-            "module": "energy-storage",
+            "guide": "energy-storage/01-ELECTROCHEMICAL.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-energy-storage-electrochemical.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.source-corpus.pebble",
+          "to": "maxim.energy-storage.lithium-ion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "energy-storage",
             "guide": "energy-storage/02-LITHIUM-ION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.energy-storage.lithium-ion.pebble",
+      "id": "maxim.energy-storage.lithium-ion.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.lithium-ion.view",
+          "to": "maxim.energy-storage.lithium-ion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "energy-storage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.energy-storage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-lithium-ion.json",
-            "module": "energy-storage",
+            "guide": "energy-storage/02-LITHIUM-ION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-energy-storage-lithium-ion.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.source-corpus.pebble",
+          "to": "maxim.energy-storage.advanced-batteries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "energy-storage",
             "guide": "energy-storage/03-ADVANCED-BATTERIES.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.energy-storage.advanced-batteries.pebble",
+      "id": "maxim.energy-storage.advanced-batteries.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.advanced-batteries.view",
+          "to": "maxim.energy-storage.advanced-batteries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "energy-storage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.energy-storage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-advanced-batteries.json",
-            "module": "energy-storage",
+            "guide": "energy-storage/03-ADVANCED-BATTERIES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-energy-storage-advanced-batteries.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.source-corpus.pebble",
+          "to": "maxim.energy-storage.flow-batteries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "energy-storage",
             "guide": "energy-storage/04-FLOW-BATTERIES.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.energy-storage.flow-batteries.pebble",
+      "id": "maxim.energy-storage.flow-batteries.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.flow-batteries.view",
+          "to": "maxim.energy-storage.flow-batteries.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "energy-storage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.energy-storage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-flow-batteries.json",
-            "module": "energy-storage",
+            "guide": "energy-storage/04-FLOW-BATTERIES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-energy-storage-flow-batteries.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.source-corpus.pebble",
+          "to": "maxim.energy-storage.pumped-hydro.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "energy-storage",
             "guide": "energy-storage/05-PUMPED-HYDRO.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.energy-storage.pumped-hydro.pebble",
+      "id": "maxim.energy-storage.pumped-hydro.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.pumped-hydro.view",
+          "to": "maxim.energy-storage.pumped-hydro.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "energy-storage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.energy-storage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-pumped-hydro.json",
-            "module": "energy-storage",
+            "guide": "energy-storage/05-PUMPED-HYDRO.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-energy-storage-pumped-hydro.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.source-corpus.pebble",
+          "to": "maxim.energy-storage.compressed-air.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "energy-storage",
             "guide": "energy-storage/06-COMPRESSED-AIR.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.energy-storage.compressed-air.pebble",
+      "id": "maxim.energy-storage.compressed-air.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.compressed-air.view",
+          "to": "maxim.energy-storage.compressed-air.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "energy-storage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.energy-storage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-compressed-air.json",
-            "module": "energy-storage",
+            "guide": "energy-storage/06-COMPRESSED-AIR.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-energy-storage-compressed-air.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.source-corpus.pebble",
+          "to": "maxim.energy-storage.hydrogen.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "energy-storage",
             "guide": "energy-storage/07-HYDROGEN.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.energy-storage.hydrogen.pebble",
+      "id": "maxim.energy-storage.hydrogen.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.hydrogen.view",
+          "to": "maxim.energy-storage.hydrogen.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "energy-storage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.energy-storage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-hydrogen.json",
-            "module": "energy-storage",
+            "guide": "energy-storage/07-HYDROGEN.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-energy-storage-hydrogen.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.source-corpus.pebble",
+          "to": "maxim.energy-storage.grid-economics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "energy-storage",
             "guide": "energy-storage/08-GRID-ECONOMICS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.energy-storage.grid-economics.pebble",
+      "id": "maxim.energy-storage.grid-economics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.grid-economics.view",
+          "to": "maxim.energy-storage.grid-economics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "energy-storage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.energy-storage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-grid-economics.json",
-            "module": "energy-storage",
+            "guide": "energy-storage/08-GRID-ECONOMICS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-energy-storage-grid-economics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.source-corpus.pebble",
+          "to": "maxim.energy-storage.future.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "energy-storage",
             "guide": "energy-storage/09-FUTURE.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.energy-storage.future.pebble",
+      "id": "maxim.energy-storage.future.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.energy-storage.future.view",
+          "to": "maxim.energy-storage.future.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "energy-storage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.energy-storage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-energy-storage-future.json",
-            "module": "energy-storage",
+            "guide": "energy-storage/09-FUTURE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-energy-storage-future.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

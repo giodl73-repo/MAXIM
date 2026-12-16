@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BALTIMORE-CLASSIFICATION.md or promote .proof/backfill/sources/virology/proof-source/02-BALTIMORE-CLASSIFICATION.source.md after review"
 proof_original: "02-BALTIMORE-CLASSIFICATION.md"
+proof_repair_command: "proof backfill 02-BALTIMORE-CLASSIFICATION.md --output-source .proof/backfill/sources/virology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Baltimore Classification System
 
 ## The Big Picture
+
+David Baltimore introduced a way to group viruses by how they express their genomes [@virology-source-02].
 
 David Baltimore (1971, Nobel 1975) proposed classifying viruses by the relationship
 between their genome and mRNA production. This is more fundamental than host range

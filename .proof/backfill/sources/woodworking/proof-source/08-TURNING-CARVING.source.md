@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-TURNING-CARVING.md or promote .proof/backfill/sources/woodworking/proof-source/08-TURNING-CARVING.source.md after review"
 proof_original: "08-TURNING-CARVING.md"
+proof_repair_command: "proof backfill 08-TURNING-CARVING.md --output-source .proof/backfill/sources/woodworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Turning and Carving: Lathe Work, Bowl Turning, Relief Carving
 
 ## The Big Picture
+
+The American Association of Woodturners recommends wearing a full face shield whenever a lathe is running [@woodworking-source-08].
 
 Turning and carving are the sculptural disciplines of woodworking — the intersection of craft and three-dimensional form. Turning creates radially symmetric objects by rotating stock against a stationary tool; carving removes material from a static blank to create three-dimensional relief or sculpture. Both require understanding grain direction in three dimensions, not just two.
 

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/15-threads-send-sync-locks-and-atomics.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/15-threads-send-sync-locks-and-atomics.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:15-threads-send-sync-locks-and-atomics]
 concepts: [threads, Send, Sync, channels, Mutex, RwLock, atomics, memory ordering, scoped threads, rayon, fearless concurrency]
 root_concepts: [concurrency]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

@@ -35,9 +35,10 @@
       "game-theory/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-game-theory-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-game-theory-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-game-theory-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-game-theory-source-corpus.mdport.json",
+    "mdport_pack_sections": 153,
     "guide_packs": [
       ".mdport/packs/maxim-game-theory-overview.mdport.json",
       ".mdport/packs/maxim-game-theory-normal-form.mdport.json",
@@ -46,6 +47,14 @@
       ".mdport/packs/maxim-game-theory-cooperative.mdport.json",
       ".mdport/packs/maxim-game-theory-evolutionary.mdport.json"
     ],
+    "guide_pack_sections": {
+      "game-theory/00-OVERVIEW.md": 11,
+      "game-theory/01-NORMAL-FORM.md": 27,
+      "game-theory/02-EXTENSIVE-FORM.md": 31,
+      "game-theory/03-MECHANISM-DESIGN.md": 24,
+      "game-theory/04-COOPERATIVE.md": 30,
+      "game-theory/05-EVOLUTIONARY.md": 30
+    },
     "fletch_registry": ".fletch/registries/maxim-game-theory-source-corpus.json"
   },
   "source_custody": {
@@ -54,7 +63,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 6 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 6 guides; Git provenance is recorded for 6 guides and pending for 0.",
+      "All 6 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -125,7 +135,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

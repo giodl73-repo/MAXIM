@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MATERIAL-ANALYSIS.md or promote .proof/backfill/sources/archaeology/proof-source/03-MATERIAL-ANALYSIS.source.md after review"
 proof_original: "03-MATERIAL-ANALYSIS.md"
+proof_repair_command: "proof backfill 03-MATERIAL-ANALYSIS.md --output-source .proof/backfill/sources/archaeology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -209,6 +212,8 @@ RELATEDNESS FROM aDNA:
 ---
 
 ## XRF Compositional Analysis
+
+XRF identifies elements from their characteristic X-ray emissions. Corrosion or surface alteration can affect measurements, so the surface result does not automatically represent the bulk alloy [@historicEnglandTintagelXrf].
 
 **X-Ray Fluorescence (XRF)**: identifies and quantifies elements in artifacts by their characteristic X-ray emission (see mineralogy/09-MINERAL-IDENTIFICATION for physics).
 

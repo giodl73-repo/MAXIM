@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-DIGITAL-RHETORIC.md or promote .proof/backfill/sources/rhetoric/proof-source/08-DIGITAL-RHETORIC.source.md after review"
 proof_original: "08-DIGITAL-RHETORIC.md"
+proof_repair_command: "proof backfill 08-DIGITAL-RHETORIC.md --output-source .proof/backfill/sources/rhetoric/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Digital Rhetoric
 
 ## The Big Picture
+
+Douglas Eyman examines how rhetorical theory applies to digital texts, media, and practices [@rhetoric-source-08].
 
 Digital rhetoric is the study of persuasion in networked digital environments. It extends classical rhetoric into conditions that classical theorists could not have anticipated: asynchronous global communication, algorithmic amplification, stripped context, anonymous authorship, and the speed at which assertions can circulate before being checked. The core classical concepts (ethos, logos, pathos, kairos) still apply — but each is transformed by the affordances of the medium.
 

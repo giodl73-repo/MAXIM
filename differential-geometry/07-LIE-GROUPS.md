@@ -21,6 +21,9 @@ updated: null
 
 ## The Big Picture
 
+A Lie group is a smooth manifold with a group structure for which
+multiplication and inversion are smooth [@leeSmoothManifolds, Lie Groups].
+
 A Lie group is simultaneously a smooth manifold and a group, with the two structures compatible. Lie algebras are their linearizations at the identity. Lie groups are the mathematical home of continuous symmetry.
 
 ```

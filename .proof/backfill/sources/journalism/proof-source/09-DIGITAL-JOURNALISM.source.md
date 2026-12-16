@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DIGITAL-JOURNALISM.md or promote .proof/backfill/sources/journalism/proof-source/09-DIGITAL-JOURNALISM.source.md after review"
 proof_original: "09-DIGITAL-JOURNALISM.md"
+proof_repair_command: "proof backfill 09-DIGITAL-JOURNALISM.md --output-source .proof/backfill/sources/journalism/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ DIGITAL JOURNALISM ECOSYSTEM MAP
 ---
 
 ## Platform Dependency
+
+In the 2024 Digital News Report, most survey respondents identified platforms such as social media, search engines, or aggregators as their main gateway to online news [@journalism-reuters-dnr2024].
 
 ```
 THE PLATFORM DEPENDENCY PROBLEM

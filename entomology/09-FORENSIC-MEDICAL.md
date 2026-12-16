@@ -49,6 +49,8 @@ ENTOMOLOGY-HUMAN WELFARE INTERFACE
 
 ## Forensic Entomology: Postmortem Interval
 
+In forensic casework, insect development can help estimate a minimum postmortem interval. The estimate relates to colonization, which can occur after death [@forensic-entomology-retrospective].
+
 ### Decomposition Stages and Insect Succession
 
 ```

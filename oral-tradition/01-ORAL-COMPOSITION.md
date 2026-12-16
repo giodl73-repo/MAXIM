@@ -60,6 +60,8 @@ in real-time performance         variable length
 
 ## Milman Parry: The Fieldwork and the Theory
 
+Harvard’s Parry collection preserves recordings and texts of South Slavic oral song gathered during fieldwork in the 1930s [@oral-harvard-parry].
+
 ### Background
 
 Milman Parry (1902–1935) was an American classicist who noticed something about Homeric epithets that prior scholarship had treated as ornamental or arbitrary.

@@ -66,6 +66,8 @@ Choosing the right separation method is as important as the reaction.
 
 ## Vapor-Liquid Equilibrium Fundamentals for Separations
 
+Partial vaporization can yield liquid and vapor with different compositions. Equilibrium diagrams show those compositions at a specified pressure or temperature [@chetl-phase-equilibrium].
+
 **Relative volatility:**
 ```
 α_AB = (y_A/x_A) / (y_B/x_B) = K_A/K_B

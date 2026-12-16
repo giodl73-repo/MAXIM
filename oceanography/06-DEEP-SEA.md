@@ -112,6 +112,8 @@ THE "TRENCH TRAP" EFFECT:
 
 ## Hydrothermal Vents
 
+At hydrothermal vents, chemosynthetic organisms use energy from chemical reactions to produce organic matter in the absence of sunlight [@noaaVentChemosynthesis].
+
 ### Discovery and Context
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-IMMUNE.md or promote .proof/backfill/sources/human-biology/proof-source/06-IMMUNE.source.md after review"
 proof_original: "06-IMMUNE.md"
+proof_repair_command: "proof backfill 06-IMMUNE.md --output-source .proof/backfill/sources/human-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Immune System
 
 ## The Big Picture
+
+Innate defenses respond rapidly through barriers and other mechanisms. Adaptive responses use antigen-specific recognition and can produce immunological memory [@openstax-ap-21-2-barrier-defenses-and-the-innate-immune-response].
 
 ```
 IMMUNE SYSTEM

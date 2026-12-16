@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-CLOTHESMAKING.md or promote .proof/backfill/sources/textiles/proof-source/11-CLOTHESMAKING.source.md after review"
 proof_original: "11-CLOTHESMAKING.md"
+proof_repair_command: "proof backfill 11-CLOTHESMAKING.md --output-source .proof/backfill/sources/textiles/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Clothesmaking
 
 ## The Trade Hierarchy — From Cutter to Seamstress to Tailor
+
+The seam allowance is the distance between the stitching line and the cut edge of the fabric [@textiles-source-11].
 
 ## The Big Picture
 

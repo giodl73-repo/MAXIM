@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-BUILD-SCRIPTS-PROC-MACROS-COMPILERS-AND-BUILD-TRUST.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/05-BUILD-SCRIPTS-PROC-MACROS-COMPILERS-AND-BUILD-TRUST.source.md after review"
 proof_original: "05-BUILD-SCRIPTS-PROC-MACROS-COMPILERS-AND-BUILD-TRUST.md"
+proof_repair_command: "proof backfill 05-BUILD-SCRIPTS-PROC-MACROS-COMPILERS-AND-BUILD-TRUST.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/05-BUILD-SCRIPTS-PROC-MACROS-COMPILERS-AND-BUILD-TRUST.md
 canonical_path: rust-security-assurance/05-BUILD-SCRIPTS-PROC-MACROS-COMPILERS-AND-BUILD-TRUST.md
-backsource_ids: [proof-backfill:rust-security-assurance:05-build-scripts-proc-macros-compilers-and-build-trust]
+backsource_ids: [proof-backfill:rust-security-assurance:05-build-scripts-proc-macros-compilers-and-build-trust, git-history:rust-security-assurance:05-build-scripts-proc-macros-compilers-and-build-trust]
 concepts: [build scripts, proc macros, compiler trust, cargo build, build isolation]
 root_concepts: [build trust]
 index_roles: [guide, root-concept]
@@ -55,6 +58,8 @@ The boundary is only as strong as the least controlled input. A reviewed source
 tree built on a mutable, secret-rich runner is not a reproducible trust claim.
 
 ## Host Code: Build Scripts and Proc Macros
+
+Procedural macros run during compilation with access to resources available to the compiler. Review newly introduced procedural macros alongside other code your build executes [@rustRefProcMacros].
 
 | Unit | How it executes | Typical authority |
 |------|-----------------|-------------------|

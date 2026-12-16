@@ -91,6 +91,8 @@ Side-by-side execution model comparison:
 
 ## Language Snapshot
 
+Windows uses cmd.exe to interpret commands and execute batch files [@scripting-source-02].
+
 | Attribute | Value |
 |-----------|-------|
 | Platform | Windows only (cmd.exe) |

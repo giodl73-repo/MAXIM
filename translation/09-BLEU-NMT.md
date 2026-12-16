@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+BLEU compares a candidate translation's word sequences with references and penalizes outputs that are too short [@translation-source-09].
+
 ```
 MT EVALUATION — THE QUALITY MEASUREMENT PROBLEM
 ════════════════════════════════════════════════════════════════════

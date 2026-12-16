@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CENOZOIC.md or promote .proof/backfill/sources/paleontology/proof-source/06-CENOZOIC.source.md after review"
 proof_original: "06-CENOZOIC.md"
+proof_repair_command: "proof backfill 06-CENOZOIC.md --output-source .proof/backfill/sources/paleontology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ updated: null
 ---
 
 ## Paleocene (66–56 Ma) — Mammal Explosion
+
+Fossils from Corral Bluffs in Colorado document increases in mammalian body size and diversity during the first million years after the end-Cretaceous extinction [@paleo-lyson-recovery].
 
 ```
 AFTERMATH OF K-Pg:

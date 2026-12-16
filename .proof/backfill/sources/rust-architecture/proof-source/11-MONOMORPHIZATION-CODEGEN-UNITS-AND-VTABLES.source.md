@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-MONOMORPHIZATION-CODEGEN-UNITS-AND-VTABLES.md or promote .proof/backfill/sources/rust-architecture/proof-source/11-MONOMORPHIZATION-CODEGEN-UNITS-AND-VTABLES.source.md after review"
 proof_original: "11-MONOMORPHIZATION-CODEGEN-UNITS-AND-VTABLES.md"
+proof_repair_command: "proof backfill 11-MONOMORPHIZATION-CODEGEN-UNITS-AND-VTABLES.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/11-MONOMORPHIZATION-CODEGEN-UNITS-AND-VTABLES.md
 canonical_path: rust-architecture/11-MONOMORPHIZATION-CODEGEN-UNITS-AND-VTABLES.md
-backsource_ids: [proof-backfill:rust-architecture:11-monomorphization-codegen-units-vtables]
+backsource_ids: [proof-backfill:rust-architecture:11-monomorphization-codegen-units-vtables, git-history:rust-architecture:11-monomorphization-codegen-units-vtables]
 concepts: [monomorphization, instance collection, codegen units, vtables, dynamic dispatch, polymorphization]
 root_concepts: [monomorphization]
 index_roles: [guide, root-concept]
@@ -108,6 +111,8 @@ instances that survive collection and partitioning.
 ---
 
 ## Mono Item Collection
+
+The collector identifies concrete items that need machine code. The compiler partitions the collected items into codegen units [@rustcMonomorphization].
 
 After MIR exists, rustc collects the concrete work items that require code or
 metadata. A central unit is an `Instance`: roughly a `DefId` plus concrete

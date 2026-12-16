@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-TESTING-STAGING-FAULT-INJECTION-AND-RECOVERY.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/12-TESTING-STAGING-FAULT-INJECTION-AND-RECOVERY.source.md after review"
 proof_original: "12-TESTING-STAGING-FAULT-INJECTION-AND-RECOVERY.md"
+proof_repair_command: "proof backfill 12-TESTING-STAGING-FAULT-INJECTION-AND-RECOVERY.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/12-TESTING-STAGING-FAULT-INJECTION-AND-RECOVERY.md
 canonical_path: rust-production-engineering/12-TESTING-STAGING-FAULT-INJECTION-AND-RECOVERY.md
-backsource_ids: [proof-backfill:rust-production-engineering:12-testing-staging-fault-injection-recovery]
+backsource_ids: [proof-backfill:rust-production-engineering:12-testing-staging-fault-injection-recovery, git-history:rust-production-engineering:12-testing-staging-fault-injection-recovery]
 concepts: [testing, staging, fault injection, recovery, property testing, load testing, restore drills]
 root_concepts: [verification]
 index_roles: [guide]
@@ -127,6 +130,8 @@ the process at controlled write, flush, rename, and commit boundaries and
 reopen the durable state.
 
 ## Fault Model
+
+Include failure and recovery scenarios alongside ordinary behavior. Define the expected observable result before injecting a fault so the exercise can distinguish detection from successful recovery [@sreTestingReliability].
 
 ```
 process: panic | abort | deadlock | leak | CPU starvation

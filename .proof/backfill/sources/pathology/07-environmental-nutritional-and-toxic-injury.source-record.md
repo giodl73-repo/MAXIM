@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/pathology/07-environmental-nutritional-and-toxic-injury.source-record.md
 canonical_path: .proof/backfill/sources/pathology/07-environmental-nutritional-and-toxic-injury.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:pathology:07-environmental-nutritional-and-toxic-injury]
 concepts: [physical-injury, chemical-toxic-injury, environmental-exposure, nutritional-deficiency, nutritional-overload, dose-response]
 root_concepts: [environmental-pathology]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `6` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

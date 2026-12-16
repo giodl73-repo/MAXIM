@@ -74,6 +74,8 @@ RADIO'S GOLDEN AGE TIMELINE
 
 ## The Network Business Model
 
+Network radio variety programs could be sponsored by advertisers, as illustrated by Bob Hope’s *Pepsodent Show* [@rtv-loc-variety].
+
 ```
 NETWORK RADIO MODEL: HOW IT WORKED
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-ART-GLASS.md or promote .proof/backfill/sources/glassmaking/proof-source/09-ART-GLASS.source.md after review"
 proof_original: "09-ART-GLASS.md"
+proof_repair_command: "proof backfill 09-ART-GLASS.md --output-source .proof/backfill/sources/glassmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ TEAM / WORKSHOP PRODUCTION ←————————————————�
 ---
 
 ## Medieval Stained Glass
+
+Medieval stained-glass windows combined cut pieces of colored and painted glass held by shaped lead strips called cames. The painted decoration and the lead network contribute different parts of the design [@metMedievalStainedGlass].
 
 ```
 STAINED GLASS — TECHNIQUE AND TRADITION

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PAINT-HISTORY.md or promote .proof/backfill/sources/coatings/proof-source/01-PAINT-HISTORY.source.md after review"
 proof_original: "01-PAINT-HISTORY.md"
+proof_repair_command: "proof backfill 01-PAINT-HISTORY.md --output-source .proof/backfill/sources/coatings/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ ERA 5: REGULATORY + FUNCTIONAL (~1990 to present)
 ---
 
 ## Prehistoric: First Pigments, First Binders
+
+At Blombos Cave in South Africa, excavators found an ochre-rich mixture prepared and stored in two abalone shells roughly 100,000 years ago. The find provides evidence of deliberate pigment preparation, with the mixture’s intended use uncertain [@henshilwood-blombos-ochre].
 
 ### Blombos Cave (75,000 BCE)
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-HISTORY.md or promote .proof/backfill/sources/journalism/proof-source/01-HISTORY.source.md after review"
 proof_original: "01-HISTORY.md"
+proof_repair_command: "proof backfill 01-HISTORY.md --output-source .proof/backfill/sources/journalism/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ JOURNALISM HISTORY TIMELINE
 ---
 
 ## Gazette Origins: Venice and the Handwritten News Sheet
+
+In early modern Venice, professional newswriters produced periodical *avvisi* for paying subscribers [@journalism-devivo-avvisi].
 
 ```
 PRE-PRINT JOURNALISM

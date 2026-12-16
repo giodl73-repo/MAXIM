@@ -198,6 +198,8 @@ MITIGATION APPROACHES:
 
 ## Lake Water Balance and Residence Time
 
+A lake water budget must account for surface flows, groundwater exchange, precipitation, and evaporation. When storage changes, it must also account for the amount retained or released [@epaLakeRestoration].
+
 ```
 LAKE WATER BALANCE:
   dV/dt = P_A + Q_in + GW_in - E_A - Q_out - GW_out - ΔS_ice

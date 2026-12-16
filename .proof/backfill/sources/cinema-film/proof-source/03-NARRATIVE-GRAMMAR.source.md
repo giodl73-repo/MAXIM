@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-NARRATIVE-GRAMMAR.md or promote .proof/backfill/sources/cinema-film/proof-source/03-NARRATIVE-GRAMMAR.source.md after review"
 proof_original: "03-NARRATIVE-GRAMMAR.md"
+proof_repair_command: "proof backfill 03-NARRATIVE-GRAMMAR.md --output-source .proof/backfill/sources/cinema-film/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -273,6 +276,8 @@ CROSSING THE LINE (violation):
 ---
 
 ## The Continuity Editing Rules
+
+The 180-degree guideline keeps the camera on one side of the axis of action so that alternating shots preserve the apparent left-right relationship between subjects [@yale-film-editing, section 2].
 
 ```
 CONTINUITY EDITING CONVENTIONS

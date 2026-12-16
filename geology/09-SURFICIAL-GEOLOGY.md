@@ -55,6 +55,8 @@ Surficial geology covers processes that shape Earth's surface by moving material
 
 ## Glacial Geology
 
+Glaciers can erode broad U-shaped valleys. A hanging valley can remain where a smaller tributary glacier joined a main glacier that cut its valley deeper [@npsGlacialLandforms].
+
 ### Glacial Types
 
 ```

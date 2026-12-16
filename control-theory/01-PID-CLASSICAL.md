@@ -106,6 +106,8 @@ WINDUP (actuator saturates):      Add anti-windup: clamp integrator when saturat
 
 ## Anti-Windup
 
+If an actuator saturates while an integral term continues to accumulate error, the stored integral can delay recovery when the system returns to its controllable range. Anti-windup mechanisms use saturation information to limit this accumulation [@astrom-murray-feedback, chapter 11].
+
 ## Engineering Bridge: Anti-Windup as Backpressure
 
 ```

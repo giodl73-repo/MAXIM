@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Hepatitis A illustrates how infection with a virus can cause inflammation in a particular organ, in this case the liver [@virology-source-04].
+
 Viral tropism — which cells and tissues a virus can infect — determines disease
 manifestation, transmission route, and pandemic potential. Tropism is determined
 primarily by receptor distribution and post-entry replication capacity.

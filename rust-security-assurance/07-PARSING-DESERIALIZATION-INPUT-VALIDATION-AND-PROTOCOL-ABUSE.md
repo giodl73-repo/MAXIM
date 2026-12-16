@@ -100,6 +100,8 @@ is a request, not authority.
 
 ## Serde-Specific Review
 
+Serde documents that self-describing formats such as JSON ordinarily ignore unknown fields. Use `deny_unknown_fields` for closed schemas and make the compatibility choice explicit [@serdeContainerAttrs].
+
 Serde is a serialization framework, not an input-security policy.
 
 | Concern | Review |

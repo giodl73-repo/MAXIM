@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-AUTOIMMUNITY.md or promote .proof/backfill/sources/immunology/proof-source/08-AUTOIMMUNITY.source.md after review"
 proof_original: "08-AUTOIMMUNITY.md"
+proof_repair_command: "proof backfill 08-AUTOIMMUNITY.md --output-source .proof/backfill/sources/immunology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Autoimmunity
 
 ## The Big Picture
+
+In autoimmune disease, the immune system targets the body's own cells or tissues [@disease-source-07].
 
 ```
 AUTOIMMUNITY: WHEN TOLERANCE FAILS

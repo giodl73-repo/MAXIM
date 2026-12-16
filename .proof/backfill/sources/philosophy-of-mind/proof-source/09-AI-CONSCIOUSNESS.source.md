@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-AI-CONSCIOUSNESS.md or promote .proof/backfill/sources/philosophy-of-mind/proof-source/09-AI-CONSCIOUSNESS.source.md after review"
 proof_original: "09-AI-CONSCIOUSNESS.md"
+proof_repair_command: "proof backfill 09-AI-CONSCIOUSNESS.md --output-source .proof/backfill/sources/philosophy-of-mind/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ updated: null
 ---
 
 ## Turing's Original Proposal
+
+Turing recasts the question of machine thinking through an imitation game in which a judge interacts through written messages [@philmind-sep-turing-test].
 
 ```
 TURING'S IMITATION GAME (1950)

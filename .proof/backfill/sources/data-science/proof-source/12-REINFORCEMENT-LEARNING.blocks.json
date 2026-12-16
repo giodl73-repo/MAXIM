@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 155,
+      "line": 157,
       "heading_context": "### Value Iteration",
       "confidence": "candidate",
       "text": "  Initialize V(s) = 0 ∀s\n  Repeat until convergence:\n    V(s) ← max_a Σ_{s'} P(s'|s,a) [R(s,a,s') + γ V(s')]\n\n  Complexity per sweep: O(|S|² |A|)\n  Convergence: ‖V_k - V*‖_∞ ≤ γᵏ ‖V_0 - V*‖_∞",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 181,
+      "line": 183,
       "heading_context": "## 4. Temporal Difference Learning",
       "confidence": "candidate",
       "text": "  V(sₜ) ← V(sₜ) + α [rₜ₊₁ + γ V(sₜ₊₁) - V(sₜ)]\n                     └────────────────────────────┘\n                               TD target - current estimate = TD error δₜ",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 193,
+      "line": 195,
       "heading_context": "## 4. Temporal Difference Learning",
       "confidence": "candidate",
       "text": "  Monte Carlo: G_t = rₜ₊₁ + γrₜ₊₂ + ... (wait for episode end)\n    - Unbiased estimate of V^π(s)\n    - High variance (long sum of random variables)\n\n  TD: use rₜ₊₁ + γ V(sₜ₊₁) (one-step bootstrap)\n    - Biased (V is approximate)\n    - Lower variance (one step)\n\n  TD(λ): interpolate with eligibility traces\n    G_t^λ = (1-λ) Σ_{n=1}^∞ λ^{n-1} G_t^{(n)}\n    λ=0 → TD(0), λ=1 → Monte Carlo",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 212,
+      "line": 214,
       "heading_context": "## 5. Q-Learning and DQN",
       "confidence": "candidate",
       "text": "  Q(sₜ, aₜ) ← Q(sₜ, aₜ) + α [rₜ₊₁ + γ max_{a'} Q(sₜ₊₁, a') - Q(sₜ, aₜ)]\n                                └────────────────────────────────────────────┘\n                                                  TD target (using greedy policy)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 225,
+      "line": 227,
       "heading_context": "## 5. Q-Learning and DQN",
       "confidence": "candidate",
       "text": "  Q(s, a; θ) ← neural network approximating Q*\n\n  Two critical tricks for stability:\n  1. Experience Replay:\n       Store (sₜ, aₜ, rₜ₊₁, sₜ₊₁) in replay buffer D\n       Sample random mini-batch for updates\n       Breaks temporal correlations → stable training\n\n  2. Target Network:\n       Use separate network Q(·; θ⁻) for TD targets\n       θ⁻ updated slowly (copy every C steps)\n       Prevents \"chasing a moving target\" → stable targets\n\n  Loss: L(θ) = E_{(s,a,r,s')~D}[(r + γ max_{a'} Q(s',a'; θ⁻) - Q(s,a; θ))²]",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 243,
+      "line": 245,
       "heading_context": "## 5. Q-Learning and DQN",
       "confidence": "candidate",
       "text": "  a* = argmax_{a'} Q(s',a'; θ)          ← select with online network\n  target = r + γ Q(s', a*; θ⁻)         ← evaluate with target network",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 267,
+      "line": 269,
       "heading_context": "## 6. Policy Gradient Methods",
       "confidence": "candidate",
       "text": "  Collect trajectory τ, compute G_t\n  θ ← θ + α Σₜ ∇_θ log π_θ(aₜ|sₜ) G_t",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "diagram_like",
-      "line": 273,
+      "line": 275,
       "heading_context": "## 6. Policy Gradient Methods",
       "confidence": "candidate",
       "text": "  ∇J = E[ Σₜ ∇log π_θ(aₜ|sₜ) (G_t - b(sₜ)) ]\n  Unbiased: E[∇log π · b(s)] = 0 (b independent of a)\n  Optimal baseline: b(s) = V^π(s) → advantage A(s,a) = Q(s,a) - V(s)",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "diagram_like",
-      "line": 289,
+      "line": 291,
       "heading_context": "## 7. Actor-Critic Methods",
       "confidence": "candidate",
       "text": "  Actor:  π_θ(a|s)     ← policy, updated by policy gradient\n  Critic: V_φ(s) or Q_φ(s,a)  ← value function, updated by TD\n\n  Actor update:  θ ← θ + α ∇_θ log π_θ(aₜ|sₜ) δₜ\n  Critic update: φ ← φ - α ∇_φ (δₜ)²     where δₜ = rₜ + γV_φ(sₜ₊₁) - V_φ(sₜ)",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "diagram_like",
-      "line": 300,
+      "line": 302,
       "heading_context": "## 7. Actor-Critic Methods",
       "confidence": "candidate",
       "text": "  δₜ = rₜ + γ V(sₜ₊₁) - V(sₜ)    1-step TD error\n\n  Â_t^{GAE(γ,λ)} = Σ_{l=0}^∞ (γλ)^l δₜ₊ₗ\n\n  λ=0 → 1-step TD estimate (low variance, high bias)\n  λ=1 → Monte Carlo (high variance, low bias)\n  λ≈0.95 in practice (PPO default)",
@@ -137,7 +137,7 @@
     {
       "id": "block-13",
       "kind": "diagram_like",
-      "line": 349,
+      "line": 351,
       "heading_context": "## 9. SAC — Soft Actor-Critic (Maximum Entropy RL)",
       "confidence": "candidate",
       "text": "  J(π) = Σₜ E_{(sₜ,aₜ)~π}[ R(sₜ,aₜ) + α H(π(·|sₜ)) ]\n                                              ↑\n                                      entropy bonus: prefer uncertain policies\n\n  Temperature α: tradeoff between reward maximization and entropy\n  α → 0: standard RL; α → ∞: uniform random policy",
@@ -148,7 +148,7 @@
     {
       "id": "block-14",
       "kind": "diagram_like",
-      "line": 389,
+      "line": 391,
       "heading_context": "## 10. RLHF — RL from Human Feedback",
       "confidence": "candidate",
       "text": "  Phase 1: Supervised Fine-Tuning (SFT)\n    Train base LLM on high-quality demonstrations\n    → SFT model π_SFT\n\n  Phase 2: Reward Model Training\n    Collect human preference data: (prompt, response A, response B, preference)\n    Train reward model r_φ(s, a) to predict human preference\n    Bradley-Terry model: P(A > B) = σ(r(A) - r(B))\n    Loss: -E[log σ(r(yw) - r(yl))]   (yw=winner, yl=loser)\n\n  Phase 3: RL Fine-Tuning (PPO)\n    max_θ E_{s~prompts, a~π_θ}[ r_φ(s,a) - β D_KL(π_θ ‖ π_SFT) ]\n                                    ↑                    ↑\n                            reward model              KL penalty (stay near SFT)",

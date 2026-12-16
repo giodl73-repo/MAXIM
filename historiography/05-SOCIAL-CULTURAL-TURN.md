@@ -43,6 +43,8 @@ THE EXPANSIONS
 
 ## E.P. Thompson and the Making of the English Working Class
 
+Thompson reconstructs working-class culture and political ideals during the formative decades from about 1780 to 1832 [@thompson-working-class].
+
 E.P. Thompson's The Making of the English Working Class (1963) is perhaps the most influential single work of 20th-century social history:
 
 ```

@@ -55,6 +55,8 @@ hold many in-flight operations. It does not make CPU work cheaper.
 
 ## Polling and Cooperative Scheduling
 
+Tokio's fairness guarantee assumes a bounded number of tasks and a bounded time for each poll to return. Long work within a single poll can invalidate that assumption [@tokioScheduling].
+
 A future makes progress when polled. It must return `Pending` when blocked and
 arrange a wakeup. Executor workers rely on tasks returning control.
 

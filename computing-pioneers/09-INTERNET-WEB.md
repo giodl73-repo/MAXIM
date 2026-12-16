@@ -160,6 +160,10 @@ TCP/IP PROTOCOL STACK
 
 ## Tim Berners-Lee (1955–present)
 
+Berners-Lee submitted his first Web proposal at CERN in 1989. The first CERN
+website explained the project itself. The proposal and its working
+implementation are distinct milestones [@cernWebBirth].
+
 ### Bio Snapshot
 
 British computer scientist. Oxford (physics). CERN from 1980. Invented the World Wide Web at CERN in 1989. Founded W3C in 1994. Now at MIT and Oxford. Knighted 2004. Never patented the Web — gave it away freely, a decision that shaped the open internet. Most recently advocating for the Solid decentralized web project.

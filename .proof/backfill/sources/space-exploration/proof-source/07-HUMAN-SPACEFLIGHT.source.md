@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-HUMAN-SPACEFLIGHT.md or promote .proof/backfill/sources/space-exploration/proof-source/07-HUMAN-SPACEFLIGHT.source.md after review"
 proof_original: "07-HUMAN-SPACEFLIGHT.md"
+proof_repair_command: "proof backfill 07-HUMAN-SPACEFLIGHT.md --output-source .proof/backfill/sources/space-exploration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Human Spaceflight: Physiology and Life Support
 
 ## The Big Picture
+
+In microgravity, reduced loading can cause bone loss in weight-bearing regions such as the hips and spine [@space-exploration-source-07].
 
 Human spaceflight is not just an engineering challenge — it's a biomedical engineering challenge. The human body did not evolve for microgravity, radiation, or sealed life support systems. Every system that keeps humans alive in space must work 100% of the time.
 

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Borlaug and his colleagues developed shorter wheat varieties that could
+produce high yields and better resist lodging, the bending or breaking of
+stalks [@tamuNormanBorlaug].
+
 The Green Revolution (roughly 1960–1990) was the deliberate application of genetics, chemistry, and irrigation infrastructure to avert a Malthusian famine that demographers in the 1960s considered inevitable. It tripled grain yields in Asia and Latin America, saving an estimated 1 billion lives. It also created a high-input monoculture system with significant externalities: groundwater depletion, loss of genetic diversity, social disruption, and regional inequalities in benefit distribution. Understanding the Green Revolution is essential to understanding every debate about the future of agriculture.
 
 ```

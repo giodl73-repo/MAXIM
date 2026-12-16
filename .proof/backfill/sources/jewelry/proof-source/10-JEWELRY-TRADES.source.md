@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-JEWELRY-TRADES.md or promote .proof/backfill/sources/jewelry/proof-source/10-JEWELRY-TRADES.source.md after review"
 proof_original: "10-JEWELRY-TRADES.md"
+proof_repair_command: "proof backfill 10-JEWELRY-TRADES.md --output-source .proof/backfill/sources/jewelry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -71,6 +74,8 @@ Metal Refiner                   Rough dealer
 ---
 
 ## Goldsmith
+
+The U.S. Bureau of Labor Statistics describes jewelry design, fabrication, adjustment, and repair as duties in the jewelry trades [@jewelry-bls-trades].
 
 The master precious metal trade. In medieval Europe, goldsmith guilds were among the most powerful in any city.
 

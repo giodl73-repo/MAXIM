@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-INDUSTRIAL-AGE.md or promote .proof/backfill/sources/architecture-history/proof-source/05-INDUSTRIAL-AGE.source.md after review"
 proof_original: "05-INDUSTRIAL-AGE.md"
+proof_repair_command: "proof backfill 05-INDUSTRIAL-AGE.md --output-source .proof/backfill/sources/architecture-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Industrial Age Architecture
 
 ## The Big Picture
+
+UNESCO identifies the bridge at Ironbridge Gorge as the first built of
+iron. It is an example of how industrial materials changed the forms
+available to engineers and architects.
+[@unescoIronbridgeArchitecture].
 
 The Industrial Revolution introduced a material that changed everything: iron in
 quantity. Iron can take TENSION — the one thing stone cannot. This changes what

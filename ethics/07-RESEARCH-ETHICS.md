@@ -290,6 +290,8 @@ LIMITS:
 
 ## Belmont Report and the Common Rule
 
+The Belmont Report connects respect for persons to informed consent, beneficence to risk and benefit assessment, and justice to the selection of research participants [@hhs-belmont-report].
+
 ```
 BELMONT REPORT (1979)
 ======================

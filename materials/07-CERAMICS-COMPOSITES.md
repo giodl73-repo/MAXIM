@@ -55,6 +55,8 @@ CERAMICS & COMPOSITES LANDSCAPE
 
 ## Part 1: Ceramics
 
+Fractography uses markings on a broken ceramic or glass surface to trace crack propagation and locate where failure began [@mat-nist-fractography].
+
 ### Bonding and Why Ceramics Are Brittle
 
 ```

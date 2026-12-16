@@ -142,6 +142,8 @@ Limit cycles (Ch. 04) are the bridge: genuinely nonlinear yet still well-behaved
 
 ## Existence, Uniqueness, and the Flow
 
+For a vector field continuous in time and locally Lipschitz in the state, the Picard–Lindelöf theorem guarantees a unique local trajectory for each initial condition. Extending it to all times requires an additional argument [@cmu-ode-existence, theorem 1].
+
 Before any geometry, the foundational guarantee. For `x' = f(x)`, `x(0) = x_0`:
 
 > **Picard–Lindelöf theorem.** If `f` is Lipschitz continuous on a neighborhood of `x_0` (e.g.

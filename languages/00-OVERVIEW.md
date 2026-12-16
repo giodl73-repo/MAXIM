@@ -44,6 +44,8 @@ The guides are designed to be read in any order but reward sequential reading wi
 
 ## Language Genealogy
 
+Dennis Ritchie traces C through B and BCPL and dates its development alongside early Unix to 1969–1973 [@languages-ritchie-chist].
+
 ```
 ALGOL (1958) — block structure, lexical scope
 │

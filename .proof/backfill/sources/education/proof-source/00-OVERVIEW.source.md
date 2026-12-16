@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/education/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/education/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -122,6 +125,8 @@ EDUCATION SYSTEM: CAUSAL RELATIONSHIPS
 ---
 
 ## Major Frameworks
+
+The National Academies’ synthesis treats social and cultural context as part of learning itself. A learning activity brings together what the learner already knows, the practices of the setting, and the opportunities to participate [@nasem-how-people-learn-ii, chapter 2].
 
 | Framework | Core Claim | Level of Analysis | Policy Implication |
 |-----------|-----------|-------------------|--------------------|

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PROBABILITY-FOUNDATIONS.md or promote .proof/backfill/sources/probability-statistics/proof-source/01-PROBABILITY-FOUNDATIONS.source.md after review"
 proof_original: "01-PROBABILITY-FOUNDATIONS.md"
+proof_repair_command: "proof backfill 01-PROBABILITY-FOUNDATIONS.md --output-source .proof/backfill/sources/probability-statistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -107,7 +110,9 @@ A sigma-algebra (sigma-field) F on Omega is a collection of subsets satisfying:
 
 ## The Kolmogorov Axioms
 
-A probability measure P: F -> [0,1] satisfies:
+A probability measure on a sigma-algebra satisfies the following axioms.
+The additivity condition applies to any countable family of pairwise
+disjoint events [@hajekProbability, §1].
 
 ```
   K1.  P(A) >= 0                for all A in F          (non-negativity)

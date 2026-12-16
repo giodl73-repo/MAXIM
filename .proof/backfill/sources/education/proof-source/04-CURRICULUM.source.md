@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CURRICULUM.md or promote .proof/backfill/sources/education/proof-source/04-CURRICULUM.source.md after review"
 proof_original: "04-CURRICULUM.md"
+proof_repair_command: "proof backfill 04-CURRICULUM.md --output-source .proof/backfill/sources/education/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -85,8 +88,8 @@ Ralph Tyler's *Basic Principles of Curriculum and Instruction* defined the moder
   | OBJECTIVES | -------------> | EXPERIENCES  |
   +------------+                | (Instruction)|
         ^                       +--------------+
-        |                                |    
-        |                                v    
+        ↑                                ↓
+        ↑                                ↓
   +------------+                +--------------+
   | EVALUATION | <------------- | ORGANIZATION |
   +------------+                | (Sequence)   |
@@ -416,6 +419,8 @@ Structure of Observed Learning Outcomes -- an alternative to Bloom's with differ
 ---
 
 ## Universal Design for Learning (UDL)
+
+CAST’s version 3.0 guidelines organize instructional design around multiple means of engagement, representation, and action and expression [@cast-udl-3].
 
 ```
   UNIVERSAL DESIGN FOR LEARNING

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-HISTORICAL-SHADES.md or promote .proof/backfill/sources/colors/proof-source/05-HISTORICAL-SHADES.source.md after review"
 proof_original: "05-HISTORICAL-SHADES.md"
+proof_repair_command: "proof backfill 05-HISTORICAL-SHADES.md --output-source .proof/backfill/sources/colors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -96,6 +99,8 @@ TIMELINE OF SYNTHETIC DYES:
 ---
 
 ## Mauve (1856)
+
+William Henry Perkin synthesized aniline purple in 1856. Commercializing the dye, known as mauveine, helped launch the synthetic dye industry [@shi-perkin].
 
 ```
 THE STORY:

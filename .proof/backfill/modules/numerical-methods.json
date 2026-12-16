@@ -39,9 +39,10 @@
       "numerical-methods/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-numerical-methods-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-numerical-methods-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-numerical-methods-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-numerical-methods-source-corpus.mdport.json",
+    "mdport_pack_sections": 119,
     "guide_packs": [
       ".mdport/packs/maxim-numerical-methods-overview.mdport.json",
       ".mdport/packs/maxim-numerical-methods-floating-point.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-numerical-methods-optimization.mdport.json",
       ".mdport/packs/maxim-numerical-methods-scientific-computing.mdport.json"
     ],
+    "guide_pack_sections": {
+      "numerical-methods/00-OVERVIEW.md": 11,
+      "numerical-methods/01-FLOATING-POINT.md": 12,
+      "numerical-methods/02-LINEAR-SYSTEMS.md": 12,
+      "numerical-methods/03-EIGENVALUE-METHODS.md": 12,
+      "numerical-methods/04-INTERPOLATION.md": 11,
+      "numerical-methods/05-NUMERICAL-INTEGRATION.md": 11,
+      "numerical-methods/06-ODES.md": 12,
+      "numerical-methods/07-PDES.md": 11,
+      "numerical-methods/08-OPTIMIZATION.md": 11,
+      "numerical-methods/09-SCIENTIFIC-COMPUTING.md": 16
+    },
     "fletch_registry": ".fletch/registries/maxim-numerical-methods-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

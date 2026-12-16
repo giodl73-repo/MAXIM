@@ -286,6 +286,9 @@ Residual stresses: weld shrinks as it cools → tension in weld, compression in 
 
 ## Additive Manufacturing
 
+Additive manufacturing builds a physical part from a digital design by
+adding material, typically layer by layer [@nistAdditiveManufacturing].
+
 ```
 Process        Material        Mechanism           Characteristics
 ──────────────────────────────────────────────────────────────────

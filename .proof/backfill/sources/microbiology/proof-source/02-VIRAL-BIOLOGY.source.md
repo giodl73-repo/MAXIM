@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-VIRAL-BIOLOGY.md or promote .proof/backfill/sources/microbiology/proof-source/02-VIRAL-BIOLOGY.source.md after review"
 proof_original: "02-VIRAL-BIOLOGY.md"
+proof_repair_command: "proof backfill 02-VIRAL-BIOLOGY.md --output-source .proof/backfill/sources/microbiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Viral Biology
 
 ## The Big Picture
+
+The common cold is an example of a viral illness affecting the upper respiratory tract [@disease-source-02].
 
 ```
 BALTIMORE CLASSIFICATION: THE FORMAL VIRAL TAXONOMY

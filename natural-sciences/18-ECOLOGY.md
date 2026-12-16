@@ -21,6 +21,8 @@ updated: null
 
 ## Ecosystems, Population Dynamics, Food Webs, Biogeochemical Cycles, Conservation
 
+A food web connects multiple feeding pathways and depicts how energy moves among organisms in an ecosystem [@openstaxEcoEnergy].
+
 ---
 
 ## Big Picture: Ecology's Scale Hierarchy

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ROS.md or promote .proof/backfill/sources/robotics/proof-source/08-ROS.source.md after review"
 proof_original: "08-ROS.md"
+proof_repair_command: "proof backfill 08-ROS.md --output-source .proof/backfill/sources/robotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Robotics — ROS 2 Ecosystem
 
 ## The Big Picture
+
+ROS 2 nodes can publish messages to a named topic and receive messages by subscribing to that topic [@robotics-source-08].
 
 ROS 2 is the middleware layer that wires all robot subsystems together. It is not a
 framework, not an OS, and not a monolith. It is a communication layer + tooling ecosystem.

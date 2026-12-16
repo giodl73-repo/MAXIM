@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A Lie group is a smooth manifold with smooth multiplication and inversion [@lie-etingof].
+
 A Lie group is a group that is also a smooth manifold — algebraic structure and geometric structure
 fused into one object. The multiplication and inversion maps are smooth. This fusion is the entire
 point: Lie groups are the mathematical language of continuous symmetry.

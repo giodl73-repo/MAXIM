@@ -4,7 +4,7 @@
   "registry_id": "maxim-sports-science-source-corpus",
   "fletches": [
     {
-      "id": "maxim.sports-science.source-corpus.pebble",
+      "id": "maxim.sports-science.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-sports-science-source-corpus",
+          "to": "maxim.sports-science.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-source-corpus.json",
             "module": "sports-science",
+            "guide": "sports-science/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sports-science.exercise-physiology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sports-science",
+            "guide": "sports-science/01-EXERCISE-PHYSIOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sports-science.vo2max.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sports-science",
+            "guide": "sports-science/02-VO2MAX.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sports-science.strength-power.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sports-science",
+            "guide": "sports-science/03-STRENGTH-POWER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sports-science.biomechanics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sports-science",
+            "guide": "sports-science/04-BIOMECHANICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sports-science.training-periodization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sports-science",
+            "guide": "sports-science/05-TRAINING-PERIODIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sports-science.nutrition-performance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sports-science",
+            "guide": "sports-science/06-NUTRITION-PERFORMANCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sports-science.doping.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sports-science",
+            "guide": "sports-science/07-DOPING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sports-science.sports-psychology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sports-science",
+            "guide": "sports-science/08-SPORTS-PSYCHOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sports-science.rehabilitation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sports-science",
+            "guide": "sports-science/09-REHABILITATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sports-science.performance-engineering.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sports-science",
+            "guide": "sports-science/10-PERFORMANCE-ENGINEERING.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "sports-science",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.overview.pebble",
+      "id": "maxim.sports-science.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.overview.view",
+          "to": "maxim.sports-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-overview.json",
-            "module": "sports-science",
+            "guide": "sports-science/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.exercise-physiology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/01-EXERCISE-PHYSIOLOGY.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.exercise-physiology.pebble",
+      "id": "maxim.sports-science.exercise-physiology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.exercise-physiology.view",
+          "to": "maxim.sports-science.exercise-physiology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-exercise-physiology.json",
-            "module": "sports-science",
+            "guide": "sports-science/01-EXERCISE-PHYSIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-exercise-physiology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.vo2max.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/02-VO2MAX.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.vo2max.pebble",
+      "id": "maxim.sports-science.vo2max.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.vo2max.view",
+          "to": "maxim.sports-science.vo2max.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-vo2max.json",
-            "module": "sports-science",
+            "guide": "sports-science/02-VO2MAX.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-vo2max.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.strength-power.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/03-STRENGTH-POWER.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.strength-power.pebble",
+      "id": "maxim.sports-science.strength-power.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.strength-power.view",
+          "to": "maxim.sports-science.strength-power.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-strength-power.json",
-            "module": "sports-science",
+            "guide": "sports-science/03-STRENGTH-POWER.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-strength-power.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.biomechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/04-BIOMECHANICS.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.biomechanics.pebble",
+      "id": "maxim.sports-science.biomechanics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.biomechanics.view",
+          "to": "maxim.sports-science.biomechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-biomechanics.json",
-            "module": "sports-science",
+            "guide": "sports-science/04-BIOMECHANICS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-biomechanics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.training-periodization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/05-TRAINING-PERIODIZATION.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.training-periodization.pebble",
+      "id": "maxim.sports-science.training-periodization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.training-periodization.view",
+          "to": "maxim.sports-science.training-periodization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-training-periodization.json",
-            "module": "sports-science",
+            "guide": "sports-science/05-TRAINING-PERIODIZATION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-training-periodization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.nutrition-performance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/06-NUTRITION-PERFORMANCE.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.nutrition-performance.pebble",
+      "id": "maxim.sports-science.nutrition-performance.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.nutrition-performance.view",
+          "to": "maxim.sports-science.nutrition-performance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-nutrition-performance.json",
-            "module": "sports-science",
+            "guide": "sports-science/06-NUTRITION-PERFORMANCE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-nutrition-performance.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.doping.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/07-DOPING.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.doping.pebble",
+      "id": "maxim.sports-science.doping.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.doping.view",
+          "to": "maxim.sports-science.doping.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-doping.json",
-            "module": "sports-science",
+            "guide": "sports-science/07-DOPING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-doping.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.sports-psychology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/08-SPORTS-PSYCHOLOGY.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.sports-psychology.pebble",
+      "id": "maxim.sports-science.sports-psychology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.sports-psychology.view",
+          "to": "maxim.sports-science.sports-psychology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-sports-psychology.json",
-            "module": "sports-science",
+            "guide": "sports-science/08-SPORTS-PSYCHOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-sports-psychology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.rehabilitation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/09-REHABILITATION.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.rehabilitation.pebble",
+      "id": "maxim.sports-science.rehabilitation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.rehabilitation.view",
+          "to": "maxim.sports-science.rehabilitation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-rehabilitation.json",
-            "module": "sports-science",
+            "guide": "sports-science/09-REHABILITATION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-rehabilitation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.source-corpus.pebble",
+          "to": "maxim.sports-science.performance-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sports-science",
             "guide": "sports-science/10-PERFORMANCE-ENGINEERING.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.sports-science.performance-engineering.pebble",
+      "id": "maxim.sports-science.performance-engineering.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sports-science.performance-engineering.view",
+          "to": "maxim.sports-science.performance-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sports-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sports-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sports-science-performance-engineering.json",
-            "module": "sports-science",
+            "guide": "sports-science/10-PERFORMANCE-ENGINEERING.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sports-science-performance-engineering.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

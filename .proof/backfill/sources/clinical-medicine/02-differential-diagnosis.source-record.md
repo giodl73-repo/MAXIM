@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/clinical-medicine/02-differential-diagnosis.source-record.md
 canonical_path: .proof/backfill/sources/clinical-medicine/02-differential-diagnosis.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:clinical-medicine:02-differential-diagnosis]
 concepts: [differential-diagnosis, dual-process-reasoning, diagnostic-schema, cognitive-bias, calibration]
 root_concepts: [clinical-reasoning]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `4` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

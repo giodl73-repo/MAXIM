@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Lidar estimates range from the time it takes a laser pulse to travel to a target and return [@remote-sensing-04].
+
 LiDAR (Light Detection and Ranging) measures range by timing laser pulses. Unlike SAR's coherent microwave, LiDAR uses short-wavelength laser pulses (532nm-1064nm) to measure 3D structure at centimeter-level accuracy. The output is a point cloud: millions of (x, y, z) coordinate triplets with intensity and sometimes RGB color.
 
 ```

@@ -39,9 +39,10 @@
       "metalworking/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-metalworking-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-metalworking-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-metalworking-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-metalworking-source-corpus.mdport.json",
+    "mdport_pack_sections": 143,
     "guide_packs": [
       ".mdport/packs/maxim-metalworking-overview.mdport.json",
       ".mdport/packs/maxim-metalworking-extraction-smelting.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-metalworking-surface-finishing.mdport.json",
       ".mdport/packs/maxim-metalworking-precision-metrology.mdport.json"
     ],
+    "guide_pack_sections": {
+      "metalworking/00-OVERVIEW.md": 12,
+      "metalworking/01-EXTRACTION-SMELTING.md": 19,
+      "metalworking/02-CASTING.md": 12,
+      "metalworking/03-FORGING.md": 14,
+      "metalworking/04-ROLLING-DRAWING.md": 17,
+      "metalworking/05-MACHINING.md": 14,
+      "metalworking/06-WELDING.md": 17,
+      "metalworking/07-HEAT-TREATMENT.md": 14,
+      "metalworking/08-SURFACE-FINISHING.md": 12,
+      "metalworking/09-PRECISION-METROLOGY.md": 12
+    },
     "fletch_registry": ".fletch/registries/maxim-metalworking-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

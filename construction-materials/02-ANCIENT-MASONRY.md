@@ -197,6 +197,8 @@ GREEK ORDERS: STRUCTURAL AND PROPORTIONAL RULES
 
 ## Roman Pozzolana Concrete (Opus Caementicium)
 
+An analysis of Roman mortar from Privernum linked surviving lime clasts to hot mixing with quicklime. The authors tested a possible crack-sealing mechanism with modern experimental mixtures [@seymour-roman-hot-mixing].
+
 This is the most structurally sophisticated material in the ancient world.
 Its chemistry was not understood until the 20th century — and it is still
 surprising structural engineers working on modern low-carbon materials.

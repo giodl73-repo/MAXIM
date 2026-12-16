@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Radioactive decay is a spontaneous change in an unstable nucleus that releases radiation [@nuclear-wave-01].
+
 ### Binding Energy, Cross Sections, Decay, Fission
 
 ```

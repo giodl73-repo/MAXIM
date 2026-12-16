@@ -40,9 +40,10 @@
       "dendrology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-dendrology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-dendrology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-dendrology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-dendrology-source-corpus.mdport.json",
+    "mdport_pack_sections": 208,
     "guide_packs": [
       ".mdport/packs/maxim-dendrology-ecologist-frame.mdport.json",
       ".mdport/packs/maxim-dendrology-overview.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-dendrology-forest-economics.mdport.json",
       ".mdport/packs/maxim-dendrology-conservation.mdport.json"
     ],
+    "guide_pack_sections": {
+      "dendrology/00-ECOLOGIST-FRAME.md": 12,
+      "dendrology/00-OVERVIEW.md": 16,
+      "dendrology/01-TREE-ANATOMY.md": 18,
+      "dendrology/02-WOOD-PROPERTIES.md": 25,
+      "dendrology/03-DENDROCHRONOLOGY.md": 24,
+      "dendrology/04-FOREST-ECOLOGY.md": 20,
+      "dendrology/05-TEMPERATE-TREES.md": 17,
+      "dendrology/06-TROPICAL-TREES.md": 17,
+      "dendrology/07-SILVICULTURE.md": 19,
+      "dendrology/08-FOREST-ECONOMICS.md": 19,
+      "dendrology/09-CONSERVATION.md": 21
+    },
     "fletch_registry": ".fletch/registries/maxim-dendrology-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

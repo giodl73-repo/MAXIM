@@ -207,6 +207,8 @@ PRE-CINEMA OPTICAL DEVICES TIMELINE
 
 ## Eadweard Muybridge and Motion Decomposition (1872-1887)
 
+Muybridge’s 1878 photographic series lets readers inspect consecutive positions in a horse’s stride. The surviving plate held by the Library of Congress was made under Leland Stanford’s sponsorship [@loc-muybridge-horse].
+
 ```
 MUYBRIDGE'S MOTION STUDIES
 

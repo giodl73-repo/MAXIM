@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-INTERNAL-CRATES-API-BOUNDARIES-PUBLISHING-AND-DEPRECATION.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/14-INTERNAL-CRATES-API-BOUNDARIES-PUBLISHING-AND-DEPRECATION.source.md after review"
 proof_original: "14-INTERNAL-CRATES-API-BOUNDARIES-PUBLISHING-AND-DEPRECATION.md"
+proof_repair_command: "proof backfill 14-INTERNAL-CRATES-API-BOUNDARIES-PUBLISHING-AND-DEPRECATION.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/14-INTERNAL-CRATES-API-BOUNDARIES-PUBLISHING-AND-DEPRECATION.md
 canonical_path: rust-crate-ecosystem/14-INTERNAL-CRATES-API-BOUNDARIES-PUBLISHING-AND-DEPRECATION.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:14-internal-crates-api-publishing-deprecation]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:14-internal-crates-api-publishing-deprecation, git-history:rust-crate-ecosystem:14-internal-crates-api-publishing-deprecation]
 concepts: [internal crates, rust API boundaries, cargo publish, deprecation, workspace publishing]
 root_concepts: [rust crate API design]
 index_roles: [guide, root-concept]
@@ -92,6 +95,8 @@ Prefer newtypes, owned domain types, and narrow traits at boundaries. Returning 
 vendor SDK type exports that SDK's version and feature decisions.
 
 ## Path Plus Version for Publishable Workspaces
+
+A dependency can specify `path` and `version` together. Cargo uses the path locally and checks its version, while the published package relies on the registry version requirement [@cargoSpecifyingDeps].
 
 ```toml
 [dependencies]

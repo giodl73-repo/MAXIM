@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PHILOSOPHY-RELIGION.md or promote .proof/backfill/sources/religious-studies/proof-source/05-PHILOSOPHY-RELIGION.source.md after review"
 proof_original: "05-PHILOSOPHY-RELIGION.md"
+proof_repair_command: "proof backfill 05-PHILOSOPHY-RELIGION.md --output-source .proof/backfill/sources/religious-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ is a different tradition with different questions and methods.
 ---
 
 ## Arguments for God's Existence
+
+Natural theology uses reason and evidence available independently of revelation to investigate claims about the divine [@rs-sep-natural-theology].
 
 ### The Cosmological Argument
 

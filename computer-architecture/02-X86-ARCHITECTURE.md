@@ -154,6 +154,8 @@ Understanding calling conventions is essential for interop and for reading JIT o
 
 ## Instruction Encoding
 
+Intel’s instruction format allows a variable number of bytes for prefixes, opcode, operand encoding, displacement, and immediate data, subject to a 15-byte total instruction limit [@intel-sdm-instruction-format, chapter 2].
+
 x86-64 instructions are 1 to 15 bytes. The encoding is a legacy format evolved from 8086 through 486 through x86-64.
 
 ### Instruction Format

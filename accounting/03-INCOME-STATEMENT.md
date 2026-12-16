@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+The income statement reports revenue and the costs and expenses associated
+with earning it over a period. The resulting net income can differ from cash
+generated in the same period [@secFinancialStatementGuide, Income Statements].
+
 If the balance sheet is state, the income statement is the **delta applied over a period**.
 It answers one question: *did we make money between two dates, and how?* It starts at the
 top with revenue and subtracts cost layers in a strict order, exposing a margin at each

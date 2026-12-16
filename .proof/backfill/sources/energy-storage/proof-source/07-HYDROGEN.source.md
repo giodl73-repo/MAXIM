@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-HYDROGEN.md or promote .proof/backfill/sources/energy-storage/proof-source/07-HYDROGEN.source.md after review"
 proof_original: "07-HYDROGEN.md"
+proof_repair_command: "proof backfill 07-HYDROGEN.md --output-source .proof/backfill/sources/energy-storage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ H2 COLOR TAXONOMY:
 ---
 
 ## Electrolysis
+
+An electrolyzer uses electricity to split water into hydrogen and oxygen. Its electrolyte determines which ions move between electrodes [@doe-hydrogen-electrolysis].
 
 ### Alkaline Electrolysis (AEL)
 

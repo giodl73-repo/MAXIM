@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-19TH-CENTURY.md or promote .proof/backfill/sources/philosophers-thinkers/proof-source/07-19TH-CENTURY.source.md after review"
 proof_original: "07-19TH-CENTURY.md"
+proof_repair_command: "proof backfill 07-19TH-CENTURY.md --output-source .proof/backfill/sources/philosophers-thinkers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 19th-Century Philosophy — Schopenhauer, Marx, Kierkegaard, Nietzsche
 
 ## The Big Picture
+
+Historical materialism connects changes in social organization to the development of society's productive capacities [@philosophers-thinkers-source-07].
 
 The 19th century is defined by reactions to Hegel. Hegel's system claimed to show the rational structure of history and reality; his successors asked whether this was wishful thinking or ideological cover. Four major figures, four different revolts:
 

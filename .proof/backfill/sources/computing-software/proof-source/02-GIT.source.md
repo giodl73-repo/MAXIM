@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-GIT.md or promote .proof/backfill/sources/computing-software/proof-source/02-GIT.source.md after review"
 proof_original: "02-GIT.md"
+proof_repair_command: "proof backfill 02-GIT.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: computing/02-GIT.md
 canonical_path: computing/02-GIT.md
-backsource_ids: [proof-backfill:computing-software:02-git, git-history:computing-software:02-git]
+backsource_ids: [proof-backfill:computing-software:02-git-workflows, git-history:computing-software:02-git-workflows]
 concepts: [git, version control, distributed version control, branching, merging, source depot migration]
 root_concepts: [git, version control]
 index_roles: [guide, root-concept]
@@ -26,6 +29,8 @@ updated: null
 # Git — Modern Version Control Workflows
 
 ## The Big Picture
+
+Git models project history as a series of snapshots [@computing-source-02].
 
 Git is a **distributed version control system**. Every clone is a full copy of history. There is no "server" from Git's perspective — the server is just another clone that everyone agrees to treat as canonical.
 

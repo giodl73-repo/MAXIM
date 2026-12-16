@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+ASHRAE 62.1 specifies minimum ventilation rates and other measures intended to support acceptable indoor air quality within the standard’s scope [@ashrae-621-ventilation].
+
 Modern tight construction created a new problem: buildings no longer breathe enough
 to maintain acceptable indoor air quality by accident. Intentional mechanical ventilation
 is now required — and the energy cost of ventilating can be recovered through heat exchange.

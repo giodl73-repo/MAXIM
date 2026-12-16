@@ -59,6 +59,8 @@ VITAMINS AT A GLANCE:
 
 ## Fat-Soluble Vitamins
 
+Vitamin A is a fat-soluble vitamin that supports normal vision, including through its role in rhodopsin [@nut-nih-vitamin-a].
+
 ### Vitamin A (Retinol)
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/space-exploration/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/space-exploration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Space Exploration — Landscape and Taxonomy
 
 ## The Big Picture
+
+Sputnik 1 became the first artificial satellite to orbit Earth in 1957 [@space-exploration-source-00].
 
 Space exploration is the application of physics, engineering, and systems design to put objects and humans beyond Earth's atmosphere. The physics is orbital mechanics and propulsion; the engineering is reliability under extreme conditions; the systems challenge is the hardest integration problem humans routinely tackle.
 

@@ -4,7 +4,7 @@
   "registry_id": "maxim-coatings-source-corpus",
   "fletches": [
     {
-      "id": "maxim.coatings.source-corpus.pebble",
+      "id": "maxim.coatings.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-coatings-source-corpus",
+          "to": "maxim.coatings.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-source-corpus.json",
             "module": "coatings",
+            "guide": "coatings/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coatings.paint-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coatings",
+            "guide": "coatings/01-PAINT-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coatings.paint-composition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coatings",
+            "guide": "coatings/02-PAINT-COMPOSITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coatings.wood-stains.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coatings",
+            "guide": "coatings/03-WOOD-STAINS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coatings.varnish-lacquer.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coatings",
+            "guide": "coatings/04-VARNISH-LACQUER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coatings.industrial-coatings.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coatings",
+            "guide": "coatings/05-INDUSTRIAL-COATINGS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coatings.adhesives.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coatings",
+            "guide": "coatings/06-ADHESIVES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coatings.sealants-caulks.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coatings",
+            "guide": "coatings/07-SEALANTS-CAULKS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coatings.primers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coatings",
+            "guide": "coatings/08-PRIMERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coatings.surface-prep.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coatings",
+            "guide": "coatings/09-SURFACE-PREP.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "coatings",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.source-corpus.pebble",
+          "to": "maxim.coatings.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coatings",
             "guide": "coatings/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.coatings.overview.pebble",
+      "id": "maxim.coatings.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.overview.view",
+          "to": "maxim.coatings.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coatings",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coatings.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-overview.json",
-            "module": "coatings",
+            "guide": "coatings/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coatings-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.source-corpus.pebble",
+          "to": "maxim.coatings.paint-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coatings",
             "guide": "coatings/01-PAINT-HISTORY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.coatings.paint-history.pebble",
+      "id": "maxim.coatings.paint-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.paint-history.view",
+          "to": "maxim.coatings.paint-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coatings",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coatings.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-paint-history.json",
-            "module": "coatings",
+            "guide": "coatings/01-PAINT-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coatings-paint-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.source-corpus.pebble",
+          "to": "maxim.coatings.paint-composition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coatings",
             "guide": "coatings/02-PAINT-COMPOSITION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.coatings.paint-composition.pebble",
+      "id": "maxim.coatings.paint-composition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.paint-composition.view",
+          "to": "maxim.coatings.paint-composition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coatings",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coatings.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-paint-composition.json",
-            "module": "coatings",
+            "guide": "coatings/02-PAINT-COMPOSITION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coatings-paint-composition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.source-corpus.pebble",
+          "to": "maxim.coatings.wood-stains.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coatings",
             "guide": "coatings/03-WOOD-STAINS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.coatings.wood-stains.pebble",
+      "id": "maxim.coatings.wood-stains.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.wood-stains.view",
+          "to": "maxim.coatings.wood-stains.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coatings",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coatings.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-wood-stains.json",
-            "module": "coatings",
+            "guide": "coatings/03-WOOD-STAINS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coatings-wood-stains.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.source-corpus.pebble",
+          "to": "maxim.coatings.varnish-lacquer.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coatings",
             "guide": "coatings/04-VARNISH-LACQUER.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.coatings.varnish-lacquer.pebble",
+      "id": "maxim.coatings.varnish-lacquer.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.varnish-lacquer.view",
+          "to": "maxim.coatings.varnish-lacquer.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coatings",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coatings.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-varnish-lacquer.json",
-            "module": "coatings",
+            "guide": "coatings/04-VARNISH-LACQUER.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coatings-varnish-lacquer.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.source-corpus.pebble",
+          "to": "maxim.coatings.industrial-coatings.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coatings",
             "guide": "coatings/05-INDUSTRIAL-COATINGS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.coatings.industrial-coatings.pebble",
+      "id": "maxim.coatings.industrial-coatings.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.industrial-coatings.view",
+          "to": "maxim.coatings.industrial-coatings.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coatings",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coatings.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-industrial-coatings.json",
-            "module": "coatings",
+            "guide": "coatings/05-INDUSTRIAL-COATINGS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coatings-industrial-coatings.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.source-corpus.pebble",
+          "to": "maxim.coatings.adhesives.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coatings",
             "guide": "coatings/06-ADHESIVES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.coatings.adhesives.pebble",
+      "id": "maxim.coatings.adhesives.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.adhesives.view",
+          "to": "maxim.coatings.adhesives.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coatings",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coatings.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-adhesives.json",
-            "module": "coatings",
+            "guide": "coatings/06-ADHESIVES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coatings-adhesives.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.source-corpus.pebble",
+          "to": "maxim.coatings.sealants-caulks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coatings",
             "guide": "coatings/07-SEALANTS-CAULKS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.coatings.sealants-caulks.pebble",
+      "id": "maxim.coatings.sealants-caulks.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.sealants-caulks.view",
+          "to": "maxim.coatings.sealants-caulks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coatings",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coatings.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-sealants-caulks.json",
-            "module": "coatings",
+            "guide": "coatings/07-SEALANTS-CAULKS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coatings-sealants-caulks.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.source-corpus.pebble",
+          "to": "maxim.coatings.primers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coatings",
             "guide": "coatings/08-PRIMERS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.coatings.primers.pebble",
+      "id": "maxim.coatings.primers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.primers.view",
+          "to": "maxim.coatings.primers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coatings",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coatings.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-primers.json",
-            "module": "coatings",
+            "guide": "coatings/08-PRIMERS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coatings-primers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.source-corpus.pebble",
+          "to": "maxim.coatings.surface-prep.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coatings",
             "guide": "coatings/09-SURFACE-PREP.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.coatings.surface-prep.pebble",
+      "id": "maxim.coatings.surface-prep.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coatings.surface-prep.view",
+          "to": "maxim.coatings.surface-prep.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coatings",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coatings.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coatings-surface-prep.json",
-            "module": "coatings",
+            "guide": "coatings/09-SURFACE-PREP.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coatings-surface-prep.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-COLLECTIVE-BEHAVIOR-MOVEMENTS.md or promote .proof/backfill/sources/sociology/proof-source/04-COLLECTIVE-BEHAVIOR-MOVEMENTS.source.md after review"
 proof_original: "04-COLLECTIVE-BEHAVIOR-MOVEMENTS.md"
+proof_repair_command: "proof backfill 04-COLLECTIVE-BEHAVIOR-MOVEMENTS.md --output-source .proof/backfill/sources/sociology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Collective Behavior and Social Movements
 
 ## The Big Picture
+
+Resource mobilization theory examines how movements recruit people and acquire resources to pursue their goals [@sociology-source-04].
 
 Collective behavior is **group action outside of institutionalized, routine channels** — from spontaneous crowd behavior to organized social movements. Understanding the conditions under which people act collectively, how movements sustain themselves, and what makes them succeed or fail is central to understanding social change.
 

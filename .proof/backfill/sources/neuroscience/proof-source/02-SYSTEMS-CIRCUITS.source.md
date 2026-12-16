@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SYSTEMS-CIRCUITS.md or promote .proof/backfill/sources/neuroscience/proof-source/02-SYSTEMS-CIRCUITS.source.md after review"
 proof_original: "02-SYSTEMS-CIRCUITS.md"
+proof_repair_command: "proof backfill 02-SYSTEMS-CIRCUITS.md --output-source .proof/backfill/sources/neuroscience/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ updated: null
 ---
 
 ## Visual System
+
+In the main visual pathway to cortex, signals from the retina relay through the lateral geniculate nucleus of the thalamus to primary visual cortex [@neuro-ncbi-visual].
 
 ### Retina
 

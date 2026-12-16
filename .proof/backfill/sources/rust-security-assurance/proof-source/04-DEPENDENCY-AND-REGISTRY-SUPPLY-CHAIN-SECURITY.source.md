@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-DEPENDENCY-AND-REGISTRY-SUPPLY-CHAIN-SECURITY.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/04-DEPENDENCY-AND-REGISTRY-SUPPLY-CHAIN-SECURITY.source.md after review"
 proof_original: "04-DEPENDENCY-AND-REGISTRY-SUPPLY-CHAIN-SECURITY.md"
+proof_repair_command: "proof backfill 04-DEPENDENCY-AND-REGISTRY-SUPPLY-CHAIN-SECURITY.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/04-DEPENDENCY-AND-REGISTRY-SUPPLY-CHAIN-SECURITY.md
 canonical_path: rust-security-assurance/04-DEPENDENCY-AND-REGISTRY-SUPPLY-CHAIN-SECURITY.md
-backsource_ids: [proof-backfill:rust-security-assurance:04-dependency-and-registry-supply-chain-security]
+backsource_ids: [proof-backfill:rust-security-assurance:04-dependency-and-registry-supply-chain-security, git-history:rust-security-assurance:04-dependency-and-registry-supply-chain-security]
 concepts: [cargo dependencies, crates.io, registries, lockfiles, advisories, supply chain]
 root_concepts: [software supply chain]
 index_roles: [guide, root-concept]
@@ -68,6 +71,8 @@ their own compatible graph; do not imply the library's lockfile constrains
 downstream users.
 
 ## Inspect Resolution, Features, and Targets
+
+`cargo tree -e features` can show why Cargo enabled a feature. Capture the target and command options with the graph to make dependency review reproducible [@cargoTreeCommand].
 
 From the workspace root, using the approved Cargo toolchain:
 

@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 103,
+      "line": 105,
       "heading_context": "## Layer 2 — The Operations Dictionary (OGF)",
       "confidence": "candidate",
       "text": "+----------------------------------------------------------------------+\n|  SEQUENCE OPERATION              SERIES OPERATION                    |\n+----------------------------------------------------------------------+\n|  a_n  (baseline)                 A(x)                                |\n|  scale  c a_n                    c A(x)                              |\n|  shift right (prepend k zeros)   x^k A(x)                            |\n|  shift left  a_{n+1}             (A(x) - a_0)/x                      |\n|  a_{n-1} convolved with b        A(x) B(x)                           |\n|  partial sums  s_n=SUM_{i<=n}a_i A(x)/(1-x)                          |\n|  weight  n a_n                   x A'(x)                             |\n|  alternate signs  (-1)^n a_n     A(-x)                               |\n|  binomial transform SUM C(n,k)a_k (1/(1-x)) A(x/(1-x))               |\n+----------------------------------------------------------------------+",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 121,
+      "line": 123,
       "heading_context": "## Layer 2 — The Operations Dictionary (OGF)",
       "confidence": "candidate",
       "text": "   1/(1-x)      = 1 + x + x^2 + ...        (a_n = 1)\n   1/(1-x)^2    = 1 + 2x + 3x^2 + ...      (a_n = n+1)\n   1/(1-x)^{k}  = SUM_n C(n+k-1, k-1) x^n  (multiset / stars-and-bars)\n   1/(1-ax)     = SUM_n a^n x^n            (geometric, a_n = a^n)",

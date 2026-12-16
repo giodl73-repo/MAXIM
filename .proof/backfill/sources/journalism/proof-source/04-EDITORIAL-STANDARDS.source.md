@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-EDITORIAL-STANDARDS.md or promote .proof/backfill/sources/journalism/proof-source/04-EDITORIAL-STANDARDS.source.md after review"
 proof_original: "04-EDITORIAL-STANDARDS.md"
+proof_repair_command: "proof backfill 04-EDITORIAL-STANDARDS.md --output-source .proof/backfill/sources/journalism/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ SPJ CODE OF ETHICS — FOUR PRINCIPLES
 ---
 
 ## Objectivity: History, Critique, and Alternatives
+
+Michael Schudson traces the emergence of objectivity as a U.S. professional norm to changes in the occupation in the late nineteenth and early twentieth centuries [@journalism-schudson-objectivity].
 
 ```
 OBJECTIVITY — THREE ERAS

@@ -4,7 +4,7 @@
   "registry_id": "maxim-construction-materials-source-corpus",
   "fletches": [
     {
-      "id": "maxim.construction-materials.source-corpus.pebble",
+      "id": "maxim.construction-materials.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-construction-materials-source-corpus",
+          "to": "maxim.construction-materials.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-source-corpus.json",
             "module": "construction-materials",
+            "guide": "construction-materials/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.construction-materials.prehistoric-vernacular.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "construction-materials",
+            "guide": "construction-materials/01-PREHISTORIC-VERNACULAR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.construction-materials.ancient-masonry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "construction-materials",
+            "guide": "construction-materials/02-ANCIENT-MASONRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.construction-materials.medieval-timber.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "construction-materials",
+            "guide": "construction-materials/03-MEDIEVAL-TIMBER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.construction-materials.industrial-metals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "construction-materials",
+            "guide": "construction-materials/04-INDUSTRIAL-METALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.construction-materials.portland-cement.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "construction-materials",
+            "guide": "construction-materials/05-PORTLAND-CEMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.construction-materials.glass-curtain-wall.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "construction-materials",
+            "guide": "construction-materials/06-GLASS-CURTAIN-WALL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.construction-materials.engineered-wood.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "construction-materials",
+            "guide": "construction-materials/07-ENGINEERED-WOOD.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.construction-materials.modern-composites.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "construction-materials",
+            "guide": "construction-materials/08-MODERN-COMPOSITES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.construction-materials.sustainability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "construction-materials",
+            "guide": "construction-materials/09-SUSTAINABILITY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "construction-materials",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.source-corpus.pebble",
+          "to": "maxim.construction-materials.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "construction-materials",
             "guide": "construction-materials/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.construction-materials.overview.pebble",
+      "id": "maxim.construction-materials.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.overview.view",
+          "to": "maxim.construction-materials.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "construction-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.construction-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-overview.json",
-            "module": "construction-materials",
+            "guide": "construction-materials/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-construction-materials-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.source-corpus.pebble",
+          "to": "maxim.construction-materials.prehistoric-vernacular.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "construction-materials",
             "guide": "construction-materials/01-PREHISTORIC-VERNACULAR.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.construction-materials.prehistoric-vernacular.pebble",
+      "id": "maxim.construction-materials.prehistoric-vernacular.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.prehistoric-vernacular.view",
+          "to": "maxim.construction-materials.prehistoric-vernacular.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "construction-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.construction-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-prehistoric-vernacular.json",
-            "module": "construction-materials",
+            "guide": "construction-materials/01-PREHISTORIC-VERNACULAR.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-construction-materials-prehistoric-vernacular.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.source-corpus.pebble",
+          "to": "maxim.construction-materials.ancient-masonry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "construction-materials",
             "guide": "construction-materials/02-ANCIENT-MASONRY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.construction-materials.ancient-masonry.pebble",
+      "id": "maxim.construction-materials.ancient-masonry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.ancient-masonry.view",
+          "to": "maxim.construction-materials.ancient-masonry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "construction-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.construction-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-ancient-masonry.json",
-            "module": "construction-materials",
+            "guide": "construction-materials/02-ANCIENT-MASONRY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-construction-materials-ancient-masonry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.source-corpus.pebble",
+          "to": "maxim.construction-materials.medieval-timber.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "construction-materials",
             "guide": "construction-materials/03-MEDIEVAL-TIMBER.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.construction-materials.medieval-timber.pebble",
+      "id": "maxim.construction-materials.medieval-timber.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.medieval-timber.view",
+          "to": "maxim.construction-materials.medieval-timber.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "construction-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.construction-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-medieval-timber.json",
-            "module": "construction-materials",
+            "guide": "construction-materials/03-MEDIEVAL-TIMBER.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-construction-materials-medieval-timber.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.source-corpus.pebble",
+          "to": "maxim.construction-materials.industrial-metals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "construction-materials",
             "guide": "construction-materials/04-INDUSTRIAL-METALS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.construction-materials.industrial-metals.pebble",
+      "id": "maxim.construction-materials.industrial-metals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.industrial-metals.view",
+          "to": "maxim.construction-materials.industrial-metals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "construction-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.construction-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-industrial-metals.json",
-            "module": "construction-materials",
+            "guide": "construction-materials/04-INDUSTRIAL-METALS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-construction-materials-industrial-metals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.source-corpus.pebble",
+          "to": "maxim.construction-materials.portland-cement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "construction-materials",
             "guide": "construction-materials/05-PORTLAND-CEMENT.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.construction-materials.portland-cement.pebble",
+      "id": "maxim.construction-materials.portland-cement.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.portland-cement.view",
+          "to": "maxim.construction-materials.portland-cement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "construction-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.construction-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-portland-cement.json",
-            "module": "construction-materials",
+            "guide": "construction-materials/05-PORTLAND-CEMENT.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-construction-materials-portland-cement.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.source-corpus.pebble",
+          "to": "maxim.construction-materials.glass-curtain-wall.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "construction-materials",
             "guide": "construction-materials/06-GLASS-CURTAIN-WALL.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.construction-materials.glass-curtain-wall.pebble",
+      "id": "maxim.construction-materials.glass-curtain-wall.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.glass-curtain-wall.view",
+          "to": "maxim.construction-materials.glass-curtain-wall.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "construction-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.construction-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-glass-curtain-wall.json",
-            "module": "construction-materials",
+            "guide": "construction-materials/06-GLASS-CURTAIN-WALL.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-construction-materials-glass-curtain-wall.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.source-corpus.pebble",
+          "to": "maxim.construction-materials.engineered-wood.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "construction-materials",
             "guide": "construction-materials/07-ENGINEERED-WOOD.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.construction-materials.engineered-wood.pebble",
+      "id": "maxim.construction-materials.engineered-wood.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.engineered-wood.view",
+          "to": "maxim.construction-materials.engineered-wood.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "construction-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.construction-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-engineered-wood.json",
-            "module": "construction-materials",
+            "guide": "construction-materials/07-ENGINEERED-WOOD.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-construction-materials-engineered-wood.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.source-corpus.pebble",
+          "to": "maxim.construction-materials.modern-composites.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "construction-materials",
             "guide": "construction-materials/08-MODERN-COMPOSITES.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.construction-materials.modern-composites.pebble",
+      "id": "maxim.construction-materials.modern-composites.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.modern-composites.view",
+          "to": "maxim.construction-materials.modern-composites.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "construction-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.construction-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-modern-composites.json",
-            "module": "construction-materials",
+            "guide": "construction-materials/08-MODERN-COMPOSITES.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-construction-materials-modern-composites.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.source-corpus.pebble",
+          "to": "maxim.construction-materials.sustainability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "construction-materials",
             "guide": "construction-materials/09-SUSTAINABILITY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.construction-materials.sustainability.pebble",
+      "id": "maxim.construction-materials.sustainability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.construction-materials.sustainability.view",
+          "to": "maxim.construction-materials.sustainability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "construction-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.construction-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-construction-materials-sustainability.json",
-            "module": "construction-materials",
+            "guide": "construction-materials/09-SUSTAINABILITY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-construction-materials-sustainability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

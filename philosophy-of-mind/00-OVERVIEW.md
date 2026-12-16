@@ -52,6 +52,8 @@ Philosophy of mind is not just abstract metaphysics — it is now urgently pract
 
 ## The Major Positions on the Mind-Body Problem
 
+Substance dualism and property dualism make different claims: the former posits a distinct mental substance, while the latter posits irreducibly mental properties [@philmind-sep-dualism].
+
 ```
 MIND-BODY POSITIONS MAP
 ========================

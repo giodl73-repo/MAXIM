@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MIXING-THEORY.md or promote .proof/backfill/sources/colors/proof-source/06-MIXING-THEORY.source.md after review"
 proof_original: "06-MIXING-THEORY.md"
+proof_repair_command: "proof backfill 06-MIXING-THEORY.md --output-source .proof/backfill/sources/colors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ updated: null
 ---
 
 ## Additive Mixing (Light)
+
+When computing the combination of emitted lights in an RGB space, use channel values that are linear in light intensity. CSS Color 4 distinguishes linear-light sRGB from the usual transfer-encoded sRGB [@w3c-css-color-4, sections 10.2–10.3].
 
 ```
 PHYSICS:

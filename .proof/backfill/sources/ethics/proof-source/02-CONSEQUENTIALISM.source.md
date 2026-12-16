@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CONSEQUENTIALISM.md or promote .proof/backfill/sources/ethics/proof-source/02-CONSEQUENTIALISM.source.md after review"
 proof_original: "02-CONSEQUENTIALISM.md"
+proof_repair_command: "proof backfill 02-CONSEQUENTIALISM.md --output-source .proof/backfill/sources/ethics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ updated: null
 ---
 
 ## Bentham's Utilitarianism
+
+Bentham evaluates actions and policies by their consequences for pleasure and pain, including the effects on others [@sep-utilitarianism-history].
 
 ```
 JEREMY BENTHAM: "AN INTRODUCTION TO THE PRINCIPLES OF MORALS

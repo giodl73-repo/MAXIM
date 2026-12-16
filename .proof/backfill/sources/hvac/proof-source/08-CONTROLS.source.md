@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CONTROLS.md or promote .proof/backfill/sources/hvac/proof-source/08-CONTROLS.source.md after review"
 proof_original: "08-CONTROLS.md"
+proof_repair_command: "proof backfill 08-CONTROLS.md --output-source .proof/backfill/sources/hvac/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # HVAC Controls
 
 ## The Big Picture
+
+A programmable thermostat can apply different temperature settings when occupants are home, asleep, or away [@doe-efficiency-matters].
 
 Controls sit between the occupant's comfort preference and the mechanical equipment.
 The interface has evolved from a bimetal spring to machine-learning algorithms. But the

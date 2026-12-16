@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-COMPUTATIONAL-MATERIALS.md or promote .proof/backfill/sources/materials/proof-source/09-COMPUTATIONAL-MATERIALS.source.md after review"
 proof_original: "09-COMPUTATIONAL-MATERIALS.md"
+proof_repair_command: "proof backfill 09-COMPUTATIONAL-MATERIALS.md --output-source .proof/backfill/sources/materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ updated: null
 ---
 
 ## 1. Density Functional Theory
+
+Ground-state density functional theory uses the electron density as its basic variable [@mat-kohn-dft].
 
 ### Foundations
 

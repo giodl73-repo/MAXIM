@@ -4,7 +4,7 @@
   "registry_id": "maxim-coral-reefs-source-corpus",
   "fletches": [
     {
-      "id": "maxim.coral-reefs.source-corpus.pebble",
+      "id": "maxim.coral-reefs.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-coral-reefs-source-corpus",
+          "to": "maxim.coral-reefs.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-source-corpus.json",
             "module": "coral-reefs",
+            "guide": "coral-reefs/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coral-reefs.reef-formation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coral-reefs",
+            "guide": "coral-reefs/01-REEF-FORMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coral-reefs.coral-biology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coral-reefs",
+            "guide": "coral-reefs/02-CORAL-BIOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coral-reefs.symbiosis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coral-reefs",
+            "guide": "coral-reefs/03-SYMBIOSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coral-reefs.reef-ecology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coral-reefs",
+            "guide": "coral-reefs/04-REEF-ECOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coral-reefs.bleaching.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coral-reefs",
+            "guide": "coral-reefs/05-BLEACHING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coral-reefs.reef-diversity.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coral-reefs",
+            "guide": "coral-reefs/06-REEF-DIVERSITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coral-reefs.reef-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coral-reefs",
+            "guide": "coral-reefs/07-REEF-CHEMISTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coral-reefs.human-impacts.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coral-reefs",
+            "guide": "coral-reefs/08-HUMAN-IMPACTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.coral-reefs.restoration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "coral-reefs",
+            "guide": "coral-reefs/09-RESTORATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "coral-reefs",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
+          "to": "maxim.coral-reefs.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coral-reefs",
             "guide": "coral-reefs/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.coral-reefs.overview.pebble",
+      "id": "maxim.coral-reefs.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.overview.view",
+          "to": "maxim.coral-reefs.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coral-reefs",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-overview.json",
-            "module": "coral-reefs",
+            "guide": "coral-reefs/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coral-reefs-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
+          "to": "maxim.coral-reefs.reef-formation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coral-reefs",
             "guide": "coral-reefs/01-REEF-FORMATION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.coral-reefs.reef-formation.pebble",
+      "id": "maxim.coral-reefs.reef-formation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.reef-formation.view",
+          "to": "maxim.coral-reefs.reef-formation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coral-reefs",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-reef-formation.json",
-            "module": "coral-reefs",
+            "guide": "coral-reefs/01-REEF-FORMATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coral-reefs-reef-formation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
+          "to": "maxim.coral-reefs.coral-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coral-reefs",
             "guide": "coral-reefs/02-CORAL-BIOLOGY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.coral-reefs.coral-biology.pebble",
+      "id": "maxim.coral-reefs.coral-biology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.coral-biology.view",
+          "to": "maxim.coral-reefs.coral-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coral-reefs",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-coral-biology.json",
-            "module": "coral-reefs",
+            "guide": "coral-reefs/02-CORAL-BIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coral-reefs-coral-biology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
+          "to": "maxim.coral-reefs.symbiosis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coral-reefs",
             "guide": "coral-reefs/03-SYMBIOSIS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.coral-reefs.symbiosis.pebble",
+      "id": "maxim.coral-reefs.symbiosis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.symbiosis.view",
+          "to": "maxim.coral-reefs.symbiosis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coral-reefs",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-symbiosis.json",
-            "module": "coral-reefs",
+            "guide": "coral-reefs/03-SYMBIOSIS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coral-reefs-symbiosis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
+          "to": "maxim.coral-reefs.reef-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coral-reefs",
             "guide": "coral-reefs/04-REEF-ECOLOGY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.coral-reefs.reef-ecology.pebble",
+      "id": "maxim.coral-reefs.reef-ecology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.reef-ecology.view",
+          "to": "maxim.coral-reefs.reef-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coral-reefs",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-reef-ecology.json",
-            "module": "coral-reefs",
+            "guide": "coral-reefs/04-REEF-ECOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coral-reefs-reef-ecology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
+          "to": "maxim.coral-reefs.bleaching.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coral-reefs",
             "guide": "coral-reefs/05-BLEACHING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.coral-reefs.bleaching.pebble",
+      "id": "maxim.coral-reefs.bleaching.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.bleaching.view",
+          "to": "maxim.coral-reefs.bleaching.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coral-reefs",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-bleaching.json",
-            "module": "coral-reefs",
+            "guide": "coral-reefs/05-BLEACHING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coral-reefs-bleaching.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
+          "to": "maxim.coral-reefs.reef-diversity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coral-reefs",
             "guide": "coral-reefs/06-REEF-DIVERSITY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.coral-reefs.reef-diversity.pebble",
+      "id": "maxim.coral-reefs.reef-diversity.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.reef-diversity.view",
+          "to": "maxim.coral-reefs.reef-diversity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coral-reefs",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-reef-diversity.json",
-            "module": "coral-reefs",
+            "guide": "coral-reefs/06-REEF-DIVERSITY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coral-reefs-reef-diversity.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
+          "to": "maxim.coral-reefs.reef-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coral-reefs",
             "guide": "coral-reefs/07-REEF-CHEMISTRY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.coral-reefs.reef-chemistry.pebble",
+      "id": "maxim.coral-reefs.reef-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.reef-chemistry.view",
+          "to": "maxim.coral-reefs.reef-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coral-reefs",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-reef-chemistry.json",
-            "module": "coral-reefs",
+            "guide": "coral-reefs/07-REEF-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coral-reefs-reef-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
+          "to": "maxim.coral-reefs.human-impacts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coral-reefs",
             "guide": "coral-reefs/08-HUMAN-IMPACTS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.coral-reefs.human-impacts.pebble",
+      "id": "maxim.coral-reefs.human-impacts.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.human-impacts.view",
+          "to": "maxim.coral-reefs.human-impacts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coral-reefs",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-human-impacts.json",
-            "module": "coral-reefs",
+            "guide": "coral-reefs/08-HUMAN-IMPACTS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coral-reefs-human-impacts.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
+          "to": "maxim.coral-reefs.restoration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "coral-reefs",
             "guide": "coral-reefs/09-RESTORATION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.coral-reefs.restoration.pebble",
+      "id": "maxim.coral-reefs.restoration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.coral-reefs.restoration.view",
+          "to": "maxim.coral-reefs.restoration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "coral-reefs",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.coral-reefs.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-coral-reefs-restoration.json",
-            "module": "coral-reefs",
+            "guide": "coral-reefs/09-RESTORATION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-coral-reefs-restoration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

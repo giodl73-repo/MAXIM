@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-APPLICATIONS.md or promote .proof/backfill/sources/abstract-algebra/proof-source/10-APPLICATIONS.source.md after review"
 proof_original: "10-APPLICATIONS.md"
+proof_repair_command: "proof backfill 10-APPLICATIONS.md --output-source .proof/backfill/sources/abstract-algebra/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ updated: null
 ---
 
 ## Error-Correcting Codes
+
+For a nonzero linear code, the minimum distance is the smallest Hamming weight among nonzero codewords. Differences of distinct codewords are nonzero codewords, and each nonzero codeword is its own difference from zero [@judsonAbstractAlgebra, §8.2].
 
 ### Why Algebra?
 

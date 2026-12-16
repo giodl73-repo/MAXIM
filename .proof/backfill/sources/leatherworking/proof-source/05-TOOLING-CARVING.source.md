@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TOOLING-CARVING.md or promote .proof/backfill/sources/leatherworking/proof-source/05-TOOLING-CARVING.source.md after review"
 proof_original: "05-TOOLING-CARVING.md"
+proof_repair_command: "proof backfill 05-TOOLING-CARVING.md --output-source .proof/backfill/sources/leatherworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ FINISH COAT
 ---
 
 ## Casing Leather — The Critical Step
+
+Casing introduces moisture into vegetable-tanned leather to prepare it for tooling or wet forming [@leather-tandy-casing].
 
 The moisture content of the leather during tooling determines everything. Too wet: impressions don't hold (fibers too mobile). Too dry: fibers resist displacement; won't take clean impressions.
 

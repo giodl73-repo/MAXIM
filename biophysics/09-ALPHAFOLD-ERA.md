@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A predicted structure is a hypothesis about molecular geometry. Comparisons with deposited experimental structures show why predictions still need independent evidence [@alphafold-predictions-hypotheses].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                   THE ALPHAFOLD ERA LANDSCAPE                            │

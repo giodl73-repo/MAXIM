@@ -50,6 +50,8 @@ described as communication schemas; any figure is illustrative and attributed.*
 
 ## The Big Picture: A Transition Is State Transfer Across a Boundary
 
+The I-PASS handoff includes illness severity, a patient summary, actions, contingency planning, and a synthesis by the receiving clinician [@clinical-medicine-source-07].
+
 The novice model treats a handoff as "telling the next person about the patient." The expert
 model treats it as **serialize → transmit → deserialize → acknowledge** across a process
 boundary — shift change, ward transfer, discharge, referral — where any dropped field is a

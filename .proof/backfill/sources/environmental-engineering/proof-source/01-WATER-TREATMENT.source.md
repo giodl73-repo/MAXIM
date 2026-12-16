@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-WATER-TREATMENT.md or promote .proof/backfill/sources/environmental-engineering/proof-source/01-WATER-TREATMENT.source.md after review"
 proof_original: "01-WATER-TREATMENT.md"
+proof_repair_command: "proof backfill 01-WATER-TREATMENT.md --output-source .proof/backfill/sources/environmental-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -99,6 +102,8 @@ including filtration and CT disinfection.
 ---
 
 ## Coagulation
+
+In conventional treatment, coagulants help fine particles come together. Gentle mixing during flocculation builds larger particles that can settle or be filtered [@cdc-drinking-water-treatment].
 
 Colloidal particles in water are stabilized by electrostatic repulsion (negative surface charge).
 Coagulation destabilizes them so they can aggregate.

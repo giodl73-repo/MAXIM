@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Aristotle defines rhetoric as the capacity to discern the available means of persuasion in a given case [@rhetoric-source-00].
+
 Rhetoric is the art and science of persuasion through language. It is distinct from logic (which studies validity regardless of audience), linguistics (which studies language structure), and literature (which studies aesthetic uses of language). Rhetoric is practical — it asks: how do you move a specific audience to a specific belief or action using language?
 
 ```

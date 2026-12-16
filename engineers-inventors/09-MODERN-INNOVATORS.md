@@ -69,6 +69,8 @@ THE SEMICONDUCTOR AND DIGITAL ERA: 1947–PRESENT
 
 ## William Shockley (1910–1989) and Silicon Valley's Origin
 
+Bardeen and Brattain demonstrated the point-contact transistor in 1947. Shockley’s subsequent junction design was a distinct contribution, with a working device built in 1951 [@chm-early-transistors].
+
 ### Bio Snapshot
 
 American physicist. MIT, Caltech. Bell Labs. Nobel Prize in Physics 1956 (shared with Bardeen and Brattain for the transistor). Left Bell Labs 1956 to found Shockley Semiconductor in Palo Alto (near his mother's home). Brilliant physicist; catastrophically poor manager. In his later years became a virulent advocate for eugenics, arguing publicly that Black Americans were genetically less intelligent — destroying his reputation.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-RANDOM-VARIABLES.md or promote .proof/backfill/sources/probability-statistics/proof-source/02-RANDOM-VARIABLES.source.md after review"
 proof_original: "02-RANDOM-VARIABLES.md"
+proof_repair_command: "proof backfill 02-RANDOM-VARIABLES.md --output-source .proof/backfill/sources/probability-statistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,7 +64,12 @@ updated: null
 
 ## Characterizing a Distribution
 
-Four equivalent ways to specify the distribution of a real-valued r.v. X:
+A cumulative distribution function specifies the law of any real-valued
+random variable. A probability mass function describes a discrete law,
+while a Lebesgue density describes an absolutely continuous law
+[@pennStateProbabilityDistributions, §3.7]. The characteristic function
+also specifies the law, including when it is neither discrete nor
+absolutely continuous.
 
 ```
   1. CDF (Cumulative Distribution Function)

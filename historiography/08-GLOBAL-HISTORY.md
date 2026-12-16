@@ -49,6 +49,8 @@ GLOBAL HISTORY LANDSCAPE
 
 ## World Systems Theory (Wallerstein)
 
+Wallerstein takes the modern world-system as the unit of analysis and examines how a division of labor connects core and peripheral regions [@wallerstein-world-systems].
+
 Immanuel Wallerstein's The Modern World-System (4 volumes, 1974-2011) is the most systematic attempt to theorize global economic history as a single structure:
 
 ```

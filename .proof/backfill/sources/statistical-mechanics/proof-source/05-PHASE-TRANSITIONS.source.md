@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PHASE-TRANSITIONS.md or promote .proof/backfill/sources/statistical-mechanics/proof-source/05-PHASE-TRANSITIONS.source.md after review"
 proof_original: "05-PHASE-TRANSITIONS.md"
+proof_repair_command: "proof backfill 05-PHASE-TRANSITIONS.md --output-source .proof/backfill/sources/statistical-mechanics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Phase Transitions and Critical Phenomena
 
 ## The Big Picture
+
+Systems with different microscopic interactions can share critical behavior near a continuous phase transition [@statistical-mechanics-source-05].
 
 A phase transition is a non-analyticity of the free energy as a function of thermodynamic
 variables. First-order transitions have discontinuous first derivatives (latent heat, density

@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "diagram_like",
-      "line": 786,
+      "line": 788,
       "heading_context": "### Chunking Strategies",
       "confidence": "candidate",
       "text": "┌─────────────────────────────────────────────────────────────────────┐\n│  CHUNKING STRATEGY         │  WHEN TO USE                           │\n├────────────────────────────┼────────────────────────────────────────┤\n│  Fixed size (512 tokens)   │  Baseline; fast; uniform              │\n│  Sentence splitter         │  Prose documents; preserves sentences  │\n│  Recursive character       │  LangChain default; tries paragraphs   │\n│  Semantic (embed + cluster)│  Best quality; expensive to compute   │\n│  Document structure-aware  │  PDFs with headings; HTML; Markdown   │\n│  Agentic chunking          │  LLM proposes splits; highest quality │\n└────────────────────────────┴────────────────────────────────────────┘\n\nAlways add overlap (e.g., 10% of chunk size) so context at chunk\nboundaries doesn't get lost.",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "diagram_like",
-      "line": 804,
+      "line": 806,
       "heading_context": "### Embedding Model Selection",
       "confidence": "candidate",
       "text": "┌───────────────────────────┬────────────┬───────────────────────────┐\n│  Model                    │  Dim       │  Notes                    │\n├───────────────────────────┼────────────┼───────────────────────────┤\n│  text-embedding-3-small   │  1536      │  Good quality, cheap      │\n│  text-embedding-3-large   │  3072      │  Best OpenAI quality       │\n│  cohere-embed-v3-english  │  1024      │  Strong, supports search  │\n│  nomic-embed-text         │  768       │  Open source, local-run   │\n│  Azure AI embeddings      │  varies    │  Same models, Azure VNet  │\n└───────────────────────────┴────────────┴───────────────────────────┘\n\nMismatching embedding models between index time and query time\nis the #1 production RAG bug. Pin the model version.",

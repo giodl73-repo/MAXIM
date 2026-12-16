@@ -38,9 +38,10 @@
       "transportation/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-transportation-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-transportation-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-transportation-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-transportation-source-corpus.mdport.json",
+    "mdport_pack_sections": 197,
     "guide_packs": [
       ".mdport/packs/maxim-transportation-overview.mdport.json",
       ".mdport/packs/maxim-transportation-rail.mdport.json",
@@ -52,6 +53,17 @@
       ".mdport/packs/maxim-transportation-autonomous-vehicles.mdport.json",
       ".mdport/packs/maxim-transportation-transportation-econ.mdport.json"
     ],
+    "guide_pack_sections": {
+      "transportation/00-OVERVIEW.md": 15,
+      "transportation/01-RAIL.md": 30,
+      "transportation/02-ROAD-HIGHWAY.md": 24,
+      "transportation/03-MARITIME.md": 21,
+      "transportation/04-AVIATION-INFRA.md": 20,
+      "transportation/05-LOGISTICS.md": 22,
+      "transportation/06-URBAN-TRANSIT.md": 20,
+      "transportation/07-AUTONOMOUS-VEHICLES.md": 22,
+      "transportation/08-TRANSPORTATION-ECON.md": 23
+    },
     "fletch_registry": ".fletch/registries/maxim-transportation-source-corpus.json"
   },
   "source_custody": {
@@ -60,7 +72,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 9 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 9 guides; Git provenance is recorded for 9 guides and pending for 0.",
+      "All 9 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -161,7 +174,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

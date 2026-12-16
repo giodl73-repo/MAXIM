@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-GRAFTING.md or promote .proof/backfill/sources/horticulture/proof-source/02-GRAFTING.source.md after review"
 proof_original: "02-GRAFTING.md"
+proof_repair_command: "proof backfill 02-GRAFTING.md --output-source .proof/backfill/sources/horticulture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Grafting and Budding Techniques
 
 ## The Big Picture
+
+Grafting joins a scion to a rootstock. Contact between their cambial tissues helps the graft form a union [@missouri-grafting].
 
 Grafting is the union of two plants so that they grow as one. It is the foundational technique for fruit tree production and an increasingly standard practice in vegetables. The underlying biology is cellular: the graft works only when vascular tissues from both partners reconnect.
 

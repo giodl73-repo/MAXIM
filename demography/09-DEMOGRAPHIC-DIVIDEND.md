@@ -21,6 +21,11 @@ updated: null
 
 ## The Dividend Mechanism
 
+A rising working-age share creates an opportunity for faster economic
+growth. Whether it yields a dividend depends in part on access to
+education, health care, and productive employment
+[@unfpaDemographicDividend].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    DEMOGRAPHIC DIVIDEND MECHANISM                           │

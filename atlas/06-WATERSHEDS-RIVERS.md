@@ -6,7 +6,10 @@
 
 ## World River Basins
 
-Every drop of rain that falls on land drains to a river, and every river drains to a sea. Drainage divides — often inconspicuous ridgelines — determine which ocean gets the water. These invisible lines shape civilizations.
+Drainage divides separate areas whose surface runoff flows to different
+outlets. Some rivers reach the ocean. Others feed inland terminal lakes,
+such as Utah’s Great Salt Lake, which has no outlet to the sea
+[@usgsGreatSaltLakeExtent].
 
 <svg viewBox="-185 -90 370 180" width="960" height="480" xmlns="http://www.w3.org/2000/svg" style="background:#faf8f5; font-family: Georgia, serif;">
 
@@ -328,7 +331,7 @@ CONTINENTAL DRAINAGE — WHERE WATER GOES
 | Longest river? | Nile (6,650 km) but Amazon is close (6,400 km) and debated |
 | Why is the Nile's discharge so low? | Passes through Sahara — extreme evaporation, no tributaries in desert |
 | Where does Arctic water come from? | Ob, Yenisei, Lena — Siberian rivers draining south-to-north |
-| What's an endorheic basin? | No ocean outlet. Water evaporates. Examples: Caspian, Dead Sea, Aral |
+| What's an endorheic basin? | A drainage basin with no outlet to the ocean. Great Salt Lake is one example. |
 | Why does the Atlantic get the most rivers? | Continental divides (Rockies, Andes, African Rift) create huge eastward-draining basins |
 | Best freshwater source? | Groundwater (30% of freshwater vs. 1.2% in rivers/lakes) |
 | Most threatened river system? | Aral Sea basin (90% gone), Colorado (rarely reaches the sea) |
@@ -338,7 +341,7 @@ CONTINENTAL DRAINAGE — WHERE WATER GOES
 ## Cross-References
 
 - **Hydrology detail** → [hydrology/](../hydrology/00-OVERVIEW.md)
-- **Ocean currents** → [atlas/18-OCEAN-CURRENTS.md](18-OCEAN-CURRENTS.md) *(planned)*
+- [Ocean currents](../oceanography/04-OCEAN-CURRENTS.md)
 - **Biomes** → [atlas/05-GLOBAL-BIOMES.md](05-GLOBAL-BIOMES.md)
 - **Soils** → [atlas/03-WORLD-SOILS.md](03-WORLD-SOILS.md)
-- **Water infrastructure** → [atlas/20-WATER-INFRASTRUCTURE.md](20-WATER-INFRASTRUCTURE.md) *(planned)*
+- [Water infrastructure](../hydrology/06-WATER-ENGINEERING.md)

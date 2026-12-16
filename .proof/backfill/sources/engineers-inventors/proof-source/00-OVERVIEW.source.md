@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/engineers-inventors/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/engineers-inventors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Engineers and Inventors — Overview
 
 ## The Landscape
+
+Invention often proceeds through a sequence of contributions. At Bell Labs, John Bardeen and Walter Brattain demonstrated a point-contact device in 1947, and William Shockley proposed the junction transistor the following year [@chm-early-transistors].
 
 Engineering and invention span human civilization — from Archimedes applying mathematics to mechanisms to Elon Musk vertically integrating rocket manufacturing. The through-line: applying systematic knowledge (mathematical, empirical, or intuitive) to build things that work.
 

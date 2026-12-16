@@ -40,6 +40,8 @@ Copper:
 
 ## Iron Ore and the Blast Furnace
 
+In the blast furnace route, coke supplies heat and helps reduce iron ore to produce molten iron [@metal-worldsteel-raw].
+
 ### Iron Ore Types
 
 | Ore | Chemical formula | Fe content | Notes |

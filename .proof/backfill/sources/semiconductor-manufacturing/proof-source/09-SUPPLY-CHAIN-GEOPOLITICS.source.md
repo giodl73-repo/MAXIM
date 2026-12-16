@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-SUPPLY-CHAIN-GEOPOLITICS.md or promote .proof/backfill/sources/semiconductor-manufacturing/proof-source/09-SUPPLY-CHAIN-GEOPOLITICS.source.md after review"
 proof_original: "09-SUPPLY-CHAIN-GEOPOLITICS.md"
+proof_repair_command: "proof backfill 09-SUPPLY-CHAIN-GEOPOLITICS.md --output-source .proof/backfill/sources/semiconductor-manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,12 @@ updated: null
 # Supply Chain and Geopolitics — A Layered Guide
 
 ## The Big Picture
+
+The OECD distinguishes chip design, wafer fabrication, and assembly,
+test, and packaging. A country can specialize in one stage while
+relying on inputs from other regions. Check which stage a market share
+describes before using it to assess a dependency
+[@oecdSemiconductorValueChain2025, Figure 2.1].
 
 Semiconductor manufacturing is the most geographically concentrated critical
 technology in the world. A single company (TSMC) in a single contested territory

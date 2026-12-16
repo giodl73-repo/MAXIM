@@ -335,6 +335,8 @@ Covered in depth in 02-PIAGET-VYGOTSKY. Core additions:
 
 ## Situated and Distributed Cognition
 
+Brown, Collins, and Duguid argue that knowledge develops partly through the activities and cultures in which people use it. They propose cognitive apprenticeship as a way to teach skills within meaningful practice [@brown-situated-cognition].
+
 ```
   SITUATED LEARNING (Lave & Wenger, 1991)
   ==========================================

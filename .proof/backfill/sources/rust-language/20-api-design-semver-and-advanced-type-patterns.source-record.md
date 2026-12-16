@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/20-api-design-semver-and-advanced-type-patterns.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/20-api-design-semver-and-advanced-type-patterns.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:20-api-design-semver-and-advanced-type-patterns]
 concepts: [API design, semver, sealed traits, non_exhaustive, typestate, newtype, builders, HRTB, GAT, const generics, phantom types]
 root_concepts: [api design]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `6` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

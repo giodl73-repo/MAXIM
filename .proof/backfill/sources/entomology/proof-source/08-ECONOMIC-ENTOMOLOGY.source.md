@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ECONOMIC-ENTOMOLOGY.md or promote .proof/backfill/sources/entomology/proof-source/08-ECONOMIC-ENTOMOLOGY.source.md after review"
 proof_original: "08-ECONOMIC-ENTOMOLOGY.md"
+proof_repair_command: "proof backfill 08-ECONOMIC-ENTOMOLOGY.md --output-source .proof/backfill/sources/entomology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Economic Entomology: Pests and Biocontrol
 
 ## The Big Picture
+
+Crop pest management starts with identification and monitoring, which guide whether action is needed and which practices suit the site [@uc-ipm-definition].
 
 Economic entomology is applied insect ecology: quantifying when insect populations cause economic harm and deploying biological, chemical, and cultural tools to manage them below damage thresholds. The dominant framework — Integrated Pest Management (IPM) — emerged in the 1960s as a reaction to the chemical pesticide paradigm and treats pest management as an optimization problem with ecological, economic, and toxicological constraints.
 

@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 98,
+      "line": 100,
       "heading_context": "## Bootstrap Stages: What Is Built By What",
       "confidence": "candidate",
       "text": "+---------+       +---------+       +---------+       +---------+\n| stage0  | ----> | stage1  | ----> | stage2  | ----> | stage3  |\n| beta    |       | built   |       | built   |       | built   |\n| rustc + |       | by      |       | by      |       | by      |\n| std/lib |       | stage0  |       | stage1  |       | stage2  |\n+---------+       +---------+       +---------+       +---------+\n   seed            fast dev          shippable         compare",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 128,
+      "line": 130,
       "heading_context": "## `x.py` Is the Compiler Build Orchestrator, Not Cargo",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------+\n| ./x.py / ./x                                                     |\n|  Python entry point -> Rust bootstrap binary                     |\n+------------------------------------------------------------------+\n        | reads config.toml / bootstrap.toml\n        v\n+------------------------------------------------------------------+\n| bootstrap plan                                                   |\n|  LLVM: build bundled LLVM or use system LLVM                     |\n|  rustc: stage0 -> stage1 -> stage2                               |\n|  library/: core/alloc/std for host + targets ([16])              |\n|  tools: cargo, rustdoc, clippy, rustfmt, etc. ([19])             |\n|  dist: rust-installer tarballs + manifests                       |\n+------------------------------------------------------------------+\n        |\n        v\n+------------------------------------------------------------------+\n| Cargo invocations, compiler invocations, test harnesses          |\n+------------------------------------------------------------------+",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 210,
+      "line": 212,
       "heading_context": "## Performance and Ecosystem Regression: Two Orthogonal Farms",
       "confidence": "candidate",
       "text": "          +--------------------+          +----------------------+\nPR -----> | @rust-timer queue  | -------> | rustc-perf dashboard |\n          | compile-time/mem   |          | regression deltas    |\n          +--------------------+          +----------------------+\n\n          +--------------------+          +----------------------+\nchange -> | crater fleet       | -------> | ecosystem failures   |\n          | check/build/test   |          | hours/days of data   |\n          +--------------------+          +----------------------+",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 239,
+      "line": 241,
       "heading_context": "## Release Distribution Funnel",
       "confidence": "candidate",
       "text": "+------------------+     +------------------+     +-------------------+\n| merged/channel   | --> | scheduled or     | --> | rust-installer    |\n| release revision |     | release builders |     | dist components   |\n+------------------+     +------------------+     +-------------------+\n                                  | PGO / BOLT optimized rustc builds\n                                  v\n                         +-------------------+\n                         | channel manifests |\n                         |nightly/beta/stable|\n                         +-------------------+\n                                  |\n                                  v\n                         +-------------------+\n                         | static.rust-lang. |\n                         | org CDN/feed      |\n                         +-------------------+\n                                  |\n                                  v\n                         +-------------------+\n                         | rustup install /  |\n                         | update / override |\n                         +-------------------+",

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+For a U.S. integrated audit under PCAOB AS 2201, the auditor seeks reasonable
+assurance about whether material weaknesses exist in internal control over
+financial reporting [@pcaobIntegratedAudit, §.03].
+
 The financial statements are produced by the people they evaluate — an obvious incentive
 problem. The trust infrastructure that makes external accounting credible has three layers:
 **standards** (GAAP/IFRS) define what "correct" means; **internal controls** (and SOX) make

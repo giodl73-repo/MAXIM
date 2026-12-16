@@ -59,6 +59,8 @@ Norse mythology is the pre-Christian religion of the Germanic peoples of Scandin
 
 ## Creation — Ginnungagap to Midgard
 
+In the *Gylfaginning*, the sons of Borr make the world from Ymir’s body [@myth-snorri-edda].
+
 ```
 IN THE BEGINNING:
   Ginnungagap: the vast void between Niflheim (cold) and Muspelheim (fire)

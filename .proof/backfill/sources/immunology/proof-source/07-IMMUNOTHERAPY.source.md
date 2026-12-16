@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-IMMUNOTHERAPY.md or promote .proof/backfill/sources/immunology/proof-source/07-IMMUNOTHERAPY.source.md after review"
 proof_original: "07-IMMUNOTHERAPY.md"
+proof_repair_command: "proof backfill 07-IMMUNOTHERAPY.md --output-source .proof/backfill/sources/immunology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Immunotherapy
 
 ## The Big Picture
+
+Some cancer immunotherapies block immune checkpoints, allowing immune cells to respond more strongly against cancer cells [@immunology-source-07].
 
 ```
 CANCER IMMUNOTHERAPY: USING THE IMMUNE SYSTEM TO FIGHT CANCER

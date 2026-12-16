@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/composite-materials/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/composite-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ CFRP specifically: ~$35 billion, growing faster than glass
 ---
 
 ## The Matrix + Reinforcement Model
+
+In a fiber-reinforced composite, the matrix holds the fibers in place and transfers load to them. The orientation of the fibers partly determines how the material responds in different loading directions [@royLance-composite-materials, Introduction and Stiffness].
 
 ```
    WHY COMPOSITES OUTPERFORM EITHER CONSTITUENT:

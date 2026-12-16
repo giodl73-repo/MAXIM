@@ -45,6 +45,8 @@ Answer: real structures ALWAYS have cracks.
 
 ## Linear Elastic Fracture Mechanics (LEFM)
 
+In linear elastic fracture mechanics, the stress intensity factor characterizes the near-tip stress field for a given loading mode [@mp-nasa-lefm].
+
 ### The Stress Intensity Factor K
 
 ```

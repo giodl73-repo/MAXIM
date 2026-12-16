@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/plumbing/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/plumbing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Plumbing Systems — Overview
 
 ## The Big Picture: Three Separate Trees
+
+A building's plumbing includes water distribution and a separate drain, waste, and vent system that carries wastewater away [@plumbing-source-00].
 
 Residential plumbing is three independent pipe systems sharing the same walls:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 20-AZURE.md or promote .proof/backfill/sources/computing-software/proof-source/20-AZURE.source.md after review"
 proof_original: "20-AZURE.md"
+proof_repair_command: "proof backfill 20-AZURE.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 20 — Azure Services Map
 
 ## The Big Picture
+
+Azure availability zones are physically separate groups of datacenters within an Azure region [@computing-source-20].
 
 ```
 Azure at a Glance — Service Categories

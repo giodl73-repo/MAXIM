@@ -58,6 +58,8 @@ updated: null
 
 ## The Fossil Record as Version History
 
+The fossil record includes both preserved remains and traces of activity, such as footprints and burrows [@paleo-nps-fossils].
+
 The fossil record is the Earth's version history — but it also maps to other
 CS abstractions that illuminate its structure:
 

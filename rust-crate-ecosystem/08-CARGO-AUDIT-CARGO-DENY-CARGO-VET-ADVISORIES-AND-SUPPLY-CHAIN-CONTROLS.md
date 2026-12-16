@@ -44,6 +44,8 @@ Use scans to enforce explicit policy and route exceptions. Do not translate
 
 ## `cargo-audit`: Known Advisory Matching
 
+`cargo-audit` checks the project's lockfile against the RustSec Advisory Database. Record the database update date when retaining the result as review evidence [@rustsecAdvisories].
+
 `cargo-audit` examines the resolved dependency graph, normally from
 `Cargo.lock`, against the RustSec Advisory Database.
 

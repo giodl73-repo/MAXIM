@@ -52,6 +52,8 @@ updated: null
 
 ## The Golden Age (1938-1956): Origin of the Genre
 
+The Library of Congress identifies *Action Comics* no. 1, published in 1938, as Superman’s debut and a landmark in the Golden Age of American comic books [@loc-action-comics].
+
 ### Superman and What He Invented
 
 ```

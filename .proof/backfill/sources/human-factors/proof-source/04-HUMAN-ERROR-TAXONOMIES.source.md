@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-HUMAN-ERROR-TAXONOMIES.md or promote .proof/backfill/sources/human-factors/proof-source/04-HUMAN-ERROR-TAXONOMIES.source.md after review"
 proof_original: "04-HUMAN-ERROR-TAXONOMIES.md"
+proof_repair_command: "proof backfill 04-HUMAN-ERROR-TAXONOMIES.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/04-HUMAN-ERROR-TAXONOMIES.md
 canonical_path: human-factors/04-HUMAN-ERROR-TAXONOMIES.md
-backsource_ids: [proof-backfill:human-factors:04-human-error-taxonomies]
+backsource_ids: [proof-backfill:human-factors:04-human-error-taxonomies, git-history:human-factors:04-human-error-taxonomies]
 concepts: [human-error, slips-lapses-mistakes, skill-rule-knowledge, violations, latent-conditions, active-failures, systems-view-of-error]
 root_concepts: [human-error-taxonomies]
 index_roles: [guide, root-concept]
@@ -96,6 +99,8 @@ function — is the most common analytic error in this guide's domain.
 ---
 
 ## 1. Slips and Lapses — When the Action Betrays the Intention
+
+Selecting the wrong control during a familiar task is a slip. Forgetting a planned step is a lapse [@hse-human-failures].
 
 At the **skill-based** level, behavior is automatic and attention is elsewhere. The plan is
 correct; execution goes wrong.

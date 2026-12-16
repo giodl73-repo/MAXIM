@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PLANETARY-INTERIORS.md or promote .proof/backfill/sources/planetary-science/proof-source/09-PLANETARY-INTERIORS.source.md after review"
 proof_original: "09-PLANETARY-INTERIORS.md"
+proof_repair_command: "proof backfill 09-PLANETARY-INTERIORS.md --output-source .proof/backfill/sources/planetary-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ We cannot drill to the core of any planet (except partially Earth). Everything w
 ---
 
 ## Seismology: Reading the Interior with Waves
+
+InSight used seismic waves traveling through Mars to constrain the structure of the crust, mantle, and core [@planet-nasa-insight].
 
 The mathematics of planetary seismology is the wave equation applied to an elastic medium with spatially varying parameters. Two complementary approaches:
 

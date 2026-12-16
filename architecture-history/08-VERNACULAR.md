@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+The surviving gassho-style houses of Shirakawa-go and Gokayama
+illustrate a regional building tradition. The UNESCO record describes
+them in relation to village life and the mountain setting.
+[@unescoShirakawaArchitecture].
+
 Vernacular architecture is the building tradition produced by local communities
 for local needs using local materials, without formal training. It is not primitive —
 it is multi-generational optimization under local constraints. Every regional

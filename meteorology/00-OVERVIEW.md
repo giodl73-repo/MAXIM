@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The troposphere extends from the surface to the tropopause. Its temperature generally falls with height, with local exceptions such as inversions [@nwsTroposphere].
+
 The atmosphere is a thin fluid shell (99% of mass below 30 km; Earth's radius is 6,371 km) driven by differential solar heating and shaped by Earth's rotation. Weather is the short-term state; climate is the long-term statistics. All of meteorology follows from fluid dynamics + thermodynamics applied to a rotating, stratified fluid on a sphere.
 
 ```
@@ -119,6 +121,10 @@ Climatic        Decades–       Global         ENSO, PDO, ice ages
 ---
 
 ## Global Circulation Cells
+
+The three-cell model describes average circulation by latitude. Seasonal
+heating and the uneven distribution of land and ocean shift the winds and
+pressure systems that occur in practice [@noaaGlobalAtmosphericCirculations].
 
 ```
 90°N  POLAR HIGH

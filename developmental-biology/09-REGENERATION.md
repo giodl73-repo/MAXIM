@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Cell tracing in axolotl limbs found that many blastema cells retain restrictions associated with their tissue of origin [@kragl-axolotl-regeneration].
+
 Regeneration is the ability to replace lost or damaged body parts — from complete whole-body reconstruction to the limited compensatory growth mammals manage. The field maps a spectrum from near-unlimited biological "source code" re-execution to the scar-forming default of the mammalian immune response.
 
 ```

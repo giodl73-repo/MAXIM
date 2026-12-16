@@ -53,6 +53,8 @@ and are exactly the **impulse response** / **convolution kernel** from signal pr
 
 ## Distributions: Mathematical Foundation
 
+The Dirac delta at the origin acts on a test function by evaluating it at zero [@pde-dlmf-distributions].
+
 To work rigorously with Green's functions requires the theory of distributions
 (generalized functions), developed by Laurent Schwartz in the 1940s.
 

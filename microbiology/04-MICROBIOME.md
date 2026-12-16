@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The Human Microbiome Project characterized microbial communities at several sites in healthy people, including the skin, mouth, and gastrointestinal tract [@microbiology-source-04].
+
 ```
 THE HUMAN MICROBIOME: SCALE AND COMPOSITION
 =============================================

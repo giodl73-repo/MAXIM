@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-ARCHAEOLOGICAL-THEORY.md or promote .proof/backfill/sources/archaeology/proof-source/09-ARCHAEOLOGICAL-THEORY.source.md after review"
 proof_original: "09-ARCHAEOLOGICAL-THEORY.md"
+proof_repair_command: "proof backfill 09-ARCHAEOLOGICAL-THEORY.md --output-source .proof/backfill/sources/archaeology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -131,6 +134,8 @@ WHAT CULTURE HISTORY GOT WRONG:
 ---
 
 ## Processualism / New Archaeology (1960s–1980s)
+
+In his 1962 article, Lewis Binford argued that archaeological evidence could be used to explain cultural processes and variation in addition to establishing artifact sequences [@binfordArchaeologyAnthropology].
 
 ### The Revolution
 

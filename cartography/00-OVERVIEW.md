@@ -239,6 +239,8 @@ The key inflection points:
 
 ## The Projection Zoo — Preview
 
+A projection should be selected for the geographic extent and the property the map needs to preserve. Preserving local angles and preserving area are different objectives [@snyderProjections].
+
 ```
 PROJECTION TRADEOFF SPACE
 ══════════════════════════════════════════════════════════════

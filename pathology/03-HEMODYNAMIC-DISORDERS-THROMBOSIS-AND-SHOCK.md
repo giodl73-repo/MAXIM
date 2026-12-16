@@ -55,6 +55,8 @@ entities are named only to illustrate a mechanism; the catalog is `disease/`.*
 
 ## The Big Picture: The Circulation Is a Pressure/Flow/Volume System With a Self-Sealing Repair Layer
 
+Shock involves inadequate tissue perfusion and can arise through hypovolemic, cardiogenic, obstructive, or distributive mechanisms [@pathology-source-03].
+
 The novice mental model is "blood flows in tubes; clots are bad; bleeding is bad." The expert
 model has two coupled control problems. The first is **fluid balance** — keeping the right
 volume of fluid inside vessels against the forces trying to push it out, so that edema

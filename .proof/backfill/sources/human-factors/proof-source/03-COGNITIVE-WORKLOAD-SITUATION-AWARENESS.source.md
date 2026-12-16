@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-COGNITIVE-WORKLOAD-SITUATION-AWARENESS.md or promote .proof/backfill/sources/human-factors/proof-source/03-COGNITIVE-WORKLOAD-SITUATION-AWARENESS.source.md after review"
 proof_original: "03-COGNITIVE-WORKLOAD-SITUATION-AWARENESS.md"
+proof_repair_command: "proof backfill 03-COGNITIVE-WORKLOAD-SITUATION-AWARENESS.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/03-COGNITIVE-WORKLOAD-SITUATION-AWARENESS.md
 canonical_path: human-factors/03-COGNITIVE-WORKLOAD-SITUATION-AWARENESS.md
-backsource_ids: [proof-backfill:human-factors:03-cognitive-workload-situation-awareness]
+backsource_ids: [proof-backfill:human-factors:03-cognitive-workload-situation-awareness, git-history:human-factors:03-cognitive-workload-situation-awareness]
 concepts: [cognitive-workload, multiple-resource-theory, nasa-tlx, situation-awareness, sagat, vigilance, attentional-tunneling, distributed-situation-awareness]
 root_concepts: [cognitive-workload, situation-awareness]
 index_roles: [guide, root-concept]
@@ -107,6 +110,8 @@ boundaries, a worked case, and the reader aids.
 ---
 
 ## 1. Workload Is Supply vs Demand — Multiple Resource Theory
+
+Multiple resource theory predicts interference between concurrent tasks based partly on how much they draw upon the same processing resources [@wickens-multiple-resources].
 
 The naive model treats attention as a **single** pool: one tank that any task drains. It
 predicts that two tasks interfere in proportion to their combined difficulty — and it is

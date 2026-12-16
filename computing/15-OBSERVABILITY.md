@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+OpenTelemetry treats traces, metrics, and logs as different signals that describe a system's activity [@computing-source-15].
+
 ```
 Monitoring vs Observability
 ============================

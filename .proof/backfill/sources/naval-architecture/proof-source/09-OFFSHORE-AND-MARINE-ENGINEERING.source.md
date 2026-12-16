@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-OFFSHORE-AND-MARINE-ENGINEERING.md or promote .proof/backfill/sources/naval-architecture/proof-source/09-OFFSHORE-AND-MARINE-ENGINEERING.source.md after review"
 proof_original: "09-OFFSHORE-AND-MARINE-ENGINEERING.md"
+proof_repair_command: "proof backfill 09-OFFSHORE-AND-MARINE-ENGINEERING.md --output-source .proof/backfill/sources/naval-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -73,6 +76,8 @@ flexing) and then *floating* structures held by mooring or by the dynamic positi
 ---
 
 ## Layer 1: Fixed Structures — Building on the Seabed
+
+Monopiles and jackets are examples of fixed offshore wind foundations that transfer loads to the seabed [@nav-boem-foundation].
 
 In shallow-to-moderate water (to ~400-500 m) you can plant the structure on the seabed and
 treat it as a tall, slender tower standing in moving water. The loads are wind and,

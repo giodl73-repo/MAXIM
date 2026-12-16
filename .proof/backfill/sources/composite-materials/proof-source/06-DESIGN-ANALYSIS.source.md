@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-DESIGN-ANALYSIS.md or promote .proof/backfill/sources/composite-materials/proof-source/06-DESIGN-ANALYSIS.source.md after review"
 proof_original: "06-DESIGN-ANALYSIS.md"
+proof_repair_command: "proof backfill 06-DESIGN-ANALYSIS.md --output-source .proof/backfill/sources/composite-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -286,6 +289,8 @@ The critical weak point of laminated CFRP.
 ---
 
 ## Building Block Approach (Aerospace)
+
+FAA guidance describes building-block substantiation as a combination of analysis and progressively more representative tests. Coupon, element, detail, and subcomponent tests address factors such as material variability, joints, defects, and damage before final component validation [@faa-ac20-107b, paragraph 7.b].
 
 FAA/EASA certification requires systematic experimental evidence at multiple scales.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-WORLD-WARS-DEPRESSION.md or promote .proof/backfill/sources/economic-history/proof-source/06-WORLD-WARS-DEPRESSION.source.md after review"
 proof_original: "06-WORLD-WARS-DEPRESSION.md"
+proof_repair_command: "proof backfill 06-WORLD-WARS-DEPRESSION.md --output-source .proof/backfill/sources/economic-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -322,6 +325,8 @@ STABILIZATION (November 1923):
 ---
 
 ## The Great Depression
+
+The stock market crash of 1929 preceded a series of banking panics that began in the fall of 1930. The early panics involved runs and failures across several regions, compounding the downturn [@fed-banking-panics-1930].
 
 ### The Crash of 1929
 

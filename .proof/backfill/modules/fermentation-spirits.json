@@ -39,9 +39,10 @@
       "fermentation-spirits/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-fermentation-spirits-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-fermentation-spirits-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-fermentation-spirits-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-fermentation-spirits-source-corpus.mdport.json",
+    "mdport_pack_sections": 174,
     "guide_packs": [
       ".mdport/packs/maxim-fermentation-spirits-overview.mdport.json",
       ".mdport/packs/maxim-fermentation-spirits-beer.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-fermentation-spirits-sake-rice-spirits.mdport.json",
       ".mdport/packs/maxim-fermentation-spirits-cocktail-culture.mdport.json"
     ],
+    "guide_pack_sections": {
+      "fermentation-spirits/00-OVERVIEW.md": 13,
+      "fermentation-spirits/01-BEER.md": 17,
+      "fermentation-spirits/02-WINE.md": 22,
+      "fermentation-spirits/03-DISTILLATION.md": 16,
+      "fermentation-spirits/04-WHISKEY.md": 20,
+      "fermentation-spirits/05-BRANDY-COGNAC.md": 16,
+      "fermentation-spirits/06-GIN-VODKA.md": 17,
+      "fermentation-spirits/07-RUM-SUGARCANE.md": 14,
+      "fermentation-spirits/08-SAKE-RICE-SPIRITS.md": 16,
+      "fermentation-spirits/09-COCKTAIL-CULTURE.md": 23
+    },
     "fletch_registry": ".fletch/registries/maxim-fermentation-spirits-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

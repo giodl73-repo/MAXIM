@@ -49,6 +49,8 @@ illustrative example of a reasoning move, not a claim about any reader.*
 
 ## The Big Picture: A Differential Is a Ranked Hypothesis Set, Managed Against Bias
 
+A working diagnosis can be a list of plausible explanations that narrows as clinicians gather and interpret more information [@clinical-medicine-source-00].
+
 The novice model is "recognize the disease." The expert model runs **two reasoning systems
 in tandem**, generates a *ranked set* of hypotheses (not one answer), ranks that set on
 **two axes at once** (probability and cost-of-miss), and actively defends the process

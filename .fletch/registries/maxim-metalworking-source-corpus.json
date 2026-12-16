@@ -4,7 +4,7 @@
   "registry_id": "maxim-metalworking-source-corpus",
   "fletches": [
     {
-      "id": "maxim.metalworking.source-corpus.pebble",
+      "id": "maxim.metalworking.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-metalworking-source-corpus",
+          "to": "maxim.metalworking.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-source-corpus.json",
             "module": "metalworking",
+            "guide": "metalworking/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.metalworking.extraction-smelting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "metalworking",
+            "guide": "metalworking/01-EXTRACTION-SMELTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.metalworking.casting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "metalworking",
+            "guide": "metalworking/02-CASTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.metalworking.forging.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "metalworking",
+            "guide": "metalworking/03-FORGING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.metalworking.rolling-drawing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "metalworking",
+            "guide": "metalworking/04-ROLLING-DRAWING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.metalworking.machining.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "metalworking",
+            "guide": "metalworking/05-MACHINING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.metalworking.welding.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "metalworking",
+            "guide": "metalworking/06-WELDING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.metalworking.heat-treatment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "metalworking",
+            "guide": "metalworking/07-HEAT-TREATMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.metalworking.surface-finishing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "metalworking",
+            "guide": "metalworking/08-SURFACE-FINISHING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.metalworking.precision-metrology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "metalworking",
+            "guide": "metalworking/09-PRECISION-METROLOGY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "metalworking",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.source-corpus.pebble",
+          "to": "maxim.metalworking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "metalworking",
             "guide": "metalworking/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.metalworking.overview.pebble",
+      "id": "maxim.metalworking.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.overview.view",
+          "to": "maxim.metalworking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "metalworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.metalworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-overview.json",
-            "module": "metalworking",
+            "guide": "metalworking/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-metalworking-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.source-corpus.pebble",
+          "to": "maxim.metalworking.extraction-smelting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "metalworking",
             "guide": "metalworking/01-EXTRACTION-SMELTING.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.metalworking.extraction-smelting.pebble",
+      "id": "maxim.metalworking.extraction-smelting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.extraction-smelting.view",
+          "to": "maxim.metalworking.extraction-smelting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "metalworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.metalworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-extraction-smelting.json",
-            "module": "metalworking",
+            "guide": "metalworking/01-EXTRACTION-SMELTING.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-metalworking-extraction-smelting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.source-corpus.pebble",
+          "to": "maxim.metalworking.casting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "metalworking",
             "guide": "metalworking/02-CASTING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.metalworking.casting.pebble",
+      "id": "maxim.metalworking.casting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.casting.view",
+          "to": "maxim.metalworking.casting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "metalworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.metalworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-casting.json",
-            "module": "metalworking",
+            "guide": "metalworking/02-CASTING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-metalworking-casting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.source-corpus.pebble",
+          "to": "maxim.metalworking.forging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "metalworking",
             "guide": "metalworking/03-FORGING.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.metalworking.forging.pebble",
+      "id": "maxim.metalworking.forging.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.forging.view",
+          "to": "maxim.metalworking.forging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "metalworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.metalworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-forging.json",
-            "module": "metalworking",
+            "guide": "metalworking/03-FORGING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-metalworking-forging.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.source-corpus.pebble",
+          "to": "maxim.metalworking.rolling-drawing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "metalworking",
             "guide": "metalworking/04-ROLLING-DRAWING.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.metalworking.rolling-drawing.pebble",
+      "id": "maxim.metalworking.rolling-drawing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.rolling-drawing.view",
+          "to": "maxim.metalworking.rolling-drawing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "metalworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.metalworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-rolling-drawing.json",
-            "module": "metalworking",
+            "guide": "metalworking/04-ROLLING-DRAWING.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-metalworking-rolling-drawing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.source-corpus.pebble",
+          "to": "maxim.metalworking.machining.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "metalworking",
             "guide": "metalworking/05-MACHINING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.metalworking.machining.pebble",
+      "id": "maxim.metalworking.machining.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.machining.view",
+          "to": "maxim.metalworking.machining.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "metalworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.metalworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-machining.json",
-            "module": "metalworking",
+            "guide": "metalworking/05-MACHINING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-metalworking-machining.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.source-corpus.pebble",
+          "to": "maxim.metalworking.welding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "metalworking",
             "guide": "metalworking/06-WELDING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.metalworking.welding.pebble",
+      "id": "maxim.metalworking.welding.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.welding.view",
+          "to": "maxim.metalworking.welding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "metalworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.metalworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-welding.json",
-            "module": "metalworking",
+            "guide": "metalworking/06-WELDING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-metalworking-welding.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.source-corpus.pebble",
+          "to": "maxim.metalworking.heat-treatment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "metalworking",
             "guide": "metalworking/07-HEAT-TREATMENT.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.metalworking.heat-treatment.pebble",
+      "id": "maxim.metalworking.heat-treatment.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.heat-treatment.view",
+          "to": "maxim.metalworking.heat-treatment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "metalworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.metalworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-heat-treatment.json",
-            "module": "metalworking",
+            "guide": "metalworking/07-HEAT-TREATMENT.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-metalworking-heat-treatment.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.source-corpus.pebble",
+          "to": "maxim.metalworking.surface-finishing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "metalworking",
             "guide": "metalworking/08-SURFACE-FINISHING.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.metalworking.surface-finishing.pebble",
+      "id": "maxim.metalworking.surface-finishing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.surface-finishing.view",
+          "to": "maxim.metalworking.surface-finishing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "metalworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.metalworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-surface-finishing.json",
-            "module": "metalworking",
+            "guide": "metalworking/08-SURFACE-FINISHING.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-metalworking-surface-finishing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.source-corpus.pebble",
+          "to": "maxim.metalworking.precision-metrology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "metalworking",
             "guide": "metalworking/09-PRECISION-METROLOGY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.metalworking.precision-metrology.pebble",
+      "id": "maxim.metalworking.precision-metrology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.metalworking.precision-metrology.view",
+          "to": "maxim.metalworking.precision-metrology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "metalworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.metalworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-metalworking-precision-metrology.json",
-            "module": "metalworking",
+            "guide": "metalworking/09-PRECISION-METROLOGY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-metalworking-precision-metrology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

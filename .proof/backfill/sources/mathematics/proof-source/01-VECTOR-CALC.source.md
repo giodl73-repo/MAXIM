@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-VECTOR-CALC.md or promote .proof/backfill/sources/mathematics/proof-source/01-VECTOR-CALC.source.md after review"
 proof_original: "01-VECTOR-CALC.md"
+proof_repair_command: "proof backfill 01-VECTOR-CALC.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -155,6 +158,8 @@ which of the four tools you get.
 ---
 
 ## Gradient: ∇f
+
+For a differentiable scalar field, the directional derivative is the dot product of the gradient with a unit direction. The gradient gives a unique direction of steepest increase where it is nonzero [@openstaxGradient].
 
 **Apply ∇ to a scalar field** — ordinary multiplication (each component acts on f):
 

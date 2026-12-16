@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LIMIT-CYCLES.md or promote .proof/backfill/sources/dynamical-systems/proof-source/04-LIMIT-CYCLES.source.md after review"
 proof_original: "04-LIMIT-CYCLES.md"
+proof_repair_command: "proof backfill 04-LIMIT-CYCLES.md --output-source .proof/backfill/sources/dynamical-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -86,6 +89,8 @@ machinery — the unifying trick of the whole directory.
 ---
 
 ## Poincaré–Bendixson: Why the Plane Can't Be Chaotic
+
+For a smooth autonomous planar flow, a nonempty compact omega-limit set containing no equilibria is a periodic orbit. The hypotheses matter when applying this result to a trapping region [@strogatz-nonlinear-dynamics, section 7.3].
 
 The theorem that grades the whole subject by dimension. It says a *bounded, non-fixed-point*
 trajectory in 2D has nowhere to go *but* a closed orbit.

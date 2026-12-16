@@ -198,6 +198,8 @@ Current use: Coptic Orthodox Church liturgy
 
 ## The Rosetta Stone: Champollion's Decipherment
 
+The stone preserves versions of the same decree in Egyptian hieroglyphic, Egyptian Demotic, and Greek writing. These are three scripts representing two languages [@arceRosettaStone].
+
 ### The Object
 
 ```

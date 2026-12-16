@@ -163,6 +163,8 @@ DISTRIBUTED SYSTEM CHALLENGES
 
 ## Theory Meets Practice: Key Papers → Production Systems
 
+Dynamo and Spanner illustrate different design choices. Dynamo accepted weaker consistency in some failure scenarios to serve shopping-cart workloads [@decandia2007dynamo, §2]. Spanner used bounded clock uncertainty and commit wait to provide externally consistent transactions [@corbett2012spanner, §4.1.2].
+
 | Paper | Year | Key Idea | Production Use |
 |-------|------|----------|----------------|
 | Lamport Clocks | 1978 | Happens-before ordering without synchronized clocks | Causally ordered logs everywhere |

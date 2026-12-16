@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MICROECONOMICS.md or promote .proof/backfill/sources/economics/proof-source/01-MICROECONOMICS.source.md after review"
 proof_original: "01-MICROECONOMICS.md"
+proof_repair_command: "proof backfill 01-MICROECONOMICS.md --output-source .proof/backfill/sources/economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -304,6 +307,8 @@ WINNER-TAKE-ALL: Network effects + economies of scale → concentrated markets
 ---
 
 ## Information Economics
+
+In Akerlof’s used-car model, sellers learn more about their own cars than buyers can observe before buying. If buyers offer a price based on expected quality, owners of good cars may withdraw, lowering average quality among the cars still offered [@akerlof1970-lemons].
 
 ### Adverse Selection
 

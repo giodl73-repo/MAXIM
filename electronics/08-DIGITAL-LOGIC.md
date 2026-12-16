@@ -93,6 +93,8 @@ Every valid equation in Boolean algebra remains valid when AND ↔ OR and 0 ↔ 
 
 ## 2. Logic Gate Implementations
 
+A CMOS inverter uses complementary pull-up and pull-down transistors to drive the output toward opposite supply rails as the input changes [@mit-circuits-lecture-notes].
+
 ### Gate Symbol Summary
 
 ```

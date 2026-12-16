@@ -81,6 +81,8 @@ Subduction slab: colder (cold oceanic crust descends fast → ~10°C/km)
 
 ## Metamorphic Facies — Mineral Assemblage Stability Fields
 
+A metamorphic facies groups assemblages compatible with a range of pressures and temperatures. Rocks with different starting compositions can contain different minerals within the same facies [@bcMetamorphicFacies].
+
 A **facies** = characteristic mineral assemblage that is stable at a specific P-T range. Facies named for their indicator rock type or mineral:
 
 ```

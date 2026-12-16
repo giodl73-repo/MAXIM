@@ -21,6 +21,8 @@ updated: null
 
 ## The Question: What Are Elements Made Of?
 
+Dalton used the proportions in which elements combine to develop his atomic theory and estimate relative atomic weights [@shi-dalton].
+
 Lavoisier had defined elements operationally (can't be decomposed). But what ARE
 they? Dalton's atomic theory answered: elements consist of atoms — indivisible
 particles characteristic of each element.

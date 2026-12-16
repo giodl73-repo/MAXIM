@@ -44,7 +44,12 @@ updated: null
 
 ---
 
-## The Chinese Invention (105 CE)
+## Early Papermaking in China
+
+The traditional account dates Cai Lun's presentation of a papermaking
+process to the imperial court to 105 CE. Archaeological paper fragments
+from earlier periods put the development of paper before that recorded
+event [@oxfordOriginsPaper].
 
 ### Before Paper
 

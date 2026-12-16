@@ -47,6 +47,8 @@ TIMELINE OF HARMONIC DISSOLUTION AND RECONSTRUCTION:
 
 ## Free Atonality (1908–1921)
 
+Pitch-class set analysis compares recurring groups of pitches and their transformations in post-tonal music [@music-omt-post-tonal].
+
 **Emancipation of dissonance:** Schoenberg, Webern, Berg declared dissonances no longer needed resolution.
 
 ```

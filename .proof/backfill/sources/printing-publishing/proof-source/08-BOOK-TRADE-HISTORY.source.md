@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-BOOK-TRADE-HISTORY.md or promote .proof/backfill/sources/printing-publishing/proof-source/08-BOOK-TRADE-HISTORY.source.md after review"
 proof_original: "08-BOOK-TRADE-HISTORY.md"
+proof_repair_command: "proof backfill 08-BOOK-TRADE-HISTORY.md --output-source .proof/backfill/sources/printing-publishing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ Digital era      | POD + digital | Amazon as new     | Amazon, ebook     | Fragm
 ---
 
 ## The Stationers' Company and Pre-Publication Censorship
+
+The Stationers’ Company received its royal charter in 1557, giving it a formal role in regulating the London print trade [@print-stationers-history].
 
 ```
 STATIONERS' COMPANY (London, chartered 1557)

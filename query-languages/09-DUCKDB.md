@@ -25,6 +25,8 @@ DuckDB is SQLite for analytics — an in-process OLAP database. Single binary, n
 
 ## 1. Ecosystem Position
 
+DuckDB can query Parquet files directly and push projections and filters into the Parquet reader [@ql-duckdb-parquet].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │                    DuckDB vs SQLite vs Spark — Positioning                   │

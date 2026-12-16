@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PEARLS.md or promote .proof/backfill/sources/jewelry/proof-source/08-PEARLS.source.md after review"
 proof_original: "08-PEARLS.md"
+proof_repair_command: "proof backfill 08-PEARLS.md --output-source .proof/backfill/sources/jewelry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ DETECTION: X-ray distinguishes
 ---
 
 ## Nacre: The Physics of Pearl Luster
+
+Nacre structure helps determine a pearl's luster and surface quality [@jewelry-gia-nacre].
 
 ```
 NACRE STRUCTURE

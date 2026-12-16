@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PSYCHOACOUSTICS.md or promote .proof/backfill/sources/acoustics/proof-source/02-PSYCHOACOUSTICS.source.md after review"
 proof_original: "02-PSYCHOACOUSTICS.md"
+proof_repair_command: "proof backfill 02-PSYCHOACOUSTICS.md --output-source .proof/backfill/sources/acoustics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Psychoacoustics — A Layered Guide
 
 ## The Big Picture
+
+Pitch is related to frequency and loudness to intensity. The intensity needed
+to produce the same perceived loudness can differ with frequency
+[@openstaxSoundHearing, Equal-Loudness Curves].
 
 Psychoacoustics is the study of subjective perception of sound — how the auditory system
 processes physical stimuli into perceived loudness, pitch, timbre, and location.

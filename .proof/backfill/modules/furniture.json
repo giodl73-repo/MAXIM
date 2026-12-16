@@ -39,9 +39,10 @@
       "furniture/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-furniture-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-furniture-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-furniture-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-furniture-source-corpus.mdport.json",
+    "mdport_pack_sections": 186,
     "guide_packs": [
       ".mdport/packs/maxim-furniture-overview.mdport.json",
       ".mdport/packs/maxim-furniture-wood-joinery.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-furniture-ergonomics-seating.mdport.json",
       ".mdport/packs/maxim-furniture-contemporary.mdport.json"
     ],
+    "guide_pack_sections": {
+      "furniture/00-OVERVIEW.md": 12,
+      "furniture/01-WOOD-JOINERY.md": 22,
+      "furniture/02-HISTORY-STYLES.md": 27,
+      "furniture/03-BAUHAUS-MODERNISM.md": 16,
+      "furniture/04-EAMES-ENGINEERING.md": 18,
+      "furniture/05-SCANDINAVIAN.md": 16,
+      "furniture/06-MATERIALS-MODERN.md": 19,
+      "furniture/07-IKEA-MODEL.md": 18,
+      "furniture/08-ERGONOMICS-SEATING.md": 17,
+      "furniture/09-CONTEMPORARY.md": 21
+    },
     "fletch_registry": ".fletch/registries/maxim-furniture-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

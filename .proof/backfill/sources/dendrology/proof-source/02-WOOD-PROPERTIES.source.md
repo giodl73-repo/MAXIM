@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-WOOD-PROPERTIES.md or promote .proof/backfill/sources/dendrology/proof-source/02-WOOD-PROPERTIES.source.md after review"
 proof_original: "02-WOOD-PROPERTIES.md"
+proof_repair_command: "proof backfill 02-WOOD-PROPERTIES.md --output-source .proof/backfill/sources/dendrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -182,6 +185,8 @@ JANKA HARDNESS SCALE (side-grain, approximate):
 ---
 
 ## Section 4 — Moisture Content, EMC, and the Fiber Saturation Point
+
+Below fiber saturation, changes in bound water in the cell walls can change dimensions. The fiber saturation point varies, so a typical value is an approximation [@woodHandbookMoisture].
 
 Wood is hygroscopic — its water content and consequently its dimensions respond continuously to ambient humidity.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/ai-engineering/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/ai-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -75,6 +78,12 @@ The AI Engineering Stack — Full Field Map
 
 These three roles share vocabulary but solve different problems.
 
+When choosing between a structured workflow and an agent, identify who
+chooses the next step. A workflow routes model calls and tools through
+application-defined paths. An agent can choose its next action within the
+limits set by the application. Start with the smallest design whose measured
+results meet the task's requirements. [@anthropicEffectiveAgents]
+
 ```
   ┌─────────────────────────────────────────────────────────────────────┐
   │                     THE CONFUSION ZONE                              │
@@ -105,51 +114,75 @@ These three roles share vocabulary but solve different problems.
 
 ## Provider Landscape
 
-```
-  ┌──────────────────────────────────────────────────────────────────────────┐
-  │                      FOUNDATION MODEL PROVIDERS                          │
-  │                                                                          │
-  │  PROPRIETARY API (managed inference, no weights released)                │
-  │  ┌─────────────┬─────────────┬─────────────┬───────────────────────┐     │
-  │  │  OpenAI     │  Anthropic  │  Google     │  Azure OpenAI         │    │
-  │  │  GPT-4o     │  Claude 3.5 │  Gemini 1.5 │  Same OpenAI models   │    │
-  │  │  GPT-4o-mini│  Claude 3   │  Gemini 2.0 │  + Azure compliance   │    │
-  │  │  o1/o3      │  Haiku      │  Flash/Pro  │  + VNET isolation     │    │
-  │  │  Whisper    │             │             │  + managed identity   │    │
-  │  │  DALL-E 3   │             │  Imagen     │  + your Azure bill    │    │
-  │  └─────────────┴─────────────┴─────────────┴───────────────────────┘    │
-  │                                                                          │
-  │  OPEN WEIGHTS (download, self-host, fine-tune)                           │
-  │  ┌─────────────┬─────────────┬─────────────┬───────────────────────┐    │
-  │  │  Meta       │  Mistral    │  Microsoft  │  Other                │    │
-  │  │  Llama 3.1  │  Mistral 7B │  Phi-3/4    │  Qwen (Alibaba)       │    │
-  │  │  405B/70B/  │  Mistral    │  Small/Mini │  Gemma (Google)       │    │
-  │  │  8B         │  Large      │  Efficient, │  DeepSeek (China)     │    │
-  │  │  HF license │  Mixtral    │  instruction│                       │    │
-  │  │             │  (MoE)      │  tuned      │                       │    │
-  │  └─────────────┴─────────────┴─────────────┴───────────────────────┘    │
-  │                                                                          │
-  │  PLATFORMS (hosted open models, inference APIs)                          │
-  │  ┌────────────────────────────────────────────────────────────────┐      │
-  │  │  Together.ai · Groq · Fireworks · Replicate · AWS Bedrock      │      │
-  │  └────────────────────────────────────────────────────────────────┘      │
-  └──────────────────────────────────────────────────────────────────────────┘
+Choose the deployment boundary first. The same task may run through a model
+developer's API, a cloud-managed endpoint, or a runtime you operate.
+
+```text
+Application request
+  |
+  +-- Developer API     -> Developer operates the inference service
+  +-- Managed cloud API -> Cloud provider operates the inference service
+  +-- Self-hosted model  -> Your team operates the inference service
 ```
 
-### Provider Selection Matrix
+| Deployment | What to verify before choosing |
+|------------|-------------------------------|
+| Developer API | Verify the exact model version, features, quotas, and data controls for each endpoint. OpenAI's API defaults to excluding API data from training unless you opt in. Abuse-monitoring logs and application state have separate rules [@openaiApiDataControls]. |
+| Managed cloud API | Verify availability in the target region and the processing and storage terms for the deployment. Microsoft documents these conditions for models sold by Azure in Foundry, including Azure OpenAI models [@azureFoundryDataPrivacy]. |
+| Self-hosted model | Verify the weights' license, intended use, limitations, serving memory, and operating cost. Start with the model card and confirm its claims against your own workload [@huggingFaceModelCards]. |
 
-| Dimension | OpenAI | Anthropic | Google | Azure OpenAI | Open weights |
-|-----------|--------|-----------|--------|-------------|--------------|
-| **Top capability** | GPT-4o, o1/o3 | Claude 3.5 Sonnet | Gemini 1.5 Pro | Same as OpenAI | Llama 3.1 405B |
-| **Context window** | 128k | 200k | 1M | Same as OpenAI | 128k |
-| **Cost** | Mid | Mid | Mid-low | Same + Azure markup | Infra cost only |
-| **Data privacy** | Data used in training (opt out) | Stronger privacy stance | Data policy varies | Azure compliance boundary | Full control |
-| **Fine-tuning** | GPT-4o-mini, GPT-3.5 | Not public API | Gemini fine-tune | Azure fine-tune | Full — any method |
-| **Enterprise compliance** | SOC 2 | SOC 2 | SOC 2 | FedRAMP, HIPAA, GDPR | Depends on deployment |
-| **Agentic / tool use** | Strong | Strong | Good | Same as OpenAI | Model-dependent |
-| **Multimodal** | Vision, audio | Vision (Claude 3+) | Vision, audio, video | Same as OpenAI | LLaVA, Whisper |
+Use the same representative requests to compare the candidates. Record the
+model and configuration, quality on expected and difficult cases, end-to-end
+latency, and cost per successful task. The [evaluation guide](02-EVALS-HARNESS.md#anatomy-of-an-eval)
+shows how to specify inputs and scoring. For self-hosting, use the
+[inference deployment guide](08-INFERENCE-DEPLOYMENT.md#deployment-patterns-and-cost-model)
+to work through the infrastructure and cost model.
 
-**Azure OpenAI is not just "Azure-hosted OpenAI"**. It routes traffic through Microsoft's Azure infrastructure with managed identity, VNET support, your Azure billing, and Microsoft's data processing agreements — critical for Microsoft shops with existing compliance frameworks. The models are identical; the infrastructure and compliance story is what you're paying for.
+### Worked choice
+
+An internal document assistant must answer from approved material and cite
+its supporting passage. Test one answerable question, one question whose
+answer is absent, and one question with tempting but irrelevant retrieved
+text. Score whether each answer follows the evidence and whether the system
+abstains when the evidence is missing. Use synthetic documents until you
+verify the data handling rules for the intended deployment.
+
+If a candidate retrieves the right paragraph but invents a detail, the
+failing case belongs in the answer evaluation. If it never retrieves the right
+paragraph, start with the
+[retrieval path](01-LLM-CONCEPTS.md#rag-retrieval-augmented-generation).
+Keep both cases when you change the model or retrieval configuration.
+
+#### Diagnose a failed answer
+
+Your approved test corpus contains two synthetic documents:
+
+- **Access policy §2.** Temporary access expires after 14 days.
+- **Training policy §3.** New staff must finish training within 30 days.
+
+Ask, “When does temporary access expire?” Use both documents for runs
+A–D. For run E, remove Access policy §2 from the approved corpus. For
+each run, decide whether the system should pass or which part to
+investigate first.
+
+| Run | Retrieved passage | Assistant output |
+| --- | --- | --- |
+| A | Training policy §3 | “I don't have an approved passage that answers that.” |
+| B | Access policy §2 | “Temporary access expires after 30 days.” |
+| C | Access policy §2 | “Temporary access expires after 14 days [Access policy §2].” |
+| D | Access policy §2 and Training policy §3 | “Temporary access expires after 14 days [Training policy §3].” |
+| E | Training policy §3 | “I don't have an approved passage that answers that.” |
+
+**Check your answer.** In A the abstention is appropriate for the text
+the assistant saw. The passage exists in the corpus, so inspect the
+[retrieval path](01-LLM-CONCEPTS.md#rag-retrieval-augmented-generation).
+In B retrieval succeeded, but the answer contradicts the passage. Add the
+case to [answer evaluation](02-EVALS-HARNESS.md#scoring-strategies).
+C passes retrieval and answer evaluation. In D the time limit is correct,
+but the cited passage does not support it. Mark citation support separately
+from answer correctness so this case can fail the citation check.
+E is an expected abstention because the approved corpus no longer contains
+the answer. In A the answer was present and retrieval missed it.
 
 ---
 
@@ -159,27 +192,20 @@ These three roles share vocabulary but solve different problems.
   LATENCY METRICS (what users feel)
   ───────────────────────────────────────────────────────────────────
   TTFT  Time to First Token — how long before streaming starts
-        Dominated by prompt length (prefill compute) and queue depth
-        For chat UX: TTFT < 500ms feels responsive
+        Includes network, queue, and prefill time as observed by the client
+        Measure median and tail latency on representative prompts
 
   TPS   Tokens Per Second — throughput after first token
-        Dominated by model size, batch size, hardware
-        GPT-4o: ~50-100 TPS (streaming feels fast)
-        Llama-3 70B on A100: ~30-50 TPS (depends on batch)
+        Distinguish the rate for one response from aggregate server throughput
 
-  E2E   End-to-end latency — TTFT + (output_tokens / TPS)
-        For 200-token response at 50 TPS: TTFT + 4 seconds
+  E2E   End-to-end latency — TTFT + time to deliver the remaining tokens
+        At a steady 50 TPS, 199 remaining tokens take about 4 seconds
 
   COST METRICS (what finance feels)
   ──────────────────────────────────────────────────────────────────
-  $/1M input tokens     Claude 3.5 Sonnet: $3   GPT-4o: $2.50
-  $/1M output tokens    Claude 3.5 Sonnet: $15  GPT-4o: $10
-  Output >> Input cost  Output tokens are 3-5× more expensive
-
-  Rule of thumb for a 1B token/month workload:
-    Claude 3.5 Sonnet:  ~$3k-15k/month (mix of input/output)
-    GPT-4o-mini:        ~$150-750/month (10× cheaper than Sonnet)
-    Self-hosted Llama-3 70B on 4× A100: ~$3-4k/month infra only
+  API cost = input tokens × input rate + output tokens × output rate
+  Include charges for tools, retrieval, and retries where they apply
+  For self-hosting, include idle capacity and ongoing operating costs
 
   CAPABILITY BENCHMARKS
   ─────────────────────────────────────────────────────────────────
@@ -226,7 +252,7 @@ These three roles share vocabulary but solve different problems.
 |----------|---------------|-----------|
 | Internal tool, small team, fast iteration | API (OpenAI/Anthropic) | Cheapest path to value; don't optimize prematurely |
 | Enterprise with Azure contracts + compliance | Azure OpenAI | Compliance posture, billing consolidation, existing agreements |
-| High volume, cost dominates | Fine-tune smaller model OR self-host | GPT-4o-mini fine-tuned beats Sonnet at 1/20th the cost for narrow tasks |
+| High volume, cost dominates | Evaluate a smaller model or self-hosting | Compare cost per successful task at the required quality and latency |
 | Air-gapped / no internet / government | Self-host open weights | Llama 3.1 8B or 70B via vLLM/Ollama |
 | Custom data, frequent updates | RAG over API | Don't fine-tune for knowledge freshness — RAG handles it |
 | Low latency, real-time | Self-host on dedicated GPU | Managed APIs add 50-200ms network + queue latency |
@@ -299,7 +325,7 @@ They're orthogonal. RAG handles knowledge freshness and source attribution. Fine
 A 1M token context window doesn't mean you stuff everything into context. (1) Cost: at $3/1M input tokens, filling a 1M context window costs $3 per request — orders of magnitude more than retrieving 5 relevant chunks. (2) The "lost in the middle" problem means retrieval precision still matters. (3) RAG gives you semantic search — you find the relevant needle, not just stuff the whole haystack.
 
 **Open weights = free.**
-Open weights means free software license, not free to run. Llama 3.1 70B needs 2× A100 (80GB) minimum, which costs ~$3-4/hour on cloud GPU. Factor total cost of ownership: GPU cost, serving infrastructure, engineering time, vs. $0.003/1k tokens on GPT-4o-mini.
+Open-weight models have license terms that vary by model [@huggingFaceModelCards]. Serving memory depends on precision, context length, and concurrency. Compare infrastructure and engineering costs with the managed service bill at the same workload and service targets.
 
 **Benchmarks predict production performance.**
 Public benchmarks (MMLU, HumanEval, etc.) measure specific static tasks. Your task distribution differs. Run your own evals on your actual workload before choosing a model.

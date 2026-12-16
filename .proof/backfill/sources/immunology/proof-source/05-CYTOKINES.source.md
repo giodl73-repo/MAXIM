@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CYTOKINES.md or promote .proof/backfill/sources/immunology/proof-source/05-CYTOKINES.source.md after review"
 proof_original: "05-CYTOKINES.md"
+proof_repair_command: "proof backfill 05-CYTOKINES.md --output-source .proof/backfill/sources/immunology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cytokines and Immune Signaling
 
 ## The Big Picture
+
+Cytokines are signaling proteins produced by immune and nonimmune cells that can affect immune activity [@immunology-source-05].
 
 ```
 CYTOKINES: THE SIGNALING NETWORK OF IMMUNITY

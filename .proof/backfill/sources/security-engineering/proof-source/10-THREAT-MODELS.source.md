@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-THREAT-MODELS.md or promote .proof/backfill/sources/security-engineering/proof-source/10-THREAT-MODELS.source.md after review"
 proof_original: "10-THREAT-MODELS.md"
+proof_repair_command: "proof backfill 10-THREAT-MODELS.md --output-source .proof/backfill/sources/security-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Threat Models in Depth: Zero Trust, Authentication Ladders, Authorization Engines, Supply Chain
 
 ## Sentinel Context
+
+A zero-trust architecture does not grant trust solely because a user or device is on an internal network or uses an organization-owned asset [@security-engineering-source-10].
 
 This guide extends `01-THREAT-MODELING.md` (STRIDE/DREAD/PASTA) and `05-IDENTITY-ACCESS.md` (OAuth/OIDC/RBAC) by going deeper on the structural threat models that define modern security posture. Where those guides cover the *tools* (STRIDE categories, OAuth flows), this guide covers the *architectures* --- the end-to-end models for how trust is established, verified, and maintained across every layer of a system.
 

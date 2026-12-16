@@ -94,6 +94,8 @@ EQUIVALENT METRICS (give same open sets):
 
 ## Open and Closed Sets
 
+A set is open in a metric space when each of its points has a positive-radius open ball contained in the set [@leinsterGeneralTopology, §A1].
+
 ```
 OPEN BALL: B(x,r) = {y : d(x,y) < r}.  (Open — strict inequality)
 CLOSED BALL: B̄(x,r) = {y : d(x,y) ≤ r}.  (Closed — not always closed!)

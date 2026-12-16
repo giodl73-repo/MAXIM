@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-STOCHASTIC-AND-DYNAMIC.md or promote .proof/backfill/sources/operations-research/proof-source/09-STOCHASTIC-AND-DYNAMIC.source.md after review"
 proof_original: "09-STOCHASTIC-AND-DYNAMIC.md"
+proof_repair_command: "proof backfill 09-STOCHASTIC-AND-DYNAMIC.md --output-source .proof/backfill/sources/operations-research/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Stochastic and Dynamic Optimization — DP, MDPs, and Stochastic Programming
 
 ## The Big Picture
+
+Under the principle of optimality, the continuation of an optimal policy must be optimal for the remaining problem from the state it reaches [@or-bertsekas-dp].
 
 This is OR's treatment of **decisions over time under uncertainty**. Three frameworks dominate: **dynamic programming** (decompose a sequential decision into stages via the Bellman recursion), **Markov decision processes** (DP with a probabilistic state transition — the optimal-control of stochastic systems and the model behind reinforcement learning), and **stochastic programming** (optimize *now* with explicit recourse *later*, when uncertainty resolves). All three rest on one idea: the **principle of optimality** — an optimal policy's tail is itself optimal.
 

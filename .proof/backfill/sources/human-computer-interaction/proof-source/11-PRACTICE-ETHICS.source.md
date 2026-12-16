@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-PRACTICE-ETHICS.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/11-PRACTICE-ETHICS.source.md after review"
 proof_original: "11-PRACTICE-ETHICS.md"
+proof_repair_command: "proof backfill 11-PRACTICE-ETHICS.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/11-PRACTICE-ETHICS.md
 canonical_path: human-computer-interaction/11-PRACTICE-ETHICS.md
-backsource_ids: [proof-backfill:human-computer-interaction:11-practice-ethics]
+backsource_ids: [proof-backfill:human-computer-interaction:11-practice-ethics, git-history:human-computer-interaction:11-practice-ethics]
 concepts: [professional-practice, design-critique, persuasive-design, dark-patterns, value-sensitive-design, sustainability, ethics]
 root_concepts: [practice-ethics]
 index_roles: [guide, root-concept]
@@ -255,6 +258,8 @@ individual user to the planet and to society — the widest form of the metric-i
 ---
 
 ## 7. The Ethics Contract and Professional Refusal
+
+The ACM Code asks computing professionals to consider who could be harmed by their work and take steps to prevent or mitigate harm [@acm-code-ethics].
 
 The module's five pillars (`00`), restated as a **professional's operating contract**, plus the act
 that enforces them — **refusal**:

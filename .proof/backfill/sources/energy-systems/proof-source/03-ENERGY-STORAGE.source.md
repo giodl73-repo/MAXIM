@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ENERGY-STORAGE.md or promote .proof/backfill/sources/energy-systems/proof-source/03-ENERGY-STORAGE.source.md after review"
 proof_original: "03-ENERGY-STORAGE.md"
+proof_repair_command: "proof backfill 03-ENERGY-STORAGE.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -93,6 +96,8 @@ STORAGE APPLICATION LANDSCAPE (duration vs power)
 ---
 
 ## Pumped Hydro — The Incumbent
+
+An open-loop pumped storage system has a connection to a naturally flowing water feature, while a closed-loop system uses reservoirs without that connection [@doe-pumped-hydropower].
 
 Pumped hydro stores 93% of global installed grid storage capacity (by GWh). It works
 by moving water uphill (off-peak, cheap electricity) and generating downhill (on-peak).

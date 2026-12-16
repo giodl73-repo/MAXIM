@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONTEMPORARY-IR.md or promote .proof/backfill/sources/international-relations/proof-source/09-CONTEMPORARY-IR.source.md after review"
 proof_original: "09-CONTEMPORARY-IR.md"
+proof_repair_command: "proof backfill 09-CONTEMPORARY-IR.md --output-source .proof/backfill/sources/international-relations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ CONTEMPORARY IR — THE STRUCTURAL LANDSCAPE
 ---
 
 ## US-China Strategic Competition
+
+The Congressional Research Service identifies persistent mutual mistrust over each country's strategic intentions as a feature of U.S.–China relations [@ir-crs-us-china].
 
 ### Structural Drivers
 

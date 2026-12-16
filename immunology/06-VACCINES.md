@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Vaccination can build immune memory in advance of later exposure [@public-health-source-04].
+
 ```
 VACCINE TYPES: AN EVOLUTIONARY TAXONOMY
 =========================================

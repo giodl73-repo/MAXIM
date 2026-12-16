@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MAXWELL.md or promote .proof/backfill/sources/physics/proof-source/03-MAXWELL.source.md after review"
 proof_original: "03-MAXWELL.md"
+proof_repair_command: "proof backfill 03-MAXWELL.md --output-source .proof/backfill/sources/physics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -140,6 +143,8 @@ but a changing electric field that acts as a source of B exactly as current does
 ---
 
 ## The Four Equations — Each One
+
+In a charging capacitor, a surface spanning an Ampèrian loop can pass between the plates, where no conduction current crosses it. Including the changing electric flux gives the same circulation as a surface cutting the wire [@openstaxMaxwellEquations].
 
 ### Equation 1: ∇·E = ρ/ε₀ (Gauss's Law for E)
 

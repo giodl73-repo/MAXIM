@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-DISTRIBUTED-DB.md or promote .proof/backfill/sources/distributed-systems/proof-source/06-DISTRIBUTED-DB.source.md after review"
 proof_original: "06-DISTRIBUTED-DB.md"
+proof_repair_command: "proof backfill 06-DISTRIBUTED-DB.md --output-source .proof/backfill/sources/distributed-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ DISTRIBUTED DATABASE LANDSCAPE
 ---
 
 ## Google Spanner
+
+In the original Spanner design, TrueTime reports an interval that bounds absolute time. Commit wait delays acknowledgment until that interval lies entirely after the chosen commit timestamp, helping preserve real-time order for transactions [@corbett2012spanner, §§3, 4.1.2].
 
 **Origin**: Google (2012 paper, Cloud Spanner GA 2017)
 **Consistency**: External consistency (strict serializability globally)

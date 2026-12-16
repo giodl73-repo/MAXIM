@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SUGAR-CROPS.md or promote .proof/backfill/sources/food-plants/proof-source/07-SUGAR-CROPS.source.md after review"
 proof_original: "07-SUGAR-CROPS.md"
+proof_repair_command: "proof backfill 07-SUGAR-CROPS.md --output-source .proof/backfill/sources/food-plants/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -88,6 +91,8 @@ SUGAR TIMELINE
 ---
 
 ## Sugarcane (*Saccharum officinarum*): Biology and Chemistry
+
+Crushing the cane stalk extracts a juice whose soluble solids consist mainly of sucrose and reducing sugars [@fao-sugarcane-feeding-manual].
 
 ### Taxonomy and Genetics
 

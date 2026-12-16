@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-AI-ETHICS.md or promote .proof/backfill/sources/ethics/proof-source/08-AI-ETHICS.source.md after review"
 proof_original: "08-AI-ETHICS.md"
+proof_repair_command: "proof backfill 08-AI-ETHICS.md --output-source .proof/backfill/sources/ethics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -419,6 +422,8 @@ MECHANISTIC INTERPRETABILITY:
 ---
 
 ## AI Governance
+
+NIST organizes its voluntary AI risk management framework around Govern, Map, Measure, and Manage, with governance informing the other functions [@nist-ai-rmf].
 
 ```
 EU AI ACT (2024)

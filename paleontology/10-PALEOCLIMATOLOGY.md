@@ -52,6 +52,8 @@ updated: null
 
 ## Oxygen Isotope Paleothermometry — The Master Proxy
 
+Oxygen-isotope ratios in marine foraminiferal carbonate reflect both calcification temperature and changes in seawater isotopic composition associated with ice volume [@paleo-noaa-isotopes].
+
 ```
 OXYGEN ISOTOPES:
   Two stable isotopes: ¹⁶O (99.76%) and ¹⁸O (0.20%)

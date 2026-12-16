@@ -60,6 +60,8 @@ classic error — track both columns.
 
 ## The Two Phases
 
+Glycolysis first consumes ATP to prepare glucose for splitting. Later reactions convert the resulting three-carbon intermediates to pyruvate and produce ATP and NADH [@openstax-bio2e-7-2-glycolysis].
+
 ```
 +------------------------------------------------------------------------+
 |   PHASE 1: ENERGY INVESTMENT (steps 1-5)        deltaATP = -2          |

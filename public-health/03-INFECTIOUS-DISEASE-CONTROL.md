@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Hand hygiene is part of standard infection-control precautions for the care of all patients [@public-health-source-03].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                   INFECTIOUS DISEASE TRANSMISSION FRAMEWORK                 │

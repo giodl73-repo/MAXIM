@@ -56,6 +56,8 @@ FINISHING SEQUENCE (typical veg-tan tooled piece)
 
 ## Dye Types
 
+Fiebing's recommends testing the dye on scrap leather or a discreet spot to evaluate color and application before committing to the visible surface [@leather-fiebing-dyes].
+
 ```
 DYE CHEMISTRY COMPARISON
 ===========================

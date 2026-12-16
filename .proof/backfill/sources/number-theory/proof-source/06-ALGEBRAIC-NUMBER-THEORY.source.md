@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ALGEBRAIC-NUMBER-THEORY.md or promote .proof/backfill/sources/number-theory/proof-source/06-ALGEBRAIC-NUMBER-THEORY.source.md after review"
 proof_original: "06-ALGEBRAIC-NUMBER-THEORY.md"
+proof_repair_command: "proof backfill 06-ALGEBRAIC-NUMBER-THEORY.md --output-source .proof/backfill/sources/number-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -138,6 +141,8 @@ Units in Z[√2]:
 ---
 
 ## Ideal Factorization
+
+Every nonzero proper ideal in the ring of integers of a number field factors uniquely into prime ideals, even in fields whose rings of integers lack unique factorization of elements [@steinAlgebraicNumberTheory].
 
 ### Why Elements Fail
 

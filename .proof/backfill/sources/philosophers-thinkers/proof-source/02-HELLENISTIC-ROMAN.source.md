@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-HELLENISTIC-ROMAN.md or promote .proof/backfill/sources/philosophers-thinkers/proof-source/02-HELLENISTIC-ROMAN.source.md after review"
 proof_original: "02-HELLENISTIC-ROMAN.md"
+proof_repair_command: "proof backfill 02-HELLENISTIC-ROMAN.md --output-source .proof/backfill/sources/philosophers-thinkers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Hellenistic and Roman Philosophy — Epicureans, Stoics, Skeptics, Neoplatonists
 
 ## The Shift After Alexander
+
+Epicurus describes the goal of life in terms of freedom from bodily pain and mental disturbance [@philosophers-thinkers-source-02].
 
 Alexander the Great's conquests (336–323 BCE) dissolved the Greek city-state as the natural political unit. The question that had animated Aristotle — how to flourish as a citizen of a polis — became less pressing. The new question: how do I live well as an individual in a vast cosmopolitan empire?
 

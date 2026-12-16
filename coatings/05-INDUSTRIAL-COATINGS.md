@@ -272,6 +272,8 @@ INDUSTRIAL SURFACE TREATMENT HIERARCHY:
 
 ## Hot-Dip Galvanizing
 
+In batch hot-dip galvanizing, zinc reacts with iron in the steel to form alloy layers bonded to the substrate. A zinc-rich outer layer typically covers them [@aga-hot-dip-coating].
+
 ```
   PROCESS:
   1. CLEANING: pickle in hydrochloric acid → remove scale/rust

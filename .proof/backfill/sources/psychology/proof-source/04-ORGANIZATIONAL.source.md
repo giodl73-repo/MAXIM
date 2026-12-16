@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ORGANIZATIONAL.md or promote .proof/backfill/sources/psychology/proof-source/04-ORGANIZATIONAL.source.md after review"
 proof_original: "04-ORGANIZATIONAL.md"
+proof_repair_command: "proof backfill 04-ORGANIZATIONAL.md --output-source .proof/backfill/sources/psychology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,8 +60,9 @@ or design work systems, this field's findings directly apply.
 
 ## Section 1: Selection Validity — What Predicts Job Performance?
 
-Schmidt and Hunter's 1998 and 2016 meta-analyses are the foundational evidence base.
-These represent ~100 years of research on thousands of studies.
+Sackett and colleagues found that earlier corrections for restricted score ranges often inflated validity estimates. Their revised comparison ranked structured interviews highest among the procedures studied [@psych-sackett-selection].
+
+The figures below summarize estimates from earlier selection research. Validity depends on the job, outcome measure, and study design.
 
 ### Predictor Validity Summary
 
@@ -67,8 +71,8 @@ These represent ~100 years of research on thousands of studies.
   ┌──────────────────────────────────────┬────────────────────────────┐
   │ Predictor                            │ Validity (r with job perf) │
   ├──────────────────────────────────────┼────────────────────────────┤
-  │ GMA (General Mental Ability)         │ 0.51 (single best predictor│
-  │   — cognitive ability tests          │ across all jobs)            │
+  │ GMA (General Mental Ability)         │ 0.51 (historical estimate│
+  │   — cognitive ability tests          │ for cognitive ability)      │
   ├──────────────────────────────────────┼─────────────────────────────┤
   │ Structured interviews                │ 0.58 (situational/behavioral│
   │   — behavioral + situational         │ with standardized scoring)  │
@@ -94,7 +98,7 @@ These represent ~100 years of research on thousands of studies.
   │ Graphology (handwriting analysis)    │ ~0.00 (no validity)         │
   └──────────────────────────────────────┴────────────────────────────┘
 
-  OPTIMAL BATTERY (additive validity):
+  HISTORICAL ESTIMATES FOR COMBINATIONS:
   GMA + Structured Interview ≈ r~0.65 with job performance
   GMA + Work Sample ≈ r~0.64
   Adding more predictors provides diminishing returns

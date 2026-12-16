@@ -52,6 +52,11 @@ updated: null
 
 ## The Balancing Equation
 
+For a defined place and time interval, births and immigration add to
+population while deaths and emigration subtract from it. The balancing
+equation keeps these components explicit
+[@censusPopulationEstimates, Components of Population Change].
+
 The fundamental accounting identity of demography:
 
 ```

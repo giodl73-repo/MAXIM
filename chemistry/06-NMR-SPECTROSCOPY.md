@@ -56,6 +56,8 @@ sensitivity, but the *interpretation* is field-invariant.
 
 ## ¹H NMR: Shift, Integration, Coupling
 
+In a proton spectrum acquired for reliable integration, the areas of resolved signals give relative proton counts. Compare entire signal areas, including all lines of a multiplet [@openstaxNmrIntegration].
+
 **Chemical shift** places a proton by its electronic environment; electron-
 withdrawing neighbors and π ring currents *deshield* (move δ downfield/higher):
 

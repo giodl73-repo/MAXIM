@@ -59,6 +59,8 @@ SUBDISCIPLINES
 
 ## Goldschmidt Classification
 
+Goldschmidt’s scheme groups elements by the phases with which they tend to associate, such as silicates, metal, sulfides, or gases [@usgs-goldschmidt].
+
 Victor Goldschmidt's 1937 classification places elements into four groups based on their affinity for different chemical phases during planetary differentiation:
 
 ```

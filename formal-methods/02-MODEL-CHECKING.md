@@ -60,6 +60,8 @@ The key word is automatically — no human-written proofs, just state space expl
 
 ## Kripke Structures: The Semantic Foundation
 
+A Kripke structure identifies possible starting states and transitions between states. Its labeling function records which atomic propositions hold at each state [@comjnl-kripke-structures].
+
 A Kripke structure M = (S, S0, R, L) where:
 
 ```

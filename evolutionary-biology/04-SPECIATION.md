@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Under the biological species concept, reproductive isolation limits gene exchange between groups. Geographic separation can favor divergence but does not by itself show reproductive isolation [@openstaxSpeciesFormation].
+
 Speciation is the process by which one ancestral lineage splits into two or more
 lineages that are reproductively isolated from each other. It is the origin of the
 diversity of life.

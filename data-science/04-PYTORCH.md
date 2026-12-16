@@ -154,6 +154,8 @@ t[t > 0]         # boolean mask → 1D tensor
 
 ## Autograd
 
+In ordinary eager execution, PyTorch records a graph of operations during the forward pass for use in reverse-mode differentiation. The graph can change on each iteration because it follows the operations that actually ran [@pytorch-autograd-mechanics].
+
 Autograd is the automatic differentiation engine. Every `torch.Tensor` has a
 `requires_grad` flag. When set, PyTorch tracks all operations on it and builds
 a dynamic computational graph (DAG of `Function` nodes).

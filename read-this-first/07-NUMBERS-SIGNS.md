@@ -65,6 +65,8 @@ Mark a notch on a stick for each day. This becomes your calendar.
 
 ## Numbers — the ten digits
 
+In base ten, each position to the left represents ten times the value of the position to its right [@read-this-first-source-07].
+
 The numbers used in these books are:
 
 ```

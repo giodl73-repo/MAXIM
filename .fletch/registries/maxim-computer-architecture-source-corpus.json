@@ -4,7 +4,7 @@
   "registry_id": "maxim-computer-architecture-source-corpus",
   "fletches": [
     {
-      "id": "maxim.computer-architecture.source-corpus.pebble",
+      "id": "maxim.computer-architecture.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-computer-architecture-source-corpus",
+          "to": "maxim.computer-architecture.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-source-corpus.json",
             "module": "computer-architecture",
+            "guide": "computer-architecture/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-architecture.isa-fundamentals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-architecture",
+            "guide": "computer-architecture/01-ISA-FUNDAMENTALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-architecture.x86-architecture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-architecture",
+            "guide": "computer-architecture/02-X86-ARCHITECTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-architecture.arm-risc-v.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-architecture",
+            "guide": "computer-architecture/03-ARM-RISC-V.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-architecture.pipelining.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-architecture",
+            "guide": "computer-architecture/04-PIPELINING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-architecture.memory-hierarchy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-architecture",
+            "guide": "computer-architecture/05-MEMORY-HIERARCHY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-architecture.cache-coherence.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-architecture",
+            "guide": "computer-architecture/06-CACHE-COHERENCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-architecture.superscalar-ooo.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-architecture",
+            "guide": "computer-architecture/07-SUPERSCALAR-OOO.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-architecture.gpu-architecture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-architecture",
+            "guide": "computer-architecture/08-GPU-ARCHITECTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-architecture.future-architecture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-architecture",
+            "guide": "computer-architecture/09-FUTURE-ARCHITECTURE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "computer-architecture",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
+          "to": "maxim.computer-architecture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-architecture",
             "guide": "computer-architecture/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.computer-architecture.overview.pebble",
+      "id": "maxim.computer-architecture.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.overview.view",
+          "to": "maxim.computer-architecture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-overview.json",
-            "module": "computer-architecture",
+            "guide": "computer-architecture/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-architecture-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
+          "to": "maxim.computer-architecture.isa-fundamentals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-architecture",
             "guide": "computer-architecture/01-ISA-FUNDAMENTALS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.computer-architecture.isa-fundamentals.pebble",
+      "id": "maxim.computer-architecture.isa-fundamentals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.isa-fundamentals.view",
+          "to": "maxim.computer-architecture.isa-fundamentals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-isa-fundamentals.json",
-            "module": "computer-architecture",
+            "guide": "computer-architecture/01-ISA-FUNDAMENTALS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-architecture-isa-fundamentals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
+          "to": "maxim.computer-architecture.x86-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-architecture",
             "guide": "computer-architecture/02-X86-ARCHITECTURE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.computer-architecture.x86-architecture.pebble",
+      "id": "maxim.computer-architecture.x86-architecture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.x86-architecture.view",
+          "to": "maxim.computer-architecture.x86-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-x86-architecture.json",
-            "module": "computer-architecture",
+            "guide": "computer-architecture/02-X86-ARCHITECTURE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-architecture-x86-architecture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
+          "to": "maxim.computer-architecture.arm-risc-v.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-architecture",
             "guide": "computer-architecture/03-ARM-RISC-V.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.computer-architecture.arm-risc-v.pebble",
+      "id": "maxim.computer-architecture.arm-risc-v.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.arm-risc-v.view",
+          "to": "maxim.computer-architecture.arm-risc-v.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-arm-risc-v.json",
-            "module": "computer-architecture",
+            "guide": "computer-architecture/03-ARM-RISC-V.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-architecture-arm-risc-v.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
+          "to": "maxim.computer-architecture.pipelining.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-architecture",
             "guide": "computer-architecture/04-PIPELINING.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.computer-architecture.pipelining.pebble",
+      "id": "maxim.computer-architecture.pipelining.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.pipelining.view",
+          "to": "maxim.computer-architecture.pipelining.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-pipelining.json",
-            "module": "computer-architecture",
+            "guide": "computer-architecture/04-PIPELINING.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-architecture-pipelining.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
+          "to": "maxim.computer-architecture.memory-hierarchy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-architecture",
             "guide": "computer-architecture/05-MEMORY-HIERARCHY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.computer-architecture.memory-hierarchy.pebble",
+      "id": "maxim.computer-architecture.memory-hierarchy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.memory-hierarchy.view",
+          "to": "maxim.computer-architecture.memory-hierarchy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-memory-hierarchy.json",
-            "module": "computer-architecture",
+            "guide": "computer-architecture/05-MEMORY-HIERARCHY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-architecture-memory-hierarchy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
+          "to": "maxim.computer-architecture.cache-coherence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-architecture",
             "guide": "computer-architecture/06-CACHE-COHERENCE.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.computer-architecture.cache-coherence.pebble",
+      "id": "maxim.computer-architecture.cache-coherence.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.cache-coherence.view",
+          "to": "maxim.computer-architecture.cache-coherence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-cache-coherence.json",
-            "module": "computer-architecture",
+            "guide": "computer-architecture/06-CACHE-COHERENCE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-architecture-cache-coherence.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
+          "to": "maxim.computer-architecture.superscalar-ooo.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-architecture",
             "guide": "computer-architecture/07-SUPERSCALAR-OOO.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.computer-architecture.superscalar-ooo.pebble",
+      "id": "maxim.computer-architecture.superscalar-ooo.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.superscalar-ooo.view",
+          "to": "maxim.computer-architecture.superscalar-ooo.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-superscalar-ooo.json",
-            "module": "computer-architecture",
+            "guide": "computer-architecture/07-SUPERSCALAR-OOO.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-architecture-superscalar-ooo.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
+          "to": "maxim.computer-architecture.gpu-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-architecture",
             "guide": "computer-architecture/08-GPU-ARCHITECTURE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.computer-architecture.gpu-architecture.pebble",
+      "id": "maxim.computer-architecture.gpu-architecture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.gpu-architecture.view",
+          "to": "maxim.computer-architecture.gpu-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-gpu-architecture.json",
-            "module": "computer-architecture",
+            "guide": "computer-architecture/08-GPU-ARCHITECTURE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-architecture-gpu-architecture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
+          "to": "maxim.computer-architecture.future-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-architecture",
             "guide": "computer-architecture/09-FUTURE-ARCHITECTURE.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.computer-architecture.future-architecture.pebble",
+      "id": "maxim.computer-architecture.future-architecture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-architecture.future-architecture.view",
+          "to": "maxim.computer-architecture.future-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-architecture-future-architecture.json",
-            "module": "computer-architecture",
+            "guide": "computer-architecture/09-FUTURE-ARCHITECTURE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-architecture-future-architecture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

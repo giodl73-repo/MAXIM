@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-YARN-SPINNING.md or promote .proof/backfill/sources/textiles/proof-source/04-YARN-SPINNING.source.md after review"
 proof_original: "04-YARN-SPINNING.md"
+proof_repair_command: "proof backfill 04-YARN-SPINNING.md --output-source .proof/backfill/sources/textiles/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Yarn & Spinning
 
 ## Drop Spindle to Ring Frame — Twist, Count, and the Spinning Revolution
+
+In spun staple yarn, twist helps hold short fibers together through friction [@textiles-source-04].
 
 ## The Big Picture: What Spinning Does
 

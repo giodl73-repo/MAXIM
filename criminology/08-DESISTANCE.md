@@ -54,6 +54,8 @@ Desistance is the process by which people stop offending. Understanding it is th
 
 ## The Age-Crime Curve
 
+The age-crime curve describes a population pattern: the prevalence of offending tends to rise during adolescence and decline afterward [@nij-youth-delinquency].
+
 The single most replicated finding in criminology: crime peaks in adolescence and early adulthood, then declines with age. This is true across cultures, historical periods, and crime types.
 
 ```

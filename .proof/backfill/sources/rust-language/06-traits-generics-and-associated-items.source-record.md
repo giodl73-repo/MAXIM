@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/06-traits-generics-and-associated-items.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/06-traits-generics-and-associated-items.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:06-traits-generics-and-associated-items]
 concepts: [traits, generics, bounds, where clauses, associated types, associated constants, coherence, orphan rule, blanket impls, supertraits]
 root_concepts: [traits]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

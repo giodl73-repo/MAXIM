@@ -52,6 +52,8 @@ DETECTION: X-ray distinguishes
 
 ## Nacre: The Physics of Pearl Luster
 
+Nacre structure helps determine a pearl's luster and surface quality [@jewelry-gia-nacre].
+
 ```
 NACRE STRUCTURE
 ===============

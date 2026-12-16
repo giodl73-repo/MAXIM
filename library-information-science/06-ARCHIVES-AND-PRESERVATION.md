@@ -101,6 +101,8 @@ folder, then occasionally the document.
 
 ## The Preservation Threat Model
 
+The NDSA Levels of Digital Preservation provide a matrix for building and assessing a digital preservation program [@lis-ndsa-levels].
+
 Preservation is a threat model. Three distinct failure modes attack a record over
 time, and they need different defenses.
 

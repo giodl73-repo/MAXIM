@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A boiler can deliver heat as steam or hot water through pipes to emitters such as radiators or radiant floors [@doe-heating-energy-saver].
+
 Before heat pumps dominated new construction, heating was entirely about combustion
 or electrical resistance. These systems remain in hundreds of millions of existing
 homes and will continue operating for decades. The key distinctions are fuel type,

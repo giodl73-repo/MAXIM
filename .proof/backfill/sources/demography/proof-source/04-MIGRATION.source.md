@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MIGRATION.md or promote .proof/backfill/sources/demography/proof-source/04-MIGRATION.source.md after review"
 proof_original: "04-MIGRATION.md"
+proof_repair_command: "proof backfill 04-MIGRATION.md --output-source .proof/backfill/sources/demography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Migration
 
 ## The Big Picture
+
+The UN's migrant stock estimates count people classified as
+international migrants at a reference date. A migration flow counts
+moves during an interval. A change in stock can reflect departures
+and deaths as well as arrivals [@unInternationalMigrantStock2024].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

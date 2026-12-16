@@ -94,6 +94,8 @@ reduction in the matching problem.
 
 ## Layer 2: The Fundamental Matrix F
 
+The fundamental matrix maps an image point in one view to the epipolar line containing its possible match in the other view [@hartley-zisserman-epipolar].
+
 The epipolar constraint is captured algebraically by the **fundamental matrix** `F`, a
 3x3 rank-2 matrix relating corresponding *pixel* coordinates in two **uncalibrated**
 views.

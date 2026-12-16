@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MOLLUSCA.md or promote .proof/backfill/sources/animal-phylogeny/proof-source/05-MOLLUSCA.source.md after review"
 proof_original: "05-MOLLUSCA.md"
+proof_repair_command: "proof backfill 05-MOLLUSCA.md --output-source .proof/backfill/sources/animal-phylogeny/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Mollusca — The Second Most Species-Rich Animal Phylum
 
 ## The Big Picture
+
+Molluscan body plans include a mantle and typically a muscular foot.
+Different lineages modify these structures for different ways of life
+[@openstaxInvertebratesSummary, §28.4].
 
 ```
 MOLLUSCA TREE

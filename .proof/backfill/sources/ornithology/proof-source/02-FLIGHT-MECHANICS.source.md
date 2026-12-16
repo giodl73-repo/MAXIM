@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-FLIGHT-MECHANICS.md or promote .proof/backfill/sources/ornithology/proof-source/02-FLIGHT-MECHANICS.source.md after review"
 proof_original: "02-FLIGHT-MECHANICS.md"
+proof_repair_command: "proof backfill 02-FLIGHT-MECHANICS.md --output-source .proof/backfill/sources/ornithology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,11 @@ FLIGHT MECHANICS OVERVIEW
 
 ## Lift Generation: The Airfoil
 
+The pressure distribution around a wing and the downward change in the
+air's momentum describe the same aerodynamic interaction. The air that
+passes above and below the wing does not have to reach the trailing edge
+at the same time [@nasaLiftEqualTransit].
+
 ```
 WING CROSS-SECTION (AIRFOIL)
 ==============================
@@ -73,8 +81,8 @@ WING CROSS-SECTION (AIRFOIL)
 Leading edge     Trailing edge
 
 BERNOULLI / CIRCULATION MODEL:
-  Wing camber: upper surface longer -> air moves faster (conservation)
-  Faster air -> lower pressure (Bernoulli)
+  Wing shape and angle of attack affect the airflow.
+  Bernoulli's relation connects pressure and speed along streamlines.
   Pressure differential: up force = LIFT
   PLUS: angle of attack creates upwash/downwash
     (Newton's 3rd law: air deflected downward -> bird pushed upward)
@@ -83,7 +91,7 @@ ANGLE OF ATTACK (AoA):
   Increase AoA -> more lift (to a point)
   Critical AoA (~15-20 deg): flow separates -> STALL
     Lift drops suddenly; turbulent wake
-  Birds avoid stall: by alula deployment (slotting) or by reducing speed
+  Birds can use the alula to delay flow separation at high angle of attack.
 
 ALULA (bastard wing):
   Small feathers on leading edge at wrist
@@ -338,7 +346,9 @@ The Reynolds number Re = ρvL/μ is the key dimensionless parameter governing wh
 
 ## Common Confusion Points
 
-**Bernoulli is not the complete explanation of lift**: Airfoil lift involves both Bernoulli pressure differential (camber effect) and momentum transfer (angle of attack, deflecting air down). For flapping birds, the stroke kinematics add significant complexity. The "equal transit time" misconception (air over upper surface must arrive simultaneously with lower surface air) is wrong — upper surface air travels faster regardless.
+**Lift in flapping flight.** Pressure forces and momentum change are
+compatible descriptions. Flapping alters the surrounding flow over the
+course of a wingbeat [@nasaLiftEqualTransit].
 
 **Winglets on jets = slotted primaries**: Same principle — reduce induced drag by managing the wing-tip vortex. Buteo hawks and condors with emarginated (slotted) primaries are doing aerodynamically what Boeing did with winglet design. The convergent engineering solution is striking.
 

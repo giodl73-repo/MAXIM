@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-PROBABILITY.md or promote .proof/backfill/sources/mathematics/proof-source/11-PROBABILITY.source.md after review"
 proof_original: "11-PROBABILITY.md"
+proof_repair_command: "proof backfill 11-PROBABILITY.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ PROBABILITY LANDSCAPE
 ---
 
 ## 1. Kolmogorov Axioms — The Foundation
+
+Countable additivity applies to a countable sequence of pairwise disjoint events in the chosen sigma-algebra [@hajekProbability, §1].
 
 ### Measure-Theoretic Grounding
 

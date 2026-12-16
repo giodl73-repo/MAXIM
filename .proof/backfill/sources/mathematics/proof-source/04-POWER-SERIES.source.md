@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-POWER-SERIES.md or promote .proof/backfill/sources/mathematics/proof-source/04-POWER-SERIES.source.md after review"
 proof_original: "04-POWER-SERIES.md"
+proof_repair_command: "proof backfill 04-POWER-SERIES.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ THE LANDSCAPE
 ---
 
 ## 1. The Taylor Series Formula
+
+Derivatives at the expansion point determine the coefficients, but a smooth function need not equal its Taylor series. Taylor's theorem gives a way to check equality by showing that the remainder tends to zero [@openstaxTaylorSeries, §6.3].
 
 ### 1.1 Derivation — Assume the Form, Solve for Coefficients
 
@@ -601,7 +606,7 @@ in the step size h — the foundation of finite-difference analysis. But Taylor
 series centered at real points are not the best polynomial approximations: the
 Chebyshev expansion gives O(ρ⁻ⁿ) convergence (geometric in n) for analytic
 functions, far better than Taylor (see 03-TRIG.md §11). Padé approximants
-[m/n](x) = polynomial/polynomial match more Taylor coefficients than a
+`[m/n](x)` = polynomial/polynomial match more Taylor coefficients than a
 pure polynomial of the same degree and extend the approximation past the
 radius of convergence in some directions. scipy.interpolate.Pade computes them.
 

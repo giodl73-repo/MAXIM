@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-HABITABLE-ENVIRONMENTS.md or promote .proof/backfill/sources/astrobiology/proof-source/03-HABITABLE-ENVIRONMENTS.source.md after review"
 proof_original: "03-HABITABLE-ENVIRONMENTS.md"
+proof_repair_command: "proof backfill 03-HABITABLE-ENVIRONMENTS.md --output-source .proof/backfill/sources/astrobiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Habitable Environments in the Solar System
 
 ## The Big Picture
+
+Europa is a candidate for habitability studies because of evidence for a
+subsurface ocean. Europa Clipper examines the ice shell, ocean,
+composition, and geology to assess conditions.
+[@nasaEuropaClipperScience].
 
 ```
 +-----------------------------------------------------------------------+

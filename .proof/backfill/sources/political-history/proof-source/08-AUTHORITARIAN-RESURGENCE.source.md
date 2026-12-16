@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-AUTHORITARIAN-RESURGENCE.md or promote .proof/backfill/sources/political-history/proof-source/08-AUTHORITARIAN-RESURGENCE.source.md after review"
 proof_original: "08-AUTHORITARIAN-RESURGENCE.md"
+proof_repair_command: "proof backfill 08-AUTHORITARIAN-RESURGENCE.md --output-source .proof/backfill/sources/political-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ updated: null
 ---
 
 ## Competitive Authoritarianism
+
+Levitsky and Way describe regimes where opposition parties compete through formal democratic institutions but incumbents systematically tilt the playing field [@phist-levitsky-way].
 
 Levitsky and Way (*Competitive Authoritarianism: Hybrid Regimes After the Cold War*, 2010) define:
 

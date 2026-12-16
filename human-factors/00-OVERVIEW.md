@@ -93,6 +93,8 @@ it?) — are the two spines. Everything else is where those questions touch hard
 
 ## 1. The Two Organizing Frames
 
+The NRC’s review connects research on human cognition to the analysis of operator performance in safety assessments [@nrc-cognitive-basis-hra].
+
 ### 1.1 Fit / load — the operator against the demand
 
 ```

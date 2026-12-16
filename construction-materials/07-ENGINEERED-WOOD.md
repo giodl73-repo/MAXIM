@@ -242,6 +242,8 @@ GLULAM PRODUCTION AND GEOMETRY
 
 ## CLT (Cross-Laminated Timber)
 
+Cross-laminated timber panels consist of bonded layers of lumber. Adjacent layers are typically oriented at right angles, so a panel has a major and a minor strength direction [@apa-clt].
+
 CLT is the structural panel product enabling mass timber construction.
 Think: plywood at architectural scale.
 

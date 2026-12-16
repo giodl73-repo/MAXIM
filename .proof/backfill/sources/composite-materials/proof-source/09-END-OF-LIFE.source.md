@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-END-OF-LIFE.md or promote .proof/backfill/sources/composite-materials/proof-source/09-END-OF-LIFE.source.md after review"
 proof_original: "09-END-OF-LIFE.md"
+proof_repair_command: "proof backfill 09-END-OF-LIFE.md --output-source .proof/backfill/sources/composite-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -276,6 +279,8 @@ while preserving fibers. More selective than thermal.
 ---
 
 ## Wind Blade End-of-Life: The Urgent Problem
+
+The U.S. Department of Energy identifies mechanical recycling, thermal decomposition, and repurposing as options already introduced in the United States for retired blades and other composite components. Availability depends on processing capacity and markets for the recovered material [@doe-wind-end-service].
 
 Wind blade disposal has driven regulatory attention:
 

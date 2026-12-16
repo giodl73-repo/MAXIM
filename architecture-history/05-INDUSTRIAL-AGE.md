@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+UNESCO identifies the bridge at Ironbridge Gorge as the first built of
+iron. It is an example of how industrial materials changed the forms
+available to engineers and architects.
+[@unescoIronbridgeArchitecture].
+
 The Industrial Revolution introduced a material that changed everything: iron in
 quantity. Iron can take TENSION — the one thing stone cannot. This changes what
 is structurally possible at every scale, and it unleashes both the first genuinely

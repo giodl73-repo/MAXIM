@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-TRANSPORTATION-ECON.md or promote .proof/backfill/sources/transportation/proof-source/08-TRANSPORTATION-ECON.source.md after review"
 proof_original: "08-TRANSPORTATION-ECON.md"
+proof_repair_command: "proof backfill 08-TRANSPORTATION-ECON.md --output-source .proof/backfill/sources/transportation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Transportation Economics
 
 ## The Big Picture
+
+Transportation benefit-cost analysis can compare investment costs with effects such as travel-time savings and safety improvements [@transportation-source-08].
 
 Transportation economics is applied welfare economics and industrial organization. The core questions: how much to invest (CBA), how to price (externalities and marginal cost), who should own and operate (natural monopoly theory), and how markets behave when competition is feasible. These questions apply directly to cloud infrastructure investment — the same NPV machinery evaluates a highway as evaluates an Azure data center expansion.
 

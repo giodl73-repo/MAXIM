@@ -85,6 +85,10 @@ Defined connective:
 
 ## Kripke Semantics
 
+In the standard relational semantics, a formula is necessary at a
+world when it holds at every world accessible from it. It is possible
+when it holds at some accessible world [@forallxCalgary, chapter 44].
+
 ### Kripke Frames and Models
 
 ```

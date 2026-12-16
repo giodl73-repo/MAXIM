@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/pathology/08-laboratory-medicine.source-record.md
 canonical_path: .proof/backfill/sources/pathology/08-laboratory-medicine.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:pathology:08-laboratory-medicine]
 concepts: [total-testing-process, analytical-performance, measurement-uncertainty, interference, method-comparison, result-validation]
 root_concepts: [laboratory-medicine]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `8` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

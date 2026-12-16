@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-AEROSPACE.md or promote .proof/backfill/sources/engineers-inventors/proof-source/08-AEROSPACE.source.md after review"
 proof_original: "08-AEROSPACE.md"
+proof_repair_command: "proof backfill 08-AEROSPACE.md --output-source .proof/backfill/sources/engineers-inventors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -136,6 +139,8 @@ All realized 50–70 years after he wrote them.
 ---
 
 ## Robert Goddard (1882–1945)
+
+NASA dates Goddard’s first successful liquid-fueled rocket flight to March 16, 1926, in Auburn, Massachusetts [@nasa-first-liquid-fueled-flight].
 
 ### Bio Snapshot
 

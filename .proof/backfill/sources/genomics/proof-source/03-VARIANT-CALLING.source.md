@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-VARIANT-CALLING.md or promote .proof/backfill/sources/genomics/proof-source/03-VARIANT-CALLING.source.md after review"
 proof_original: "03-VARIANT-CALLING.md"
+proof_repair_command: "proof backfill 03-VARIANT-CALLING.md --output-source .proof/backfill/sources/genomics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Variant Calling and Population Genomics
 
 ## The Big Picture
+
+A single reference genome cannot represent every variant found across human populations [@genomics-source-03].
 
 ```
 VARIANT CALLING: FINDING WHAT DIFFERS FROM REFERENCE

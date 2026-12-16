@@ -72,6 +72,8 @@ at reasonable cost.
 
 ## CERCLA Liability
 
+CERCLA liability can apply to conduct before enactment and can arise without a showing of negligence. A responsible party may face liability for the entire cleanup when the harm attributable to multiple parties cannot be separated [@epa-superfund-liability].
+
 The liability structure is critical to understand — it determines why Superfund cleanup
 is contentious and expensive.
 

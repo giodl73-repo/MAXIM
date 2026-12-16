@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MULTIVIEW-GEOMETRY.md or promote .proof/backfill/sources/computer-vision/proof-source/06-MULTIVIEW-GEOMETRY.source.md after review"
 proof_original: "06-MULTIVIEW-GEOMETRY.md"
+proof_repair_command: "proof backfill 06-MULTIVIEW-GEOMETRY.md --output-source .proof/backfill/sources/computer-vision/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -99,6 +102,8 @@ reduction in the matching problem.
 ---
 
 ## Layer 2: The Fundamental Matrix F
+
+The fundamental matrix maps an image point in one view to the epipolar line containing its possible match in the other view [@hartley-zisserman-epipolar].
 
 The epipolar constraint is captured algebraically by the **fundamental matrix** `F`, a
 3x3 rank-2 matrix relating corresponding *pixel* coordinates in two **uncalibrated**

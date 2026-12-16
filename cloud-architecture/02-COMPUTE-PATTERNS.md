@@ -127,6 +127,8 @@ AVAILABILITY ZONES (2+ VMs):  99.99% (52min/year)
 
 ## Pricing Models: Reserved vs. Spot vs. On-Demand
 
+Azure Spot workloads must be able to resume or move when a VM is evicted. Capacity to replace an evicted VM can be unavailable, so redeployment may have to wait [@azure-spot-eviction].
+
 ```
 ON-DEMAND PRICING:
   Pay per second of usage

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DIGITAL-FASHION.md or promote .proof/backfill/sources/fashion/proof-source/09-DIGITAL-FASHION.source.md after review"
 proof_original: "09-DIGITAL-FASHION.md"
+proof_repair_command: "proof backfill 09-DIGITAL-FASHION.md --output-source .proof/backfill/sources/fashion/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ updated: null
 ---
 
 ## 3D Design Tools: Digital Before Physical
+
+CLO lets a designer preview pattern pieces on an avatar with simulated fabric behavior before making a physical sample [@clo-garment-design].
 
 The most commercially significant "digital fashion" application is not virtual
 dress -- it is designing and sampling garments digitally before cutting fabric.

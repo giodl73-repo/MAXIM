@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-GRAPHIC-NOVEL.md or promote .proof/backfill/sources/comics-sequential-art/proof-source/08-GRAPHIC-NOVEL.source.md after review"
 proof_original: "08-GRAPHIC-NOVEL.md"
+proof_repair_command: "proof backfill 08-GRAPHIC-NOVEL.md --output-source .proof/backfill/sources/comics-sequential-art/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -89,6 +92,8 @@ A CONTRACT WITH GOD (Eisner, 1978, Baronet Press)
 ---
 
 ## Eisner's Influence as Theorist
+
+Eisner’s *Comics and Sequential Art* developed from his teaching and presents framing, timing, lettering, and other decisions as techniques creators can study and practice [@eisner-sequential-art].
 
 ```
 "COMICS AND SEQUENTIAL ART" (EISNER, 1985)

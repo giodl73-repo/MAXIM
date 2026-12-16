@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Black, white, and green peppercorns are commercial forms of the same species, *Piper nigrum* [@spices-source-01].
+
 ```
 +------------------------------------------------------------------+
 |              PEPPER & SALT: PARALLEL HISTORIES                   |

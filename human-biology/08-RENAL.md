@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+After filtration, the nephron returns most filtered water and many solutes to the bloodstream through tubular reabsorption [@openstax-ap-25-6-tubular-reabsorption].
+
 ```
 KIDNEYS: two ~150g organs sitting retroperitoneally at T12–L3
 

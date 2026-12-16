@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ELECTROMAGNETIC-SPECTRUM.md or promote .proof/backfill/sources/telecommunications/proof-source/01-ELECTROMAGNETIC-SPECTRUM.source.md after review"
 proof_original: "01-ELECTROMAGNETIC-SPECTRUM.md"
+proof_repair_command: "proof backfill 01-ELECTROMAGNETIC-SPECTRUM.md --output-source .proof/backfill/sources/telecommunications/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Electromagnetic Spectrum — A Layered Guide
 
 ## The Big Picture
+
+Radio waves occupy the long-wavelength end of the electromagnetic spectrum [@telecommunications-source-01].
 
 The EM spectrum is a physical resource. Each frequency band has unique propagation
 characteristics that determine what it's useful for.

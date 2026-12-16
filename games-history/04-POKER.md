@@ -242,6 +242,8 @@ POSITIONAL ADVANTAGE IN PRACTICE:
 
 ## Section 3: The Poker Boom — Moneymaker Effect
 
+The tournament organizer’s results identify Christopher Moneymaker as the 2003 Main Event winner and list his first prize as $2.5 million [@wsop2003Results].
+
 ### WSOP Before the Boom (1970–2002)
 
 The World Series of Poker grew slowly but was always significant in the poker world:

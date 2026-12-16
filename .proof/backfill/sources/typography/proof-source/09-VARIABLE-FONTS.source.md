@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-VARIABLE-FONTS.md or promote .proof/backfill/sources/typography/proof-source/09-VARIABLE-FONTS.source.md after review"
 proof_original: "09-VARIABLE-FONTS.md"
+proof_repair_command: "proof backfill 09-VARIABLE-FONTS.md --output-source .proof/backfill/sources/typography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -130,6 +133,8 @@ CONSTRAINT: POINT COMPATIBILITY
 ---
 
 ## OpenType Variable Font Tables
+
+The `fvar` table records the variation axes and named instances. Additional variation tables carry data that changes across the design space, depending on the outline format and the values being varied [@openTypeVariations].
 
 ```
 VARIABLE FONT SPECIFIC TABLES

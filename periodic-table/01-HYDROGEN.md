@@ -51,6 +51,8 @@ Standard state: colorless, odorless diatomic gas (H₂), bp = −252.9°C
 
 ## Isotopes
 
+Hydrogen’s isotopes share one proton and differ in the number of neutrons [@pt-ciaaw-h].
+
 | Isotope | Symbol | Composition | Natural abundance | Notes |
 |---------|--------|-------------|------------------|-------|
 | Protium | ¹H (H) | 1p, 0n | 99.98% | Normal hydrogen |

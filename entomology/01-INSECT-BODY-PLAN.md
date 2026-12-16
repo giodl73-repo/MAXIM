@@ -51,6 +51,8 @@ hydraulics rather than high-pressure oxygen transport.
 
 ## The Cuticle: Structural Foundation
 
+The procuticle contains chitin microfibers in a protein matrix. The composition and arrangement vary across the body [@ncsu-insect-exoskeleton].
+
 The cuticle is not merely a shell — it is the primary functional tissue, performing roles that in vertebrates are distributed across bone, skin, tendon, and immune barrier.
 
 ```

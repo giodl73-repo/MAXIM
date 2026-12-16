@@ -71,6 +71,8 @@ reusable method; the disease catalog is `disease/`.*
 
 ## The Big Picture: Diagnosis Is an Inference Pipeline, Not a Lookup
 
+A synoptic cancer report presents required data elements in a structured format so readers can locate them consistently [@pathology-source-10].
+
 The novice mental model is "the pathologist looks down the microscope and *recognizes the
 disease*." The expert model is a **staged inference pipeline** that starts from a
 low-level pattern, prunes a hypothesis space, gathers discriminating evidence, calibrates

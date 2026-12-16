@@ -121,6 +121,8 @@ equilibrium: the deepest bridge in physical chemistry.
 
 ## Non-Ideal Solutions and Activity
 
+Relative activity connects chemical potential to the standard chemical potential through μ = μ° + RT ln a. The activity is dimensionless and depends on the choice of standard state [@iupacRelativeActivity].
+
 Real solutions deviate from ideality; the fix is to replace concentration with
 **activity** a = γ·x in every equilibrium and in the chemical potential:
 

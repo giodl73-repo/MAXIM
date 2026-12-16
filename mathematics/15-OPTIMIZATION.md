@@ -230,6 +230,8 @@ given by the Fisher information metric:
 
 ## Convex Analysis
 
+For a convex objective on a convex feasible set, every local minimum is global. Strict convexity of the objective ensures at most one minimizer, but does not ensure that one is attained [@boydVandenbergheConvex, §4.2].
+
 ### Convex Sets
 
 C is **convex** if for any x, y ∈ C and λ ∈ [0,1]:  λx + (1−λ)y ∈ C.

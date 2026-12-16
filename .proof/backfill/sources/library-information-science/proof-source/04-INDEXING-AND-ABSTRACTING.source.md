@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-INDEXING-AND-ABSTRACTING.md or promote .proof/backfill/sources/library-information-science/proof-source/04-INDEXING-AND-ABSTRACTING.source.md after review"
 proof_original: "04-INDEXING-AND-ABSTRACTING.md"
+proof_repair_command: "proof backfill 04-INDEXING-AND-ABSTRACTING.md --output-source .proof/backfill/sources/library-information-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/04-INDEXING-AND-ABSTRACTING.md
 canonical_path: library-information-science/04-INDEXING-AND-ABSTRACTING.md
-backsource_ids: [proof-backfill:library-information-science:04-indexing, git-history:library-information-science:04-indexing]
+backsource_ids: [proof-backfill:library-information-science:04-indexing-and-abstracting, git-history:library-information-science:04-indexing-and-abstracting]
 concepts: [subject indexing, pre-coordination, post-coordination, abstracting, exhaustivity, specificity, aboutness, indexing language]
 root_concepts: [subject indexing]
 index_roles: [guide]
@@ -87,6 +90,8 @@ indexing still adds value over full-text search.
 ---
 
 ## The Two Knobs: Exhaustivity and Specificity
+
+UNBIS indexing guidance distinguishes the breadth and depth of concept coverage from the precision of the terms used to describe those concepts [@lis-un-indexing].
 
 Every indexing policy is a setting of two independent dials. They are the indexing-
 language tuning parameters, and they trade off precisely against retrieval metrics.

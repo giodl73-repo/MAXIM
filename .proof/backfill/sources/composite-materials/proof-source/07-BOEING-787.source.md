@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-BOEING-787.md or promote .proof/backfill/sources/composite-materials/proof-source/07-BOEING-787.source.md after review"
 proof_original: "07-BOEING-787.md"
+proof_repair_command: "proof backfill 07-BOEING-787.md --output-source .proof/backfill/sources/composite-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ fires, delamination) that illustrate the full lifecycle complexity of composites
 ---
 
 ## Why Go Composite: The Business Case
+
+Boeing reports that composites make up about half of the 787 airframe by weight. The figure describes the airframe material mix [@boeing-787-by-design, Engineered for Efficiency].
 
 ### The 777 Baseline
 

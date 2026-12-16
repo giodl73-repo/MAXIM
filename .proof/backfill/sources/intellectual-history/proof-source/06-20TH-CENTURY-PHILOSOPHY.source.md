@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-20TH-CENTURY-PHILOSOPHY.md or promote .proof/backfill/sources/intellectual-history/proof-source/06-20TH-CENTURY-PHILOSOPHY.source.md after review"
 proof_original: "06-20TH-CENTURY-PHILOSOPHY.md"
+proof_repair_command: "proof backfill 06-20TH-CENTURY-PHILOSOPHY.md --output-source .proof/backfill/sources/intellectual-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ methods.
 ---
 
 ## The Vienna Circle and Logical Positivism
+
+Members of the Vienna Circle drew on developments in logic and the physical sciences to reconsider what empiricism could explain [@sep-vienna-circle].
 
 ```
   VIENNA CIRCLE (1920s-1930s):

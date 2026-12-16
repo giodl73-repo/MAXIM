@@ -113,6 +113,8 @@ from every thread.
 
 ## FFM Shape
 
+In Java 22, an arena governs the lifetime of memory segments allocated through it. A confined arena also restricts their use to the owning thread [@java22Arena].
+
 ```
   Java Linker.downcallHandle(symbol, descriptor)
           |

@@ -63,6 +63,8 @@ DECOLONIZATION — GLOBAL MAP AND TIMELINE
 
 ## Why Decolonization Happened: Causation Debate
 
+In 1960, the UN General Assembly affirmed the right of peoples to self-determination in its declaration on colonial independence [@phist-un-decolonization].
+
 ### Metropolitan vs. Peripheral Causation
 
 ```

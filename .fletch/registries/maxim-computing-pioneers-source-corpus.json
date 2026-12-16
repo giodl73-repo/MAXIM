@@ -4,7 +4,7 @@
   "registry_id": "maxim-computing-pioneers-source-corpus",
   "fletches": [
     {
-      "id": "maxim.computing-pioneers.source-corpus.pebble",
+      "id": "maxim.computing-pioneers.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-computing-pioneers-source-corpus",
+          "to": "maxim.computing-pioneers.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-source-corpus.json",
             "module": "computing-pioneers",
+            "guide": "computing-pioneers/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computing-pioneers.mechanical-era.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computing-pioneers",
+            "guide": "computing-pioneers/01-MECHANICAL-ERA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computing-pioneers.theory-foundations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computing-pioneers",
+            "guide": "computing-pioneers/02-THEORY-FOUNDATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computing-pioneers.early-computers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computing-pioneers",
+            "guide": "computing-pioneers/03-EARLY-COMPUTERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computing-pioneers.information-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computing-pioneers",
+            "guide": "computing-pioneers/04-INFORMATION-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computing-pioneers.programming-languages-05.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computing-pioneers",
+            "guide": "computing-pioneers/05-PROGRAMMING-LANGUAGES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computing-pioneers.algorithms-complexity.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computing-pioneers",
+            "guide": "computing-pioneers/06-ALGORITHMS-COMPLEXITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computing-pioneers.systems-os-07.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computing-pioneers",
+            "guide": "computing-pioneers/07-SYSTEMS-OS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computing-pioneers.personal-computing-08.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computing-pioneers",
+            "guide": "computing-pioneers/08-PERSONAL-COMPUTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computing-pioneers.internet-web-09.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computing-pioneers",
+            "guide": "computing-pioneers/09-INTERNET-WEB.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "computing-pioneers",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
+          "to": "maxim.computing-pioneers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computing-pioneers",
             "guide": "computing-pioneers/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.computing-pioneers.overview.pebble",
+      "id": "maxim.computing-pioneers.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.overview.view",
+          "to": "maxim.computing-pioneers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computing-pioneers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-overview.json",
-            "module": "computing-pioneers",
+            "guide": "computing-pioneers/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computing-pioneers-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
+          "to": "maxim.computing-pioneers.mechanical-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computing-pioneers",
             "guide": "computing-pioneers/01-MECHANICAL-ERA.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.computing-pioneers.mechanical-era.pebble",
+      "id": "maxim.computing-pioneers.mechanical-era.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.mechanical-era.view",
+          "to": "maxim.computing-pioneers.mechanical-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computing-pioneers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-mechanical-era.json",
-            "module": "computing-pioneers",
+            "guide": "computing-pioneers/01-MECHANICAL-ERA.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computing-pioneers-mechanical-era.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
+          "to": "maxim.computing-pioneers.theory-foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computing-pioneers",
             "guide": "computing-pioneers/02-THEORY-FOUNDATIONS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.computing-pioneers.theory-foundations.pebble",
+      "id": "maxim.computing-pioneers.theory-foundations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.theory-foundations.view",
+          "to": "maxim.computing-pioneers.theory-foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computing-pioneers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-theory-foundations.json",
-            "module": "computing-pioneers",
+            "guide": "computing-pioneers/02-THEORY-FOUNDATIONS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computing-pioneers-theory-foundations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
+          "to": "maxim.computing-pioneers.early-computers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computing-pioneers",
             "guide": "computing-pioneers/03-EARLY-COMPUTERS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.computing-pioneers.early-computers.pebble",
+      "id": "maxim.computing-pioneers.early-computers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.early-computers.view",
+          "to": "maxim.computing-pioneers.early-computers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computing-pioneers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-early-computers.json",
-            "module": "computing-pioneers",
+            "guide": "computing-pioneers/03-EARLY-COMPUTERS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computing-pioneers-early-computers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
+          "to": "maxim.computing-pioneers.information-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computing-pioneers",
             "guide": "computing-pioneers/04-INFORMATION-THEORY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.computing-pioneers.information-theory.pebble",
+      "id": "maxim.computing-pioneers.information-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.information-theory.view",
+          "to": "maxim.computing-pioneers.information-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computing-pioneers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-information-theory.json",
-            "module": "computing-pioneers",
+            "guide": "computing-pioneers/04-INFORMATION-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computing-pioneers-information-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
+          "to": "maxim.computing-pioneers.programming-languages-05.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computing-pioneers",
             "guide": "computing-pioneers/05-PROGRAMMING-LANGUAGES.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.computing-pioneers.programming-languages-05.pebble",
+      "id": "maxim.computing-pioneers.programming-languages-05.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.programming-languages-05.view",
+          "to": "maxim.computing-pioneers.programming-languages-05.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computing-pioneers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-programming-languages-05.json",
-            "module": "computing-pioneers",
+            "guide": "computing-pioneers/05-PROGRAMMING-LANGUAGES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computing-pioneers-programming-languages-05.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
+          "to": "maxim.computing-pioneers.algorithms-complexity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computing-pioneers",
             "guide": "computing-pioneers/06-ALGORITHMS-COMPLEXITY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.computing-pioneers.algorithms-complexity.pebble",
+      "id": "maxim.computing-pioneers.algorithms-complexity.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.algorithms-complexity.view",
+          "to": "maxim.computing-pioneers.algorithms-complexity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computing-pioneers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-algorithms-complexity.json",
-            "module": "computing-pioneers",
+            "guide": "computing-pioneers/06-ALGORITHMS-COMPLEXITY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computing-pioneers-algorithms-complexity.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
+          "to": "maxim.computing-pioneers.systems-os-07.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computing-pioneers",
             "guide": "computing-pioneers/07-SYSTEMS-OS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.computing-pioneers.systems-os-07.pebble",
+      "id": "maxim.computing-pioneers.systems-os-07.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.systems-os-07.view",
+          "to": "maxim.computing-pioneers.systems-os-07.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computing-pioneers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-systems-os-07.json",
-            "module": "computing-pioneers",
+            "guide": "computing-pioneers/07-SYSTEMS-OS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computing-pioneers-systems-os-07.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
+          "to": "maxim.computing-pioneers.personal-computing-08.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computing-pioneers",
             "guide": "computing-pioneers/08-PERSONAL-COMPUTING.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.computing-pioneers.personal-computing-08.pebble",
+      "id": "maxim.computing-pioneers.personal-computing-08.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.personal-computing-08.view",
+          "to": "maxim.computing-pioneers.personal-computing-08.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computing-pioneers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-personal-computing-08.json",
-            "module": "computing-pioneers",
+            "guide": "computing-pioneers/08-PERSONAL-COMPUTING.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computing-pioneers-personal-computing-08.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
+          "to": "maxim.computing-pioneers.internet-web-09.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computing-pioneers",
             "guide": "computing-pioneers/09-INTERNET-WEB.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.computing-pioneers.internet-web-09.pebble",
+      "id": "maxim.computing-pioneers.internet-web-09.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computing-pioneers.internet-web-09.view",
+          "to": "maxim.computing-pioneers.internet-web-09.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computing-pioneers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computing-pioneers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computing-pioneers-internet-web-09.json",
-            "module": "computing-pioneers",
+            "guide": "computing-pioneers/09-INTERNET-WEB.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computing-pioneers-internet-web-09.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

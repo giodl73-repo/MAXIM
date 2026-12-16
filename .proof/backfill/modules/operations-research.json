@@ -39,9 +39,10 @@
       "operations-research/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-operations-research-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-operations-research-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-operations-research-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-operations-research-source-corpus.mdport.json",
+    "mdport_pack_sections": 172,
     "guide_packs": [
       ".mdport/packs/maxim-operations-research-overview.mdport.json",
       ".mdport/packs/maxim-operations-research-linear-programming.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-operations-research-simulation.mdport.json",
       ".mdport/packs/maxim-operations-research-stochastic-and-dynamic.mdport.json"
     ],
+    "guide_pack_sections": {
+      "operations-research/00-OVERVIEW.md": 16,
+      "operations-research/01-LINEAR-PROGRAMMING.md": 18,
+      "operations-research/02-DUALITY.md": 19,
+      "operations-research/03-INTEGER-PROGRAMMING.md": 18,
+      "operations-research/04-NETWORK-FLOWS.md": 17,
+      "operations-research/05-NONLINEAR-CONVEX.md": 17,
+      "operations-research/06-QUEUING-THEORY.md": 17,
+      "operations-research/07-SCHEDULING.md": 17,
+      "operations-research/08-SIMULATION.md": 16,
+      "operations-research/09-STOCHASTIC-AND-DYNAMIC.md": 17
+    },
     "fletch_registry": ".fletch/registries/maxim-operations-research-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

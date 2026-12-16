@@ -66,6 +66,8 @@ also produces specific aesthetic tendencies and new failure modes.
 
 ## Parametric and Computational Design
 
+Named parameters and equations can drive dimensions and quantities in a model. Changing an input updates the features that depend on it [@autodesk-fusion-parameters].
+
 **Parametric design:** Designs defined not as fixed geometry but as relationships between
 parameters. Change a parameter (wall thickness, hole diameter, mounting distance) and the
 entire geometry updates consistently.

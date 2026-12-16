@@ -4,7 +4,7 @@
   "registry_id": "maxim-immunology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.immunology.source-corpus.pebble",
+      "id": "maxim.immunology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-immunology-source-corpus",
+          "to": "maxim.immunology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-source-corpus.json",
             "module": "immunology",
+            "guide": "immunology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.immunology.innate-immunity.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "immunology",
+            "guide": "immunology/01-INNATE-IMMUNITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.immunology.adaptive-immunity.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "immunology",
+            "guide": "immunology/02-ADAPTIVE-IMMUNITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.immunology.b-cells-antibodies.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "immunology",
+            "guide": "immunology/03-B-CELLS-ANTIBODIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.immunology.t-cells.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "immunology",
+            "guide": "immunology/04-T-CELLS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.immunology.cytokines.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "immunology",
+            "guide": "immunology/05-CYTOKINES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.immunology.vaccines.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "immunology",
+            "guide": "immunology/06-VACCINES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.immunology.immunotherapy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "immunology",
+            "guide": "immunology/07-IMMUNOTHERAPY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.immunology.autoimmunity.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "immunology",
+            "guide": "immunology/08-AUTOIMMUNITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.immunology.immunodeficiency.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "immunology",
+            "guide": "immunology/09-IMMUNODEFICIENCY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "immunology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.source-corpus.pebble",
+          "to": "maxim.immunology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "immunology",
             "guide": "immunology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.immunology.overview.pebble",
+      "id": "maxim.immunology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.overview.view",
+          "to": "maxim.immunology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "immunology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.immunology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-overview.json",
-            "module": "immunology",
+            "guide": "immunology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-immunology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.source-corpus.pebble",
+          "to": "maxim.immunology.innate-immunity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "immunology",
             "guide": "immunology/01-INNATE-IMMUNITY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.immunology.innate-immunity.pebble",
+      "id": "maxim.immunology.innate-immunity.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.innate-immunity.view",
+          "to": "maxim.immunology.innate-immunity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "immunology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.immunology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-innate-immunity.json",
-            "module": "immunology",
+            "guide": "immunology/01-INNATE-IMMUNITY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-immunology-innate-immunity.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.source-corpus.pebble",
+          "to": "maxim.immunology.adaptive-immunity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "immunology",
             "guide": "immunology/02-ADAPTIVE-IMMUNITY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.immunology.adaptive-immunity.pebble",
+      "id": "maxim.immunology.adaptive-immunity.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.adaptive-immunity.view",
+          "to": "maxim.immunology.adaptive-immunity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "immunology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.immunology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-adaptive-immunity.json",
-            "module": "immunology",
+            "guide": "immunology/02-ADAPTIVE-IMMUNITY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-immunology-adaptive-immunity.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.source-corpus.pebble",
+          "to": "maxim.immunology.b-cells-antibodies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "immunology",
             "guide": "immunology/03-B-CELLS-ANTIBODIES.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.immunology.b-cells-antibodies.pebble",
+      "id": "maxim.immunology.b-cells-antibodies.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.b-cells-antibodies.view",
+          "to": "maxim.immunology.b-cells-antibodies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "immunology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.immunology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-b-cells-antibodies.json",
-            "module": "immunology",
+            "guide": "immunology/03-B-CELLS-ANTIBODIES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-immunology-b-cells-antibodies.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.source-corpus.pebble",
+          "to": "maxim.immunology.t-cells.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "immunology",
             "guide": "immunology/04-T-CELLS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.immunology.t-cells.pebble",
+      "id": "maxim.immunology.t-cells.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.t-cells.view",
+          "to": "maxim.immunology.t-cells.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "immunology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.immunology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-t-cells.json",
-            "module": "immunology",
+            "guide": "immunology/04-T-CELLS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-immunology-t-cells.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.source-corpus.pebble",
+          "to": "maxim.immunology.cytokines.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "immunology",
             "guide": "immunology/05-CYTOKINES.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.immunology.cytokines.pebble",
+      "id": "maxim.immunology.cytokines.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.cytokines.view",
+          "to": "maxim.immunology.cytokines.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "immunology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.immunology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-cytokines.json",
-            "module": "immunology",
+            "guide": "immunology/05-CYTOKINES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-immunology-cytokines.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.source-corpus.pebble",
+          "to": "maxim.immunology.vaccines.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "immunology",
             "guide": "immunology/06-VACCINES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.immunology.vaccines.pebble",
+      "id": "maxim.immunology.vaccines.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.vaccines.view",
+          "to": "maxim.immunology.vaccines.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "immunology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.immunology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-vaccines.json",
-            "module": "immunology",
+            "guide": "immunology/06-VACCINES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-immunology-vaccines.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.source-corpus.pebble",
+          "to": "maxim.immunology.immunotherapy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "immunology",
             "guide": "immunology/07-IMMUNOTHERAPY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.immunology.immunotherapy.pebble",
+      "id": "maxim.immunology.immunotherapy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.immunotherapy.view",
+          "to": "maxim.immunology.immunotherapy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "immunology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.immunology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-immunotherapy.json",
-            "module": "immunology",
+            "guide": "immunology/07-IMMUNOTHERAPY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-immunology-immunotherapy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.source-corpus.pebble",
+          "to": "maxim.immunology.autoimmunity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "immunology",
             "guide": "immunology/08-AUTOIMMUNITY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.immunology.autoimmunity.pebble",
+      "id": "maxim.immunology.autoimmunity.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.autoimmunity.view",
+          "to": "maxim.immunology.autoimmunity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "immunology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.immunology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-autoimmunity.json",
-            "module": "immunology",
+            "guide": "immunology/08-AUTOIMMUNITY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-immunology-autoimmunity.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.source-corpus.pebble",
+          "to": "maxim.immunology.immunodeficiency.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "immunology",
             "guide": "immunology/09-IMMUNODEFICIENCY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.immunology.immunodeficiency.pebble",
+      "id": "maxim.immunology.immunodeficiency.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.immunology.immunodeficiency.view",
+          "to": "maxim.immunology.immunodeficiency.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "immunology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.immunology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-immunology-immunodeficiency.json",
-            "module": "immunology",
+            "guide": "immunology/09-IMMUNODEFICIENCY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-immunology-immunodeficiency.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

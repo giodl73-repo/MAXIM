@@ -57,6 +57,8 @@ Compare throughput only after preserving required behavior.
 
 ## Borrowed vs Owned Parsing
 
+A deserializer that can lend input data may return a value borrowing from that input. When the parsed value must outlive the input buffer, request an owned result [@serdeLifetimes].
+
 ```rust
 #[derive(serde::Deserialize)]
 struct Record<'a> {

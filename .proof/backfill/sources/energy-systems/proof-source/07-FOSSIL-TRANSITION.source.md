@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-FOSSIL-TRANSITION.md or promote .proof/backfill/sources/energy-systems/proof-source/07-FOSSIL-TRANSITION.source.md after review"
 proof_original: "07-FOSSIL-TRANSITION.md"
+proof_repair_command: "proof backfill 07-FOSSIL-TRANSITION.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -128,6 +131,8 @@ FOSSIL FUEL ROLE IN GLOBAL ENERGY (2023)
 ---
 
 ## Stranded Asset Risk
+
+The IPCC identifies both unextracted fossil resources and built assets such as power plants as exposed to stranding under pathways that limit warming to 2°C or 1.5°C [@ipcc-ar6-wg3-technical-summary].
 
 ```
   DEFINITION:

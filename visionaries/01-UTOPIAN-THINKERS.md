@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+More used a fictional island society to frame the account in *Utopia* [@visionaries-source-01].
+
 ```
   THE UTOPIAN TRADITION: WHAT IT ACTUALLY IS
   ============================================

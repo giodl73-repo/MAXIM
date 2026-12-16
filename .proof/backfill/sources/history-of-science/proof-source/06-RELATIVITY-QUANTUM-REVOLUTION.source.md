@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-RELATIVITY-QUANTUM-REVOLUTION.md or promote .proof/backfill/sources/history-of-science/proof-source/06-RELATIVITY-QUANTUM-REVOLUTION.source.md after review"
 proof_original: "06-RELATIVITY-QUANTUM-REVOLUTION.md"
+proof_repair_command: "proof backfill 06-RELATIVITY-QUANTUM-REVOLUTION.md --output-source .proof/backfill/sources/history-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ The 30 years from Einstein's annus mirabilis (1905) to the stabilization of quan
 ---
 
 ## Layer 1: Einstein's Special Relativity (1905)
+
+The Library of Congress lists *On the Electrodynamics of Moving Bodies* separately from Einstein's paper on a body's inertia and energy content. Both appeared in 1905, but they make different arguments [@locEinstein1905].
 
 ### The Annus Mirabilis
 

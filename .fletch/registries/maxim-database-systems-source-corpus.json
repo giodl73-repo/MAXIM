@@ -4,7 +4,7 @@
   "registry_id": "maxim-database-systems-source-corpus",
   "fletches": [
     {
-      "id": "maxim.database-systems.source-corpus.pebble",
+      "id": "maxim.database-systems.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-database-systems-source-corpus",
+          "to": "maxim.database-systems.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-source-corpus.json",
             "module": "database-systems",
+            "guide": "database-systems/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.database-systems.storage-engines.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "database-systems",
+            "guide": "database-systems/01-STORAGE-ENGINES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.database-systems.indexing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "database-systems",
+            "guide": "database-systems/02-INDEXING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.database-systems.query-processing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "database-systems",
+            "guide": "database-systems/03-QUERY-PROCESSING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.database-systems.transactions-mvcc.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "database-systems",
+            "guide": "database-systems/04-TRANSACTIONS-MVCC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.database-systems.isolation-levels.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "database-systems",
+            "guide": "database-systems/05-ISOLATION-LEVELS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.database-systems.wal-and-recovery.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "database-systems",
+            "guide": "database-systems/06-WAL-AND-RECOVERY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.database-systems.replication.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "database-systems",
+            "guide": "database-systems/07-REPLICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.database-systems.sharding-partitioning.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "database-systems",
+            "guide": "database-systems/08-SHARDING-PARTITIONING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.database-systems.distributed-sql.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "database-systems",
+            "guide": "database-systems/09-DISTRIBUTED-SQL.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "database-systems",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.source-corpus.pebble",
+          "to": "maxim.database-systems.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "database-systems",
             "guide": "database-systems/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.database-systems.overview.pebble",
+      "id": "maxim.database-systems.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.overview.view",
+          "to": "maxim.database-systems.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "database-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.database-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-overview.json",
-            "module": "database-systems",
+            "guide": "database-systems/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-database-systems-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.source-corpus.pebble",
+          "to": "maxim.database-systems.storage-engines.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "database-systems",
             "guide": "database-systems/01-STORAGE-ENGINES.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.database-systems.storage-engines.pebble",
+      "id": "maxim.database-systems.storage-engines.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.storage-engines.view",
+          "to": "maxim.database-systems.storage-engines.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "database-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.database-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-storage-engines.json",
-            "module": "database-systems",
+            "guide": "database-systems/01-STORAGE-ENGINES.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-database-systems-storage-engines.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.source-corpus.pebble",
+          "to": "maxim.database-systems.indexing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "database-systems",
             "guide": "database-systems/02-INDEXING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.database-systems.indexing.pebble",
+      "id": "maxim.database-systems.indexing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.indexing.view",
+          "to": "maxim.database-systems.indexing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "database-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.database-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-indexing.json",
-            "module": "database-systems",
+            "guide": "database-systems/02-INDEXING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-database-systems-indexing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.source-corpus.pebble",
+          "to": "maxim.database-systems.query-processing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "database-systems",
             "guide": "database-systems/03-QUERY-PROCESSING.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.database-systems.query-processing.pebble",
+      "id": "maxim.database-systems.query-processing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.query-processing.view",
+          "to": "maxim.database-systems.query-processing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "database-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.database-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-query-processing.json",
-            "module": "database-systems",
+            "guide": "database-systems/03-QUERY-PROCESSING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-database-systems-query-processing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.source-corpus.pebble",
+          "to": "maxim.database-systems.transactions-mvcc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "database-systems",
             "guide": "database-systems/04-TRANSACTIONS-MVCC.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.database-systems.transactions-mvcc.pebble",
+      "id": "maxim.database-systems.transactions-mvcc.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.transactions-mvcc.view",
+          "to": "maxim.database-systems.transactions-mvcc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "database-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.database-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-transactions-mvcc.json",
-            "module": "database-systems",
+            "guide": "database-systems/04-TRANSACTIONS-MVCC.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-database-systems-transactions-mvcc.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.source-corpus.pebble",
+          "to": "maxim.database-systems.isolation-levels.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "database-systems",
             "guide": "database-systems/05-ISOLATION-LEVELS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.database-systems.isolation-levels.pebble",
+      "id": "maxim.database-systems.isolation-levels.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.isolation-levels.view",
+          "to": "maxim.database-systems.isolation-levels.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "database-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.database-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-isolation-levels.json",
-            "module": "database-systems",
+            "guide": "database-systems/05-ISOLATION-LEVELS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-database-systems-isolation-levels.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.source-corpus.pebble",
+          "to": "maxim.database-systems.wal-and-recovery.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "database-systems",
             "guide": "database-systems/06-WAL-AND-RECOVERY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.database-systems.wal-and-recovery.pebble",
+      "id": "maxim.database-systems.wal-and-recovery.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.wal-and-recovery.view",
+          "to": "maxim.database-systems.wal-and-recovery.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "database-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.database-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-wal-and-recovery.json",
-            "module": "database-systems",
+            "guide": "database-systems/06-WAL-AND-RECOVERY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-database-systems-wal-and-recovery.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.source-corpus.pebble",
+          "to": "maxim.database-systems.replication.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "database-systems",
             "guide": "database-systems/07-REPLICATION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.database-systems.replication.pebble",
+      "id": "maxim.database-systems.replication.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.replication.view",
+          "to": "maxim.database-systems.replication.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "database-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.database-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-replication.json",
-            "module": "database-systems",
+            "guide": "database-systems/07-REPLICATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-database-systems-replication.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.source-corpus.pebble",
+          "to": "maxim.database-systems.sharding-partitioning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "database-systems",
             "guide": "database-systems/08-SHARDING-PARTITIONING.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.database-systems.sharding-partitioning.pebble",
+      "id": "maxim.database-systems.sharding-partitioning.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.sharding-partitioning.view",
+          "to": "maxim.database-systems.sharding-partitioning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "database-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.database-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-sharding-partitioning.json",
-            "module": "database-systems",
+            "guide": "database-systems/08-SHARDING-PARTITIONING.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-database-systems-sharding-partitioning.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.source-corpus.pebble",
+          "to": "maxim.database-systems.distributed-sql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "database-systems",
             "guide": "database-systems/09-DISTRIBUTED-SQL.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.database-systems.distributed-sql.pebble",
+      "id": "maxim.database-systems.distributed-sql.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.database-systems.distributed-sql.view",
+          "to": "maxim.database-systems.distributed-sql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "database-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.database-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-database-systems-distributed-sql.json",
-            "module": "database-systems",
+            "guide": "database-systems/09-DISTRIBUTED-SQL.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-database-systems-distributed-sql.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

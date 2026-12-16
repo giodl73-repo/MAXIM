@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MUSIC-DANCE.md or promote .proof/backfill/sources/dance/proof-source/06-MUSIC-DANCE.source.md after review"
 proof_original: "06-MUSIC-DANCE.md"
+proof_repair_command: "proof backfill 06-MUSIC-DANCE.md --output-source .proof/backfill/sources/dance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -138,6 +141,8 @@ EXAMPLE: "Frontier" (1935)
 ---
 
 ## Model 3: The Cunningham-Cage Independence Experiment
+
+Cunningham and Cage developed ways to create dance and music independently and bring them together in performance. The works could share time and space while retaining their own internal structures [@cunningham-trust-biography].
 
 The most radical separation in concert dance history -- and the most philosophically rigorous.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-18TH-19TH-NOVELS.md or promote .proof/backfill/sources/writers-poets/proof-source/04-18TH-19TH-NOVELS.source.md after review"
 proof_original: "04-18TH-19TH-NOVELS.md"
+proof_repair_command: "proof backfill 04-18TH-19TH-NOVELS.md --output-source .proof/backfill/sources/writers-poets/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 18th and 19th Century Novel — Defoe, Swift, Austen, Dickens, Flaubert, Balzac, Hardy
 
 ## The Novel Becomes Dominant
+
+Jane Austen revised an earlier manuscript titled *First Impressions* before publishing it as *Pride and Prejudice* in 1813 [@writers-poets-source-04].
 
 The 18th century produces the English novel as a recognizable form. The 19th century sees the novel become the dominant literary form across Europe, with a scale and social ambition it has never quite matched since.
 

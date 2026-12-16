@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PUBLIC-HEALTH-NUTRITION.md or promote .proof/backfill/sources/nutrition/proof-source/09-PUBLIC-HEALTH-NUTRITION.source.md after review"
 proof_original: "09-PUBLIC-HEALTH-NUTRITION.md"
+proof_repair_command: "proof backfill 09-PUBLIC-HEALTH-NUTRITION.md --output-source .proof/backfill/sources/nutrition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -71,6 +74,8 @@ GLOBAL BURDEN:
 ---
 
 ## Undernutrition
+
+WHO distinguishes wasting (low weight for height), stunting (low height for age), and underweight (low weight for age) [@nut-who-malnutrition].
 
 ### Kwashiorkor and Marasmus
 

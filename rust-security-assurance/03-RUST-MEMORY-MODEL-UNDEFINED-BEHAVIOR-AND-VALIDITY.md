@@ -55,6 +55,8 @@ from the unsafe line, vary by optimization level, or disappear under logging.
 
 ## Validity Is Type-Specific
 
+The Rust Reference gives validity requirements for individual types. For example, a `bool` must have a valid Boolean representation, and references must satisfy alignment and validity requirements [@rustRefUndefined].
+
 | Type/value | Validity condition |
 |------------|--------------------|
 | `bool` | only the defined `false`/`true` representations |

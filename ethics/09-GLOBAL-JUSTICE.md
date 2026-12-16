@@ -53,6 +53,8 @@ updated: null
 
 ## Rawls: The Law of Peoples
 
+Rawls’s duty of assistance focuses on helping burdened societies develop institutions that can sustain a just or decent political order [@sep-john-rawls].
+
 ```
 RAWLS: THE LAW OF PEOPLES (1999)
 ==================================

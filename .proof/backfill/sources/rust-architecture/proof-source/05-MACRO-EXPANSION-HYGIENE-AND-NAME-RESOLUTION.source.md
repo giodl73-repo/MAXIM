@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MACRO-EXPANSION-HYGIENE-AND-NAME-RESOLUTION.md or promote .proof/backfill/sources/rust-architecture/proof-source/05-MACRO-EXPANSION-HYGIENE-AND-NAME-RESOLUTION.source.md after review"
 proof_original: "05-MACRO-EXPANSION-HYGIENE-AND-NAME-RESOLUTION.md"
+proof_repair_command: "proof backfill 05-MACRO-EXPANSION-HYGIENE-AND-NAME-RESOLUTION.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/05-MACRO-EXPANSION-HYGIENE-AND-NAME-RESOLUTION.md
 canonical_path: rust-architecture/05-MACRO-EXPANSION-HYGIENE-AND-NAME-RESOLUTION.md
-backsource_ids: [proof-backfill:rust-architecture:05-macro-expansion-name-resolution]
+backsource_ids: [proof-backfill:rust-architecture:05-macro-expansion-name-resolution, git-history:rust-architecture:05-macro-expansion-name-resolution]
 concepts: [macro expansion, hygiene, name resolution, modules, imports, proc macros]
 root_concepts: [macro expansion]
 index_roles: [guide, root-concept]
@@ -111,6 +114,8 @@ are common engineering conveniences, but they are not the language contract.
 ---
 
 ## Hygiene: Spans Carry Expansion History
+
+The compiler associates expansion information with spans so resolution can distinguish contexts originating in different macro expansions [@rustcMacroExpansion].
 
 Hygiene prevents identifiers introduced by a macro from accidentally capturing or
 colliding with identifiers at the call site. Rust implements this by carrying a

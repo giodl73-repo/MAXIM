@@ -4,7 +4,7 @@
   "registry_id": "maxim-semiconductor-manufacturing-source-corpus",
   "fletches": [
     {
-      "id": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+      "id": "maxim.semiconductor-manufacturing.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-semiconductor-manufacturing-source-corpus",
+          "to": "maxim.semiconductor-manufacturing.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-source-corpus.json",
             "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiconductor-manufacturing.silicon-substrate.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/01-SILICON-SUBSTRATE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiconductor-manufacturing.lithography.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/02-LITHOGRAPHY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiconductor-manufacturing.deposition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/03-DEPOSITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiconductor-manufacturing.etching.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/04-ETCHING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiconductor-manufacturing.transistor-scaling.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/05-TRANSISTOR-SCALING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiconductor-manufacturing.process-integration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/06-PROCESS-INTEGRATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiconductor-manufacturing.packaging.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/07-PACKAGING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiconductor-manufacturing.yield-economics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/08-YIELD-ECONOMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiconductor-manufacturing.supply-chain-geopolitics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/09-SUPPLY-CHAIN-GEOPOLITICS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "semiconductor-manufacturing",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+          "to": "maxim.semiconductor-manufacturing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiconductor-manufacturing",
             "guide": "semiconductor-manufacturing/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.semiconductor-manufacturing.overview.pebble",
+      "id": "maxim.semiconductor-manufacturing.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.overview.view",
+          "to": "maxim.semiconductor-manufacturing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiconductor-manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-overview.json",
-            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiconductor-manufacturing-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+          "to": "maxim.semiconductor-manufacturing.silicon-substrate.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiconductor-manufacturing",
             "guide": "semiconductor-manufacturing/01-SILICON-SUBSTRATE.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.semiconductor-manufacturing.silicon-substrate.pebble",
+      "id": "maxim.semiconductor-manufacturing.silicon-substrate.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.silicon-substrate.view",
+          "to": "maxim.semiconductor-manufacturing.silicon-substrate.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiconductor-manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-silicon-substrate.json",
-            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/01-SILICON-SUBSTRATE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiconductor-manufacturing-silicon-substrate.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+          "to": "maxim.semiconductor-manufacturing.lithography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiconductor-manufacturing",
             "guide": "semiconductor-manufacturing/02-LITHOGRAPHY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.semiconductor-manufacturing.lithography.pebble",
+      "id": "maxim.semiconductor-manufacturing.lithography.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.lithography.view",
+          "to": "maxim.semiconductor-manufacturing.lithography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiconductor-manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-lithography.json",
-            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/02-LITHOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiconductor-manufacturing-lithography.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+          "to": "maxim.semiconductor-manufacturing.deposition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiconductor-manufacturing",
             "guide": "semiconductor-manufacturing/03-DEPOSITION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.semiconductor-manufacturing.deposition.pebble",
+      "id": "maxim.semiconductor-manufacturing.deposition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.deposition.view",
+          "to": "maxim.semiconductor-manufacturing.deposition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiconductor-manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-deposition.json",
-            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/03-DEPOSITION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiconductor-manufacturing-deposition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+          "to": "maxim.semiconductor-manufacturing.etching.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiconductor-manufacturing",
             "guide": "semiconductor-manufacturing/04-ETCHING.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.semiconductor-manufacturing.etching.pebble",
+      "id": "maxim.semiconductor-manufacturing.etching.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.etching.view",
+          "to": "maxim.semiconductor-manufacturing.etching.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiconductor-manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-etching.json",
-            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/04-ETCHING.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiconductor-manufacturing-etching.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+          "to": "maxim.semiconductor-manufacturing.transistor-scaling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiconductor-manufacturing",
             "guide": "semiconductor-manufacturing/05-TRANSISTOR-SCALING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.semiconductor-manufacturing.transistor-scaling.pebble",
+      "id": "maxim.semiconductor-manufacturing.transistor-scaling.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.transistor-scaling.view",
+          "to": "maxim.semiconductor-manufacturing.transistor-scaling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiconductor-manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-transistor-scaling.json",
-            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/05-TRANSISTOR-SCALING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiconductor-manufacturing-transistor-scaling.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+          "to": "maxim.semiconductor-manufacturing.process-integration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiconductor-manufacturing",
             "guide": "semiconductor-manufacturing/06-PROCESS-INTEGRATION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.semiconductor-manufacturing.process-integration.pebble",
+      "id": "maxim.semiconductor-manufacturing.process-integration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.process-integration.view",
+          "to": "maxim.semiconductor-manufacturing.process-integration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiconductor-manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-process-integration.json",
-            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/06-PROCESS-INTEGRATION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiconductor-manufacturing-process-integration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+          "to": "maxim.semiconductor-manufacturing.packaging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiconductor-manufacturing",
             "guide": "semiconductor-manufacturing/07-PACKAGING.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.semiconductor-manufacturing.packaging.pebble",
+      "id": "maxim.semiconductor-manufacturing.packaging.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.packaging.view",
+          "to": "maxim.semiconductor-manufacturing.packaging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiconductor-manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-packaging.json",
-            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/07-PACKAGING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiconductor-manufacturing-packaging.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+          "to": "maxim.semiconductor-manufacturing.yield-economics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiconductor-manufacturing",
             "guide": "semiconductor-manufacturing/08-YIELD-ECONOMICS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.semiconductor-manufacturing.yield-economics.pebble",
+      "id": "maxim.semiconductor-manufacturing.yield-economics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.yield-economics.view",
+          "to": "maxim.semiconductor-manufacturing.yield-economics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiconductor-manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-yield-economics.json",
-            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/08-YIELD-ECONOMICS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiconductor-manufacturing-yield-economics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
+          "to": "maxim.semiconductor-manufacturing.supply-chain-geopolitics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiconductor-manufacturing",
             "guide": "semiconductor-manufacturing/09-SUPPLY-CHAIN-GEOPOLITICS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.semiconductor-manufacturing.supply-chain-geopolitics.pebble",
+      "id": "maxim.semiconductor-manufacturing.supply-chain-geopolitics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiconductor-manufacturing.supply-chain-geopolitics.view",
+          "to": "maxim.semiconductor-manufacturing.supply-chain-geopolitics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiconductor-manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiconductor-manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiconductor-manufacturing-supply-chain-geopolitics.json",
-            "module": "semiconductor-manufacturing",
+            "guide": "semiconductor-manufacturing/09-SUPPLY-CHAIN-GEOPOLITICS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiconductor-manufacturing-supply-chain-geopolitics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

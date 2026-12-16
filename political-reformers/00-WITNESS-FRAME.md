@@ -25,7 +25,9 @@ updated: null
 
 ## Where the Lever Is
 
-This volume covers three kinds of people who changed what was possible. Political reformers rewrote rules. Social reformers made invisible harm visible. Visionaries redefined what the system was *for*. They look different on the surface — Solon drafting debt-relief statutes, Nightingale drawing polar area diagrams, Turing proving the halting problem — but they share a structural property: each one found the leverage point that mattered in their system and pushed.
+Meadows distinguishes interventions in parameters, information flows, rules, and the goals of a system [@reform-meadows-leverage].
+
+This volume covers three kinds of people who changed what was possible. Political reformers rewrote rules. Social reformers made invisible harm visible. Visionaries redefined what the system was *for*. They look different on the surface — Solon drafting debt-relief statutes, Nightingale drawing polar area diagrams, Turing establishing a limit on algorithmic decision procedures — but they share a structural property: each one found the leverage point that mattered in their system and pushed.
 
 Donella Meadows formalized this intuition. In "Leverage Points: Places to Intervene in a System" (1999), she ranked twelve places where you can push on a complex system, from weakest to strongest. The deeper you go, the harder the intervention — and the more it transforms.
 

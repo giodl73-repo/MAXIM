@@ -48,6 +48,8 @@ turns that idea into an operating record.
 
 ## Four Systems, Not One
 
+Cargo's metadata output identifies workspace packages and resolved dependencies. Use it to inspect the graph your project actually resolves [@cargoMetadata].
+
 The ecosystem becomes easier to reason about when its authorities are kept
 separate.
 

@@ -62,6 +62,8 @@ the middleware to own the client relationship.
 
 ## What Channels Actually Do (Channel Functions)
 
+Channel intermediaries can perform transactional functions such as buying and selling and logistical functions such as storage and physical distribution [@mkt-os-channels].
+
 Intermediaries are not just markup — they perform functions someone must do.
 Removing an intermediary does not remove its *work*; it transfers the work to you
 or the customer.

@@ -4,7 +4,7 @@
   "registry_id": "maxim-writers-poets-source-corpus",
   "fletches": [
     {
-      "id": "maxim.writers-poets.source-corpus.pebble",
+      "id": "maxim.writers-poets.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-writers-poets-source-corpus",
+          "to": "maxim.writers-poets.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-source-corpus.json",
             "module": "writers-poets",
+            "guide": "writers-poets/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.writers-poets.ancient-classical.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "writers-poets",
+            "guide": "writers-poets/01-ANCIENT-CLASSICAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.writers-poets.medieval.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "writers-poets",
+            "guide": "writers-poets/02-MEDIEVAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.writers-poets.renaissance-baroque.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "writers-poets",
+            "guide": "writers-poets/03-RENAISSANCE-BAROQUE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.writers-poets.18th-19th-novels.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "writers-poets",
+            "guide": "writers-poets/04-18TH-19TH-NOVELS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.writers-poets.russian-literature.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "writers-poets",
+            "guide": "writers-poets/05-RUSSIAN-LITERATURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.writers-poets.literary-modernism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "writers-poets",
+            "guide": "writers-poets/06-MODERNISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.writers-poets.poetry-traditions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "writers-poets",
+            "guide": "writers-poets/07-POETRY-TRADITIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.writers-poets.20th-century-world.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "writers-poets",
+            "guide": "writers-poets/08-20TH-CENTURY-WORLD.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.writers-poets.contemporary.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "writers-poets",
+            "guide": "writers-poets/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "writers-poets",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.source-corpus.pebble",
+          "to": "maxim.writers-poets.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "writers-poets",
             "guide": "writers-poets/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.writers-poets.overview.pebble",
+      "id": "maxim.writers-poets.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.overview.view",
+          "to": "maxim.writers-poets.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "writers-poets",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.writers-poets.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-overview.json",
-            "module": "writers-poets",
+            "guide": "writers-poets/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-writers-poets-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.source-corpus.pebble",
+          "to": "maxim.writers-poets.ancient-classical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "writers-poets",
             "guide": "writers-poets/01-ANCIENT-CLASSICAL.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.writers-poets.ancient-classical.pebble",
+      "id": "maxim.writers-poets.ancient-classical.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.ancient-classical.view",
+          "to": "maxim.writers-poets.ancient-classical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "writers-poets",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.writers-poets.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-ancient-classical.json",
-            "module": "writers-poets",
+            "guide": "writers-poets/01-ANCIENT-CLASSICAL.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-writers-poets-ancient-classical.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.source-corpus.pebble",
+          "to": "maxim.writers-poets.medieval.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "writers-poets",
             "guide": "writers-poets/02-MEDIEVAL.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.writers-poets.medieval.pebble",
+      "id": "maxim.writers-poets.medieval.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.medieval.view",
+          "to": "maxim.writers-poets.medieval.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "writers-poets",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.writers-poets.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-medieval.json",
-            "module": "writers-poets",
+            "guide": "writers-poets/02-MEDIEVAL.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-writers-poets-medieval.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.source-corpus.pebble",
+          "to": "maxim.writers-poets.renaissance-baroque.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "writers-poets",
             "guide": "writers-poets/03-RENAISSANCE-BAROQUE.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.writers-poets.renaissance-baroque.pebble",
+      "id": "maxim.writers-poets.renaissance-baroque.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.renaissance-baroque.view",
+          "to": "maxim.writers-poets.renaissance-baroque.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "writers-poets",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.writers-poets.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-renaissance-baroque.json",
-            "module": "writers-poets",
+            "guide": "writers-poets/03-RENAISSANCE-BAROQUE.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-writers-poets-renaissance-baroque.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.source-corpus.pebble",
+          "to": "maxim.writers-poets.18th-19th-novels.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "writers-poets",
             "guide": "writers-poets/04-18TH-19TH-NOVELS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.writers-poets.18th-19th-novels.pebble",
+      "id": "maxim.writers-poets.18th-19th-novels.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.18th-19th-novels.view",
+          "to": "maxim.writers-poets.18th-19th-novels.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "writers-poets",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.writers-poets.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-18th-19th-novels.json",
-            "module": "writers-poets",
+            "guide": "writers-poets/04-18TH-19TH-NOVELS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-writers-poets-18th-19th-novels.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.source-corpus.pebble",
+          "to": "maxim.writers-poets.russian-literature.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "writers-poets",
             "guide": "writers-poets/05-RUSSIAN-LITERATURE.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.writers-poets.russian-literature.pebble",
+      "id": "maxim.writers-poets.russian-literature.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.russian-literature.view",
+          "to": "maxim.writers-poets.russian-literature.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "writers-poets",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.writers-poets.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-russian-literature.json",
-            "module": "writers-poets",
+            "guide": "writers-poets/05-RUSSIAN-LITERATURE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-writers-poets-russian-literature.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.source-corpus.pebble",
+          "to": "maxim.writers-poets.literary-modernism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "writers-poets",
             "guide": "writers-poets/06-MODERNISM.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.writers-poets.literary-modernism.pebble",
+      "id": "maxim.writers-poets.literary-modernism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.literary-modernism.view",
+          "to": "maxim.writers-poets.literary-modernism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "writers-poets",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.writers-poets.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-literary-modernism.json",
-            "module": "writers-poets",
+            "guide": "writers-poets/06-MODERNISM.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-writers-poets-literary-modernism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.source-corpus.pebble",
+          "to": "maxim.writers-poets.poetry-traditions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "writers-poets",
             "guide": "writers-poets/07-POETRY-TRADITIONS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.writers-poets.poetry-traditions.pebble",
+      "id": "maxim.writers-poets.poetry-traditions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.poetry-traditions.view",
+          "to": "maxim.writers-poets.poetry-traditions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "writers-poets",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.writers-poets.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-poetry-traditions.json",
-            "module": "writers-poets",
+            "guide": "writers-poets/07-POETRY-TRADITIONS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-writers-poets-poetry-traditions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.source-corpus.pebble",
+          "to": "maxim.writers-poets.20th-century-world.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "writers-poets",
             "guide": "writers-poets/08-20TH-CENTURY-WORLD.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.writers-poets.20th-century-world.pebble",
+      "id": "maxim.writers-poets.20th-century-world.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.20th-century-world.view",
+          "to": "maxim.writers-poets.20th-century-world.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "writers-poets",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.writers-poets.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-20th-century-world.json",
-            "module": "writers-poets",
+            "guide": "writers-poets/08-20TH-CENTURY-WORLD.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-writers-poets-20th-century-world.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.source-corpus.pebble",
+          "to": "maxim.writers-poets.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "writers-poets",
             "guide": "writers-poets/09-CONTEMPORARY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.writers-poets.contemporary.pebble",
+      "id": "maxim.writers-poets.contemporary.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.writers-poets.contemporary.view",
+          "to": "maxim.writers-poets.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "writers-poets",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.writers-poets.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-writers-poets-contemporary.json",
-            "module": "writers-poets",
+            "guide": "writers-poets/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-writers-poets-contemporary.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

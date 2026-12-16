@@ -226,6 +226,8 @@ approximate a universal visual basis (Gabor-like), so they need not be relearned
 
 ## Layer 6: Vision Transformers — Attention Instead of Convolution
 
+The original Vision Transformer maps fixed-size image patches to a sequence of embeddings, adds positional information, and processes the sequence with a Transformer encoder [@dosovitskiy-vit, section 3.1].
+
 The Vision Transformer (ViT, 2020) discarded convolution entirely: split the image into
 patches, embed each as a token, and run a standard transformer encoder. Self-attention
 lets every patch interact with every other patch directly — a global receptive field from

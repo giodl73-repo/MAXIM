@@ -49,6 +49,8 @@ The spectrum is real — most industrial adoption lives in the middle, not at th
 
 ## The Three Pillars
 
+Lamport’s TLA+ account illustrates how a formal specification can serve as input to both model checking and mathematical proof [@lamport-tla-verifying].
+
 Every formal method concerns itself with some combination of three activities:
 
 ```

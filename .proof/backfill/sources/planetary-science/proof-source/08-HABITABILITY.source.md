@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-HABITABILITY.md or promote .proof/backfill/sources/planetary-science/proof-source/08-HABITABILITY.source.md after review"
 proof_original: "08-HABITABILITY.md"
+proof_repair_command: "proof backfill 08-HABITABILITY.md --output-source .proof/backfill/sources/planetary-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ Habitability as a scientific concept is sharply defined: conditions permitting l
 ---
 
 ## The Habitable Zone: Definition
+
+A star’s habitable zone is the range of orbital distances where a rocky planet with a suitable atmosphere could sustain surface liquid water [@planet-nasa-habitable].
 
 ### Classical HZ (Kopparapu et al. 2013)
 

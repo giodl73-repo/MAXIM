@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-FATS.md or promote .proof/backfill/sources/nutrition/proof-source/03-FATS.source.md after review"
 proof_original: "03-FATS.md"
+proof_repair_command: "proof backfill 03-FATS.md --output-source .proof/backfill/sources/nutrition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -89,6 +92,8 @@ POLYUNSATURATED (≥2 double bonds):
 ---
 
 ## Saturated Fatty Acids (SFA)
+
+Saturated fatty acids have no carbon–carbon double bonds [@nut-who-sfa].
 
 ```
 SATURATED FATTY ACIDS — CHAIN LENGTH MATTERS:

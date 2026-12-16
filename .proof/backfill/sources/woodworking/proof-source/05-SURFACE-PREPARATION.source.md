@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SURFACE-PREPARATION.md or promote .proof/backfill/sources/woodworking/proof-source/05-SURFACE-PREPARATION.source.md after review"
 proof_original: "05-SURFACE-PREPARATION.md"
+proof_repair_command: "proof backfill 05-SURFACE-PREPARATION.md --output-source .proof/backfill/sources/woodworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Surface Preparation: Flattening, Planing, Scraping, Sanding
 
 ## The Big Picture
+
+Wood species differ in how readily sanding produces a surface free of scratches and raised fibers [@woodworking-source-05].
 
 Surface preparation is the bridge between raw stock and finishing. The goal is a surface that is flat, smooth, and scratch-free — in that order. Getting the order wrong (sanding before flattening, or finishing before removing machine marks) produces work that looks poor under any finish. Every finish amplifies surface defects.
 

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/pathology/05-neoplasia-carcinogenesis-and-tumor-biology.source-record.md
 canonical_path: .proof/backfill/sources/pathology/05-neoplasia-carcinogenesis-and-tumor-biology.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:pathology:05-neoplasia-carcinogenesis-and-tumor-biology]
 concepts: [neoplasia-autonomy, differentiation-anaplasia, nomenclature-principles, hallmarks-of-cancer, carcinogenesis, invasion-metastasis]
 root_concepts: [neoplasia]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

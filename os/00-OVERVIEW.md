@@ -60,6 +60,8 @@ updated: null
 
 ## Kernel Architecture Taxonomy
 
+Apple describes XNU as a hybrid kernel that combines Mach, BSD components, and the I/O Kit driver framework [@os-apple-xnu].
+
 ```
 MONOLITHIC                    HYBRID                      MICROKERNEL
 ─────────────                 ─────────────               ─────────────

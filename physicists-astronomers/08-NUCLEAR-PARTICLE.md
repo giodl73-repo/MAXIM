@@ -123,6 +123,8 @@ meaningful sense (though not fission).
 
 ## James Chadwick (1891–1974)
 
+Chadwick’s Nobel lecture recounts how measurements of recoil from the radiation emitted by beryllium supported a neutral particle with a mass close to the proton’s [@chadwickNobelNeutron].
+
 ### Who He Was
 
 British physicist, student of Rutherford. Nobel Prize 1935.

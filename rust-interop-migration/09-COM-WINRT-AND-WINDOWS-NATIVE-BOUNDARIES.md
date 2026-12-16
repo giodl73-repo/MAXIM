@@ -115,6 +115,8 @@ proper generated or explicitly defined COM implementation.
 
 ## Apartments, Marshaling, and Callbacks
 
+A single-threaded COM apartment has one thread, and COM marshals calls between apartments as required. Treat the apartment as part of the contract before passing an interface to another thread [@windowsComApartments].
+
 COM threading is not merely "thread-safe or not." An STA object is associated
 with an apartment and often relies on message dispatch; an MTA object may be
 called concurrently. Interface pointers crossing apartments may require COM

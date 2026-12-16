@@ -39,9 +39,10 @@
       "rope-cordage/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-rope-cordage-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-rope-cordage-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-rope-cordage-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-rope-cordage-source-corpus.mdport.json",
+    "mdport_pack_sections": 113,
     "guide_packs": [
       ".mdport/packs/maxim-rope-cordage-overview.mdport.json",
       ".mdport/packs/maxim-rope-cordage-fiber-materials.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-rope-cordage-industrial-use.mdport.json",
       ".mdport/packs/maxim-rope-cordage-modern-synthetics.mdport.json"
     ],
+    "guide_pack_sections": {
+      "rope-cordage/00-OVERVIEW.md": 9,
+      "rope-cordage/01-FIBER-MATERIALS.md": 20,
+      "rope-cordage/02-SPINNING-TWISTING.md": 11,
+      "rope-cordage/03-BRAIDING-PLAITING.md": 13,
+      "rope-cordage/04-ROPE-PROPERTIES.md": 11,
+      "rope-cordage/05-KNOTS-SPLICES.md": 11,
+      "rope-cordage/06-HISTORICAL-CORDAGE.md": 9,
+      "rope-cordage/07-MARINE-APPLICATIONS.md": 9,
+      "rope-cordage/08-INDUSTRIAL-USE.md": 10,
+      "rope-cordage/09-MODERN-SYNTHETICS.md": 10
+    },
     "fletch_registry": ".fletch/registries/maxim-rope-cordage-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

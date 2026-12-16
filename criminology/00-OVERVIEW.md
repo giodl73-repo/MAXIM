@@ -130,6 +130,8 @@ POLICY EVALUATION
 
 ## Crime Measurement: The Dark Figure Problem
 
+The National Crime Victimization Survey captures incidents within its survey scope whether or not victims reported them to police. Law enforcement data reflect crimes reported to and recorded by police [@bjs-crime-measures].
+
 ```
 +----------------------------------------------------------+
 |                  CRIME ICEBERG                           |

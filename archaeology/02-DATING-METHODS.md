@@ -47,6 +47,8 @@ TWO TYPES:
 
 ## Radiocarbon Dating (¹⁴C)
 
+A radiocarbon measurement must be calibrated to estimate calendar age. Changes in atmospheric radiocarbon can yield uneven or multiple plausible calendar ranges from one measurement [@historicEnglandRadiocarbon].
+
 The most widely used absolute dating method in archaeology.
 
 ### The Physics

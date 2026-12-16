@@ -82,6 +82,8 @@ maximal speed — the optimizer sees through the abstraction. This is the defaul
 
 ## Dynamic Dispatch: Trait Objects (`dyn`)
 
+A pointer to a trait object carries a pointer to the underlying value and a vtable used for dynamic method dispatch [@rustRefTraitObjects].
+
 A **trait object** `dyn Trait` erases the concrete type and dispatches through
 vtable metadata at runtime. Because the value's size is not known at compile
 time, trait objects live behind a pointer: `&dyn Trait`, `Box<dyn Trait>`,

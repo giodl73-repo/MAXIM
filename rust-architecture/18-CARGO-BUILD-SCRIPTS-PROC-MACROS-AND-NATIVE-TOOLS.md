@@ -60,6 +60,8 @@ protocol is the stable bridge into the Rust build.
 
 ## Build Scripts: The Stable Stdout Protocol
 
+Cargo reads directives emitted on a build script's standard output. The order of emitted instructions can affect the order of arguments passed to the linker [@cargoBuildScripts].
+
 A `build.rs` file is compiled for the host and run before the package's normal
 targets. It communicates with Cargo by printing directives to stdout. Modern
 Cargo accepts the `cargo::` prefix; older Cargo used `cargo:`. The protocol is a

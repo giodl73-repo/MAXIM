@@ -52,6 +52,8 @@ Egyptian hieroglyphs: among earliest uses = temple offering records
 
 ## Mesopotamia: The Beer and Bread Civilization
 
+The Old Babylonian tablet YBC 4644 preserves written cooking recipes. It is one of three Old Babylonian culinary manuscripts identified in Yale’s collection by the Cuneiform Digital Library Initiative [@cdli-babylonian-cookbook].
+
 ### Beer as Nutritional Infrastructure
 
 Mesopotamian beer (Sumerian *kaş*, Akkadian *šikaru*) was not recreational. It was:

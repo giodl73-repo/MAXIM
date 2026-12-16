@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The Space Shuttle returned its orbiter for reuse while discarding the external tank on each flight [@space-exploration-source-04].
+
 Reusable rockets represent the same paradigm shift in space access that reusable aircraft represented for commercial aviation. The key insight: propellant costs are tiny compared to hardware costs; if you can recover and reuse hardware, launch costs collapse. SpaceX demonstrated this definitively with Falcon 9.
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Labels such as rationalist and empiricist can describe a philosopher's approach in one area of inquiry without capturing their methods in another [@philosophers-thinkers-source-00].
+
 Philosophy is not one discipline — it is several that share a method: rigorous argument about fundamental questions. The fields split roughly into:
 
 ```

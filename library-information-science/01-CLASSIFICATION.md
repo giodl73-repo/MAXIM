@@ -66,6 +66,8 @@ shelving system.
 
 ## Dewey Decimal Classification (DDC, 1876)
 
+Dewey organizes knowledge into ten main classes, each subdivided into divisions and sections [@lis-oclc-ddc].
+
 Melvil Dewey's insight: use the **decimal fraction** as the notation so the scheme
 is infinitely subdividable. The top level is exactly **10 main classes**; each
 splits into 10 divisions, each into 10 sections — a base-10 tree where the digits

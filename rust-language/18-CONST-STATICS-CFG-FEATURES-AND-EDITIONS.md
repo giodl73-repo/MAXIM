@@ -52,6 +52,8 @@ exists in this build, computed how, for which platform, on which compiler."
 
 ## `const` vs `static`
 
+A static represents an allocation, and references to that static refer to the same allocation. This matters when shared identity is part of the design [@rustRefStatic].
+
 Both are compile-time-initialized, but they differ in identity:
 
 | Property | `const` | `static` |

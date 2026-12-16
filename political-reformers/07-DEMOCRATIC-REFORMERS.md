@@ -65,6 +65,8 @@ updated: null
 
 ## Franklin Delano Roosevelt (1882–1945)
 
+Roosevelt signed the Social Security Act in 1935, establishing a federal old-age benefit system and providing for a federal-state unemployment compensation system [@reform-nara-ssa].
+
 ### The Crisis
 
 By 1932, US unemployment stood at 25%. Banks had failed by the thousands. Hoover's response — laissez-faire, balanced budgets, no federal relief — had made things worse. In Europe, economic crisis was producing fascism (Mussolini in power since 1922; Hitler chancellor January 1933). The structural question: could liberal democracy respond to mass unemployment without becoming either communist or fascist?

@@ -53,6 +53,8 @@ trajectories the arrows demand.
 
 ## The 1D Case: Phase Lines
 
+For a scalar autonomous flow, the sign of the vector field determines the direction of motion between equilibria. Comparing the arrows on either side shows whether nearby trajectories approach or leave an isolated equilibrium [@strogatz-nonlinear-dynamics, chapter 2].
+
 In one dimension `x' = f(x)`, the phase space is a line and the analysis is complete and exact —
 no eigenvalues needed yet. You read everything off the sign of `f`.
 

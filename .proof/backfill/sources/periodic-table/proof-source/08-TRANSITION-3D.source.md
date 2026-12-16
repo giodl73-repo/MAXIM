@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-TRANSITION-3D.md or promote .proof/backfill/sources/periodic-table/proof-source/08-TRANSITION-3D.source.md after review"
 proof_original: "08-TRANSITION-3D.md"
+proof_repair_command: "proof backfill 08-TRANSITION-3D.md --output-source .proof/backfill/sources/periodic-table/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ TRANSITION METAL DEFINITION:
 ---
 
 ## Why d Orbitals Change Everything
+
+IUPAC classifies an element as a transition element if its atom has an incomplete d subshell or it can form cations with an incomplete d subshell [@pt-iupac-transition].
 
 ```
 d-ORBITAL SET IN AN OCTAHEDRAL FIELD (Crystal Field Theory):

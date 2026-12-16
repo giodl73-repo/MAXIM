@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-COMPILER-SEMANTICS.md or promote .proof/backfill/sources/programming-language-theory/proof-source/08-COMPILER-SEMANTICS.source.md after review"
 proof_original: "08-COMPILER-SEMANTICS.md"
+proof_repair_command: "proof backfill 08-COMPILER-SEMANTICS.md --output-source .proof/backfill/sources/programming-language-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ Compiler semantics is about what it means for a compiler to be *correct* — and
 ---
 
 ## 1. CompCert: The Verified C Compiler
+
+CompCert’s semantic preservation theorem relates the observable behavior of successfully compiled target code to that of the source program, with guarantees qualified by the source semantics [@plt-compcert-manual].
 
 Xavier Leroy et al. (INRIA), formalized in Coq:
 

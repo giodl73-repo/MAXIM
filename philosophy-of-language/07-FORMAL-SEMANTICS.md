@@ -48,6 +48,8 @@ For TCS background: Montague grammar IS typed lambda calculus applied to natural
 
 ## Compositionality
 
+Compositionality holds that the meaning of a complex expression is determined by its structure and the meanings of its parts [@sepCompositionality].
+
 The foundational principle, going back to Frege.
 
 ```

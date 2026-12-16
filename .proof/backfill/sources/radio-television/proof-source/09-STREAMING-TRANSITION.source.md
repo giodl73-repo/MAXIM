@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-STREAMING-TRANSITION.md or promote .proof/backfill/sources/radio-television/proof-source/09-STREAMING-TRANSITION.source.md after review"
 proof_original: "09-STREAMING-TRANSITION.md"
+proof_repair_command: "proof backfill 09-STREAMING-TRANSITION.md --output-source .proof/backfill/sources/radio-television/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -71,6 +74,8 @@ PHASE 4: CONSOLIDATION + PROFITABILITY PRESSURE (2023+)
 ---
 
 ## Netflix: The Pivot Company
+
+Netflix introduced an online viewing feature for subscribers in 2007 while continuing to operate its DVD-by-mail service [@rtv-netflix-2007].
 
 ```
 NETFLIX HISTORY: THREE DISTINCT BUSINESS MODELS

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The common cold is a viral illness of the upper respiratory tract [@disease-source-02].
+
 Viruses are obligate intracellular parasites — they have no metabolism of their own,
 no ribosomes, and cannot reproduce outside a host cell. They are not alive in the
 traditional sense; they are sophisticated nucleic acid delivery systems with protein

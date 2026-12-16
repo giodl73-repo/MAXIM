@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MECHANISM-DESIGN.md or promote .proof/backfill/sources/economics/proof-source/03-MECHANISM-DESIGN.source.md after review"
 proof_original: "03-MECHANISM-DESIGN.md"
+proof_repair_command: "proof backfill 03-MECHANISM-DESIGN.md --output-source .proof/backfill/sources/economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ REVELATION PRINCIPLE:
 ---
 
 ## Revelation Principle
+
+Myerson’s auction formulation shows that outcomes from a Bayesian equilibrium of an auction can be reproduced by a direct mechanism in which reporting one’s type truthfully is itself an equilibrium [@myerson1981-auction].
 
 ```
 DIRECT MECHANISM: agents report their types; mechanism implements outcome

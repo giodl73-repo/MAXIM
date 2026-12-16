@@ -136,6 +136,8 @@ The Massive Open Online Course (MOOC) revolution (2012) promised to democratize 
 
 ## The Completion Crisis
 
+Reich and Ruipérez-Valiente found that low completion rates persisted in Harvard and MIT courses on edX over the six years they studied. That finding is specific to their course sample and time period [@reich-ruiperez-mooc-pivot].
+
 ### The Numbers
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## Plain, Twill, Satin, Pile, Jacquard — The Grammar of Woven Fabric
 
+Plain weave alternates over and under at successive crossings, giving it more interlacings than the basic twill and satin structures [@textiles-source-06].
+
 ```
 WEAVE STRUCTURE TAXONOMY
 

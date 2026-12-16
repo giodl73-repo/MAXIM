@@ -6,6 +6,8 @@
 
 ## Purpose
 
+PhyloPic provides reusable silhouettes of living and extinct organisms under Creative Commons licenses [@naturalis-wave-00].
+
 The reference library's 52 volumes describe the living world in text, tables, and ASCII diagrams. Naturalis is the visual companion — organism silhouettes for atlas maps, and illustrated plates for identification and beauty.
 
 Two layers:

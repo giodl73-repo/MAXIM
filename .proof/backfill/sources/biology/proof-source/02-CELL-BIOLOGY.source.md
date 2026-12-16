@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CELL-BIOLOGY.md or promote .proof/backfill/sources/biology/proof-source/02-CELL-BIOLOGY.source.md after review"
 proof_original: "02-CELL-BIOLOGY.md"
+proof_repair_command: "proof backfill 02-CELL-BIOLOGY.md --output-source .proof/backfill/sources/biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -89,6 +92,11 @@ Mitochondria = distributed power plant with event sourcing
 ## Cell Membrane
 
 ### Lipid Bilayer
+
+Phospholipids form a bilayer with their water-attracting heads facing
+the surrounding fluid and their hydrophobic tails facing inward.
+Proteins and other components contribute to the membrane's fluid
+mosaic structure [@openstaxBioMembranes, Phospholipids].
 
 ```
 PHOSPHOLIPID STRUCTURE:

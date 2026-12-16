@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SYSTEMATICS.md or promote .proof/backfill/sources/ornithology/proof-source/03-SYSTEMATICS.source.md after review"
 proof_original: "03-SYSTEMATICS.md"
+proof_repair_command: "proof backfill 03-SYSTEMATICS.md --output-source .proof/backfill/sources/ornithology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -133,6 +136,10 @@ FAMILIES:
 ---
 
 ## Neoaves: The Major Radiation
+
+Family-level genome comparisons have clarified many Neoavian relationships.
+Some early branches still vary among analyses of different genomic regions
+and datasets [@stiller2024AvianFamilies].
 
 ### Columbimorphae
 

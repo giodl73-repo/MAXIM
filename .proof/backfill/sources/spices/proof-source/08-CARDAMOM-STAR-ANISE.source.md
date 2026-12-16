@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CARDAMOM-STAR-ANISE.md or promote .proof/backfill/sources/spices/proof-source/08-CARDAMOM-STAR-ANISE.source.md after review"
 proof_original: "08-CARDAMOM-STAR-ANISE.md"
+proof_repair_command: "proof backfill 08-CARDAMOM-STAR-ANISE.md --output-source .proof/backfill/sources/spices/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cardamom & Star Anise — Pods, Shikimic Acid, and the Tamiflu Supply Chain
 
 ## The Big Picture
+
+The green cardamom pod is a fruit capsule with three internal compartments [@spices-source-08].
 
 ```
 +------------------------------------------------------------------+

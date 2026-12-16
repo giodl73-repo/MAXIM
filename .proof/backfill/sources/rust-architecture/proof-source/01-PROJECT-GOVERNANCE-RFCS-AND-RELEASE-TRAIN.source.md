@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PROJECT-GOVERNANCE-RFCS-AND-RELEASE-TRAIN.md or promote .proof/backfill/sources/rust-architecture/proof-source/01-PROJECT-GOVERNANCE-RFCS-AND-RELEASE-TRAIN.source.md after review"
 proof_original: "01-PROJECT-GOVERNANCE-RFCS-AND-RELEASE-TRAIN.md"
+proof_repair_command: "proof backfill 01-PROJECT-GOVERNANCE-RFCS-AND-RELEASE-TRAIN.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/01-PROJECT-GOVERNANCE-RFCS-AND-RELEASE-TRAIN.md
 canonical_path: rust-architecture/01-PROJECT-GOVERNANCE-RFCS-AND-RELEASE-TRAIN.md
-backsource_ids: [proof-backfill:rust-architecture:01-project-governance-release-train]
+backsource_ids: [proof-backfill:rust-architecture:01-project-governance-release-train, git-history:rust-architecture:01-project-governance-release-train]
 concepts: [rust governance, rfc process, editions, release channels, stability, compatibility]
 root_concepts: [rust governance]
 index_roles: [guide, root-concept]
@@ -103,6 +106,8 @@ The Reference and edition/RFC process are the public language authority. `rustc`
 ---
 
 ## RFCs, Feature Gates, and Stabilization
+
+Rust's RFC process records community review of substantial proposed changes. An accepted RFC can guide implementation while the feature's implementation and release status must be checked separately [@rustRfcProcess].
 
 The Rust RFC process is a funnel, not a queue of guaranteed work. A substantial design starts as a pull request against `rust-lang/rfcs`, receives public discussion, and enters a **final comment period** when the owning team believes the disposition is clear. Team sign-off and "disposition merge" merge the RFC text. That still means: accepted direction, not shipped feature.
 

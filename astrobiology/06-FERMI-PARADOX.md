@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+A null result depends on where and how a survey looked. The
+cosmic-haystack model treats coverage as multidimensional, including
+factors such as sky position, frequency, and sensitivity.
+[@wrightSetiHaystack].
+
 ```
 +-----------------------------------------------------------------------+
 |                    THE FERMI PARADOX                                  |

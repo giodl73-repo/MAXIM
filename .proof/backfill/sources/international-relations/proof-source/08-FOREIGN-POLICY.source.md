@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-FOREIGN-POLICY.md or promote .proof/backfill/sources/international-relations/proof-source/08-FOREIGN-POLICY.source.md after review"
 proof_original: "08-FOREIGN-POLICY.md"
+proof_repair_command: "proof backfill 08-FOREIGN-POLICY.md --output-source .proof/backfill/sources/international-relations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ FOREIGN POLICY ANALYSIS — LEVELS AND MODELS
 ---
 
 ## Graham Allison: Essence of Decision
+
+Allison examines the Cuban Missile Crisis through three models of decision-making: rational policy, organizational processes, and bureaucratic politics [@ir-allison-models].
 
 Graham Allison (*Essence of Decision: Explaining the Cuban Missile Crisis*, 1971; revised with Zelikow 1999) applied three analytical lenses to the Cuban Missile Crisis.
 

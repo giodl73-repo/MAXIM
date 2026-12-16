@@ -41,9 +41,10 @@
       "pathology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-pathology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-pathology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-pathology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-pathology-source-corpus.mdport.json",
+    "mdport_pack_sections": 176,
     "guide_packs": [
       ".mdport/packs/maxim-pathology-overview.mdport.json",
       ".mdport/packs/maxim-pathology-cell-injury-adaptation-and-death.mdport.json",
@@ -58,6 +59,20 @@
       ".mdport/packs/maxim-pathology-diagnosis-pattern-recognition-and-reporting.mdport.json",
       ".mdport/packs/maxim-pathology-quality-error-and-the-diagnostic-laboratory-as-system.mdport.json"
     ],
+    "guide_pack_sections": {
+      "pathology/00-OVERVIEW.md": 12,
+      "pathology/01-CELL-INJURY-ADAPTATION-AND-DEATH.md": 15,
+      "pathology/02-INFLAMMATION-AND-TISSUE-REPAIR.md": 15,
+      "pathology/03-HEMODYNAMIC-DISORDERS-THROMBOSIS-AND-SHOCK.md": 15,
+      "pathology/04-IMMUNOPATHOLOGY-AND-TISSUE-INJURY.md": 12,
+      "pathology/05-NEOPLASIA-CARCINOGENESIS-AND-TUMOR-BIOLOGY.md": 15,
+      "pathology/06-GENETIC-DEVELOPMENTAL-AND-METABOLIC-PATHOLOGY.md": 13,
+      "pathology/07-ENVIRONMENTAL-NUTRITIONAL-AND-TOXIC-INJURY.md": 13,
+      "pathology/08-LABORATORY-MEDICINE.md": 14,
+      "pathology/09-ANATOMIC-PATHOLOGY-TECHNIQUE.md": 15,
+      "pathology/10-DIAGNOSIS-PATTERN-RECOGNITION-AND-REPORTING.md": 20,
+      "pathology/11-QUALITY-ERROR-AND-THE-DIAGNOSTIC-LABORATORY-AS-SYSTEM.md": 17
+    },
     "fletch_registry": ".fletch/registries/maxim-pathology-source-corpus.json"
   },
   "source_custody": {
@@ -66,7 +81,7 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "PROOF literal backfill is recorded for all 12 guides; Git provenance is recorded for 0 guides and pending for 12.",
+      "PROOF literal backfill is recorded for all 12 guides; Git provenance is recorded for 12 guides and pending for 0.",
       "All 12 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
@@ -198,7 +213,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

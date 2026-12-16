@@ -77,6 +77,8 @@ QUERY EXECUTION PIPELINE (what happens after you press F5 / submit the query):
 
 ## 1. SQL in 2024 vs SQL in 2000
 
+A window function can compute over related rows while retaining an output row for each input row [@ql-postgres-window].
+
 ```
 SQL Server 2000 era (your baseline)          What was added since
 ─────────────────────────────────────────    ──────────────────────────────────────────

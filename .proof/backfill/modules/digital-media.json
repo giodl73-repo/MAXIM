@@ -39,9 +39,10 @@
       "digital-media/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-digital-media-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-digital-media-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-digital-media-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-digital-media-source-corpus.mdport.json",
+    "mdport_pack_sections": 127,
     "guide_packs": [
       ".mdport/packs/maxim-digital-media-overview.mdport.json",
       ".mdport/packs/maxim-digital-media-web-writing.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-digital-media-misinformation.mdport.json",
       ".mdport/packs/maxim-digital-media-future-trends.mdport.json"
     ],
+    "guide_pack_sections": {
+      "digital-media/00-OVERVIEW.md": 11,
+      "digital-media/01-WEB-WRITING.md": 12,
+      "digital-media/02-SOCIAL-PLATFORMS.md": 12,
+      "digital-media/03-CONTENT-STRATEGY.md": 11,
+      "digital-media/04-UX-WRITING.md": 15,
+      "digital-media/05-SEARCH-ALGORITHMS.md": 13,
+      "digital-media/06-ATTENTION-ECONOMY.md": 12,
+      "digital-media/07-DIGITAL-STORYTELLING.md": 15,
+      "digital-media/08-MISINFORMATION.md": 13,
+      "digital-media/09-FUTURE-TRENDS.md": 13
+    },
     "fletch_registry": ".fletch/registries/maxim-digital-media-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PORTFOLIO-THEORY.md or promote .proof/backfill/sources/finance/proof-source/01-PORTFOLIO-THEORY.source.md after review"
 proof_original: "01-PORTFOLIO-THEORY.md"
+proof_repair_command: "proof backfill 01-PORTFOLIO-THEORY.md --output-source .proof/backfill/sources/finance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -78,6 +81,8 @@ HISTORICAL ARC:
 ---
 
 ## Returns and Risk Basics
+
+Portfolio variance depends on the weights and variances of the individual assets and on how their returns move together, as measured by covariance [@markowitz-nobel-portfolio-theory].
 
 ```
 RETURN DEFINITIONS:

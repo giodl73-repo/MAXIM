@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SUSTAINABILITY.md or promote .proof/backfill/sources/industrial-design/proof-source/07-SUSTAINABILITY.source.md after review"
 proof_original: "07-SUSTAINABILITY.md"
+proof_repair_command: "proof backfill 07-SUSTAINABILITY.md --output-source .proof/backfill/sources/industrial-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ product's environmental impact, so design is where sustainability either happens
 ---
 
 ## Planned Obsolescence: History and Forms
+
+The EU ecodesign framework identifies premature obsolescence as an issue and provides for product requirements that can address durability and repairability [@eu-ecodesign-2024].
 
 **Definition:** Designing products to fail, go out of fashion, or become technically superseded
 within a planned timeframe, generating replacement purchases.

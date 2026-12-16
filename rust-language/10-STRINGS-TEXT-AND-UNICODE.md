@@ -79,6 +79,8 @@ must allocate a modified copy.
 
 ## Why You Cannot Index a String
 
+A byte range used to slice a `str` must start and end at UTF-8 code point boundaries. Use `get` when the offsets may be invalid and you want an `Option` [@rustStdStr].
+
 `s[3]` does not compile. Two reasons: (1) UTF-8 is variable-width, so byte offset
 3 might land in the middle of a multi-byte character, and (2) integer indexing
 implies O(1), but finding the Nth *character* is O(n). Rust refuses to hide

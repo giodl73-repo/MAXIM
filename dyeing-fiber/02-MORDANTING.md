@@ -48,6 +48,8 @@ MORDANT COORDINATION CHEMISTRY
 
 ## The Five Classic Mordants
 
+Alum, ferrous sulfate, and copper sulfate are examples of textile mordants. The mordant can change the resulting color as well as help bind the dye to the fiber [@mfa-mordant].
+
 ### Alum (Potassium Aluminium Sulfate)
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-WOOD-STAINS.md or promote .proof/backfill/sources/coatings/proof-source/03-WOOD-STAINS.source.md after review"
 proof_original: "03-WOOD-STAINS.md"
+proof_repair_command: "proof backfill 03-WOOD-STAINS.md --output-source .proof/backfill/sources/coatings/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -79,6 +82,8 @@ PURPOSE OF STAINING WOOD:
 ---
 
 ## Penetrating Stains (No Surface Film)
+
+The USDA Wood Handbook distinguishes finishes intended to penetrate the wood surface from finishes that protect it with a film. A stain can belong to either group depending on its formulation [@usda-finishing-wood, chapter 16 Exterior Wood Finishes].
 
 ### How They Work
 

@@ -71,6 +71,8 @@ Adhocracy                   High (expert)  Low              Low (mutual adjustme
 
 ## Mintzberg's Organizational Configurations
 
+Mintzberg’s five configurations include the simple structure, machine bureaucracy, professional bureaucracy, divisionalized form, and adhocracy [@ob-mintzberg-structure].
+
 ```
 MINTZBERG'S FIVE (PLUS TWO) CONFIGURATIONS
 ============================================

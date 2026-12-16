@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-TEMPORAL-LOGIC.md or promote .proof/backfill/sources/logic/proof-source/07-TEMPORAL-LOGIC.source.md after review"
 proof_original: "07-TEMPORAL-LOGIC.md"
+proof_repair_command: "proof backfill 07-TEMPORAL-LOGIC.md --output-source .proof/backfill/sources/logic/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,10 @@ automatically verifies whether a finite-state system satisfies a temporal specif
 ## Linear Temporal Logic (LTL)
 
 ### Intended Semantics
+
+Along a trace, “always” requires a formula to hold at the current
+position and every later position. “Eventually” requires it to hold at
+least once from the current position onward [@cambridgeLtlNotes, Lecture 8].
 
 LTL formulas are evaluated over **infinite sequences** (traces) of states:
 

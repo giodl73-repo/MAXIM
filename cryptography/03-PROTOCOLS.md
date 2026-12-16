@@ -21,6 +21,8 @@ updated: null
 
 ## TLS 1.3, SSH, Signal Protocol, Noise Framework, Key Management
 
+TLS 1.3 provides server authentication and protects application traffic for confidentiality and integrity [@net-rfc8446].
+
 ---
 
 ## Big Picture: Protocol Composition

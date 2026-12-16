@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Pressure testing helps assess duct leakage. Sealing addresses air loss, while insulation limits heat transfer through the duct walls [@doe-hvac-energy-renovations].
+
 A properly designed, correctly sized, well-sealed duct system is the unsung variable
 in HVAC performance. Industry studies consistently find that typical existing US residential
 ductwork leaks 20–30% of conditioned air into unconditioned attics and crawlspaces — energy

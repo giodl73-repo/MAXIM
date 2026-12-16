@@ -82,6 +82,8 @@ This layering explains apparently contradictory observations: deleting `target/d
 
 ## The Red-Green Algorithm
 
+When a dependency changes, a query can rerun and still be marked green if its output fingerprint matches the prior result [@rustcIncremental].
+
 ```
 Previous build saved:
     query node -> fingerprint(result)

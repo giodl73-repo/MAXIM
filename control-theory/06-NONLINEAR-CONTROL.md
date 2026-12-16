@@ -118,6 +118,8 @@ NOTE: All of this is specific to 2D. In 3D+: chaos is possible (Lorenz).
 
 ## Lyapunov Stability Theory
 
+A positive-definite Lyapunov function with a nonpositive derivative along trajectories can establish stability near an equilibrium. A strictly negative derivative away from that equilibrium yields asymptotic stability locally under the usual smoothness assumptions [@tedrake-lyapunov].
+
 ### Stability Definitions
 
 ```

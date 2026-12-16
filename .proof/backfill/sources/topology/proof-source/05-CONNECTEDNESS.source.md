@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CONNECTEDNESS.md or promote .proof/backfill/sources/topology/proof-source/05-CONNECTEDNESS.source.md after review"
 proof_original: "05-CONNECTEDNESS.md"
+proof_repair_command: "proof backfill 05-CONNECTEDNESS.md --output-source .proof/backfill/sources/topology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -81,6 +84,8 @@ Cantor set: totally disconnected + compact + perfect (no isolated points).
 ---
 
 ## Path-Connected Spaces
+
+Every path-connected space is connected. If a separation existed, a path joining points on opposite sides would pull it back to a separation of the interval [@leinsterGeneralTopology, §C3].
 
 ```
 PATH: A continuous map γ: [0,1] → X. Start γ(0), end γ(1).

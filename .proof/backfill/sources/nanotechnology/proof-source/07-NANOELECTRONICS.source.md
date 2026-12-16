@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-NANOELECTRONICS.md or promote .proof/backfill/sources/nanotechnology/proof-source/07-NANOELECTRONICS.source.md after review"
 proof_original: "07-NANOELECTRONICS.md"
+proof_repair_command: "proof backfill 07-NANOELECTRONICS.md --output-source .proof/backfill/sources/nanotechnology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Nanoelectronics: Transistor Limits, Single-Electron Devices, and Quantum Substrates
 
 ## The Big Picture
+
+Stacked nanosheet transistors place multiple horizontal channels inside a gate-all-around structure [@nanotechnology-source-08].
 
 Nanoelectronics tracks the consequence of scaling transistors to single-digit nanometers.
 Classical MOSFET operation breaks down. New device concepts emerge -- some implemented

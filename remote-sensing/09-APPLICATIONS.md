@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+NASA FIRMS distributes active-fire detections from MODIS and VIIRS observations [@remote-sensing-09].
+
 Remote sensing translates physical measurements (reflectance, backscatter, elevation, temperature) into actionable information about Earth systems. Each application domain uses a specific combination of sensor types, wavelengths, and processing algorithms tailored to the physical processes involved.
 
 ```

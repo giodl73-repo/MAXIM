@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-MARINE-APPLICATIONS.md or promote .proof/backfill/sources/rope-cordage/proof-source/07-MARINE-APPLICATIONS.source.md after review"
 proof_original: "07-MARINE-APPLICATIONS.md"
+proof_repair_command: "proof backfill 07-MARINE-APPLICATIONS.md --output-source .proof/backfill/sources/rope-cordage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Marine Rope Applications: Standing and Running Rigging, Mooring, Anchoring
 
 ## The Marine Rigging System
+
+Standing rigging supports the spars, while running rigging includes lines used to hoist or adjust sails [@rope-cordage-source-07].
 
 A sailing vessel's rope/wire system divides into two categories with different structural requirements: standing rigging (holds the mast static) and running rigging (controls sails and adjusts dynamically). These require opposite mechanical properties.
 

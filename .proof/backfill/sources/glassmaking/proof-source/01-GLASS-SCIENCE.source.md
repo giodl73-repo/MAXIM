@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-GLASS-SCIENCE.md or promote .proof/backfill/sources/glassmaking/proof-source/01-GLASS-SCIENCE.source.md after review"
 proof_original: "01-GLASS-SCIENCE.md"
+proof_repair_command: "proof backfill 01-GLASS-SCIENCE.md --output-source .proof/backfill/sources/glassmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -108,6 +111,11 @@ LEAD GLASS:
 ---
 
 ## Annealing
+
+The surface and interior of a hot glass object cool at different rates.
+Annealing allows stress to relax and controls subsequent cooling so that new
+temperature gradients do not leave excessive residual stress. Use a schedule
+appropriate to the glass and the thickness of the piece. [@cmogGlassFaq]
 
 ```
 ANNEALING — WHY AND HOW
@@ -324,8 +332,11 @@ MUSEUM GLASS DISEASE:
 **Random network ≠ liquid structure**:
 Glass has short-range order (SiO₄ tetrahedra are very regular) but no long-range periodicity. It's not completely random — the tetrahedra are well-defined; only how they connect lacks order. Calling it a liquid (even "frozen liquid") is misleading.
 
-**Tg vs Tm**:
-Crystalline materials have a sharp melting point (Tm) with a latent heat. Glass has Tg — a range over which viscosity changes, not a sharp transition. Soda-lime glass at 700°C is not "melted" — it's a very viscous fluid that can be pressed or drawn.
+**Glass transition and melting**:
+The glass transition describes a range over which the response of an amorphous
+material changes as it softens. A crystalline melting point describes a
+distinct equilibrium transition. Working temperatures depend on the glass
+composition and the viscosity required for the operation.
 
 **Annealing glass vs annealing metals**:
 Annealing in both cases involves controlled slow cooling, but the mechanism differs. Metal annealing relieves dislocations (defects in crystal lattice). Glass annealing relieves frozen-in viscoelastic stress. The principle (slow controlled cooling = lower stress) is similar but the physics differs.

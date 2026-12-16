@@ -59,6 +59,8 @@ this file is the animal-disease roster and the agent classes.
 
 ## Prions — Disease With No Genome
 
+Routine hand hygiene and cleaning are part of infection prevention in veterinary practices [@veterinary-medicine-source-03].
+
 Prions are the strangest agent: a misfolded version of a normal host protein (PrP) that
 induces neighboring normal proteins to misfold, accumulating until the brain becomes spongy.
 No nucleic acid, no immune response, no fever, no inflammation. Always fatal, long incubation.

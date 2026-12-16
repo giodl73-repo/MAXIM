@@ -43,6 +43,8 @@ updated: null
 
 ## Kraft Inequality
 
+The Kraft inequality characterizes which sets of lengths can be realized by a binary prefix code [@mit-information-theory-2010].
+
 For a uniquely decodable (UD) code with D-ary alphabet and codeword lengths l_1,...,l_n:
 
 $$\sum_{i=1}^n D^{-l_i} \leq 1$$

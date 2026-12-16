@@ -62,6 +62,8 @@ Here we map the process; there you get the biases.
 
 ## Needs and Motivation
 
+Motivation is one psychological influence on buying behavior, alongside perception, learning, beliefs, and attitudes [@mkt-os-buying].
+
 A purchase starts with a **need** — a gap between a desired and an actual state —
 that becomes a **motive** when it is aroused enough to drive action. The most
 cited (and most over-applied) organizing model is **Maslow's hierarchy of needs**.

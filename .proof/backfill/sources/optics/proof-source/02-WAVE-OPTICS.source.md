@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-WAVE-OPTICS.md or promote .proof/backfill/sources/optics/proof-source/02-WAVE-OPTICS.source.md after review"
 proof_original: "02-WAVE-OPTICS.md"
+proof_repair_command: "proof backfill 02-WAVE-OPTICS.md --output-source .proof/backfill/sources/optics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -121,7 +124,11 @@ Characterized by the Fresnel number N:
 
 ## Fraunhofer Diffraction
 
-Far-field diffraction pattern = Fourier transform of the aperture function.
+For coherent plane-wave illumination in the scalar far-field approximation,
+the diffracted field amplitude is proportional to the Fourier transform of
+the aperture transmission. The intensity is proportional to its squared
+magnitude [@mitWaveOptics]. A uniformly illuminated slit has its first minima where the
+path difference across its width is one wavelength [@openstaxOptics, §§4.1–4.2].
 
 ### Single Slit
 

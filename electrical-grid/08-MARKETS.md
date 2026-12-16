@@ -91,6 +91,8 @@ PRE-DEREGULATION (1990):              POST-DEREGULATION (2000+):
 
 ## ISOs and RTOs: The Market Operators
 
+In areas with organized wholesale markets, the grid operator schedules power in the day-ahead market and adjusts dispatch as conditions change in real time [@ferc-understanding-energy-markets].
+
 ```
 US ISO/RTO MAP:
 

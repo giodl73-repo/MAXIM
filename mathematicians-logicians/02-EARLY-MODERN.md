@@ -51,6 +51,8 @@ KEY INTELLECTUAL CONNECTIONS:
 
 ## René Descartes (1596–1650)
 
+Descartes published *La Géométrie* as an appendix to the *Discourse on Method*, using algebra to treat geometric problems [@mathbio-descartes].
+
 ### Who He Was
 
 French philosopher and mathematician. Lived mostly in the Dutch Republic to

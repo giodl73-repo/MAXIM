@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MARKET-ANOMALIES.md or promote .proof/backfill/sources/behavioral-economics/proof-source/08-MARKET-ANOMALIES.source.md after review"
 proof_original: "08-MARKET-ANOMALIES.md"
+proof_repair_command: "proof backfill 08-MARKET-ANOMALIES.md --output-source .proof/backfill/sources/behavioral-economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Market Anomalies
 
 ## The Big Picture
+
+Benartzi and Thaler proposed myopic loss aversion as an explanation for
+the equity premium puzzle. Their model combines sensitivity to losses
+with frequent evaluation of portfolio outcomes.
+[@benartziThalerMyopicLoss1995].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

@@ -90,6 +90,8 @@ PREMATURE OPTIMIZATION RISKS:
 
 ## Azure Arc
 
+Azure Arc-enabled servers represent machines outside Azure as Azure resources. The Connected Machine agent enables management through Azure without moving the workload [@azure-arc-servers].
+
 Azure Arc extends Azure Resource Manager to resources outside Azure — on-premises VMs, Kubernetes clusters, SQL servers, and PostgreSQL databases running anywhere.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-STRUCTURAL-METHODS.md or promote .proof/backfill/sources/biophysics/proof-source/03-STRUCTURAL-METHODS.source.md after review"
 proof_original: "03-STRUCTURAL-METHODS.md"
+proof_repair_command: "proof backfill 03-STRUCTURAL-METHODS.md --output-source .proof/backfill/sources/biophysics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Structural Biology Methods — X-ray Crystallography, NMR, and Cryo-EM
 
 ## The Big Picture
+
+The Protein Data Bank records how a structure was determined and distinguishes methods such as X-ray diffraction, electron microscopy, and solution NMR [@rcsb-method-attributes].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

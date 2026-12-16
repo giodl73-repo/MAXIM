@@ -21,6 +21,8 @@ updated: null
 
 ## Pandemic Preparedness and Response Architecture
 
+WHO recommends communicating early and regularly during public health emergencies through languages and channels that communities understand and trust [@public-health-source-09].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                   PANDEMIC RESPONSE FRAMEWORK                               │

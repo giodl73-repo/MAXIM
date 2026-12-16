@@ -49,6 +49,8 @@ fires, delamination) that illustrate the full lifecycle complexity of composites
 
 ## Why Go Composite: The Business Case
 
+Boeing reports that composites make up about half of the 787 airframe by weight. The figure describes the airframe material mix [@boeing-787-by-design, Engineered for Efficiency].
+
 ### The 777 Baseline
 
 Boeing 777 (1994): conventional aluminum fuselage, 10% composites.

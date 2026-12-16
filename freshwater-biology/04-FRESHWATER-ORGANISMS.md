@@ -147,6 +147,8 @@ Amphibians serve as sensitive indicators because:
 
 ## Section 3 — Macroinvertebrates and EPT Groups
 
+The composition of bottom-dwelling invertebrate communities can indicate the biological condition of a waterbody because taxa differ in their tolerance of environmental stress [@epa-benthic-macroinvertebrates].
+
 Macroinvertebrates are animals visible to the naked eye (> 0.5 mm) living on or in the substrate. They are the most widely used bioassessment tool in freshwater systems.
 
 ### EPT — The Three Indicator Groups

@@ -49,10 +49,10 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 178,
+      "line": 180,
       "heading_context": "## Poisson Process",
       "confidence": "candidate",
-      "text": "  N(t) = number of events in [0, t]\n\n  DEFINITION (three equivalent characterizations):\n\n  1. INCREMENTS:\n     N(0) = 0\n     Independent increments: N(t+s) - N(t) independent of N(t)\n     Stationary: N(t+s) - N(t) ~ Poisson(lambda s)\n\n  2. WAITING TIMES:\n     Interarrival times T_1, T_2, ... i.i.d. Exponential(lambda)\n\n  3. INFINITESIMAL:\n     P(N(t+dt) - N(t) = 1) = lambda dt + o(dt)\n     P(N(t+dt) - N(t) = 0) = 1 - lambda dt + o(dt)\n     P(N(t+dt) - N(t) >= 2) = o(dt)",
+      "text": "  N(t) = number of events in [0, t]\n\n  DEFINITION (three equivalent characterizations):\n\n  1. INCREMENTS:\n     N(0) = 0\n     Independent increments: counts in disjoint time intervals are independent\n     Stationary: N(t+s) - N(t) ~ Poisson(lambda s)\n\n  2. WAITING TIMES:\n     Interarrival times T_1, T_2, ... i.i.d. Exponential(lambda)\n\n  3. INFINITESIMAL:\n     P(N(t+dt) - N(t) = 1) = lambda dt + o(dt)\n     P(N(t+dt) - N(t) = 0) = 1 - lambda dt + o(dt)\n     P(N(t+dt) - N(t) >= 2) = o(dt)",
       "notes": [
         "fenced visual/source block"
       ]
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 237,
+      "line": 239,
       "heading_context": "## Brownian Motion (Wiener Process)",
       "confidence": "candidate",
       "text": "  E[B_t] = 0,   Var(B_t) = t,   Cov(B_s, B_t) = min(s,t)\n\n  SCALING: B_{ct} and sqrt(c) B_t have the same distribution\n  TIME REVERSAL: B_T - B_{T-t} is BM on [0,T]\n  SELF-SIMILARITY: Brownian motion is fractal.\n\n  NOWHERE DIFFERENTIABLE: B_t is continuous but a.s. nowhere differentiable.\n  Total variation of B over [0,T] is infinite a.s.\n  Quadratic variation: Sum |B_{t_k} - B_{t_{k-1}}|^2 -> T  as mesh -> 0",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 372,
+      "line": 374,
       "heading_context": "## Hidden Markov Models",
       "confidence": "candidate",
       "text": "  Z_0, Z_1, Z_2, ...    (Markov chain, hidden)\n       |    |    |\n       v    v    v\n  X_0, X_1, X_2, ...    (observations)\n\n  Parameters:\n  A_{ij} = P(Z_{t+1}=j | Z_t=i)       (transition matrix)\n  B_i(x) = P(X_t=x | Z_t=i)           (emission distribution)\n  pi_i   = P(Z_0=i)                    (initial distribution)\n\n  KEY ALGORITHMS:\n  Forward-backward: P(Z_t=i | X_0,...,X_T)   O(T |S|^2)\n  Viterbi: arg max P(Z_0,...,Z_T | X_0,...,X_T)  (MAP sequence)  O(T |S|^2)\n  Baum-Welch: EM algorithm for parameter estimation",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 397,
+      "line": 399,
       "heading_context": "## Random Matrix Theory (High-Dimensional Probability)",
       "confidence": "candidate",
       "text": "  WIGNER SEMICIRCLE LAW:\n  For n×n symmetric matrix W with W_ij ~ iid, mean 0, variance 1/n:\n  Empirical spectral distribution → semicircle on [-2, 2] as n → ∞.\n  Density: f(x) = (1/2π) sqrt(4 - x^2) for |x| <= 2.\n  Eigenvalues of random symmetric matrices are NOT Gaussian-distributed.\n\n  MARCHENKO-PASTUR LAW:\n  For n×p data matrix X with iid entries, S = X^T X / n (sample covariance):\n  As n, p → ∞ with p/n → γ ∈ (0, ∞):\n  Spectral distribution of S → Marchenko-Pastur with parameter γ.\n  Support: [(1-√γ)^2, (1+√γ)^2].\n\n  CONSEQUENCE FOR PCA:\n  If true covariance Σ = I (no signal): eigenvalues of S spread over [(1-√γ)^2, (1+√γ)^2].\n  A \"signal\" eigenvalue λ is detectable only if λ > 1 + √γ (BBP phase transition).\n  Below this threshold: noise eigenvalues dominate, PCA gives garbage.\n  This is why p/n matters: more features relative to samples = harder detection.\n\n  TRACY-WIDOM LAW:\n  The fluctuations of the largest eigenvalue around (1+√γ)^2 follow\n  the Tracy-Widom distribution (not Gaussian!). Governs hypothesis testing\n  for the number of significant principal components.\n\n  APPLICATIONS:\n  - PCA: spiked covariance model determines when eigenvalues are signal vs. noise\n  - Compressed sensing: RIP of random matrices follows from concentration of eigenvalues\n  - MCMC: spectral gap of random walk on random graph\n  - Wireless communications: capacity of MIMO channels = random matrix eigenvalue problem",

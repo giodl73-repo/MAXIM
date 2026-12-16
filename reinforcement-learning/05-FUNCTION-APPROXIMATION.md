@@ -60,6 +60,8 @@ value estimates can blow up to infinity.
 
 ## Value Function Approximation
 
+A parameterized value function can generalize updates across states that share features [@sutton-barto-reinforcement].
+
 We minimize the mean-squared value error, weighted by the state-visitation
 distribution `mu`:
 

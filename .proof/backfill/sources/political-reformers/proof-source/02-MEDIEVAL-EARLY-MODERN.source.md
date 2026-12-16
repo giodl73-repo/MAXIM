@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MEDIEVAL-EARLY-MODERN.md or promote .proof/backfill/sources/political-reformers/proof-source/02-MEDIEVAL-EARLY-MODERN.source.md after review"
 proof_original: "02-MEDIEVAL-EARLY-MODERN.md"
+proof_repair_command: "proof backfill 02-MEDIEVAL-EARLY-MODERN.md --output-source .proof/backfill/sources/political-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -85,6 +88,8 @@ updated: null
 ---
 
 ## Magna Carta and the Barons (1215)
+
+The 1215 charter was annulled shortly after it was issued, and a revised charter was issued in 1225 [@reform-uk-magna].
 
 ### What Happened
 

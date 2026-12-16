@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SYMMETRIC.md or promote .proof/backfill/sources/cryptography/proof-source/01-SYMMETRIC.source.md after review"
 proof_original: "01-SYMMETRIC.md"
+proof_repair_command: "proof backfill 01-SYMMETRIC.md --output-source .proof/backfill/sources/cryptography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 01 — Symmetric Cryptography
 
 ## AES Internals, Modes of Operation, Authenticated Encryption, Hash Functions, KDFs
+
+AES operates on 128-bit blocks and supports keys of 128, 192, or 256 bits [@cryptography-source-01].
 
 ---
 

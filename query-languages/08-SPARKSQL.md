@@ -71,6 +71,8 @@ If you've run a Synapse notebook against an ADLS-backed Delta table, you've alre
 
 ## 1. ARCHITECTURE
 
+Spark SQL supports both SQL queries and DataFrame operations for structured data [@ql-spark-sql].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │                        Apache Spark Architecture                             │

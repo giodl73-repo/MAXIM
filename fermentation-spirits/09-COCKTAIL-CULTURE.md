@@ -44,6 +44,8 @@ updated: null
 
 ## Pre-Cocktail Era: Punch Culture
 
+Surviving punch bowls and serving vessels document the communal role of punch in eighteenth-century American drinking culture [@met-american-punch-vessels].
+
 ### The 17th-18th Century Punch Bowl
 
 ```

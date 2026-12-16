@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SAFETY-SYSTEMS.md or promote .proof/backfill/sources/nuclear/proof-source/05-SAFETY-SYSTEMS.source.md after review"
 proof_original: "05-SAFETY-SYSTEMS.md"
+proof_repair_command: "proof backfill 05-SAFETY-SYSTEMS.md --output-source .proof/backfill/sources/nuclear/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 05 — Nuclear Safety Systems
 
 ## Defense in Depth, LOCA, Passive Safety, Accident Lessons
+
+Defense in depth uses multiple protective layers so that a single failure does not defeat all protection [@nrc-defense-in-depth].
 
 ```
 DEFENSE IN DEPTH — FIVE BARRIERS TO FISSION PRODUCT RELEASE

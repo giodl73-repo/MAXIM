@@ -52,6 +52,8 @@ POWER TRANSITION THEORY — CORE LOGIC
 
 ## Organski: Power Transition Theory
 
+In power transition theory, the risk of major conflict rises when a challenger approaches parity and is dissatisfied with the existing order [@ir-oup-transition].
+
 A.F.K. Organski (*World Politics*, 1958) developed power transition theory as a critique of balance of power theory.
 
 **Balance of power theory** (realist): states balance against power concentrations; equilibrium → stability.

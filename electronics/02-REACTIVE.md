@@ -59,6 +59,8 @@ REACTIVE LANDSCAPE
 
 ## 1. Capacitors
 
+For an ideal capacitor with constant capacitance, current is proportional to the rate of change of voltage. The first-order RC model follows from combining that relation with the resistor and circuit equations [@mit-circuits-lecture-notes].
+
 ### Basic Relations
 
 ```

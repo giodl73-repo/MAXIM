@@ -165,6 +165,8 @@ AZURE DEVOPS (VSTS): you built this
 
 ## Cloud Economics
 
+NIST identifies measured service and rapid elasticity as essential cloud characteristics. Metering makes usage visible to both customer and provider, while elasticity lets capacity expand or contract with demand [@nist-sp800-145-cloud].
+
 ```
 CAPEX vs. OPEX SHIFT
   Traditional:

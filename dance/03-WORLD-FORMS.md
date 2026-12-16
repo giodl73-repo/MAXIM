@@ -250,6 +250,8 @@ Unlike ballet's vocabulary of named positions, West African dance vocabulary is 
 
 ## Flamenco: The Integration of Body, Voice, Guitar, and Stomp
 
+UNESCO’s inscription describes flamenco as bringing together cante, or song, baile, or dance, and toque, or musical performance [@unesco-flamenco].
+
 Flamenco emerged in 18th-century Andalusia from the synthesis of Romani (gitano), Moorish, Jewish, and Andalusian folk traditions. It is not one dance -- it is a family of forms (palos).
 
 ### The Palos: Formal Structure

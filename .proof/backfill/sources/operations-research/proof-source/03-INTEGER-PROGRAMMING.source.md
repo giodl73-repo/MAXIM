@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-INTEGER-PROGRAMMING.md or promote .proof/backfill/sources/operations-research/proof-source/03-INTEGER-PROGRAMMING.source.md after review"
 proof_original: "03-INTEGER-PROGRAMMING.md"
+proof_repair_command: "proof backfill 03-INTEGER-PROGRAMMING.md --output-source .proof/backfill/sources/operations-research/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Integer Programming — Branch-and-Bound, Cutting Planes, and the Cost of Discreteness
 
 ## The Big Picture
+
+Mixed-integer linear programming adds integrality requirements to some or all of the variables in a linear model [@or-google-mip].
 
 An integer program (IP) is a linear program with the extra demand that some variables take **integer** values. That single requirement destroys convexity, makes the problem **NP-hard**, and forces a search strategy: solve the easy **LP relaxation** to get a bound, then systematically rule out fractional possibilities by **branching** and **cutting**.
 

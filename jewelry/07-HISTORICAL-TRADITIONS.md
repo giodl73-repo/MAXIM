@@ -48,6 +48,8 @@ JEWELRY HISTORY TIMELINE
 
 ## Ancient Egypt (~3000 BCE – 30 BCE)
 
+An Amarna-period broad collar in The Met's collection uses faience beads to imitate floral collars, with patterns that include lotus petals and cornflowers [@jewelry-met-broad-collar].
+
 Egypt is the foundational fine jewelry tradition. Gold was the flesh of the gods — Ra's skin. Lapis lazuli from Badakhshan (Afghanistan) was more precious than gold by weight in some periods.
 
 ```

@@ -25,6 +25,10 @@ updated: null
 
 ## The Big Picture
 
+The lift and drag coefficients both use dynamic pressure and a reference
+area. When the same reference area is used for both, the lift-to-drag
+ratio is the ratio of those coefficients [@nasaLiftDragRatio].
+
 ### Aerodynamic Flow Regimes
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-STATISTICAL-LEARNING.md or promote .proof/backfill/sources/data-science/proof-source/07-STATISTICAL-LEARNING.source.md after review"
 proof_original: "07-STATISTICAL-LEARNING.md"
+proof_repair_command: "proof backfill 07-STATISTICAL-LEARNING.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ Minimize what you can measure. The central algorithm of supervised learning.
 ---
 
 ## 2. Bias-Variance Decomposition
+
+For squared prediction loss in the usual additive-noise model, expected test error at a point decomposes into squared bias, estimator variance, and irreducible noise variance [@isl-bias-variance, section 2.2.2].
 
 Under squared loss, for a fixed test point x:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-BAUDRILLARD.md or promote .proof/backfill/sources/media-studies/proof-source/03-BAUDRILLARD.source.md after review"
 proof_original: "03-BAUDRILLARD.md"
+proof_repair_command: "proof backfill 03-BAUDRILLARD.md --output-source .proof/backfill/sources/media-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ Jean Baudrillard (1929-2007) argued that contemporary culture has lost its relat
 ---
 
 ## The Orders of Simulacra
+
+Baudrillard’s concept of simulation concerns how models and signs can shape the reality people experience [@media-sep-baudrillard].
 
 Baudrillard traces a historical progression through three (sometimes four) "orders of simulacra" -- phases in how signs relate to reality.
 

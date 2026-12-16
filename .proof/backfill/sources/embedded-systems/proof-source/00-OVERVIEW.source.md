@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/embedded-systems/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/embedded-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -118,6 +121,8 @@ register. The OS is not protecting you. That is freedom and a loaded gun.
 ---
 
 ## MCU vs MPU vs SoC — The Hardware Tiers
+
+An MCU commonly combines its CPU, SRAM, program flash, timers, and communication peripherals in one package. The exact mix varies with the device [@microchip-mcu-mpu].
 
 The first taxonomy question is what kind of chip you are programming. These
 terms are abused constantly; here is the precise distinction.

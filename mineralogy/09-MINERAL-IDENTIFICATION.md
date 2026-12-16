@@ -49,6 +49,8 @@ updated: null
 
 ## Level 1: Hand Specimen Identification
 
+Hand-specimen identification combines observations such as luster and cleavage with tests such as hardness and streak [@min-mit-identification].
+
 The field geologist's toolkit: observation and a few simple tests.
 
 ```

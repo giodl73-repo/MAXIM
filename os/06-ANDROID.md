@@ -71,6 +71,8 @@ updated: null
 
 ## Android Runtime (ART) — How Apps Actually Execute
 
+Android Runtime executes the DEX format used by Android applications [@os-aosp-art].
+
 ```
   Source: .java / .kt
         │

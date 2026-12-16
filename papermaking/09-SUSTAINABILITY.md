@@ -44,22 +44,13 @@ picture requires honest numbers, not industry marketing.
 
 ## Paper Recycling: The Mechanics
 
-### Global Recycling Rates
+### Measuring Recycling Rates
 
-```
-   PAPER RECYCLING BY REGION (2022):
-   ────────────────────────────────────
-   Japan:    ~83%  (world leader, strong collection culture)
-   Germany:  ~80%
-   EU avg:   ~72%
-   USA:      ~68%
-   China:    ~49%
-   World:    ~58%
-
-   Highest recyclability: corrugated containers (OCC) > 90% in many countries
-   Hardest to recycle: mixed and contaminated grades, tissue (hygiene)
-   Tissue: inherently not recycled (hygiene concerns, wet strength fiber)
-```
+For 2025, the American Forest & Paper Association estimated that 61–65%
+of U.S. paper available for recovery and 70–75% of U.S. cardboard available
+for recovery was recycled [@afpaRecycling2025]. Compare rates only after
+checking which grades are included and how the estimate defines material
+available for recovery [@afpaRecyclingMethod].
 
 ### The Fiber Life Cycle
 

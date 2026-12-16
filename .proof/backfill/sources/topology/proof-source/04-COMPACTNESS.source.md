@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-COMPACTNESS.md or promote .proof/backfill/sources/topology/proof-source/04-COMPACTNESS.source.md after review"
 proof_original: "04-COMPACTNESS.md"
+proof_repair_command: "proof backfill 04-COMPACTNESS.md --output-source .proof/backfill/sources/topology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -109,6 +112,8 @@ FAILURE IN INFINITE DIMENSIONS:
 ---
 
 ## Properties of Compact Spaces
+
+To see why a continuous image of a compact space is compact, pull an open cover back to the domain, choose a finite subcover there, then use the corresponding sets to cover the image [@leinsterGeneralTopology, Lemma B6.1].
 
 ### Continuous Images
 

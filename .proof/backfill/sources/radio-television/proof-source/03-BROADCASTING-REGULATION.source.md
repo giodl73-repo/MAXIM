@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-BROADCASTING-REGULATION.md or promote .proof/backfill/sources/radio-television/proof-source/03-BROADCASTING-REGULATION.source.md after review"
 proof_original: "03-BROADCASTING-REGULATION.md"
+proof_repair_command: "proof backfill 03-BROADCASTING-REGULATION.md --output-source .proof/backfill/sources/radio-television/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ KEY PRINCIPLE: Spectrum is owned by the public
 ---
 
 ## Radio Act of 1912
+
+The Radio Act of 1912 established a federal licensing system for radio transmission in the United States [@rtv-usreports-radio].
 
 ```
 RADIO ACT OF 1912

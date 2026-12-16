@@ -54,6 +54,8 @@ METALLOID STAIRCASE:
 
 ## Boron (B, Z=5) — Electron-Deficient Chemistry
 
+In the standard Lewis structure of boron trifluoride, boron has three single bonds and six electrons around it [@pt-os-lewis].
+
 ### The Boron Anomaly
 
 ```

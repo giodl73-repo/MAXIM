@@ -55,6 +55,8 @@ QUERY -> QUERY UNDERSTANDING -> RETRIEVAL -> RANKING -> RESULTS
 
 ## PageRank: The Original Algorithm
 
+The original PageRank report explains its link-based score through a random-surfer model. A page receives weight from incoming links, and a linking page distributes its contribution across its outgoing links [@page-pagerank-report].
+
 PageRank was the mathematical foundation of Google when it launched in 1998 (Page & Brin, Stanford 1996 paper "The Anatomy of a Large-Scale Hypertextual Web Search Engine"):
 
 ```

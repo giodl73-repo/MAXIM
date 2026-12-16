@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-AIR-QUALITY.md or promote .proof/backfill/sources/environmental-engineering/proof-source/03-AIR-QUALITY.source.md after review"
 proof_original: "03-AIR-QUALITY.md"
+proof_repair_command: "proof backfill 03-AIR-QUALITY.md --output-source .proof/backfill/sources/environmental-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ pollutants with ambient standards based on human health) and hazardous air pollu
 ---
 
 ## Criteria Pollutants and NAAQS
+
+The National Ambient Air Quality Standards apply to six criteria pollutants. The applicable averaging time depends on the pollutant and the standard [@epa-naaqs-table].
 
 The six criteria pollutants have both primary (health) and secondary (welfare/visibility)
 NAAQS. Standards are reviewed every 5 years under the CAA.

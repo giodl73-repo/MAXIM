@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-OPERA.md or promote .proof/backfill/sources/theater-performance/proof-source/07-OPERA.source.md after review"
 proof_original: "07-OPERA.md"
+proof_repair_command: "proof backfill 07-OPERA.md --output-source .proof/backfill/sources/theater-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Opera
 
 ## The Big Picture
+
+Around 1600, the Florentine Camerata sought to bring music and drama together through its interpretation of ancient Greek theater [@theater-performance-source-07].
 
 Opera is the union of music and drama in which the text is (usually entirely) sung. It is simultaneously a musical form, a theatrical form, and a social institution. Its 400-year history reflects successive attempts to balance the demands of music and drama — a tension that has never been finally resolved.
 

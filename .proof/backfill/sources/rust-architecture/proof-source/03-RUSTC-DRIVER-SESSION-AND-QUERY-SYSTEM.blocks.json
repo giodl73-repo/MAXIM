@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 126,
+      "line": 128,
       "heading_context": "## Driver and Session",
       "confidence": "candidate",
       "text": "+---------------------------------------------------------------+\n| rustc_driver                                                  |\n|                                                               |\n|  argv                                                         |\n|   |                                                           |\n|   v                                                           |\n|  Options + callbacks                                          |\n|   |                                                           |\n|   v                                                           |\n|  Session                                                      |\n|   |-- SourceMap: files, byte positions, macro provenance      |\n|   |-- Diagnostics: emitter, codes, suggestions                |\n|   |-- Target: pointer width, ABI, cfg, relocation model       |\n|   |-- Lints/options: edition, crate type, codegen knobs       |\n|   v                                                           |\n|  enter compiler context -> force analysis/codegen             |\n+---------------------------------------------------------------+",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 182,
+      "line": 184,
       "heading_context": "## Queries: Demand-Driven Compilation",
       "confidence": "candidate",
       "text": "+------------------+        requests         +-------------------+\n| codegen driver   | ----------------------> | optimized_mir(f)  |\n+------------------+                         +-------------------+\n                                                    |\n                                                    v\n                                             +-------------------+\n                                             | mir_built(f)      |\n                                             +-------------------+\n                                                    |\n                           +--> typeck(owner)\n                           |        |\n                           |        v\n                           |    trait/region work\n                           |\n                           +--> type_of(def_id)",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 219,
+      "line": 221,
       "heading_context": "## Dependency Graph and Incremental Compilation",
       "confidence": "candidate",
       "text": "+-------------------+     reads      +-------------------+\n| optimized_mir(F)  | -------------> | mir_built(F)      |\n+-------------------+                +-------------------+\n          |                                    |\n          | reads                              | reads\n          v                                    v\n+-------------------+                +-------------------+\n| typeck(F owner)   | -------------> | HIR owner body    |\n+-------------------+                +-------------------+\n          |\n          v\n+-----------------------------------------------------------+\n| DepGraph node fingerprints: reuse if green, recompute red |\n| Internal representation; incremental behavior is rustc    |\n| implementation, not a language contract.                  |\n+-----------------------------------------------------------+",

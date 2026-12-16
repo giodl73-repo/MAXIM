@@ -75,6 +75,8 @@ Hydration        CaSO₄ + 2H₂O → CaSO₄·2H₂O           Anhydrite → Gy
 
 ## Clastic Sedimentary Rocks — Grain Size Classification
 
+On the Udden–Wentworth scale, sand spans approximately 0.063 to 2 mm. Grain size narrows the classification, while the rounding of gravel-size clasts distinguishes conglomerate from breccia [@earleClasticRocks].
+
 **Wentworth scale** — particle size:
 
 ```

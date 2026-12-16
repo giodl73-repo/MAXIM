@@ -59,6 +59,8 @@ INPUTS → WELD → OUTPUTS:
 
 ## Process Mechanics: SMAW, GMAW, GTAW, SAW
 
+Gas tungsten arc welding uses a nonconsumable tungsten electrode. Filler metal, when used, is supplied separately [@metal-twi-tig].
+
 ### SMAW — Shielded Metal Arc Welding (Stick)
 
 ```

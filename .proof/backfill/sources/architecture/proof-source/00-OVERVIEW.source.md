@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/architecture/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Architecture as Discipline — Overview
 
 ## The Big Picture
+
+Whole-building design considers performance objectives together. The
+design team can assess how decisions about form, systems, accessibility,
+and operation affect one another.
+[@wbdgWholeBuilding].
 
 Architecture sits at the intersection of four domains that rarely collaborate well. The tension between them is the discipline.
 

@@ -25,6 +25,8 @@ updated: null
 
 ## Shell Landscape
 
+Zsh completion uses the current command-line context to decide which candidates to offer [@scripting-source-05].
+
 ```
 Shell Family Tree and Zsh Architecture
 ─────────────────────────────────────────────────────────────────────

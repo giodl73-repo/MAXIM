@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ERRORS-PANICS-CRASHES-AND-DIAGNOSTICS.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/04-ERRORS-PANICS-CRASHES-AND-DIAGNOSTICS.source.md after review"
 proof_original: "04-ERRORS-PANICS-CRASHES-AND-DIAGNOSTICS.md"
+proof_repair_command: "proof backfill 04-ERRORS-PANICS-CRASHES-AND-DIAGNOSTICS.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/04-ERRORS-PANICS-CRASHES-AND-DIAGNOSTICS.md
 canonical_path: rust-production-engineering/04-ERRORS-PANICS-CRASHES-AND-DIAGNOSTICS.md
-backsource_ids: [proof-backfill:rust-production-engineering:04-errors-panics-crashes-diagnostics]
+backsource_ids: [proof-backfill:rust-production-engineering:04-errors-panics-crashes-diagnostics, git-history:rust-production-engineering:04-errors-panics-crashes-diagnostics]
 concepts: [errors, panic, crash, diagnostics, backtrace, exit codes, core dumps, error taxonomy]
 root_concepts: [failure handling]
 index_roles: [guide]
@@ -133,6 +136,8 @@ bounded, avoid application locks, and complement platform crash capture rather
 than being the only evidence path.
 
 ## Panic Policy
+
+`catch_unwind` can catch unwinding panics. A build configured to abort on panic exits instead, so a catch boundary cannot serve as a portable recovery guarantee [@rustCatchUnwind].
 
 `panic = "unwind"` unwinds Rust frames where unwinding is supported and runs
 destructors for those frames. `panic = "abort"` terminates without unwinding and

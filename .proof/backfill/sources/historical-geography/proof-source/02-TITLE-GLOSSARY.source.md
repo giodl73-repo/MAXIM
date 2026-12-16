@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-TITLE-GLOSSARY.md or promote .proof/backfill/sources/historical-geography/proof-source/02-TITLE-GLOSSARY.source.md after review"
 proof_original: "02-TITLE-GLOSSARY.md"
+proof_repair_command: "proof backfill 02-TITLE-GLOSSARY.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Title Glossary — Every Rank, Territory, and Concept
 
 ## The Title Hierarchy (Western European)
+
+In the British peerage, duke ranks above marquess, earl, viscount, and baron [@historical-geography-source-02].
 
 ```
 IMPERIAL / ROYAL TIER:

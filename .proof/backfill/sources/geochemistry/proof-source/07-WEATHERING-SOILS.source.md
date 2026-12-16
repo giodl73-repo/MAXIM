@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-WEATHERING-SOILS.md or promote .proof/backfill/sources/geochemistry/proof-source/07-WEATHERING-SOILS.source.md after review"
 proof_original: "07-WEATHERING-SOILS.md"
+proof_repair_command: "proof backfill 07-WEATHERING-SOILS.md --output-source .proof/backfill/sources/geochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ Weathering is the chemical and physical breakdown of rocks at or near the Earth'
 ---
 
 ## Chemical Weathering Reactions
+
+Chemical weathering can transform primary minerals into clays. The products depend on the parent material and the conditions in which it weathers [@usgs-clay-mineral-deposits].
 
 ### Primary Mineral Weathering
 

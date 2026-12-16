@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-AFRICA-KINGDOMS.md or promote .proof/backfill/sources/historical-geography/proof-source/13-AFRICA-KINGDOMS.source.md after review"
 proof_original: "13-AFRICA-KINGDOMS.md"
+proof_repair_command: "proof backfill 13-AFRICA-KINGDOMS.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # African Kingdoms — West, East, and Central Africa
 
 ## The Big Picture
+
+Mansa Musa, ruler of Mali, passed through Cairo on his pilgrimage to Mecca in 1324 [@historical-geography-source-13].
 
 ```
 AFRICA — TRADE AXES AND KINGDOMS c. 700–1600 CE

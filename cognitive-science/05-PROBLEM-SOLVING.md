@@ -165,6 +165,8 @@ Mental set = prior successful strategy persists, blocking simpler solutions.
 
 ## Analogical Reasoning
 
+In Gick and Holyoak’s experiments, people were more likely to apply a structurally similar story to a new problem when prompted to use the analogy [@gick-holyoak-analogical].
+
 **Gick & Holyoak (1980, 1983) — the radiation problem**:
 
 ```

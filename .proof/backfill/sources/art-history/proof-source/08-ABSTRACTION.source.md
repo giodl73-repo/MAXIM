@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ABSTRACTION.md or promote .proof/backfill/sources/art-history/proof-source/08-ABSTRACTION.source.md after review"
 proof_original: "08-ABSTRACTION.md"
+proof_repair_command: "proof backfill 08-ABSTRACTION.md --output-source .proof/backfill/sources/art-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -133,6 +136,8 @@ by extensive studies. "Pure" abstraction was a program, not a single moment.
 ---
 
 ## Mondrian (1872–1944) and Neo-Plasticism
+
+MoMA dates *Broadway Boogie Woogie* to 1942–43. Compare its small blocks of color along the grid with the continuous dark lines of Mondrian's earlier compositions [@momaBroadwayBoogie].
 
 ### The Reduction to Grid and Primary Colors
 

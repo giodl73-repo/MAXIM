@@ -56,6 +56,10 @@ MECHANICAL COMPUTING: 1820–1900
 
 ## Charles Babbage (1791–1871)
 
+The Difference Engine was designed to tabulate functions using differences.
+The Analytical Engine was a more general programmable design with a store
+for numbers and a mill for arithmetic [@chmBabbageEngines].
+
 ### Bio Snapshot
 
 Cambridge mathematician, Lucasian Professor (Newton's chair), Astronomer Royal candidate. Notoriously difficult personality — waged a decade-long campaign against London street musicians he found distracting. Conceived two different computing engines and completed neither.

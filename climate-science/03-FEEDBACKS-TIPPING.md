@@ -75,6 +75,8 @@ MATH:
 
 ## The Major Feedbacks
 
+The Planck response increases outgoing radiation as the surface and atmosphere warm. Water vapour and lapse-rate changes are assessed together as a net amplifying feedback [@ipcc-ar6-energy-budget, sections 7.4.2.1–7.4.2.2].
+
 ### Planck Response: The Fundamental Stabilizer
 
 ```

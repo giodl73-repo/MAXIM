@@ -75,6 +75,8 @@ unifying essentially all static analysis. The tools range from fast approximate 
 
 ## Abstract Interpretation (Cousot & Cousot, 1977)
 
+Abstract interpretation connects the concrete semantics of a program to a more tractable abstract semantics. The approximation of fixpoints supports sound inferences about program behavior [@cousot-abstract-interpretation-1977].
+
 Abstract interpretation is the theoretical foundation for all sound static analysis.
 It gives a framework for over-approximating program semantics in a way that is
 provably sound.

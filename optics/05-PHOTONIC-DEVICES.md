@@ -49,6 +49,11 @@ Photonic devices are the optics equivalent of electronic components: converters 
 
 ## Photodetectors
 
+Photodiode responsivity relates the generated photocurrent to optical power.
+Specify the wavelength and the power measurement convention, such as incident
+power at the detector, and use the ratio within the detector's linear
+response range [@paschottaResponsivity].
+
 ### PIN Photodiode
 
 The workhorse detector for optical communications and instrumentation:

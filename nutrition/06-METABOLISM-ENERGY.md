@@ -56,6 +56,8 @@ METABOLIC FUEL SOURCES (SUBSTRATES):
 
 ## Basal Metabolic Rate (BMR) and TDEE
 
+Total energy expenditure includes resting energy expenditure, the thermic effect of food, and energy expended in physical activity [@nut-nasem-energy].
+
 ### BMR — Basal Metabolic Rate
 
 ```

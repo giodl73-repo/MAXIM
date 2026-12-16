@@ -61,6 +61,8 @@ in `biology/`, not here.
 
 ## The Canonical Signaling Pathway
 
+A cell-surface receptor can relay an extracellular signal through intracellular events such as protein phosphorylation [@openstax-bio2e-9-2-propagation-of-the-signal].
+
 ```
 +------------------------------------------------------------------------+
 |   1. SIGNAL (first messenger) arrives at the cell surface              |

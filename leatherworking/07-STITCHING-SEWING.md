@@ -62,6 +62,8 @@ CONCLUSION:
 
 ## Tools for Hand Stitching
 
+A hand saddle stitch uses a pair of harness needles and thread selected for the project [@leather-tandy-needles].
+
 ```
 HAND STITCHING TOOL SET
 ========================

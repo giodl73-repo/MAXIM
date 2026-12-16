@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MIGRATION.md or promote .proof/backfill/sources/ornithology/proof-source/04-MIGRATION.source.md after review"
 proof_original: "04-MIGRATION.md"
+proof_repair_command: "proof backfill 04-MIGRATION.md --output-source .proof/backfill/sources/ornithology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -93,6 +96,10 @@ CIRCANNUAL RHYTHM:
 ---
 
 ## The Navigation Toolkit
+
+In planetarium experiments, Stephen Emlen found that indigo buntings can
+orient using stellar cues. This evidence concerns a compass direction in
+the tested species and conditions [@emlenStellarCompass].
 
 Birds use a multi-layered navigation system. Different cues dominate at different scales and developmental stages.
 

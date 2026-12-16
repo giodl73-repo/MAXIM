@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ERROR-CORRECTION.md or promote .proof/backfill/sources/quantum-computing/proof-source/03-ERROR-CORRECTION.source.md after review"
 proof_original: "03-ERROR-CORRECTION.md"
+proof_repair_command: "proof backfill 03-ERROR-CORRECTION.md --output-source .proof/backfill/sources/quantum-computing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Quantum Error Correction
 
 ## The Big Picture
+
+Quantum error correction encodes quantum information in a larger state space to protect it against a specified set of errors [@quantum-computing-source-03].
 
 ```
 +------------------------------------------------------------------+

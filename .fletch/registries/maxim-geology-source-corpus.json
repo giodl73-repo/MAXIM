@@ -4,7 +4,7 @@
   "registry_id": "maxim-geology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.geology.source-corpus.pebble",
+      "id": "maxim.geology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-geology-source-corpus",
+          "to": "maxim.geology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-geology-source-corpus.json",
             "module": "geology",
+            "guide": "geology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geology.minerals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/01-MINERALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geology.igneous-rocks.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/02-IGNEOUS-ROCKS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geology.sedimentary-rocks.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/03-SEDIMENTARY-ROCKS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geology.metamorphic-rocks.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/04-METAMORPHIC-ROCKS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geology.plate-tectonics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/05-PLATE-TECTONICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geology.earthquakes-volcanoes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/06-EARTHQUAKES-VOLCANOES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geology.geologic-time.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/07-GEOLOGIC-TIME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geology.economic-geology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/08-ECONOMIC-GEOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geology.surficial-geology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/09-SURFICIAL-GEOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geology.planetary-geology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geology",
+            "guide": "geology/10-PLANETARY-GEOLOGY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "geology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.geology.overview.pebble",
+      "id": "maxim.geology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.overview.view",
+          "to": "maxim.geology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-overview.json",
-            "module": "geology",
+            "guide": "geology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.minerals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/01-MINERALS.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.geology.minerals.pebble",
+      "id": "maxim.geology.minerals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.minerals.view",
+          "to": "maxim.geology.minerals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-minerals.json",
-            "module": "geology",
+            "guide": "geology/01-MINERALS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-minerals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.igneous-rocks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/02-IGNEOUS-ROCKS.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.geology.igneous-rocks.pebble",
+      "id": "maxim.geology.igneous-rocks.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.igneous-rocks.view",
+          "to": "maxim.geology.igneous-rocks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-igneous-rocks.json",
-            "module": "geology",
+            "guide": "geology/02-IGNEOUS-ROCKS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-igneous-rocks.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.sedimentary-rocks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/03-SEDIMENTARY-ROCKS.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.geology.sedimentary-rocks.pebble",
+      "id": "maxim.geology.sedimentary-rocks.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.sedimentary-rocks.view",
+          "to": "maxim.geology.sedimentary-rocks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-sedimentary-rocks.json",
-            "module": "geology",
+            "guide": "geology/03-SEDIMENTARY-ROCKS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-sedimentary-rocks.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.metamorphic-rocks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/04-METAMORPHIC-ROCKS.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.geology.metamorphic-rocks.pebble",
+      "id": "maxim.geology.metamorphic-rocks.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.metamorphic-rocks.view",
+          "to": "maxim.geology.metamorphic-rocks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-metamorphic-rocks.json",
-            "module": "geology",
+            "guide": "geology/04-METAMORPHIC-ROCKS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-metamorphic-rocks.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.plate-tectonics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/05-PLATE-TECTONICS.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.geology.plate-tectonics.pebble",
+      "id": "maxim.geology.plate-tectonics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.plate-tectonics.view",
+          "to": "maxim.geology.plate-tectonics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-plate-tectonics.json",
-            "module": "geology",
+            "guide": "geology/05-PLATE-TECTONICS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-plate-tectonics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.earthquakes-volcanoes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/06-EARTHQUAKES-VOLCANOES.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.geology.earthquakes-volcanoes.pebble",
+      "id": "maxim.geology.earthquakes-volcanoes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.earthquakes-volcanoes.view",
+          "to": "maxim.geology.earthquakes-volcanoes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-earthquakes-volcanoes.json",
-            "module": "geology",
+            "guide": "geology/06-EARTHQUAKES-VOLCANOES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-earthquakes-volcanoes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.geologic-time.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/07-GEOLOGIC-TIME.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.geology.geologic-time.pebble",
+      "id": "maxim.geology.geologic-time.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.geologic-time.view",
+          "to": "maxim.geology.geologic-time.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-geologic-time.json",
-            "module": "geology",
+            "guide": "geology/07-GEOLOGIC-TIME.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-geologic-time.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.economic-geology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/08-ECONOMIC-GEOLOGY.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.geology.economic-geology.pebble",
+      "id": "maxim.geology.economic-geology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.economic-geology.view",
+          "to": "maxim.geology.economic-geology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-economic-geology.json",
-            "module": "geology",
+            "guide": "geology/08-ECONOMIC-GEOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-economic-geology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.surficial-geology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/09-SURFICIAL-GEOLOGY.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.geology.surficial-geology.pebble",
+      "id": "maxim.geology.surficial-geology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.surficial-geology.view",
+          "to": "maxim.geology.surficial-geology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-surficial-geology.json",
-            "module": "geology",
+            "guide": "geology/09-SURFICIAL-GEOLOGY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-surficial-geology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.source-corpus.pebble",
+          "to": "maxim.geology.planetary-geology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geology",
             "guide": "geology/10-PLANETARY-GEOLOGY.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.geology.planetary-geology.pebble",
+      "id": "maxim.geology.planetary-geology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geology.planetary-geology.view",
+          "to": "maxim.geology.planetary-geology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geology-planetary-geology.json",
-            "module": "geology",
+            "guide": "geology/10-PLANETARY-GEOLOGY.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geology-planetary-geology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

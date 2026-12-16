@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CLAY-TYPES.md or promote .proof/backfill/sources/ceramics/proof-source/01-CLAY-TYPES.source.md after review"
 proof_original: "01-CLAY-TYPES.md"
+proof_repair_command: "proof backfill 01-CLAY-TYPES.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -176,6 +179,8 @@ KEY REGIONAL STONEWARE CLAYS:
 ---
 
 ## Porcelain Body
+
+Hard-paste porcelain traditionally combines kaolin with a feldspathic material. Its fired body is typically white and can be translucent in thin sections [@vamCeramicsGlossary].
 
 The pinnacle. Requires the right combination of materials — kaolin (whiteness + structure), feldspar (glass/flux), and silica (glass network).
 

@@ -63,6 +63,8 @@ EAST ASIAN MOVABLE TYPE TIMELINE
 
 ## Bi Sheng's Ceramic Type (~1040 CE)
 
+Shen Kuo describes Bi Sheng shaping individual characters in clay and firing them to make reusable printing types [@print-shen-bi].
+
 ```
 BI SHENG CERAMIC TYPE PROCESS
 

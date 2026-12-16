@@ -47,6 +47,8 @@ WETLAND CONTINUUM — UPLAND TO OPEN WATER
 
 ## Section 1 — Cowardin Classification (USFWS 1979)
 
+The Cowardin classification was designed to support a national inventory of wetlands and deepwater habitats and to make periodic comparisons possible [@fws-cowardin-classification].
+
 The standard US classification system. Five systems, each subdivided by subsystem, class, subclass, water regime, water chemistry, and special modifiers.
 
 ### Five Systems

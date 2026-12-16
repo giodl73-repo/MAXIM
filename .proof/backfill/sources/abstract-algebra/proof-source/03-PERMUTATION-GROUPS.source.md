@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PERMUTATION-GROUPS.md or promote .proof/backfill/sources/abstract-algebra/proof-source/03-PERMUTATION-GROUPS.source.md after review"
 proof_original: "03-PERMUTATION-GROUPS.md"
+proof_repair_command: "proof backfill 03-PERMUTATION-GROUPS.md --output-source .proof/backfill/sources/abstract-algebra/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -180,6 +183,8 @@ CONSEQUENCES OF A_n BEING SIMPLE:
 ---
 
 ## Cayley's Theorem
+
+Left multiplication by each group element permutes the underlying set of the group. These permutations give an injective homomorphism into its symmetric group, since the permutation's value at the identity recovers the element [@judsonAbstractAlgebra, §9.1].
 
 ```
 THEOREM: Every group G is isomorphic to a subgroup of some symmetric group.

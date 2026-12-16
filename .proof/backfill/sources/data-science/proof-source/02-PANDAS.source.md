@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PANDAS.md or promote .proof/backfill/sources/data-science/proof-source/02-PANDAS.source.md after review"
 proof_original: "02-PANDAS.md"
+proof_repair_command: "proof backfill 02-PANDAS.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -133,6 +136,8 @@ df.sample(5)      # 5 random rows
 ---
 
 ## Indexing: `.loc`, `.iloc`, `[]`
+
+In pandas, an integer passed to `.loc` is a label, whereas an integer passed to `.iloc` is a zero-based position. Label slices can include the stop label, while positional slices follow Python’s stop-exclusive convention [@pandas-indexing].
 
 This is the most confusing part of Pandas. Three indexers with overlapping behavior:
 

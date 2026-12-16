@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-FERTILIZERS-PESTICIDES.md or promote .proof/backfill/sources/agriculture/proof-source/05-FERTILIZERS-PESTICIDES.source.md after review"
 proof_original: "05-FERTILIZERS-PESTICIDES.md"
+proof_repair_command: "proof backfill 05-FERTILIZERS-PESTICIDES.md --output-source .proof/backfill/sources/agriculture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Fertilizers and Pesticides — Haber-Bosch, Synthetic NPK, Pesticide Classes, IPM
 
 ## The Big Picture
+
+The NRCS nutrient-management framework evaluates four decisions together:
+nutrient source, application rate, timing, and placement
+[@nrcsNutrientManagement].
 
 Synthetic fertilizers and pesticides are the two chemical pillars of industrial agriculture. Together they enabled the Green Revolution's yield increases — but at scale and duration, they impose costs: N pollution cascading through waterways, pesticide resistance, non-target mortality, and soil biology disruption. The discipline of Integrated Pest Management (IPM) and precision nutrient management represent attempts to get the benefits while reducing the costs.
 

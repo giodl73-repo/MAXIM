@@ -50,14 +50,17 @@ Syntax is the study of how words combine into phrases, clauses, and sentences �
 
 ### Constituency Tests
 
-How do we know what groups into constituents?
+Use several diagnostics in the same sentence and check whether they support
+the same grouping. A substitution that works can provide evidence, while a
+failed substitution alone can reflect restrictions on the substitute
+[@andersonEssentialsLinguistics, §6.4].
 
 **1. Substitution**: Replace a sequence with a single pronoun/pro-form:
 ```
 [The old man] saw [a ghost] yesterday.
 He/She/They saw one/it yesterday.
 → "the old man" and "a ghost" are constituents (NPs)
-→ "old man saw" is NOT a constituent (can't substitute with single proform)
+→ substitution supports the two bracketed noun phrases in this sentence
 ```
 
 **2. Movement**: Constituents can be fronted/moved together:

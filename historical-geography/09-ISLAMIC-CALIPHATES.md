@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Islam's Political Fragmentation
 
+The Abbasids succeeded the Umayyads in 750 and founded Baghdad as their capital in 762 [@historical-geography-source-09].
+
 ```
 ISLAMIC WORLD — GEOGRAPHIC EXTENT AND FRAGMENTATION
 =====================================================

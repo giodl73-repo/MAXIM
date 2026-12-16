@@ -4,7 +4,7 @@
   "registry_id": "maxim-geotechnical-engineering-source-corpus",
   "fletches": [
     {
-      "id": "maxim.geotechnical-engineering.source-corpus.pebble",
+      "id": "maxim.geotechnical-engineering.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-geotechnical-engineering-source-corpus",
+          "to": "maxim.geotechnical-engineering.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-source-corpus.json",
             "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geotechnical-engineering.soil-classification.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/01-SOIL-CLASSIFICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geotechnical-engineering.effective-stress.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/02-EFFECTIVE-STRESS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geotechnical-engineering.consolidation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/03-CONSOLIDATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geotechnical-engineering.shear-strength.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/04-SHEAR-STRENGTH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geotechnical-engineering.slope-stability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/05-SLOPE-STABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geotechnical-engineering.shallow-foundations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/06-SHALLOW-FOUNDATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geotechnical-engineering.deep-foundations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/07-DEEP-FOUNDATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geotechnical-engineering.retaining.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/08-RETAINING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geotechnical-engineering.ground-improvement.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/09-GROUND-IMPROVEMENT.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "geotechnical-engineering",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
+          "to": "maxim.geotechnical-engineering.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geotechnical-engineering",
             "guide": "geotechnical-engineering/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.geotechnical-engineering.overview.pebble",
+      "id": "maxim.geotechnical-engineering.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.overview.view",
+          "to": "maxim.geotechnical-engineering.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geotechnical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-overview.json",
-            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geotechnical-engineering-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
+          "to": "maxim.geotechnical-engineering.soil-classification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geotechnical-engineering",
             "guide": "geotechnical-engineering/01-SOIL-CLASSIFICATION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.geotechnical-engineering.soil-classification.pebble",
+      "id": "maxim.geotechnical-engineering.soil-classification.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.soil-classification.view",
+          "to": "maxim.geotechnical-engineering.soil-classification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geotechnical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-soil-classification.json",
-            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/01-SOIL-CLASSIFICATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geotechnical-engineering-soil-classification.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
+          "to": "maxim.geotechnical-engineering.effective-stress.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geotechnical-engineering",
             "guide": "geotechnical-engineering/02-EFFECTIVE-STRESS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.geotechnical-engineering.effective-stress.pebble",
+      "id": "maxim.geotechnical-engineering.effective-stress.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.effective-stress.view",
+          "to": "maxim.geotechnical-engineering.effective-stress.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geotechnical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-effective-stress.json",
-            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/02-EFFECTIVE-STRESS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geotechnical-engineering-effective-stress.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
+          "to": "maxim.geotechnical-engineering.consolidation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geotechnical-engineering",
             "guide": "geotechnical-engineering/03-CONSOLIDATION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.geotechnical-engineering.consolidation.pebble",
+      "id": "maxim.geotechnical-engineering.consolidation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.consolidation.view",
+          "to": "maxim.geotechnical-engineering.consolidation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geotechnical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-consolidation.json",
-            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/03-CONSOLIDATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geotechnical-engineering-consolidation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
+          "to": "maxim.geotechnical-engineering.shear-strength.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geotechnical-engineering",
             "guide": "geotechnical-engineering/04-SHEAR-STRENGTH.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.geotechnical-engineering.shear-strength.pebble",
+      "id": "maxim.geotechnical-engineering.shear-strength.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.shear-strength.view",
+          "to": "maxim.geotechnical-engineering.shear-strength.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geotechnical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-shear-strength.json",
-            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/04-SHEAR-STRENGTH.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geotechnical-engineering-shear-strength.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
+          "to": "maxim.geotechnical-engineering.slope-stability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geotechnical-engineering",
             "guide": "geotechnical-engineering/05-SLOPE-STABILITY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.geotechnical-engineering.slope-stability.pebble",
+      "id": "maxim.geotechnical-engineering.slope-stability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.slope-stability.view",
+          "to": "maxim.geotechnical-engineering.slope-stability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geotechnical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-slope-stability.json",
-            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/05-SLOPE-STABILITY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geotechnical-engineering-slope-stability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
+          "to": "maxim.geotechnical-engineering.shallow-foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geotechnical-engineering",
             "guide": "geotechnical-engineering/06-SHALLOW-FOUNDATIONS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.geotechnical-engineering.shallow-foundations.pebble",
+      "id": "maxim.geotechnical-engineering.shallow-foundations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.shallow-foundations.view",
+          "to": "maxim.geotechnical-engineering.shallow-foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geotechnical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-shallow-foundations.json",
-            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/06-SHALLOW-FOUNDATIONS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geotechnical-engineering-shallow-foundations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
+          "to": "maxim.geotechnical-engineering.deep-foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geotechnical-engineering",
             "guide": "geotechnical-engineering/07-DEEP-FOUNDATIONS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.geotechnical-engineering.deep-foundations.pebble",
+      "id": "maxim.geotechnical-engineering.deep-foundations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.deep-foundations.view",
+          "to": "maxim.geotechnical-engineering.deep-foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geotechnical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-deep-foundations.json",
-            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/07-DEEP-FOUNDATIONS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geotechnical-engineering-deep-foundations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
+          "to": "maxim.geotechnical-engineering.retaining.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geotechnical-engineering",
             "guide": "geotechnical-engineering/08-RETAINING.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.geotechnical-engineering.retaining.pebble",
+      "id": "maxim.geotechnical-engineering.retaining.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.retaining.view",
+          "to": "maxim.geotechnical-engineering.retaining.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geotechnical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-retaining.json",
-            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/08-RETAINING.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geotechnical-engineering-retaining.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
+          "to": "maxim.geotechnical-engineering.ground-improvement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geotechnical-engineering",
             "guide": "geotechnical-engineering/09-GROUND-IMPROVEMENT.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.geotechnical-engineering.ground-improvement.pebble",
+      "id": "maxim.geotechnical-engineering.ground-improvement.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geotechnical-engineering.ground-improvement.view",
+          "to": "maxim.geotechnical-engineering.ground-improvement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geotechnical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geotechnical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geotechnical-engineering-ground-improvement.json",
-            "module": "geotechnical-engineering",
+            "guide": "geotechnical-engineering/09-GROUND-IMPROVEMENT.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geotechnical-engineering-ground-improvement.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

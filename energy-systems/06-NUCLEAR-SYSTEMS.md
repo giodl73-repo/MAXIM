@@ -129,6 +129,8 @@ NUCLEAR POWER ECONOMICS SPECTRUM
 
 ## Generation III+ Reactors
 
+The AP1000 safety evaluation describes passive systems that use gravity, natural circulation, and other physical processes to perform functions such as residual heat removal [@nrc-ap1000-safety-evaluation].
+
 Currently operating or under construction globally.
 
 ### AP1000 (Westinghouse)

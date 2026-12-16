@@ -276,6 +276,10 @@ Two dominant types: ectomycorrhizal (EM) and arbuscular mycorrhizal (AM), with f
 
 ## Section 4 — Soil Food Web
 
+The soil food web describes feeding relationships among organisms in soil.
+Decomposition and nutrient cycling connect those relationships to plant
+growth [@nrcsSoilBiologyPrimer].
+
 The soil food web is the community of organisms connected through feeding relationships and decomposition.
 
 ```

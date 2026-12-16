@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-SOUTH-ASIA-MEDIEVAL.md or promote .proof/backfill/sources/historical-geography/proof-source/14-SOUTH-ASIA-MEDIEVAL.source.md after review"
 proof_original: "14-SOUTH-ASIA-MEDIEVAL.md"
+proof_repair_command: "proof backfill 14-SOUTH-ASIA-MEDIEVAL.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # South Asia Medieval — Post-Gupta to Mughals
 
 ## The Big Picture
+
+The Delhi Sultanate period encompasses successive Muslim dynasties that ruled from Delhi [@historical-geography-source-14].
 
 ```
 SOUTH ASIA — POLITICAL FRAGMENTATION AND CONSOLIDATION:

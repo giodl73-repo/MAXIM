@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Joint encoders measure a robot's internal configuration, while sensors such as cameras and lidar measure properties of its surroundings [@robotics-source-03].
+
 Sensors are the robot's interface to physical reality. Two categories:
 proprioceptive (self-sensing: what are my joints doing?) and exteroceptive
 (world-sensing: what is in the environment?).

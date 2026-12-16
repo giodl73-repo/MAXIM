@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-THERMODYNAMICS.md or promote .proof/backfill/sources/hvac/proof-source/01-THERMODYNAMICS.source.md after review"
 proof_original: "01-THERMODYNAMICS.md"
+proof_repair_command: "proof backfill 01-THERMODYNAMICS.md --output-source .proof/backfill/sources/hvac/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # HVAC Thermodynamics & Load Calculation
 
 ## The Big Picture
+
+A refrigerator’s coefficient of performance divides heat removed from the cold space by the work input. For heating, the numerator is the heat delivered to the warm space [@openstax-refrigerators-and-heat-pumps].
 
 Before selecting any equipment, you need to know the load — how many BTU/hr must be
 moved under design conditions. That requires understanding how heat moves through the

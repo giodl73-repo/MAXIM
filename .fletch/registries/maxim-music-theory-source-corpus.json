@@ -4,7 +4,7 @@
   "registry_id": "maxim-music-theory-source-corpus",
   "fletches": [
     {
-      "id": "maxim.music-theory.source-corpus.pebble",
+      "id": "maxim.music-theory.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-music-theory-source-corpus",
+          "to": "maxim.music-theory.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-source-corpus.json",
             "module": "music-theory",
+            "guide": "music-theory/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.music-theory.pitch-scales.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "music-theory",
+            "guide": "music-theory/01-PITCH-SCALES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.music-theory.modes-pentatonic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "music-theory",
+            "guide": "music-theory/02-MODES-PENTATONIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.music-theory.rhythm-meter.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "music-theory",
+            "guide": "music-theory/03-RHYTHM-METER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.music-theory.harmony-chords.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "music-theory",
+            "guide": "music-theory/04-HARMONY-CHORDS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.music-theory.voice-leading-counterpoint.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "music-theory",
+            "guide": "music-theory/05-VOICE-LEADING-COUNTERPOINT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.music-theory.tonal-harmony.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "music-theory",
+            "guide": "music-theory/06-TONAL-HARMONY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.music-theory.form-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "music-theory",
+            "guide": "music-theory/07-FORM-ANALYSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.music-theory.orchestration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "music-theory",
+            "guide": "music-theory/08-ORCHESTRATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.music-theory.20th-century-jazz.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "music-theory",
+            "guide": "music-theory/09-20TH-CENTURY-JAZZ.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "music-theory",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.source-corpus.pebble",
+          "to": "maxim.music-theory.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "music-theory",
             "guide": "music-theory/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.music-theory.overview.pebble",
+      "id": "maxim.music-theory.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.overview.view",
+          "to": "maxim.music-theory.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "music-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.music-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-overview.json",
-            "module": "music-theory",
+            "guide": "music-theory/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-music-theory-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.source-corpus.pebble",
+          "to": "maxim.music-theory.pitch-scales.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "music-theory",
             "guide": "music-theory/01-PITCH-SCALES.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.music-theory.pitch-scales.pebble",
+      "id": "maxim.music-theory.pitch-scales.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.pitch-scales.view",
+          "to": "maxim.music-theory.pitch-scales.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "music-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.music-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-pitch-scales.json",
-            "module": "music-theory",
+            "guide": "music-theory/01-PITCH-SCALES.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-music-theory-pitch-scales.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.source-corpus.pebble",
+          "to": "maxim.music-theory.modes-pentatonic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "music-theory",
             "guide": "music-theory/02-MODES-PENTATONIC.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.music-theory.modes-pentatonic.pebble",
+      "id": "maxim.music-theory.modes-pentatonic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.modes-pentatonic.view",
+          "to": "maxim.music-theory.modes-pentatonic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "music-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.music-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-modes-pentatonic.json",
-            "module": "music-theory",
+            "guide": "music-theory/02-MODES-PENTATONIC.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-music-theory-modes-pentatonic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.source-corpus.pebble",
+          "to": "maxim.music-theory.rhythm-meter.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "music-theory",
             "guide": "music-theory/03-RHYTHM-METER.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.music-theory.rhythm-meter.pebble",
+      "id": "maxim.music-theory.rhythm-meter.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.rhythm-meter.view",
+          "to": "maxim.music-theory.rhythm-meter.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "music-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.music-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-rhythm-meter.json",
-            "module": "music-theory",
+            "guide": "music-theory/03-RHYTHM-METER.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-music-theory-rhythm-meter.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.source-corpus.pebble",
+          "to": "maxim.music-theory.harmony-chords.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "music-theory",
             "guide": "music-theory/04-HARMONY-CHORDS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.music-theory.harmony-chords.pebble",
+      "id": "maxim.music-theory.harmony-chords.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.harmony-chords.view",
+          "to": "maxim.music-theory.harmony-chords.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "music-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.music-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-harmony-chords.json",
-            "module": "music-theory",
+            "guide": "music-theory/04-HARMONY-CHORDS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-music-theory-harmony-chords.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.source-corpus.pebble",
+          "to": "maxim.music-theory.voice-leading-counterpoint.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "music-theory",
             "guide": "music-theory/05-VOICE-LEADING-COUNTERPOINT.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.music-theory.voice-leading-counterpoint.pebble",
+      "id": "maxim.music-theory.voice-leading-counterpoint.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.voice-leading-counterpoint.view",
+          "to": "maxim.music-theory.voice-leading-counterpoint.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "music-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.music-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-voice-leading-counterpoint.json",
-            "module": "music-theory",
+            "guide": "music-theory/05-VOICE-LEADING-COUNTERPOINT.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-music-theory-voice-leading-counterpoint.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.source-corpus.pebble",
+          "to": "maxim.music-theory.tonal-harmony.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "music-theory",
             "guide": "music-theory/06-TONAL-HARMONY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.music-theory.tonal-harmony.pebble",
+      "id": "maxim.music-theory.tonal-harmony.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.tonal-harmony.view",
+          "to": "maxim.music-theory.tonal-harmony.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "music-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.music-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-tonal-harmony.json",
-            "module": "music-theory",
+            "guide": "music-theory/06-TONAL-HARMONY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-music-theory-tonal-harmony.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.source-corpus.pebble",
+          "to": "maxim.music-theory.form-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "music-theory",
             "guide": "music-theory/07-FORM-ANALYSIS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.music-theory.form-analysis.pebble",
+      "id": "maxim.music-theory.form-analysis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.form-analysis.view",
+          "to": "maxim.music-theory.form-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "music-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.music-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-form-analysis.json",
-            "module": "music-theory",
+            "guide": "music-theory/07-FORM-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-music-theory-form-analysis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.source-corpus.pebble",
+          "to": "maxim.music-theory.orchestration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "music-theory",
             "guide": "music-theory/08-ORCHESTRATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.music-theory.orchestration.pebble",
+      "id": "maxim.music-theory.orchestration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.orchestration.view",
+          "to": "maxim.music-theory.orchestration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "music-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.music-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-orchestration.json",
-            "module": "music-theory",
+            "guide": "music-theory/08-ORCHESTRATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-music-theory-orchestration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.source-corpus.pebble",
+          "to": "maxim.music-theory.20th-century-jazz.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "music-theory",
             "guide": "music-theory/09-20TH-CENTURY-JAZZ.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.music-theory.20th-century-jazz.pebble",
+      "id": "maxim.music-theory.20th-century-jazz.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.music-theory.20th-century-jazz.view",
+          "to": "maxim.music-theory.20th-century-jazz.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "music-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.music-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-music-theory-20th-century-jazz.json",
-            "module": "music-theory",
+            "guide": "music-theory/09-20TH-CENTURY-JAZZ.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-music-theory-20th-century-jazz.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

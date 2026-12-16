@@ -51,6 +51,8 @@ updated: null
 
 ## Tube Paint (1841) — The Portable Revolution
 
+John Goffe Rand patented a collapsible container for paints in 1841 [@pig-smithsonian-rand].
+
 ### John Goffe Rand's Invention
 
 ```

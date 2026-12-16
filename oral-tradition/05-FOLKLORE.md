@@ -56,6 +56,8 @@ KEY DISTINCTION (Bascom 1954):
 
 ## Vladimir Propp: Morphology of the Folktale (1928)
 
+Propp analyzes Russian wonder tales by the narrative functions served by characters’ actions [@oral-utexas-propp].
+
 ### The Project
 
 Vladimir Propp (1895-1970) analyzed 100 Russian fairy tales from the Afanasiev collection. His goal: find the **minimal structural units** — the way a morphologist identifies the minimal units of organic structure.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ANTIVIRALS-VACCINES.md or promote .proof/backfill/sources/medicine/proof-source/02-ANTIVIRALS-VACCINES.source.md after review"
 proof_original: "02-ANTIVIRALS-VACCINES.md"
+proof_repair_command: "proof backfill 02-ANTIVIRALS-VACCINES.md --output-source .proof/backfill/sources/medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 02 — Antivirals & Vaccines
 
 ## Antiviral Drug Classes, HIV/Influenza/Herpes/HCV/HBV, Vaccine Platforms
+
+Vaccination prepares the immune system to recognize a target and respond more quickly on a later exposure [@public-health-source-04].
 
 ---
 

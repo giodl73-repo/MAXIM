@@ -46,6 +46,8 @@ updated: null
 
 ## Descartes' Substance Dualism
 
+Descartes distinguishes mind, whose principal attribute is thought, from body, whose principal attribute is extension [@philmind-sep-descartes].
+
 ### The Setup
 
 ```

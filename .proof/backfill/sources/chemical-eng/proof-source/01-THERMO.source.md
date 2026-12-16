@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-THERMO.md or promote .proof/backfill/sources/chemical-eng/proof-source/01-THERMO.source.md after review"
 proof_original: "01-THERMO.md"
+proof_repair_command: "proof backfill 01-THERMO.md --output-source .proof/backfill/sources/chemical-eng/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -47,6 +50,8 @@ that distinguishes chemical engineering from mechanical engineering.
 ---
 
 ## Fundamental Relations
+
+The Gibbs fundamental equation connects properties such as temperature, pressure, and chemical potential to changes in the thermodynamic state [@mit-chemical-engineering-thermo].
 
 **Gibbs free energy as master potential (at constant T, P):**
 ```

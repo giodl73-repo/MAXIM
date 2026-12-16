@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-TRANSPORTATION.md or promote .proof/backfill/sources/engineers-inventors/proof-source/04-TRANSPORTATION.source.md after review"
 proof_original: "04-TRANSPORTATION.md"
+proof_repair_command: "proof backfill 04-TRANSPORTATION.md --output-source .proof/backfill/sources/engineers-inventors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ THE TRANSPORTATION REVOLUTION: 1885–1945
 ---
 
 ## Karl Benz (1844–1929)
+
+Benz received German patent 37435 for his motor car in 1886 and presented the vehicle publicly that year [@mercedes-benz-workshop].
 
 ### Bio Snapshot
 

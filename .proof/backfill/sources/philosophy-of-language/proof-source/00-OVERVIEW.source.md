@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/philosophy-of-language/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/philosophy-of-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ Philosophy of language asks: how do words, sentences, and utterances connect to 
 ---
 
 ## The Core Questions
+
+One central distinction is between what an expression conventionally means and what a speaker communicates by using it in a particular context [@phillang-sep-pragmatics].
 
 Every position in philosophy of language is an answer to some combination of these:
 

@@ -4,7 +4,7 @@
   "registry_id": "maxim-astrobiology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.astrobiology.source-corpus.pebble",
+      "id": "maxim.astrobiology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-astrobiology-source-corpus",
+          "to": "maxim.astrobiology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-source-corpus.json",
             "module": "astrobiology",
+            "guide": "astrobiology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astrobiology.origin-of-life.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astrobiology",
+            "guide": "astrobiology/01-ORIGIN-OF-LIFE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astrobiology.extremophiles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astrobiology",
+            "guide": "astrobiology/02-EXTREMOPHILES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astrobiology.habitable-environments.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astrobiology",
+            "guide": "astrobiology/03-HABITABLE-ENVIRONMENTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astrobiology.biosignatures.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astrobiology",
+            "guide": "astrobiology/04-BIOSIGNATURES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astrobiology.jwst-detection.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astrobiology",
+            "guide": "astrobiology/05-JWST-DETECTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astrobiology.fermi-paradox.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astrobiology",
+            "guide": "astrobiology/06-FERMI-PARADOX.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astrobiology.directed-panspermia.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astrobiology",
+            "guide": "astrobiology/07-DIRECTED-PANSPERMIA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astrobiology.synthetic-biology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astrobiology",
+            "guide": "astrobiology/08-SYNTHETIC-BIOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.astrobiology.future-missions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "astrobiology",
+            "guide": "astrobiology/09-FUTURE-MISSIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "astrobiology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.source-corpus.pebble",
+          "to": "maxim.astrobiology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astrobiology",
             "guide": "astrobiology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.astrobiology.overview.pebble",
+      "id": "maxim.astrobiology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.overview.view",
+          "to": "maxim.astrobiology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astrobiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astrobiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-overview.json",
-            "module": "astrobiology",
+            "guide": "astrobiology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astrobiology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.source-corpus.pebble",
+          "to": "maxim.astrobiology.origin-of-life.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astrobiology",
             "guide": "astrobiology/01-ORIGIN-OF-LIFE.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.astrobiology.origin-of-life.pebble",
+      "id": "maxim.astrobiology.origin-of-life.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.origin-of-life.view",
+          "to": "maxim.astrobiology.origin-of-life.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astrobiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astrobiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-origin-of-life.json",
-            "module": "astrobiology",
+            "guide": "astrobiology/01-ORIGIN-OF-LIFE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astrobiology-origin-of-life.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.source-corpus.pebble",
+          "to": "maxim.astrobiology.extremophiles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astrobiology",
             "guide": "astrobiology/02-EXTREMOPHILES.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.astrobiology.extremophiles.pebble",
+      "id": "maxim.astrobiology.extremophiles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.extremophiles.view",
+          "to": "maxim.astrobiology.extremophiles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astrobiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astrobiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-extremophiles.json",
-            "module": "astrobiology",
+            "guide": "astrobiology/02-EXTREMOPHILES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astrobiology-extremophiles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.source-corpus.pebble",
+          "to": "maxim.astrobiology.habitable-environments.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astrobiology",
             "guide": "astrobiology/03-HABITABLE-ENVIRONMENTS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.astrobiology.habitable-environments.pebble",
+      "id": "maxim.astrobiology.habitable-environments.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.habitable-environments.view",
+          "to": "maxim.astrobiology.habitable-environments.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astrobiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astrobiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-habitable-environments.json",
-            "module": "astrobiology",
+            "guide": "astrobiology/03-HABITABLE-ENVIRONMENTS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astrobiology-habitable-environments.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.source-corpus.pebble",
+          "to": "maxim.astrobiology.biosignatures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astrobiology",
             "guide": "astrobiology/04-BIOSIGNATURES.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.astrobiology.biosignatures.pebble",
+      "id": "maxim.astrobiology.biosignatures.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.biosignatures.view",
+          "to": "maxim.astrobiology.biosignatures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astrobiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astrobiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-biosignatures.json",
-            "module": "astrobiology",
+            "guide": "astrobiology/04-BIOSIGNATURES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astrobiology-biosignatures.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.source-corpus.pebble",
+          "to": "maxim.astrobiology.jwst-detection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astrobiology",
             "guide": "astrobiology/05-JWST-DETECTION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.astrobiology.jwst-detection.pebble",
+      "id": "maxim.astrobiology.jwst-detection.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.jwst-detection.view",
+          "to": "maxim.astrobiology.jwst-detection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astrobiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astrobiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-jwst-detection.json",
-            "module": "astrobiology",
+            "guide": "astrobiology/05-JWST-DETECTION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astrobiology-jwst-detection.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.source-corpus.pebble",
+          "to": "maxim.astrobiology.fermi-paradox.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astrobiology",
             "guide": "astrobiology/06-FERMI-PARADOX.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.astrobiology.fermi-paradox.pebble",
+      "id": "maxim.astrobiology.fermi-paradox.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.fermi-paradox.view",
+          "to": "maxim.astrobiology.fermi-paradox.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astrobiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astrobiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-fermi-paradox.json",
-            "module": "astrobiology",
+            "guide": "astrobiology/06-FERMI-PARADOX.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astrobiology-fermi-paradox.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.source-corpus.pebble",
+          "to": "maxim.astrobiology.directed-panspermia.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astrobiology",
             "guide": "astrobiology/07-DIRECTED-PANSPERMIA.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.astrobiology.directed-panspermia.pebble",
+      "id": "maxim.astrobiology.directed-panspermia.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.directed-panspermia.view",
+          "to": "maxim.astrobiology.directed-panspermia.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astrobiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astrobiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-directed-panspermia.json",
-            "module": "astrobiology",
+            "guide": "astrobiology/07-DIRECTED-PANSPERMIA.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astrobiology-directed-panspermia.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.source-corpus.pebble",
+          "to": "maxim.astrobiology.synthetic-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astrobiology",
             "guide": "astrobiology/08-SYNTHETIC-BIOLOGY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.astrobiology.synthetic-biology.pebble",
+      "id": "maxim.astrobiology.synthetic-biology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.synthetic-biology.view",
+          "to": "maxim.astrobiology.synthetic-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astrobiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astrobiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-synthetic-biology.json",
-            "module": "astrobiology",
+            "guide": "astrobiology/08-SYNTHETIC-BIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astrobiology-synthetic-biology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.source-corpus.pebble",
+          "to": "maxim.astrobiology.future-missions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "astrobiology",
             "guide": "astrobiology/09-FUTURE-MISSIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.astrobiology.future-missions.pebble",
+      "id": "maxim.astrobiology.future-missions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.astrobiology.future-missions.view",
+          "to": "maxim.astrobiology.future-missions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "astrobiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.astrobiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-astrobiology-future-missions.json",
-            "module": "astrobiology",
+            "guide": "astrobiology/09-FUTURE-MISSIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-astrobiology-future-missions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-OBSERVATION-SYSTEMS.md or promote .proof/backfill/sources/meteorology/proof-source/08-OBSERVATION-SYSTEMS.source.md after review"
 proof_original: "08-OBSERVATION-SYSTEMS.md"
+proof_repair_command: "proof backfill 08-OBSERVATION-SYSTEMS.md --output-source .proof/backfill/sources/meteorology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ An NWP model is only as good as its initial conditions. Observations fill the at
 ---
 
 ## Radiosonde — Upper-Air Observation Workhorse
+
+A balloon-borne radiosonde measures pressure, temperature, and humidity during ascent. Tracking its motion provides estimates of wind speed and direction [@nwsRadiosonde].
 
 A radiosonde is an instrument package attached to a helium/hydrogen weather balloon:
 

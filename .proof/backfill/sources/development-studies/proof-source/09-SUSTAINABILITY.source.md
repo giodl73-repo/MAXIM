@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-SUSTAINABILITY.md or promote .proof/backfill/sources/development-studies/proof-source/09-SUSTAINABILITY.source.md after review"
 proof_original: "09-SUSTAINABILITY.md"
+proof_repair_command: "proof backfill 09-SUSTAINABILITY.md --output-source .proof/backfill/sources/development-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ The sustainability challenge in development is a genuine structural tension: the
 ---
 
 ## 1. Brundtland and the Sustainability Definition
+
+The Brundtland report balances present needs against future generations’ ability to meet theirs. It also gives priority to the essential needs of people living in poverty [@un-our-common-future].
 
 World Commission on Environment and Development, *Our Common Future* (1987), chaired by Gro Harlem Brundtland:
 

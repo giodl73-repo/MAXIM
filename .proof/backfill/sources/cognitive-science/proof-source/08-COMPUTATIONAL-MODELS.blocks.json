@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "chart_like",
-      "line": 261,
+      "line": 263,
       "heading_context": "### Bayesian Models of Perception",
       "confidence": "candidate",
       "text": "### Predictive Coding (Rao & Ballard 1999)",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "diagram_like",
-      "line": 290,
+      "line": 292,
       "heading_context": "## Engineering Bridge: Free Energy as the ELBO",
       "confidence": "candidate",
       "text": "FRISTON'S FREE ENERGY              ML / VARIATIONAL INFERENCE EQUIVALENT\n──────────────────────────────────────────────────────────────────────────────\nFree energy F                       Negative ELBO: F = -ELBO\n  F = KL[Q(θ) || P(θ|data)]        KL divergence between approximate\n      - log P(data)                 posterior Q and true posterior P\n                                    Plus the negative log-evidence\n\nGenerative model P(data|θ)          VAE decoder\n  Brain's model of how hidden       Maps latent variables to predicted\n  causes θ produce sensory data     observations\n\nRecognition model Q(θ|data)         VAE encoder\n  Brain's approximate posterior     Maps observations to approximate\n  over hidden causes                posterior over latents\n\nMinimizing F by updating Q          Training the encoder\n  = perceptual inference            = amortized variational inference\n\nMinimizing F by updating P          Training the decoder\n  = learning (synaptic plasticity)  = improving the generative model\n\nMinimizing F by changing data       NO DIRECT ML ANALOG (this is new)\n  = active inference (action)       Agent changes the world to make\n                                    observations match predictions\n                                    — this is what distinguishes\n                                    Friston from standard VI",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "chart_like",
-      "line": 321,
+      "line": 323,
       "heading_context": "## Engineering Bridge: Free Energy as the ELBO",
       "confidence": "candidate",
       "text": "### Free Energy Principle (Friston 2005+)",
@@ -137,7 +137,7 @@
     {
       "id": "block-13",
       "kind": "chart_like",
-      "line": 348,
+      "line": 350,
       "heading_context": "## Reinforcement Learning as Cognitive Model",
       "confidence": "candidate",
       "text": "### Rescorla-Wagner Model (1972)",
@@ -148,7 +148,7 @@
     {
       "id": "block-14",
       "kind": "chart_like",
-      "line": 363,
+      "line": 365,
       "heading_context": "### Rescorla-Wagner Model (1972)",
       "confidence": "candidate",
       "text": "### TD Learning (Sutton & Barto 1988)",
@@ -159,7 +159,7 @@
     {
       "id": "block-15",
       "kind": "ascii_table_candidate",
-      "line": 366,
+      "line": 368,
       "heading_context": "### TD Learning (Sutton & Barto 1988)",
       "confidence": "candidate",
       "text": "δ(t) = r(t+1) + γV(t+1) - V(t)\n\n  δ = temporal difference error\n  r = reward at next time step\n  γ = discount factor\n  V(t) = value at current state\n\nThis is the PREDICTION ERROR:\n  δ > 0: better than expected → increase V\n  δ < 0: worse than expected → decrease V\n  δ = 0: exactly as expected → no change",
@@ -170,7 +170,7 @@
     {
       "id": "block-16",
       "kind": "chart_like",
-      "line": 380,
+      "line": 382,
       "heading_context": "### TD Learning (Sutton & Barto 1988)",
       "confidence": "candidate",
       "text": "### Dopamine = Prediction Error Signal (Schultz 1997)",
@@ -181,7 +181,7 @@
     {
       "id": "block-17",
       "kind": "diagram_like",
-      "line": 382,
+      "line": 384,
       "heading_context": "### Dopamine = Prediction Error Signal (Schultz 1997)",
       "confidence": "candidate",
       "text": "EARLY LEARNING:\n  Reward →          Dopamine burst (reward itself surprising)\n\nAFTER CONDITIONING:\n  CS (tone) →       Dopamine burst (CS now predicts reward)\n  Reward →          No dopamine burst (reward was predicted)\n  Expected reward\n  doesn't arrive →  Dopamine DIP below baseline\n\nPrediction:\n  Dopamine firing = TD prediction error δ(t)\n\n  Schultz recorded monkey dopamine neurons during\n  classical conditioning → exactly matched TD learning curve",
@@ -192,7 +192,7 @@
     {
       "id": "block-18",
       "kind": "diagram_like",
-      "line": 411,
+      "line": 413,
       "heading_context": "## Embodied Cognition — The Challenge",
       "confidence": "candidate",
       "text": "CLASSIC VIEW:                 EMBODIED VIEW:\n  Brain → representation of    Sensorimotor loops\n  world → action                constitute concepts\n\n  Example: \"left\" is an        \"Left\" is anchored to\n  arbitrary symbol             body's left-hand side,\n                               grasping, spatial\n                               orientation\n\n  Color perception = cone      Color categories\n  wavelength responses         reflect body's need to\n                               discriminate actionable\n                               surfaces",
@@ -203,7 +203,7 @@
     {
       "id": "block-19",
       "kind": "chart_like",
-      "line": 440,
+      "line": 442,
       "heading_context": "## Embodied Cognition — The Challenge",
       "confidence": "candidate",
       "text": "### Extended Mind (Clark & Chalmers 1998)",

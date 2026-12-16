@@ -55,6 +55,8 @@ The progression: equation → group → abstract algebra → category theory
 
 ## Évariste Galois (1811–1832)
 
+Galois connected the question of whether a polynomial equation is solvable by radicals to the structure of a group of permutations of its roots [@mathbio-galois].
+
 ### Who He Was
 
 French mathematician who died in a duel at age 20. In his short life he

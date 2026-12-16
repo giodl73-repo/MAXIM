@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PHARMACOKINETICS.md or promote .proof/backfill/sources/pharmacology/proof-source/02-PHARMACOKINETICS.source.md after review"
 proof_original: "02-PHARMACOKINETICS.md"
+proof_repair_command: "proof backfill 02-PHARMACOKINETICS.md --output-source .proof/backfill/sources/pharmacology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Pharmacokinetics: ADME
 
 ## The Big Picture
+
+Absorption, distribution, metabolism, and excretion help determine the time course of a drug's concentration in the body [@medicine-source-00].
 
 Pharmacokinetics (PK) describes the time course of drug concentration in the body. It answers: how much drug reaches the target, when, and for how long? ADME is the four-process framework: Absorption, Distribution, Metabolism, Excretion.
 

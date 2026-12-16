@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-FIBER-BUNDLES.md or promote .proof/backfill/sources/differential-geometry/proof-source/08-FIBER-BUNDLES.source.md after review"
 proof_original: "08-FIBER-BUNDLES.md"
+proof_repair_command: "proof backfill 08-FIBER-BUNDLES.md --output-source .proof/backfill/sources/differential-geometry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -135,6 +138,10 @@ A **vector bundle** is a fiber bundle where F = R^k and transition functions are
 ---
 
 ## Principal Bundles
+
+In a principal bundle, the structure group acts freely and transitively
+on each fiber. A local trivialization identifies the action with right
+multiplication on the group factor [@uvaPrincipalBundles, p. 6].
 
 A **principal G-bundle** is a fiber bundle P -> M with fiber G (the structure group) acting freely and transitively on each fiber:
 

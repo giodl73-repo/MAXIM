@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Darwin published his account of evolution by natural selection in the first edition of *On the Origin of Species* in 1859 [@visionaries-source-03].
+
 ```
   THE SCIENTIFIC VISIONARIES: WHAT MAKES THEM VISIONARY
   =========================================================

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/nuclear/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/nuclear/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Nuclear Engineering — Landscape & Field Taxonomy
 
 ## The Big Picture
+
+Commercial nuclear power stations use reactor heat to make steam that drives turbine generators [@nuclear-wave-00].
 
 Nuclear engineering harnesses the energy released by **rearranging nuclei** — fission releases
 ~200 MeV per event vs ~4 eV for chemical combustion: a factor of 50 million. The engineering

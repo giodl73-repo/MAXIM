@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-B-CELLS-ANTIBODIES.md or promote .proof/backfill/sources/immunology/proof-source/03-B-CELLS-ANTIBODIES.source.md after review"
 proof_original: "03-B-CELLS-ANTIBODIES.md"
+proof_repair_command: "proof backfill 03-B-CELLS-ANTIBODIES.md --output-source .proof/backfill/sources/immunology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # B Cells and Antibodies
 
 ## The Big Picture
+
+Plasma cells derived from B lymphocytes secrete antibodies [@immunology-source-03].
 
 ```
 B CELLS AND ANTIBODIES: HUMORAL IMMUNITY

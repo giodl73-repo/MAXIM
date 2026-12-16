@@ -50,6 +50,8 @@ poorly directed, overly granular, or coupled through public re-exports.
 
 ## Workspace Mechanics
 
+The workspace root can declare common dependencies under `workspace.dependencies`. Each member opts in by setting `workspace = true` on its dependency entry [@cargoWorkspaces].
+
 ```toml
 [workspace]
 members = [

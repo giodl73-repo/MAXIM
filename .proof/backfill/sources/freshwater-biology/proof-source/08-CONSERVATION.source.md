@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CONSERVATION.md or promote .proof/backfill/sources/freshwater-biology/proof-source/08-CONSERVATION.source.md after review"
 proof_original: "08-CONSERVATION.md"
+proof_repair_command: "proof backfill 08-CONSERVATION.md --output-source .proof/backfill/sources/freshwater-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -45,6 +48,8 @@ FRESHWATER CONSERVATION - THREAT MATRIX
 ---
 
 ## Section 1 — Invasive Species
+
+Zebra mussels filter plankton from the water, which can reduce the food available to native species [@fws-zebra-mussel].
 
 ### Zebra and Quagga Mussels (Dreissena polymorpha / D. bugensis)
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Beta blockers can slow the heart rate and lower blood pressure [@pharmacology-source-06].
+
 Cardiovascular (CV) pharmacology targets the heart, vasculature, kidneys, and the hormonal systems that regulate them. Understanding CV drugs requires a working model of cardiac physiology: preload, afterload, contractility, and the renin-angiotensin-aldosterone system (RAAS).
 
 ```

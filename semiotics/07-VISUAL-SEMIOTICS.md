@@ -21,6 +21,8 @@ updated: null
 
 ## The Problem of Visual Signs
 
+In his analysis of a food advertisement, Barthes distinguishes the text, the culturally coded image, and the image's literal content [@semiotics-source-07].
+
 Verbal language is linear and arbitrary. Visual signs are spatial, simultaneous, and often motivated (iconic). Extending semiotic theory to images, film, and visual design requires rethinking the basic categories — the sign, the code, the opposition system.
 
 ```

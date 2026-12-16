@@ -27,6 +27,8 @@ If you've used SQL Server LocalDB for test harnesses or CI pipelines, SQLite occ
 
 ## Ecosystem Position
 
+SQLite runs in the application process and accesses database files directly [@ql-sqlite-use].
+
 ```
 Database Architectures
 ──────────────────────────────────────────────────────────────────────────

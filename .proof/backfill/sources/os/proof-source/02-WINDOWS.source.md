@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-WINDOWS.md or promote .proof/backfill/sources/os/proof-source/02-WINDOWS.source.md after review"
 proof_original: "02-WINDOWS.md"
+proof_repair_command: "proof backfill 02-WINDOWS.md --output-source .proof/backfill/sources/os/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -82,6 +85,8 @@ but not a monolith either. Dave Cutler's VAX/VMS heritage shows here.
 ---
 
 ## Section 1 — NT Kernel Architecture: Quick Orientation
+
+Windows applications normally run in user mode, and drivers can run in either user mode or kernel mode, depending on the driver model [@os-ms-modes].
 
 You know this. This is the 2-minute calibration of what changed.
 

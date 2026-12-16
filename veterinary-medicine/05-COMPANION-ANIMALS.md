@@ -56,6 +56,8 @@ For drug-handling differences underlying everything here, see
 
 ## The Dog — Variation Is the Defining Feature
 
+Preventive care for dogs can be tailored to the animal's life stage and individual health risks [@veterinary-medicine-source-05].
+
 No other domestic species varies as much. A 2 kg Chihuahua and a 90 kg Mastiff are the same
 species; this artificial-selection spread drives breed-specific disease.
 

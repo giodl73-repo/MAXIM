@@ -6,6 +6,11 @@
 
 ## The Planet at a Glance
 
+The figures below are rounded. Circumference is calculated from NASA’s
+equatorial radius, and the land and ocean areas are approximate shares
+of the total surface area [@nasaEarthFactSheet, Bulk and orbital parameters]
+[@nasaEarthMoonComparison] [@nasaEarthOceanCoverage].
+
 ```
 Surface area:     510 million km²
 Land:             149 million km²  (29%)
@@ -18,7 +23,7 @@ Axial tilt:       23.44° → seasons
 
 ## Master Glyph Legend
 
-One symbol vocabulary across all 52 maps. Learn it once, read everything.
+Use this legend when reading the schematic maps.
 
 | Glyph | Meaning | Notes |
 |-------|---------|-------|
@@ -50,7 +55,7 @@ AREA (million km²)
  Oceania     █████████  8.5
 ```
 
-Africa is three times Europe. Asia is five times. Most people underestimate both.
+In this comparison, Africa is about three times the area of Europe, and Asia is about 4.4 times the area of Europe.
 
 ---
 
@@ -431,7 +436,17 @@ Amazon has **75x** the discharge of the Nile despite similar length. Discharge i
 
 ## Atlas Structure
 
-52 maps — one per card in the MAXIM deck — ordered for survival priority.
+Eight topic plates are available. The outline below shows the planned
+52-map atlas, with one map per card in the MAXIM deck.
+
+- [01 · Tectonic plates](01-TECTONIC-PLATES.md)
+- [02 · Global winds](02-GLOBAL-WINDS.md)
+- [03 · World soils](03-WORLD-SOILS.md)
+- [04 · Celestial navigation](04-CELESTIAL-NAVIGATION.md)
+- [05 · Global biomes](05-GLOBAL-BIOMES.md)
+- [06 · Watersheds and rivers](06-WATERSHEDS-RIVERS.md)
+- [07 · Grain and fermentation belts](07-GRAIN-FERMENTATION-BELTS.md)
+- [08 · Flyways and migration](08-FLYWAYS-MIGRATION.md)
 
 ```
  I.   ORIENT         3s Earth & Space     Maps 01-04

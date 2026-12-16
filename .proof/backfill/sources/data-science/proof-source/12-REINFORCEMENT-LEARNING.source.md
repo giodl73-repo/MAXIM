@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-REINFORCEMENT-LEARNING.md or promote .proof/backfill/sources/data-science/proof-source/12-REINFORCEMENT-LEARNING.source.md after review"
 proof_original: "12-REINFORCEMENT-LEARNING.md"
+proof_repair_command: "proof backfill 12-REINFORCEMENT-LEARNING.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -120,6 +123,8 @@ where the model P is unknown (model-free learning).
 ---
 
 ## 2. Value Functions and Bellman Equations
+
+For a fixed policy, the Bellman expectation equation relates a state’s value to the expected immediate reward plus the discounted value of the next state [@sutton-barto-reinforcement, section 3.5].
 
 **State-value function**: `V^π(s) = E_π[G_t | sₜ = s]`
 

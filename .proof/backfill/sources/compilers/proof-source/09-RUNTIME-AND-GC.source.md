@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-RUNTIME-AND-GC.md or promote .proof/backfill/sources/compilers/proof-source/09-RUNTIME-AND-GC.source.md after review"
 proof_original: "09-RUNTIME-AND-GC.md"
+proof_repair_command: "proof backfill 09-RUNTIME-AND-GC.md --output-source .proof/backfill/sources/compilers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -97,6 +100,8 @@ and impossible for many AOT languages without whole-program analysis.
 ---
 
 ## Garbage Collection — Finding the Live Set
+
+LLVM supports identifying managed references at safepoints through `gc.statepoint` and the older `llvm.gcroot` mechanism. A language runtime supplies the collector [@llvm-gc].
 
 Every tracing GC answers one question: starting from the **roots** (stack slots,
 registers, globals), which heap objects are reachable? Everything else is garbage.

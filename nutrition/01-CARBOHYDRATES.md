@@ -111,6 +111,8 @@ Polysaccharides (many monosaccharides)
 
 ## Digestion and Absorption
 
+Digestion breaks digestible carbohydrates down into simple sugars that can be absorbed in the small intestine [@nut-niddk-digestion].
+
 ```
 CARBOHYDRATE DIGESTION PATHWAY:
 

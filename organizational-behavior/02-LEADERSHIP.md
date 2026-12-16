@@ -67,6 +67,8 @@ CURRENT FRONTIER:
 
 ## Trait Theories — Big Five and Intelligence
 
+Judge and colleagues found extraversion to be the most consistent Big Five correlate of leadership across the studies they reviewed [@ob-judge-leadership].
+
 ```
 WHAT PREDICTS LEADERSHIP EMERGENCE AND EFFECTIVENESS?
 ======================================================

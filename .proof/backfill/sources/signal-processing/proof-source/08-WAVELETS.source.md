@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-WAVELETS.md or promote .proof/backfill/sources/signal-processing/proof-source/08-WAVELETS.source.md after review"
 proof_original: "08-WAVELETS.md"
+proof_repair_command: "proof backfill 08-WAVELETS.md --output-source .proof/backfill/sources/signal-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Wavelets — A Layered Guide
 
 ## The Big Picture
+
+A wavelet decomposition represents signal details at successive scales [@signal-processing-source-08].
 
 Wavelets solve a problem the Fourier transform cannot: analyzing signals with
 time-varying frequency content. The key insight is **multiresolution** — use

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-AUTONOMOUS-VEHICLES.md or promote .proof/backfill/sources/transportation/proof-source/07-AUTONOMOUS-VEHICLES.source.md after review"
 proof_original: "07-AUTONOMOUS-VEHICLES.md"
+proof_repair_command: "proof backfill 07-AUTONOMOUS-VEHICLES.md --output-source .proof/backfill/sources/transportation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Autonomous Vehicles
 
 ## The Big Picture
+
+Level 2 driver assistance can control steering and speed together, while the driver remains responsible for supervising the vehicle [@transportation-source-07].
 
 Autonomous vehicles are a real-time embedded systems problem at the intersection of robotics, machine learning, and safety-critical software engineering. The perception-prediction-planning pipeline is well understood; the unsolved problem is long-tail edge cases and the statistical validation challenge of proving safety in a world where rare events matter most.
 

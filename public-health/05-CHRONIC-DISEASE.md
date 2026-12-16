@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Noncommunicable diseases often last for years and reflect a combination of biological, behavioral, environmental, and social factors [@public-health-source-05].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    GLOBAL NCD BURDEN (2019, pre-COVID)                      │

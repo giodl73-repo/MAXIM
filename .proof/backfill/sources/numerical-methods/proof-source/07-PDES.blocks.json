@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 102,
+      "line": 104,
       "heading_context": "## Stability: CFL Condition",
       "confidence": "candidate",
       "text": "  (u_i^{n+1} - u_i^n) / dt + c (u_i^n - u_{i-1}^n) / h = 0\n  (for c > 0; upwind = backward difference in x)\n\n  u_i^{n+1} = u_i^n - (c dt / h)(u_i^n - u_{i-1}^n)\n\n  Define CFL number: nu = c dt / h\n\n  VON NEUMANN STABILITY ANALYSIS:\n  Substitute u_j^n = lambda^n e^{i k j h} (Fourier mode)\n  lambda = 1 - nu(1 - e^{-ikh})\n  |lambda|^2 = 1 - 2 nu(1-nu)(1 - cos kh)\n\n  STABILITY: |lambda| <= 1 for all k requires nu <= 1.\n  CFL CONDITION: dt <= h / c   (time step <= spatial step / wave speed)\n\n  Physical interpretation: information travels at speed c; one time step\n  should not move information more than one spatial cell.\n\n  GENERAL CFL:  dt <= h / max_speed  (must respect the fastest wave in the system)",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 126,
+      "line": 128,
       "heading_context": "## Stability: CFL Condition",
       "confidence": "candidate",
       "text": "  u_i^{n+1} = u_i^n + D dt/h^2 (u_{i-1}^n - 2u_i^n + u_{i+1}^n)\n\n  CFL-like stability: D dt / h^2 <= 1/2   (more restrictive than advection!)\n\n  For d-dimensions: dt <= h^2 / (2d D)\n\n  CONSEQUENCE: To halve h (double resolution) and keep stable:\n  must divide dt by 4 (in 2D: by 8). Work scales as h^{-4} in 2D.\n  VERY EXPENSIVE for fine grids with explicit methods.\n  IMPLICIT METHODS (Crank-Nicolson, BDF): no stability restriction on dt.",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 145,
+      "line": 147,
       "heading_context": "## Crank-Nicolson (Time Discretization)",
       "confidence": "candidate",
       "text": "  Heat equation: u_t = D u_xx\n\n  EXPLICIT EULER:   (u^{n+1} - u^n)/dt = D u^n_xx         (O(dt), O(h^2))\n  IMPLICIT EULER:   (u^{n+1} - u^n)/dt = D u^{n+1}_xx      (O(dt), O(h^2), A-stable)\n  CRANK-NICOLSON:   (u^{n+1} - u^n)/dt = D/2 (u^n_xx + u^{n+1}_xx)  (O(dt^2), O(h^2))\n\n  Crank-Nicolson in matrix form:\n  (I - dt D/(2h^2) T) u^{n+1} = (I + dt D/(2h^2) T) u^n\n\n  Solve tridiagonal system at each time step.\n  STABILITY: UNCONDITIONALLY STABLE for any dt > 0.\n  ACCURACY: Second order in both space and time.\n  DRAWBACK: Can exhibit oscillations for discontinuous initial data.\n             (Crank-Nicolson is A-stable but not L-stable; doesn't damp oscillations.)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 166,
+      "line": 168,
       "heading_context": "## Engineering Bridge: FEM as Distributed Computation on Grids",
       "confidence": "candidate",
       "text": "FEM CONCEPT                      DISTRIBUTED SYSTEMS PARALLEL\n──────────────────────────────────────────────────────────────────────\nMesh: divide domain into         Partition: divide data across\n  triangles/tets                   MPI ranks / compute nodes\nElement stiffness k_e:           Local computation: each rank\n  computed independently           processes its partition\n  per element (embarrassingly      (no communication needed\n  parallel)                        during assembly)\nGlobal assembly K = Σ k_e:       MPI scatter/gather: ranks\n  scatter local k_e into           contribute to shared rows/cols\n  global K via connectivity        at partition boundaries\nSolve K u = F:                   Distributed sparse solve:\n  PETSc / MUMPS / Trilinos        PETSc distributes rows of K\n  distribute K across ranks        across MPI ranks, each owns\n                                   a contiguous block of rows\n\nFEM PIPELINE ON A CLUSTER (PETSc / FEniCS / DUNE):\n┌──────────┐   ┌──────────────┐   ┌────────────────┐   ┌─────────────┐\n│ Mesh     │──▶│ Local element│──▶│ Global assembly│──▶│ Distributed │\n│ partition│   │ assembly     │   │ (MPI comm)     │   │ solve       │\n│ (METIS)  │   │ (no comm)    │   │                │   │ (PETSc KSP) │\n└──────────┘   └──────────────┘   └────────────────┘   └─────────────┘\n  O(N/P)         O(N/P)             O(N^{2/3}/P)        O(N/P) per iter\n  per rank       per rank           surface comm         with AMG precond",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 292,
+      "line": 294,
       "heading_context": "## Finite Element Method",
       "confidence": "candidate",
       "text": "  PDE METHOD        DOMINANT OPERATION     GPU LIBRARY     TYPICAL SPEEDUP\n  ──────────────────────────────────────────────────────────────────────────\n  Spectral (Fourier) FFT                   cuFFT           5-20× (large N)\n  Finite Differences SpMV (stencil apply)  cuSPARSE        10-50× (HBM BW)\n  Finite Volume      SpMV + flux compute   cuSPARSE        10-30×\n  FEM (assembly)     Batched small GEMM    cuBLAS batched  20-100× (many elements)\n  FEM (solve)        SpMV (CG/GMRES)      cuSPARSE        10-50×\n  DG methods         Element-local GEMM    cuBLAS batched  50-200× (high arithmetic intensity)",

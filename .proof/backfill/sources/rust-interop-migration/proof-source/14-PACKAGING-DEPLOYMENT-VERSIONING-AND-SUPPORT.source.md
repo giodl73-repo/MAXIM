@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-PACKAGING-DEPLOYMENT-VERSIONING-AND-SUPPORT.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/14-PACKAGING-DEPLOYMENT-VERSIONING-AND-SUPPORT.source.md after review"
 proof_original: "14-PACKAGING-DEPLOYMENT-VERSIONING-AND-SUPPORT.md"
+proof_repair_command: "proof backfill 14-PACKAGING-DEPLOYMENT-VERSIONING-AND-SUPPORT.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/14-PACKAGING-DEPLOYMENT-VERSIONING-AND-SUPPORT.md
 canonical_path: rust-interop-migration/14-PACKAGING-DEPLOYMENT-VERSIONING-AND-SUPPORT.md
-backsource_ids: [proof-backfill:rust-interop-migration:14-packaging-deployment-versioning-support]
+backsource_ids: [proof-backfill:rust-interop-migration:14-packaging-deployment-versioning-support, git-history:rust-interop-migration:14-packaging-deployment-versioning-support]
 concepts: [Rust packaging, deployment, versioning, target matrix, cdylib, staticlib, support matrix, symbol versioning, native dependencies]
 root_concepts: [interop packaging]
 index_roles: [guide, root-concept]
@@ -61,6 +64,8 @@ contract.
 ```
 
 ## Artifact Types
+
+Rust's `cdylib` output is intended for loading from a foreign language, while `rlib` is a Rust library artifact used by the Rust compiler [@rustRefLinkage].
 
 | Rust crate type | Consumer | Interop posture |
 |-----------------|----------|-----------------|

@@ -219,7 +219,7 @@ Strategy 4: CUSTOM MERGE FUNCTION
 
 ## Leaderless Replication (Dynamo-Style)
 
-Any node can accept any write. Reads contact multiple nodes and reconcile. Popularized by Amazon's Dynamo paper (2007).
+Amazon’s Dynamo used a coordinator for each request and chose replicas from the key’s preference list. During failures, its sloppy quorum could use reachable nodes outside the normal replica set. A temporary replica could hold a hinted copy for delivery when the intended replica recovered [@decandia2007dynamo, §§4.5–4.6].
 
 ### The Quorum Model
 
@@ -228,13 +228,13 @@ N = total replicas per key
 W = write quorum (must ack before write succeeds)
 R = read quorum (must respond before read returns)
 
-RULE FOR STRONG CONSISTENCY: W + R > N
-  (read quorum and write quorum overlap on at least one node)
+OVERLAP WITH A FIXED REPLICA SET: W + R > N
+  (every read quorum intersects every write quorum)
 
 COMMON CONFIGURATIONS:
   N=3, W=2, R=2  ← balanced: tolerates 1 failure for both
-  N=3, W=3, R=1  ← write-heavy consistency, fast reads
-  N=3, W=1, R=3  ← write-fast, consistent reads (rare)
+  N=3, W=3, R=1  ← fewer responses needed for reads
+  N=3, W=1, R=3  ← fewer acknowledgments needed for writes
   N=3, W=1, R=1  ← maximum availability (AP, eventual)
 
 CLIENT WRITE (W=2, N=3):
@@ -247,6 +247,8 @@ CLIENT READ (R=2, N=3):
   version vectors or timestamps used to pick "latest"
   stale response discarded or scheduled for read repair
 ```
+
+Overlap alone does not establish linearizability. The protocol must also account for concurrent writes and decide which versions a read can return. Sloppy quorum can select different replica sets during failures [@decandia2007dynamo, §§4.4–4.6].
 
 ### Sloppy Quorum and Hinted Handoff
 

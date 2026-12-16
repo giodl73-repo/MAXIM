@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-SAFETY-QUALITY-AND-WORKFLOW.md or promote .proof/backfill/sources/clinical-medicine/proof-source/11-SAFETY-QUALITY-AND-WORKFLOW.source.md after review"
 proof_original: "11-SAFETY-QUALITY-AND-WORKFLOW.md"
+proof_repair_command: "proof backfill 11-SAFETY-QUALITY-AND-WORKFLOW.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/11-SAFETY-QUALITY-AND-WORKFLOW.md
 canonical_path: clinical-medicine/11-SAFETY-QUALITY-AND-WORKFLOW.md
-backsource_ids: [proof-backfill:clinical-medicine:11-safety-quality-and-workflow]
+backsource_ids: [proof-backfill:clinical-medicine:11-safety-quality-and-workflow, git-history:clinical-medicine:11-safety-quality-and-workflow]
 concepts: [patient-safety, swiss-cheese-model, just-culture, donabedian, pdsa, diagnostic-safety]
 root_concepts: [systems-based-practice]
 index_roles: [guide, root-concept]
@@ -52,6 +55,8 @@ illustrations; safety statistics are cited to their source reports.*
 ---
 
 ## The Big Picture: Safety Is a System Property, Not a Character Trait
+
+A systems approach to patient safety looks for conditions in the care process that make errors more likely [@clinical-medicine-source-11].
 
 The novice model blames the person at the sharp end ("who made the mistake?"). The expert model,
 established by the IOM report *To Err Is Human* (1999), is that **most harm comes from system

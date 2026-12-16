@@ -58,9 +58,10 @@
       "computing/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-computing-software-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-computing-software-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-computing-software-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-computing-software-source-corpus.mdport.json",
+    "mdport_pack_sections": 1131,
     "guide_packs": [
       ".mdport/packs/maxim-computing-software-sentinel-thesis.mdport.json",
       ".mdport/packs/maxim-computing-software-package-management.mdport.json",
@@ -92,6 +93,37 @@
       ".mdport/packs/maxim-computing-software-distributed-systems.mdport.json",
       ".mdport/packs/maxim-computing-software-concurrency.mdport.json"
     ],
+    "guide_pack_sections": {
+      "computing/00-SENTINEL-THESIS.md": 21,
+      "computing/01-PACKAGE.md": 26,
+      "computing/02-GIT.md": 44,
+      "computing/03-JS-TS.md": 40,
+      "computing/04-BUILD.md": 38,
+      "computing/05-FRONTEND.md": 36,
+      "computing/06-RENDERING.md": 24,
+      "computing/07-STATE.md": 38,
+      "computing/08-BACKEND.md": 31,
+      "computing/09-DATABASE.md": 24,
+      "computing/10-AUTH.md": 27,
+      "computing/11-DOCKER.md": 59,
+      "computing/12-KUBERNETES.md": 48,
+      "computing/13-CICD.md": 38,
+      "computing/14-IAC.md": 37,
+      "computing/15-OBSERVABILITY.md": 31,
+      "computing/16-MONOREPO.md": 46,
+      "computing/17-CLOUD-NATIVE.md": 25,
+      "computing/18-TESTING.md": 40,
+      "computing/19-TESTING-EVOLUTION.md": 21,
+      "computing/20-AZURE.md": 48,
+      "computing/21-AUTOMATA.md": 24,
+      "computing/22-COMPILERS.md": 27,
+      "computing/23-PL-THEORY.md": 34,
+      "computing/24-NETWORKING.md": 76,
+      "computing/25-SECURITY.md": 83,
+      "computing/26-ALGORITHMS.md": 49,
+      "computing/27-DISTRIBUTED-SYSTEMS.md": 50,
+      "computing/28-CONCURRENCY.md": 46
+    },
     "fletch_registry": ".fletch/registries/maxim-computing-software-source-corpus.json"
   },
   "source_custody": {
@@ -100,7 +132,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 29 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 29 guides; Git provenance is recorded for 29 guides and pending for 0.",
+      "All 29 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -401,7 +434,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

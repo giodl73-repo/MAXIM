@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-CHEMISTRY.md or promote .proof/backfill/sources/spices/proof-source/10-CHEMISTRY.source.md after review"
 proof_original: "10-CHEMISTRY.md"
+proof_repair_command: "proof backfill 10-CHEMISTRY.md --output-source .proof/backfill/sources/spices/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Spice Chemistry — Alkaloids, Phenylpropanoids, Terpenes
 
 ## The Big Picture
+
+Capsaicin produces a burning sensation by activating sensory neurons through a receptor that also responds to noxious heat [@spices-source-10].
 
 ```
 +------------------------------------------------------------------+

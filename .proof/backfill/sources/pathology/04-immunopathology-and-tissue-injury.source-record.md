@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/pathology/04-immunopathology-and-tissue-injury.source-record.md
 canonical_path: .proof/backfill/sources/pathology/04-immunopathology-and-tissue-injury.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:pathology:04-immunopathology-and-tissue-injury]
 concepts: [hypersensitivity, autoimmunity, transplant-rejection, immunodeficiency-lesion, amyloid-deposition]
 root_concepts: [immunopathology]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `6` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

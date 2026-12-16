@@ -41,9 +41,10 @@
       "clinical-medicine/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-clinical-medicine-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-clinical-medicine-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-clinical-medicine-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-clinical-medicine-source-corpus.mdport.json",
+    "mdport_pack_sections": 150,
     "guide_packs": [
       ".mdport/packs/maxim-clinical-medicine-overview.mdport.json",
       ".mdport/packs/maxim-clinical-medicine-clinical-encounter.mdport.json",
@@ -58,6 +59,20 @@
       ".mdport/packs/maxim-clinical-medicine-ethics-consent-capacity.mdport.json",
       ".mdport/packs/maxim-clinical-medicine-safety-quality-and-workflow.mdport.json"
     ],
+    "guide_pack_sections": {
+      "clinical-medicine/00-OVERVIEW.md": 12,
+      "clinical-medicine/01-CLINICAL-ENCOUNTER.md": 11,
+      "clinical-medicine/02-DIFFERENTIAL-DIAGNOSIS.md": 12,
+      "clinical-medicine/03-DIAGNOSTIC-TEST-INTERPRETATION.md": 14,
+      "clinical-medicine/04-EVIDENCE-BASED-MEDICINE.md": 12,
+      "clinical-medicine/05-ACUTE-AND-CHRONIC-CARE.md": 10,
+      "clinical-medicine/06-MULTIMORBIDITY-AND-GERIATRICS.md": 13,
+      "clinical-medicine/07-CARE-TRANSITIONS.md": 11,
+      "clinical-medicine/08-SPECIALTY-INTERFACES.md": 15,
+      "clinical-medicine/09-PREVENTION-AND-SCREENING.md": 12,
+      "clinical-medicine/10-ETHICS-CONSENT-CAPACITY.md": 13,
+      "clinical-medicine/11-SAFETY-QUALITY-AND-WORKFLOW.md": 15
+    },
     "fletch_registry": ".fletch/registries/maxim-clinical-medicine-source-corpus.json"
   },
   "source_custody": {
@@ -66,7 +81,7 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "PROOF literal backfill is recorded for all 12 guides; Git provenance is recorded for 0 guides and pending for 12.",
+      "PROOF literal backfill is recorded for all 12 guides; Git provenance is recorded for 12 guides and pending for 0.",
       "All 12 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
@@ -198,7 +213,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

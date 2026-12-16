@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-HULL-FORM-AND-RESISTANCE.md or promote .proof/backfill/sources/naval-architecture/proof-source/02-HULL-FORM-AND-RESISTANCE.source.md after review"
 proof_original: "02-HULL-FORM-AND-RESISTANCE.md"
+proof_repair_command: "proof backfill 02-HULL-FORM-AND-RESISTANCE.md --output-source .proof/backfill/sources/naval-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ guide specializes that physics to the hull-and-free-surface problem.)
 ---
 
 ## Layer 1: Describing the Hull Shape
+
+The block coefficient compares the submerged hull volume with the volume of a rectangular block of the corresponding length, beam, and draft [@nav-usace-block].
 
 Before resistance, you need a vocabulary for hull geometry. A hull is described by a
 handful of dimensionless **form coefficients**, each comparing the actual hull to a

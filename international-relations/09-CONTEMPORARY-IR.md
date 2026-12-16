@@ -60,6 +60,8 @@ CONTEMPORARY IR — THE STRUCTURAL LANDSCAPE
 
 ## US-China Strategic Competition
 
+The Congressional Research Service identifies persistent mutual mistrust over each country's strategic intentions as a feature of U.S.–China relations [@ir-crs-us-china].
+
 ### Structural Drivers
 
 ```

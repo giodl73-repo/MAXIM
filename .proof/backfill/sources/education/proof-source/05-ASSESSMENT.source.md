@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ASSESSMENT.md or promote .proof/backfill/sources/education/proof-source/05-ASSESSMENT.source.md after review"
 proof_original: "05-ASSESSMENT.md"
+proof_repair_command: "proof backfill 05-ASSESSMENT.md --output-source .proof/backfill/sources/education/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ Assessment is the process of gathering evidence about student learning. The type
 ---
 
 ## The Formative/Summative Distinction
+
+Black and Wiliam define assessment as formative when teachers, peers, or learners use evidence of achievement to make better decisions about the next steps in instruction [@black-wiliam-formative, p. 9].
 
 ### Formative Assessment
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-AFRICAN-OCEANIAN.md or promote .proof/backfill/sources/mythology/proof-source/10-AFRICAN-OCEANIAN.source.md after review"
 proof_original: "10-AFRICAN-OCEANIAN.md"
+proof_repair_command: "proof backfill 10-AFRICAN-OCEANIAN.md --output-source .proof/backfill/sources/mythology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ updated: null
 ---
 
 ## Yoruba Mythology
+
+UNESCO describes the Ifá divination tradition as drawing on a corpus of verses interpreted by trained diviners [@myth-unesco-ifa].
 
 The Yoruba (southwestern Nigeria, Benin, Togo) have one of the most sophisticated and well-documented mythological systems in Africa. Yoruba religion also became globally influential through the African diaspora.
 

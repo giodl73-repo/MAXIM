@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-GLAZES.md or promote .proof/backfill/sources/ceramics/proof-source/04-GLAZES.source.md after review"
 proof_original: "04-GLAZES.md"
+proof_repair_command: "proof backfill 04-GLAZES.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -160,6 +163,8 @@ PbO               Lead oxide (historical) BANNED for food ware; was the
 ---
 
 ## Glaze Surface Types
+
+A glaze can be transparent or opaque. Surface appearance and opacity are separate characteristics, so a glossy glaze need not be transparent [@wamCeramicsCare].
 
 ```
 GLOSS

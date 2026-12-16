@@ -96,6 +96,13 @@ shipping concrete values.
 The central trade in single-leader replication: **when does the leader acknowledge a commit
 relative to the followers receiving it?**
 
+For PostgreSQL 18 with synchronous standbys configured, the commit setting
+controls the standby acknowledgment point. `remote_write` waits for the
+standby's filesystem write, `on` waits for its durable WAL flush, and
+`remote_apply` waits until the commit has been replayed. A durability claim
+also needs a failover rule that selects a sufficiently current standby.
+[@postgres18WalConfig] [@postgres18Replication]
+
 ```
    ASYNCHRONOUS                              SYNCHRONOUS
    ------------                              -----------
@@ -107,7 +114,7 @@ relative to the followers receiving it?**
                    `--> follower (later)                         |
                                                          follower has it too
 
-   + lowest write latency                    + no data loss if leader dies (a follower has it)
+   + avoids a standby wait                   + can protect commits across primary failure
    - DATA LOSS window: if the leader dies     - higher write latency (a network round-trip)
      before a follower got the last commits,  - if the sync follower is down/slow, writes
      those commits are LOST on failover.        STALL unless you fall back (semi-sync)
@@ -116,7 +123,7 @@ relative to the followers receiving it?**
 
 ```
    SEMI-SYNCHRONOUS (the common compromise):
-     ONE synchronous follower (no-data-loss guarantee for the acked write) + the rest async
+     ONE synchronous follower + the rest async
      (read scaling without paying sync latency to every replica). If the sync follower fails,
      promote another or temporarily degrade to async. Postgres synchronous_commit + a sync
      standby; MySQL semi-sync; SQL Server AG "synchronous-commit" replicas behave this way.

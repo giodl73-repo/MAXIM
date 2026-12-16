@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-STUDIO-CERAMICS.md or promote .proof/backfill/sources/ceramics/proof-source/09-STUDIO-CERAMICS.source.md after review"
 proof_original: "09-STUDIO-CERAMICS.md"
+proof_repair_command: "proof backfill 09-STUDIO-CERAMICS.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ CONTEMPORARY (global, post-2000)
 ---
 
 ## Bernard Leach (1887–1979)
+
+Bernard Leach and Shōji Hamada founded the Leach Pottery at St Ives in 1920 [@leachPotteryHistory].
 
 The most influential figure in Western studio ceramics. Built a bridge between East Asian craft philosophy and Western studio practice.
 

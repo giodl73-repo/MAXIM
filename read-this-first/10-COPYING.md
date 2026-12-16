@@ -234,6 +234,8 @@ A faster method for short texts, diagrams, and important pages.
 
 ## Step 4 — Woodblock printing
 
+Woodblock relief printing transfers ink from the raised areas of a carved block to paper [@read-this-first-source-10].
+
 Described in chapter 09. With woodblocks, one carved block can print
 hundreds of copies of the same page.
 

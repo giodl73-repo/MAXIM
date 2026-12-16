@@ -54,6 +54,10 @@ conditions in addition to the boundary conditions.
 
 ## Isoperimetric Problems
 
+An isoperimetric constraint fixes an integral over the entire curve.
+In Dido's problem, the objective is enclosed area and the constraint
+fixes the length of the enclosing curve [@liberzonVariationalControl, §2.1.1].
+
 The classical isoperimetric problem: among all closed curves of length L, find the one
 enclosing maximum area.
 

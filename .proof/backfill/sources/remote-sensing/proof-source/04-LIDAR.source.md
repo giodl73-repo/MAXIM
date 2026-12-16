@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LIDAR.md or promote .proof/backfill/sources/remote-sensing/proof-source/04-LIDAR.source.md after review"
 proof_original: "04-LIDAR.md"
+proof_repair_command: "proof backfill 04-LIDAR.md --output-source .proof/backfill/sources/remote-sensing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # LiDAR Systems: Airborne, Terrestrial, Bathymetric, and Space
 
 ## The Big Picture
+
+Lidar estimates range from the time it takes a laser pulse to travel to a target and return [@remote-sensing-04].
 
 LiDAR (Light Detection and Ranging) measures range by timing laser pulses. Unlike SAR's coherent microwave, LiDAR uses short-wavelength laser pulses (532nm-1064nm) to measure 3D structure at centimeter-level accuracy. The output is a point cloud: millions of (x, y, z) coordinate triplets with intensity and sometimes RGB color.
 

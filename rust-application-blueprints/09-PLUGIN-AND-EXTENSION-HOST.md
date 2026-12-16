@@ -92,6 +92,8 @@ designed C-compatible ABI, a process protocol, or a Wasm boundary.
 
 ## Capability and Lifecycle Contract
 
+A WebAssembly component world declares the interfaces or functions the component imports and exports. Use that declaration to review what the host provides to a plugin and what the host can call [@wasmWit].
+
 ```
 discover candidate
       |

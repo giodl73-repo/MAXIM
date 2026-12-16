@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-DIOPHANTINE-EQUATIONS.md or promote .proof/backfill/sources/number-theory/proof-source/05-DIOPHANTINE-EQUATIONS.source.md after review"
 proof_original: "05-DIOPHANTINE-EQUATIONS.md"
+proof_repair_command: "proof backfill 05-DIOPHANTINE-EQUATIONS.md --output-source .proof/backfill/sources/number-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ updated: null
 ---
 
 ## Linear Diophantine Equations
+
+When a and b are not both zero, the equation ax + by = c is solvable in integers exactly when gcd(a,b) divides c. Sufficiency follows by scaling a Bézout identity [@steinElementaryNumberTheory].
 
 ```
 PROBLEM: Find integer solutions to ax + by = c.

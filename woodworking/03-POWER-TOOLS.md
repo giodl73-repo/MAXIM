@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A table saw guard covers the exposed portion of the blade above the table to reduce accidental contact [@woodworking-source-03].
+
 Power tools are force multipliers for stock preparation and repetitive operations. The table saw is the center of the modern power shop — every other tool position relative to it. Safety in power tools is not optional and not separable from technique: most serious injuries result from technique errors, not equipment failure.
 
 ```

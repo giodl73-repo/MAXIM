@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-EARLY-ANIMALS.md or promote .proof/backfill/sources/animal-phylogeny/proof-source/02-EARLY-ANIMALS.source.md after review"
 proof_original: "02-EARLY-ANIMALS.md"
+proof_repair_command: "proof backfill 02-EARLY-ANIMALS.md --output-source .proof/backfill/sources/animal-phylogeny/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Early Animals — Pre-Bilaterian Grade
 
 ## The Big Picture
+
+Sponges and cnidarians illustrate different body plans. Sponges feed by
+moving water through their bodies, while cnidarians use specialized stinging
+cells in prey capture [@openstaxInvertebratesSummary, §§28.1–28.2].
 
 ```
 ANIMAL PHYLOGENY — Non-bilaterian grade

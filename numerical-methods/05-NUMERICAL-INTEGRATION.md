@@ -55,6 +55,8 @@ Numerical integration approximates Integral_a^b f(x) dx when the antiderivative 
 
 ## Newton-Cotes Rules
 
+Composite Simpson quadrature uses pairs of equal subintervals, so the total number of subintervals must be even. Its fourth-order error bound uses the fourth derivative of the integrand [@dlmfQuadrature, §3.5(ii)].
+
 **Midpoint rule** (degree 1):
 
 ```

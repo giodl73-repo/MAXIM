@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-DESIGN-PROCESS.md or promote .proof/backfill/sources/industrial-design/proof-source/03-DESIGN-PROCESS.source.md after review"
 proof_original: "03-DESIGN-PROCESS.md"
+proof_repair_command: "proof backfill 03-DESIGN-PROCESS.md --output-source .proof/backfill/sources/industrial-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ BRIDGE TO AGILE:
 ---
 
 ## Phase 1: Discover -- Understand Before Solving
+
+In the Double Diamond, Discover widens inquiry to learn about people affected by the problem. Define uses those findings to frame the challenge [@design-council-double-diamond].
 
 ### The Fundamental Rule
 

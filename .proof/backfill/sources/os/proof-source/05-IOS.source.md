@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-IOS.md or promote .proof/backfill/sources/os/proof-source/05-IOS.source.md after review"
 proof_original: "05-IOS.md"
+proof_repair_command: "proof backfill 05-IOS.md --output-source .proof/backfill/sources/os/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ updated: null
 ---
 
 ## 1. iOS Architecture
+
+Third-party iOS apps run in a sandbox that restricts access to other apps’ files and to system resources [@os-apple-sandbox].
 
 ### XNU on iOS: Key Differences from macOS
 

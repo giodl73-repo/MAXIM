@@ -40,9 +40,10 @@
       "explorers/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-explorers-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-explorers-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-explorers-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-explorers-source-corpus.mdport.json",
+    "mdport_pack_sections": 196,
     "guide_packs": [
       ".mdport/packs/maxim-explorers-overview.mdport.json",
       ".mdport/packs/maxim-explorers-silk-road-medieval.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-explorers-modern-frontiers.mdport.json",
       ".mdport/packs/maxim-explorers-navigation-and-ships.mdport.json"
     ],
+    "guide_pack_sections": {
+      "explorers/00-OVERVIEW.md": 6,
+      "explorers/01-SILK-ROAD-MEDIEVAL.md": 17,
+      "explorers/02-AGE-OF-EXPLORATION.md": 17,
+      "explorers/03-CIRCUMNAVIGATION.md": 17,
+      "explorers/04-PACIFIC-EXPLORATION.md": 18,
+      "explorers/05-ARCTIC-ANTARCTIC.md": 20,
+      "explorers/06-SCIENTIFIC-EXPEDITIONS.md": 16,
+      "explorers/07-CONTINENTAL-INTERIORS.md": 20,
+      "explorers/08-VERTICAL-FRONTIERS.md": 17,
+      "explorers/09-MODERN-FRONTIERS.md": 24,
+      "explorers/10-NAVIGATION-AND-SHIPS.md": 24
+    },
     "fletch_registry": ".fletch/registries/maxim-explorers-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

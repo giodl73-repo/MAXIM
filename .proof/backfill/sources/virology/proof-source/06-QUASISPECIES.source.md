@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-QUASISPECIES.md or promote .proof/backfill/sources/virology/proof-source/06-QUASISPECIES.source.md after review"
 proof_original: "06-QUASISPECIES.md"
+proof_repair_command: "proof backfill 06-QUASISPECIES.md --output-source .proof/backfill/sources/virology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Quasispecies Theory and Viral Evolution
 
 ## The Big Picture
+
+Viral genomes can change over time, and public-health agencies monitor variants to assess whether changes have clinical significance [@virology-source-06].
 
 A viral population is not a collection of identical genomes — it is a cloud of
 mutants (quasispecies) centered on a master sequence. This is the fundamental

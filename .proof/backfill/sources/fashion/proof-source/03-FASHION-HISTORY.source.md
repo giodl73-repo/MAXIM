@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-FASHION-HISTORY.md or promote .proof/backfill/sources/fashion/proof-source/03-FASHION-HISTORY.source.md after review"
 proof_original: "03-FASHION-HISTORY.md"
+proof_repair_command: "proof backfill 03-FASHION-HISTORY.md --output-source .proof/backfill/sources/fashion/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -128,6 +131,8 @@ SURREALISM IN DRESS
 ---
 
 ## Era 3: Post-War Revolution (1947-1965)
+
+Dior’s 1947 New Look paired very full skirts with a shaped waist. The Avenir Museum traces how elements of the style appeared in American wardrobes [@avenir-dior-new-look].
 
 ### Christian Dior's "New Look" (1947)
 

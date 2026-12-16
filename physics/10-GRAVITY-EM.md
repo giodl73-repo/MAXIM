@@ -110,6 +110,8 @@ The structure is identical to Maxwell — gradient, curl, wave equation, Poyntin
 
 ## 2. The Lense-Thirring Effect (Frame-Dragging)
 
+Gravity Probe B separated the frame-dragging precession due to Earth’s rotation from the geodetic precession. Its reported frame-dragging drift was −37.2 ± 7.2 milliarcseconds per year, against a predicted −39.2 [@gravityProbeBResults, abstract].
+
 ### 2.1 What It Is
 
 A rotating mass "drags" spacetime with it — the gravitomagnetic analog of a magnetic field from a current loop.

@@ -131,37 +131,18 @@ Rate of hydrolysis follows Arrhenius equation:
 
 ### ISO 9706 (International Standard for Permanence)
 
-Published 1994, revised. Requirements for paper intended to last ≥500 years:
-
-```
-   ISO 9706 REQUIREMENTS:
-   ───────────────────────
-   1. pH (cold water extract):  ≥ 7.5
-   2. Alkaline reserve:         ≥ 2% CaCO3 equivalent
-      (buffer capacity to neutralize future acid formation)
-   3. Kappa number:             ≤ 5 (residual lignin < 1%)
-   4. Tear resistance:          ≥ 350 mN (tensile strength proxy)
-   5. Folding endurance:        ≥ 150 double folds (Köster tester)
-      (brittleness indicator)
-
-   THE CaCO3 BUFFER:
-   ──────────────────
-   CaCO3 + H2SO4 → CaSO4 + H2O + CO2
-   The alkaline reserve "consumes" acid as it forms
-   2% CaCO3 equivalent provides ~20–50 years acid neutralization
-   At pH maintained ≥ 7 → cellulose hydrolysis effectively stopped
-```
+ISO 9706:2025 specifies permanence requirements for paper intended for
+documents. ISO distinguishes this scope from archival paper with additional
+durability requirements under ISO 11108 [@iso9706Paper2025]. For procurement,
+name the edition and ask for test evidence against that edition. Storage
+and handling still affect the life of an individual document.
 
 ### ANSI/NISO Z39.48-1992
 
-US standard for permanent/durable library paper. Similar to ISO 9706:
-- pH 7.5–10 (cold water extract)
-- Alkaline reserve ≥ 2%
-- Kappa number ≤ 5
-- Meets ISO 9706 fold + tear requirements
-
-Paper meeting these standards is marked with the infinity-within-circle symbol ♾
-(the "permanent paper" symbol).
+ANSI/NISO Z39.48-1992 (R2009) addresses paper permanence for publications
+and documents in libraries and archives. Read the accompanying standard
+designation when a publication displays the permanence symbol
+[@nisoPaperPermanence].
 
 ### Accelerated Aging Tests
 
@@ -373,7 +354,7 @@ ARCHIVAL ENGINEERING PRINCIPLE:
 
 | Archival need | Specification |
 |--------------|---------------|
-| Permanent paper purchase | ISO 9706 certified, pH ≥ 7.5, 2% alkaline reserve |
+| Permanent paper purchase | Specify the applicable standard and edition and ask for test evidence |
 | Archive folder / box | Acid-free board (pH ≥ 7.5, no alum), buffered |
 | Banknote / legal paper | Cotton 100% or cotton/linen blend |
 | Treat acidic book collection | Mass deacidification (Bookkeeper or equivalent) |

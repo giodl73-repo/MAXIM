@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-NATURAL-FIBERS-ANIMAL.md or promote .proof/backfill/sources/textiles/proof-source/02-NATURAL-FIBERS-ANIMAL.source.md after review"
 proof_original: "02-NATURAL-FIBERS-ANIMAL.md"
+proof_repair_command: "proof backfill 02-NATURAL-FIBERS-ANIMAL.md --output-source .proof/backfill/sources/textiles/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Natural Fibers — Animal (Protein)
 
 ## The Big Picture: Protein Chemistry
+
+A silk filament contains fibroin coated with a second protein called sericin [@textiles-source-02].
 
 ```
 ALL ANIMAL FIBERS = PROTEIN POLYMER

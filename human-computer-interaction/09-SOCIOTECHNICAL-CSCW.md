@@ -78,6 +78,8 @@ the system is worthless until enough nodes join — a value curve you'd recogniz
 
 ## 1. Grudin's Challenges — Why Groupware Fails Where Single-User Software Succeeds
 
+Grudin points out that the people who do the extra work a groupware system requires may be different from the people who benefit from it [@grudin-groupware-challenges].
+
 Jonathan Grudin's foundational analysis ("Why CSCW applications fail," **1988**; "Groupware and social
 dynamics: eight challenges for developers," *CACM*, **1994**) explains the extra failure modes of
 multi-user systems. The three most load-bearing:

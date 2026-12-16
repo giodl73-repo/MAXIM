@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SYSTEMS-OS.md or promote .proof/backfill/sources/computing-pioneers/proof-source/07-SYSTEMS-OS.source.md after review"
 proof_original: "07-SYSTEMS-OS.md"
+proof_repair_command: "proof backfill 07-SYSTEMS-OS.md --output-source .proof/backfill/sources/computing-pioneers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: computing-pioneers/07-SYSTEMS-OS.md
 canonical_path: computing-pioneers/07-SYSTEMS-OS.md
-backsource_ids: [proof-backfill:computing-pioneers:07-systems-os, git-history:computing-pioneers:07-systems-os]
+backsource_ids: [proof-backfill:computing-pioneers:07-systems-os-07, git-history:computing-pioneers:07-systems-os-07]
 concepts: [systems, os]
 root_concepts: [systems, os]
 index_roles: [guide, root-concept]
@@ -72,6 +75,10 @@ UNIX AND ITS DESCENDANTS: 1965–2000
 ---
 
 ## Ken Thompson (1943–present) and Dennis Ritchie (1941–2011)
+
+Ritchie and Thompson's 1974 paper documents the Unix file system, processes,
+and command interface. It gives a primary-source snapshot of the system
+several years after development began [@ritchieThompson1974Unix].
 
 ### Bio Snapshot
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SUBGROUPS-QUOTIENTS.md or promote .proof/backfill/sources/abstract-algebra/proof-source/02-SUBGROUPS-QUOTIENTS.source.md after review"
 proof_original: "02-SUBGROUPS-QUOTIENTS.md"
+proof_repair_command: "proof backfill 02-SUBGROUPS-QUOTIENTS.md --output-source .proof/backfill/sources/abstract-algebra/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ updated: null
 ---
 
 ## Normal Subgroups
+
+Normality is exactly the condition that lets multiplication of cosets be defined independently of representatives. The quotient map then has the normal subgroup as its kernel [@judsonAbstractAlgebra, ch. 10].
 
 ```
 DEFINITION: N ◁ G (N is normal in G) iff:

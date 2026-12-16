@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MEMORY-HIERARCHY.md or promote .proof/backfill/sources/computer-architecture/proof-source/05-MEMORY-HIERARCHY.source.md after review"
 proof_original: "05-MEMORY-HIERARCHY.md"
+proof_repair_command: "proof backfill 05-MEMORY-HIERARCHY.md --output-source .proof/backfill/sources/computer-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -92,6 +95,8 @@ All caches use Static RAM (SRAM), which holds a bit stably as long as power is a
 ---
 
 ## Cache Organization
+
+In a set-associative cache, the index selects a set, the tag identifies the matching line within that set, and the block offset selects the desired bytes [@cornell-cs3410-cache, Set-Associative Caches].
 
 ### Cache Line
 

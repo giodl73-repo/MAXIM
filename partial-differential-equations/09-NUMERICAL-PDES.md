@@ -56,6 +56,8 @@ Each has a distinct philosophy and ideal domain of application.
 
 ## Finite Difference Approximations
 
+On a uniform grid, the centered three-point approximation to the second derivative has second-order truncation error for sufficiently smooth functions [@pde-mit-finite-diff].
+
 ### Deriving Difference Formulas
 
 ```

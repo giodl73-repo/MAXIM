@@ -63,6 +63,8 @@ CHURCH-TURING THESIS: These models capture "computation" itself.
 
 ## Gottlob Frege (1848–1925)
 
+Frege’s 1879 *Begriffsschrift* set out a formal system using quantification, a major development in the history of modern logic [@mathbio-frege].
+
 ### Who He Was
 
 German philosopher and mathematician. Created modern logic essentially alone.

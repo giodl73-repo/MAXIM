@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-DIGITAL-TRANSITION.md or promote .proof/backfill/sources/graphic-design/proof-source/08-DIGITAL-TRANSITION.source.md after review"
 proof_original: "08-DIGITAL-TRANSITION.md"
+proof_repair_command: "proof backfill 08-DIGITAL-TRANSITION.md --output-source .proof/backfill/sources/graphic-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -88,6 +91,8 @@ IMPACT:
 ---
 
 ## PostScript: The Technical Foundation
+
+PostScript described a page as a program the printer could interpret. The Apple LaserWriter helped bring that approach to desktop publishing [@chmPostScript].
 
 ```
 POSTSCRIPT (Adobe, 1985)

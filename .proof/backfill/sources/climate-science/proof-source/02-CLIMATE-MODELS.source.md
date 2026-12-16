@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CLIMATE-MODELS.md or promote .proof/backfill/sources/climate-science/proof-source/02-CLIMATE-MODELS.source.md after review"
 proof_original: "02-CLIMATE-MODELS.md"
+proof_repair_command: "proof backfill 02-CLIMATE-MODELS.md --output-source .proof/backfill/sources/climate-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -282,6 +285,8 @@ Parameterization in climate models is the same contract boundary as a well-defin
 ---
 
 ## CMIP and Ensemble Methods
+
+CMIP6 uses a common set of baseline experiments, known as the DECK, and a historical experiment to characterize models. Research groups can then run additional coordinated experiments for particular scientific questions [@eyring2016-cmip6].
 
 ### CMIP6: The Model Comparison Framework
 

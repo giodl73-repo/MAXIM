@@ -21,6 +21,8 @@ updated: null
 
 ## Engineering Bridge: Quantum Decoherence as Classical Channel Noise
 
+In the circuit model, wires represent qubits and gates represent operations on them, while measurement yields classical outcomes [@quantum-computing-source-00].
+
 ```
 CLASSICAL CHANNEL MODEL              QUANTUM DECOHERENCE
 

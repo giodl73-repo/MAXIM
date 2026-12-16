@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-BACTERIAL-BIOLOGY.md or promote .proof/backfill/sources/microbiology/proof-source/01-BACTERIAL-BIOLOGY.source.md after review"
 proof_original: "01-BACTERIAL-BIOLOGY.md"
+proof_repair_command: "proof backfill 01-BACTERIAL-BIOLOGY.md --output-source .proof/backfill/sources/microbiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Bacterial Biology
 
 ## The Big Picture
+
+A bacterial cell lacks a membrane-bound nucleus and typically has its chromosome in a region called the nucleoid [@microbiology-source-01].
 
 ```
 BACTERIAL CELL: A SIMPLE BUT SOPHISTICATED AGENT

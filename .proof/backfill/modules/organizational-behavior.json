@@ -36,9 +36,10 @@
       "organizational-behavior/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-organizational-behavior-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-organizational-behavior-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-organizational-behavior-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-organizational-behavior-source-corpus.mdport.json",
+    "mdport_pack_sections": 82,
     "guide_packs": [
       ".mdport/packs/maxim-organizational-behavior-overview.mdport.json",
       ".mdport/packs/maxim-organizational-behavior-motivation.mdport.json",
@@ -48,6 +49,15 @@
       ".mdport/packs/maxim-organizational-behavior-strategy.mdport.json",
       ".mdport/packs/maxim-organizational-behavior-change.mdport.json"
     ],
+    "guide_pack_sections": {
+      "organizational-behavior/00-OVERVIEW.md": 12,
+      "organizational-behavior/01-MOTIVATION.md": 12,
+      "organizational-behavior/02-LEADERSHIP.md": 11,
+      "organizational-behavior/03-TEAMS-GROUPS.md": 11,
+      "organizational-behavior/04-ORG-DESIGN.md": 11,
+      "organizational-behavior/05-STRATEGY.md": 11,
+      "organizational-behavior/06-CHANGE.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-organizational-behavior-source-corpus.json"
   },
   "source_custody": {
@@ -56,7 +66,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 7 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 7 guides; Git provenance is recorded for 7 guides and pending for 0.",
+      "All 7 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -137,7 +148,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

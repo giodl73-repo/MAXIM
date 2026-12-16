@@ -39,9 +39,10 @@
       "ai-engineering/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-ai-engineering-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-ai-engineering-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-ai-engineering-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-ai-engineering-source-corpus.mdport.json",
+    "mdport_pack_sections": 356,
     "guide_packs": [
       ".mdport/packs/maxim-ai-engineering-overview.mdport.json",
       ".mdport/packs/maxim-ai-engineering-llm-concepts.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-ai-engineering-inference-deployment.mdport.json",
       ".mdport/packs/maxim-ai-engineering-vector-databases.mdport.json"
     ],
+    "guide_pack_sections": {
+      "ai-engineering/00-OVERVIEW.md": 14,
+      "ai-engineering/01-LLM-CONCEPTS.md": 26,
+      "ai-engineering/02-EVALS-HARNESS.md": 61,
+      "ai-engineering/03-ORCHESTRATION.md": 64,
+      "ai-engineering/04-AGENTS.md": 48,
+      "ai-engineering/05-SAFETY.md": 76,
+      "ai-engineering/06-FINE-TUNING.md": 17,
+      "ai-engineering/07-MULTIMODAL.md": 15,
+      "ai-engineering/08-INFERENCE-DEPLOYMENT.md": 17,
+      "ai-engineering/09-VECTOR-DATABASES.md": 18
+    },
     "fletch_registry": ".fletch/registries/maxim-ai-engineering-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

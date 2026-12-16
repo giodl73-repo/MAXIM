@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CHARACTERIZATION.md or promote .proof/backfill/sources/materials-processing/proof-source/09-CHARACTERIZATION.source.md after review"
 proof_original: "09-CHARACTERIZATION.md"
+proof_repair_command: "proof backfill 09-CHARACTERIZATION.md --output-source .proof/backfill/sources/materials-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ NON-DESTRUCTIVE EVALUATION (NDT):
 ---
 
 ## Optical Microscopy
+
+Metallographic specimen preparation commonly includes sectioning, mounting, grinding, polishing, and etching before microscopic examination [@mp-asm-metallography].
 
 ```
 OPTICAL MICROSCOPY IN METALLURGY

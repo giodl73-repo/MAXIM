@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CULTURAL-SEMIOTICS.md or promote .proof/backfill/sources/semiotics/proof-source/08-CULTURAL-SEMIOTICS.source.md after review"
 proof_original: "08-CULTURAL-SEMIOTICS.md"
+proof_repair_command: "proof backfill 08-CULTURAL-SEMIOTICS.md --output-source .proof/backfill/sources/semiotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cultural Semiotics: Lotman and the Semiosphere
 
 ## Yuri Lotman and the Tartu-Moscow School
+
+Lotman's semiosphere has a boundary that mediates between its internal sign systems and what lies outside them [@semiotics-source-08].
 
 Yuri Lotman (1922–1993) was a Russian literary theorist and semiotician who developed cultural semiotics into a systematic theory of culture as a sign system. The Tartu-Moscow School (founded ~1964) applied structural-semiotic methods to culture, art, myth, behavior, and history. Lotman's most important contribution is the concept of the SEMIOSPHERE — the total space of semiotic activity within which meaning is possible.
 

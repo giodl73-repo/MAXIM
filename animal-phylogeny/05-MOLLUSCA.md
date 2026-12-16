@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Molluscan body plans include a mantle and typically a muscular foot.
+Different lineages modify these structures for different ways of life
+[@openstaxInvertebratesSummary, §28.4].
+
 ```
 MOLLUSCA TREE
 +----------------------------------------------------------+

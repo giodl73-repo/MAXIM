@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-20TH-CENTURY-CONTINENTAL.md or promote .proof/backfill/sources/philosophers-thinkers/proof-source/09-20TH-CENTURY-CONTINENTAL.source.md after review"
 proof_original: "09-20TH-CENTURY-CONTINENTAL.md"
+proof_repair_command: "proof backfill 09-20TH-CENTURY-CONTINENTAL.md --output-source .proof/backfill/sources/philosophers-thinkers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 20th-Century Continental and Political Philosophy
 
 ## The Landscape
+
+In *The Human Condition*, Arendt distinguishes labor, work, and action and connects action to human plurality [@philosophers-thinkers-source-09].
 
 ```
 CONTINENTAL TRADITION (20th century)

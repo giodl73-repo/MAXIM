@@ -71,6 +71,8 @@ checks its type. A proof is a term whose type is the proposition being proved.
 
 ## The LCF Architecture: Trust Through Minimalism
 
+An LCF-style prover uses an abstract theorem type. Proof tactics produce theorems by invoking the kernel’s inference operations [@paulson-nipkow-wenzel-lcf].
+
 Edinburgh LCF (1979, Milner et al.) established the architecture still used today.
 
 ```

@@ -4,7 +4,7 @@
   "registry_id": "maxim-fashion-source-corpus",
   "fletches": [
     {
-      "id": "maxim.fashion.source-corpus.pebble",
+      "id": "maxim.fashion.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-fashion-source-corpus",
+          "to": "maxim.fashion.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-source-corpus.json",
             "module": "fashion",
+            "guide": "fashion/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fashion.couture-system.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fashion",
+            "guide": "fashion/01-COUTURE-SYSTEM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fashion.rtw-pr-t.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fashion",
+            "guide": "fashion/02-RTW-PRÊT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fashion.fashion-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fashion",
+            "guide": "fashion/03-FASHION-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fashion.fashion-industry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fashion",
+            "guide": "fashion/04-FASHION-INDUSTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fashion.fast-fashion.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fashion",
+            "guide": "fashion/05-FAST-FASHION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fashion.rana-plaza.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fashion",
+            "guide": "fashion/06-RANA-PLAZA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fashion.sustainability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fashion",
+            "guide": "fashion/07-SUSTAINABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fashion.fashion-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fashion",
+            "guide": "fashion/08-FASHION-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fashion.digital-fashion.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fashion",
+            "guide": "fashion/09-DIGITAL-FASHION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.fashion.design-principles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "fashion",
+            "guide": "fashion/10-DESIGN-PRINCIPLES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "fashion",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.fashion.overview.pebble",
+      "id": "maxim.fashion.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.overview.view",
+          "to": "maxim.fashion.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-overview.json",
-            "module": "fashion",
+            "guide": "fashion/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.couture-system.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/01-COUTURE-SYSTEM.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.fashion.couture-system.pebble",
+      "id": "maxim.fashion.couture-system.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.couture-system.view",
+          "to": "maxim.fashion.couture-system.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-couture-system.json",
-            "module": "fashion",
+            "guide": "fashion/01-COUTURE-SYSTEM.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-couture-system.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.rtw-pr-t.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/02-RTW-PRÊT.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.fashion.rtw-pr-t.pebble",
+      "id": "maxim.fashion.rtw-pr-t.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.rtw-pr-t.view",
+          "to": "maxim.fashion.rtw-pr-t.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-rtw-pr-t.json",
-            "module": "fashion",
+            "guide": "fashion/02-RTW-PRÊT.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-rtw-pr-t.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.fashion-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/03-FASHION-HISTORY.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.fashion.fashion-history.pebble",
+      "id": "maxim.fashion.fashion-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.fashion-history.view",
+          "to": "maxim.fashion.fashion-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-fashion-history.json",
-            "module": "fashion",
+            "guide": "fashion/03-FASHION-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-fashion-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.fashion-industry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/04-FASHION-INDUSTRY.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.fashion.fashion-industry.pebble",
+      "id": "maxim.fashion.fashion-industry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.fashion-industry.view",
+          "to": "maxim.fashion.fashion-industry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-fashion-industry.json",
-            "module": "fashion",
+            "guide": "fashion/04-FASHION-INDUSTRY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-fashion-industry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.fast-fashion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/05-FAST-FASHION.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.fashion.fast-fashion.pebble",
+      "id": "maxim.fashion.fast-fashion.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.fast-fashion.view",
+          "to": "maxim.fashion.fast-fashion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-fast-fashion.json",
-            "module": "fashion",
+            "guide": "fashion/05-FAST-FASHION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-fast-fashion.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.rana-plaza.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/06-RANA-PLAZA.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.fashion.rana-plaza.pebble",
+      "id": "maxim.fashion.rana-plaza.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.rana-plaza.view",
+          "to": "maxim.fashion.rana-plaza.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-rana-plaza.json",
-            "module": "fashion",
+            "guide": "fashion/06-RANA-PLAZA.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-rana-plaza.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.sustainability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/07-SUSTAINABILITY.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.fashion.sustainability.pebble",
+      "id": "maxim.fashion.sustainability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.sustainability.view",
+          "to": "maxim.fashion.sustainability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-sustainability.json",
-            "module": "fashion",
+            "guide": "fashion/07-SUSTAINABILITY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-sustainability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.fashion-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/08-FASHION-THEORY.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.fashion.fashion-theory.pebble",
+      "id": "maxim.fashion.fashion-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.fashion-theory.view",
+          "to": "maxim.fashion.fashion-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-fashion-theory.json",
-            "module": "fashion",
+            "guide": "fashion/08-FASHION-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-fashion-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.digital-fashion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/09-DIGITAL-FASHION.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.fashion.digital-fashion.pebble",
+      "id": "maxim.fashion.digital-fashion.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.digital-fashion.view",
+          "to": "maxim.fashion.digital-fashion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-digital-fashion.json",
-            "module": "fashion",
+            "guide": "fashion/09-DIGITAL-FASHION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-digital-fashion.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.source-corpus.pebble",
+          "to": "maxim.fashion.design-principles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "fashion",
             "guide": "fashion/10-DESIGN-PRINCIPLES.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.fashion.design-principles.pebble",
+      "id": "maxim.fashion.design-principles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.fashion.design-principles.view",
+          "to": "maxim.fashion.design-principles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "fashion",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.fashion.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-fashion-design-principles.json",
-            "module": "fashion",
+            "guide": "fashion/10-DESIGN-PRINCIPLES.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-fashion-design-principles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -52,6 +52,8 @@ ODE solvers advance a system state forward in time. The key challenges: accuracy
 
 ## Euler's Method and Basic Analysis
 
+For a sufficiently smooth solution and a right-hand side that is Lipschitz in the state, forward Euler has a one-step error of order h² starting from the exact state and global error of order h over a fixed interval [@driscollBraunNumerical, Euler’s method].
+
 **Euler's method** (simplest explicit method):
 
 ```

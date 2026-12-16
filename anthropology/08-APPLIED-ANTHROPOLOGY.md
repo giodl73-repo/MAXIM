@@ -21,6 +21,9 @@ updated: null
 
 ## The Big Picture
 
+Applied anthropology brings anthropological research and knowledge of human
+behavior to practical problems [@sfaaAppliedAnthropology].
+
 ```
 +------------------------------------------------------------------+
 |                    APPLIED ANTHROPOLOGY                          |

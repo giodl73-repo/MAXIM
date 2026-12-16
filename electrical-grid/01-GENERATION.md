@@ -50,6 +50,8 @@ Modern plants fight hard to raise T_hot and lower T_cold to approach this limit.
 
 ## Thermal Cycle Fundamentals
 
+A steam turbine converts the energy of moving steam into shaft rotation. The shaft drives a generator that produces electricity [@eia-electricity-generation].
+
 ### The Rankine Cycle (Steam Plants: Coal, Nuclear, Some Gas)
 
 ```

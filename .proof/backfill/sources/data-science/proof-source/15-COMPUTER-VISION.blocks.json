@@ -181,7 +181,7 @@
     {
       "id": "block-17",
       "kind": "diagram_like",
-      "line": 294,
+      "line": 296,
       "heading_context": "## 5. Vision Transformer (ViT)",
       "confidence": "candidate",
       "text": "  Image x ∈ ℝ^{H×W×C}\n\n  1. Patch embedding:\n     Divide into N = HW/P² patches of size P×P\n     Flatten each patch: ℝ^{P²C}\n     Linear projection: ℝ^{P²C} → ℝ^D  (patch embedding)\n\n  2. Prepend [CLS] token (classification token)\n\n  3. Add learned positional embeddings (no 2D structure assumed)\n\n  4. Standard transformer encoder (L layers of MHSA + FFN)\n\n  5. [CLS] token output → classification head\n\n  Sequence length: N+1 = (HW/P²)+1   (e.g., 224/16 → 196+1 = 197 tokens)",
@@ -192,7 +192,7 @@
     {
       "id": "block-18",
       "kind": "diagram_like",
-      "line": 314,
+      "line": 316,
       "heading_context": "## 5. Vision Transformer (ViT)",
       "confidence": "candidate",
       "text": "  CNN                                ViT\n  ────────────────────────────       ────────────────────────────────\n  Translation equivariance built-in  No built-in translation invariance\n  Local receptive fields             Global receptive fields from layer 1\n  Inductive bias → data efficient    Inductive bias-free → needs more data\n  Good for small-medium datasets     Shines with large datasets (100M+)\n  Faster inference (parallelism)     More flexible architecture",
@@ -203,7 +203,7 @@
     {
       "id": "block-19",
       "kind": "diagram_like",
-      "line": 327,
+      "line": 329,
       "heading_context": "## 5. Vision Transformer (ViT)",
       "confidence": "candidate",
       "text": "  Hierarchical: feature maps at different resolutions (like FPN for CNNs)\n  Shifted window attention: attention within local windows (O(n) vs O(n²))\n  Window size 7×7, shifted by (3,3) each layer for cross-window connections\n  → Achieves CNN-like locality and hierarchy with transformer flexibility\n  → Dominates dense prediction tasks (detection, segmentation)",
@@ -214,7 +214,7 @@
     {
       "id": "block-20",
       "kind": "diagram_like",
-      "line": 336,
+      "line": 338,
       "heading_context": "## 5. Vision Transformer (ViT)",
       "confidence": "candidate",
       "text": "  Larger kernels (7×7), depthwise separable convolutions\n  Fewer activation functions, LayerNorm instead of BatchNorm\n  Inverted bottleneck (wide FFN, narrow residual)\n  → Matches Swin with much simpler architecture",
@@ -225,7 +225,7 @@
     {
       "id": "block-21",
       "kind": "diagram_like",
-      "line": 377,
+      "line": 379,
       "heading_context": "### Non-Contrastive Methods",
       "confidence": "candidate",
       "text": "  Student and teacher networks, teacher = EMA of student\n  Multi-crop augmentation strategy\n  Key finding: ViT trained with DINO learns segmentation without labels\n  DINO features cluster by semantic content → attention maps ≈ unsupervised segmentation",
@@ -236,7 +236,7 @@
     {
       "id": "block-22",
       "kind": "diagram_like",
-      "line": 406,
+      "line": 408,
       "heading_context": "## 7. Vision-Language Models",
       "confidence": "candidate",
       "text": "  Train on 400M image-text pairs from web\n  Image encoder (ViT or ResNet) + Text encoder (Transformer)\n\n  Contrastive loss over N image-text pairs:\n    Maximize similarity of correct (image, text) pairs\n    Minimize similarity of incorrect pairs\n    N²-N negative pairs per batch (N ≈ 32768)\n\n  Zero-shot transfer: for classification, embed class names as text\n    \"a photo of a {class}\" → text embedding\n    Compare image embedding → argmax → classification\n  → Competitive with supervised ResNet-50 on ImageNet with zero training on it\n\n  CLIP features: extremely general, transferable, language-aligned",

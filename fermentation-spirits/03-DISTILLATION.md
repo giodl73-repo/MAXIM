@@ -46,6 +46,8 @@ updated: null
 
 ## Vapor-Liquid Equilibrium (VLE)
 
+For a mixture at vapor–liquid equilibrium, the coexisting phases can have different compositions. That difference is what distillation uses to separate components [@chetl-phase-equilibrium].
+
 The physics that makes distillation work.
 
 ### Raoult's Law

@@ -4,7 +4,7 @@
   "registry_id": "maxim-political-history-source-corpus",
   "fletches": [
     {
-      "id": "maxim.political-history.source-corpus.pebble",
+      "id": "maxim.political-history.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-political-history-source-corpus",
+          "to": "maxim.political-history.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-source-corpus.json",
             "module": "political-history",
+            "guide": "political-history/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-history.revolution-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-history",
+            "guide": "political-history/01-REVOLUTION-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-history.imperialism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-history",
+            "guide": "political-history/02-IMPERIALISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-history.world-wars.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-history",
+            "guide": "political-history/03-WORLD-WARS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-history.decolonization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-history",
+            "guide": "political-history/04-DECOLONIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-history.cold-war.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-history",
+            "guide": "political-history/05-COLD-WAR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-history.postwar-order.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-history",
+            "guide": "political-history/06-POSTWAR-ORDER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-history.democratic-backsliding.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-history",
+            "guide": "political-history/07-DEMOCRATIC-BACKSLIDING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-history.authoritarian-resurgence.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-history",
+            "guide": "political-history/08-AUTHORITARIAN-RESURGENCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-history.historiography.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-history",
+            "guide": "political-history/09-HISTORIOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "political-history",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.source-corpus.pebble",
+          "to": "maxim.political-history.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-history",
             "guide": "political-history/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.political-history.overview.pebble",
+      "id": "maxim.political-history.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.overview.view",
+          "to": "maxim.political-history.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-overview.json",
-            "module": "political-history",
+            "guide": "political-history/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-history-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.source-corpus.pebble",
+          "to": "maxim.political-history.revolution-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-history",
             "guide": "political-history/01-REVOLUTION-THEORY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.political-history.revolution-theory.pebble",
+      "id": "maxim.political-history.revolution-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.revolution-theory.view",
+          "to": "maxim.political-history.revolution-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-revolution-theory.json",
-            "module": "political-history",
+            "guide": "political-history/01-REVOLUTION-THEORY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-history-revolution-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.source-corpus.pebble",
+          "to": "maxim.political-history.imperialism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-history",
             "guide": "political-history/02-IMPERIALISM.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.political-history.imperialism.pebble",
+      "id": "maxim.political-history.imperialism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.imperialism.view",
+          "to": "maxim.political-history.imperialism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-imperialism.json",
-            "module": "political-history",
+            "guide": "political-history/02-IMPERIALISM.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-history-imperialism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.source-corpus.pebble",
+          "to": "maxim.political-history.world-wars.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-history",
             "guide": "political-history/03-WORLD-WARS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.political-history.world-wars.pebble",
+      "id": "maxim.political-history.world-wars.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.world-wars.view",
+          "to": "maxim.political-history.world-wars.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-world-wars.json",
-            "module": "political-history",
+            "guide": "political-history/03-WORLD-WARS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-history-world-wars.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.source-corpus.pebble",
+          "to": "maxim.political-history.decolonization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-history",
             "guide": "political-history/04-DECOLONIZATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.political-history.decolonization.pebble",
+      "id": "maxim.political-history.decolonization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.decolonization.view",
+          "to": "maxim.political-history.decolonization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-decolonization.json",
-            "module": "political-history",
+            "guide": "political-history/04-DECOLONIZATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-history-decolonization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.source-corpus.pebble",
+          "to": "maxim.political-history.cold-war.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-history",
             "guide": "political-history/05-COLD-WAR.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.political-history.cold-war.pebble",
+      "id": "maxim.political-history.cold-war.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.cold-war.view",
+          "to": "maxim.political-history.cold-war.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-cold-war.json",
-            "module": "political-history",
+            "guide": "political-history/05-COLD-WAR.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-history-cold-war.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.source-corpus.pebble",
+          "to": "maxim.political-history.postwar-order.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-history",
             "guide": "political-history/06-POSTWAR-ORDER.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.political-history.postwar-order.pebble",
+      "id": "maxim.political-history.postwar-order.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.postwar-order.view",
+          "to": "maxim.political-history.postwar-order.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-postwar-order.json",
-            "module": "political-history",
+            "guide": "political-history/06-POSTWAR-ORDER.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-history-postwar-order.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.source-corpus.pebble",
+          "to": "maxim.political-history.democratic-backsliding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-history",
             "guide": "political-history/07-DEMOCRATIC-BACKSLIDING.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.political-history.democratic-backsliding.pebble",
+      "id": "maxim.political-history.democratic-backsliding.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.democratic-backsliding.view",
+          "to": "maxim.political-history.democratic-backsliding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-democratic-backsliding.json",
-            "module": "political-history",
+            "guide": "political-history/07-DEMOCRATIC-BACKSLIDING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-history-democratic-backsliding.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.source-corpus.pebble",
+          "to": "maxim.political-history.authoritarian-resurgence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-history",
             "guide": "political-history/08-AUTHORITARIAN-RESURGENCE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.political-history.authoritarian-resurgence.pebble",
+      "id": "maxim.political-history.authoritarian-resurgence.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.authoritarian-resurgence.view",
+          "to": "maxim.political-history.authoritarian-resurgence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-authoritarian-resurgence.json",
-            "module": "political-history",
+            "guide": "political-history/08-AUTHORITARIAN-RESURGENCE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-history-authoritarian-resurgence.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.source-corpus.pebble",
+          "to": "maxim.political-history.historiography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-history",
             "guide": "political-history/09-HISTORIOGRAPHY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.political-history.historiography.pebble",
+      "id": "maxim.political-history.historiography.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-history.historiography.view",
+          "to": "maxim.political-history.historiography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-history-historiography.json",
-            "module": "political-history",
+            "guide": "political-history/09-HISTORIOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-history-historiography.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

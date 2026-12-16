@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SATELLITE-COMMUNICATIONS.md or promote .proof/backfill/sources/telecommunications/proof-source/05-SATELLITE-COMMUNICATIONS.source.md after review"
 proof_original: "05-SATELLITE-COMMUNICATIONS.md"
+proof_repair_command: "proof backfill 05-SATELLITE-COMMUNICATIONS.md --output-source .proof/backfill/sources/telecommunications/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Satellite Communications — A Layered Guide
 
 ## The Big Picture
+
+A geostationary satellite matches Earth's rotation in an equatorial orbit, allowing a ground antenna to point in a fixed direction [@telecommunications-source-05].
 
 Satellites provide coverage where terrestrial networks can't reach, and global connectivity
 at scale. The orbit determines the fundamental trade-offs.

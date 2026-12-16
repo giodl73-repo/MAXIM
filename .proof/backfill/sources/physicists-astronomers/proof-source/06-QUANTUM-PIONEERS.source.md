@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-QUANTUM-PIONEERS.md or promote .proof/backfill/sources/physicists-astronomers/proof-source/06-QUANTUM-PIONEERS.source.md after review"
 proof_original: "06-QUANTUM-PIONEERS.md"
+proof_repair_command: "proof backfill 06-QUANTUM-PIONEERS.md --output-source .proof/backfill/sources/physicists-astronomers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -350,6 +353,8 @@ at cat-scale.
 ---
 
 ## Max Born (1882–1970)
+
+In his Nobel lecture, Born traced the statistical interpretation to his work on collision problems, where the wave calculation gave probabilities for scattering outcomes [@bornNobelStatistics].
 
 ### Who He Was
 

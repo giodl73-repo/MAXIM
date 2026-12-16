@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-20TH-CENTURY-CHEMISTRY.md or promote .proof/backfill/sources/chemists-naturalists/proof-source/09-20TH-CENTURY-CHEMISTRY.source.md after review"
 proof_original: "09-20TH-CENTURY-CHEMISTRY.md"
+proof_repair_command: "proof backfill 09-20TH-CENTURY-CHEMISTRY.md --output-source .proof/backfill/sources/chemists-naturalists/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 20th Century Chemistry — Haber, Bosch, Curie, Hodgkin, Crick+Watson+Franklin
 
 ## The Transformation: Chemistry Enters Technology at Scale
+
+The DuPont laboratory led by Wallace Carothers developed neoprene and nylon, linking research on polymers to industrial materials [@shi-carothers].
 
 The 20th century saw chemistry move from laboratory science to planetary
 engineering. The figures here represent:

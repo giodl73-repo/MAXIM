@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-GLOBAL-JUSTICE.md or promote .proof/backfill/sources/ethics/proof-source/09-GLOBAL-JUSTICE.source.md after review"
 proof_original: "09-GLOBAL-JUSTICE.md"
+proof_repair_command: "proof backfill 09-GLOBAL-JUSTICE.md --output-source .proof/backfill/sources/ethics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ updated: null
 ---
 
 ## Rawls: The Law of Peoples
+
+Rawls’s duty of assistance focuses on helping burdened societies develop institutions that can sustain a just or decent political order [@sep-john-rawls].
 
 ```
 RAWLS: THE LAW OF PEOPLES (1999)

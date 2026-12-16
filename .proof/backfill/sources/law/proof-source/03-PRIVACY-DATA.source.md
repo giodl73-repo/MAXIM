@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PRIVACY-DATA.md or promote .proof/backfill/sources/law/proof-source/03-PRIVACY-DATA.source.md after review"
 proof_original: "03-PRIVACY-DATA.md"
+proof_repair_command: "proof backfill 03-PRIVACY-DATA.md --output-source .proof/backfill/sources/law/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Big Picture: Privacy Law Landscape
+
+Article 5 of the GDPR requires specified purposes for collecting personal data and limits collection to data necessary for those purposes [@law-eu-gdpr].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
@@ -365,6 +370,10 @@ GRAMM-LEACH-BLILEY Act (GLBA):
 ---
 
 ## Decision Cheat Sheet
+
+The [data governance walkthrough](../docs/data-governance-walkthrough.md)
+shows how a fictional reporting team implements an approved retention and
+deletion policy across raw data, derived records, and restored backups.
 
 | Regulation | Applies to | Key Consumer Rights | Penalties |
 |-----------|-----------|--------------------|-----------|

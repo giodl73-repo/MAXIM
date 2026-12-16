@@ -54,6 +54,8 @@ CONTINUUM MECHANICS — STRUCTURE
 
 ## Eulerian vs Lagrangian Descriptions
 
+The material derivative gives the rate of change seen by a moving fluid parcel. It combines the local change with the change the parcel encounters as it moves through the field [@mit-material-derivative].
+
 **Eulerian** (field-based): Fix a point x in space; observe what passes through.
 **Lagrangian** (particle-based): Follow a specific fluid parcel as it moves.
 

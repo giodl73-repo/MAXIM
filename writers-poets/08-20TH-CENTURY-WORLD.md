@@ -21,6 +21,8 @@ updated: null
 
 ## The Global Novel
 
+Gabriel García Márquez published *One Hundred Years of Solitude* in 1967 [@writers-poets-source-08].
+
 By the mid-20th century, the modernist experiment had been absorbed and was being used, challenged, and reinvented by writers working outside the Western European mainstream. The center of literary gravity shifted:
 
 ```

@@ -49,6 +49,8 @@ updated: null
 
 ## 1. Density Functional Theory
 
+Ground-state density functional theory uses the electron density as its basic variable [@mat-kohn-dft].
+
 ### Foundations
 
 ```

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/04-lexing-parsing-ast-spans.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/04-lexing-parsing-ast-spans.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:04-lexing-parsing-ast-spans]
 concepts: [lexer, parser, abstract syntax tree, source map, spans, error recovery, token stream]
 root_concepts: [rust parsing]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `6` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

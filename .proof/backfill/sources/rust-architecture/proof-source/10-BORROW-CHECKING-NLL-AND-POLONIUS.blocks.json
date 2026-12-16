@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 75,
+      "line": 77,
       "heading_context": "## What Borrowck Proves",
       "confidence": "candidate",
       "text": "program point p\n   |\n   +--> region facts: which references must be valid here?\n   +--> loan facts: which borrows are live here?\n   +--> move facts: which places may be initialized here?\n   +--> access: read / write / move / drop\n          |\n          v\n      accept or reject this access at p",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 99,
+      "line": 101,
       "heading_context": "## NLL Regions Are CFG Point Sets",
       "confidence": "candidate",
       "text": "+------------------------------ lexical block ------------------------------+\n| let r = &s;                                                               |\n| use(r);           last use of r                                           |\n| s.push('x');       legal under NLL if no later use of r                   |\n+---------------------------------------------------------------------------+\n       ^------------- region point-set for r ------------^\n                     not the whole lexical block",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 135,
+      "line": 137,
       "heading_context": "## The MIR Borrowck Pipeline",
       "confidence": "candidate",
       "text": "+------------------+     +------------------+     +------------------+\n| liveness         | --> | constraints      | --> | region inference |\n| uses at points   |     | 'a: 'b, p in 'r  |     | point-set solve  |\n+------------------+     +------------------+     +------------------+\n                                                          |\n                                                          v\n+------------------+     +------------------+     +------------------+\n| move/init flow   | --> | loan conflicts   | --> | diagnostics      |\n| MaybeInit facts  |     | access vs loan   |     | spans/errors     |\n+------------------+     +------------------+     +------------------+",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 170,
+      "line": 172,
       "heading_context": "## Loans, Moves, and Two-Phase Borrows",
       "confidence": "candidate",
       "text": "ordinary mutable borrow:       reserve + activate immediately\n   &mut x -------------------> exclusive loan live\n\ntwo-phase borrow:\n   reservation --------------> shared-like window ----> activation\n   v.push(        v.len()     )                         mutation occurs here",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 250,
+      "line": 252,
       "heading_context": "## Polonius",
       "confidence": "candidate",
       "text": "+----------------------+      +----------------------+      +----------------+\n| MIR facts            | ---> | Datalog-style rules  | ---> | invalid loans  |\n| origins, loans, cfg  |      | reachability/liveness|      | diagnostics    |\n+----------------------+      +----------------------+      +----------------+",

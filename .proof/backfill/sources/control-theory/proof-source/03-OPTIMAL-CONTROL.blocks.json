@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 170,
+      "line": 172,
       "heading_context": "## LQR — Linear Quadratic Regulator",
       "confidence": "candidate",
       "text": "PROBLEM:\n  System:  ẋ = Ax + Bu\n  Cost:    J = ½ xᵀ(t_f)S x(t_f) + ½ ∫₀^{t_f} [xᵀQx + uᵀRu] dt\n\n  Q ≥ 0   (state cost, positive semi-definite)\n  R > 0   (input cost, positive definite)\n  S ≥ 0   (terminal state cost)\n\n  Q weights: how much do you care about state deviation?\n  R weights: how expensive is control effort?\n\nSOLUTION (via HJB with V* = xᵀPx):\n  Optimal control:  u*(t) = -R⁻¹Bᵀ P(t) x(t)\n  State feedback gain: K(t) = R⁻¹Bᵀ P(t)\n\n  P(t) satisfies the MATRIX RICCATI EQUATION (finite horizon):\n    -Ṗ = AᵀP + PA - PBR⁻¹BᵀP + Q,   P(t_f) = S\n    (backward-in-time ODE for the n×n matrix P)\n\nINFINITE-HORIZON LQR (t_f → ∞):\n  Riccati equation becomes ALGEBRAIC RICCATI EQUATION (ARE):\n    AᵀP + PA - PBR⁻¹BᵀP + Q = 0   (solve for steady-state P ≥ 0)\n\n  Optimal control: u* = -Kx   where K = R⁻¹BᵀP  ← constant gain!\n  Closed-loop: ẋ = (A - BK)x  (asymptotically stable if (A,B) controllable, (A,Q^½) observable)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 200,
+      "line": 202,
       "heading_context": "### ARE Solution",
       "confidence": "candidate",
       "text": "ALGEBRAIC RICCATI EQUATION:\n  AᵀP + PA - PBR⁻¹BᵀP + Q = 0\n\nSOLVING:\n  Hamiltonian matrix approach:\n    H = [ A       -BR⁻¹Bᵀ]\n        [-Q       -Aᵀ    ]   (2n × 2n)\n\n  H has n eigenvalues in LHP, n in RHP (symmetric about imaginary axis).\n  P = V₂ V₁⁻¹  where [V₁; V₂] spans the n-dim stable invariant subspace of H.\n\n  In practice: scipy.linalg.solve_continuous_are(), MATLAB lqr() function.\n\nMATLAB/Python:\n  # Python (scipy):\n  from scipy.linalg import solve_continuous_are\n  P = solve_continuous_are(A, B, Q, R)\n  K = np.linalg.inv(R) @ B.T @ P\n\nSTABILITY GUARANTEE:\n  If (A,B) stabilizable and (A, Q^½) detectable:\n  LQR closed-loop (A-BK) is always asymptotically stable.\n  Infinite gain margin (≥ 6 dB guaranteed) and phase margin ≥ 60°\n  → Remarkable robustness properties.",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 231,
+      "line": 233,
       "heading_context": "### Q and R Tuning Intuition",
       "confidence": "candidate",
       "text": "TUNING GUIDELINES:\n  Start with: Q = Cᵀ C (weight output error)\n              R = I (unit control effort)\n\n  Q_ii large → state xᵢ must stay small (aggressive control)\n  Q_ii small → state xᵢ can deviate (relaxed control)\n  R_ii large → control uᵢ expensive (conservative control)\n  R_ii small → control uᵢ cheap (aggressive control)\n\n  ρ = R/Q trade-off: as R→0, K→∞ (all state errors penalized heavily)\n                     as R→∞, K→0 (control expensive, do nothing)\n\n  BRYSON'S RULE (practical starting point):\n    Q_ii = 1 / (max acceptable xᵢ)²\n    R_jj = 1 / (max acceptable uⱼ)²",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "ascii_table_candidate",
-      "line": 255,
+      "line": 257,
       "heading_context": "## LQG — Linear Quadratic Gaussian",
       "confidence": "candidate",
       "text": "STOCHASTIC SYSTEM:\n  ẋ = Ax + Bu + w    (process noise: w ~ N(0, W))\n  y  = Cx + v         (measurement noise: v ~ N(0, V))\n\nSEPARATION PRINCIPLE FOR LQG:\n  1. Design Kalman filter (optimal observer for noise):\n     x̂̇ = Ax̂ + Bu + L(y - Cx̂)\n     L = Σ Cᵀ V⁻¹   (Kalman gain)\n     Σ = estimation error covariance (satisfies Riccati equation)\n\n  2. Design LQR as if full state available:\n     u = -K x̂   (feed back estimated state)\n\n  3. Combine: LQG = LQR state feedback + Kalman state estimator.\n\nDUAL RICCATI EQUATIONS:\n  LQR:    AᵀP + PA - PBR⁻¹BᵀP + Q = 0    → K = R⁻¹BᵀP\n  Kalman: AΣ + ΣAᵀ - ΣCᵀV⁻¹CΣ + W = 0   → L = ΣCᵀV⁻¹\n\n  Note perfect duality: (A,B,Q,R) ↔ (Aᵀ,Cᵀ,W,V)\n\nLQG CLOSED-LOOP EIGENVALUES = eigenvalues(A-BK) ∪ eigenvalues(A-LC)\n  (Separation principle holds for stochastic case too)\n\nLQG CAVEAT:\n  LQR guarantees 6dB gain margin, 60° phase margin.\n  LQG does NOT — combining with Kalman can destroy margins!\n  → Use LTR (Loop Transfer Recovery) or H∞ for guaranteed robustness.",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "ascii_table_candidate",
-      "line": 292,
+      "line": 294,
       "heading_context": "## H∞ Control (Minimax / Robust)",
       "confidence": "candidate",
       "text": "H∞ PROBLEM:\n  Minimize the H∞ norm of the closed-loop transfer function T_{zw}:\n  ‖T_{zw}‖_∞ = sup_ω σ_max(T_{zw}(jω)) < γ\n\n  w = exogenous input (disturbances, noise, model uncertainty)\n  z = performance output (regulated signals)\n  γ = performance bound (minimize or achieve below threshold)\n\nPHYSICAL MEANING:\n  ‖T_{zw}‖_∞ < γ means: for any disturbance w with ‖w‖₂ ≤ 1,\n  the performance output satisfies ‖z‖₂ < γ.\n  = worst-case disturbance amplification is bounded by γ.\n\nH∞ STATE-SPACE SOLUTION (Doyle-Glover-Khargonekar-Francis 1989):\n  Solve two coupled Riccati equations:\n    AᵀP + PA + PBᵤ Bᵤᵀ P + CᵀC - PB₁ B₁ᵀP/γ² = 0   (control)\n    AΣ + ΣAᵀ + ΣCᵤᵀ Cᵤ Σ + BB ᵀ - ΣC₁ᵀ C₁ Σ/γ² = 0  (filter)\n\n  Solution exists iff both Riccati solutions are positive definite\n  and ρ(PΣ) < γ² (spectral radius condition).\n\nH∞ vs LQG:\n  LQG: optimal for known noise statistics; no guaranteed margins\n  H∞: suboptimal for known stats, but guaranteed worst-case bound\n  H∞ is \"pessimistic\" but robust to model uncertainty",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "ascii_table_candidate",
-      "line": 326,
+      "line": 328,
       "heading_context": "## Model Predictive Control (MPC) — Preview",
       "confidence": "candidate",
       "text": "MPC OPTIMIZATION (at each time step k):\n  min  Σ_{j=0}^{N-1} [x(k+j|k)ᵀ Q x(k+j|k) + u(k+j)ᵀ R u(k+j)]\n       + x(k+N|k)ᵀ P_f x(k+N|k)\n  subject to:\n    x(k+j+1|k) = A x(k+j|k) + B u(k+j)      (dynamics)\n    x_min ≤ x(k+j|k) ≤ x_max                  (state constraints)\n    u_min ≤ u(k+j) ≤ u_max                    (input constraints)\n\n  Apply only u*(k|k), then re-solve at k+1 (receding horizon)\n\nLQR vs MPC:\n  LQR: no constraints, closed-form, optimal, instant to evaluate\n  MPC: handles constraints, re-solves QP at each step, computationally heavier\n  LQR = infinite-horizon unconstrained MPC (in steady state)",

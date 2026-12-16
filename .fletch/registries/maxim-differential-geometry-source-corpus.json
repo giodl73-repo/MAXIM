@@ -4,7 +4,7 @@
   "registry_id": "maxim-differential-geometry-source-corpus",
   "fletches": [
     {
-      "id": "maxim.differential-geometry.source-corpus.pebble",
+      "id": "maxim.differential-geometry.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-differential-geometry-source-corpus",
+          "to": "maxim.differential-geometry.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-source-corpus.json",
             "module": "differential-geometry",
+            "guide": "differential-geometry/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.differential-geometry.manifolds.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "differential-geometry",
+            "guide": "differential-geometry/01-MANIFOLDS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.differential-geometry.tangent-bundles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "differential-geometry",
+            "guide": "differential-geometry/02-TANGENT-BUNDLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.differential-geometry.differential-forms.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "differential-geometry",
+            "guide": "differential-geometry/03-DIFFERENTIAL-FORMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.differential-geometry.riemannian-geometry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "differential-geometry",
+            "guide": "differential-geometry/04-RIEMANNIAN-GEOMETRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.differential-geometry.connections.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "differential-geometry",
+            "guide": "differential-geometry/05-CONNECTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.differential-geometry.curvature.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "differential-geometry",
+            "guide": "differential-geometry/06-CURVATURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.differential-geometry.lie-groups.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "differential-geometry",
+            "guide": "differential-geometry/07-LIE-GROUPS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.differential-geometry.fiber-bundles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "differential-geometry",
+            "guide": "differential-geometry/08-FIBER-BUNDLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.differential-geometry.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "differential-geometry",
+            "guide": "differential-geometry/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "differential-geometry",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
+          "to": "maxim.differential-geometry.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "differential-geometry",
             "guide": "differential-geometry/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.differential-geometry.overview.pebble",
+      "id": "maxim.differential-geometry.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.overview.view",
+          "to": "maxim.differential-geometry.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "differential-geometry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-overview.json",
-            "module": "differential-geometry",
+            "guide": "differential-geometry/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-differential-geometry-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
+          "to": "maxim.differential-geometry.manifolds.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "differential-geometry",
             "guide": "differential-geometry/01-MANIFOLDS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.differential-geometry.manifolds.pebble",
+      "id": "maxim.differential-geometry.manifolds.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.manifolds.view",
+          "to": "maxim.differential-geometry.manifolds.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "differential-geometry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-manifolds.json",
-            "module": "differential-geometry",
+            "guide": "differential-geometry/01-MANIFOLDS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-differential-geometry-manifolds.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
+          "to": "maxim.differential-geometry.tangent-bundles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "differential-geometry",
             "guide": "differential-geometry/02-TANGENT-BUNDLES.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.differential-geometry.tangent-bundles.pebble",
+      "id": "maxim.differential-geometry.tangent-bundles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.tangent-bundles.view",
+          "to": "maxim.differential-geometry.tangent-bundles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "differential-geometry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-tangent-bundles.json",
-            "module": "differential-geometry",
+            "guide": "differential-geometry/02-TANGENT-BUNDLES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-differential-geometry-tangent-bundles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
+          "to": "maxim.differential-geometry.differential-forms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "differential-geometry",
             "guide": "differential-geometry/03-DIFFERENTIAL-FORMS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.differential-geometry.differential-forms.pebble",
+      "id": "maxim.differential-geometry.differential-forms.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.differential-forms.view",
+          "to": "maxim.differential-geometry.differential-forms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "differential-geometry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-differential-forms.json",
-            "module": "differential-geometry",
+            "guide": "differential-geometry/03-DIFFERENTIAL-FORMS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-differential-geometry-differential-forms.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
+          "to": "maxim.differential-geometry.riemannian-geometry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "differential-geometry",
             "guide": "differential-geometry/04-RIEMANNIAN-GEOMETRY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.differential-geometry.riemannian-geometry.pebble",
+      "id": "maxim.differential-geometry.riemannian-geometry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.riemannian-geometry.view",
+          "to": "maxim.differential-geometry.riemannian-geometry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "differential-geometry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-riemannian-geometry.json",
-            "module": "differential-geometry",
+            "guide": "differential-geometry/04-RIEMANNIAN-GEOMETRY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-differential-geometry-riemannian-geometry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
+          "to": "maxim.differential-geometry.connections.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "differential-geometry",
             "guide": "differential-geometry/05-CONNECTIONS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.differential-geometry.connections.pebble",
+      "id": "maxim.differential-geometry.connections.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.connections.view",
+          "to": "maxim.differential-geometry.connections.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "differential-geometry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-connections.json",
-            "module": "differential-geometry",
+            "guide": "differential-geometry/05-CONNECTIONS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-differential-geometry-connections.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
+          "to": "maxim.differential-geometry.curvature.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "differential-geometry",
             "guide": "differential-geometry/06-CURVATURE.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.differential-geometry.curvature.pebble",
+      "id": "maxim.differential-geometry.curvature.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.curvature.view",
+          "to": "maxim.differential-geometry.curvature.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "differential-geometry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-curvature.json",
-            "module": "differential-geometry",
+            "guide": "differential-geometry/06-CURVATURE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-differential-geometry-curvature.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
+          "to": "maxim.differential-geometry.lie-groups.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "differential-geometry",
             "guide": "differential-geometry/07-LIE-GROUPS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.differential-geometry.lie-groups.pebble",
+      "id": "maxim.differential-geometry.lie-groups.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.lie-groups.view",
+          "to": "maxim.differential-geometry.lie-groups.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "differential-geometry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-lie-groups.json",
-            "module": "differential-geometry",
+            "guide": "differential-geometry/07-LIE-GROUPS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-differential-geometry-lie-groups.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
+          "to": "maxim.differential-geometry.fiber-bundles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "differential-geometry",
             "guide": "differential-geometry/08-FIBER-BUNDLES.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.differential-geometry.fiber-bundles.pebble",
+      "id": "maxim.differential-geometry.fiber-bundles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.fiber-bundles.view",
+          "to": "maxim.differential-geometry.fiber-bundles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "differential-geometry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-fiber-bundles.json",
-            "module": "differential-geometry",
+            "guide": "differential-geometry/08-FIBER-BUNDLES.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-differential-geometry-fiber-bundles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
+          "to": "maxim.differential-geometry.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "differential-geometry",
             "guide": "differential-geometry/09-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.differential-geometry.applications.pebble",
+      "id": "maxim.differential-geometry.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.differential-geometry.applications.view",
+          "to": "maxim.differential-geometry.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "differential-geometry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.differential-geometry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-differential-geometry-applications.json",
-            "module": "differential-geometry",
+            "guide": "differential-geometry/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-differential-geometry-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

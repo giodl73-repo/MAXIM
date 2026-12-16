@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Resistance training can improve muscular strength, muscle size, and physical performance in healthy adults [@sports-science-source-03].
+
 Strength and power training adapts both the nervous system and the muscle. Early gains are neural; later gains are structural. Understanding this distinction drives programming decisions.
 
 ```

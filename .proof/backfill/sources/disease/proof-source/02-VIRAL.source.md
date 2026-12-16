@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-VIRAL.md or promote .proof/backfill/sources/disease/proof-source/02-VIRAL.source.md after review"
 proof_original: "02-VIRAL.md"
+proof_repair_command: "proof backfill 02-VIRAL.md --output-source .proof/backfill/sources/disease/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Viral Disease
 
 ## The Big Picture
+
+The common cold is an upper respiratory illness that can cause a runny nose, sore throat, and cough [@disease-source-02].
 
 ```
 VIRUS CLASSIFICATION BY GENOME → REPLICATION STRATEGY

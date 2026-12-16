@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-WHITE-COLLAR.md or promote .proof/backfill/sources/criminology/proof-source/04-WHITE-COLLAR.source.md after review"
 proof_original: "04-WHITE-COLLAR.md"
+proof_repair_command: "proof backfill 04-WHITE-COLLAR.md --output-source .proof/backfill/sources/criminology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ White-collar crime is crime committed by persons of respectability and high soci
 ---
 
 ## Sutherland's Founding Argument (1939-1949)
+
+Sutherland argued that explanations centered on poverty overlooked offenses committed by people in positions of occupational and social standing [@sutherland-white-collar-criminality].
 
 ### The Core Challenge
 

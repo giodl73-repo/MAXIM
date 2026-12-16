@@ -81,6 +81,8 @@ machinery — the unifying trick of the whole directory.
 
 ## Poincaré–Bendixson: Why the Plane Can't Be Chaotic
 
+For a smooth autonomous planar flow, a nonempty compact omega-limit set containing no equilibria is a periodic orbit. The hypotheses matter when applying this result to a trapping region [@strogatz-nonlinear-dynamics, section 7.3].
+
 The theorem that grades the whole subject by dimension. It says a *bounded, non-fixed-point*
 trajectory in 2D has nowhere to go *but* a closed orbit.
 

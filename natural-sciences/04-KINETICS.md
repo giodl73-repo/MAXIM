@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+Concentration, temperature, and the presence of a catalyst can affect reaction rates [@ns-os-kinetics].
+
 ```
 ┌───────────────────────────────────────────────────────────────────┐
 │                      CHEMICAL KINETICS                            │

@@ -41,6 +41,8 @@ Broaching → splines, keyways
 
 ## Turning (Lathe Operations)
 
+In turning, the workpiece rotates while the cutting tool advances relative to its surface [@mfg-sandvik-turning].
+
 ### Process Physics
 
 ```

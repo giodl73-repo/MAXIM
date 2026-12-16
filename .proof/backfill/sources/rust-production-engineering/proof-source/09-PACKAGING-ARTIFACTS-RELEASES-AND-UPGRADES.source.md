@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PACKAGING-ARTIFACTS-RELEASES-AND-UPGRADES.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/09-PACKAGING-ARTIFACTS-RELEASES-AND-UPGRADES.source.md after review"
 proof_original: "09-PACKAGING-ARTIFACTS-RELEASES-AND-UPGRADES.md"
+proof_repair_command: "proof backfill 09-PACKAGING-ARTIFACTS-RELEASES-AND-UPGRADES.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/09-PACKAGING-ARTIFACTS-RELEASES-AND-UPGRADES.md
 canonical_path: rust-production-engineering/09-PACKAGING-ARTIFACTS-RELEASES-AND-UPGRADES.md
-backsource_ids: [proof-backfill:rust-production-engineering:09-packaging-artifacts-releases-upgrades]
+backsource_ids: [proof-backfill:rust-production-engineering:09-packaging-artifacts-releases-upgrades, git-history:rust-production-engineering:09-packaging-artifacts-releases-upgrades]
 concepts: [packaging, artifacts, releases, upgrades, provenance, reproducible builds, sbom, rollback]
 root_concepts: [software delivery]
 index_roles: [guide]
@@ -54,6 +57,8 @@ Promote the same bytes between environments. Rebuilding "the same version" for
 production creates a new artifact with different evidence.
 
 ## Artifact Set
+
+`cargo build --locked` fails if Cargo needs to create or update the lockfile. Record the compiler, target, profile, and inputs separately to identify the artifact you produced [@cargoBuildCommand].
 
 | Artifact | Purpose |
 |---|---|

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-RENORMALIZATION.md or promote .proof/backfill/sources/statistical-mechanics/proof-source/06-RENORMALIZATION.source.md after review"
 proof_original: "06-RENORMALIZATION.md"
+proof_repair_command: "proof backfill 06-RENORMALIZATION.md --output-source .proof/backfill/sources/statistical-mechanics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Renormalization Group
 
 ## The Big Picture
+
+A momentum-space renormalization step removes short-wavelength modes to obtain an effective description at longer distances [@statistical-mechanics-source-06].
 
 Near a critical point, the correlation length ξ diverges — the system has structure on all
 length scales simultaneously. Ordinary perturbation theory in a small parameter breaks down.

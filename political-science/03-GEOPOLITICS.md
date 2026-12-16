@@ -67,6 +67,8 @@ of extended commitments — you generally cannot simultaneously maximize all thr
 
 ## Section 1: Classical Geopolitical Theories
 
+Mackinder’s 1904 essay treated the Eurasian interior as a geographic pivot and argued that railways could change its strategic importance [@ps-mackinder-pivot].
+
 ### Mackinder's Heartland (1904, revised 1919, 1943)
 
 ```

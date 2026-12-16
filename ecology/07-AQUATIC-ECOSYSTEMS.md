@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The depth over which light permits photosynthesis depends on water clarity. Light penetration therefore helps define where photosynthetic production can occur [@openstaxAquaticBiomes].
+
 Aquatic ecosystems cover ~71% of Earth's surface (ocean) and host the majority of Earth's biodiversity at the phylum level. They share core ecological principles with terrestrial systems but differ fundamentally in: three-dimensional structure (water column), the dominance of dissolved nutrients and gases, the short lifespan of primary producers (phytoplankton turnover in days vs trees in centuries), and the role of stratification in controlling productivity and oxygen.
 
 ```

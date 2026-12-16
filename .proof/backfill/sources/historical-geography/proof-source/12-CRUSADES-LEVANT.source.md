@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-CRUSADES-LEVANT.md or promote .proof/backfill/sources/historical-geography/proof-source/12-CRUSADES-LEVANT.source.md after review"
 proof_original: "12-CRUSADES-LEVANT.md"
+proof_repair_command: "proof backfill 12-CRUSADES-LEVANT.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Crusades and Outremer — Crusader States to the Fall of Acre
 
 ## The Big Picture
+
+Acre was a major Crusader port before the Mamluks took it in 1291 [@historical-geography-source-12].
 
 ```
 THE LEVANT UNDER CRUSADER CONTROL (peak, c. 1140):

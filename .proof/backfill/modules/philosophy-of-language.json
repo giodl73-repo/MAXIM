@@ -39,9 +39,10 @@
       "philosophy-of-language/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-philosophy-of-language-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-philosophy-of-language-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-philosophy-of-language-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-philosophy-of-language-source-corpus.mdport.json",
+    "mdport_pack_sections": 147,
     "guide_packs": [
       ".mdport/packs/maxim-philosophy-of-language-overview.mdport.json",
       ".mdport/packs/maxim-philosophy-of-language-frege.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-philosophy-of-language-pragmatics.mdport.json",
       ".mdport/packs/maxim-philosophy-of-language-computing-bridge.mdport.json"
     ],
+    "guide_pack_sections": {
+      "philosophy-of-language/00-OVERVIEW.md": 12,
+      "philosophy-of-language/01-FREGE.md": 17,
+      "philosophy-of-language/02-RUSSELL.md": 13,
+      "philosophy-of-language/03-EARLY-WITTGENSTEIN.md": 16,
+      "philosophy-of-language/04-LATE-WITTGENSTEIN.md": 16,
+      "philosophy-of-language/05-SPEECH-ACTS.md": 17,
+      "philosophy-of-language/06-POSSIBLE-WORLDS.md": 15,
+      "philosophy-of-language/07-FORMAL-SEMANTICS.md": 13,
+      "philosophy-of-language/08-PRAGMATICS.md": 14,
+      "philosophy-of-language/09-COMPUTING-BRIDGE.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-philosophy-of-language-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

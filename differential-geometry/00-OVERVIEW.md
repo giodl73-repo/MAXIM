@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+A smooth structure lets us differentiate in overlapping coordinate
+charts. A Riemannian metric adds inner products on tangent spaces, which
+give lengths and angles [@leeSmoothManifolds, Smooth Manifolds]
+[@leeRiemannianManifolds, Riemannian Metrics].
+
 Differential geometry extends calculus from flat Euclidean spaces to curved spaces (manifolds). The central insight: local coordinates exist everywhere, but the global space need not be flat.
 
 ```

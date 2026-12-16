@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-SOCIOTECHNICAL-CSCW.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/09-SOCIOTECHNICAL-CSCW.source.md after review"
 proof_original: "09-SOCIOTECHNICAL-CSCW.md"
+proof_repair_command: "proof backfill 09-SOCIOTECHNICAL-CSCW.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/09-SOCIOTECHNICAL-CSCW.md
 canonical_path: human-computer-interaction/09-SOCIOTECHNICAL-CSCW.md
-backsource_ids: [proof-backfill:human-computer-interaction:09-sociotechnical-cscw]
+backsource_ids: [proof-backfill:human-computer-interaction:09-sociotechnical-cscw, git-history:human-computer-interaction:09-sociotechnical-cscw]
 concepts: [cscw, groupware, awareness, coordination, common-ground, social-translucence, sociotechnical-systems]
 root_concepts: [sociotechnical-cscw]
 index_roles: [guide, root-concept]
@@ -83,6 +86,8 @@ the system is worthless until enough nodes join — a value curve you'd recogniz
 ---
 
 ## 1. Grudin's Challenges — Why Groupware Fails Where Single-User Software Succeeds
+
+Grudin points out that the people who do the extra work a groupware system requires may be different from the people who benefit from it [@grudin-groupware-challenges].
 
 Jonathan Grudin's foundational analysis ("Why CSCW applications fail," **1988**; "Groupware and social
 dynamics: eight challenges for developers," *CACM*, **1994**) explains the extra failure modes of

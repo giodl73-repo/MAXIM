@@ -46,6 +46,8 @@ updated: null
 
 ## Plastic Degradation in the Environment
 
+Plastic debris can fragment into microplastics that persist in the environment [@plast-noaa-debris].
+
 ### What "Biodegradable" Actually Means
 
 ```

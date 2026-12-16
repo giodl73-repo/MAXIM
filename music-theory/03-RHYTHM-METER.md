@@ -57,6 +57,8 @@ TEMPO (BPM)
 
 ## Simple vs Compound Meter
 
+In compound meter, each beat divides into three equal parts. In simple meter, each beat divides into two [@music-omt-compound].
+
 ### Reading Time Signatures
 
 ```

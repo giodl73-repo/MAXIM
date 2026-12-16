@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Cellulose as the Common Thread
 
+Cotton and flax are both rich in cellulose, but flax also contains other constituents such as lignin and pectin [@textiles-source-01].
+
 ```
 ALL PLANT FIBERS = CELLULOSE POLYMER
 +------------------------------------------------------------------+

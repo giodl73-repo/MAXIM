@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-crate-ecosystem/04-cargo-features-unification-optional-dependencies.source-record.md
 canonical_path: .proof/backfill/sources/rust-crate-ecosystem/04-cargo-features-unification-optional-dependencies.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-crate-ecosystem:04-cargo-features-unification-optional-dependencies]
 concepts: [cargo features, feature unification, optional dependencies, default features, resolver]
 root_concepts: [cargo features]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

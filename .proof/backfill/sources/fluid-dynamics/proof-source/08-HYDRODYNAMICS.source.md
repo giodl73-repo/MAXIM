@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-HYDRODYNAMICS.md or promote .proof/backfill/sources/fluid-dynamics/proof-source/08-HYDRODYNAMICS.source.md after review"
 proof_original: "08-HYDRODYNAMICS.md"
+proof_repair_command: "proof backfill 08-HYDRODYNAMICS.md --output-source .proof/backfill/sources/fluid-dynamics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ FREE-SURFACE FLOWS — LANDSCAPE
 ---
 
 ## Surface Gravity Waves
+
+For linear surface gravity waves, the dispersion relation depends on water depth. Long waves in shallow water approach a phase speed set by gravity and depth alone [@hawaii-surface-gravity-waves].
 
 Small-amplitude (linear) water waves on a layer of depth h:
 

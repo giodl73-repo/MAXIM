@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-OCEAN-EXPLORATION.md or promote .proof/backfill/sources/oceanography/proof-source/11-OCEAN-EXPLORATION.source.md after review"
 proof_original: "11-OCEAN-EXPLORATION.md"
+proof_repair_command: "proof backfill 11-OCEAN-EXPLORATION.md --output-source .proof/backfill/sources/oceanography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -232,6 +235,8 @@ WAVE GLIDER (Liquid Robotics):
 ---
 
 ## Argo Float Program
+
+Core Argo profiles temperature and salinity with pressure. Biogeochemical floats add sensors for variables such as oxygen and pH [@argoObservationsFaq].
 
 ```
 ARGO CONCEPT:

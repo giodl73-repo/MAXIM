@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 103,
+      "line": 105,
       "heading_context": "## Global Workspace Theory (GWT)",
       "confidence": "candidate",
       "text": "                 SPECIALIZED MODULES\n      ┌──────────────────────────────────┐\n      │  Vision   Auditory  Language     │\n      │  Memory   Emotion   Motor        │\n      └────────────────┬─────────────────┘\n                     │ compete for access\n                     ▼\n         ┌───────────────────────────────┐\n         │    GLOBAL WORKSPACE           │\n         │   (conscious access)          │\n         │                               │\n         │   When a module \"wins\" and    │\n         │   broadcasts to the global    │\n         │   workspace, its content      │\n         │   becomes CONSCIOUS and is    │\n         │   available to all other      │\n         │   modules                     │\n         └───────────────────────────────┘\n                     │ broadcast\n                     ▼\n         All specialized modules receive\n         the broadcast → global availability",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 145,
+      "line": 147,
       "heading_context": "## Engineering Bridge: GWT as Publish-Subscribe Architecture",
       "confidence": "candidate",
       "text": "GWT COMPONENT                       SOFTWARE ARCHITECTURE EQUIVALENT\n──────────────────────────────────────────────────────────────────────────────\nSpecialized modules                 Microservices / subscribers\n  Vision, auditory, motor, memory     Each processes independently, emits\n  Each runs in parallel               events to the bus\n\nGlobal workspace                    Message bus / event broker\n  Shared broadcast medium             Kafka topic, service bus, pub-sub\n  One \"winner\" at a time              Single active broadcast channel\n  Content available to all modules    All subscribers receive the event\n\n\"Ignition\" (Dehaene)                Broadcast event with global fanout\n  Late, large-amplitude cortical      Message crosses a threshold and is\n  activation (~300ms P3b wave)        published to all subscribers\n  Fronto-parietal network             The bus controller decides what\n                                      gets broadcast\n\nAttention                           Priority queue / arbitration policy\n  Determines which module gets        Routing algorithm that selects which\n  access to the workspace             producer's message gets broadcast\n  Bottleneck = bus bandwidth          Backpressure when too many events\n                                      compete for limited bus capacity\n\nUnconscious processing              Local processing without publish\n  Modules run but don't broadcast     Service handles request internally\n  Fast, specialized, no global        No event emitted to the bus\n  availability                        Other services unaware",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 222,
+      "line": 224,
       "heading_context": "## Higher-Order Theories (HOT)",
       "confidence": "candidate",
       "text": "FIRST-ORDER STATE:             HIGHER-ORDER THOUGHT:\n  Visual system processes         \"I am seeing red\"\n  red light                       (meta-representation of\n  → first-order representation      the first-order state)\n    of red\n\n  This first-order state is CONSCIOUS only if there is\n  a higher-order thought (HOT) accompanying it.\n\n  If the HOT is absent: the state is unconscious\n  (even if it causally affects behavior)",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 248,
+      "line": 250,
       "heading_context": "## Predictive Processing and Active Inference",
       "confidence": "candidate",
       "text": "BRAIN AS BAYESIAN INFERENCE MACHINE:\n\n  TOP-DOWN PREDICTIONS              BOTTOM-UP PREDICTION ERRORS\n  ─────────────────────             ─────────────────────────────\n  Generative model predicts         Sensory input\n  sensory input                     |\n  |                                 | if mismatch:\n  v                                 v   prediction error\n  What I expect to see          sent UPWARD to update model\n  What I expect to hear\n  What my body will feel\n\n  Perception = minimize prediction error\n  (best model of causes of sensory input)\n\n  Action = bring sensory input in line with predictions\n  (active inference: move body to make predictions true)",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 282,
+      "line": 284,
       "heading_context": "## Split-Brain (Gazzaniga & Sperry)",
       "confidence": "candidate",
       "text": "LEFT HEMISPHERE               RIGHT HEMISPHERE\n  - Language dominant           - Non-language (in most people)\n  - Controls right hand         - Controls left hand\n  - Sees right visual field     - Sees left visual field\n                                - Spatial/artistic\n  Connected via                 Connected to...\n  corpus callosum → CUT\n\nPOST-SURGERY:\n  Flash word \"apple\" to left visual field (→ right hemisphere):\n  - Patient CANNOT name it (right hemisphere has no language)\n  - Patient can POINT to apple with left hand (right hemi controls left hand)\n  - When asked what word was shown: \"I don't know\"\n  - When asked what they're pointing at: \"An apple\" (left hemisphere confabulates)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 307,
+      "line": 309,
       "heading_context": "## Disorders of Consciousness",
       "confidence": "candidate",
       "text": "SPECTRUM:\n  BRAIN DEATH ── VEGETATIVE STATE ── MCS ── LOCKED-IN ── NORMAL\n  (no brain activity) (arousal but no  (minimal    (aware but  (aware +\n                       awareness)      awareness)  paralyzed)   mobile)\n\nVS (Vegetative State): Eyes open, sleep/wake cycles, but no signs of awareness.\nMCS (Minimally Conscious State): Inconsistent but reproducible signs of awareness.\nLIS (Locked-In Syndrome): Full awareness; quadriplegia; only eye movement remains.",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 339,
+      "line": 341,
       "heading_context": "## The Binding Problem",
       "confidence": "candidate",
       "text": "  COLOR (V4)      SHAPE (V1/V2/LOC)    MOTION (MT)\n      |                  |                   |\n      └──────────────────┴───────────────────┘\n                         |\n                    BINDING MECHANISM?\n                         |\n                    unified percept:\n                    \"RED ROUND ROLLING BALL\"",

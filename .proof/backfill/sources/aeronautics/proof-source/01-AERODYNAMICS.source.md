@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-AERODYNAMICS.md or promote .proof/backfill/sources/aeronautics/proof-source/01-AERODYNAMICS.source.md after review"
 proof_original: "01-AERODYNAMICS.md"
+proof_repair_command: "proof backfill 01-AERODYNAMICS.md --output-source .proof/backfill/sources/aeronautics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,10 @@ updated: null
 ---
 
 ## The Big Picture
+
+The lift and drag coefficients both use dynamic pressure and a reference
+area. When the same reference area is used for both, the lift-to-drag
+ratio is the ratio of those coefficients [@nasaLiftDragRatio].
 
 ### Aerodynamic Flow Regimes
 

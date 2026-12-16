@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-DECORATION.md or promote .proof/backfill/sources/ceramics/proof-source/05-DECORATION.source.md after review"
 proof_original: "05-DECORATION.md"
+proof_repair_command: "proof backfill 05-DECORATION.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -72,6 +75,8 @@ Third fire     Cone 022-010    Fixes overglaze colors permanently
 ---
 
 ## Slip Decoration
+
+Slip decoration can be painted or trailed onto the surface, or inlaid into a design. The decorative material is a liquid clay suspension [@vamCeramicsGlossary].
 
 Applied to wet or leather-hard clay — the oldest ceramic surface technique.
 

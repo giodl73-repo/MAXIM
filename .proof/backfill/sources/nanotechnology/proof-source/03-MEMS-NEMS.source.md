@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MEMS-NEMS.md or promote .proof/backfill/sources/nanotechnology/proof-source/03-MEMS-NEMS.source.md after review"
 proof_original: "03-MEMS-NEMS.md"
+proof_repair_command: "proof backfill 03-MEMS-NEMS.md --output-source .proof/backfill/sources/nanotechnology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # MEMS and NEMS: Accelerometers, Pressure Sensors, Resonators, Fabrication
 
 ## The Big Picture
+
+A capacitive MEMS accelerometer detects changes in capacitance as a suspended proof mass moves [@nanotechnology-source-04].
 
 MEMS (Microelectromechanical Systems) integrate mechanical structures with electronics
 at the micrometer scale. NEMS (Nanoelectromechanical Systems) extend this to sub-100 nm.

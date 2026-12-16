@@ -97,6 +97,8 @@ LLVM and other backends are not in the picture yet.
 
 ## Lowering as Controlled Desugaring
 
+HIR is built from the parsed, expanded program. Its lowering removes some syntactic conveniences, such as the source-level `for` loop form [@rustcHir].
+
 Lowering removes many surface conveniences before type checking, but not by
 inventing new language semantics. It realizes the Reference's semantics in a form
 rustc can process uniformly. Some desugarings are largely HIR-shaped; some, such

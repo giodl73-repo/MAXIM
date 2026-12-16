@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PORTLAND-CEMENT.md or promote .proof/backfill/sources/construction-materials/proof-source/05-PORTLAND-CEMENT.source.md after review"
 proof_original: "05-PORTLAND-CEMENT.md"
+proof_repair_command: "proof backfill 05-PORTLAND-CEMENT.md --output-source .proof/backfill/sources/construction-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -150,6 +153,8 @@ ABRAMS' LAW: compressive strength = A / B^(w/c)
 ---
 
 ## Supplementary Cementitious Materials (SCMs)
+
+Fly ash, slag cement, and silica fume can replace part of the portland cement in a concrete mixture. Their use changes fresh and hardened properties, which depend on the material and mixture [@fhwa-concrete-scm].
 
 ```
 SCM COMPARISON

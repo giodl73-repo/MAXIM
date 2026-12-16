@@ -66,6 +66,8 @@ EMPIRICAL SUMMARY:
 
 ## Lewin's Three-Step Model
 
+Burnes traces the three-step model to Lewin’s account of unfreezing an existing level of group behavior, moving to a new level, and stabilizing it [@ob-burnes-lewin].
+
 ```
 LEWIN'S THREE-STEP CHANGE MODEL (Kurt Lewin, 1947)
 ====================================================

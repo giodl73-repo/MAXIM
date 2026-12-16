@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-LIPID-AND-AMINO-ACID-METABOLISM.md or promote .proof/backfill/sources/biochemistry/proof-source/07-LIPID-AND-AMINO-ACID-METABOLISM.source.md after review"
 proof_original: "07-LIPID-AND-AMINO-ACID-METABOLISM.md"
+proof_repair_command: "proof backfill 07-LIPID-AND-AMINO-ACID-METABOLISM.md --output-source .proof/backfill/sources/biochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: biochemistry/07-LIPID-AND-AMINO-ACID-METABOLISM.md
 canonical_path: biochemistry/07-LIPID-AND-AMINO-ACID-METABOLISM.md
-backsource_ids: [proof-backfill:biochemistry:07-lipid-and-amino-acid-metabolism, git-history:biochemistry:07-lipid-aa]
+backsource_ids: [proof-backfill:biochemistry:07-lipid-and-amino-acid-metabolism, git-history:biochemistry:07-lipid-and-amino-acid-metabolism]
 concepts: [beta-oxidation, ketone bodies, fatty acid synthesis, urea cycle, amino acid catabolism, transamination]
 root_concepts: [lipid metabolism]
 index_roles: [guide]
@@ -66,6 +69,8 @@ dense fuel, why protein isn't a primary fuel) and to `medicine/`/`disease/`
 ---
 
 ## Beta-Oxidation — Burning Fat
+
+Fatty acid breakdown produces acetyl-CoA, which can feed into the citric acid cycle [@openstax-bio2e-7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways].
 
 Fatty acids are long hydrocarbon chains. **β-oxidation** dismantles them two carbons
 at a time, in the mitochondrial matrix, producing acetyl-CoA plus reducing power

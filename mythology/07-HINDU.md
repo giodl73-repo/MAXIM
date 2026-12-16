@@ -57,6 +57,8 @@ Hindu mythology is not a single tradition — it is the accumulated theological 
 
 ## The Vedic Pantheon (Early Layer)
 
+The opening hymn of the *Rigveda* invokes Agni in connection with the sacrificial rite [@myth-rigveda-agni].
+
 The oldest layer of Hindu mythology features devas (gods) strongly tied to natural forces:
 
 ```

@@ -99,6 +99,8 @@ specialized index are different instruments with different precision/recall prof
 
 ## Source Evaluation — Credibility as a Verdict
 
+The ACRL framework treats authority as contextual: which expertise matters depends on the information need and how the source will be used [@lis-acrl-framework].
+
 The hardest and most important competency. The old "CRAAP" checklist (Currency,
 Relevance, Authority, Accuracy, Purpose) treats a source in isolation — and research
 on how professional fact-checkers actually work showed that approach is weak against

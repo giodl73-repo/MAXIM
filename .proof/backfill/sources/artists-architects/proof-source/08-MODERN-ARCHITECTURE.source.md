@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MODERN-ARCHITECTURE.md or promote .proof/backfill/sources/artists-architects/proof-source/08-MODERN-ARCHITECTURE.source.md after review"
 proof_original: "08-MODERN-ARCHITECTURE.md"
+proof_repair_command: "proof backfill 08-MODERN-ARCHITECTURE.md --output-source .proof/backfill/sources/artists-architects/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Modern Architecture — Sullivan, Wright, Le Corbusier, Mies van der Rohe
 
 ## The Break with Classicism
+
+The Bauhaus links modern architecture to a school and a teaching
+practice. Its buildings at Dessau provide a documented case for
+comparing that pedagogy with built work.
+[@unescoBauhausArchitecture].
 
 Modern architecture emerged from a specific historical problem: industrialization produced new building types (factories, railway stations, office towers, apartment blocks) and new materials (cast iron, steel, reinforced concrete, plate glass) that had no classical precedent.
 

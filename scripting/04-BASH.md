@@ -25,6 +25,8 @@ updated: null
 
 ## Shell Landscape
 
+A Bash function normally executes in the current shell context without starting a new shell process [@scripting-source-04].
+
 ```
 Shell Family Tree and Deployment Context
 ─────────────────────────────────────────────────────────────────────

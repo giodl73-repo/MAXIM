@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CONSENSUS.md or promote .proof/backfill/sources/distributed-systems/proof-source/03-CONSENSUS.source.md after review"
 proof_original: "03-CONSENSUS.md"
+proof_repair_command: "proof backfill 03-CONSENSUS.md --output-source .proof/backfill/sources/distributed-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -185,7 +188,7 @@ RESULT: Normal-case operation requires only 1 round-trip to a quorum
 
 ## Raft: Understandable Consensus
 
-Diego Ongaro designed Raft (2014) specifically to be understandable — decomposing consensus into three relatively independent subproblems: leader election, log replication, and safety.
+Diego Ongaro and John Ousterhout presented Raft in 2014. They organized the protocol around leader election, log replication, and safety to make it easier to understand [@ongaro2014raft, §5].
 
 ### Structure
 

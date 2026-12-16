@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PROGRAM-ANALYSIS.md or promote .proof/backfill/sources/formal-methods/proof-source/06-PROGRAM-ANALYSIS.source.md after review"
 proof_original: "06-PROGRAM-ANALYSIS.md"
+proof_repair_command: "proof backfill 06-PROGRAM-ANALYSIS.md --output-source .proof/backfill/sources/formal-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -80,6 +83,8 @@ unifying essentially all static analysis. The tools range from fast approximate 
 ---
 
 ## Abstract Interpretation (Cousot & Cousot, 1977)
+
+Abstract interpretation connects the concrete semantics of a program to a more tractable abstract semantics. The approximation of fixpoints supports sound inferences about program behavior [@cousot-abstract-interpretation-1977].
 
 Abstract interpretation is the theoretical foundation for all sound static analysis.
 It gives a framework for over-approximating program semantics in a way that is

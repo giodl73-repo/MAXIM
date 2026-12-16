@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-EVOLUTION-GENETICS.md or promote .proof/backfill/sources/natural-sciences/proof-source/11-EVOLUTION-GENETICS.source.md after review"
 proof_original: "11-EVOLUTION-GENETICS.md"
+proof_repair_command: "proof backfill 11-EVOLUTION-GENETICS.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## The Big Picture
+
+Population genetics describes evolution through changes in allele frequencies over generations [@openstaxPopulationEvolution].
 
 ```
 LEVELS OF ANALYSIS:

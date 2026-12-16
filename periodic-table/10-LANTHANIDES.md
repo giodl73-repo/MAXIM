@@ -56,6 +56,8 @@ IONIC RADIUS TREND:
 
 ## The Lanthanide Contraction — Core Phenomenon
 
+The radii of trivalent lanthanide ions generally decrease across the series as 4f electrons incompletely screen the increasing nuclear charge [@pt-ou-lanthanides].
+
 ### Why 4f Orbitals Don't Shield
 
 ```

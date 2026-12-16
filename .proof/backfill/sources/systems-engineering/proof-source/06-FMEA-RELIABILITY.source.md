@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-FMEA-RELIABILITY.md or promote .proof/backfill/sources/systems-engineering/proof-source/06-FMEA-RELIABILITY.source.md after review"
 proof_original: "06-FMEA-RELIABILITY.md"
+proof_repair_command: "proof backfill 06-FMEA-RELIABILITY.md --output-source .proof/backfill/sources/systems-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # FMEA, Fault Trees, and Reliability Engineering
 
 ## The Big Picture
+
+FMEA starts with individual failure modes and traces their effects, while fault-tree analysis works backward from an undesired event [@systems-engineering-source-06].
 
 Reliability engineering quantifies the probability that a system will perform its required function for a specified time under stated conditions. FMEA and FTA are the two primary analytical tools: FMEA works bottom-up (what happens if this component fails?); FTA works top-down (what combinations of failures cause this bad outcome?).
 

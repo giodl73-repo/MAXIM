@@ -47,6 +47,8 @@ Materials and manufacturing processes are not background constraints on design -
 
 ## Material Selection: The Decision Framework
 
+Material selection begins by specifying what the component must do, which constraints it must meet, and which objectives the designer can trade off [@ashby-material-design-optimization].
+
 ### Material Properties That Drive Design Choice
 
 ```

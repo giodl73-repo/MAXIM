@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/environmental-engineering/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/environmental-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ Apply it to a treatment plant, a contaminant plume, an LCA inventory, a carbon a
 ---
 
 ## The Regulatory Backbone
+
+The U.S. Clean Water Act establishes a framework for surface water quality standards and generally requires a permit for point-source discharges of pollutants into navigable waters [@epa-clean-water-act-summary].
 
 Six federal statutes partition the field. Every practitioner needs to know which statute
 governs which medium and what the key mechanism is.

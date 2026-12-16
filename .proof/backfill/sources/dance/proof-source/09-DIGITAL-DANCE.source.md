@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DIGITAL-DANCE.md or promote .proof/backfill/sources/dance/proof-source/09-DIGITAL-DANCE.source.md after review"
 proof_original: "09-DIGITAL-DANCE.md"
+proof_repair_command: "proof backfill 09-DIGITAL-DANCE.md --output-source .proof/backfill/sources/dance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -49,6 +52,8 @@ Digital technology has transformed dance in three separate ways: documentation (
 ---
 
 ## Motion Capture: The Technical System
+
+In Cunningham’s *BIPED*, collaborators used captured dance movement to make digital animations that were projected onto a scrim in front of the live performers [@cunningham-trust-biped].
 
 Motion capture (MoCap) converts physical movement into digital 3D coordinate data. Understanding its mechanics is necessary for understanding what it can and cannot tell you about dance.
 

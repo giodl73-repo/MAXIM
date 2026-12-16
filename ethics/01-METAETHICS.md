@@ -48,6 +48,8 @@ updated: null
 
 ## Moral Realism
 
+Moral realists generally take moral claims to be capable of truth or falsity and hold that some are true. Realists can still disagree about what makes them true [@sep-moral-realism].
+
 ### Naturalism
 
 ```

@@ -4,7 +4,7 @@
   "registry_id": "maxim-partial-differential-equations-source-corpus",
   "fletches": [
     {
-      "id": "maxim.partial-differential-equations.source-corpus.pebble",
+      "id": "maxim.partial-differential-equations.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-partial-differential-equations-source-corpus",
+          "to": "maxim.partial-differential-equations.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-source-corpus.json",
             "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.partial-differential-equations.classification.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/01-CLASSIFICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.partial-differential-equations.first-order.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/02-FIRST-ORDER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.partial-differential-equations.wave-equation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/03-WAVE-EQUATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.partial-differential-equations.heat-equation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/04-HEAT-EQUATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.partial-differential-equations.laplace-poisson.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/05-LAPLACE-POISSON.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.partial-differential-equations.fourier-methods.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/06-FOURIER-METHODS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.partial-differential-equations.greens-functions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/07-GREENS-FUNCTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.partial-differential-equations.variational-weak.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/08-VARIATIONAL-WEAK.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.partial-differential-equations.numerical-pdes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/09-NUMERICAL-PDES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "partial-differential-equations",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
+          "to": "maxim.partial-differential-equations.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "partial-differential-equations",
             "guide": "partial-differential-equations/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.partial-differential-equations.overview.pebble",
+      "id": "maxim.partial-differential-equations.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.overview.view",
+          "to": "maxim.partial-differential-equations.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "partial-differential-equations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-overview.json",
-            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-partial-differential-equations-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
+          "to": "maxim.partial-differential-equations.classification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "partial-differential-equations",
             "guide": "partial-differential-equations/01-CLASSIFICATION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.partial-differential-equations.classification.pebble",
+      "id": "maxim.partial-differential-equations.classification.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.classification.view",
+          "to": "maxim.partial-differential-equations.classification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "partial-differential-equations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-classification.json",
-            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/01-CLASSIFICATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-partial-differential-equations-classification.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
+          "to": "maxim.partial-differential-equations.first-order.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "partial-differential-equations",
             "guide": "partial-differential-equations/02-FIRST-ORDER.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.partial-differential-equations.first-order.pebble",
+      "id": "maxim.partial-differential-equations.first-order.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.first-order.view",
+          "to": "maxim.partial-differential-equations.first-order.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "partial-differential-equations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-first-order.json",
-            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/02-FIRST-ORDER.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-partial-differential-equations-first-order.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
+          "to": "maxim.partial-differential-equations.wave-equation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "partial-differential-equations",
             "guide": "partial-differential-equations/03-WAVE-EQUATION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.partial-differential-equations.wave-equation.pebble",
+      "id": "maxim.partial-differential-equations.wave-equation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.wave-equation.view",
+          "to": "maxim.partial-differential-equations.wave-equation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "partial-differential-equations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-wave-equation.json",
-            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/03-WAVE-EQUATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-partial-differential-equations-wave-equation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
+          "to": "maxim.partial-differential-equations.heat-equation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "partial-differential-equations",
             "guide": "partial-differential-equations/04-HEAT-EQUATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.partial-differential-equations.heat-equation.pebble",
+      "id": "maxim.partial-differential-equations.heat-equation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.heat-equation.view",
+          "to": "maxim.partial-differential-equations.heat-equation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "partial-differential-equations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-heat-equation.json",
-            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/04-HEAT-EQUATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-partial-differential-equations-heat-equation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
+          "to": "maxim.partial-differential-equations.laplace-poisson.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "partial-differential-equations",
             "guide": "partial-differential-equations/05-LAPLACE-POISSON.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.partial-differential-equations.laplace-poisson.pebble",
+      "id": "maxim.partial-differential-equations.laplace-poisson.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.laplace-poisson.view",
+          "to": "maxim.partial-differential-equations.laplace-poisson.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "partial-differential-equations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-laplace-poisson.json",
-            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/05-LAPLACE-POISSON.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-partial-differential-equations-laplace-poisson.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
+          "to": "maxim.partial-differential-equations.fourier-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "partial-differential-equations",
             "guide": "partial-differential-equations/06-FOURIER-METHODS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.partial-differential-equations.fourier-methods.pebble",
+      "id": "maxim.partial-differential-equations.fourier-methods.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.fourier-methods.view",
+          "to": "maxim.partial-differential-equations.fourier-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "partial-differential-equations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-fourier-methods.json",
-            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/06-FOURIER-METHODS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-partial-differential-equations-fourier-methods.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
+          "to": "maxim.partial-differential-equations.greens-functions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "partial-differential-equations",
             "guide": "partial-differential-equations/07-GREENS-FUNCTIONS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.partial-differential-equations.greens-functions.pebble",
+      "id": "maxim.partial-differential-equations.greens-functions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.greens-functions.view",
+          "to": "maxim.partial-differential-equations.greens-functions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "partial-differential-equations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-greens-functions.json",
-            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/07-GREENS-FUNCTIONS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-partial-differential-equations-greens-functions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
+          "to": "maxim.partial-differential-equations.variational-weak.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "partial-differential-equations",
             "guide": "partial-differential-equations/08-VARIATIONAL-WEAK.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.partial-differential-equations.variational-weak.pebble",
+      "id": "maxim.partial-differential-equations.variational-weak.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.variational-weak.view",
+          "to": "maxim.partial-differential-equations.variational-weak.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "partial-differential-equations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-variational-weak.json",
-            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/08-VARIATIONAL-WEAK.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-partial-differential-equations-variational-weak.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
+          "to": "maxim.partial-differential-equations.numerical-pdes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "partial-differential-equations",
             "guide": "partial-differential-equations/09-NUMERICAL-PDES.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.partial-differential-equations.numerical-pdes.pebble",
+      "id": "maxim.partial-differential-equations.numerical-pdes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.partial-differential-equations.numerical-pdes.view",
+          "to": "maxim.partial-differential-equations.numerical-pdes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "partial-differential-equations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.partial-differential-equations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-partial-differential-equations-numerical-pdes.json",
-            "module": "partial-differential-equations",
+            "guide": "partial-differential-equations/09-NUMERICAL-PDES.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-partial-differential-equations-numerical-pdes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

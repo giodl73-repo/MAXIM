@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-GRAVITY-EM.md or promote .proof/backfill/sources/physics/proof-source/10-GRAVITY-EM.source.md after review"
 proof_original: "10-GRAVITY-EM.md"
+proof_repair_command: "proof backfill 10-GRAVITY-EM.md --output-source .proof/backfill/sources/physics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -115,6 +118,8 @@ The structure is identical to Maxwell — gradient, curl, wave equation, Poyntin
 ---
 
 ## 2. The Lense-Thirring Effect (Frame-Dragging)
+
+Gravity Probe B separated the frame-dragging precession due to Earth’s rotation from the geodetic precession. Its reported frame-dragging drift was −37.2 ± 7.2 milliarcseconds per year, against a predicted −39.2 [@gravityProbeBResults, abstract].
 
 ### 2.1 What It Is
 

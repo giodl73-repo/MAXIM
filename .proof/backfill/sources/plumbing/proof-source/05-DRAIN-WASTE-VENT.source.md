@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-DRAIN-WASTE-VENT.md or promote .proof/backfill/sources/plumbing/proof-source/05-DRAIN-WASTE-VENT.source.md after review"
 proof_original: "05-DRAIN-WASTE-VENT.md"
+proof_repair_command: "proof backfill 05-DRAIN-WASTE-VENT.md --output-source .proof/backfill/sources/plumbing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Drain, Waste & Vent (DWV)
 
 ## Gravity, Traps, P-Traps, Vent Stacks, AAVs
+
+Venting allows air to enter or leave the drainage system, limiting pressure differences that could disrupt a fixture trap's water seal [@plumbing-source-05].
 
 ## The Big Picture
 

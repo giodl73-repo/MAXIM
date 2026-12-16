@@ -67,6 +67,8 @@ dependency edges. A crate called "core" can be a framework; a crate called
 
 ## Discovery Funnel
 
+`cargo info` can show the available package metadata and features for a particular version. Record the version you evaluated so the comparison can be repeated [@cargoInfoCommand].
+
 Use broad signals only to create a candidate set, then switch to primary
 evidence.
 

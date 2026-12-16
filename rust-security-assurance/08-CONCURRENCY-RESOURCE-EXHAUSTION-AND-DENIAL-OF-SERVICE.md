@@ -68,6 +68,8 @@ Record the chosen `BuildHasher`, input trust, item cap, and target performance.
 
 ## Bounded Concurrency
 
+A bounded Tokio channel applies backpressure when its queue fills. Limit concurrently running work separately when consumers can move queued items into independent tasks [@tokioMpsc].
+
 The standard library provides a bounded synchronous channel:
 
 ```rust

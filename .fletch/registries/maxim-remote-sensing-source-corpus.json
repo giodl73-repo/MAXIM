@@ -4,7 +4,7 @@
   "registry_id": "maxim-remote-sensing-source-corpus",
   "fletches": [
     {
-      "id": "maxim.remote-sensing.source-corpus.pebble",
+      "id": "maxim.remote-sensing.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-remote-sensing-source-corpus",
+          "to": "maxim.remote-sensing.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-source-corpus.json",
             "module": "remote-sensing",
+            "guide": "remote-sensing/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.remote-sensing.em-spectrum.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "remote-sensing",
+            "guide": "remote-sensing/01-EM-SPECTRUM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.remote-sensing.passive-sensors.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "remote-sensing",
+            "guide": "remote-sensing/02-PASSIVE-SENSORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.remote-sensing.active-sensors-sar.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "remote-sensing",
+            "guide": "remote-sensing/03-ACTIVE-SENSORS-SAR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.remote-sensing.lidar.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "remote-sensing",
+            "guide": "remote-sensing/04-LIDAR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.remote-sensing.satellite-orbits.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "remote-sensing",
+            "guide": "remote-sensing/05-SATELLITE-ORBITS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.remote-sensing.image-processing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "remote-sensing",
+            "guide": "remote-sensing/06-IMAGE-PROCESSING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.remote-sensing.insar.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "remote-sensing",
+            "guide": "remote-sensing/07-INSAR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.remote-sensing.platforms.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "remote-sensing",
+            "guide": "remote-sensing/08-PLATFORMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.remote-sensing.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "remote-sensing",
+            "guide": "remote-sensing/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "remote-sensing",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
+          "to": "maxim.remote-sensing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "remote-sensing",
             "guide": "remote-sensing/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.remote-sensing.overview.pebble",
+      "id": "maxim.remote-sensing.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.overview.view",
+          "to": "maxim.remote-sensing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "remote-sensing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-overview.json",
-            "module": "remote-sensing",
+            "guide": "remote-sensing/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-remote-sensing-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
+          "to": "maxim.remote-sensing.em-spectrum.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "remote-sensing",
             "guide": "remote-sensing/01-EM-SPECTRUM.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.remote-sensing.em-spectrum.pebble",
+      "id": "maxim.remote-sensing.em-spectrum.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.em-spectrum.view",
+          "to": "maxim.remote-sensing.em-spectrum.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "remote-sensing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-em-spectrum.json",
-            "module": "remote-sensing",
+            "guide": "remote-sensing/01-EM-SPECTRUM.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-remote-sensing-em-spectrum.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
+          "to": "maxim.remote-sensing.passive-sensors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "remote-sensing",
             "guide": "remote-sensing/02-PASSIVE-SENSORS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.remote-sensing.passive-sensors.pebble",
+      "id": "maxim.remote-sensing.passive-sensors.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.passive-sensors.view",
+          "to": "maxim.remote-sensing.passive-sensors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "remote-sensing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-passive-sensors.json",
-            "module": "remote-sensing",
+            "guide": "remote-sensing/02-PASSIVE-SENSORS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-remote-sensing-passive-sensors.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
+          "to": "maxim.remote-sensing.active-sensors-sar.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "remote-sensing",
             "guide": "remote-sensing/03-ACTIVE-SENSORS-SAR.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.remote-sensing.active-sensors-sar.pebble",
+      "id": "maxim.remote-sensing.active-sensors-sar.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.active-sensors-sar.view",
+          "to": "maxim.remote-sensing.active-sensors-sar.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "remote-sensing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-active-sensors-sar.json",
-            "module": "remote-sensing",
+            "guide": "remote-sensing/03-ACTIVE-SENSORS-SAR.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-remote-sensing-active-sensors-sar.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
+          "to": "maxim.remote-sensing.lidar.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "remote-sensing",
             "guide": "remote-sensing/04-LIDAR.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.remote-sensing.lidar.pebble",
+      "id": "maxim.remote-sensing.lidar.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.lidar.view",
+          "to": "maxim.remote-sensing.lidar.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "remote-sensing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-lidar.json",
-            "module": "remote-sensing",
+            "guide": "remote-sensing/04-LIDAR.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-remote-sensing-lidar.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
+          "to": "maxim.remote-sensing.satellite-orbits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "remote-sensing",
             "guide": "remote-sensing/05-SATELLITE-ORBITS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.remote-sensing.satellite-orbits.pebble",
+      "id": "maxim.remote-sensing.satellite-orbits.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.satellite-orbits.view",
+          "to": "maxim.remote-sensing.satellite-orbits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "remote-sensing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-satellite-orbits.json",
-            "module": "remote-sensing",
+            "guide": "remote-sensing/05-SATELLITE-ORBITS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-remote-sensing-satellite-orbits.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
+          "to": "maxim.remote-sensing.image-processing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "remote-sensing",
             "guide": "remote-sensing/06-IMAGE-PROCESSING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.remote-sensing.image-processing.pebble",
+      "id": "maxim.remote-sensing.image-processing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.image-processing.view",
+          "to": "maxim.remote-sensing.image-processing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "remote-sensing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-image-processing.json",
-            "module": "remote-sensing",
+            "guide": "remote-sensing/06-IMAGE-PROCESSING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-remote-sensing-image-processing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
+          "to": "maxim.remote-sensing.insar.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "remote-sensing",
             "guide": "remote-sensing/07-INSAR.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.remote-sensing.insar.pebble",
+      "id": "maxim.remote-sensing.insar.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.insar.view",
+          "to": "maxim.remote-sensing.insar.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "remote-sensing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-insar.json",
-            "module": "remote-sensing",
+            "guide": "remote-sensing/07-INSAR.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-remote-sensing-insar.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
+          "to": "maxim.remote-sensing.platforms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "remote-sensing",
             "guide": "remote-sensing/08-PLATFORMS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.remote-sensing.platforms.pebble",
+      "id": "maxim.remote-sensing.platforms.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.platforms.view",
+          "to": "maxim.remote-sensing.platforms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "remote-sensing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-platforms.json",
-            "module": "remote-sensing",
+            "guide": "remote-sensing/08-PLATFORMS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-remote-sensing-platforms.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
+          "to": "maxim.remote-sensing.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "remote-sensing",
             "guide": "remote-sensing/09-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.remote-sensing.applications.pebble",
+      "id": "maxim.remote-sensing.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.remote-sensing.applications.view",
+          "to": "maxim.remote-sensing.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "remote-sensing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.remote-sensing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-remote-sensing-applications.json",
-            "module": "remote-sensing",
+            "guide": "remote-sensing/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-remote-sensing-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

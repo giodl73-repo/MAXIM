@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CANONICAL.md or promote .proof/backfill/sources/statistical-mechanics/proof-source/03-CANONICAL.source.md after review"
 proof_original: "03-CANONICAL.md"
+proof_repair_command: "proof backfill 03-CANONICAL.md --output-source .proof/backfill/sources/statistical-mechanics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Canonical Ensemble
 
 ## The Big Picture
+
+The canonical partition function normalizes the Boltzmann weights and determines the Helmholtz free energy [@statistical-mechanics-source-00].
 
 The canonical ensemble describes a system at fixed temperature T — in thermal contact with
 a large heat reservoir. Unlike the microcanonical ensemble (fixed E), energy fluctuates and

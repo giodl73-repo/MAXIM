@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "ascii_table_candidate",
-      "line": 254,
+      "line": 256,
       "heading_context": "## Parser Generators",
       "confidence": "candidate",
       "text": "   LALR(1) generators                  LL / PEG / GLR generators\n   ==================                  =========================\n   +--------+  +--------+              +--------+  +-----------+\n   | yacc   |  | bison  |              | ANTLR  |  | tree-     |\n   | (1975) |  | (GNU)  |              | (LL*)  |  | sitter    |\n   +--------+  +--------+              +--------+  | (GLR-ish, |\n   +--------+                          +--------+  |  incrmntl)|\n   | menhir |  (LR(1)/LALR, OCaml)     | PEG.js |  +-----------+\n   +--------+                          | / pest |  +-----------+\n   Used by: GCC (historically),        | (PEG)  |  | Earley    |\n   many C compilers, SQL parsers.      +--------+  | (any CFG) |\n                                                   +-----------+",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "diagram_like",
-      "line": 290,
+      "line": 292,
       "heading_context": "## Error Recovery — The Hard Part of Real Parsers",
       "confidence": "candidate",
       "text": "  PANIC-MODE recovery (most common):\n    On error, SKIP tokens until you hit a \"synchronizing\" token\n    (`;`, `}`, `end`), then resume. Crude but robust.\n\n       int x = = 5 ;  void f() ...\n              ^ error here; skip to `;`, resume at `void`.\n\n  PHRASE-LEVEL: insert/delete/replace a single token to repair locally\n    (\"inserted missing ';'\"). Good messages, can cascade if wrong.\n\n  ERROR PRODUCTIONS: add grammar rules for COMMON mistakes\n    stmt -> error ;          # bison's `error` token\n    Lets the grammar \"expect\" malformed input and recover gracefully.\n\n  GLR / tree-sitter: keep MULTIPLE parse possibilities alive; on error,\n    the surviving parse is often the intended one. This is why IDEs use\n    tree-sitter -- a single typo doesn't blank the whole syntax tree.",

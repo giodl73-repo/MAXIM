@@ -57,6 +57,8 @@ IMPERIALISM — THEORETICAL LANDSCAPE
 
 ## Economic Theories of Imperialism
 
+Hobson argued that unequal income distribution and limited domestic consumption encouraged investors to seek profitable outlets abroad [@phist-hobson-imperialism].
+
 ### Hobson: Finance Capital and Underconsumption
 
 J.A. Hobson (*Imperialism: A Study*, 1902) developed the foundational economic theory.

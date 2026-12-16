@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-EVENT-DRIVEN-AND-MESSAGING-APPLICATION.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/07-EVENT-DRIVEN-AND-MESSAGING-APPLICATION.source.md after review"
 proof_original: "07-EVENT-DRIVEN-AND-MESSAGING-APPLICATION.md"
+proof_repair_command: "proof backfill 07-EVENT-DRIVEN-AND-MESSAGING-APPLICATION.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/07-EVENT-DRIVEN-AND-MESSAGING-APPLICATION.md
 canonical_path: rust-application-blueprints/07-EVENT-DRIVEN-AND-MESSAGING-APPLICATION.md
-backsource_ids: [proof-backfill:rust-application-blueprints:07-event-driven-and-messaging-application]
+backsource_ids: [proof-backfill:rust-application-blueprints:07-event-driven-and-messaging-application, git-history:rust-application-blueprints:07-event-driven-and-messaging-application]
 concepts: [event-driven architecture, command, event, outbox, inbox, schema evolution, projection, saga]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -83,6 +86,8 @@ cohort, but wire compatibility must also be tested with serialized fixtures.
 Consumers outside the workspace do not receive a Rust type update atomically.
 
 ## Message Semantics and Authority
+
+CloudEvents 1.0.2 requires the combination of `source` and `id` to identify a distinct event. Use both fields when applying that identity rule across multiple producers [@cloudEvents102].
 
 | Message kind | Naming | Authority |
 |--------------|--------|-----------|

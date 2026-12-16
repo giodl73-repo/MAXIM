@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-ADVANCED-POLYMERS.md or promote .proof/backfill/sources/plastics-polymers/proof-source/09-ADVANCED-POLYMERS.source.md after review"
 proof_original: "09-ADVANCED-POLYMERS.md"
+proof_repair_command: "proof backfill 09-ADVANCED-POLYMERS.md --output-source .proof/backfill/sources/plastics-polymers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -49,6 +52,8 @@ updated: null
 ---
 
 ## PEEK (Polyether Ether Ketone)
+
+PEEK is a semicrystalline thermoplastic, and published properties should be tied to a specific grade and test method [@plast-victrex-peek].
 
 The benchmark high-performance thermoplastic. Continuous service to 250°C;
 short-term to 300°C. Can be melt-processed (Tm = 343°C).

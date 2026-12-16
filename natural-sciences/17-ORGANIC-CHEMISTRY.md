@@ -21,6 +21,8 @@ updated: null
 
 ## Functional Groups, Reaction Mechanisms, Stereochemistry, Synthesis
 
+A functional group is a structural feature that gives an organic molecule characteristic chemical behavior [@ns-os-functional].
+
 ---
 
 ## Big Picture: Carbon's Uniqueness

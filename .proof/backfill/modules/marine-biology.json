@@ -39,9 +39,10 @@
       "marine-biology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-marine-biology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-marine-biology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-marine-biology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-marine-biology-source-corpus.mdport.json",
+    "mdport_pack_sections": 122,
     "guide_packs": [
       ".mdport/packs/maxim-marine-biology-overview.mdport.json",
       ".mdport/packs/maxim-marine-biology-ocean-zones.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-marine-biology-marine-ecology.mdport.json",
       ".mdport/packs/maxim-marine-biology-conservation.mdport.json"
     ],
+    "guide_pack_sections": {
+      "marine-biology/00-OVERVIEW.md": 10,
+      "marine-biology/01-OCEAN-ZONES.md": 13,
+      "marine-biology/02-MARINE-ORGANISMS.md": 19,
+      "marine-biology/03-CORAL-REEFS.md": 11,
+      "marine-biology/04-OPEN-OCEAN.md": 11,
+      "marine-biology/05-DEEP-SEA.md": 11,
+      "marine-biology/06-CHEMOSYNTHESIS.md": 10,
+      "marine-biology/07-BIOLUMINESCENCE.md": 11,
+      "marine-biology/08-MARINE-ECOLOGY.md": 13,
+      "marine-biology/09-CONSERVATION.md": 13
+    },
     "fletch_registry": ".fletch/registries/maxim-marine-biology-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

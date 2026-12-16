@@ -56,6 +56,8 @@ return. The actor-critic column is where the field actually lives.
 
 ## Why Policy Gradients At All?
 
+Policy-gradient methods optimize the parameters of a policy directly using estimates of the gradient of expected return [@rl-source-06].
+
 ```
 +------------------------------------------------------------------+
 |  ADVANTAGE OF DIRECT POLICY OPTIMIZATION                         |

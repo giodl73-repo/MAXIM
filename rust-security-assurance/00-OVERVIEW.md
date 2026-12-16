@@ -83,6 +83,8 @@ property nor a substitute for an assurance argument.
 
 ## Assurance Is a Chain of Scoped Claims
 
+NIST's Secure Software Development Framework organizes practices around preparing the organization, protecting software, producing well-secured software, and responding to vulnerabilities. Use evidence from each area when assessing a release [@nistSsdf11].
+
 ```
 CLAIM
   "Untrusted messages cannot cause memory corruption or unbounded work."

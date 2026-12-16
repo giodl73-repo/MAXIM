@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SHIPBUILDING.md or promote .proof/backfill/sources/naval-architecture/proof-source/07-SHIPBUILDING.source.md after review"
 proof_original: "07-SHIPBUILDING.md"
+proof_repair_command: "proof backfill 07-SHIPBUILDING.md --output-source .proof/backfill/sources/naval-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ weld done overhead, 30 m up, joining two blocks.
 ---
 
 ## Layer 1: Why Block Construction Won
+
+Block construction lets shipbuilders install some equipment and systems in separate sections before joining the sections into the hull [@nav-gao-commercial].
 
 Before ~1940, ships were built keel-up on a slipway: lay the keel, erect frames, hang plates,
 launch the bare hull, then spend a year outfitting the floating shell with engines and

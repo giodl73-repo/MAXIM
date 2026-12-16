@@ -53,6 +53,8 @@ explain why ACEs (adverse childhood experiences) shorten life expectancy.
 
 ## Section 1: Stress Response Physiology
 
+In the hypothalamic–pituitary–adrenal response, the pituitary releases ACTH, which stimulates cortisol secretion by the adrenal cortex [@psych-endotext-stress].
+
 ```
   TWO SYSTEMS — DIFFERENT TIMESCALES:
   ┌────────────────────────────────────────────────────────────────┐

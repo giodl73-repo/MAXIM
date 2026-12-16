@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-crate-ecosystem/06-lockfiles-reproducibility-update-policy.source-record.md
 canonical_path: .proof/backfill/sources/rust-crate-ecosystem/06-lockfiles-reproducibility-update-policy.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-crate-ecosystem:06-lockfiles-reproducibility-update-policy]
 concepts: [Cargo.lock, reproducible builds, cargo update, dependency policy, locked builds]
 root_concepts: [Cargo.lock]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `6` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

@@ -71,6 +71,8 @@ Igneous rocks record the cooling history of melts. The entire compositional rang
 
 ## Bowen's Reaction Series — Crystallization Order
 
+Bowen's series describes a typical order of crystallization as magma cools. The minerals that can form also depend on the composition of the melt [@earleCrystallization].
+
 N.L. Bowen (1922) experimentally determined the order minerals crystallize as basaltic magma cools:
 
 ```

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-production-engineering/00-overview.source-record.md
 canonical_path: .proof/backfill/sources/rust-production-engineering/00-overview.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-production-engineering:00-overview]
 concepts: [rust production engineering, operability, reliability, deployment, observability, release gates, reading paths]
 root_concepts: [rust production engineering]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

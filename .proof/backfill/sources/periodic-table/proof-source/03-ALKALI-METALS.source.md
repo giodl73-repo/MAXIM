@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ALKALI-METALS.md or promote .proof/backfill/sources/periodic-table/proof-source/03-ALKALI-METALS.source.md after review"
 proof_original: "03-ALKALI-METALS.md"
+proof_repair_command: "proof backfill 03-ALKALI-METALS.md --output-source .proof/backfill/sources/periodic-table/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Alkali Metals (Group 1) — Li, Na, K, Rb, Cs, Fr
 
 ## The Big Picture
+
+Neutral alkali-metal atoms have one electron in their outermost s subshell [@pt-os-electronic].
 
 Group 1 is the most reactive column of metals. Each member has exactly **one valence electron**
 in an ns¹ configuration — one electron it desperately wants to lose.

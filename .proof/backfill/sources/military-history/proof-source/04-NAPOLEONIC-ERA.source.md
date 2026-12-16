@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-NAPOLEONIC-ERA.md or promote .proof/backfill/sources/military-history/proof-source/04-NAPOLEONIC-ERA.source.md after review"
 proof_original: "04-NAPOLEONIC-ERA.md"
+proof_repair_command: "proof backfill 04-NAPOLEONIC-ERA.md --output-source .proof/backfill/sources/military-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Napoleonic Era: Corps System, Operational Art, and Mass Armies
 
 ## The Big Picture: The Napoleonic Military Revolution
+
+Napoleon's defeat at Waterloo on 18 June 1815 ended his return to power [@military-history-source-04].
 
 ```
 +------------------------------------------------------------------+

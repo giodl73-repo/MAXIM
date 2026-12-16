@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-ETHICS-CONSENT-CAPACITY.md or promote .proof/backfill/sources/clinical-medicine/proof-source/10-ETHICS-CONSENT-CAPACITY.source.md after review"
 proof_original: "10-ETHICS-CONSENT-CAPACITY.md"
+proof_repair_command: "proof backfill 10-ETHICS-CONSENT-CAPACITY.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/10-ETHICS-CONSENT-CAPACITY.md
 canonical_path: clinical-medicine/10-ETHICS-CONSENT-CAPACITY.md
-backsource_ids: [proof-backfill:clinical-medicine:10-ethics-consent-capacity]
+backsource_ids: [proof-backfill:clinical-medicine:10-ethics-consent-capacity, git-history:clinical-medicine:10-ethics-consent-capacity]
 concepts: [bioethics, informed-consent, decision-making-capacity, surrogate-decision-making, confidentiality, justice]
 root_concepts: [clinical-ethics]
 index_roles: [guide, root-concept]
@@ -55,6 +58,8 @@ dated; standards differ by jurisdiction and culture.*
 ---
 
 ## The Big Picture: Ethics Is Constraint Resolution, Not a Rulebook
+
+Assessing decision-making capacity involves checking whether the patient understands the information, appreciates the consequences, can reason about the options, and can communicate a choice [@clinical-medicine-source-10].
 
 The novice model is "follow the ethical rule." The expert model recognizes that the bedside is a
 **multi-constraint problem with no single objective**: four principles that routinely conflict,

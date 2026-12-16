@@ -49,6 +49,8 @@ Celtic mythology survives almost entirely through manuscripts written by **Chris
 
 ## Irish Mythology — The Mythological Cycle
 
+The medieval Irish *Cath Maige Tuired* recounts a battle between the Tuatha Dé Danann and the Fomorians [@myth-celt-tuired].
+
 The Mythological Cycle tells the pre-history of Ireland through five successive invasions (Lebor Gabála Érenn, "Book of Invasions"):
 
 ```

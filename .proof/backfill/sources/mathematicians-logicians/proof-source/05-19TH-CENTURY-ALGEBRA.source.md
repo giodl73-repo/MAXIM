@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-19TH-CENTURY-ALGEBRA.md or promote .proof/backfill/sources/mathematicians-logicians/proof-source/05-19TH-CENTURY-ALGEBRA.source.md after review"
 proof_original: "05-19TH-CENTURY-ALGEBRA.md"
+proof_repair_command: "proof backfill 05-19TH-CENTURY-ALGEBRA.md --output-source .proof/backfill/sources/mathematicians-logicians/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ The progression: equation → group → abstract algebra → category theory
 ---
 
 ## Évariste Galois (1811–1832)
+
+Galois connected the question of whether a polynomial equation is solvable by radicals to the structure of a group of permutations of its roots [@mathbio-galois].
 
 ### Who He Was
 

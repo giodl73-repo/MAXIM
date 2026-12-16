@@ -4,7 +4,7 @@
   "registry_id": "maxim-chemists-naturalists-source-corpus",
   "fletches": [
     {
-      "id": "maxim.chemists-naturalists.source-corpus.pebble",
+      "id": "maxim.chemists-naturalists.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-chemists-naturalists-source-corpus",
+          "to": "maxim.chemists-naturalists.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-source-corpus.json",
             "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemists-naturalists.early-naturalists.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/01-EARLY-NATURALISTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemists-naturalists.chemical-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/02-CHEMICAL-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemists-naturalists.atomic-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/03-ATOMIC-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemists-naturalists.organic-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/04-ORGANIC-CHEMISTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemists-naturalists.periodic-table.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/05-PERIODIC-TABLE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemists-naturalists.physical-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/06-PHYSICAL-CHEMISTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemists-naturalists.evolution-naturalists.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/07-EVOLUTION-NATURALISTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemists-naturalists.exploration-naturalists.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/08-EXPLORATION-NATURALISTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemists-naturalists.20th-century-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/09-20TH-CENTURY-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "chemists-naturalists",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
+          "to": "maxim.chemists-naturalists.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemists-naturalists",
             "guide": "chemists-naturalists/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.chemists-naturalists.overview.pebble",
+      "id": "maxim.chemists-naturalists.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.overview.view",
+          "to": "maxim.chemists-naturalists.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemists-naturalists",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-overview.json",
-            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemists-naturalists-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
+          "to": "maxim.chemists-naturalists.early-naturalists.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemists-naturalists",
             "guide": "chemists-naturalists/01-EARLY-NATURALISTS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.chemists-naturalists.early-naturalists.pebble",
+      "id": "maxim.chemists-naturalists.early-naturalists.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.early-naturalists.view",
+          "to": "maxim.chemists-naturalists.early-naturalists.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemists-naturalists",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-early-naturalists.json",
-            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/01-EARLY-NATURALISTS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemists-naturalists-early-naturalists.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
+          "to": "maxim.chemists-naturalists.chemical-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemists-naturalists",
             "guide": "chemists-naturalists/02-CHEMICAL-REVOLUTION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.chemists-naturalists.chemical-revolution.pebble",
+      "id": "maxim.chemists-naturalists.chemical-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.chemical-revolution.view",
+          "to": "maxim.chemists-naturalists.chemical-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemists-naturalists",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-chemical-revolution.json",
-            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/02-CHEMICAL-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemists-naturalists-chemical-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
+          "to": "maxim.chemists-naturalists.atomic-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemists-naturalists",
             "guide": "chemists-naturalists/03-ATOMIC-THEORY.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.chemists-naturalists.atomic-theory.pebble",
+      "id": "maxim.chemists-naturalists.atomic-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.atomic-theory.view",
+          "to": "maxim.chemists-naturalists.atomic-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemists-naturalists",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-atomic-theory.json",
-            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/03-ATOMIC-THEORY.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemists-naturalists-atomic-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
+          "to": "maxim.chemists-naturalists.organic-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemists-naturalists",
             "guide": "chemists-naturalists/04-ORGANIC-CHEMISTRY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.chemists-naturalists.organic-chemistry.pebble",
+      "id": "maxim.chemists-naturalists.organic-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.organic-chemistry.view",
+          "to": "maxim.chemists-naturalists.organic-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemists-naturalists",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-organic-chemistry.json",
-            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/04-ORGANIC-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemists-naturalists-organic-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
+          "to": "maxim.chemists-naturalists.periodic-table.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemists-naturalists",
             "guide": "chemists-naturalists/05-PERIODIC-TABLE.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.chemists-naturalists.periodic-table.pebble",
+      "id": "maxim.chemists-naturalists.periodic-table.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.periodic-table.view",
+          "to": "maxim.chemists-naturalists.periodic-table.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemists-naturalists",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-periodic-table.json",
-            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/05-PERIODIC-TABLE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemists-naturalists-periodic-table.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
+          "to": "maxim.chemists-naturalists.physical-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemists-naturalists",
             "guide": "chemists-naturalists/06-PHYSICAL-CHEMISTRY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.chemists-naturalists.physical-chemistry.pebble",
+      "id": "maxim.chemists-naturalists.physical-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.physical-chemistry.view",
+          "to": "maxim.chemists-naturalists.physical-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemists-naturalists",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-physical-chemistry.json",
-            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/06-PHYSICAL-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemists-naturalists-physical-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
+          "to": "maxim.chemists-naturalists.evolution-naturalists.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemists-naturalists",
             "guide": "chemists-naturalists/07-EVOLUTION-NATURALISTS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.chemists-naturalists.evolution-naturalists.pebble",
+      "id": "maxim.chemists-naturalists.evolution-naturalists.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.evolution-naturalists.view",
+          "to": "maxim.chemists-naturalists.evolution-naturalists.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemists-naturalists",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-evolution-naturalists.json",
-            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/07-EVOLUTION-NATURALISTS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemists-naturalists-evolution-naturalists.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
+          "to": "maxim.chemists-naturalists.exploration-naturalists.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemists-naturalists",
             "guide": "chemists-naturalists/08-EXPLORATION-NATURALISTS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.chemists-naturalists.exploration-naturalists.pebble",
+      "id": "maxim.chemists-naturalists.exploration-naturalists.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.exploration-naturalists.view",
+          "to": "maxim.chemists-naturalists.exploration-naturalists.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemists-naturalists",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-exploration-naturalists.json",
-            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/08-EXPLORATION-NATURALISTS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemists-naturalists-exploration-naturalists.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
+          "to": "maxim.chemists-naturalists.20th-century-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemists-naturalists",
             "guide": "chemists-naturalists/09-20TH-CENTURY-CHEMISTRY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.chemists-naturalists.20th-century-chemistry.pebble",
+      "id": "maxim.chemists-naturalists.20th-century-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemists-naturalists.20th-century-chemistry.view",
+          "to": "maxim.chemists-naturalists.20th-century-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemists-naturalists",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemists-naturalists.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemists-naturalists-20th-century-chemistry.json",
-            "module": "chemists-naturalists",
+            "guide": "chemists-naturalists/09-20TH-CENTURY-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemists-naturalists-20th-century-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -21,6 +21,8 @@ updated: null
 
 ## Flat Pattern, Draping, Grading — From Body to Blueprint
 
+A dart lets a flat fabric piece take on a three-dimensional shape when sewn [@textiles-source-10].
+
 ## The Big Picture
 
 ```

@@ -100,6 +100,8 @@ NITROGEN BALANCE:
 
 ## The 20 Amino Acids
 
+Nine amino acids are considered essential in human nutrition because the body must obtain them from food [@nut-medline-amino].
+
 ```
 AMINO ACID CLASSIFICATION:
 

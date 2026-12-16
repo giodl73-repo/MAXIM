@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Pharmacokinetics concerns how drug exposure changes over time, while pharmacodynamics concerns how that exposure produces biological effects [@medicine-source-00].
+
 Pharmacology is the science of how drugs interact with biological systems — where "drug" means any chemical that alters a biological process. It bridges chemistry, physiology, and medicine.
 
 ```

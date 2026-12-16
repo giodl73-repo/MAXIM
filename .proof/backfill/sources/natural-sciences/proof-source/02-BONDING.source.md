@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BONDING.md or promote .proof/backfill/sources/natural-sciences/proof-source/02-BONDING.source.md after review"
 proof_original: "02-BONDING.md"
+proof_repair_command: "proof backfill 02-BONDING.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## The Big Picture
+
+Ionic compounds are held together by electrostatic attraction between oppositely charged ions [@ns-os-ionic].
 
 ```
 WHAT HOLDS ATOMS TOGETHER?

@@ -25,6 +25,8 @@ updated: null
 
 ## The Big Picture: Contract Law Landscape
 
+Article 2 of the model UCC applies to transactions in goods, subject to the scope limits in section 2-102 [@law-ucc-article2]. For a specific transaction, consult the applicable state's enactment.
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                       CONTRACT LAW FRAMEWORK                             │

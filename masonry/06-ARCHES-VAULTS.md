@@ -51,6 +51,8 @@ THE ARCH LOGIC
 
 ## Thrust Line Theory (Hooke 1675)
 
+In the idealized no-tension model, an arch can sustain a load through compression if an equilibrium thrust line can be found within its thickness [@mas-thrust-line].
+
 Robert Hooke's anagram (1675), revealed posthumously: "Ut pendet continuum flexile, sic stabit contiguum rigidum inversum" — As hangs the flexible line, so but inverted stands the rigid arch.
 
 ```

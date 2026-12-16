@@ -39,9 +39,10 @@
       "acoustics/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-acoustics-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-acoustics-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-acoustics-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-acoustics-source-corpus.mdport.json",
+    "mdport_pack_sections": 122,
     "guide_packs": [
       ".mdport/packs/maxim-acoustics-overview.mdport.json",
       ".mdport/packs/maxim-acoustics-wave-physics.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-acoustics-ultrasound.mdport.json",
       ".mdport/packs/maxim-acoustics-noise-vibration.mdport.json"
     ],
+    "guide_pack_sections": {
+      "acoustics/00-OVERVIEW.md": 10,
+      "acoustics/01-WAVE-PHYSICS.md": 11,
+      "acoustics/02-PSYCHOACOUSTICS.md": 11,
+      "acoustics/03-ROOM-ACOUSTICS.md": 12,
+      "acoustics/04-ARCHITECTURAL-ACOUSTICS.md": 15,
+      "acoustics/05-MUSICAL-ACOUSTICS.md": 11,
+      "acoustics/06-ELECTROACOUSTICS.md": 13,
+      "acoustics/07-UNDERWATER-ACOUSTICS.md": 13,
+      "acoustics/08-ULTRASOUND.md": 14,
+      "acoustics/09-NOISE-VIBRATION.md": 12
+    },
     "fletch_registry": ".fletch/registries/maxim-acoustics-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

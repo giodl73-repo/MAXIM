@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LAGRANGIAN-MECHANICS.md or promote .proof/backfill/sources/variational-calculus/proof-source/04-LAGRANGIAN-MECHANICS.source.md after review"
 proof_original: "04-LAGRANGIAN-MECHANICS.md"
+proof_repair_command: "proof backfill 04-LAGRANGIAN-MECHANICS.md --output-source .proof/backfill/sources/variational-calculus/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Lagrangian Mechanics
 
 ## The Big Picture
+
+Hamilton's principle makes the action stationary under variations
+that fix the endpoint configurations and times. The Euler–Lagrange
+equations describe the resulting equations of motion
+[@liberzonVariationalControl, §2.4.2].
 
 Lagrangian mechanics reformulates Newtonian mechanics using the **principle of stationary
 action**. It is more powerful than F=ma: it works in any coordinate system, handles

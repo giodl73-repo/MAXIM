@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Transportation benefit-cost analysis can compare investment costs with effects such as travel-time savings and safety improvements [@transportation-source-08].
+
 Transportation economics is applied welfare economics and industrial organization. The core questions: how much to invest (CBA), how to price (externalities and marginal cost), who should own and operate (natural monopoly theory), and how markets behave when competition is feasible. These questions apply directly to cloud infrastructure investment — the same NPV machinery evaluates a highway as evaluates an Azure data center expansion.
 
 ```

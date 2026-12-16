@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Early cleavage divides the zygote into smaller cells called blastomeres [@openstax-embryonic-development].
+
 The first developmental events — fertilization, cleavage, and blastulation — transform a single diploid cell into a multicellular structure with its first differentiated cell populations. The key transitions: activation of the embryonic genome, establishment of embryonic vs extraembryonic lineages, and formation of the pluripotent inner cell mass.
 
 ```

@@ -69,6 +69,8 @@ ELECTRONICS FIELD MAP
 
 ## Signal Chain: The Unifying Architecture
 
+In a multiplexed sensor acquisition system, a multiplexer selects an input channel and an amplifier buffers the selected analog signal before conversion [@adi-sar-multiplexed].
+
 Almost every electronics system is a signal chain — data flows left to right
 through conditioning, conversion, and processing stages.
 

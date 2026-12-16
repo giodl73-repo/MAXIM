@@ -125,6 +125,8 @@ AERIAL PHOTOGRAPHY:
 
 ## Excavation Techniques
 
+Record where each artifact was found and which layer or feature contained it. Those associations help distinguish objects deposited together from later intrusions [@npsArchContext].
+
 ### Open-Area Excavation
 
 ```

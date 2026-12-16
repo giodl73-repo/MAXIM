@@ -4,7 +4,7 @@
   "registry_id": "maxim-accounting-source-corpus",
   "fletches": [
     {
-      "id": "maxim.accounting.source-corpus.pebble",
+      "id": "maxim.accounting.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-accounting-source-corpus",
+          "to": "maxim.accounting.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-source-corpus.json",
             "module": "accounting",
+            "guide": "accounting/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.accounting.double-entry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "accounting",
+            "guide": "accounting/01-DOUBLE-ENTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.accounting.balance-sheet.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "accounting",
+            "guide": "accounting/02-BALANCE-SHEET.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.accounting.income-statement.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "accounting",
+            "guide": "accounting/03-INCOME-STATEMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.accounting.cash-flow-statement.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "accounting",
+            "guide": "accounting/04-CASH-FLOW-STATEMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.accounting.accrual-vs-cash.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "accounting",
+            "guide": "accounting/05-ACCRUAL-VS-CASH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.accounting.cost-accounting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "accounting",
+            "guide": "accounting/06-COST-ACCOUNTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.accounting.managerial-accounting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "accounting",
+            "guide": "accounting/07-MANAGERIAL-ACCOUNTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.accounting.financial-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "accounting",
+            "guide": "accounting/08-FINANCIAL-ANALYSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.accounting.audit-and-controls.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "accounting",
+            "guide": "accounting/09-AUDIT-AND-CONTROLS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "accounting",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.source-corpus.pebble",
+          "to": "maxim.accounting.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "accounting",
             "guide": "accounting/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.accounting.overview.pebble",
+      "id": "maxim.accounting.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.overview.view",
+          "to": "maxim.accounting.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "accounting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.accounting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-overview.json",
-            "module": "accounting",
+            "guide": "accounting/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-accounting-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.source-corpus.pebble",
+          "to": "maxim.accounting.double-entry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "accounting",
             "guide": "accounting/01-DOUBLE-ENTRY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.accounting.double-entry.pebble",
+      "id": "maxim.accounting.double-entry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.double-entry.view",
+          "to": "maxim.accounting.double-entry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "accounting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.accounting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-double-entry.json",
-            "module": "accounting",
+            "guide": "accounting/01-DOUBLE-ENTRY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-accounting-double-entry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.source-corpus.pebble",
+          "to": "maxim.accounting.balance-sheet.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "accounting",
             "guide": "accounting/02-BALANCE-SHEET.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.accounting.balance-sheet.pebble",
+      "id": "maxim.accounting.balance-sheet.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.balance-sheet.view",
+          "to": "maxim.accounting.balance-sheet.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "accounting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.accounting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-balance-sheet.json",
-            "module": "accounting",
+            "guide": "accounting/02-BALANCE-SHEET.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-accounting-balance-sheet.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.source-corpus.pebble",
+          "to": "maxim.accounting.income-statement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "accounting",
             "guide": "accounting/03-INCOME-STATEMENT.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.accounting.income-statement.pebble",
+      "id": "maxim.accounting.income-statement.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.income-statement.view",
+          "to": "maxim.accounting.income-statement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "accounting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.accounting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-income-statement.json",
-            "module": "accounting",
+            "guide": "accounting/03-INCOME-STATEMENT.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-accounting-income-statement.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.source-corpus.pebble",
+          "to": "maxim.accounting.cash-flow-statement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "accounting",
             "guide": "accounting/04-CASH-FLOW-STATEMENT.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.accounting.cash-flow-statement.pebble",
+      "id": "maxim.accounting.cash-flow-statement.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.cash-flow-statement.view",
+          "to": "maxim.accounting.cash-flow-statement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "accounting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.accounting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-cash-flow-statement.json",
-            "module": "accounting",
+            "guide": "accounting/04-CASH-FLOW-STATEMENT.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-accounting-cash-flow-statement.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.source-corpus.pebble",
+          "to": "maxim.accounting.accrual-vs-cash.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "accounting",
             "guide": "accounting/05-ACCRUAL-VS-CASH.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.accounting.accrual-vs-cash.pebble",
+      "id": "maxim.accounting.accrual-vs-cash.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.accrual-vs-cash.view",
+          "to": "maxim.accounting.accrual-vs-cash.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "accounting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.accounting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-accrual-vs-cash.json",
-            "module": "accounting",
+            "guide": "accounting/05-ACCRUAL-VS-CASH.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-accounting-accrual-vs-cash.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.source-corpus.pebble",
+          "to": "maxim.accounting.cost-accounting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "accounting",
             "guide": "accounting/06-COST-ACCOUNTING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.accounting.cost-accounting.pebble",
+      "id": "maxim.accounting.cost-accounting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.cost-accounting.view",
+          "to": "maxim.accounting.cost-accounting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "accounting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.accounting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-cost-accounting.json",
-            "module": "accounting",
+            "guide": "accounting/06-COST-ACCOUNTING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-accounting-cost-accounting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.source-corpus.pebble",
+          "to": "maxim.accounting.managerial-accounting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "accounting",
             "guide": "accounting/07-MANAGERIAL-ACCOUNTING.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.accounting.managerial-accounting.pebble",
+      "id": "maxim.accounting.managerial-accounting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.managerial-accounting.view",
+          "to": "maxim.accounting.managerial-accounting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "accounting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.accounting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-managerial-accounting.json",
-            "module": "accounting",
+            "guide": "accounting/07-MANAGERIAL-ACCOUNTING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-accounting-managerial-accounting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.source-corpus.pebble",
+          "to": "maxim.accounting.financial-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "accounting",
             "guide": "accounting/08-FINANCIAL-ANALYSIS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.accounting.financial-analysis.pebble",
+      "id": "maxim.accounting.financial-analysis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.financial-analysis.view",
+          "to": "maxim.accounting.financial-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "accounting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.accounting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-financial-analysis.json",
-            "module": "accounting",
+            "guide": "accounting/08-FINANCIAL-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-accounting-financial-analysis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.source-corpus.pebble",
+          "to": "maxim.accounting.audit-and-controls.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "accounting",
             "guide": "accounting/09-AUDIT-AND-CONTROLS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.accounting.audit-and-controls.pebble",
+      "id": "maxim.accounting.audit-and-controls.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.accounting.audit-and-controls.view",
+          "to": "maxim.accounting.audit-and-controls.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "accounting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.accounting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-accounting-audit-and-controls.json",
-            "module": "accounting",
+            "guide": "accounting/09-AUDIT-AND-CONTROLS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-accounting-audit-and-controls.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

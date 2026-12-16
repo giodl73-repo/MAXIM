@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-HOT-METAL.md or promote .proof/backfill/sources/typography/proof-source/05-HOT-METAL.source.md after review"
 proof_original: "05-HOT-METAL.md"
+proof_repair_command: "proof backfill 05-HOT-METAL.md --output-source .proof/backfill/sources/typography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -116,6 +119,8 @@ ECONOMICS:
 ---
 
 ## Linotype: The Line-Casting Revolution
+
+The Linotype assembled and justified a row of matrices, then cast their impressions as a single metal line called a slug [@asmeLinotype].
 
 Ottmar Mergenthaler (1854–1899), a German-American watchmaker and mechanic, developed the Linotype through a decade of iteration. The first commercial installation was at the New York Tribune on July 3, 1886.
 

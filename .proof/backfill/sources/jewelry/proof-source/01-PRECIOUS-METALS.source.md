@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PRECIOUS-METALS.md or promote .proof/backfill/sources/jewelry/proof-source/01-PRECIOUS-METALS.source.md after review"
 proof_original: "01-PRECIOUS-METALS.md"
+proof_repair_command: "proof backfill 01-PRECIOUS-METALS.md --output-source .proof/backfill/sources/jewelry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ PALLADIUM: Group 10, Period 5 — Pd, Z=46, density 12.0 g/cm³
 ---
 
 ## Gold (Au)
+
+Gold has chemical symbol Au and atomic number 79 [@jewelry-pubchem-gold].
 
 ### Physical Properties
 

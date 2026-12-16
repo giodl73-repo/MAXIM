@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-EM-SPECTRUM.md or promote .proof/backfill/sources/remote-sensing/proof-source/01-EM-SPECTRUM.source.md after review"
 proof_original: "01-EM-SPECTRUM.md"
+proof_repair_command: "proof backfill 01-EM-SPECTRUM.md --output-source .proof/backfill/sources/remote-sensing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Electromagnetic Spectrum and Atmospheric Windows
 
 ## The Big Picture
+
+Earth-observing instruments sample different spectral bands, including visible, infrared, and microwave wavelengths [@remote-sensing-01].
 
 Every remote sensing system exploits a specific region of the EM spectrum where: (1) the atmosphere is reasonably transparent, and (2) the surface emits or reflects enough energy to detect. Understanding which windows exist, what blocks them, and what physical process dominates each region is the physics foundation for everything else in remote sensing.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Aerobic and anaerobic energy systems contribute during the same effort, and their relative contributions change with exercise duration [@sports-science-source-01].
+
 The body has three energy systems for regenerating ATP. They operate in parallel but at different rates and predominate at different exercise durations. Understanding them is the foundation for designing any training program.
 
 ```

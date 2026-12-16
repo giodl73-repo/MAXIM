@@ -469,6 +469,8 @@ THE TRIFFIN DILEMMA (Robert Triffin, 1960):
 
 ## Nixon Shock (August 15, 1971)
 
+In August 1971, the Nixon administration suspended the dollar’s official convertibility into gold and announced wage and price controls. The suspension removed a central feature of the Bretton Woods system [@fed-gold-convertibility].
+
 ### The Collapse of Bretton Woods
 
 ```

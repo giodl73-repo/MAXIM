@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Viruses depend on host cells to make new viral particles [@virology-source-01].
+
 All viral replication cycles share the same phases: attachment, entry, uncoating,
 genome expression, genome replication, assembly, and release. The specifics differ
 dramatically by Baltimore class and host cell compartment.

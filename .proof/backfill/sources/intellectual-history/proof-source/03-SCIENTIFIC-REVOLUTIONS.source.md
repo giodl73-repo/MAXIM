@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SCIENTIFIC-REVOLUTIONS.md or promote .proof/backfill/sources/intellectual-history/proof-source/03-SCIENTIFIC-REVOLUTIONS.source.md after review"
 proof_original: "03-SCIENTIFIC-REVOLUTIONS.md"
+proof_repair_command: "proof backfill 03-SCIENTIFIC-REVOLUTIONS.md --output-source .proof/backfill/sources/intellectual-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ Feyerabend, Popper, and Laudan all responded.
 ---
 
 ## Kuhn: The Structure of Scientific Revolutions
+
+Kuhn distinguishes periods of normal science, when researchers solve problems using shared exemplars, from episodes in which those commitments are revised [@sep-thomas-kuhn].
 
 ### Paradigms
 

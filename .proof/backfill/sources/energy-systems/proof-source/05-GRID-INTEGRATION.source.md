@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-GRID-INTEGRATION.md or promote .proof/backfill/sources/energy-systems/proof-source/05-GRID-INTEGRATION.source.md after review"
 proof_original: "05-GRID-INTEGRATION.md"
+proof_repair_command: "proof backfill 05-GRID-INTEGRATION.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -217,6 +220,8 @@ GRID ARCHITECTURE — The Stack
 ---
 
 ## Ancillary Services
+
+Grid operators can procure frequency regulation, reserves, and voltage support through markets or through arrangements such as contracts and operating rules [@ferc-ancillary-services].
 
 Grid operators procure services beyond energy to maintain reliability. These are the
 "reserve" mechanisms. As VRE grows, the market for these services grows.

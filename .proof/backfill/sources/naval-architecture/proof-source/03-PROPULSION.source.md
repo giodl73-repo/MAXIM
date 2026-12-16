@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PROPULSION.md or promote .proof/backfill/sources/naval-architecture/proof-source/03-PROPULSION.source.md after review"
 proof_original: "03-PROPULSION.md"
+proof_repair_command: "proof backfill 03-PROPULSION.md --output-source .proof/backfill/sources/naval-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ tuned around.
 ---
 
 ## Layer 1: How a Propeller Makes Thrust
+
+Propeller thrust follows from the change in axial momentum imparted to the water [@nav-noaa-propeller].
 
 A propeller is a set of rotating wings (blades). Each blade section is an airfoil moving
 through water; it generates lift, and the axial component of that lift, summed over all

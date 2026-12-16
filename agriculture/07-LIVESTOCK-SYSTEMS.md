@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+In mixed farming systems, animals can use crop residues as feed while manure
+returns nutrients to the crop enterprise. These exchanges can occur within a
+farm or between farms [@faoMixedCropLivestock].
+
 Livestock occupy ~26% of Earth's ice-free land (pasture) plus ~33% of cropland (feed crops) — agriculture's largest footprint. They provide ~17% of global calories and ~34% of protein while contributing ~14.5% of anthropogenic GHG emissions. The tension: high biological value animal protein is nutritionally dense and culturally central, but its production is extraordinarily resource-intensive compared to plant food. Feed conversion ratios, ruminant methane, and land use efficiency are the core metrics for understanding this system.
 
 ```

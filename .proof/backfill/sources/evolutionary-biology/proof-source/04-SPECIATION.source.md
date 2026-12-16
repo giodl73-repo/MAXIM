@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SPECIATION.md or promote .proof/backfill/sources/evolutionary-biology/proof-source/04-SPECIATION.source.md after review"
 proof_original: "04-SPECIATION.md"
+proof_repair_command: "proof backfill 04-SPECIATION.md --output-source .proof/backfill/sources/evolutionary-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Speciation: Mechanisms and Models
 
 ## The Big Picture
+
+Under the biological species concept, reproductive isolation limits gene exchange between groups. Geographic separation can favor divergence but does not by itself show reproductive isolation [@openstaxSpeciesFormation].
 
 Speciation is the process by which one ancestral lineage splits into two or more
 lineages that are reproductively isolated from each other. It is the origin of the

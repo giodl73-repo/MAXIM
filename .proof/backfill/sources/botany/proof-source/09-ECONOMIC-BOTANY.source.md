@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-ECONOMIC-BOTANY.md or promote .proof/backfill/sources/botany/proof-source/09-ECONOMIC-BOTANY.source.md after review"
 proof_original: "09-ECONOMIC-BOTANY.md"
+proof_repair_command: "proof backfill 09-ECONOMIC-BOTANY.md --output-source .proof/backfill/sources/botany/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Economic Botany — Timber, Fiber, Medicinals, Rubber, and Dyes
 
 ## The Big Picture
+
+Maize was domesticated from teosinte in Mexico. Researchers used microscopic plant remains from the Central Balsas region to document its early cultivation history [@smithsonianMaizeOrigins].
 
 Economic botany is the study of plants used by humans. Before the 20th century, plants were the primary source of materials, medicines, fuels, and dyes. Industrial chemistry replaced many botanical sources, but key commodities (natural rubber, cotton, plant-derived pharmaceuticals, timber) remain irreplaceable or competitively superior to synthetic alternatives.
 

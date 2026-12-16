@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Sexual selection can favor traits that improve access to mates or mating success. Competition and mate choice can both contribute [@openstaxAdaptiveEvolution].
+
 Sexual selection is selection arising from differential mating success, not differential
 survival. It drives the evolution of ornaments, weapons, and mate preferences — often
 producing traits that reduce survival but increase reproduction.

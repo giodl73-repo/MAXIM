@@ -54,6 +54,8 @@ updated: null
 
 ## Competitive Authoritarianism
 
+Levitsky and Way describe regimes where opposition parties compete through formal democratic institutions but incumbents systematically tilt the playing field [@phist-levitsky-way].
+
 Levitsky and Way (*Competitive Authoritarianism: Hybrid Regimes After the Cold War*, 2010) define:
 
 **Competitive authoritarianism**: Regimes where elections are held and meaningful (they can be lost), but the playing field is systematically tilted in favor of the incumbent through:

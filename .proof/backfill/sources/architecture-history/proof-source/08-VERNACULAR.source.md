@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-VERNACULAR.md or promote .proof/backfill/sources/architecture-history/proof-source/08-VERNACULAR.source.md after review"
 proof_original: "08-VERNACULAR.md"
+proof_repair_command: "proof backfill 08-VERNACULAR.md --output-source .proof/backfill/sources/architecture-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Vernacular Architecture
 
 ## The Big Picture
+
+The surviving gassho-style houses of Shirakawa-go and Gokayama
+illustrate a regional building tradition. The UNESCO record describes
+them in relation to village life and the mountain setting.
+[@unescoShirakawaArchitecture].
 
 Vernacular architecture is the building tradition produced by local communities
 for local needs using local materials, without formal training. It is not primitive —

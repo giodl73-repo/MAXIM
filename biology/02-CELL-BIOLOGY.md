@@ -84,6 +84,11 @@ Mitochondria = distributed power plant with event sourcing
 
 ### Lipid Bilayer
 
+Phospholipids form a bilayer with their water-attracting heads facing
+the surrounding fluid and their hydrophobic tails facing inward.
+Proteins and other components contribute to the membrane's fluid
+mosaic structure [@openstaxBioMembranes, Phospholipids].
+
 ```
 PHOSPHOLIPID STRUCTURE:
   Hydrophilic head (phosphate + glycerol + choline/serine/etc.)

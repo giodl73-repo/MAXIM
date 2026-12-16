@@ -52,6 +52,8 @@ LINEAGE:
 
 ## Leonhard Euler (1707–1783)
 
+Euler’s treatment of the Königsberg bridge problem used the connections between land areas to decide whether a route could cross each bridge exactly once [@mathbio-euler].
+
 ### Who He Was
 
 Swiss mathematician, born Basel, worked in St. Petersburg and Berlin.

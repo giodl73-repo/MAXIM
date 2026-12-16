@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-FORMING-TECHNIQUES.md or promote .proof/backfill/sources/glassmaking/proof-source/03-FORMING-TECHNIQUES.source.md after review"
 proof_original: "03-FORMING-TECHNIQUES.md"
+proof_repair_command: "proof backfill 03-FORMING-TECHNIQUES.md --output-source .proof/backfill/sources/glassmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ Pâte de verre     ~Sintering temp      Studio         Small cast objects
 ---
 
 ## Glass Blowing — Offhand and Mold
+
+Blown glass starts with an inflated gather on a blowpipe. A mold can constrain the outer form, while free-blown work develops the form without that mold [@cmogBlowing].
 
 ```
 OFFHAND GLASSBLOWING (FREE BLOWN)

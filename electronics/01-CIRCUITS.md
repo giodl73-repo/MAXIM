@@ -60,6 +60,8 @@ CIRCUIT ANALYSIS LANDSCAPE
 
 ## 1. Kirchhoff's Laws
 
+In lumped circuit analysis, Kirchhoff’s current law balances the currents at a node, and Kirchhoff’s voltage law balances the signed voltages around a loop [@mit-circuits-lecture-notes].
+
 ### KVL — Kirchhoff's Voltage Law
 
 ```

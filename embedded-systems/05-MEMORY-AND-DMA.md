@@ -237,6 +237,8 @@ DMA touch different banks and don't fight.
 
 ## Cache Coherence on MCUs — The DMA Trap
 
+Zephyr generally leaves cache coherency to the application. Check the DMA buffer’s cache settings and the platform’s cache maintenance requirements before relying on data written by the CPU or DMA engine [@zephyr-dma].
+
 Most small Cortex-M (M0–M4) have **no data cache**, so this section doesn't
 apply to them — SRAM accesses are direct. But the Cortex-M7 (and A-class)
 *does* have caches, and this creates a subtle, vicious bug class when DMA is

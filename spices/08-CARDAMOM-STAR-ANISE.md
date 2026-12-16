@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The green cardamom pod is a fruit capsule with three internal compartments [@spices-source-08].
+
 ```
 +------------------------------------------------------------------+
 |          CARDAMOM + STAR ANISE: CONTRASTING PROFILES             |

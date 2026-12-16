@@ -46,7 +46,9 @@ updated: null
 
 ---
 
-## Tyrian Purple — The Most Expensive Colorant in History
+## Tyrian Purple — A Luxury Colorant
+
+Historical Tyrian purple came from marine snails, and 6,6′-dibromoindigo is a characteristic component [@pig-mfa-tyrian].
 
 ### The Murex Biology
 

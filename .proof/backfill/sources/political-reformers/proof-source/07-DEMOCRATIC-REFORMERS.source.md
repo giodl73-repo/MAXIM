@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DEMOCRATIC-REFORMERS.md or promote .proof/backfill/sources/political-reformers/proof-source/07-DEMOCRATIC-REFORMERS.source.md after review"
 proof_original: "07-DEMOCRATIC-REFORMERS.md"
+proof_repair_command: "proof backfill 07-DEMOCRATIC-REFORMERS.md --output-source .proof/backfill/sources/political-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ updated: null
 ---
 
 ## Franklin Delano Roosevelt (1882–1945)
+
+Roosevelt signed the Social Security Act in 1935, establishing a federal old-age benefit system and providing for a federal-state unemployment compensation system [@reform-nara-ssa].
 
 ### The Crisis
 

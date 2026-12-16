@@ -362,6 +362,8 @@ high energy density, zero-operational-carbon. Current context:
 
 ## 5. Carbon Dioxide Removal (CDR)
 
+In pathways that reach net-zero CO₂, carbon dioxide removal balances residual emissions that are especially difficult to eliminate. The amount of removal needed depends on how deeply and quickly emissions are reduced [@ipcc-ar6-wgiii-summary, C.11.4 and C.11.5].
+
 All credible 1.5-2°C scenarios require both emission reductions AND CDR.
 The math: cumulative CO₂ already in atmosphere requires removal; residual emissions
 from hard-to-decarbonize sectors require compensation.

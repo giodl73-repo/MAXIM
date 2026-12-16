@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SMART-CITIES.md or promote .proof/backfill/sources/urban-planning/proof-source/05-SMART-CITIES.source.md after review"
 proof_original: "05-SMART-CITIES.md"
+proof_repair_command: "proof backfill 05-SMART-CITIES.md --output-source .proof/backfill/sources/urban-planning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Smart Cities and Urban Technology
 
 ## The Big Picture
+
+NIST's smart cities program emphasizes standards and measurable outcomes so cities can compare and reuse technology approaches [@urban-planning-source-05].
 
 "Smart city" is a contested term. It ranges from IBM's 2010s "instrument everything" marketing to bottom-up civic tech. The useful framing: technology applied to urban systems to improve efficiency, service delivery, equity, and sustainability — with the city as a complex adaptive system, not a machine to be optimized.
 

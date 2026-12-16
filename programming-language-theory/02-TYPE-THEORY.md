@@ -54,6 +54,8 @@ Type theory is lambda calculus + types. The progression STLC → System F → Hi
 
 ## 1. Simply Typed Lambda Calculus (STLC)
 
+Progress says a closed, well-typed term is a value or can step. Preservation says a reduction step retains its type [@plt-sf-type-safety].
+
 **Syntax**:
 ```
 Types:  τ ::= B | τ → τ     (base types, function types)

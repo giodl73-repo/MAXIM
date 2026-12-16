@@ -130,6 +130,8 @@ EMISSIONS → TEMPERATURE: THE CAUSAL CHAIN
 
 ## Carbon Budget Mathematics
 
+Each additional increment of cumulative CO₂ emissions adds warming. A remaining budget depends on the warming limit, the chosen probability of staying below it, and assumptions about future non-CO₂ warming [@ipcc-ar6-wgi-summary, D.1 and Table SPM.2].
+
 ```
   CARBON BUDGET = cumulative CO₂ emissions consistent with
                   staying below a temperature threshold

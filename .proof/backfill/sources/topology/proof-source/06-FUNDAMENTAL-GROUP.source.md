@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-FUNDAMENTAL-GROUP.md or promote .proof/backfill/sources/topology/proof-source/06-FUNDAMENTAL-GROUP.source.md after review"
 proof_original: "06-FUNDAMENTAL-GROUP.md"
+proof_repair_command: "proof backfill 06-FUNDAMENTAL-GROUP.md --output-source .proof/backfill/sources/topology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ updated: null
 ---
 
 ## Loops and Homotopy
+
+The fundamental group identifies loops by homotopies that hold the basepoint fixed throughout. The group operation comes from concatenating loops [@hatcherAlgebraicTopology, §1.1].
 
 ```
 LOOP at x₀ ∈ X:

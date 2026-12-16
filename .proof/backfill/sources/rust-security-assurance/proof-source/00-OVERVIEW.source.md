@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/00-OVERVIEW.md
 canonical_path: rust-security-assurance/00-OVERVIEW.md
-backsource_ids: [proof-backfill:rust-security-assurance:00-overview]
+backsource_ids: [proof-backfill:rust-security-assurance:00-overview, git-history:rust-security-assurance:00-overview]
 concepts: [rust security, assurance, threat modeling, unsafe rust, supply chain, release gate]
 root_concepts: [rust security assurance]
 index_roles: [guide, root-concept]
@@ -88,6 +91,8 @@ secure." Memory safety is a major security property. It is neither the only
 property nor a substitute for an assurance argument.
 
 ## Assurance Is a Chain of Scoped Claims
+
+NIST's Secure Software Development Framework organizes practices around preparing the organization, protecting software, producing well-secured software, and responding to vulnerabilities. Use evidence from each area when assessing a release [@nistSsdf11].
 
 ```
 CLAIM

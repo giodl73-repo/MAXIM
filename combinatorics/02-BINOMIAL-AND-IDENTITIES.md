@@ -82,6 +82,8 @@ source of `(1-x)^{-1} = Σ x^k`, `(1-4x)^{-1/2}` (Catalan), and friends.
 
 ## Layer 2 — The Binomial Theorem
 
+The coefficient of the term using k copies of the second summand counts the ways to choose the k factors from which those copies come [@mitCountingText, ch. 14].
+
 ```
               n
    (x + y)^n = SUM  C(n,k) x^k y^(n-k)

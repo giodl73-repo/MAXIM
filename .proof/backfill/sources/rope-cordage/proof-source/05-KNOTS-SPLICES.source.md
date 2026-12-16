@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-KNOTS-SPLICES.md or promote .proof/backfill/sources/rope-cordage/proof-source/05-KNOTS-SPLICES.source.md after review"
 proof_original: "05-KNOTS-SPLICES.md"
+proof_repair_command: "proof backfill 05-KNOTS-SPLICES.md --output-source .proof/backfill/sources/rope-cordage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Knots and Splices: Ashley's Taxonomy, Strength Retention, Whipping
 
 ## The Big Picture
+
+Knots can reduce a rope's breaking strength, so a termination must be evaluated for the rope and use in question [@rope-cordage-source-05].
 
 A knot is the simplest rope terminal but the most expensive in strength. A splice is the structurally superior alternative: it preserves 90–98% of rope breaking strength vs. a knot's 50–75%. Ashley's taxonomy provides the framework for understanding what every knot does and why it works.
 

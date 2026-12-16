@@ -52,6 +52,8 @@ Statistics is the mathematical framework for making inferences from data under u
 
 ## 1. Point Estimation
 
+The Cramér–Rao bound applies to unbiased estimators under the stated regularity conditions. For independent, identically distributed observations, the sample information is the per-observation information multiplied by the sample size [@vanDeGeerMathStat, §3.3].
+
 ### Framework
 
 Let X₁, ..., Xₙ ~ iid F_θ, θ ∈ Θ. An **estimator** is a function θ̂(X₁,...,Xₙ) of the data.

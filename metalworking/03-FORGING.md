@@ -56,6 +56,8 @@ WHY FORGING BEATS CASTING FOR CRITICAL APPLICATIONS:
 
 ## Temperature Regimes
 
+Forging processes can deform metal in the hot or cold condition, depending on the workpiece and the process [@metal-fia-forging].
+
 ### Hot Forging
 
 ```

@@ -79,10 +79,9 @@ PARALLEL TRENDS ASSUMPTION (the identifying assumption):
     Satisfied in expectation when this condition holds
 
   TESTING PRE-TRENDS:
-  If parallel trends holds, pre-treatment trends should be parallel
   Plot outcome over time by group before treatment:
-  → Parallel → supportive evidence (not proof)
-  → Non-parallel pre-trends → assumption likely violated; DiD invalid
+  → Similar trends support plausibility but a test may have low power
+  → Differences call for investigating their cause and its timing
 
   Event study specification:
   Y_it = α + Σ_k β_k × (Treated_i × 1[t−t₀=k]) + γ_i + δ_t + ε_it
@@ -90,6 +89,11 @@ PARALLEL TRENDS ASSUMPTION (the identifying assumption):
   β_k for k<0: should be ~0 (pre-treatment effects)
   β_k for k≥0: treatment effects over time
 ```
+
+The parallel-trends assumption concerns untreated outcomes over the period
+used to identify the effect. Pre-treatment data can help assess plausibility.
+A test with low power may miss substantial differences, and selecting analyses
+based on a pre-test can distort estimates and inference. [@roth2022pretrends]
 
 ### Two-Way Fixed Effects (TWFE) and Staggered DiD
 
@@ -380,7 +384,11 @@ AUTOCORRELATION:
 
 ## Common Confusion Points
 
-**Parallel pre-trends ≠ parallel trends assumption:** Pre-period parallel trends is a TESTABLE implication of the parallel trends assumption. It's necessary but not sufficient. Trends could be parallel pre-treatment and diverge post-treatment for reasons unrelated to treatment (confounding event at t₀). Always ask: "what else happened at treatment time?"
+**What can pre-trends tell you?** Compare the groups before treatment and ask
+what else changed at treatment time. Similar pre-trends cannot rule out a
+new group-specific shock. A visible earlier difference warrants an explanation,
+including whether its cause was still present when treatment began.
+[@roth2022pretrends]
 
 **IV LATE ≠ ATE:** This is widely misunderstood. IV estimates the effect for compliers. Policy implications from IV estimates apply to complier-like populations, not the general population. A job training program effect for those who comply when given lottery access may not equal the effect for those who would never comply regardless.
 

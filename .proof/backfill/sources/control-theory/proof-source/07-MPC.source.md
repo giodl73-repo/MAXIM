@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-MPC.md or promote .proof/backfill/sources/control-theory/proof-source/07-MPC.source.md after review"
 proof_original: "07-MPC.md"
+proof_repair_command: "proof backfill 07-MPC.md --output-source .proof/backfill/sources/control-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ MPC is the dominant advanced control strategy in industry: >5,000 industrial MPC
 ---
 
 ## Standard Formulation
+
+Model predictive control solves a finite-horizon problem from the current state and applies the first action. At the next sample it solves a new problem from the updated state [@rawlings-mayne-diehl-mpc, chapter 1].
 
 ### Linear MPC (the foundation)
 

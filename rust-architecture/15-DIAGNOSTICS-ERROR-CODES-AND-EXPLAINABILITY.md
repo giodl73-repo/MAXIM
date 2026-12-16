@@ -61,6 +61,8 @@ Read [04](04-LEXING-PARSING-AST-AND-DIAGNOSTIC-SPANS.md) before treating a caret
 
 ## Diagnostic Anatomy: What Gets Emitted
 
+A diagnostic can carry a primary span, additional span labels, and suggestions. Those fields let tools present context alongside the message [@rustcDiagnostics].
+
 A diagnostic is a structured object before it is text. That is the key architectural fact.
 
 | Field | Purpose | Stable contract? |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ASYNC-WORKER-AND-QUEUE-CONSUMER.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/04-ASYNC-WORKER-AND-QUEUE-CONSUMER.source.md after review"
 proof_original: "04-ASYNC-WORKER-AND-QUEUE-CONSUMER.md"
+proof_repair_command: "proof backfill 04-ASYNC-WORKER-AND-QUEUE-CONSUMER.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/04-ASYNC-WORKER-AND-QUEUE-CONSUMER.md
 canonical_path: rust-application-blueprints/04-ASYNC-WORKER-AND-QUEUE-CONSUMER.md
-backsource_ids: [proof-backfill:rust-application-blueprints:04-async-worker-and-queue-consumer]
+backsource_ids: [proof-backfill:rust-application-blueprints:04-async-worker-and-queue-consumer, git-history:rust-application-blueprints:04-async-worker-and-queue-consumer]
 concepts: [async worker, queue consumer, acknowledgement, idempotency, retry, dead letter, graceful drain]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -82,6 +85,8 @@ application command carrying explicit message id, causation id, schema version,
 attempt/deadline information, and payload.
 
 ## Delivery Semantics
+
+Kafka consumers that record their offset after processing can process the same record again when a crash occurs between processing and the offset update. If processing writes to another system, coordinate the output and progress record at that boundary [@apacheKafkaDesign].
 
 | Strategy | Completion point | Cost |
 |----------|------------------|------|

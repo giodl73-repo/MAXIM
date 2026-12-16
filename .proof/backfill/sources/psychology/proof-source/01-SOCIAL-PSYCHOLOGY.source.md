@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SOCIAL-PSYCHOLOGY.md or promote .proof/backfill/sources/psychology/proof-source/01-SOCIAL-PSYCHOLOGY.source.md after review"
 proof_original: "01-SOCIAL-PSYCHOLOGY.md"
+proof_repair_command: "proof backfill 01-SOCIAL-PSYCHOLOGY.md --output-source .proof/backfill/sources/psychology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ The core lesson: never underestimate context.
 ---
 
 ## Section 1: Conformity
+
+In Asch’s line-judgment experiments, participants sometimes agreed with an incorrect unanimous majority even though the task had a clear correct answer [@psych-asch-conformity].
 
 ### Asch's Line Studies (1951)
 

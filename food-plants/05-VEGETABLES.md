@@ -45,6 +45,8 @@ It is purely a culinary/cultural category.
 
 ## Brassica oleracea: One Ancestor, Seven Crops
 
+Cabbage, kale, kohlrabi, cauliflower, broccoli, and Brussels sprouts are cultivated forms of the same species, *Brassica oleracea* [@kew-brassica-oleracea].
+
 This is the most remarkable case of artificial selection in plants. *Brassica oleracea* is a wild coastal plant from the Atlantic European coastline — a modest, mustard-family plant. Every following crop was created by selecting different plant parts for development.
 
 ```

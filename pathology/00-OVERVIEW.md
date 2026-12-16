@@ -65,6 +65,8 @@ illustrate a mechanism; the catalog is `disease/`.*
 
 ## The Big Picture: A Causal Chain From Injury to Signed Diagnosis
 
+Pathology studies disease using evidence from cells, tissues, blood, and other specimens [@pathology-source-00].
+
 Pathology is the study of **disease as a departure from normal structure and function**, and
 of **how that departure is made observable, measured, and named**. The novice mental model
 is "pathology = looking at slides." The expert model is a **causal pipeline**: an injurious

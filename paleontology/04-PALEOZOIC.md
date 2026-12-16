@@ -45,6 +45,8 @@ updated: null
 
 ## The Cambrian Explosion (538–510 Ma)
 
+The Cambrian fossil record documents a major diversification of animal forms [@paleo-nhm-cambrian].
+
 ```
 WHAT EXPLODED:
   Most major animal phyla first appear in fossil record

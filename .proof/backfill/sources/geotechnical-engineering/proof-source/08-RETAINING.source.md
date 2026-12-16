@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-RETAINING.md or promote .proof/backfill/sources/geotechnical-engineering/proof-source/08-RETAINING.source.md after review"
 proof_original: "08-RETAINING.md"
+proof_repair_command: "proof backfill 08-RETAINING.md --output-source .proof/backfill/sources/geotechnical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Retaining Structures: Earth Pressure, Wall Types, MSE, Seismic
 
 ## The Big Picture
+
+The lateral earth pressure condition depends on wall movement. Movement away from the retained soil can mobilize active pressure, while movement into it can mobilize passive resistance [@fhwa-soils-foundations-vol2].
 
 Retaining structures hold back a mass of soil (or other material) against gravity and lateral loads. The driving force is lateral earth pressure from the retained soil. The resisting mechanism depends on the wall type: gravity (self-weight), cantilever (structural moment), or reinforced mass (internal reinforcement + friction).
 

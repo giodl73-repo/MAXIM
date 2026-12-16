@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-HISTORIC-MASONRY.md or promote .proof/backfill/sources/masonry/proof-source/07-HISTORIC-MASONRY.source.md after review"
 proof_original: "07-HISTORIC-MASONRY.md"
+proof_repair_command: "proof backfill 07-HISTORIC-MASONRY.md --output-source .proof/backfill/sources/masonry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ MASONRY HISTORY TIMELINE
 ---
 
 ## Roman Concrete: Opus Caementicium
+
+Analysis of Roman mortar from Privernum identified lime clasts and supported hot mixing as an explanation for their presence [@seymour-roman-hot-mixing].
 
 Roman concrete (opus caementicium) was a revolutionary material — arguably the first engineered composite construction material. It used a hydraulic binder capable of hardening underwater, producing structures still standing 2,000 years later.
 

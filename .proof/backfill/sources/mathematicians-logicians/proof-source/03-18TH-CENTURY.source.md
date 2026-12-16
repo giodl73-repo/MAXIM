@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-18TH-CENTURY.md or promote .proof/backfill/sources/mathematicians-logicians/proof-source/03-18TH-CENTURY.source.md after review"
 proof_original: "03-18TH-CENTURY.md"
+proof_repair_command: "proof backfill 03-18TH-CENTURY.md --output-source .proof/backfill/sources/mathematicians-logicians/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ LINEAGE:
 ---
 
 ## Leonhard Euler (1707–1783)
+
+Euler’s treatment of the Königsberg bridge problem used the connections between land areas to decide whether a route could cross each bridge exactly once [@mathbio-euler].
 
 ### Who He Was
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-FRANKFURT-SCHOOL.md or promote .proof/backfill/sources/media-studies/proof-source/02-FRANKFURT-SCHOOL.source.md after review"
 proof_original: "02-FRANKFURT-SCHOOL.md"
+proof_repair_command: "proof backfill 02-FRANKFURT-SCHOOL.md --output-source .proof/backfill/sources/media-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ The Frankfurt School (Institut fur Sozialforschung, founded 1923) developed Crit
 ---
 
 ## The Culture Industry Thesis (Adorno and Horkheimer, 1944)
+
+Adorno and Horkheimer used the culture industry concept to analyze standardized cultural production under commercial conditions [@media-sep-adorno].
 
 *Dialectic of Enlightenment*, Chapter 4: "The Culture Industry: Enlightenment as Mass Deception." Written in Los Angeles while watching the Hollywood machinery at work.
 

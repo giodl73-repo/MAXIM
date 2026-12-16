@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Single-molecule measurements can reveal events that averaging would smooth out. In a classic optical trapping study, individual kinesin steps were visible in the displacement record [@svoboda-kinesin-stepping].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │              SINGLE-MOLECULE TECHNIQUE LANDSCAPE                         │

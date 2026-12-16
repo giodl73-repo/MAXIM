@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Testing tumor biomarkers can help identify whether a cancer is a candidate for a particular targeted therapy [@pharmacology-source-07].
+
 Cancer pharmacology kills tumor cells by exploiting differences between tumor and normal cells — a progressively smaller differential the more targeted the therapy. Traditional chemotherapy exploits rapid proliferation; targeted therapy exploits specific oncogenic mutations; immunotherapy activates the immune system.
 
 ```

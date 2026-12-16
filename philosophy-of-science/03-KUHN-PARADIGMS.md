@@ -59,6 +59,8 @@ Thomas Kuhn's *The Structure of Scientific Revolutions* (1962) is the most cited
 
 ## The Paradigm Concept
 
+For Kuhn, exemplars are concrete problem solutions that scientists learn from and use as models for solving new puzzles [@sep-thomas-kuhn].
+
 "Paradigm" is the most contested term in *Structure*. Margaret Masterman famously counted 21 different senses Kuhn uses. Kuhn later distinguished two main senses:
 
 ### Disciplinary Matrix

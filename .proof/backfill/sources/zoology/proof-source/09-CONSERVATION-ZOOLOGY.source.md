@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONSERVATION-ZOOLOGY.md or promote .proof/backfill/sources/zoology/proof-source/09-CONSERVATION-ZOOLOGY.source.md after review"
 proof_original: "09-CONSERVATION-ZOOLOGY.md"
+proof_repair_command: "proof backfill 09-CONSERVATION-ZOOLOGY.md --output-source .proof/backfill/sources/zoology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Conservation Zoology and Defaunation
 
 ## The Big Picture
+
+The IPBES global assessment identified land-use change as the largest direct driver of biodiversity change in terrestrial and freshwater ecosystems [@zoology-source-09].
 
 Conservation zoology applies the full toolkit of zoological science — systematics, ecology, behavioral ecology, physiology, genetics — to the problem of biodiversity loss. The field has undergone a conceptual shift since the 1990s: from species-centered rescue operations to ecosystem-level thinking, from static preservation to dynamic process restoration. The central empirical reality is defaunation: the systematic loss of animal biomass, abundance, and diversity from ecosystems at all scales, with cascading functional consequences that extend far beyond the species lost.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-GLYCOLYSIS-AND-GLUCONEOGENESIS.md or promote .proof/backfill/sources/biochemistry/proof-source/05-GLYCOLYSIS-AND-GLUCONEOGENESIS.source.md after review"
 proof_original: "05-GLYCOLYSIS-AND-GLUCONEOGENESIS.md"
+proof_repair_command: "proof backfill 05-GLYCOLYSIS-AND-GLUCONEOGENESIS.md --output-source .proof/backfill/sources/biochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: biochemistry/05-GLYCOLYSIS-AND-GLUCONEOGENESIS.md
 canonical_path: biochemistry/05-GLYCOLYSIS-AND-GLUCONEOGENESIS.md
-backsource_ids: [proof-backfill:biochemistry:05-glycolysis-and-gluconeogenesis, git-history:biochemistry:05-glycolysis]
+backsource_ids: [proof-backfill:biochemistry:05-glycolysis-and-gluconeogenesis, git-history:biochemistry:05-glycolysis-and-gluconeogenesis]
 concepts: [glycolysis, gluconeogenesis, pyruvate, fermentation, reciprocal regulation]
 root_concepts: [glycolysis]
 index_roles: [guide]
@@ -65,6 +68,8 @@ classic error — track both columns.
 ---
 
 ## The Two Phases
+
+Glycolysis first consumes ATP to prepare glucose for splitting. Later reactions convert the resulting three-carbon intermediates to pyruvate and produce ATP and NADH [@openstax-bio2e-7-2-glycolysis].
 
 ```
 +------------------------------------------------------------------------+

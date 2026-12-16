@@ -61,6 +61,8 @@ the combinatorial *method*.
 
 ## Layer 1 — The First Moment Method
 
+If the expected number of failures is less than one, there is an outcome with zero failures. Otherwise the count would be at least one in every outcome [@mitCountingText, ch. 18].
+
 ```
    TWO COMPLEMENTARY FORMS (X a nonnegative integer random variable):
 

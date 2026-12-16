@@ -85,9 +85,9 @@ fn read_config(path: &str) -> Result<String, std::io::Error> {
 
 ## The `?` Operator and `From` Conversion
 
-`?` is the whole ergonomic story. On `Ok(v)` it unwraps to `v`; on `Err(e)` it
-`return Err(e.into())` — converting the error via the `From` trait
-([06](06-TRAITS-GENERICS-AND-ASSOCIATED-ITEMS.md)). That auto-conversion is why a
+On a `Result`, `?` extracts the value from `Ok`. For `Err`, it returns early
+and converts the error using `From` when required by the enclosing return
+type [@rustRefTryPropagation]. That conversion is why a
 function returning your `AppError` can `?` an `io::Error`, a `ParseIntError`, and
 a `serde` error in the same body, as long as each has a `From` impl into
 `AppError`.

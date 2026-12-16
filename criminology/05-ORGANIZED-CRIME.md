@@ -54,6 +54,8 @@ Organized crime is sustained criminal enterprise -- groups that use violence, co
 
 ## Definitional Challenge
 
+The UN convention’s definition requires a structured group of three or more people that exists over time and acts together to commit qualifying offenses for material benefit [@aic-organised-crime-trafficking].
+
 ```
   WHAT MAKES CRIME "ORGANIZED"?
   ==============================

@@ -85,6 +85,8 @@ FORMULA: ~50% kaolin + ~50% petuntse (traditional)
 
 ## Jingdezhen: The Porcelain Capital
 
+The British Museum’s Chinese ceramics guide traces the influence of blue-and-white porcelain made at Jingdezhen, including production for overseas markets [@bmChineseCeramics].
+
 ```
 JINGDEZHEN (景德鎮)
 ====================

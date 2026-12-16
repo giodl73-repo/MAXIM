@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CAUSATION.md or promote .proof/backfill/sources/philosophy-of-science/proof-source/07-CAUSATION.source.md after review"
 proof_original: "07-CAUSATION.md"
+proof_repair_command: "proof backfill 07-CAUSATION.md --output-source .proof/backfill/sources/philosophy-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ Two questions that look similar but are distinct: (1) What is causation? (2) Wha
 ---
 
 ## Hempel's Deductive-Nomological (DN) Model
+
+In the deductive-nomological model, the explanandum follows deductively from premises that include at least one law essential to the derivation [@philsci-sep-explanation].
 
 ### The Model
 

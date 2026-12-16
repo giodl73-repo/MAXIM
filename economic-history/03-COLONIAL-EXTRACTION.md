@@ -156,6 +156,8 @@ EUROPEAN EFFECTS:
 
 ## The Atlantic Slave Trade
 
+SlaveVoyages estimates that about 12.5 million enslaved Africans embarked and about 10.7 million disembarked, mainly in the Americas. These estimates combine surviving voyage records with reconstruction where records are incomplete [@slavevoyages-atlantic-estimates].
+
 ### The Economic Architecture
 
 The Atlantic slave trade (1500-1900) transported approximately 12.5 million enslaved Africans to the Americas. It was not an incidental feature of colonial economics — it was the foundational labor system of tropical plantation agriculture.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-APPLICATIONS.md or promote .proof/backfill/sources/complex-analysis/proof-source/09-APPLICATIONS.source.md after review"
 proof_original: "09-APPLICATIONS.md"
+proof_repair_command: "proof backfill 09-APPLICATIONS.md --output-source .proof/backfill/sources/complex-analysis/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -125,6 +128,8 @@ Result: L = ρU∞Γ, independent of the airfoil shape. Only the circulation Γ 
 ---
 
 ## Laplace Transform and Complex Analysis
+
+In Laplace inversion, the vertical contour is taken in a right half-plane of analyticity of the transform, with the inversion formula subject to its regularity assumptions [@dlmfContourIntegrals, §2.4(ii)].
 
 The **Laplace transform** is a contour integral in the complex s-plane:
 

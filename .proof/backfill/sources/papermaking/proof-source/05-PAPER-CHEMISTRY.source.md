@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PAPER-CHEMISTRY.md or promote .proof/backfill/sources/papermaking/proof-source/05-PAPER-CHEMISTRY.source.md after review"
 proof_original: "05-PAPER-CHEMISTRY.md"
+proof_repair_command: "proof backfill 05-PAPER-CHEMISTRY.md --output-source .proof/backfill/sources/papermaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,10 @@ updated: null
 ---
 
 ## Internal Sizing: Making Paper Hydrophobic
+
+Internal sizing puts additives into the fiber suspension to make the
+finished sheet resist wetting or penetration by liquids. Surface sizing
+treats a sheet that has already formed [@hubbePaperSizing].
 
 ### Why Sizing Matters
 

@@ -147,6 +147,8 @@ WHY THIS MATTERS:
 
 ## Dark Patterns in Engagement Design
 
+The FTC staff report identifies interfaces that hide important costs or make cancellation harder than enrollment. These patterns change what users can see or how much effort a choice requires [@ftc-dark-patterns].
+
 Dark patterns (Harry Brignull coined the term, 2010): UI/UX designs that trick users into actions against their interests.
 
 ```

@@ -218,6 +218,8 @@ B. PHOTONIC CRYSTALS
 
 ## Mechanism 3: Blackbody Radiation and Emission
 
+For an ideal blackbody, the peak of the spectrum expressed per unit wavelength shifts to shorter wavelengths as temperature increases [@gsu-blackbody-radiation, Wien Displacement Law].
+
 ```
 PLANCK'S LAW:
   B(λ, T) = (2hc²/λ⁵) × 1/(exp(hc/λkT) − 1)

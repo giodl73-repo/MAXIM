@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-REACTOR-TYPES.md or promote .proof/backfill/sources/nuclear/proof-source/04-REACTOR-TYPES.source.md after review"
 proof_original: "04-REACTOR-TYPES.md"
+proof_repair_command: "proof backfill 04-REACTOR-TYPES.md --output-source .proof/backfill/sources/nuclear/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 04 — Reactor Types
 
 ## PWR, BWR, CANDU, Advanced Designs, SMRs, Gen IV
+
+Pressurized water reactors and boiling water reactors are the two types used in the operating U.S. commercial nuclear fleet [@nuclear-wave-04].
 
 ```
 REACTOR CLASSIFICATION MATRIX
@@ -501,7 +506,7 @@ TRISO fuel: TRistructural ISOtropic particle
   Packed in graphite sphere (pebble bed) or cylindrical compact
 
   Fission product retention: TRISO particles retain FPs up to 1600°C
-  Mdport bed: ~20,000 pebbles per m³, gravity flow, continuous fueling possible
+  Pebble bed: ~20,000 pebbles per m³, gravity flow, continuous fueling possible
   → "Walk-away safe": passive decay heat removal by radiation + conduction → never melt
 
 Applications beyond electricity:

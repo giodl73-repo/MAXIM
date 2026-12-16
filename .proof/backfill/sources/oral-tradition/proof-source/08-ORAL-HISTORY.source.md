@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ORAL-HISTORY.md or promote .proof/backfill/sources/oral-tradition/proof-source/08-ORAL-HISTORY.source.md after review"
 proof_original: "08-ORAL-HISTORY.md"
+proof_repair_command: "proof backfill 08-ORAL-HISTORY.md --output-source .proof/backfill/sources/oral-tradition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ BOTH:
 ---
 
 ## The Columbia University Oral History Project
+
+Columbia’s oral history collection traces its institutional beginnings to Allan Nevins’s program founded in 1948 [@oral-columbia-history].
 
 The oldest institutional oral history program in the world:
 

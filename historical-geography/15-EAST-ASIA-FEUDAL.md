@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Minamoto no Yoritomo established his base at Kamakura and was appointed shogun in 1192 [@historical-geography-source-15].
+
 ```
 EAST ASIA POLITICAL MAP (c. 1200 CE):
 

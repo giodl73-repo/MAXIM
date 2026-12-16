@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 16-NLP-FOUNDATIONS.md or promote .proof/backfill/sources/data-science/proof-source/16-NLP-FOUNDATIONS.source.md after review"
 proof_original: "16-NLP-FOUNDATIONS.md"
+proof_repair_command: "proof backfill 16-NLP-FOUNDATIONS.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -485,6 +488,8 @@ Larger vocab → fewer tokens per text → faster inference
 ---
 
 ## 9. Transformer (Architecture)
+
+The original Transformer combines self-attention with position-wise feed-forward layers. Its decoder masks future positions in self-attention so that training predictions depend only on earlier tokens [@vaswani-transformer, sections 3.1–3.3].
 
 **Scaled dot-product attention** (Vaswani et al. 2017):
 ```

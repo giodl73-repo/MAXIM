@@ -49,6 +49,8 @@ Kolmogorov = worst case / individual string
 
 ## 1. Formal Definition
 
+Kolmogorov complexity measures the length of a shortest program that reconstructs the given string on a fixed universal machine [@vitanyi-incomputable-complexity].
+
 Let U be a universal prefix-free TM. The **prefix Kolmogorov complexity** is:
 
 ```

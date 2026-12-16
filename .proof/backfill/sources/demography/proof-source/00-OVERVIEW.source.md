@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/demography/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/demography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,11 @@ updated: null
 ```
 
 ## The Balancing Equation
+
+For a defined place and time interval, births and immigration add to
+population while deaths and emigration subtract from it. The balancing
+equation keeps these components explicit
+[@censusPopulationEstimates, Components of Population Change].
 
 The fundamental accounting identity of demography:
 

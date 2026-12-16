@@ -81,6 +81,8 @@ validate a wire format against what the client must parse.
 
 ## 1. Information Architecture — Organizing, Labeling, Navigating, Searching
 
+A card sort helps a team learn how participants group related content, which can inform a proposed navigation structure [@dfe-card-sort].
+
 The classic decomposition (Rosenfeld, Morville & Arango, *Information Architecture*, "the polar bear
 book," 4th ed. **2015**; orig. 1998) is four interlocking systems:
 

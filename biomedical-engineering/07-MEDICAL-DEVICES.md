@@ -58,6 +58,8 @@ understanding anything about medical device development.
 
 ## 510(k) Pathway in Depth
 
+A 510(k) submission supports a finding of substantial equivalence by comparing a device with a legally marketed predicate [@fda-premarket-notification-510k].
+
 ### Substantial Equivalence Framework
 
 The 510(k) is a market access pathway, not a safety approval. The FDA is not certifying the

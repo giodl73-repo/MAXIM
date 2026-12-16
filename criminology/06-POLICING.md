@@ -90,6 +90,8 @@ Policing is the front end of the criminal justice system -- the primary point of
 
 ## Policing Strategies
 
+The National Academies review found evidence of short-term crime reductions from hot spots policing. The studies it reviewed seldom measured long-term crime prevention [@nas-proactive-policing].
+
 ### Traditional Patrol (Random)
 
 ```

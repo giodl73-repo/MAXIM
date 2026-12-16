@@ -4,7 +4,7 @@
   "registry_id": "maxim-watchmaking-source-corpus",
   "fletches": [
     {
-      "id": "maxim.watchmaking.source-corpus.pebble",
+      "id": "maxim.watchmaking.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-watchmaking-source-corpus",
+          "to": "maxim.watchmaking.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-source-corpus.json",
             "module": "watchmaking",
+            "guide": "watchmaking/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.watchmaking.early-timekeeping.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "watchmaking",
+            "guide": "watchmaking/01-EARLY-TIMEKEEPING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.watchmaking.verge-escapement.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "watchmaking",
+            "guide": "watchmaking/02-VERGE-ESCAPEMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.watchmaking.pendulum-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "watchmaking",
+            "guide": "watchmaking/03-PENDULUM-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.watchmaking.marine-chronometer.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "watchmaking",
+            "guide": "watchmaking/04-MARINE-CHRONOMETER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.watchmaking.lever-escapement.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "watchmaking",
+            "guide": "watchmaking/05-LEVER-ESCAPEMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.watchmaking.wristwatch-era.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "watchmaking",
+            "guide": "watchmaking/06-WRISTWATCH-ERA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.watchmaking.quartz-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "watchmaking",
+            "guide": "watchmaking/07-QUARTZ-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.watchmaking.atomic-clocks.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "watchmaking",
+            "guide": "watchmaking/08-ATOMIC-CLOCKS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.watchmaking.movement-anatomy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "watchmaking",
+            "guide": "watchmaking/09-MOVEMENT-ANATOMY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "watchmaking",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.source-corpus.pebble",
+          "to": "maxim.watchmaking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "watchmaking",
             "guide": "watchmaking/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.watchmaking.overview.pebble",
+      "id": "maxim.watchmaking.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.overview.view",
+          "to": "maxim.watchmaking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "watchmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.watchmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-overview.json",
-            "module": "watchmaking",
+            "guide": "watchmaking/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-watchmaking-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.source-corpus.pebble",
+          "to": "maxim.watchmaking.early-timekeeping.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "watchmaking",
             "guide": "watchmaking/01-EARLY-TIMEKEEPING.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.watchmaking.early-timekeeping.pebble",
+      "id": "maxim.watchmaking.early-timekeeping.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.early-timekeeping.view",
+          "to": "maxim.watchmaking.early-timekeeping.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "watchmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.watchmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-early-timekeeping.json",
-            "module": "watchmaking",
+            "guide": "watchmaking/01-EARLY-TIMEKEEPING.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-watchmaking-early-timekeeping.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.source-corpus.pebble",
+          "to": "maxim.watchmaking.verge-escapement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "watchmaking",
             "guide": "watchmaking/02-VERGE-ESCAPEMENT.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.watchmaking.verge-escapement.pebble",
+      "id": "maxim.watchmaking.verge-escapement.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.verge-escapement.view",
+          "to": "maxim.watchmaking.verge-escapement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "watchmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.watchmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-verge-escapement.json",
-            "module": "watchmaking",
+            "guide": "watchmaking/02-VERGE-ESCAPEMENT.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-watchmaking-verge-escapement.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.source-corpus.pebble",
+          "to": "maxim.watchmaking.pendulum-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "watchmaking",
             "guide": "watchmaking/03-PENDULUM-REVOLUTION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.watchmaking.pendulum-revolution.pebble",
+      "id": "maxim.watchmaking.pendulum-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.pendulum-revolution.view",
+          "to": "maxim.watchmaking.pendulum-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "watchmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.watchmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-pendulum-revolution.json",
-            "module": "watchmaking",
+            "guide": "watchmaking/03-PENDULUM-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-watchmaking-pendulum-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.source-corpus.pebble",
+          "to": "maxim.watchmaking.marine-chronometer.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "watchmaking",
             "guide": "watchmaking/04-MARINE-CHRONOMETER.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.watchmaking.marine-chronometer.pebble",
+      "id": "maxim.watchmaking.marine-chronometer.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.marine-chronometer.view",
+          "to": "maxim.watchmaking.marine-chronometer.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "watchmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.watchmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-marine-chronometer.json",
-            "module": "watchmaking",
+            "guide": "watchmaking/04-MARINE-CHRONOMETER.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-watchmaking-marine-chronometer.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.source-corpus.pebble",
+          "to": "maxim.watchmaking.lever-escapement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "watchmaking",
             "guide": "watchmaking/05-LEVER-ESCAPEMENT.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.watchmaking.lever-escapement.pebble",
+      "id": "maxim.watchmaking.lever-escapement.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.lever-escapement.view",
+          "to": "maxim.watchmaking.lever-escapement.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "watchmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.watchmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-lever-escapement.json",
-            "module": "watchmaking",
+            "guide": "watchmaking/05-LEVER-ESCAPEMENT.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-watchmaking-lever-escapement.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.source-corpus.pebble",
+          "to": "maxim.watchmaking.wristwatch-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "watchmaking",
             "guide": "watchmaking/06-WRISTWATCH-ERA.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.watchmaking.wristwatch-era.pebble",
+      "id": "maxim.watchmaking.wristwatch-era.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.wristwatch-era.view",
+          "to": "maxim.watchmaking.wristwatch-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "watchmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.watchmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-wristwatch-era.json",
-            "module": "watchmaking",
+            "guide": "watchmaking/06-WRISTWATCH-ERA.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-watchmaking-wristwatch-era.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.source-corpus.pebble",
+          "to": "maxim.watchmaking.quartz-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "watchmaking",
             "guide": "watchmaking/07-QUARTZ-REVOLUTION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.watchmaking.quartz-revolution.pebble",
+      "id": "maxim.watchmaking.quartz-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.quartz-revolution.view",
+          "to": "maxim.watchmaking.quartz-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "watchmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.watchmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-quartz-revolution.json",
-            "module": "watchmaking",
+            "guide": "watchmaking/07-QUARTZ-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-watchmaking-quartz-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.source-corpus.pebble",
+          "to": "maxim.watchmaking.atomic-clocks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "watchmaking",
             "guide": "watchmaking/08-ATOMIC-CLOCKS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.watchmaking.atomic-clocks.pebble",
+      "id": "maxim.watchmaking.atomic-clocks.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.atomic-clocks.view",
+          "to": "maxim.watchmaking.atomic-clocks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "watchmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.watchmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-atomic-clocks.json",
-            "module": "watchmaking",
+            "guide": "watchmaking/08-ATOMIC-CLOCKS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-watchmaking-atomic-clocks.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.source-corpus.pebble",
+          "to": "maxim.watchmaking.movement-anatomy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "watchmaking",
             "guide": "watchmaking/09-MOVEMENT-ANATOMY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.watchmaking.movement-anatomy.pebble",
+      "id": "maxim.watchmaking.movement-anatomy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.watchmaking.movement-anatomy.view",
+          "to": "maxim.watchmaking.movement-anatomy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "watchmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.watchmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-watchmaking-movement-anatomy.json",
-            "module": "watchmaking",
+            "guide": "watchmaking/09-MOVEMENT-ANATOMY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-watchmaking-movement-anatomy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

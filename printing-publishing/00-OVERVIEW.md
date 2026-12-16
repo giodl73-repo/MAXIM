@@ -49,6 +49,8 @@ Each order-of-magnitude cost drop: new medium, new gatekeepers, new disruption
 
 ## Technology Tree
 
+The surviving volume of *Jikji* was printed in Korea in 1377 using movable metal type [@bnfJikji].
+
 ```
 RECORDING SUBSTRATE EVOLUTION
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/zoology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/zoology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Zoology — Landscape and Taxonomy
 
 ## The Big Picture
+
+Animals are multicellular eukaryotes that obtain nutrients from other organisms or organic material [@zoology-source-00].
 
 Zoology is the study of animals — one of two major eukaryotic kingdoms alongside plants (plus fungi, protists, bacteria). Animals are heterotrophs with ingestive nutrition, typically motile, lacking cell walls, and undergoing sexual reproduction. The ~1.5 million described animal species span ~30 phyla and represent the most morphologically diverse domain of eukaryotic life.
 

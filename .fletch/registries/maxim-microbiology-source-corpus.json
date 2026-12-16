@@ -4,7 +4,7 @@
   "registry_id": "maxim-microbiology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.microbiology.source-corpus.pebble",
+      "id": "maxim.microbiology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-microbiology-source-corpus",
+          "to": "maxim.microbiology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-source-corpus.json",
             "module": "microbiology",
+            "guide": "microbiology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.microbiology.bacterial-biology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "microbiology",
+            "guide": "microbiology/01-BACTERIAL-BIOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.microbiology.viral-biology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "microbiology",
+            "guide": "microbiology/02-VIRAL-BIOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.microbiology.archaea-eukaryotic-microbes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "microbiology",
+            "guide": "microbiology/03-ARCHAEA-EUKARYOTIC-MICROBES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.microbiology.microbiome.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "microbiology",
+            "guide": "microbiology/04-MICROBIOME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.microbiology.microbial-ecology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "microbiology",
+            "guide": "microbiology/05-MICROBIAL-ECOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.microbiology.pathogen-mechanisms.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "microbiology",
+            "guide": "microbiology/06-PATHOGEN-MECHANISMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.microbiology.antimicrobial-resistance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "microbiology",
+            "guide": "microbiology/07-ANTIMICROBIAL-RESISTANCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.microbiology.microbial-genetics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "microbiology",
+            "guide": "microbiology/08-MICROBIAL-GENETICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.microbiology.applied-microbiology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "microbiology",
+            "guide": "microbiology/09-APPLIED-MICROBIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "microbiology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.source-corpus.pebble",
+          "to": "maxim.microbiology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "microbiology",
             "guide": "microbiology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.microbiology.overview.pebble",
+      "id": "maxim.microbiology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.overview.view",
+          "to": "maxim.microbiology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "microbiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.microbiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-overview.json",
-            "module": "microbiology",
+            "guide": "microbiology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-microbiology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.source-corpus.pebble",
+          "to": "maxim.microbiology.bacterial-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "microbiology",
             "guide": "microbiology/01-BACTERIAL-BIOLOGY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.microbiology.bacterial-biology.pebble",
+      "id": "maxim.microbiology.bacterial-biology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.bacterial-biology.view",
+          "to": "maxim.microbiology.bacterial-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "microbiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.microbiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-bacterial-biology.json",
-            "module": "microbiology",
+            "guide": "microbiology/01-BACTERIAL-BIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-microbiology-bacterial-biology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.source-corpus.pebble",
+          "to": "maxim.microbiology.viral-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "microbiology",
             "guide": "microbiology/02-VIRAL-BIOLOGY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.microbiology.viral-biology.pebble",
+      "id": "maxim.microbiology.viral-biology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.viral-biology.view",
+          "to": "maxim.microbiology.viral-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "microbiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.microbiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-viral-biology.json",
-            "module": "microbiology",
+            "guide": "microbiology/02-VIRAL-BIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-microbiology-viral-biology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.source-corpus.pebble",
+          "to": "maxim.microbiology.archaea-eukaryotic-microbes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "microbiology",
             "guide": "microbiology/03-ARCHAEA-EUKARYOTIC-MICROBES.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.microbiology.archaea-eukaryotic-microbes.pebble",
+      "id": "maxim.microbiology.archaea-eukaryotic-microbes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.archaea-eukaryotic-microbes.view",
+          "to": "maxim.microbiology.archaea-eukaryotic-microbes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "microbiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.microbiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-archaea-eukaryotic-microbes.json",
-            "module": "microbiology",
+            "guide": "microbiology/03-ARCHAEA-EUKARYOTIC-MICROBES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-microbiology-archaea-eukaryotic-microbes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.source-corpus.pebble",
+          "to": "maxim.microbiology.microbiome.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "microbiology",
             "guide": "microbiology/04-MICROBIOME.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.microbiology.microbiome.pebble",
+      "id": "maxim.microbiology.microbiome.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.microbiome.view",
+          "to": "maxim.microbiology.microbiome.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "microbiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.microbiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-microbiome.json",
-            "module": "microbiology",
+            "guide": "microbiology/04-MICROBIOME.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-microbiology-microbiome.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.source-corpus.pebble",
+          "to": "maxim.microbiology.microbial-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "microbiology",
             "guide": "microbiology/05-MICROBIAL-ECOLOGY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.microbiology.microbial-ecology.pebble",
+      "id": "maxim.microbiology.microbial-ecology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.microbial-ecology.view",
+          "to": "maxim.microbiology.microbial-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "microbiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.microbiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-microbial-ecology.json",
-            "module": "microbiology",
+            "guide": "microbiology/05-MICROBIAL-ECOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-microbiology-microbial-ecology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.source-corpus.pebble",
+          "to": "maxim.microbiology.pathogen-mechanisms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "microbiology",
             "guide": "microbiology/06-PATHOGEN-MECHANISMS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.microbiology.pathogen-mechanisms.pebble",
+      "id": "maxim.microbiology.pathogen-mechanisms.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.pathogen-mechanisms.view",
+          "to": "maxim.microbiology.pathogen-mechanisms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "microbiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.microbiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-pathogen-mechanisms.json",
-            "module": "microbiology",
+            "guide": "microbiology/06-PATHOGEN-MECHANISMS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-microbiology-pathogen-mechanisms.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.source-corpus.pebble",
+          "to": "maxim.microbiology.antimicrobial-resistance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "microbiology",
             "guide": "microbiology/07-ANTIMICROBIAL-RESISTANCE.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.microbiology.antimicrobial-resistance.pebble",
+      "id": "maxim.microbiology.antimicrobial-resistance.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.antimicrobial-resistance.view",
+          "to": "maxim.microbiology.antimicrobial-resistance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "microbiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.microbiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-antimicrobial-resistance.json",
-            "module": "microbiology",
+            "guide": "microbiology/07-ANTIMICROBIAL-RESISTANCE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-microbiology-antimicrobial-resistance.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.source-corpus.pebble",
+          "to": "maxim.microbiology.microbial-genetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "microbiology",
             "guide": "microbiology/08-MICROBIAL-GENETICS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.microbiology.microbial-genetics.pebble",
+      "id": "maxim.microbiology.microbial-genetics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.microbial-genetics.view",
+          "to": "maxim.microbiology.microbial-genetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "microbiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.microbiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-microbial-genetics.json",
-            "module": "microbiology",
+            "guide": "microbiology/08-MICROBIAL-GENETICS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-microbiology-microbial-genetics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.source-corpus.pebble",
+          "to": "maxim.microbiology.applied-microbiology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "microbiology",
             "guide": "microbiology/09-APPLIED-MICROBIOLOGY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.microbiology.applied-microbiology.pebble",
+      "id": "maxim.microbiology.applied-microbiology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.microbiology.applied-microbiology.view",
+          "to": "maxim.microbiology.applied-microbiology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "microbiology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.microbiology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-microbiology-applied-microbiology.json",
-            "module": "microbiology",
+            "guide": "microbiology/09-APPLIED-MICROBIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-microbiology-applied-microbiology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

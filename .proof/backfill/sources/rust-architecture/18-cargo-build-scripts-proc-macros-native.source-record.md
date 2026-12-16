@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/18-cargo-build-scripts-proc-macros-native.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/18-cargo-build-scripts-proc-macros-native.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:18-cargo-build-scripts-proc-macros-native]
 concepts: [build scripts, proc macros, host target split, native libraries, links key, cross compilation]
 root_concepts: [build scripts]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `8` markdown tables, `4` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

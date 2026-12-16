@@ -21,6 +21,8 @@ updated: null
 
 ## The Epidemiological Triad and Study Design Hierarchy
 
+Incidence measures new cases over a period, while prevalence measures all existing cases in a population at a specified time or over a period [@public-health-source-01].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                     EPIDEMIOLOGY LANDSCAPE                                  │

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/biology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,11 @@ The modules below drill into each layer of this system.
 ---
 
 ## Big Picture
+
+At the cellular level, bacteria and archaea are prokaryotes: their genetic
+material is outside a membrane-bound nucleus. Eukaryotic cells characteristically
+organize their chromosomes in a nucleus. The terms describe cell organization.
+A single-celled organism can be eukaryotic. [@openstaxBioCells]
 
 ```
 BIOLOGY: the study of living systems — their structure, function, evolution,

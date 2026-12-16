@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DATACENTER-NETWORKING.md or promote .proof/backfill/sources/networking/proof-source/09-DATACENTER-NETWORKING.source.md after review"
 proof_original: "09-DATACENTER-NETWORKING.md"
+proof_repair_command: "proof backfill 09-DATACENTER-NETWORKING.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ you have the cloud's substrate.
 ---
 
 ## Why Not Just Use the Old Tree?
+
+A folded Clos data center fabric provides multiple equal-cost paths between leaf switches so traffic can be spread across the fabric [@net-rfc7938].
 
 Classic enterprise networks used a three-tier tree (access → aggregation → core)
 with spanning tree (01) blocking redundant links. That design fails the datacenter
@@ -225,26 +230,7 @@ Networking)**: separate the **control plane** (the decisions about where traffic
 goes) from the **data plane** (the hardware that forwards it), and drive the
 control plane from centralized software.
 
-```
-   TRADITIONAL: each switch runs its OWN control plane (distributed protocols).
-     control + data plane fused in every box -> config per device, hard to
-     reason about globally.
-
-   SDN: centralize the decisions.
-     +-------------------------------------+
-     |   SDN CONTROLLER (software)         |  control plane
-     |   global view, policy, programming  |
-     +-------------------------------------+
-          | pushes forwarding rules down (e.g. OpenFlow, gNMI, BGP)
-          v
-     +--------+   +--------+   +--------+
-     | switch |   | switch |   | switch |    data plane (just forwards
-     +--------+   +--------+   +--------+     per the rules it's given)
-
-   PAYOFF: the network becomes PROGRAMMABLE. A cloud control plane can spin
-   up a tenant's virtual network, security policy, and load balancing as an
-   API call -> this is how a VPC appears in seconds when you click "create".
-```
+The control plane decides how traffic should be forwarded. With software-defined networking, a controller can program policies or forwarding state across multiple switches. The switches apply that state in the data plane.
 
 SDN is what makes the cloud's network an **API**. When you create a VPC, a subnet,
 a security group, or a load balancer in a cloud console, an SDN control plane is

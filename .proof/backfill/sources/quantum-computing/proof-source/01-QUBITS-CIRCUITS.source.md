@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-QUBITS-CIRCUITS.md or promote .proof/backfill/sources/quantum-computing/proof-source/01-QUBITS-CIRCUITS.source.md after review"
 proof_original: "01-QUBITS-CIRCUITS.md"
+proof_repair_command: "proof backfill 01-QUBITS-CIRCUITS.md --output-source .proof/backfill/sources/quantum-computing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Qubits, Quantum Gates & Circuits
 
 ## The Landscape
+
+Measuring a qubit in the computational basis gives outcomes with probabilities equal to the squared magnitudes of the corresponding amplitudes [@quantum-computing-source-01].
 
 ```
 

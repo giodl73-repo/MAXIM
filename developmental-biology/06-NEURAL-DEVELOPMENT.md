@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+During vertebrate neurulation, the neural plate folds to form the neural tube, which gives rise to the brain and spinal cord [@openstax-neurulation].
+
 The nervous system is the most complex structure built by developmental biology. A single neural tube becomes the brain, spinal cord, and peripheral nervous system. Neural development involves the largest number of cell types, the most intricate wiring problem, and the longest developmental timeline (well into adulthood) of any organ system.
 
 ```

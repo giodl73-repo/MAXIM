@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Benartzi and Thaler proposed myopic loss aversion as an explanation for
+the equity premium puzzle. Their model combines sensitivity to losses
+with frequent evaluation of portfolio outcomes.
+[@benartziThalerMyopicLoss1995].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    BEHAVIORAL FINANCE LANDSCAPE                             │

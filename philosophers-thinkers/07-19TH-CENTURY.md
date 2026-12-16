@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Historical materialism connects changes in social organization to the development of society's productive capacities [@philosophers-thinkers-source-07].
+
 The 19th century is defined by reactions to Hegel. Hegel's system claimed to show the rational structure of history and reality; his successors asked whether this was wishful thinking or ideological cover. Four major figures, four different revolts:
 
 ```

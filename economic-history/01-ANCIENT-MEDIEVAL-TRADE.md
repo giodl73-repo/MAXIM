@@ -64,6 +64,8 @@ TRADE AND CREDIT TIMELINE
 
 ## Mesopotamian Credit: The World's First Financial System
 
+An Old Babylonian tablet in the Metropolitan Museum of Art records a loan of silver. The surviving object shows that written credit agreements existed in ancient Mesopotamia [@met-old-babylonian-loan].
+
 ### Temple and Palace Economy
 
 Sumer (3000-2000 BCE) operated a mixed economy: temples and palaces controlled large inventories of grain and administered redistribution, but private merchants operated alongside.

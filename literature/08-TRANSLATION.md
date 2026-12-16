@@ -55,6 +55,8 @@ Translation is the transfer of a text from one language (source) to another (tar
 
 ## Layer 1: The Core Dichotomy — Foreignization vs. Domestication
 
+Lawrence Venuti uses domestication and foreignization to examine how translation can smooth over or retain features that register cultural and linguistic difference [@lit-venuti].
+
 ### The Historical Argument
 
 Friedrich Schleiermacher laid out the fundamental choice in his 1813 lecture "On the Different Methods of Translation":

@@ -59,6 +59,8 @@ Philosophy of language and computer science share a common conceptual infrastruc
 
 ## The Lambda Calculus Connection
 
+In Montague semantics, lambda abstraction provides a way to express functions that combine with other meanings during semantic composition [@phillang-sep-montague-semantics].
+
 Church's λ-calculus (1936) is the foundation of functional programming, type theory, and Montague's semantic metalanguage. All three use the same underlying formalism.
 
 ### The Curry-Howard Correspondence

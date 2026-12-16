@@ -60,6 +60,8 @@ same internal ideas without making them stable contracts.
 
 ## What MIR Is
 
+A MIR body represents control flow as basic blocks. Each block contains statements and ends in a terminator, such as a branch or a return [@rustcMir].
+
 MIR is a function body as basic blocks. Each block has zero or more statements
 and exactly one terminator. That is the point: almost everything complex in Rust
 syntax is lowered away before the analyses that need exact control flow run.

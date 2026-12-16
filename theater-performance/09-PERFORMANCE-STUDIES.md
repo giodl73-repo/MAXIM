@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Richard Schechner uses restored behavior to examine how actions can be repeated and reworked in ritual, theater, and dance [@theater-performance-source-09].
+
 Performance studies emerged as an academic field in the 1970s (associated with Richard Schechner at NYU and the journal TDR/The Drama Review) as an expansion of theater studies to encompass all forms of "performed" behavior — from ritual to sport to political rallies to everyday social interaction. Its intellectual roots are in anthropology (Victor Turner), linguistics (Austin's speech act theory), and theater practice.
 
 ```

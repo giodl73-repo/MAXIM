@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SPORTS-PSYCHOLOGY.md or promote .proof/backfill/sources/sports-science/proof-source/08-SPORTS-PSYCHOLOGY.source.md after review"
 proof_original: "08-SPORTS-PSYCHOLOGY.md"
+proof_repair_command: "proof backfill 08-SPORTS-PSYCHOLOGY.md --output-source .proof/backfill/sources/sports-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Sports Psychology: Flow, Motivation, and Anxiety
 
 ## The Big Picture
+
+Research based on self-determination theory links autonomous motivation and perceived competence to participation in physical activity [@sports-science-source-08].
 
 Sports psychology is applied cognitive and social psychology constrained by extreme performance conditions. The core problems: managing arousal so it optimizes rather than impairs performance, sustaining motivation over years of training, maintaining attention under pressure, and building the mental resilience to recover from failure. The science has both strong theoretical foundations (flow, self-efficacy, goal-setting) and practical intervention repertoires used with elite athletes.
 

@@ -4,7 +4,7 @@
   "registry_id": "maxim-materials-source-corpus",
   "fletches": [
     {
-      "id": "maxim.materials.source-corpus.pebble",
+      "id": "maxim.materials.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-materials-source-corpus",
+          "to": "maxim.materials.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-materials-source-corpus.json",
             "module": "materials",
+            "guide": "materials/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials.crystal-structure.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials",
+            "guide": "materials/01-CRYSTAL-STRUCTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials.bonding-bands.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials",
+            "guide": "materials/02-BONDING-BANDS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials.semiconductors.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials",
+            "guide": "materials/03-SEMICONDUCTORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials.metals-alloys.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials",
+            "guide": "materials/04-METALS-ALLOYS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials.polymers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials",
+            "guide": "materials/05-POLYMERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials.nanomaterials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials",
+            "guide": "materials/06-NANOMATERIALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials.ceramics-composites.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials",
+            "guide": "materials/07-CERAMICS-COMPOSITES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials.thermal-optical.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials",
+            "guide": "materials/08-THERMAL-OPTICAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials.computational-materials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials",
+            "guide": "materials/09-COMPUTATIONAL-MATERIALS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "materials",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.source-corpus.pebble",
+          "to": "maxim.materials.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials",
             "guide": "materials/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.materials.overview.pebble",
+      "id": "maxim.materials.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.overview.view",
+          "to": "maxim.materials.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-overview.json",
-            "module": "materials",
+            "guide": "materials/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.source-corpus.pebble",
+          "to": "maxim.materials.crystal-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials",
             "guide": "materials/01-CRYSTAL-STRUCTURE.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.materials.crystal-structure.pebble",
+      "id": "maxim.materials.crystal-structure.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.crystal-structure.view",
+          "to": "maxim.materials.crystal-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-crystal-structure.json",
-            "module": "materials",
+            "guide": "materials/01-CRYSTAL-STRUCTURE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-crystal-structure.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.source-corpus.pebble",
+          "to": "maxim.materials.bonding-bands.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials",
             "guide": "materials/02-BONDING-BANDS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.materials.bonding-bands.pebble",
+      "id": "maxim.materials.bonding-bands.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.bonding-bands.view",
+          "to": "maxim.materials.bonding-bands.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-bonding-bands.json",
-            "module": "materials",
+            "guide": "materials/02-BONDING-BANDS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-bonding-bands.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.source-corpus.pebble",
+          "to": "maxim.materials.semiconductors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials",
             "guide": "materials/03-SEMICONDUCTORS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.materials.semiconductors.pebble",
+      "id": "maxim.materials.semiconductors.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.semiconductors.view",
+          "to": "maxim.materials.semiconductors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-semiconductors.json",
-            "module": "materials",
+            "guide": "materials/03-SEMICONDUCTORS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-semiconductors.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.source-corpus.pebble",
+          "to": "maxim.materials.metals-alloys.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials",
             "guide": "materials/04-METALS-ALLOYS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.materials.metals-alloys.pebble",
+      "id": "maxim.materials.metals-alloys.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.metals-alloys.view",
+          "to": "maxim.materials.metals-alloys.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-metals-alloys.json",
-            "module": "materials",
+            "guide": "materials/04-METALS-ALLOYS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-metals-alloys.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.source-corpus.pebble",
+          "to": "maxim.materials.polymers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials",
             "guide": "materials/05-POLYMERS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.materials.polymers.pebble",
+      "id": "maxim.materials.polymers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.polymers.view",
+          "to": "maxim.materials.polymers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-polymers.json",
-            "module": "materials",
+            "guide": "materials/05-POLYMERS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-polymers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.source-corpus.pebble",
+          "to": "maxim.materials.nanomaterials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials",
             "guide": "materials/06-NANOMATERIALS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.materials.nanomaterials.pebble",
+      "id": "maxim.materials.nanomaterials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.nanomaterials.view",
+          "to": "maxim.materials.nanomaterials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-nanomaterials.json",
-            "module": "materials",
+            "guide": "materials/06-NANOMATERIALS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-nanomaterials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.source-corpus.pebble",
+          "to": "maxim.materials.ceramics-composites.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials",
             "guide": "materials/07-CERAMICS-COMPOSITES.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.materials.ceramics-composites.pebble",
+      "id": "maxim.materials.ceramics-composites.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.ceramics-composites.view",
+          "to": "maxim.materials.ceramics-composites.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-ceramics-composites.json",
-            "module": "materials",
+            "guide": "materials/07-CERAMICS-COMPOSITES.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-ceramics-composites.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.source-corpus.pebble",
+          "to": "maxim.materials.thermal-optical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials",
             "guide": "materials/08-THERMAL-OPTICAL.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.materials.thermal-optical.pebble",
+      "id": "maxim.materials.thermal-optical.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.thermal-optical.view",
+          "to": "maxim.materials.thermal-optical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-thermal-optical.json",
-            "module": "materials",
+            "guide": "materials/08-THERMAL-OPTICAL.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-thermal-optical.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.source-corpus.pebble",
+          "to": "maxim.materials.computational-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials",
             "guide": "materials/09-COMPUTATIONAL-MATERIALS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.materials.computational-materials.pebble",
+      "id": "maxim.materials.computational-materials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials.computational-materials.view",
+          "to": "maxim.materials.computational-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-computational-materials.json",
-            "module": "materials",
+            "guide": "materials/09-COMPUTATIONAL-MATERIALS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-computational-materials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -4,7 +4,7 @@
   "registry_id": "maxim-theater-performance-source-corpus",
   "fletches": [
     {
-      "id": "maxim.theater-performance.source-corpus.pebble",
+      "id": "maxim.theater-performance.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-theater-performance-source-corpus",
+          "to": "maxim.theater-performance.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-source-corpus.json",
             "module": "theater-performance",
+            "guide": "theater-performance/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.theater-performance.greek-origins.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "theater-performance",
+            "guide": "theater-performance/01-GREEK-ORIGINS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.theater-performance.roman-medieval.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "theater-performance",
+            "guide": "theater-performance/02-ROMAN-MEDIEVAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.theater-performance.renaissance-baroque.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "theater-performance",
+            "guide": "theater-performance/03-RENAISSANCE-BAROQUE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.theater-performance.modern-drama.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "theater-performance",
+            "guide": "theater-performance/04-MODERN-DRAMA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.theater-performance.acting-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "theater-performance",
+            "guide": "theater-performance/05-ACTING-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.theater-performance.stagecraft.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "theater-performance",
+            "guide": "theater-performance/06-STAGECRAFT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.theater-performance.opera.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "theater-performance",
+            "guide": "theater-performance/07-OPERA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.theater-performance.dance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "theater-performance",
+            "guide": "theater-performance/08-DANCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.theater-performance.performance-studies.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "theater-performance",
+            "guide": "theater-performance/09-PERFORMANCE-STUDIES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "theater-performance",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.source-corpus.pebble",
+          "to": "maxim.theater-performance.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "theater-performance",
             "guide": "theater-performance/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.theater-performance.overview.pebble",
+      "id": "maxim.theater-performance.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.overview.view",
+          "to": "maxim.theater-performance.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "theater-performance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.theater-performance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-overview.json",
-            "module": "theater-performance",
+            "guide": "theater-performance/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-theater-performance-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.source-corpus.pebble",
+          "to": "maxim.theater-performance.greek-origins.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "theater-performance",
             "guide": "theater-performance/01-GREEK-ORIGINS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.theater-performance.greek-origins.pebble",
+      "id": "maxim.theater-performance.greek-origins.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.greek-origins.view",
+          "to": "maxim.theater-performance.greek-origins.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "theater-performance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.theater-performance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-greek-origins.json",
-            "module": "theater-performance",
+            "guide": "theater-performance/01-GREEK-ORIGINS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-theater-performance-greek-origins.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.source-corpus.pebble",
+          "to": "maxim.theater-performance.roman-medieval.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "theater-performance",
             "guide": "theater-performance/02-ROMAN-MEDIEVAL.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.theater-performance.roman-medieval.pebble",
+      "id": "maxim.theater-performance.roman-medieval.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.roman-medieval.view",
+          "to": "maxim.theater-performance.roman-medieval.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "theater-performance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.theater-performance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-roman-medieval.json",
-            "module": "theater-performance",
+            "guide": "theater-performance/02-ROMAN-MEDIEVAL.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-theater-performance-roman-medieval.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.source-corpus.pebble",
+          "to": "maxim.theater-performance.renaissance-baroque.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "theater-performance",
             "guide": "theater-performance/03-RENAISSANCE-BAROQUE.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.theater-performance.renaissance-baroque.pebble",
+      "id": "maxim.theater-performance.renaissance-baroque.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.renaissance-baroque.view",
+          "to": "maxim.theater-performance.renaissance-baroque.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "theater-performance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.theater-performance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-renaissance-baroque.json",
-            "module": "theater-performance",
+            "guide": "theater-performance/03-RENAISSANCE-BAROQUE.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-theater-performance-renaissance-baroque.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.source-corpus.pebble",
+          "to": "maxim.theater-performance.modern-drama.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "theater-performance",
             "guide": "theater-performance/04-MODERN-DRAMA.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.theater-performance.modern-drama.pebble",
+      "id": "maxim.theater-performance.modern-drama.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.modern-drama.view",
+          "to": "maxim.theater-performance.modern-drama.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "theater-performance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.theater-performance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-modern-drama.json",
-            "module": "theater-performance",
+            "guide": "theater-performance/04-MODERN-DRAMA.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-theater-performance-modern-drama.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.source-corpus.pebble",
+          "to": "maxim.theater-performance.acting-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "theater-performance",
             "guide": "theater-performance/05-ACTING-THEORY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.theater-performance.acting-theory.pebble",
+      "id": "maxim.theater-performance.acting-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.acting-theory.view",
+          "to": "maxim.theater-performance.acting-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "theater-performance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.theater-performance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-acting-theory.json",
-            "module": "theater-performance",
+            "guide": "theater-performance/05-ACTING-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-theater-performance-acting-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.source-corpus.pebble",
+          "to": "maxim.theater-performance.stagecraft.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "theater-performance",
             "guide": "theater-performance/06-STAGECRAFT.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.theater-performance.stagecraft.pebble",
+      "id": "maxim.theater-performance.stagecraft.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.stagecraft.view",
+          "to": "maxim.theater-performance.stagecraft.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "theater-performance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.theater-performance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-stagecraft.json",
-            "module": "theater-performance",
+            "guide": "theater-performance/06-STAGECRAFT.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-theater-performance-stagecraft.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.source-corpus.pebble",
+          "to": "maxim.theater-performance.opera.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "theater-performance",
             "guide": "theater-performance/07-OPERA.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.theater-performance.opera.pebble",
+      "id": "maxim.theater-performance.opera.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.opera.view",
+          "to": "maxim.theater-performance.opera.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "theater-performance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.theater-performance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-opera.json",
-            "module": "theater-performance",
+            "guide": "theater-performance/07-OPERA.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-theater-performance-opera.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.source-corpus.pebble",
+          "to": "maxim.theater-performance.dance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "theater-performance",
             "guide": "theater-performance/08-DANCE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.theater-performance.dance.pebble",
+      "id": "maxim.theater-performance.dance.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.dance.view",
+          "to": "maxim.theater-performance.dance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "theater-performance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.theater-performance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-dance.json",
-            "module": "theater-performance",
+            "guide": "theater-performance/08-DANCE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-theater-performance-dance.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.source-corpus.pebble",
+          "to": "maxim.theater-performance.performance-studies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "theater-performance",
             "guide": "theater-performance/09-PERFORMANCE-STUDIES.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.theater-performance.performance-studies.pebble",
+      "id": "maxim.theater-performance.performance-studies.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.theater-performance.performance-studies.view",
+          "to": "maxim.theater-performance.performance-studies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "theater-performance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.theater-performance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-theater-performance-performance-studies.json",
-            "module": "theater-performance",
+            "guide": "theater-performance/09-PERFORMANCE-STUDIES.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-theater-performance-performance-studies.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

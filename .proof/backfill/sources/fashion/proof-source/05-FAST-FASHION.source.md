@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-FAST-FASHION.md or promote .proof/backfill/sources/fashion/proof-source/05-FAST-FASHION.source.md after review"
 proof_original: "05-FAST-FASHION.md"
+proof_repair_command: "proof backfill 05-FAST-FASHION.md --output-source .proof/backfill/sources/fashion/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -212,6 +215,8 @@ WHAT MAKES SHEIN DIFFERENT FROM ZARA
 ---
 
 ## Environmental Calculus
+
+The European Commission links rapid production, frequent purchases, and shorter periods of garment use to overproduction and overconsumption [@ec-circular-textiles-strategy].
 
 ```
 GARMENT LIFECYCLE EMISSIONS

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OPERATOR-FRAME.md or promote .proof/backfill/sources/nanotechnology/proof-source/00-OPERATOR-FRAME.source.md after review"
 proof_original: "00-OPERATOR-FRAME.md"
+proof_repair_command: "proof backfill 00-OPERATOR-FRAME.md --output-source .proof/backfill/sources/nanotechnology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -148,6 +151,8 @@ COMMON STRUCTURE AT EVERY SCALE:
 ## What the Operator Sees in Each Domain
 
 ### Nanotechnology — Operating at Quantum/Surface-Force Boundaries
+
+As particles of the same material and shape get smaller, they expose more surface area per unit volume [@nanotechnology-source-01].
 
 The nanoscale Operator works where thermal noise is not a nuisance but the
 dominant force. At 300 K, kT = 0.026 eV. A covalent bond is ~3 eV. The ratio

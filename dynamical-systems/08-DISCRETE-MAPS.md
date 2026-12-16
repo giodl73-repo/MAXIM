@@ -208,6 +208,8 @@ pendulum — all contain horseshoes in their homoclinic tangles.
 
 ## Sharkovskii and "Period 3 Implies Chaos"
 
+For a continuous map from a real interval into itself, an orbit of least period three guarantees periodic points of every positive integer period. Li and Yorke also show the existence of an uncountable scrambled set under these hypotheses [@li-yorke-period-three, theorem 1].
+
 A startling order theorem for *continuous 1D maps* — purely about which periods can coexist.
 
 ```

@@ -57,6 +57,8 @@ LAPLACE LANDSCAPE
 
 ## 1. Definition and Region of Convergence
 
+For the one-sided transform, piecewise continuity on finite intervals and an exponential-order bound at infinity are sufficient for convergence in a right half-plane. The bound gives a guaranteed region and may leave out other points where the integral converges [@leblDiffyQs, §6.1].
+
 ### Bilateral Laplace Transform and the Fourier Bridge
 
 The bilateral (two-sided) Laplace transform is the general form:

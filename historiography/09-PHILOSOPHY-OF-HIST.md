@@ -46,6 +46,8 @@ PHILOSOPHY OF HISTORY: TWO BRANCHES
 
 ## Causation in History
 
+The covering-law model sought to explain events by subsuming them under general laws. Later accounts have given greater attention to the roles of agents, mechanisms, and contingent circumstances [@sep-history].
+
 Historical causation is not the same as physical causation. A physical law says: given conditions C, event E always follows. Historical explanations rarely invoke general laws; they cite specific conditions and mechanisms:
 
 ```

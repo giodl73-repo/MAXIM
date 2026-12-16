@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-GENE-EXPRESSION.md or promote .proof/backfill/sources/genomics/proof-source/04-GENE-EXPRESSION.source.md after review"
 proof_original: "04-GENE-EXPRESSION.md"
+proof_repair_command: "proof backfill 04-GENE-EXPRESSION.md --output-source .proof/backfill/sources/genomics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Gene Expression and RNA-seq
 
 ## The Big Picture
+
+RNA abundance is one way to measure gene expression [@genomics-source-04].
 
 ```
 FROM DNA TO EXPRESSION MEASUREMENT

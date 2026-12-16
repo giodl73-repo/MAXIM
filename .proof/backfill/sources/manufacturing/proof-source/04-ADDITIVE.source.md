@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ADDITIVE.md or promote .proof/backfill/sources/manufacturing/proof-source/04-ADDITIVE.source.md after review"
 proof_original: "04-ADDITIVE.md"
+proof_repair_command: "proof backfill 04-ADDITIVE.md --output-source .proof/backfill/sources/manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ ADDITIVE PROCESS LANDSCAPE
 ---
 
 ## FDM / FFF (Fused Deposition Modeling / Fused Filament Fabrication)
+
+Material extrusion selectively dispenses material through a nozzle. A filament-fed printer deposits softened thermoplastic along programmed paths [@mfg-nist-extrusion].
 
 ### Process Physics
 

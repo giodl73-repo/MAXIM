@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/pathology/02-inflammation-and-tissue-repair.source-record.md
 canonical_path: .proof/backfill/sources/pathology/02-inflammation-and-tissue-repair.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:pathology:02-inflammation-and-tissue-repair]
 concepts: [acute-inflammation, chemical-mediators, chronic-inflammation, granuloma, tissue-repair, wound-healing-fibrosis]
 root_concepts: [inflammation]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `7` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

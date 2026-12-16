@@ -56,6 +56,8 @@ PROCESSING PARAMETERS THAT MATTER:
 
 ## Polymer Melt Rheology (Why It Matters)
 
+The viscosity of many polymer melts decreases as shear rate increases, a behavior called shear thinning [@mp-annual-polymer-rheology].
+
 ```
 RHEOLOGY FUNDAMENTALS
 ──────────────────────────────────────────────────────────────────

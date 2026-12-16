@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-VERTEBRATE-EVOLUTION.md or promote .proof/backfill/sources/paleontology/proof-source/08-VERTEBRATE-EVOLUTION.source.md after review"
 proof_original: "08-VERTEBRATE-EVOLUTION.md"
+proof_repair_command: "proof backfill 08-VERTEBRATE-EVOLUTION.md --output-source .proof/backfill/sources/paleontology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ updated: null
 ---
 
 ## Jawless Vertebrates — The Foundation
+
+Hagfishes and lampreys are the two living lineages of jawless vertebrates [@paleo-atlas-jawless].
 
 ```
 EARLIEST VERTEBRATES:

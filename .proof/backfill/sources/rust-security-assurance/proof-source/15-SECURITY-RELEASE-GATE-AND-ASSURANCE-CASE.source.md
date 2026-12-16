@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-SECURITY-RELEASE-GATE-AND-ASSURANCE-CASE.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/15-SECURITY-RELEASE-GATE-AND-ASSURANCE-CASE.source.md after review"
 proof_original: "15-SECURITY-RELEASE-GATE-AND-ASSURANCE-CASE.md"
+proof_repair_command: "proof backfill 15-SECURITY-RELEASE-GATE-AND-ASSURANCE-CASE.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/15-SECURITY-RELEASE-GATE-AND-ASSURANCE-CASE.md
 canonical_path: rust-security-assurance/15-SECURITY-RELEASE-GATE-AND-ASSURANCE-CASE.md
-backsource_ids: [proof-backfill:rust-security-assurance:15-security-release-gate-and-assurance-case]
+backsource_ids: [proof-backfill:rust-security-assurance:15-security-release-gate-and-assurance-case, git-history:rust-security-assurance:15-security-release-gate-and-assurance-case]
 concepts: [security release gate, assurance case, residual risk, release evidence]
 root_concepts: [security release gate]
 index_roles: [guide, root-concept]
@@ -54,6 +57,8 @@ Every verdict is bound to an artifact digest and deployment scope. A branch,
 tag, or successful pipeline is not the release subject.
 
 ## 1. Freeze the Decision Scope
+
+Identify the artifact by digest and tie build provenance to that identity. That preserves the scope of the release decision when a later build has the same version label [@slsaProvenance11].
 
 Record:
 

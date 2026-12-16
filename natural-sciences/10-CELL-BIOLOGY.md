@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+The plasma membrane consists of a phospholipid bilayer with associated proteins [@openstaxBioMembranes].
+
 ```
 Feature              Prokaryote                Eukaryote
 ──────────────────────────────────────────────────────────────────

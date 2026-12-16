@@ -63,6 +63,8 @@ THE COLUMBIAN EXCHANGE: SCALE AND SCOPE
 
 ## New World → Old World: The Transformations
 
+The movement of American crops after 1492 changed what could be grown and eaten elsewhere. Nunn and Qian distinguish the movement of crops such as potatoes and maize from their gradual adoption in different places [@nunn-qian-columbian].
+
 ### Potato → European Population Explosion
 
 See `food-plants/03-ROOT-TUBERS.md` for full treatment. Summary: potato provided ~2× calories per acre vs. rye in temperate climates. Northern European population doubled in 100 years in close correlation with potato adoption.

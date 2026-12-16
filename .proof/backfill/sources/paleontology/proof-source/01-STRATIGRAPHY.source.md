@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-STRATIGRAPHY.md or promote .proof/backfill/sources/paleontology/proof-source/01-STRATIGRAPHY.source.md after review"
 proof_original: "01-STRATIGRAPHY.md"
+proof_repair_command: "proof backfill 01-STRATIGRAPHY.md --output-source .proof/backfill/sources/paleontology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ updated: null
 ---
 
 ## Lithostratigraphy
+
+Lithostratigraphic units are defined by observable rock characteristics and stratigraphic relationships [@paleo-ics-litho].
 
 ```
 STRATIGRAPHIC HIERARCHY AS CONTAINMENT SCHEMA:

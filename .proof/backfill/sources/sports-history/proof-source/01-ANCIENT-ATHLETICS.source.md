@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANCIENT-ATHLETICS.md or promote .proof/backfill/sources/sports-history/proof-source/01-ANCIENT-ATHLETICS.source.md after review"
 proof_original: "01-ANCIENT-ATHLETICS.md"
+proof_repair_command: "proof backfill 01-ANCIENT-ATHLETICS.md --output-source .proof/backfill/sources/sports-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Ancient Athletics
 
 ## The Big Picture
+
+The ancient Olympic Games took place at Olympia as part of a festival honoring Zeus [@sports-history-source-01].
 
 ```
 +------------------------------------------------------------------+

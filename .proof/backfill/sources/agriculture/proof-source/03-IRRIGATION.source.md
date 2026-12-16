@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-IRRIGATION.md or promote .proof/backfill/sources/agriculture/proof-source/03-IRRIGATION.source.md after review"
 proof_original: "03-IRRIGATION.md"
+proof_repair_command: "proof backfill 03-IRRIGATION.md --output-source .proof/backfill/sources/agriculture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Irrigation — Water Delivery, Efficiency, Salinization
 
 ## The Big Picture
+
+The FAO crop-coefficient method estimates crop evapotranspiration under
+standard conditions by multiplying reference evapotranspiration by a crop
+coefficient [@faoCropEvapotranspiration, Equation 56].
 
 Irrigation enables agriculture where rainfall is insufficient or unreliable. It covers ~20% of cropland but produces ~40% of global food — the most productive land on Earth. But it comes at a cost: 70% of global freshwater withdrawals, depletion of fossil aquifers, salinization of ~20% of irrigated land, and downstream ecosystem destruction. Precision water delivery is arguably agriculture's most critical efficiency challenge.
 

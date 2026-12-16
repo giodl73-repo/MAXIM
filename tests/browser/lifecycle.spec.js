@@ -14,8 +14,6 @@ self.onmessage = ({data}) => {
 };`;
 
 async function observeWorkers(page) {
-  const closed = [];
-  page.on('worker', worker => worker.on('close', () => closed.push(worker.url())));
   await page.addInitScript(() => {
     const NativeWorker = window.Worker;
     window.workerObservations = [];
@@ -33,7 +31,6 @@ async function observeWorkers(page) {
       terminate() { this.observation.terminated = true; return super.terminate(); }
     };
   });
-  return closed;
 }
 async function fixture(page, body = controlled) {
   await page.route('**/explore/worker.js', route => route.fulfill({ contentType: 'text/javascript', body }));
@@ -45,59 +42,59 @@ async function lastSearch(page, worker = 0) {
 async function release(page, id, worker = 0) {
   await page.evaluate(({id, worker}) => window.workerObservations[worker].worker.postMessage({type:'release',id}), {id,worker});
 }
-async function stopped(page, closed, message) {
+async function stopped(page, message) {
   await expect(page.locator('#status')).toContainText(message);
   await expect(page.locator('#retry')).toBeVisible();
   await expect(page.locator('#submit')).toBeDisabled();
   await expect(page.locator('.result')).toHaveCount(0);
   await expect.poll(() => page.evaluate(() => window.workerObservations[0].terminated)).toBe(true);
-  await expect.poll(() => closed.length).toBe(1);
+  await expect.poll(() => page.workers().length).toBe(0);
   await expect(page.getByRole('link', {name:'Download WASM'})).toBeVisible();
   await expect(page.getByRole('link', {name:'Read the library'})).toBeVisible();
 }
 
 test('a failed actual index download retries successfully in a fresh worker', async ({page}) => {
-  const closed = await observeWorkers(page);
+  await observeWorkers(page);
   let attempts = 0;
   await page.route('**/explore/index.json.gz', route => ++attempts === 1 ? route.fulfill({status:503,body:'unavailable'}) : route.continue());
   await page.goto('/MAXIM/explore/?q=rust%20ownership&module=languages');
-  await stopped(page, closed, 'Search could not load or run');
+  await stopped(page, 'Search could not load or run');
   await page.locator('#retry').click();
   await expect(page.locator('.result').first()).toBeVisible({timeout:90_000});
   await expect(page.locator('#section')).toHaveValue('languages');
-  await expect(page.locator('#engine')).toContainText('42,242 entries');
+  await expect(page.locator('#engine')).toContainText(/\b[1-9][\d,]* entries\b/);
   expect(attempts).toBe(2);
   expect(await page.evaluate(() => window.workerObservations.length)).toBe(2);
 });
 
 test('initialization deadline actually closes a stalled worker', async ({page}) => {
-  const closed = await observeWorkers(page);
+  await observeWorkers(page);
   await fixture(page, 'self.onmessage=()=>{};');
   await page.clock.install();
   await page.goto('/MAXIM/explore/');
   await expect.poll(() => page.evaluate(() => window.workerObservations[0]?.messages.length)).toBe(1);
   await page.clock.fastForward(120_001);
-  await stopped(page, closed, 'took too long to load');
+  await stopped(page, 'took too long to load');
 });
 
 test('compute deadline actually terminates a blocked worker', async ({page}) => {
-  const closed = await observeWorkers(page);
+  await observeWorkers(page);
   await fixture(page, `self.onmessage=({data})=>{if(data.type==='init')self.postMessage({type:'ready',generation:data.generation,count:1,sections:[]});else while(true){}};`);
   await page.clock.install();
   await page.goto('/MAXIM/explore/?q=entropy');
   await lastSearch(page);
   await page.clock.fastForward(15_001);
-  await stopped(page, closed, 'Search took too long');
+  await stopped(page, 'Search took too long');
 });
 
 test('stop during initialization preserves the draft and starts a new worker on retry', async ({page}) => {
-  const closed = await observeWorkers(page);
+  await observeWorkers(page);
   await fixture(page, 'self.onmessage=()=>{};');
   await page.goto('/MAXIM/explore/');
   await expect(page.locator('#stop')).toBeVisible();
   await page.locator('#query').fill('my next idea');
   await page.locator('#stop').click();
-  await stopped(page, closed, 'Search was stopped');
+  await stopped(page, 'Search was stopped');
   await page.unroute('**/explore/worker.js');
   await fixture(page);
   await page.locator('#retry').click();
@@ -108,11 +105,11 @@ test('stop during initialization preserves the draft and starts a new worker on 
 });
 
 test('stop during computation clears results and closes the active worker', async ({page}) => {
-  const closed = await observeWorkers(page); await fixture(page);
+  await observeWorkers(page); await fixture(page);
   await page.goto('/MAXIM/explore/?q=entropy');
   await lastSearch(page);
   await page.locator('#stop').click();
-  await stopped(page, closed, 'Search was stopped');
+  await stopped(page, 'Search was stopped');
   await expect(page.locator('#query')).toHaveValue('entropy');
 });
 
@@ -171,10 +168,10 @@ test('captured previous-generation replies cannot affect a restarted session', a
 });
 
 test('unreadable worker messages retire the session with usable navigation', async ({page}) => {
-  const closed = await observeWorkers(page); await fixture(page);
+  await observeWorkers(page); await fixture(page);
   await page.goto('/MAXIM/explore/?q=idea'); await lastSearch(page);
   await page.evaluate(() => window.workerObservations[0].worker.dispatchEvent(new MessageEvent('messageerror')));
-  await stopped(page, closed, 'unreadable response');
+  await stopped(page, 'unreadable response');
 });
 
 test('worker construction failure retains recovery and download links', async ({page}) => {

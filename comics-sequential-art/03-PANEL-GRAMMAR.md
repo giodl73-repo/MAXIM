@@ -210,6 +210,8 @@ WEBTOON (top to bottom)
 
 ## Page Layout: The Page as Unit
 
+Neil Cohn asked participants to number panels on pages with empty frames. Certain panel arrangements led readers to depart from the default left-to-right, top-to-bottom sequence even without story content [@cohn-navigating-comics].
+
 The layout of a full page is itself a composition.
 
 ```

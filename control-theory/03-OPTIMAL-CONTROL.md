@@ -165,6 +165,8 @@ CURSE OF DIMENSIONALITY:
 
 ## LQR — Linear Quadratic Regulator
 
+For the continuous-time infinite-horizon LQR problem, with a stabilizable linear model and suitable quadratic weights, the stabilizing algebraic Riccati solution gives a constant linear state-feedback gain [@tedrake-lqr, Basic Derivation].
+
 The most important optimal control result: closed-form solution for linear systems.
 
 ```

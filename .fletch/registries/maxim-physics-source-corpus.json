@@ -4,7 +4,7 @@
   "registry_id": "maxim-physics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.physics.source-corpus.pebble",
+      "id": "maxim.physics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-physics-source-corpus",
+          "to": "maxim.physics.electrostatics.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-physics-source-corpus.json",
             "module": "physics",
+            "guide": "physics/01-ELECTROSTATICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physics.magnetostatics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physics",
+            "guide": "physics/02-MAGNETOSTATICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physics.maxwell.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physics",
+            "guide": "physics/03-MAXWELL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physics.em-waves.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physics",
+            "guide": "physics/04-EM-WAVES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physics.motors-generators.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physics",
+            "guide": "physics/05-MOTORS-GENERATORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physics.mhd.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physics",
+            "guide": "physics/06-MHD.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physics.liquid-metals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physics",
+            "guide": "physics/07-LIQUID-METALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physics.quantum-bridge.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physics",
+            "guide": "physics/08-QUANTUM-BRIDGE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physics.zero-point-energy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physics",
+            "guide": "physics/09-ZERO-POINT-ENERGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physics.gravity-em.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physics",
+            "guide": "physics/10-GRAVITY-EM.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "physics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.source-corpus.pebble",
+          "to": "maxim.physics.electrostatics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physics",
             "guide": "physics/01-ELECTROSTATICS.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.physics.electrostatics.pebble",
+      "id": "maxim.physics.electrostatics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.electrostatics.view",
+          "to": "maxim.physics.electrostatics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physics-electrostatics.json",
-            "module": "physics",
+            "guide": "physics/01-ELECTROSTATICS.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physics-electrostatics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.source-corpus.pebble",
+          "to": "maxim.physics.magnetostatics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physics",
             "guide": "physics/02-MAGNETOSTATICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.physics.magnetostatics.pebble",
+      "id": "maxim.physics.magnetostatics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.magnetostatics.view",
+          "to": "maxim.physics.magnetostatics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physics-magnetostatics.json",
-            "module": "physics",
+            "guide": "physics/02-MAGNETOSTATICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physics-magnetostatics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.source-corpus.pebble",
+          "to": "maxim.physics.maxwell.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physics",
             "guide": "physics/03-MAXWELL.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.physics.maxwell.pebble",
+      "id": "maxim.physics.maxwell.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.maxwell.view",
+          "to": "maxim.physics.maxwell.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physics-maxwell.json",
-            "module": "physics",
+            "guide": "physics/03-MAXWELL.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physics-maxwell.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.source-corpus.pebble",
+          "to": "maxim.physics.em-waves.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physics",
             "guide": "physics/04-EM-WAVES.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.physics.em-waves.pebble",
+      "id": "maxim.physics.em-waves.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.em-waves.view",
+          "to": "maxim.physics.em-waves.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physics-em-waves.json",
-            "module": "physics",
+            "guide": "physics/04-EM-WAVES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physics-em-waves.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.source-corpus.pebble",
+          "to": "maxim.physics.motors-generators.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physics",
             "guide": "physics/05-MOTORS-GENERATORS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.physics.motors-generators.pebble",
+      "id": "maxim.physics.motors-generators.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.motors-generators.view",
+          "to": "maxim.physics.motors-generators.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physics-motors-generators.json",
-            "module": "physics",
+            "guide": "physics/05-MOTORS-GENERATORS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physics-motors-generators.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.source-corpus.pebble",
+          "to": "maxim.physics.mhd.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physics",
             "guide": "physics/06-MHD.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.physics.mhd.pebble",
+      "id": "maxim.physics.mhd.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.mhd.view",
+          "to": "maxim.physics.mhd.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physics-mhd.json",
-            "module": "physics",
+            "guide": "physics/06-MHD.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physics-mhd.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.source-corpus.pebble",
+          "to": "maxim.physics.liquid-metals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physics",
             "guide": "physics/07-LIQUID-METALS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.physics.liquid-metals.pebble",
+      "id": "maxim.physics.liquid-metals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.liquid-metals.view",
+          "to": "maxim.physics.liquid-metals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physics-liquid-metals.json",
-            "module": "physics",
+            "guide": "physics/07-LIQUID-METALS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physics-liquid-metals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.source-corpus.pebble",
+          "to": "maxim.physics.quantum-bridge.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physics",
             "guide": "physics/08-QUANTUM-BRIDGE.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.physics.quantum-bridge.pebble",
+      "id": "maxim.physics.quantum-bridge.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.quantum-bridge.view",
+          "to": "maxim.physics.quantum-bridge.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physics-quantum-bridge.json",
-            "module": "physics",
+            "guide": "physics/08-QUANTUM-BRIDGE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physics-quantum-bridge.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.source-corpus.pebble",
+          "to": "maxim.physics.zero-point-energy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physics",
             "guide": "physics/09-ZERO-POINT-ENERGY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.physics.zero-point-energy.pebble",
+      "id": "maxim.physics.zero-point-energy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.zero-point-energy.view",
+          "to": "maxim.physics.zero-point-energy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physics-zero-point-energy.json",
-            "module": "physics",
+            "guide": "physics/09-ZERO-POINT-ENERGY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physics-zero-point-energy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.source-corpus.pebble",
+          "to": "maxim.physics.gravity-em.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physics",
             "guide": "physics/10-GRAVITY-EM.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.physics.gravity-em.pebble",
+      "id": "maxim.physics.gravity-em.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physics.gravity-em.view",
+          "to": "maxim.physics.gravity-em.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physics-gravity-em.json",
-            "module": "physics",
+            "guide": "physics/10-GRAVITY-EM.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physics-gravity-em.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

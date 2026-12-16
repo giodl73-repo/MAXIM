@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MANUFACTURING.md or promote .proof/backfill/sources/mechanical/proof-source/05-MANUFACTURING.source.md after review"
 proof_original: "05-MANUFACTURING.md"
+proof_repair_command: "proof backfill 05-MANUFACTURING.md --output-source .proof/backfill/sources/mechanical/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -291,6 +294,9 @@ Residual stresses: weld shrinks as it cools → tension in weld, compression in 
 ---
 
 ## Additive Manufacturing
+
+Additive manufacturing builds a physical part from a digital design by
+adding material, typically layer by layer [@nistAdditiveManufacturing].
 
 ```
 Process        Material        Mechanism           Characteristics

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 17-SQL.md or promote .proof/backfill/sources/languages/proof-source/17-SQL.source.md after review"
 proof_original: "17-SQL.md"
+proof_repair_command: "proof backfill 17-SQL.md --output-source .proof/backfill/sources/languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -43,6 +46,8 @@ updated: null
 ---
 
 ## SQL Execution Pipeline & Relational Model Landscape
+
+PostgreSQL’s chapter on queries documents table expressions, select lists, sorting, and limits [@languages-postgres-query].
 
 ```
 QUERY EXECUTION PIPELINE

@@ -52,6 +52,8 @@ The literary canon is the set of texts that a culture treats as centrally import
 
 ## Layer 1: How Canons Form — The Mechanisms
 
+Joseph Csicsila uses changing selections in American literature anthologies to trace shifts in academic judgments about which writers to teach [@lit-csicsila-canons].
+
 ### The Self-Reinforcing Loop
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-IR-THEORY.md or promote .proof/backfill/sources/political-science/proof-source/01-IR-THEORY.source.md after review"
 proof_original: "01-IR-THEORY.md"
+proof_repair_command: "proof backfill 01-IR-THEORY.md --output-source .proof/backfill/sources/political-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ produce Hobbesian enemies or Kantian friends depending on the culture that inter
 ---
 
 ## Section 1: Realism
+
+Classical realism emphasizes power and interest in international politics. Morgenthau’s formulation defines political interest in terms of power [@ir-sep-realism].
 
 ### Classical Realism — Morgenthau
 

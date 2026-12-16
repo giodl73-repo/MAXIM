@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ANALYTIC-CONTINUATION.md or promote .proof/backfill/sources/complex-analysis/proof-source/07-ANALYTIC-CONTINUATION.source.md after review"
 proof_original: "07-ANALYTIC-CONTINUATION.md"
+proof_repair_command: "proof backfill 07-ANALYTIC-CONTINUATION.md --output-source .proof/backfill/sources/complex-analysis/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ ANALYTIC CONTINUATION — PROCESS
 ---
 
 ## Identity Theorem — Proof and Implications
+
+If two holomorphic functions on a connected domain agree on a set with an accumulation point inside the domain, they agree throughout it [@dlmfComplexVariables].
 
 **Theorem**: If f: Ω → ℂ is holomorphic on a connected domain Ω and the zero set Z(f) = {z ∈ Ω: f(z) = 0} has an accumulation point in Ω, then f ≡ 0.
 

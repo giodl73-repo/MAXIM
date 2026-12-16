@@ -55,6 +55,8 @@ theoretical foundation of the Finite Element Method (FEM).
 
 ## Sobolev Spaces
 
+The Sobolev space H¹ consists of square-integrable functions whose first weak derivatives are also square-integrable [@pde-mit-sobolev].
+
 To make weak formulations rigorous, we need function spaces that track both function
 values and derivatives in L².
 

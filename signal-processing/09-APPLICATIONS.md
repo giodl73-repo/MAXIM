@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Polyphase filtering can convert a sampled signal to a new rate given by a ratio of two integers [@signal-processing-source-09].
+
 DSP is the invisible infrastructure of modern technology. Every domain from audio to radar
 to medicine to ML uses the same mathematical toolkit — just different signals and targets.
 

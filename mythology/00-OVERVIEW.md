@@ -74,6 +74,8 @@ Mythology is the systematic study of **sacred narratives** — stories that a cu
 
 ## Campbell's Monomyth — The Hero's Journey
 
+Campbell’s model organizes the journey into three broad movements: separation, initiation, and return [@myth-campbell-journey].
+
 ```
 ┌──────────────────────────────────────────────────────────────────┐
 │                    THE HERO'S JOURNEY                            │

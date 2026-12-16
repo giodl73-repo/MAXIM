@@ -50,6 +50,8 @@ JOINING PROCESS MAP
 
 ## Fusion Welding Processes
 
+Fusion welding joins workpieces by locally melting material at the joint [@mfg-twi-fusion].
+
 ### MIG Welding (GMAW — Gas Metal Arc Welding)
 
 ```

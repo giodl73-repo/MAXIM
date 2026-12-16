@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Endotherms rely heavily on metabolic heat, while ectotherms depend more on heat from their surroundings [@zoology-source-03].
+
 Comparative physiology uses the diversity of animal designs to understand the physics and chemistry of biological function. Every major organ system has been solved differently by different phyla — sometimes convergently (independent origins of the eye, closed circulatory system), sometimes divergently (different solutions to the same problem: gas exchange across gill, lung, trachea, skin). The comparative approach reveals what is physically necessary vs what is historically contingent.
 
 ```

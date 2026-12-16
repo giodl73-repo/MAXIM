@@ -56,6 +56,8 @@ updated: null
 
 ## Taphonomy — The Science of Preservation
 
+Burial can protect remains from some processes of decay and destruction, and hard parts generally have a better chance of preservation [@paleo-nps-formation].
+
 ```
 TAPHONOMY (Efremov, 1940): study of all processes between death and fossil record
 

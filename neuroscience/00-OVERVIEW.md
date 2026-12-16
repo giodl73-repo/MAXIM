@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Neural circuits link cells within and across brain regions, allowing signals to travel between them [@neuroscience-wave-00].
+
 ```
     NEUROSCIENCE LANDSCAPE — LEVELS WITH CROSS-LEVEL CAUSAL FLOW
     ==============================================================
@@ -59,6 +61,8 @@ updated: null
 ---
 
 ## Brain Anatomy Hierarchy
+
+The cerebellum contributes to coordination of movement and balance [@neuro-iqwig-brain].
 
 ```
     CENTRAL NERVOUS SYSTEM

@@ -76,6 +76,8 @@ FINITE FIELDS:
 
 ## Polynomial Rings over Fields
 
+Over a field, division by a nonzero polynomial yields a unique quotient and remainder, with the remainder either zero or of smaller degree than the divisor. The division step uses the inverse of the divisor's leading coefficient [@judsonAbstractAlgebra, §17.2].
+
 ```
 F[x] for field F:
   Euclidean domain with d(f) = deg(f).

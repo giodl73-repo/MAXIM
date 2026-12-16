@@ -131,6 +131,8 @@ All realized 50–70 years after he wrote them.
 
 ## Robert Goddard (1882–1945)
 
+NASA dates Goddard’s first successful liquid-fueled rocket flight to March 16, 1926, in Auburn, Massachusetts [@nasa-first-liquid-fueled-flight].
+
 ### Bio Snapshot
 
 American physicist and engineer. Clark University. Funded largely by the Guggenheim family. Secretive to the point of paranoia — published little, shunned collaboration, worked in New Mexico (Roswell area) to avoid scrutiny. Died of throat cancer in 1945.

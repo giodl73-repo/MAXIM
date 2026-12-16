@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/botany/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/botany/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Botany — Overview: The Plant Kingdom
 
 ## The Big Picture
+
+In vascular plants, roots and shoots form linked organ systems. Roots generally anchor the plant and absorb water and minerals, while shoots include stems and leaves [@openstaxPlantBody].
 
 Plants are the primary energy transducers of life on Earth — converting solar photons into chemical energy that all heterotrophs depend on. They colonized land ~470 million years ago and transformed the planet: building soil, oxygenating the atmosphere, creating forests that drove carbon burial and climate stabilization.
 

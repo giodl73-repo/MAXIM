@@ -244,6 +244,8 @@ Results:
 
 ## Marshmallow Test — And Its Replication Crisis
 
+Watts and colleagues found a smaller association between waiting time and later achievement than earlier studies reported. The association weakened further after accounting for family background, early cognitive ability, and the home environment [@watts2018-marshmallow].
+
 **Mischel et al. (1972)**: Stanford marshmallow test.
 - Child offered 1 marshmallow now OR 2 marshmallows if they wait 15 minutes
 - Follow-up studies: children who waited longer in preschool had better SAT scores, better outcomes in adolescence and adulthood

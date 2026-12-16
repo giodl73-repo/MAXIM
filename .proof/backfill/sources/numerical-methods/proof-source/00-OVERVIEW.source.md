@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/numerical-methods/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/numerical-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -73,6 +76,8 @@ Numerical methods are algorithms for approximating the solutions of mathematical
 ---
 
 ## The Critical Distinction: Stability, Conditioning, Accuracy
+
+Conditioning describes the sensitivity of the mathematical problem to its data. Backward stability asks whether the computed answer solves an instance with only a small perturbation of those data [@driscollBraunNumerical, ch. 1].
 
 This is the most important distinction in numerical computing. Even mathematicians who are expert in algorithm theory conflate these.
 

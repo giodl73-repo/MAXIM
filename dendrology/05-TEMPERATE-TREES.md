@@ -56,6 +56,8 @@ TEMPERATE TREE TAXONOMY MAP
 
 ## Section 1 — Gymnosperm vs. Angiosperm Wood Anatomy
 
+Most hardwoods have water-conducting vessels as well as fibers. In conifers, tracheids account for much of both conduction and mechanical support [@woodHandbookStructure].
+
 | Feature | Gymnosperm (Softwood) | Angiosperm (Hardwood) |
 |---------|----------------------|----------------------|
 | Water transport | Tracheids (bordered pits) | Vessels (perforated plates) |

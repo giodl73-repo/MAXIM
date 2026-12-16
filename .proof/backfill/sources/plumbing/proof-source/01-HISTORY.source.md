@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-HISTORY.md or promote .proof/backfill/sources/plumbing/proof-source/01-HISTORY.source.md after review"
 proof_original: "01-HISTORY.md"
+proof_repair_command: "proof backfill 01-HISTORY.md --output-source .proof/backfill/sources/plumbing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Plumbing History
 
 ## Lead Pipes to PEX: 4,000 Years of Water Management
+
+Frontinus recorded how ancient Rome distributed water from several aqueducts through the city [@plumbing-source-01].
 
 ```
 PLUMBING TIMELINE

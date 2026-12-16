@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The U.S. broadcast rules describe AM modulation in terms of carrier amplitude and FM modulation in terms of frequency deviation [@telecommunications-source-03].
+
 Radio broadcasting converts information to EM waves and propagates them through space.
 The antenna is the critical interface between circuit and wave; the link budget quantifies
 the complete power budget from transmitter to receiver.

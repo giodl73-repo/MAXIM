@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BAROQUE-DUTCH.md or promote .proof/backfill/sources/artists-architects/proof-source/02-BAROQUE-DUTCH.source.md after review"
 proof_original: "02-BAROQUE-DUTCH.md"
+proof_repair_command: "proof backfill 02-BAROQUE-DUTCH.md --output-source .proof/backfill/sources/artists-architects/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Baroque and Dutch Masters — Caravaggio, Rubens, Rembrandt, Vermeer, Velazquez
 
 ## The Baroque Context
+
+Caravaggio’s Supper at Emmaus uses foreshortened gestures and objects
+near the picture edge to bring the scene toward the viewer.
+[@ngCaravaggioEmmaus].
 
 ```
 BAROQUE (c. 1600–1750) — Three overlapping phenomena:

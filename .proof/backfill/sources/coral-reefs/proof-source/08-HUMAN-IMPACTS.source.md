@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-HUMAN-IMPACTS.md or promote .proof/backfill/sources/coral-reefs/proof-source/08-HUMAN-IMPACTS.source.md after review"
 proof_original: "08-HUMAN-IMPACTS.md"
+proof_repair_command: "proof backfill 08-HUMAN-IMPACTS.md --output-source .proof/backfill/sources/coral-reefs/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Human Impacts: Overfishing, Runoff, Physical Damage, Tourism
 
 ## The Big Picture
+
+Sediment and excess nutrients from land can reach reefs in runoff. Sediment can smother corals, while excess nutrients can favor algal growth [@noaa-coral-land-pollution].
 
 Coral reefs face simultaneous stressors operating at multiple scales — local (overfishing, runoff, physical damage) and global (warming, acidification). The local stressors compound the global ones: a reef with intact herbivore populations can recover from bleaching faster than a heavily fished reef. Management of local stressors is therefore one of the few levers available to buy time for reefs while global emissions are addressed.
 

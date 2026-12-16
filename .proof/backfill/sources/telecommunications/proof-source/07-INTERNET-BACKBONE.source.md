@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INTERNET-BACKBONE.md or promote .proof/backfill/sources/telecommunications/proof-source/07-INTERNET-BACKBONE.source.md after review"
 proof_original: "07-INTERNET-BACKBONE.md"
+proof_repair_command: "proof backfill 07-INTERNET-BACKBONE.md --output-source .proof/backfill/sources/telecommunications/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Internet Backbone — A Layered Guide
 
 ## The Big Picture
+
+BGP exchanges network reachability information between autonomous systems [@telecommunications-source-07].
 
 The internet is a layered hierarchy of networks. The physical infrastructure
 of fiber, IXPs, and submarine cables underpins the logical structure of BGP routing.

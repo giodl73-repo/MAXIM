@@ -6,7 +6,11 @@
 
 ## Finding North — The Polaris Method
 
-The single most important celestial navigation skill. Works anywhere in the Northern Hemisphere.
+Polaris lies close to the north celestial pole. When visible, it gives an
+approximate direction to true north [@nasaFindingPolaris]. A magnetic compass
+follows the local magnetic field. The angle between magnetic and true north
+is magnetic declination, which varies with location and date
+[@noaaMagneticDeclination].
 
 ```
 FINDING POLARIS (NORTH STAR)
@@ -558,7 +562,7 @@ This connects Map 01 (Earth's rotation drives the 15-degrees-per-hour relationsh
 ## Cross-References
 
 - **Celestial mechanics** → [astronomy/](../astronomy/00-OVERVIEW.md)
-- **Map projections** → [atlas/31-MAP-PROJECTIONS.md](31-MAP-PROJECTIONS.md) *(planned)*
-- **Magnetic declination** → [atlas/29-MAGNETIC-DECLINATION.md](29-MAGNETIC-DECLINATION.md) *(planned)*
-- **Exploration routes** → [atlas/41-EXPLORATION-ROUTES.md](41-EXPLORATION-ROUTES.md) *(planned)*
+- [Map projections](../cartography/04-PROJECTIONS.md)
+- [Magnetic declination](../cartography/02-PORTOLAN-CHARTS.md#the-magnetic-declination-problem)
+- [Exploration routes](../explorers/02-AGE-OF-EXPLORATION.md)
 - **Cartography** → [cartography/](../cartography/00-OVERVIEW.md)

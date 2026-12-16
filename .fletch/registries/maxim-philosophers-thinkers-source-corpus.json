@@ -4,7 +4,7 @@
   "registry_id": "maxim-philosophers-thinkers-source-corpus",
   "fletches": [
     {
-      "id": "maxim.philosophers-thinkers.source-corpus.pebble",
+      "id": "maxim.philosophers-thinkers.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-philosophers-thinkers-source-corpus",
+          "to": "maxim.philosophers-thinkers.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-source-corpus.json",
             "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophers-thinkers.ancient-greek.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/01-ANCIENT-GREEK.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophers-thinkers.hellenistic-roman.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/02-HELLENISTIC-ROMAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophers-thinkers.medieval-islamic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/03-MEDIEVAL-ISLAMIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophers-thinkers.rationalists.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/04-RATIONALISTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophers-thinkers.empiricists-enlightenment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/05-EMPIRICISTS-ENLIGHTENMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophers-thinkers.kant-german-idealism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/06-KANT-GERMAN-IDEALISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophers-thinkers.19th-century.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/07-19TH-CENTURY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophers-thinkers.08-analytic-tradition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/08-ANALYTIC-TRADITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophers-thinkers.20th-century-continental.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/09-20TH-CENTURY-CONTINENTAL.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "philosophers-thinkers",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
+          "to": "maxim.philosophers-thinkers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophers-thinkers",
             "guide": "philosophers-thinkers/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.philosophers-thinkers.overview.pebble",
+      "id": "maxim.philosophers-thinkers.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.overview.view",
+          "to": "maxim.philosophers-thinkers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophers-thinkers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-overview.json",
-            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophers-thinkers-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
+          "to": "maxim.philosophers-thinkers.ancient-greek.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophers-thinkers",
             "guide": "philosophers-thinkers/01-ANCIENT-GREEK.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.philosophers-thinkers.ancient-greek.pebble",
+      "id": "maxim.philosophers-thinkers.ancient-greek.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.ancient-greek.view",
+          "to": "maxim.philosophers-thinkers.ancient-greek.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophers-thinkers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-ancient-greek.json",
-            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/01-ANCIENT-GREEK.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophers-thinkers-ancient-greek.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
+          "to": "maxim.philosophers-thinkers.hellenistic-roman.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophers-thinkers",
             "guide": "philosophers-thinkers/02-HELLENISTIC-ROMAN.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.philosophers-thinkers.hellenistic-roman.pebble",
+      "id": "maxim.philosophers-thinkers.hellenistic-roman.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.hellenistic-roman.view",
+          "to": "maxim.philosophers-thinkers.hellenistic-roman.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophers-thinkers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-hellenistic-roman.json",
-            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/02-HELLENISTIC-ROMAN.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophers-thinkers-hellenistic-roman.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
+          "to": "maxim.philosophers-thinkers.medieval-islamic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophers-thinkers",
             "guide": "philosophers-thinkers/03-MEDIEVAL-ISLAMIC.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.philosophers-thinkers.medieval-islamic.pebble",
+      "id": "maxim.philosophers-thinkers.medieval-islamic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.medieval-islamic.view",
+          "to": "maxim.philosophers-thinkers.medieval-islamic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophers-thinkers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-medieval-islamic.json",
-            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/03-MEDIEVAL-ISLAMIC.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophers-thinkers-medieval-islamic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
+          "to": "maxim.philosophers-thinkers.rationalists.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophers-thinkers",
             "guide": "philosophers-thinkers/04-RATIONALISTS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.philosophers-thinkers.rationalists.pebble",
+      "id": "maxim.philosophers-thinkers.rationalists.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.rationalists.view",
+          "to": "maxim.philosophers-thinkers.rationalists.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophers-thinkers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-rationalists.json",
-            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/04-RATIONALISTS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophers-thinkers-rationalists.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
+          "to": "maxim.philosophers-thinkers.empiricists-enlightenment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophers-thinkers",
             "guide": "philosophers-thinkers/05-EMPIRICISTS-ENLIGHTENMENT.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.philosophers-thinkers.empiricists-enlightenment.pebble",
+      "id": "maxim.philosophers-thinkers.empiricists-enlightenment.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.empiricists-enlightenment.view",
+          "to": "maxim.philosophers-thinkers.empiricists-enlightenment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophers-thinkers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-empiricists-enlightenment.json",
-            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/05-EMPIRICISTS-ENLIGHTENMENT.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophers-thinkers-empiricists-enlightenment.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
+          "to": "maxim.philosophers-thinkers.kant-german-idealism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophers-thinkers",
             "guide": "philosophers-thinkers/06-KANT-GERMAN-IDEALISM.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.philosophers-thinkers.kant-german-idealism.pebble",
+      "id": "maxim.philosophers-thinkers.kant-german-idealism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.kant-german-idealism.view",
+          "to": "maxim.philosophers-thinkers.kant-german-idealism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophers-thinkers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-kant-german-idealism.json",
-            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/06-KANT-GERMAN-IDEALISM.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophers-thinkers-kant-german-idealism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
+          "to": "maxim.philosophers-thinkers.19th-century.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophers-thinkers",
             "guide": "philosophers-thinkers/07-19TH-CENTURY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.philosophers-thinkers.19th-century.pebble",
+      "id": "maxim.philosophers-thinkers.19th-century.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.19th-century.view",
+          "to": "maxim.philosophers-thinkers.19th-century.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophers-thinkers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-19th-century.json",
-            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/07-19TH-CENTURY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophers-thinkers-19th-century.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
+          "to": "maxim.philosophers-thinkers.08-analytic-tradition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophers-thinkers",
             "guide": "philosophers-thinkers/08-ANALYTIC-TRADITION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.philosophers-thinkers.08-analytic-tradition.pebble",
+      "id": "maxim.philosophers-thinkers.08-analytic-tradition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.08-analytic-tradition.view",
+          "to": "maxim.philosophers-thinkers.08-analytic-tradition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophers-thinkers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-08-analytic-tradition.json",
-            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/08-ANALYTIC-TRADITION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophers-thinkers-08-analytic-tradition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
+          "to": "maxim.philosophers-thinkers.20th-century-continental.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophers-thinkers",
             "guide": "philosophers-thinkers/09-20TH-CENTURY-CONTINENTAL.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.philosophers-thinkers.20th-century-continental.pebble",
+      "id": "maxim.philosophers-thinkers.20th-century-continental.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophers-thinkers.20th-century-continental.view",
+          "to": "maxim.philosophers-thinkers.20th-century-continental.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophers-thinkers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophers-thinkers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophers-thinkers-20th-century-continental.json",
-            "module": "philosophers-thinkers",
+            "guide": "philosophers-thinkers/09-20TH-CENTURY-CONTINENTAL.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophers-thinkers-20th-century-continental.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

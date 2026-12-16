@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PASSIVE-SENSORS.md or promote .proof/backfill/sources/remote-sensing/proof-source/02-PASSIVE-SENSORS.source.md after review"
 proof_original: "02-PASSIVE-SENSORS.md"
+proof_repair_command: "proof backfill 02-PASSIVE-SENSORS.md --output-source .proof/backfill/sources/remote-sensing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Passive Sensors: Multispectral, Hyperspectral, Thermal
 
 ## The Big Picture
+
+Passive sensors measure naturally available radiation, such as reflected sunlight or thermal emission [@remote-sensing-02].
 
 Passive optical sensors record reflected solar energy (shortwave: 0.4-2.5 um) and/or thermally emitted energy (longwave TIR: 8-14 um). The fundamental question is spectral design: how many bands, where, and how wide? The answer determines what science is possible.
 

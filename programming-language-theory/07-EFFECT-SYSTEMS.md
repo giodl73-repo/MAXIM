@@ -59,6 +59,8 @@ Effect systems track what "side effects" a computation can perform — IO, state
 
 ## 1. Moggi's Computational Lambda Calculus
 
+Moggi uses monads to distinguish values from computations that produce values while accounting for effects [@plt-moggi-monads].
+
 Eugenio Moggi (1991) — the theoretical foundation for monads as effects:
 
 **The problem**: A function `A → B` says nothing about what it might do besides produce a B from an A. Side-effecting computations need a richer type.

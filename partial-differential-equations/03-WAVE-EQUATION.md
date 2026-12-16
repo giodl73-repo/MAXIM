@@ -52,6 +52,8 @@ field theories. Understanding it deeply gives you the template for all hyperboli
 
 ## 1D Wave Equation: Complete Solution
 
+On the whole line, d’Alembert’s formula uses initial displacement at the two characteristic endpoints and integrates initial velocity between them [@pde-jhu-dalembert].
+
 ```
   u_tt = c²u_xx,    u(x,0) = u₀(x),    u_t(x,0) = v₀(x)
 

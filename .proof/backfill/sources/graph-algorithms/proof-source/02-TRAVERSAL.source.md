@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-TRAVERSAL.md or promote .proof/backfill/sources/graph-algorithms/proof-source/02-TRAVERSAL.source.md after review"
 proof_original: "02-TRAVERSAL.md"
+proof_repair_command: "proof backfill 02-TRAVERSAL.md --output-source .proof/backfill/sources/graph-algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -83,6 +86,8 @@ skeleton plus one array.
 ---
 
 ## BFS — Layer by Layer
+
+With a FIFO queue, breadth-first search discovers reachable vertices in order of nondecreasing distance measured in edges [@ericksonAlgorithms, Basic Graph Algorithms].
 
 BFS dequeues a vertex, enqueues its undiscovered neighbors, and never revisits.
 Because the queue is FIFO, vertices come out in non-decreasing distance from the

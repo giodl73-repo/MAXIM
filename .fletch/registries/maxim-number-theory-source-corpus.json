@@ -4,7 +4,7 @@
   "registry_id": "maxim-number-theory-source-corpus",
   "fletches": [
     {
-      "id": "maxim.number-theory.source-corpus.pebble",
+      "id": "maxim.number-theory.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-number-theory-source-corpus",
+          "to": "maxim.number-theory.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-source-corpus.json",
             "module": "number-theory",
+            "guide": "number-theory/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.number-theory.divisibility-primes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "number-theory",
+            "guide": "number-theory/01-DIVISIBILITY-PRIMES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.number-theory.modular-arithmetic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "number-theory",
+            "guide": "number-theory/02-MODULAR-ARITHMETIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.number-theory.primitive-roots.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "number-theory",
+            "guide": "number-theory/03-PRIMITIVE-ROOTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.number-theory.quadratic-reciprocity.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "number-theory",
+            "guide": "number-theory/04-QUADRATIC-RECIPROCITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.number-theory.diophantine-equations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "number-theory",
+            "guide": "number-theory/05-DIOPHANTINE-EQUATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.number-theory.algebraic-number-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "number-theory",
+            "guide": "number-theory/06-ALGEBRAIC-NUMBER-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.number-theory.analytic-number-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "number-theory",
+            "guide": "number-theory/07-ANALYTIC-NUMBER-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.number-theory.riemann-hypothesis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "number-theory",
+            "guide": "number-theory/08-RIEMANN-HYPOTHESIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.number-theory.computational-number-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "number-theory",
+            "guide": "number-theory/09-COMPUTATIONAL-NUMBER-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.number-theory.cryptography-connections.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "number-theory",
+            "guide": "number-theory/10-CRYPTOGRAPHY-CONNECTIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "number-theory",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.overview.pebble",
+      "id": "maxim.number-theory.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.overview.view",
+          "to": "maxim.number-theory.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-overview.json",
-            "module": "number-theory",
+            "guide": "number-theory/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.divisibility-primes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/01-DIVISIBILITY-PRIMES.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.divisibility-primes.pebble",
+      "id": "maxim.number-theory.divisibility-primes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.divisibility-primes.view",
+          "to": "maxim.number-theory.divisibility-primes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-divisibility-primes.json",
-            "module": "number-theory",
+            "guide": "number-theory/01-DIVISIBILITY-PRIMES.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-divisibility-primes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.modular-arithmetic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/02-MODULAR-ARITHMETIC.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.modular-arithmetic.pebble",
+      "id": "maxim.number-theory.modular-arithmetic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.modular-arithmetic.view",
+          "to": "maxim.number-theory.modular-arithmetic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-modular-arithmetic.json",
-            "module": "number-theory",
+            "guide": "number-theory/02-MODULAR-ARITHMETIC.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-modular-arithmetic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.primitive-roots.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/03-PRIMITIVE-ROOTS.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.primitive-roots.pebble",
+      "id": "maxim.number-theory.primitive-roots.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.primitive-roots.view",
+          "to": "maxim.number-theory.primitive-roots.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-primitive-roots.json",
-            "module": "number-theory",
+            "guide": "number-theory/03-PRIMITIVE-ROOTS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-primitive-roots.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.quadratic-reciprocity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/04-QUADRATIC-RECIPROCITY.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.quadratic-reciprocity.pebble",
+      "id": "maxim.number-theory.quadratic-reciprocity.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.quadratic-reciprocity.view",
+          "to": "maxim.number-theory.quadratic-reciprocity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-quadratic-reciprocity.json",
-            "module": "number-theory",
+            "guide": "number-theory/04-QUADRATIC-RECIPROCITY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-quadratic-reciprocity.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.diophantine-equations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/05-DIOPHANTINE-EQUATIONS.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.diophantine-equations.pebble",
+      "id": "maxim.number-theory.diophantine-equations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.diophantine-equations.view",
+          "to": "maxim.number-theory.diophantine-equations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-diophantine-equations.json",
-            "module": "number-theory",
+            "guide": "number-theory/05-DIOPHANTINE-EQUATIONS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-diophantine-equations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.algebraic-number-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/06-ALGEBRAIC-NUMBER-THEORY.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.algebraic-number-theory.pebble",
+      "id": "maxim.number-theory.algebraic-number-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.algebraic-number-theory.view",
+          "to": "maxim.number-theory.algebraic-number-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-algebraic-number-theory.json",
-            "module": "number-theory",
+            "guide": "number-theory/06-ALGEBRAIC-NUMBER-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-algebraic-number-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.analytic-number-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/07-ANALYTIC-NUMBER-THEORY.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.analytic-number-theory.pebble",
+      "id": "maxim.number-theory.analytic-number-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.analytic-number-theory.view",
+          "to": "maxim.number-theory.analytic-number-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-analytic-number-theory.json",
-            "module": "number-theory",
+            "guide": "number-theory/07-ANALYTIC-NUMBER-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-analytic-number-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.riemann-hypothesis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/08-RIEMANN-HYPOTHESIS.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.riemann-hypothesis.pebble",
+      "id": "maxim.number-theory.riemann-hypothesis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.riemann-hypothesis.view",
+          "to": "maxim.number-theory.riemann-hypothesis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-riemann-hypothesis.json",
-            "module": "number-theory",
+            "guide": "number-theory/08-RIEMANN-HYPOTHESIS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-riemann-hypothesis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.computational-number-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/09-COMPUTATIONAL-NUMBER-THEORY.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.computational-number-theory.pebble",
+      "id": "maxim.number-theory.computational-number-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.computational-number-theory.view",
+          "to": "maxim.number-theory.computational-number-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-computational-number-theory.json",
-            "module": "number-theory",
+            "guide": "number-theory/09-COMPUTATIONAL-NUMBER-THEORY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-computational-number-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.source-corpus.pebble",
+          "to": "maxim.number-theory.cryptography-connections.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "number-theory",
             "guide": "number-theory/10-CRYPTOGRAPHY-CONNECTIONS.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.number-theory.cryptography-connections.pebble",
+      "id": "maxim.number-theory.cryptography-connections.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.number-theory.cryptography-connections.view",
+          "to": "maxim.number-theory.cryptography-connections.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "number-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.number-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-number-theory-cryptography-connections.json",
-            "module": "number-theory",
+            "guide": "number-theory/10-CRYPTOGRAPHY-CONNECTIONS.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-number-theory-cryptography-connections.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

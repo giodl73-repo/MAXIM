@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/fluid-dynamics/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/fluid-dynamics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Fluid Dynamics — Landscape and Taxonomy
 
 ## The Big Picture
+
+Mass conservation applies to both compressible and incompressible flow. In a steady duct, a change in area can change velocity, density, or both while the mass flow rate remains constant [@nasa-fluid-conservation].
 
 Fluid dynamics describes the motion of liquids and gases. It is one of the oldest and richest fields of applied mathematics, and it contains some of the deepest unsolved problems in science — most famously, the Clay Millennium Prize for the Navier-Stokes existence and smoothness problem. Reynolds number is the single most important dimensionless parameter in the field: it separates laminar from turbulent flow, simple from complex behavior, analytically tractable from computationally intractable.
 

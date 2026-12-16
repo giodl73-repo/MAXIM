@@ -21,6 +21,8 @@ updated: null
 
 ## The Title Hierarchy (Western European)
 
+In the British peerage, duke ranks above marquess, earl, viscount, and baron [@historical-geography-source-02].
+
 ```
 IMPERIAL / ROYAL TIER:
   Emperor / Empress

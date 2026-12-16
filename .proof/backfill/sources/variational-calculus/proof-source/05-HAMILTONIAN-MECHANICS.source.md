@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-HAMILTONIAN-MECHANICS.md or promote .proof/backfill/sources/variational-calculus/proof-source/05-HAMILTONIAN-MECHANICS.source.md after review"
 proof_original: "05-HAMILTONIAN-MECHANICS.md"
+proof_repair_command: "proof backfill 05-HAMILTONIAN-MECHANICS.md --output-source .proof/backfill/sources/variational-calculus/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,10 @@ symmetric structure that reveals the deep geometry of dynamics.
 ---
 
 ## The Legendre Transform
+
+If the momentum–velocity relation can be inverted locally, the
+Hamiltonian can be expressed in coordinates and momenta instead of
+coordinates and velocities [@liberzonVariationalControl, §2.4.1].
 
 The transformation from Lagrangian to Hamiltonian:
 

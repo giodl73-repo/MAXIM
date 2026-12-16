@@ -4,7 +4,7 @@
   "registry_id": "maxim-security-engineering-source-corpus",
   "fletches": [
     {
-      "id": "maxim.security-engineering.source-corpus.pebble",
+      "id": "maxim.security-engineering.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-security-engineering-source-corpus",
+          "to": "maxim.security-engineering.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-source-corpus.json",
             "module": "security-engineering",
+            "guide": "security-engineering/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.security-engineering.threat-modeling.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "security-engineering",
+            "guide": "security-engineering/01-THREAT-MODELING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.security-engineering.secure-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "security-engineering",
+            "guide": "security-engineering/02-SECURE-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.security-engineering.vulnerability-mgmt.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "security-engineering",
+            "guide": "security-engineering/03-VULNERABILITY-MGMT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.security-engineering.secure-sdlc.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "security-engineering",
+            "guide": "security-engineering/04-SECURE-SDLC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.security-engineering.identity-access.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "security-engineering",
+            "guide": "security-engineering/05-IDENTITY-ACCESS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.security-engineering.network-security.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "security-engineering",
+            "guide": "security-engineering/06-NETWORK-SECURITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.security-engineering.incident-response.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "security-engineering",
+            "guide": "security-engineering/07-INCIDENT-RESPONSE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.security-engineering.red-blue-team.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "security-engineering",
+            "guide": "security-engineering/08-RED-BLUE-TEAM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.security-engineering.compliance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "security-engineering",
+            "guide": "security-engineering/09-COMPLIANCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.security-engineering.threat-models.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "security-engineering",
+            "guide": "security-engineering/10-THREAT-MODELS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "security-engineering",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.overview.pebble",
+      "id": "maxim.security-engineering.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.overview.view",
+          "to": "maxim.security-engineering.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-overview.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.threat-modeling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/01-THREAT-MODELING.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.threat-modeling.pebble",
+      "id": "maxim.security-engineering.threat-modeling.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.threat-modeling.view",
+          "to": "maxim.security-engineering.threat-modeling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-threat-modeling.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/01-THREAT-MODELING.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-threat-modeling.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.secure-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/02-SECURE-DESIGN.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.secure-design.pebble",
+      "id": "maxim.security-engineering.secure-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.secure-design.view",
+          "to": "maxim.security-engineering.secure-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-secure-design.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/02-SECURE-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-secure-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.vulnerability-mgmt.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/03-VULNERABILITY-MGMT.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.vulnerability-mgmt.pebble",
+      "id": "maxim.security-engineering.vulnerability-mgmt.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.vulnerability-mgmt.view",
+          "to": "maxim.security-engineering.vulnerability-mgmt.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-vulnerability-mgmt.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/03-VULNERABILITY-MGMT.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-vulnerability-mgmt.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.secure-sdlc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/04-SECURE-SDLC.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.secure-sdlc.pebble",
+      "id": "maxim.security-engineering.secure-sdlc.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.secure-sdlc.view",
+          "to": "maxim.security-engineering.secure-sdlc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-secure-sdlc.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/04-SECURE-SDLC.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-secure-sdlc.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.identity-access.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/05-IDENTITY-ACCESS.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.identity-access.pebble",
+      "id": "maxim.security-engineering.identity-access.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.identity-access.view",
+          "to": "maxim.security-engineering.identity-access.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-identity-access.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/05-IDENTITY-ACCESS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-identity-access.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.network-security.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/06-NETWORK-SECURITY.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.network-security.pebble",
+      "id": "maxim.security-engineering.network-security.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.network-security.view",
+          "to": "maxim.security-engineering.network-security.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-network-security.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/06-NETWORK-SECURITY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-network-security.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.incident-response.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/07-INCIDENT-RESPONSE.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.incident-response.pebble",
+      "id": "maxim.security-engineering.incident-response.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.incident-response.view",
+          "to": "maxim.security-engineering.incident-response.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-incident-response.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/07-INCIDENT-RESPONSE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-incident-response.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.red-blue-team.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/08-RED-BLUE-TEAM.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.red-blue-team.pebble",
+      "id": "maxim.security-engineering.red-blue-team.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.red-blue-team.view",
+          "to": "maxim.security-engineering.red-blue-team.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-red-blue-team.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/08-RED-BLUE-TEAM.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-red-blue-team.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.compliance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/09-COMPLIANCE.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.compliance.pebble",
+      "id": "maxim.security-engineering.compliance.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.compliance.view",
+          "to": "maxim.security-engineering.compliance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-compliance.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/09-COMPLIANCE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-compliance.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.source-corpus.pebble",
+          "to": "maxim.security-engineering.threat-models.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "security-engineering",
             "guide": "security-engineering/10-THREAT-MODELS.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.security-engineering.threat-models.pebble",
+      "id": "maxim.security-engineering.threat-models.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.security-engineering.threat-models.view",
+          "to": "maxim.security-engineering.threat-models.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "security-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.security-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-security-engineering-threat-models.json",
-            "module": "security-engineering",
+            "guide": "security-engineering/10-THREAT-MODELS.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-security-engineering-threat-models.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

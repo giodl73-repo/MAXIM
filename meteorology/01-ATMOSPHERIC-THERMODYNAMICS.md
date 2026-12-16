@@ -123,6 +123,8 @@ HEIGHT
 
 ## CAPE and CIN — The Energy Budget
 
+CAPE measures the positive buoyant energy available to a lifted parcel under the assumptions of parcel theory. It depends on the parcel chosen and does not establish that the parcel will reach free convection [@nwsCape].
+
 **CAPE (Convective Available Potential Energy)** = integrated positive buoyancy from LFC to EL. Units: J/kg.
 
 ```

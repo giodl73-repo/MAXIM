@@ -297,6 +297,8 @@ VOICE IN UI
 
 ## Case Studies: Notable Identity Programs
 
+IBM’s Eye-Bee-M is a rebus designed by Paul Rand. IBM documents it as an extension of the visual identity alongside the striped lettermark [@ibmLogoHistory].
+
 ### NASA (1975 and 2020 revival)
 
 ```

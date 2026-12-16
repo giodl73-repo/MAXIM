@@ -67,6 +67,8 @@ BAROQUE AND ROCOCO LANDSCAPE
 
 ## Caravaggio (1571–1610): Tenebrism and the Counter-Reformation
 
+The National Gallery dates its *Supper at Emmaus* to 1601. The apostles' outstretched gestures and the basket near the edge of the table bring the moment of recognition toward the viewer [@ngCaravaggioEmmaus].
+
 ### Tenebrism: The Technical System
 
 ```

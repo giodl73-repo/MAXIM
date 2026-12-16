@@ -21,6 +21,8 @@ updated: null
 
 ## What Poetry Does That Prose Cannot
 
+Walt Whitman first published *Leaves of Grass* in 1855 and revised the collection through later editions [@writers-poets-source-07].
+
 Poetry exploits the full range of language's resources simultaneously: semantic content, sonic pattern, rhythm, line break, white space, and compression. Where prose can approximate these, poetry makes them structural.
 
 ```

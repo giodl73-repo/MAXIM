@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MICROSERVICES.md or promote .proof/backfill/sources/cloud-architecture/proof-source/05-MICROSERVICES.source.md after review"
 proof_original: "05-MICROSERVICES.md"
+proof_repair_command: "proof backfill 05-MICROSERVICES.md --output-source .proof/backfill/sources/cloud-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -246,6 +249,8 @@ TIERS:
 ---
 
 ## Azure Event Grid vs. Event Hubs vs. Service Bus
+
+Microsoft distinguishes Event Grid for notification and reaction, Event Hubs for event-stream ingestion, and Service Bus for brokered messages such as work items and commands [@azure-messaging-comparison].
 
 This is one of the most frequently confused topics in Azure integration.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Famous Quip and What It Actually Means
 
+The Golden Bull of 1356 set the number of imperial electors at seven [@historical-geography-source-04].
+
 Voltaire: "This agglomeration which was called and which still calls itself the Holy Roman Empire was neither holy, nor Roman, nor an empire."
 
 ```

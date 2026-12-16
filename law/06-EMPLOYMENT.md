@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: Employment Law Framework
 
+Title VII bars covered employers from making employment decisions on the basis of race, color, religion, sex, or national origin, subject to the statute's terms [@law-eeoc-title7].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                    US EMPLOYMENT LAW FRAMEWORK                           │

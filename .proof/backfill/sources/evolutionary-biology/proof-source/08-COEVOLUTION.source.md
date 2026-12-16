@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-COEVOLUTION.md or promote .proof/backfill/sources/evolutionary-biology/proof-source/08-COEVOLUTION.source.md after review"
 proof_original: "08-COEVOLUTION.md"
+proof_repair_command: "proof backfill 08-COEVOLUTION.md --output-source .proof/backfill/sources/evolutionary-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Coevolution and Arms Races
 
 ## The Big Picture
+
+Coevolution involves reciprocal evolutionary change. A close association can suggest a hypothesis, but testing it requires evidence that each lineage imposes selection on the other [@berkeleyCoevolution].
 
 Coevolution is reciprocal evolutionary change in two or more species, each acting as
 a selective agent on the other. It drives some of the most spectacular adaptations

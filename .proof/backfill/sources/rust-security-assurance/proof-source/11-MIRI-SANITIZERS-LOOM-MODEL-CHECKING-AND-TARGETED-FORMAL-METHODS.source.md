@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-MIRI-SANITIZERS-LOOM-MODEL-CHECKING-AND-TARGETED-FORMAL-METHODS.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/11-MIRI-SANITIZERS-LOOM-MODEL-CHECKING-AND-TARGETED-FORMAL-METHODS.source.md after review"
 proof_original: "11-MIRI-SANITIZERS-LOOM-MODEL-CHECKING-AND-TARGETED-FORMAL-METHODS.md"
+proof_repair_command: "proof backfill 11-MIRI-SANITIZERS-LOOM-MODEL-CHECKING-AND-TARGETED-FORMAL-METHODS.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/11-MIRI-SANITIZERS-LOOM-MODEL-CHECKING-AND-TARGETED-FORMAL-METHODS.md
 canonical_path: rust-security-assurance/11-MIRI-SANITIZERS-LOOM-MODEL-CHECKING-AND-TARGETED-FORMAL-METHODS.md
-backsource_ids: [proof-backfill:rust-security-assurance:11-miri-sanitizers-loom-model-checking-and-targeted-formal-methods]
+backsource_ids: [proof-backfill:rust-security-assurance:11-miri-sanitizers-loom-model-checking-and-targeted-formal-methods, git-history:rust-security-assurance:11-miri-sanitizers-loom-model-checking-and-targeted-formal-methods]
 concepts: [Miri, sanitizers, Loom, model checking, formal verification, unsafe rust]
 root_concepts: [program analysis]
 index_roles: [guide, root-concept]
@@ -65,6 +68,8 @@ results are valuable counterexamples. Neither should be generalized silently.
 | Deductive verification | mathematical argument for specified contracts | specification correctness, trusted solver/toolchain/axioms |
 
 ## Miri: Dynamic Rust Semantics
+
+Miri interprets Rust MIR and can detect classes of undefined behavior during execution. A successful run speaks to the explored executions and tool configuration [@miriDocumentation].
 
 Pin a nightly because Miri is distributed with nightly toolchains. From a crate
 or workspace root:

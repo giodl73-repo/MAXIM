@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/physicists-astronomers/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/physicists-astronomers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -90,6 +93,8 @@ Vera Rubin (dark matter)
 ---
 
 ## The Three Revolutions That Matter Most
+
+Copernicus’s 1543 work put Earth among the planets orbiting the Sun. The Library of Congress exhibit gives readers a period edition to consult alongside this module’s account [@locCopernicus].
 
 Physics has had three conceptual revolutions that required abandoning classical
 intuition entirely:

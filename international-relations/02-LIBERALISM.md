@@ -71,6 +71,8 @@ LIBERALISM IN IR — FAMILY TREE
 
 ## Kant's Perpetual Peace (1795)
 
+Kant's second definitive article calls for a federation of free states [@ir-kant-peace].
+
 Kant's essay is the ur-text of liberal IR. Written during the French Revolutionary Wars, it proposed conditions for permanent peace:
 
 **First Definitive Article**: The civil constitution of every state shall be republican.

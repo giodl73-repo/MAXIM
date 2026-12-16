@@ -113,6 +113,8 @@ register. The OS is not protecting you. That is freedom and a loaded gun.
 
 ## MCU vs MPU vs SoC — The Hardware Tiers
 
+An MCU commonly combines its CPU, SRAM, program flash, timers, and communication peripherals in one package. The exact mix varies with the device [@microchip-mcu-mpu].
+
 The first taxonomy question is what kind of chip you are programming. These
 terms are abused constantly; here is the precise distinction.
 

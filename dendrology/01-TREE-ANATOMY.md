@@ -63,6 +63,8 @@ TREE CROSS-SECTION — FULL TISSUE MAP
 
 ## Section 1 — The Vascular Cambium
 
+In woody stems, the vascular cambium produces secondary xylem toward the center and secondary phloem toward the outside [@openstaxPlantStems].
+
 The cambium is the primary engine of secondary growth (girth increase). It is a single meristematic cylinder producing new cells on both its inner and outer faces.
 
 ```

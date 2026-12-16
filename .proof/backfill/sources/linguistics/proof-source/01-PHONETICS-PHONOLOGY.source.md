@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PHONETICS-PHONOLOGY.md or promote .proof/backfill/sources/linguistics/proof-source/01-PHONETICS-PHONOLOGY.source.md after review"
 proof_original: "01-PHONETICS-PHONOLOGY.md"
+proof_repair_command: "proof backfill 01-PHONETICS-PHONOLOGY.md --output-source .proof/backfill/sources/linguistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,11 @@ Two related but distinct disciplines:
 ---
 
 ## Part I: The IPA — International Phonetic Alphabet
+
+The official IPA chart organizes consonants by properties including place and
+manner of articulation, and vowels by tongue height and backness. A
+transcription can use diacritics when the basic symbols are insufficient
+[@ipaOfficialChart].
 
 Every human language sound maps to exactly one IPA symbol. The IPA is organized by **place** and **manner** of articulation.
 

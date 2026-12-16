@@ -44,9 +44,10 @@
       "world-languages/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-world-languages-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-world-languages-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-world-languages-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-world-languages-source-corpus.mdport.json",
+    "mdport_pack_sections": 256,
     "guide_packs": [
       ".mdport/packs/maxim-world-languages-overview.mdport.json",
       ".mdport/packs/maxim-world-languages-cheatsheet.mdport.json",
@@ -64,6 +65,23 @@
       ".mdport/packs/maxim-world-languages-turkic-swahili-other.mdport.json",
       ".mdport/packs/maxim-world-languages-latin-constructed.mdport.json"
     ],
+    "guide_pack_sections": {
+      "world-languages/00-OVERVIEW.md": 16,
+      "world-languages/01-CHEATSHEET.md": 22,
+      "world-languages/02-SPANISH.md": 17,
+      "world-languages/03-PORTUGUESE.md": 14,
+      "world-languages/04-FRENCH.md": 15,
+      "world-languages/05-GERMAN.md": 17,
+      "world-languages/06-RUSSIAN.md": 12,
+      "world-languages/07-ARABIC.md": 12,
+      "world-languages/08-HINDI-URDU.md": 13,
+      "world-languages/09-MANDARIN.md": 18,
+      "world-languages/10-JAPANESE.md": 16,
+      "world-languages/11-KOREAN.md": 15,
+      "world-languages/12-OTHER-ASIAN.md": 23,
+      "world-languages/13-TURKIC-SWAHILI-OTHER.md": 30,
+      "world-languages/14-LATIN-CONSTRUCTED.md": 16
+    },
     "fletch_registry": ".fletch/registries/maxim-world-languages-source-corpus.json"
   },
   "source_custody": {
@@ -72,7 +90,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 15 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 15 guides; Git provenance is recorded for 15 guides and pending for 0.",
+      "All 15 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -233,7 +252,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

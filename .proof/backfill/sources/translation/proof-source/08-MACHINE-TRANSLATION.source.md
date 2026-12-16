@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MACHINE-TRANSLATION.md or promote .proof/backfill/sources/translation/proof-source/08-MACHINE-TRANSLATION.source.md after review"
 proof_original: "08-MACHINE-TRANSLATION.md"
+proof_repair_command: "proof backfill 08-MACHINE-TRANSLATION.md --output-source .proof/backfill/sources/translation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Machine Translation: Rule-Based to Neural
 
 ## The Big Picture
+
+Bahdanau, Cho, and Bengio proposed a neural translation model that learns to attend to relevant parts of the source sentence while generating a translation [@translation-source-08].
 
 ```
 MACHINE TRANSLATION — EVOLUTION

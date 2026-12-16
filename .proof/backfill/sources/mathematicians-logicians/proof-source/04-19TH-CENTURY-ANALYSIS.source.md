@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-19TH-CENTURY-ANALYSIS.md or promote .proof/backfill/sources/mathematicians-logicians/proof-source/04-19TH-CENTURY-ANALYSIS.source.md after review"
 proof_original: "04-19TH-CENTURY-ANALYSIS.md"
+proof_repair_command: "proof backfill 04-19TH-CENTURY-ANALYSIS.md --output-source .proof/backfill/sources/mathematicians-logicians/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ What they built in response:
 ---
 
 ## Augustin-Louis Cauchy (1789–1857)
+
+Cauchy published the *Cours d’analyse* in 1821, giving limits and convergence a central place in his treatment of analysis [@mathbio-cauchy].
 
 ### Who He Was
 

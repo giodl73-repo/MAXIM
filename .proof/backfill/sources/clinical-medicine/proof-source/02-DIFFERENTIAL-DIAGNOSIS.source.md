@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-DIFFERENTIAL-DIAGNOSIS.md or promote .proof/backfill/sources/clinical-medicine/proof-source/02-DIFFERENTIAL-DIAGNOSIS.source.md after review"
 proof_original: "02-DIFFERENTIAL-DIAGNOSIS.md"
+proof_repair_command: "proof backfill 02-DIFFERENTIAL-DIAGNOSIS.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/02-DIFFERENTIAL-DIAGNOSIS.md
 canonical_path: clinical-medicine/02-DIFFERENTIAL-DIAGNOSIS.md
-backsource_ids: [proof-backfill:clinical-medicine:02-differential-diagnosis]
+backsource_ids: [proof-backfill:clinical-medicine:02-differential-diagnosis, git-history:clinical-medicine:02-differential-diagnosis]
 concepts: [differential-diagnosis, dual-process-reasoning, diagnostic-schema, cognitive-bias, calibration]
 root_concepts: [clinical-reasoning]
 index_roles: [guide, root-concept]
@@ -54,6 +57,8 @@ illustrative example of a reasoning move, not a claim about any reader.*
 ---
 
 ## The Big Picture: A Differential Is a Ranked Hypothesis Set, Managed Against Bias
+
+A working diagnosis can be a list of plausible explanations that narrows as clinicians gather and interpret more information [@clinical-medicine-source-00].
 
 The novice model is "recognize the disease." The expert model runs **two reasoning systems
 in tandem**, generates a *ranked set* of hypotheses (not one answer), ranks that set on

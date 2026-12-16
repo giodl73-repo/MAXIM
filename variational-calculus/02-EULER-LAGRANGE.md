@@ -23,6 +23,11 @@ updated: null
 
 ## The Big Picture
 
+For the smooth fixed-endpoint problem, admissible variations vanish
+at both endpoints. Integration by parts then gives the Euler–Lagrange
+equation as a necessary condition for an extremum
+[@liberzonVariationalControl, §2.3.1].
+
 ## The Central Result
 
 The Euler-Lagrange equation is the necessary condition for a function to extremize a

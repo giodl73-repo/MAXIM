@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SKLEARN.md or promote .proof/backfill/sources/data-science/proof-source/03-SKLEARN.source.md after review"
 proof_original: "03-SKLEARN.md"
+proof_repair_command: "proof backfill 03-SKLEARN.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -161,6 +164,8 @@ data using the parameters learned from training. Never `fit_transform` on test d
 ---
 
 ## Pipeline
+
+A scikit-learn pipeline puts preprocessing and model fitting inside the same estimator. When the whole pipeline is cross-validated, learned preprocessing is fit on each fold’s training subset before being applied to its validation subset [@sklearn-common-pitfalls, Data leakage].
 
 Pipeline chains transformers and a final estimator. It solves the fit-vs-transform
 problem automatically and makes cross-validation correct by default.

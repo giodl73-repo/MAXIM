@@ -42,6 +42,10 @@ TEXTURE vs. STRUCTURE — THE ESSENTIAL DISTINCTION
 
 ## Section 1 — Soil Particle Size Classification
 
+Texture describes the relative amounts of sand, silt, and clay. It helps
+explain why a fine-textured soil generally retains more water than a
+coarse-textured one [@nrcsAgronomyManualSoils, Soil texture].
+
 ### USDA Particle Size Classes
 
 ```

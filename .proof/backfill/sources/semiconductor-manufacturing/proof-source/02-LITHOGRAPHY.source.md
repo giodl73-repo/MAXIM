@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-LITHOGRAPHY.md or promote .proof/backfill/sources/semiconductor-manufacturing/proof-source/02-LITHOGRAPHY.source.md after review"
 proof_original: "02-LITHOGRAPHY.md"
+proof_repair_command: "proof backfill 02-LITHOGRAPHY.md --output-source .proof/backfill/sources/semiconductor-manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -27,11 +30,11 @@ updated: null
 
 ## The Big Picture
 
-Lithography is the patterning engine of semiconductor manufacturing. Every layer
-of a chip — transistors, contacts, metal wires — starts with light printing a pattern
-onto photoresist. At 2 nm nodes, EUV light with 13.5 nm wavelength is printing
-features that are still 5-10× smaller than the wavelength through clever optics and
-multi-patterning schemes.
+Optical lithography projects a pattern onto photoresist. A fab may choose
+different exposure technologies for different layers of one chip. EUV uses
+13.5 nm light. The size it can resolve in a given exposure depends on the
+optics and patterning process. A label such as “2 nm” identifies a process
+generation. [@asmlMakingEuv] [@asmlRayleigh] [@intelNodeNames]
 
 ```
 LITHOGRAPHY IN THE FAB FLOW
@@ -66,6 +69,11 @@ Strip resist (O₂ plasma + wet clean)
 ---
 
 ## The Rayleigh Criterion
+
+The Rayleigh relation below expresses the printable critical dimension in
+terms of the exposure wavelength, numerical aperture, and a process factor.
+For a periodic line-space pattern, half-pitch is one common way to report
+resolution. [@asmlRayleigh]
 
 ```
 OPTICAL RESOLUTION LIMIT
@@ -182,13 +190,18 @@ COST IMPACT:
 
 ## EUV Lithography
 
+ASML reports reaching 250 W in its EUV light source in 2018. That figure
+describes source output. For high-NA, ASML specifies the EXE:5000 at
+0.55 NA and 8 nm resolution. These are scanner specifications.
+[@asmlMakingEuv] [@asmlExe5000]
+
 ```
 EUV (EXTREME ULTRAVIOLET) LITHOGRAPHY — 13.5 nm
 
 THE ASML NXE PLATFORM (ASML has ~100% market share for EUV):
   NXE:3400C: production since 2019, ~170 wph throughput
   NXE:3600D: production since 2022, ~220 wph
-  High-NA EUV (NXE:5000): NA=0.55 (vs 0.33 for current EUV), first delivery 2024
+  High-NA EUV (EXE:5000): NA=0.55 (vs 0.33 for NXE EUV)
 
 HOW EUV WORKS:
   1. Tin (Sn) droplets fall at 70,000 drops/sec
@@ -199,12 +212,6 @@ HOW EUV WORKS:
      (EUV absorbed by everything — no transmissive optics, all reflective)
   6. EUV bounces through reflective mask → 6 mirror reduction optics → wafer
   7. Resist captures pattern
-
-EUV SOURCE POWER:
-  EUV source power: 250+ W at wafer (NXE:3400C)
-  600 W target for NXE:5000 (High-NA)
-  CO₂ laser: 50-100 kW infrared input → 250 W EUV → huge energy waste
-  A fab running 20 EUV tools consumes significant MW
 
 REFLECTIVE MASK:
   EUV masks: quartz substrate + Mo/Si multilayer + absorber pattern
@@ -220,12 +227,11 @@ EUV vs 193i+MPT TRADE-OFF:
   TSMC N7 (2018): first EUV in HVM, only a few non-critical layers
   TSMC N5 (2020): EUV for 14 layers; N3: ~20 EUV layers; N2: 25+ EUV layers
 
-HIGH-NA EUV (NXE:5000):
+HIGH-NA EUV (EXE:5000):
   NA = 0.55 (current EUV: 0.33)
   Resolution: ~8 nm half-pitch (vs 13 nm current EUV single patterning)
   Problem: reduced depth of focus → requires ultra-flat wafers
   Problem: half-field exposure → must stitch fields (die size impact)
-  Intel 14A target: first high-volume High-NA EUV user (~2026-2027)
 ```
 
 ---

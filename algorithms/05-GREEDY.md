@@ -64,6 +64,10 @@ matroid certificate — otherwise it is a heuristic, and you must say so.
 
 ## Layer 1: The Anatomy of a Greedy Algorithm
 
+An exchange argument can justify a greedy choice by showing how to modify an
+optimal solution to include that choice while preserving feasibility and
+value [@ericksonAlgorithms, Chapter 4].
+
 ```
    greedy(items):
       sort items by some KEY                # the greedy criterion — choosing this is the design

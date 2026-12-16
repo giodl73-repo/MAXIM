@@ -80,6 +80,8 @@ Key insight: **shape and properties are largely independent**. You can forge a s
 
 ## Metals Taxonomy
 
+Iron is the principal constituent of ferrous alloys such as steels and cast irons [@metal-twi-ferrous].
+
 ```
 METALS
 ├── FERROUS (iron-based, ~70% of all metal used industrially)

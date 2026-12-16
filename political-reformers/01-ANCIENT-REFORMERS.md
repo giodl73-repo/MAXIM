@@ -60,6 +60,8 @@ updated: null
 
 ## Solon of Athens (c. 638–558 BCE)
 
+The *Athenian Constitution* attributes to Solon the cancellation of debts and a prohibition on lending secured against the borrower’s person [@reform-aristotle-athens].
+
 ### What He Did
 
 **Context**: Athens in 594 BCE was on the verge of civil war. The *hektemoroi* ("sixth-parters") — small farmers who owed one-sixth of their produce to wealthy landowners — were defaulting and being sold into slavery to pay debts. The aristocratic *eupatridae* held all political power. Solon was appointed *archon* with extraordinary authority to resolve the crisis.

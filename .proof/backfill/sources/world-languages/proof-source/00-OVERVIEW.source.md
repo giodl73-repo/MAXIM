@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/world-languages/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/world-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # World Languages — Overview & Taxonomy
 
 ## The Big Picture: Language Family Tree
+
+Glottolog classifies languages into families using published research on their historical relationships [@world-languages-source-00].
 
 Every language has a family. ~7,000 living languages fall into ~130 families.
 The top 10 families cover the vast majority of native speakers.

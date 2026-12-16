@@ -59,6 +59,8 @@ is a different tradition with different questions and methods.
 
 ## Arguments for God's Existence
 
+Natural theology uses reason and evidence available independently of revelation to investigate claims about the divine [@rs-sep-natural-theology].
+
 ### The Cosmological Argument
 
 **Aristotle/Aquinas Version** (the "five ways"):

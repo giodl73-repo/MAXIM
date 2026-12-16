@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/intellectual-history/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/intellectual-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -72,6 +75,8 @@ and why do some prevail while others vanish?
 ---
 
 ## The Central Questions
+
+Intellectual history asks how people used ideas in specific settings and how those ideas acquired new meanings as they traveled [@gordon-intellectual-history].
 
 Intellectual history revolves around a few persistent methodological disputes:
 

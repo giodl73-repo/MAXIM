@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Naval architecture brings together hydrostatics, stability, hydrodynamics, and structural considerations in ship design [@nav-mit-principles].
+
 Naval architecture is the engineering of things that float and move through water.
 It sits at the intersection of fluid dynamics (water is the medium), structural
 mechanics (the hull is a giant beam), and systems engineering (a ship is a small

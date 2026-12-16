@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SOCIAL-CULTURAL-TURN.md or promote .proof/backfill/sources/historiography/proof-source/05-SOCIAL-CULTURAL-TURN.source.md after review"
 proof_original: "05-SOCIAL-CULTURAL-TURN.md"
+proof_repair_command: "proof backfill 05-SOCIAL-CULTURAL-TURN.md --output-source .proof/backfill/sources/historiography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -48,6 +51,8 @@ THE EXPANSIONS
 ---
 
 ## E.P. Thompson and the Making of the English Working Class
+
+Thompson reconstructs working-class culture and political ideals during the formative decades from about 1780 to 1832 [@thompson-working-class].
 
 E.P. Thompson's The Making of the English Working Class (1963) is perhaps the most influential single work of 20th-century social history:
 

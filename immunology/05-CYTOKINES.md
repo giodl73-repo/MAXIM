@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Cytokines are signaling proteins produced by immune and nonimmune cells that can affect immune activity [@immunology-source-05].
+
 ```
 CYTOKINES: THE SIGNALING NETWORK OF IMMUNITY
 ==============================================

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-INTERDEPENDENCY.md or promote .proof/backfill/sources/infrastructure-systems/proof-source/02-INTERDEPENDENCY.source.md after review"
 proof_original: "02-INTERDEPENDENCY.md"
+proof_repair_command: "proof backfill 02-INTERDEPENDENCY.md --output-source .proof/backfill/sources/infrastructure-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ MOST DANGEROUS CYCLES:
 ---
 
 ## Rinaldi-Peerenboom-Kelly Taxonomy (2001)
+
+A logical dependency can arise from decisions or institutional rules. Its mechanism differs from dependencies through material flows, information exchange, or geographic proximity [@infrastructure-logical-interdependencies].
 
 The foundational academic framework for infrastructure interdependency.
 Published in IEEE Control Systems Magazine, 2001.

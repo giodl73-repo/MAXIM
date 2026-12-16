@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 93,
+      "line": 95,
       "heading_context": "## Time, Window, and Overlap Contracts",
       "confidence": "candidate",
       "text": "trigger T\n   |\n   v\nderive logical window W\n   |\n   v\nclaim (job, W) in run ledger\n   | already complete -> report existing result\n   | active conflict  -> apply overlap policy\n   ` claimed          -> execute/checkpoint/publish",

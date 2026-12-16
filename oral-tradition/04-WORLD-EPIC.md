@@ -54,6 +54,8 @@ Kyrgyz Manas          Mahabharata (core)       Lusiad (Camoens)
 
 ## Comparative Table: Major Epic Traditions
 
+The Kyrgyz epic trilogy of Manas, Semetey, and Seytek is transmitted through performances by specialist narrators [@oral-unesco-manas].
+
 | Epic | Language | Date (approx.) | Length | Oral markers | Status |
 |------|----------|----------------|--------|--------------|--------|
 | Gilgamesh | Akkadian | 2100-1200 BCE | ~3,000 lines | Oral antecedents; structured for tablet | Oral-derived, written early |

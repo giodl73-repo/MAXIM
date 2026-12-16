@@ -336,6 +336,8 @@ IDENTIFICATION:
 
 ## Graffiti in Cathedrals: Medieval Prayer and Pilgrimage
 
+The survey of St Oswald’s church tower at Filey illustrates how recording the location and form of graffiti supports interpretation of the marks [@historicEnglandFileyGraffiti].
+
 ```
 MEDIEVAL CATHEDRAL GRAFFITI
 =============================

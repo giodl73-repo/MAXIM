@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+The UN's migrant stock estimates count people classified as
+international migrants at a reference date. A migration flow counts
+moves during an interval. A change in stock can reflect departures
+and deaths as well as arrivals [@unInternationalMigrantStock2024].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    MIGRATION TAXONOMY                                       │

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Welch's method estimates power spectral density by averaging modified periodograms from segments of the input [@signal-processing-source-07].
+
 Spectral estimation is the problem of estimating the PSD of a random process from a
 finite observed record. The fundamental challenge: you never have the true, infinite-length
 signal — only a short, noisy window of it.

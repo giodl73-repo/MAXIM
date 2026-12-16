@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-RENEWABLES.md or promote .proof/backfill/sources/electrical-grid/proof-source/02-RENEWABLES.source.md after review"
 proof_original: "02-RENEWABLES.md"
+proof_repair_command: "proof backfill 02-RENEWABLES.md --output-source .proof/backfill/sources/electrical-grid/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ KEY DIFFERENCE:
 ---
 
 ## Solar PV: From Photon to Grid
+
+Photovoltaic cells convert sunlight directly into electricity. Wind turbines instead use moving air to turn a generator [@eia-electricity-generation].
 
 ### The Photovoltaic Effect
 

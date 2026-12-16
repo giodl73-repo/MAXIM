@@ -48,6 +48,8 @@ by heat. "Thermoset" = set by heat (or catalyst + heat).
 
 ## Crosslink Density and Tg
 
+The glass transition temperature of a thermoset depends on its network structure and degree of cure [@plast-rsc-tg].
+
 Crosslink density = moles of crosslinks per unit volume (ν_e).
 
 ```

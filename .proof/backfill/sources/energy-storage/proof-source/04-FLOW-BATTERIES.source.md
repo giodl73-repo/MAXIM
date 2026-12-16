@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-FLOW-BATTERIES.md or promote .proof/backfill/sources/energy-storage/proof-source/04-FLOW-BATTERIES.source.md after review"
 proof_original: "04-FLOW-BATTERIES.md"
+proof_repair_command: "proof backfill 04-FLOW-BATTERIES.md --output-source .proof/backfill/sources/energy-storage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -88,6 +91,8 @@ FLOW BATTERY:
 ---
 
 ## Vanadium Redox Flow Battery (VRFB / VRB)
+
+The two tanks hold vanadium in different oxidation states. Keeping the electrolyte tanks separate from the cell stack gives designers flexibility to size energy capacity and power independently [@doe-vanadium-flow-facts].
 
 ### Chemistry and Structure
 

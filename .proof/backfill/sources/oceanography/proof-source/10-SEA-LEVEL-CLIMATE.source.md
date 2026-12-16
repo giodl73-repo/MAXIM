@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-SEA-LEVEL-CLIMATE.md or promote .proof/backfill/sources/oceanography/proof-source/10-SEA-LEVEL-CLIMATE.source.md after review"
 proof_original: "10-SEA-LEVEL-CLIMATE.md"
+proof_repair_command: "proof backfill 10-SEA-LEVEL-CLIMATE.md --output-source .proof/backfill/sources/oceanography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Sea Level and Climate — Isostasy, Eustasy, IPCC Projections, Storm Surge, Historic Transgressions
 
 ## The Big Picture
+
+Ocean warming raises global mean sea level through thermal expansion. Melting land ice raises it by adding water to the ocean [@nasaSeaLevelCauses].
 
 ```
 +===========================================================================+

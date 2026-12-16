@@ -51,6 +51,8 @@ Functionalism is the natural philosophy of mind for anyone with a formal CS back
 
 ## Putnam's Functionalism
 
+Putnam’s machine-state functionalism characterizes mental states by their roles in a system of inputs, internal states, and outputs [@philmind-sep-functionalism].
+
 ### Machine-State Functionalism
 
 ```

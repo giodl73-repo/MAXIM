@@ -73,6 +73,8 @@ Scope precedence:
 
 ## Language Snapshot
 
+PowerShell objects expose properties for data and methods for operations [@scripting-source-03].
+
 | Attribute | Value |
 |-----------|-------|
 | Platform | Windows built-in: PS 5.1 (`powershell.exe`) / Cross-platform: PS 7 (`pwsh`) |

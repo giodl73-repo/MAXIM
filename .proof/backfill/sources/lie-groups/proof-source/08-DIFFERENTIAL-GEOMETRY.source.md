@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-DIFFERENTIAL-GEOMETRY.md or promote .proof/backfill/sources/lie-groups/proof-source/08-DIFFERENTIAL-GEOMETRY.source.md after review"
 proof_original: "08-DIFFERENTIAL-GEOMETRY.md"
+proof_repair_command: "proof backfill 08-DIFFERENTIAL-GEOMETRY.md --output-source .proof/backfill/sources/lie-groups/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ anholonomy in physics).
 ---
 
 ## Lie Groups as Manifolds: Left-Invariant Structures
+
+Left translation extends each tangent vector at the identity uniquely to a left-invariant vector field [@lie-kemp-invariant].
 
 Every Lie group G is a smooth manifold. The group structure gives canonical geometric objects.
 
@@ -171,7 +176,7 @@ The **curvature** of a connection A is the Lie-algebra-valued 2-form:
 ```
 F = dA + (1/2)[A, A] in Omega^2(P, g)
 ```
-where [A,A] means: for vector fields X,Y, [A,A](X,Y) = [A(X), A(Y)] (Lie bracket in g).
+where [A,A] means: for vector fields X,Y, `[A,A](X,Y) = [A(X), A(Y)]` (Lie bracket in g).
 
 **Local expression:** In a local gauge (choice of section), with A_mu = A_local:
 ```

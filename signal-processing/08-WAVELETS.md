@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A wavelet decomposition represents signal details at successive scales [@signal-processing-source-08].
+
 Wavelets solve a problem the Fourier transform cannot: analyzing signals with
 time-varying frequency content. The key insight is **multiresolution** — use
 wide windows for low frequencies, narrow windows for high frequencies.

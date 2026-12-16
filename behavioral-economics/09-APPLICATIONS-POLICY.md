@@ -21,6 +21,11 @@ updated: null
 
 ## Government Behavioral Insight Teams
 
+The OECD toolkit starts with identifying the target behavior and its
+context, then calls for testing interventions before drawing conclusions
+about their effects.
+[@oecdBasicToolkit].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    BEHAVIORAL INSIGHT TEAMS GLOBALLY                        │

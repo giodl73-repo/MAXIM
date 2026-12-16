@@ -45,6 +45,8 @@ updated: null
 
 ## Polyethylene (PE)
 
+Branching in low-density polyethylene interferes with close chain packing, reducing crystallinity and density compared with more linear high-density polyethylene [@plast-ou-branching].
+
 ### The Grade Landscape
 
 ```

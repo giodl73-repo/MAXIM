@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 127,
+      "line": 132,
       "heading_context": "## Oxford Nanopore: Electrical Sequencing",
       "confidence": "candidate",
       "text": "  OXFORD NANOPORE TECHNOLOGY (ONT)\n  =================================\n\n  CONCEPT: Measure electrical current as single DNA molecule\n           threads through a protein pore in a membrane\n\n  ┌─────────────────────────────────────────────────────┐\n  │                  NANOPORE PORE                      │\n  │                                                     │\n  │  Upper chamber (+)                                  │\n  │  ─────────────────────────────                      │\n  │         A   T   G   C   C                           │\n  │          ╲  │  /  │  /                              │\n  │           ┌─┴──┴──┴──┘                              │\n  │           │  PROTEIN PORE  │                         │\n  │           └────────────────┘                         │\n  │  ─────────────────────────────                       │\n  │  Lower chamber (−)                                   │\n  │                                                      │\n  │  Each base in the pore produces a characteristic     │\n  │  electrical signal (picoampere level)                │\n  │  Neural network (Dorado) converts signal → sequence  │\n  └─────────────────────────────────────────────────────┘\n\n  ADVANTAGES:\n  - Real-time output (bases called as sequenced)\n  - No theoretical read length limit (record: ~4.2 Mb single read)\n  - Detects base modifications directly (5-methylcytosine changes signal)\n  - MinION: USB-stick sized, field-deployable, ~$1,000 device\n  - PromethION: 48 flow cells, production scale\n\n  DISADVANTAGE:\n  - Raw error rate ~5–10% (improving rapidly)\n  - Homopolymers (AAAAA) are hard to count precisely\n  - Needs high molecular weight input DNA (>10 kb preferred)",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 169,
+      "line": 174,
       "heading_context": "## PacBio HiFi: High Accuracy Long-Read",
       "confidence": "candidate",
       "text": "  PACBIO SMRT SEQUENCING\n  =======================\n\n  STEP 1: Single molecule in zero-mode waveguide (ZMW)\n    - ZMW = tiny well, ~20 nm diameter\n    - Single DNA polymerase attached at bottom\n    - Each fluorescent base incorporation detected in real-time\n\n  STEP 2: Circular DNA template (SMRTbell)\n    - DNA ligated into circular library\n    - Polymerase reads same molecule multiple times (passes)\n\n  STEP 3: HiFi = Circular Consensus Sequencing (CCS)\n    ┌─────────────────────────────────────────────────┐\n    │ Polymerase circles 10-kb molecule ~10–15 times  │\n    │ Each pass has ~85% accuracy (raw)               │\n    │ Consensus of passes → >99.9% accuracy per base  │\n    │ Still gives ~15–25 kb average read length       │\n    └─────────────────────────────────────────────────┘\n\n  RESULT: \"Best of both worlds\" — long reads WITH high accuracy\n  Use cases: de novo genome assembly, phasing, structural variant calling",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 198,
+      "line": 203,
       "heading_context": "## Single-Cell Sequencing (10x Genomics Chromium)",
       "confidence": "candidate",
       "text": "  10x GENOMICS DROPLET WORKFLOW\n  ==============================\n\n  STEP 1: GEL BEAD MICROFLUIDICS\n  ┌─────────────────────────────────────────────────┐\n  │ Cell suspension flows through microfluidic chip │\n  │ Each cell + gel bead encapsulated in oil droplet│\n  │ Gel bead carries 16-bp cell barcode + UMI oligos│\n  │ Throughput: ~10,000 cells per run               │\n  └─────────────────────────────────────────────────┘\n              │\n              ▼\n  STEP 2: REVERSE TRANSCRIPTION IN DROPLET\n  ┌─────────────────────────────────────────────────┐\n  │ Cell lyses in droplet                           │\n  │ mRNA captured by poly-T tail on oligo           │\n  │ Reverse transcriptase makes cDNA                │\n  │ Each mRNA molecule tagged with:                 │\n  │   - Cell barcode (which cell)                   │\n  │   - UMI (unique molecular identifier per mRNA)  │\n  └─────────────────────────────────────────────────┘\n              │\n              ▼\n  STEP 3: ILLUMINA SEQUENCING\n  ┌─────────────────────────────────────────────────┐\n  │ Droplets broken; cDNA pooled and amplified      │\n  │ Short reads sequenced on standard Illumina      │\n  │ Cell barcode identifies which cell each read    │\n  │ UMI allows deduplication (remove PCR duplicates)│\n  │ Output: sparse matrix: cells × genes            │\n  └─────────────────────────────────────────────────┘\n\n  DATA: Gene expression matrix, ~20,000 genes × ~10,000 cells\n  Typical sparsity: ~80–90% zeros (most genes not detected per cell)\n  Analysis: Seurat (R) or Scanpy (Python) for clustering, UMAP",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 240,
+      "line": 245,
       "heading_context": "## Spatial Transcriptomics",
       "confidence": "candidate",
       "text": "  SPATIAL TX CONCEPT\n  ==================\n\n  Problem: scRNA-seq destroys tissue architecture\n           (cells dissociated before sequencing)\n\n  Solution: Measure gene expression WITH spatial position in tissue\n\n  10x VISIUM (capture-array based):\n  ┌─────────────────────────────────────────────────────┐\n  │ Tissue section placed on array of ~5,000 spots      │\n  │ Each spot has oligos with spatial barcode + poly-T  │\n  │ mRNA diffuses down, captured at nearest spot        │\n  │ After library prep, Illumina sequencing             │\n  │ Result: gene expression at 55 μm spot resolution    │\n  └─────────────────────────────────────────────────────┘\n\n  XENIUM / MERFISH (in situ hybridization):\n  - Probes for specific genes hybridize in tissue slice\n  - Sequential fluorescence imaging reads gene identity\n  - Single-cell + single-molecule resolution\n  - But limited to pre-defined gene panel (~300–1,000 genes)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 269,
+      "line": 274,
       "heading_context": "## Sequencing Generations as I/O Architecture Evolution",
       "confidence": "candidate",
       "text": "SEQUENCING GENERATION ↔ I/O ARCHITECTURE\n──────────────────────────────────────────────────────────────────────────────\nSANGER (Generation 1):\n  Capillary electrophoresis — one read per capillary lane\n  ~96 samples/run; serial output, low throughput\n  Analogy: synchronous serial I/O — one record at a time, blocking\n  Use case: high confidence, targeted (like a direct DB query for one key)\n\nILLUMINA (Generation 2):\n  Bridge PCR → 3.2 billion clusters on flow cell, all read simultaneously\n  Massively parallel: all clusters imaged each cycle\n  Analogy: batch-parallel processing — fork millions of workers,\n           process simultaneously, collect results\n  Constraint: Read length bounded by signal degradation (SBS cycle limit)\n              = like a batch job with a maximum window size\n  Output: petabyte-class at production (NovaSeq X: ~1 TB/run)\n\nNANOPORE / PACBIO (Generation 3):\n  Oxford Nanopore: DNA threads through pore in real-time, signal decoded continuously\n  Analogy: streaming architecture — continuous event stream, no batching\n           MinION writes bases to disk as they're produced\n  Real-time output: can terminate run early (adaptive sampling)\n                   = reactive stream with backpressure control\n  PacBio HiFi: circular consensus = multiple-pass read of same molecule\n               Analogy: read-repair / quorum read — redundant reads → high confidence\n\nTRADE-OFF TRIANGLE (same as distributed systems):\n  Accuracy ←→ Throughput ←→ Read length\n  (Pick two. Improving one degrades others without generational improvements.)\n  Sanger: max accuracy + max read length, minimal throughput\n  Illumina: max throughput + max accuracy, short reads\n  ONT: max read length + max throughput, lower per-base accuracy (improving)\n  PacBio HiFi: max accuracy + long reads, lower throughput\n──────────────────────────────────────────────────────────────────────────────",

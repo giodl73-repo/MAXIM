@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Microbes can be present on or in the body as colonizers without causing symptoms of infection [@microbiology-source-06].
+
 ```
 PATHOGEN MECHANISMS: HOW MICROBES CAUSE DISEASE
 =================================================

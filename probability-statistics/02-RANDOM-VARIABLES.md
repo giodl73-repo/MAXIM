@@ -55,7 +55,12 @@ updated: null
 
 ## Characterizing a Distribution
 
-Four equivalent ways to specify the distribution of a real-valued r.v. X:
+A cumulative distribution function specifies the law of any real-valued
+random variable. A probability mass function describes a discrete law,
+while a Lebesgue density describes an absolutely continuous law
+[@pennStateProbabilityDistributions, §3.7]. The characteristic function
+also specifies the law, including when it is neither discrete nor
+absolutely continuous.
 
 ```
   1. CDF (Cumulative Distribution Function)

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-COLD-WAR-NUCLEAR.md or promote .proof/backfill/sources/military-history/proof-source/08-COLD-WAR-NUCLEAR.source.md after review"
 proof_original: "08-COLD-WAR-NUCLEAR.md"
+proof_repair_command: "proof backfill 08-COLD-WAR-NUCLEAR.md --output-source .proof/backfill/sources/military-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cold War and Nuclear Strategy: Deterrence, Limited War, and Doctrine
 
 ## The Big Picture: Cold War Military Architecture
+
+In October 1962, President Kennedy publicly addressed the Soviet arms buildup in Cuba during the Cuban Missile Crisis [@military-history-source-08].
 
 ```
 +------------------------------------------------------------------+

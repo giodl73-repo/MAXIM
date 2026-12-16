@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/database-systems/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/database-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -178,12 +181,12 @@ Factual anchors you can trust throughout this directory:
 | **PostgreSQL** | Heap + B-tree, in-place | MVCC; default **Read Committed** | MVCC by tuple versioning; old versions vacuumed |
 | **MySQL / InnoDB** | Clustered B+tree (index-organized) | MVCC; default **Repeatable Read** | RR uses gap locks → blocks many phantoms |
 | **SQL Server** | Heap or clustered B+tree | Locking default **Read Committed**; RCSI/SI add MVCC | Snapshot isolation is opt-in per DB |
-| **SQLite** | B-tree, single file | Database-level locking; WAL mode | Serializable-ish via coarse locking |
+| **SQLite** | B-tree, single file | One writer at a time; WAL readers use snapshots | Isolation depends on journal mode and the shared-cache exception. [@sqliteIsolation] |
 | **Oracle** | Heap + B-tree | MVCC via undo segments; **Read Committed** default | "Serializable" is actually snapshot isolation |
 | **RocksDB / LevelDB** | LSM-tree | Library; pluggable | Storage engine *inside* other databases |
 | **Cassandra / Scylla** | LSM-tree | Tunable consistency, no cross-row txn (classic) | AP-leaning, quorum reads/writes |
 | **Spanner** | Colossus + tablets | External consistency via **TrueTime** + Paxos | The NewSQL gold standard (guide 09) |
-| **CockroachDB** | Mdport (LSM, RocksDB-like) | Serializable via Raft + MVCC | Spanner-inspired, no TrueTime hardware |
+| **CockroachDB** | Pebble (LSM, RocksDB-like) | Serializable via Raft + MVCC | Spanner-inspired, no TrueTime hardware |
 | **Cosmos DB** | Multi-model, partitioned | **5 consistency levels** (Strong→Eventual) | Tunable per-request (guide 09) |
 
 > Precision note: Oracle and PostgreSQL both implement their `SERIALIZABLE`-named or default

@@ -21,6 +21,12 @@ updated: null
 
 ## The Big Picture
 
+The OECD distinguishes chip design, wafer fabrication, and assembly,
+test, and packaging. A country can specialize in one stage while
+relying on inputs from other regions. Check which stage a market share
+describes before using it to assess a dependency
+[@oecdSemiconductorValueChain2025, Figure 2.1].
+
 Semiconductor manufacturing is the most geographically concentrated critical
 technology in the world. A single company (TSMC) in a single contested territory
 (Taiwan) produces ~90% of the world's leading-edge logic chips. A handful of

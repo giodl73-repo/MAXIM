@@ -59,6 +59,8 @@ The central question: do theoretical entities posited by successful science — 
 
 ## Inference to Best Explanation (IBE)
 
+The no-miracles argument treats the empirical success of mature theories as evidence for their approximate truth, a conclusion critics dispute [@philsci-sep-realism].
+
 ### The Realist's Core Inference
 
 IBE (also called **abduction**, Peirce's term) is the inference form:

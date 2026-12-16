@@ -63,6 +63,8 @@ PRESS FREEDOM SPECTRUM
 
 ## First Amendment: Text and Jurisprudence
 
+The First Amendment explicitly protects freedom of the press alongside freedom of speech [@journalism-lii-first-amendment].
+
 ```
 FIRST AMENDMENT TEXT:
 "Congress shall make no law... abridging the freedom of speech,

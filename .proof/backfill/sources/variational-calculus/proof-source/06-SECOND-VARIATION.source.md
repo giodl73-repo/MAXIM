@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SECOND-VARIATION.md or promote .proof/backfill/sources/variational-calculus/proof-source/06-SECOND-VARIATION.source.md after review"
 proof_original: "06-SECOND-VARIATION.md"
+proof_repair_command: "proof backfill 06-SECOND-VARIATION.md --output-source .proof/backfill/sources/variational-calculus/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,11 @@ of the Hessian matrix.
 ---
 
 ## Computing the Second Variation
+
+The second variation tests the curvature of the functional along
+admissible perturbations. At a smooth weak minimum it must be
+nonnegative for every admissible direction
+[@liberzonVariationalControl, §2.6].
 
 For J[u] = ∫ₐᵇ F(x, u, u') dx:
 

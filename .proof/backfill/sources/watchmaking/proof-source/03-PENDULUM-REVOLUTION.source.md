@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PENDULUM-REVOLUTION.md or promote .proof/backfill/sources/watchmaking/proof-source/03-PENDULUM-REVOLUTION.source.md after review"
 proof_original: "03-PENDULUM-REVOLUTION.md"
+proof_repair_command: "proof backfill 03-PENDULUM-REVOLUTION.md --output-source .proof/backfill/sources/watchmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -25,6 +28,8 @@ updated: null
 ---
 # Watchmaking — 03 The Pendulum Revolution
 ## Isochronism, Huygens' Clock, Temperature Compensation, and the Anchor Escapement
+
+Christiaan Huygens made a successful pendulum clock in 1656 and authorized Salomon Coster to make the clocks the following year [@watchmaking-source-03].
 
 ---
 

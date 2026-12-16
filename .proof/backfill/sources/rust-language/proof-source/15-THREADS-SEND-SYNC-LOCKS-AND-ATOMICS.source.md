@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-THREADS-SEND-SYNC-LOCKS-AND-ATOMICS.md or promote .proof/backfill/sources/rust-language/proof-source/15-THREADS-SEND-SYNC-LOCKS-AND-ATOMICS.source.md after review"
 proof_original: "15-THREADS-SEND-SYNC-LOCKS-AND-ATOMICS.md"
+proof_repair_command: "proof backfill 15-THREADS-SEND-SYNC-LOCKS-AND-ATOMICS.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/15-THREADS-SEND-SYNC-LOCKS-AND-ATOMICS.md
 canonical_path: rust-language/15-THREADS-SEND-SYNC-LOCKS-AND-ATOMICS.md
-backsource_ids: [proof-backfill:rust-language:15-threads-send-sync-locks-and-atomics]
+backsource_ids: [proof-backfill:rust-language:15-threads-send-sync-locks-and-atomics, git-history:rust-language:15-threads-send-sync-locks-and-atomics]
 concepts: [threads, Send, Sync, channels, Mutex, RwLock, atomics, memory ordering, scoped threads, rayon, fearless concurrency]
 root_concepts: [concurrency]
 index_roles: [guide, root-concept]
@@ -169,9 +172,8 @@ lock-free structures without that rigor.
 
 ## Scoped Threads and Data Parallelism
 
-**Scoped threads** (`std::thread::scope`, stable since Rust 1.63) let child
-threads **borrow** local data because the scope guarantees they all finish before
-it returns — no `Arc`, no `'static` needed:
+Scoped threads can borrow local data because the scope joins any remaining
+scoped threads before it returns [@rustStdThreadScope].
 
 ```rust
 let data = vec![1, 2, 3];

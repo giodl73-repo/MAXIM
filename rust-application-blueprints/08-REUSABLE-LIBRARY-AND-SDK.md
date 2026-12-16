@@ -91,6 +91,8 @@ package values explicitly, for example with `edition.workspace = true` and
 
 ## Public API and Authority
 
+Review changes to public types as compatibility changes. For example, adding a field to a public struct can break callers that construct it with a struct literal [@cargoSemver].
+
 | Surface | Compatibility pressure |
 |---------|------------------------|
 | Public type/field | construction and pattern matching by consumers |

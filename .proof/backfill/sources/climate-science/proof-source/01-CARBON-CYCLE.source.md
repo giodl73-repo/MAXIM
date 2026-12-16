@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CARBON-CYCLE.md or promote .proof/backfill/sources/climate-science/proof-source/01-CARBON-CYCLE.source.md after review"
 proof_original: "01-CARBON-CYCLE.md"
+proof_repair_command: "proof backfill 01-CARBON-CYCLE.md --output-source .proof/backfill/sources/climate-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -148,6 +151,8 @@ The Le Chatelier principle you know from equilibrium chemistry has a climate-sca
 ---
 
 ## Ocean Acidification
+
+When seawater takes up atmospheric CO₂, its pH, carbonate ion concentration, and calcium carbonate saturation state decrease [@noaa-ocean-acidification].
 
 ```
   pH CHANGE SINCE PRE-INDUSTRIAL:

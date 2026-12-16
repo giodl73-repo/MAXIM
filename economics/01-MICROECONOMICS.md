@@ -299,6 +299,8 @@ WINNER-TAKE-ALL: Network effects + economies of scale → concentrated markets
 
 ## Information Economics
 
+In Akerlof’s used-car model, sellers learn more about their own cars than buyers can observe before buying. If buyers offer a price based on expected quality, owners of good cars may withdraw, lowering average quality among the cars still offered [@akerlof1970-lemons].
+
 ### Adverse Selection
 
 ```

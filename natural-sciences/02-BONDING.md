@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+Ionic compounds are held together by electrostatic attraction between oppositely charged ions [@ns-os-ionic].
+
 ```
 WHAT HOLDS ATOMS TOGETHER?
 

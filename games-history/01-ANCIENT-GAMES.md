@@ -128,6 +128,8 @@ are equally rare. The mid-range (3) is most common.
 
 ## Section 2: The Royal Game of Ur — Rules We Actually Have
 
+The Babylonian tablet discussed by Irving Finkel records a much later form of the game than the boards excavated at Ur. It is evidence for reconstructing play across a tradition with a long history [@finkelRoyalUrRules].
+
 ### Discovery
 
 Sir Leonard Woolley excavated the Royal Cemetery of Ur (Iraq) 1922-1934, finding multiple game boards in the "death pits" — mass burial sites of queens with retinues. The game dates to ~2600-2400 BCE. The boards are inlaid with shell, lapis lazuli, and red limestone — prestige objects for wealthy owners.

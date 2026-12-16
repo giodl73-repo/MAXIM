@@ -127,6 +127,11 @@ This lets us define:
 
 ## First Incompleteness Theorem
 
+In the Gödel–Rosser form, every consistent, effectively axiomatized
+formal theory that contains enough arithmetic leaves some sentence
+undecided. Neither the sentence nor its negation is provable within
+that theory [@sepGodelIncompleteness, The First Incompleteness Theorem].
+
 ### The Diagonal Lemma (Fixed-Point Theorem)
 
 Before the main theorem, Gödel proved:

@@ -61,6 +61,8 @@ PRINT READING                  WEB READING
 
 ## Eye Tracking Research (Nielsen Norman Group)
 
+Nielsen Norman Group’s eye-tracking work describes an F-shaped scan as one pattern that can emerge when users skim dense, weakly formatted text. Descriptive headings and clear visual groups can give readers more useful places to look [@nng-f-shaped-reading].
+
 Nielsen Norman Group (Jakob Nielsen + Don Norman) produced the foundational research on how people read web pages, starting in the 1990s and continuing through the 2010s:
 
 ```

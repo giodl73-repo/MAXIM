@@ -48,6 +48,8 @@ updated: null
 
 ## Triassic (252–201 Ma) — Recovery and New Players
 
+The earliest widely accepted dinosaur fossils date to the Late Triassic [@paleo-nhm-dinos].
+
 ```
 P-T RECOVERY:
   10+ Myr of depauperate seas after end-Permian extinction

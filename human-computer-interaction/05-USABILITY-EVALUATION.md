@@ -140,6 +140,8 @@ uninformative about mechanism.
 
 ## 1. Two Purposes: Formative vs Summative
 
+Formative evaluation helps the team identify what to improve during development. Summative testing evaluates how well an implemented design performs [@nist-formative-usability].
+
 The single most clarifying distinction in evaluation, borrowed from educational
 assessment (Scriven 1967): a **formative** evaluation exists to *change the thing being
 evaluated* (find problems while there is still time to fix them); a **summative**

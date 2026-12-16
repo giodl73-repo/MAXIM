@@ -4,7 +4,7 @@
   "registry_id": "maxim-mythology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.mythology.source-corpus.pebble",
+      "id": "maxim.mythology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,122 @@
       ],
       "edges": [
         {
-          "to": "maxim-mythology-source-corpus",
+          "to": "maxim.mythology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-source-corpus.json",
             "module": "mythology",
+            "guide": "mythology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.greek-roman.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/01-GREEK-ROMAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.norse.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/02-NORSE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.celtic-arthurian.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/03-CELTIC-ARTHURIAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.slavic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/04-SLAVIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.egyptian.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/05-EGYPTIAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.mesopotamian.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/06-MESOPOTAMIAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.hindu.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/07-HINDU.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.east-asian.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/08-EAST-ASIAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.mesoamerican.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/09-MESOAMERICAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.african-oceanian.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/10-AFRICAN-OCEANIAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mythology.abrahamic-comparative.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mythology",
+            "guide": "mythology/11-ABRAHAMIC-COMPARATIVE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +145,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "mythology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +168,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/00-OVERVIEW.md",
@@ -91,7 +202,7 @@
       }
     },
     {
-      "id": "maxim.mythology.overview.pebble",
+      "id": "maxim.mythology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +212,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.overview.view",
+          "to": "maxim.mythology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-overview.json",
-            "module": "mythology",
+            "guide": "mythology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +228,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +389,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.greek-roman.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/01-GREEK-ROMAN.md",
@@ -320,7 +423,7 @@
       }
     },
     {
-      "id": "maxim.mythology.greek-roman.pebble",
+      "id": "maxim.mythology.greek-roman.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +433,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.greek-roman.view",
+          "to": "maxim.mythology.greek-roman.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-greek-roman.json",
-            "module": "mythology",
+            "guide": "mythology/01-GREEK-ROMAN.md",
             "custody": "partial"
           }
         }
@@ -355,13 +449,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-greek-roman.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +610,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.norse.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/02-NORSE.md",
@@ -549,7 +644,7 @@
       }
     },
     {
-      "id": "maxim.mythology.norse.pebble",
+      "id": "maxim.mythology.norse.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +654,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.norse.view",
+          "to": "maxim.mythology.norse.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-norse.json",
-            "module": "mythology",
+            "guide": "mythology/02-NORSE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +670,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-norse.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +831,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.celtic-arthurian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/03-CELTIC-ARTHURIAN.md",
@@ -778,7 +865,7 @@
       }
     },
     {
-      "id": "maxim.mythology.celtic-arthurian.pebble",
+      "id": "maxim.mythology.celtic-arthurian.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +875,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.celtic-arthurian.view",
+          "to": "maxim.mythology.celtic-arthurian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-celtic-arthurian.json",
-            "module": "mythology",
+            "guide": "mythology/03-CELTIC-ARTHURIAN.md",
             "custody": "partial"
           }
         }
@@ -813,13 +891,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-celtic-arthurian.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1052,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.slavic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/04-SLAVIC.md",
@@ -1007,7 +1086,7 @@
       }
     },
     {
-      "id": "maxim.mythology.slavic.pebble",
+      "id": "maxim.mythology.slavic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1096,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.slavic.view",
+          "to": "maxim.mythology.slavic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-slavic.json",
-            "module": "mythology",
+            "guide": "mythology/04-SLAVIC.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1112,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-slavic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1273,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.egyptian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/05-EGYPTIAN.md",
@@ -1236,7 +1307,7 @@
       }
     },
     {
-      "id": "maxim.mythology.egyptian.pebble",
+      "id": "maxim.mythology.egyptian.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1317,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.egyptian.view",
+          "to": "maxim.mythology.egyptian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-egyptian.json",
-            "module": "mythology",
+            "guide": "mythology/05-EGYPTIAN.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1333,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-egyptian.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1494,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.mesopotamian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/06-MESOPOTAMIAN.md",
@@ -1465,7 +1528,7 @@
       }
     },
     {
-      "id": "maxim.mythology.mesopotamian.pebble",
+      "id": "maxim.mythology.mesopotamian.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1538,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.mesopotamian.view",
+          "to": "maxim.mythology.mesopotamian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-mesopotamian.json",
-            "module": "mythology",
+            "guide": "mythology/06-MESOPOTAMIAN.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1554,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-mesopotamian.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1715,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.hindu.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/07-HINDU.md",
@@ -1694,7 +1749,7 @@
       }
     },
     {
-      "id": "maxim.mythology.hindu.pebble",
+      "id": "maxim.mythology.hindu.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1759,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.hindu.view",
+          "to": "maxim.mythology.hindu.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-hindu.json",
-            "module": "mythology",
+            "guide": "mythology/07-HINDU.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1775,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-hindu.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1936,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.east-asian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/08-EAST-ASIAN.md",
@@ -1923,7 +1970,7 @@
       }
     },
     {
-      "id": "maxim.mythology.east-asian.pebble",
+      "id": "maxim.mythology.east-asian.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1980,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.east-asian.view",
+          "to": "maxim.mythology.east-asian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-east-asian.json",
-            "module": "mythology",
+            "guide": "mythology/08-EAST-ASIAN.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1996,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-east-asian.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2157,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.mesoamerican.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/09-MESOAMERICAN.md",
@@ -2152,7 +2191,7 @@
       }
     },
     {
-      "id": "maxim.mythology.mesoamerican.pebble",
+      "id": "maxim.mythology.mesoamerican.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2201,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.mesoamerican.view",
+          "to": "maxim.mythology.mesoamerican.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-mesoamerican.json",
-            "module": "mythology",
+            "guide": "mythology/09-MESOAMERICAN.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2217,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-mesoamerican.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2378,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.african-oceanian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/10-AFRICAN-OCEANIAN.md",
@@ -2381,7 +2412,7 @@
       }
     },
     {
-      "id": "maxim.mythology.african-oceanian.pebble",
+      "id": "maxim.mythology.african-oceanian.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2422,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.african-oceanian.view",
+          "to": "maxim.mythology.african-oceanian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-african-oceanian.json",
-            "module": "mythology",
+            "guide": "mythology/10-AFRICAN-OCEANIAN.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2438,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-african-oceanian.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2576,9 +2599,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.source-corpus.pebble",
+          "to": "maxim.mythology.abrahamic-comparative.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mythology",
             "guide": "mythology/11-ABRAHAMIC-COMPARATIVE.md",
@@ -2610,7 +2633,7 @@
       }
     },
     {
-      "id": "maxim.mythology.abrahamic-comparative.pebble",
+      "id": "maxim.mythology.abrahamic-comparative.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2620,21 +2643,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mythology.abrahamic-comparative.view",
+          "to": "maxim.mythology.abrahamic-comparative.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mythology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mythology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mythology-abrahamic-comparative.json",
-            "module": "mythology",
+            "guide": "mythology/11-ABRAHAMIC-COMPARATIVE.md",
             "custody": "partial"
           }
         }
@@ -2645,13 +2659,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mythology-abrahamic-comparative.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ENERGY-STORAGE.md or promote .proof/backfill/sources/electrical-grid/proof-source/06-ENERGY-STORAGE.source.md after review"
 proof_original: "06-ENERGY-STORAGE.md"
+proof_repair_command: "proof backfill 06-ENERGY-STORAGE.md --output-source .proof/backfill/sources/electrical-grid/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -80,6 +83,8 @@ Power (MW)        Discharge Duration → 0.01s ... 1s ... 1min ... 1h ... 4h ...
 ---
 
 ## Pumped Hydro: The Dominant Grid Storage Technology
+
+Pumped storage uses electricity to move water to a higher reservoir, then generates electricity by releasing it through a turbine toward the lower reservoir [@doe-pumped-hydropower].
 
 ### By the Numbers
 

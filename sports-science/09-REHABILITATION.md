@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The Bern consensus treats return after injury as a continuum from participation to return to sport and then return to performance [@sports-science-source-09].
+
 Sports injury rehabilitation is applied tissue biology constrained by competitive timelines. The framework: understand how tissue heals, what the clinical injury spectrum looks like, and how to progress loading to restore function without re-injury. Return-to-sport decision-making is a probability problem — the goal is not zero risk (impossible) but acceptable, quantified risk.
 
 ```

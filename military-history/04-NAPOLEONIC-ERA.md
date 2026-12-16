@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: The Napoleonic Military Revolution
 
+Napoleon's defeat at Waterloo on 18 June 1815 ended his return to power [@military-history-source-04].
+
 ```
 +------------------------------------------------------------------+
 |            THE NAPOLEONIC MILITARY REVOLUTION (~1795-1815)       |

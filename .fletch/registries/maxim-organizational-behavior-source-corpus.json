@@ -4,7 +4,7 @@
   "registry_id": "maxim-organizational-behavior-source-corpus",
   "fletches": [
     {
-      "id": "maxim.organizational-behavior.source-corpus.pebble",
+      "id": "maxim.organizational-behavior.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,72 @@
       ],
       "edges": [
         {
-          "to": "maxim-organizational-behavior-source-corpus",
+          "to": "maxim.organizational-behavior.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-organizational-behavior-source-corpus.json",
             "module": "organizational-behavior",
+            "guide": "organizational-behavior/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.organizational-behavior.motivation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "organizational-behavior",
+            "guide": "organizational-behavior/01-MOTIVATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.organizational-behavior.leadership.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "organizational-behavior",
+            "guide": "organizational-behavior/02-LEADERSHIP.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.organizational-behavior.teams-groups.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "organizational-behavior",
+            "guide": "organizational-behavior/03-TEAMS-GROUPS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.organizational-behavior.org-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "organizational-behavior",
+            "guide": "organizational-behavior/04-ORG-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.organizational-behavior.strategy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "organizational-behavior",
+            "guide": "organizational-behavior/05-STRATEGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.organizational-behavior.change.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "organizational-behavior",
+            "guide": "organizational-behavior/06-CHANGE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +95,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "organizational-behavior",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +118,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
+          "to": "maxim.organizational-behavior.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "organizational-behavior",
             "guide": "organizational-behavior/00-OVERVIEW.md",
@@ -91,7 +152,7 @@
       }
     },
     {
-      "id": "maxim.organizational-behavior.overview.pebble",
+      "id": "maxim.organizational-behavior.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +162,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.overview.view",
+          "to": "maxim.organizational-behavior.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "organizational-behavior",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-organizational-behavior-overview.json",
-            "module": "organizational-behavior",
+            "guide": "organizational-behavior/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +178,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-organizational-behavior-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +339,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
+          "to": "maxim.organizational-behavior.motivation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "organizational-behavior",
             "guide": "organizational-behavior/01-MOTIVATION.md",
@@ -320,7 +373,7 @@
       }
     },
     {
-      "id": "maxim.organizational-behavior.motivation.pebble",
+      "id": "maxim.organizational-behavior.motivation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +383,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.motivation.view",
+          "to": "maxim.organizational-behavior.motivation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "organizational-behavior",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-organizational-behavior-motivation.json",
-            "module": "organizational-behavior",
+            "guide": "organizational-behavior/01-MOTIVATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +399,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-organizational-behavior-motivation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +560,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
+          "to": "maxim.organizational-behavior.leadership.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "organizational-behavior",
             "guide": "organizational-behavior/02-LEADERSHIP.md",
@@ -549,7 +594,7 @@
       }
     },
     {
-      "id": "maxim.organizational-behavior.leadership.pebble",
+      "id": "maxim.organizational-behavior.leadership.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +604,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.leadership.view",
+          "to": "maxim.organizational-behavior.leadership.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "organizational-behavior",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-organizational-behavior-leadership.json",
-            "module": "organizational-behavior",
+            "guide": "organizational-behavior/02-LEADERSHIP.md",
             "custody": "partial"
           }
         }
@@ -584,13 +620,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-organizational-behavior-leadership.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +781,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
+          "to": "maxim.organizational-behavior.teams-groups.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "organizational-behavior",
             "guide": "organizational-behavior/03-TEAMS-GROUPS.md",
@@ -778,7 +815,7 @@
       }
     },
     {
-      "id": "maxim.organizational-behavior.teams-groups.pebble",
+      "id": "maxim.organizational-behavior.teams-groups.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +825,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.teams-groups.view",
+          "to": "maxim.organizational-behavior.teams-groups.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "organizational-behavior",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-organizational-behavior-teams-groups.json",
-            "module": "organizational-behavior",
+            "guide": "organizational-behavior/03-TEAMS-GROUPS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +841,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-organizational-behavior-teams-groups.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1002,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
+          "to": "maxim.organizational-behavior.org-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "organizational-behavior",
             "guide": "organizational-behavior/04-ORG-DESIGN.md",
@@ -1007,7 +1036,7 @@
       }
     },
     {
-      "id": "maxim.organizational-behavior.org-design.pebble",
+      "id": "maxim.organizational-behavior.org-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1046,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.org-design.view",
+          "to": "maxim.organizational-behavior.org-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "organizational-behavior",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-organizational-behavior-org-design.json",
-            "module": "organizational-behavior",
+            "guide": "organizational-behavior/04-ORG-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1062,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-organizational-behavior-org-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1223,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
+          "to": "maxim.organizational-behavior.strategy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "organizational-behavior",
             "guide": "organizational-behavior/05-STRATEGY.md",
@@ -1236,7 +1257,7 @@
       }
     },
     {
-      "id": "maxim.organizational-behavior.strategy.pebble",
+      "id": "maxim.organizational-behavior.strategy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1267,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.strategy.view",
+          "to": "maxim.organizational-behavior.strategy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "organizational-behavior",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-organizational-behavior-strategy.json",
-            "module": "organizational-behavior",
+            "guide": "organizational-behavior/05-STRATEGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1283,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-organizational-behavior-strategy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1444,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
+          "to": "maxim.organizational-behavior.change.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "organizational-behavior",
             "guide": "organizational-behavior/06-CHANGE.md",
@@ -1465,7 +1478,7 @@
       }
     },
     {
-      "id": "maxim.organizational-behavior.change.pebble",
+      "id": "maxim.organizational-behavior.change.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1488,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.organizational-behavior.change.view",
+          "to": "maxim.organizational-behavior.change.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "organizational-behavior",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.organizational-behavior.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-organizational-behavior-change.json",
-            "module": "organizational-behavior",
+            "guide": "organizational-behavior/06-CHANGE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1504,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-organizational-behavior-change.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

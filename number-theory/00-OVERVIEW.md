@@ -130,6 +130,8 @@ DIRICHLET CHARACTERS χ:
 
 ## The Major Open Problems
 
+The Riemann hypothesis concerns the real parts of the nontrivial zeros of ζ. It places all of them on the line with real part one-half [@clayRiemannHypothesis].
+
 ```
 +---------------------------------------------------------------+
 | PROBLEM               | STATEMENT                  | STATUS   |

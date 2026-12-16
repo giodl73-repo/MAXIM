@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TRANSISTOR-SCALING.md or promote .proof/backfill/sources/semiconductor-manufacturing/proof-source/05-TRANSISTOR-SCALING.source.md after review"
 proof_original: "05-TRANSISTOR-SCALING.md"
+proof_repair_command: "proof backfill 05-TRANSISTOR-SCALING.md --output-source .proof/backfill/sources/semiconductor-manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -203,6 +206,11 @@ FINFET SCALING LIMITS:
 ---
 
 ## GAA Nanosheet Transistors
+
+In a gate-all-around nanosheet transistor, the gate surrounds each
+channel sheet. This gives the gate more electrostatic control over
+short channels than a fin geometry, where the gate covers three sides
+[@imecNanosheetScaling].
 
 ```
 GAA (GATE-ALL-AROUND) NANOSHEET TRANSISTORS

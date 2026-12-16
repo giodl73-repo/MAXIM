@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CELESTIAL-MECHANICS.md or promote .proof/backfill/sources/astronomy/proof-source/03-CELESTIAL-MECHANICS.source.md after review"
 proof_original: "03-CELESTIAL-MECHANICS.md"
+proof_repair_command: "proof backfill 03-CELESTIAL-MECHANICS.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -77,6 +80,8 @@ updated: null
 ---
 
 ## 2. The Two-Body Problem — Exact Solution
+
+For planets treated as orbiting the same dominant central mass, Kepler’s third law relates the square of the period to the cube of the orbit’s semimajor axis. Compare the periods using the semimajor axes even when the orbits are eccentric [@openstaxPlanetaryMotion].
 
 ### 2.1 Reduction to One-Body
 

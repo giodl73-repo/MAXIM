@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/game-theory/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/game-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Game Theory — The Mathematics of Strategic Interaction
 
 ## The Big Picture
+
+A strategic-form game specifies each player’s strategies and preferences over strategy profiles. An extensive-form description also records the order of moves and what players know when they act [@osborneRubinsteinGameTheory].
 
 Game theory is the mathematical study of decision-making when outcomes depend on the choices of multiple agents. It sits at the intersection of mathematics, economics, computer science, and biology.
 

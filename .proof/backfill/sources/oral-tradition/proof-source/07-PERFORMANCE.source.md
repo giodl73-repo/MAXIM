@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-PERFORMANCE.md or promote .proof/backfill/sources/oral-tradition/proof-source/07-PERFORMANCE.source.md after review"
 proof_original: "07-PERFORMANCE.md"
+proof_repair_command: "proof backfill 07-PERFORMANCE.md --output-source .proof/backfill/sources/oral-tradition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ SPECIALIST PERFORMER                   NON-SPECIALIST PERFORMER
 ---
 
 ## The Griot (Jeli): West African Hereditary Praise-Singer
+
+In West African settings, griots can act as custodians of genealogies and histories as well as musicians and praise performers [@oral-uwl-griot].
 
 ### Role and Function
 

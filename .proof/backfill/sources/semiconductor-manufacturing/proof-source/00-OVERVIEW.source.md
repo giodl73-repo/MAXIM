@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/semiconductor-manufacturing/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/semiconductor-manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -275,9 +278,11 @@ MODULE MAP
 
 ## Common Confusion Points
 
-**"Node name" ≠ any physical dimension**: The TSMC "3nm" node has a gate length of ~12-15 nm.
-Node names are competitive marketing labels since ~16 nm. Compare transistor density (MT/mm²) for
-honest comparisons, not node names.
+**A node name identifies a process generation.** Modern node labels do not
+specify a gate length or a metal pitch. When comparing processes, use a
+measurement relevant to the design, such as the density of comparable
+standard-cell libraries, or power and performance for a stated workload.
+[@intelNodeNames]
 
 **Moore's Law ≠ just transistor count**: The original observation was about cost per transistor.
 When people say "Moore's Law is slowing," they mean the rate of cost/transistor improvement has

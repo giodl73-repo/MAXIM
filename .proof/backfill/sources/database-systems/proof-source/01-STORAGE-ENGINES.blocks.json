@@ -37,11 +37,11 @@
     },
     {
       "id": "block-4",
-      "kind": "ascii_table_candidate",
+      "kind": "diagram_like",
       "line": 152,
       "heading_context": "### B+tree files — the workhorse index/storage structure",
       "confidence": "candidate",
-      "text": "                         B+TREE (order shown small for clarity)\n\n                              +-------------------+\n                              |    [ 30 | 70 ]    |   <- internal node: keys + child ptrs\n                              +----+----+----+----+\n                            <30 |    |30-70|   |>=70\n                                v         v        v\n                  +----------+      +----------+      +----------+\n                  | [10|20]  |      | [40|55]  |      | [80|95]  |   <- internal\n                  +--+--+--+-+      +--+--+--+-+      +--+--+--+-+\n                     ...                ...               ...\n                  +----+----+----+   leaf level (all keys live here, sorted)\n   ... <-LEAF[10|15]<->LEAF[20|25]<->LEAF[40|50]<->LEAF[55|60]<->LEAF[80|90]-> ...\n            ^------ leaves are LINKED -> a range scan walks the linked list ------^",
+      "text": "                         B+TREE (order shown small for clarity)\n\n                    [30, 70]  internal node with separator keys\n                /       |        \\\n         k < 30    30 ≤ k < 70     k ≥ 70\n            v           v             v\n        [10, 20]    [40, 55]      [80, 95]  internal nodes\n            ...         ...           ...\n\n   Leaf level (all data keys are stored in sorted order):\n   ... <-LEAF[10|15]<->LEAF[20|25]<->LEAF[40|50]<->LEAF[55|60]<->LEAF[80|90]-> ...\n            ^------ leaves are LINKED -> a range scan walks the linked list ------^",
       "notes": [
         "fenced visual/source block"
       ]
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 179,
+      "line": 177,
       "heading_context": "### B+tree files — the workhorse index/storage structure",
       "confidence": "candidate",
       "text": "**B-tree vs B+tree:** in a classic B-tree, keys (and data) live in *all* nodes; in a **B+tree**,",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 192,
+      "line": 190,
       "heading_context": "## Layer 3b: Log-Structured Storage — the LSM-tree",
       "confidence": "candidate",
       "text": "   LSM-TREE WRITE/READ FLOW\n\n   WRITE  -> append to WAL (durability) -> insert into MEMTABLE (sorted in RAM, e.g. skiplist)\n                                                  |\n                          memtable full ----------+\n                                                  v\n                          FLUSH to disk as an immutable, sorted SSTable (Level 0)\n                                                  |\n                   background COMPACTION merges SSTables across levels, dropping\n                   overwritten/deleted keys (tombstones), keeping each level sorted\n                                                  |\n                                                  v\n            L0  [sst][sst][sst]        (recently flushed, may overlap key ranges)\n            L1  [----- sorted, non-overlapping runs -----]\n            L2  [--------------- larger sorted runs ---------------]\n            L3  [------------------------ even larger -------------------------]\n\n   READ   -> check memtable -> check each level newest-first -> stop at first hit\n             (a key may exist in several levels; the NEWEST version wins)\n             Bloom filters per SSTable skip levels that definitely lack the key.",

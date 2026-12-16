@@ -51,6 +51,8 @@ Comparative criminology examines crime and justice across nations to separate un
 
 ## Incarceration Rates in Comparative Perspective
 
+Prison population totals and rates answer different questions. World Prison Brief reports both absolute counts and rates per 100,000 people in the national population [@world-prison-brief-about].
+
 ```
   PRISON RATES PER 100,000 POPULATION (approx. 2022-2023)
   =========================================================

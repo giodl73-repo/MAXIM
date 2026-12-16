@@ -104,7 +104,10 @@ MLE is the dominant estimation framework. It selects the parameter value that ma
 
 ## Fisher Information and Cramer-Rao Bound
 
-**Fisher information**: Measures the amount of information about theta in a single observation X.
+Fisher information is the expected squared score for one observation in the
+scalar case. The equivalent variance and expected-Hessian expressions below
+require regularity, including the differentiation and integrability
+conditions that make the expected score zero [@vanDeGeerMathStat, §3.3].
 
 ```
   Scalar theta:
@@ -120,17 +123,18 @@ MLE is the dominant estimation framework. It selects the parameter value that ma
 **Cramer-Rao Lower Bound**:
 
 ```
-  For any UNBIASED estimator theta_hat of theta:
+  For an unbiased estimator of theta from n IID observations
+  under the regularity conditions, with finite variance and I(theta) > 0:
   Var(theta_hat) >= 1 / (n * I(theta))
 
   Matrix version:
   Cov(theta_hat) - (n I(theta))^{-1}  is positive semidefinite
 
   An estimator achieving equality is called EFFICIENT.
-  The MLE is asymptotically efficient (achieves CRLB as n -> inf).
+  A regular MLE can be asymptotically efficient.
 ```
 
-The CRLB is the fundamental precision limit for unbiased estimation — analogous to the Heisenberg uncertainty principle but for statistics.
+The matrix form additionally requires the information matrix to be nonsingular.
 
 ---
 

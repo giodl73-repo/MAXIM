@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-FOUNDATIONS.md or promote .proof/backfill/sources/statistical-mechanics/proof-source/01-FOUNDATIONS.source.md after review"
 proof_original: "01-FOUNDATIONS.md"
+proof_repair_command: "proof backfill 01-FOUNDATIONS.md --output-source .proof/backfill/sources/statistical-mechanics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Probability and the Boltzmann Distribution
 
 ## The Big Picture
+
+For a system in thermal equilibrium with a heat bath, the probability of a microstate is proportional to the Boltzmann factor for its energy [@statistical-mechanics-source-00].
 
 The foundations of statistical mechanics rest on one core postulate (equal a priori probabilities for microstates) and one derivation (the Boltzmann distribution as the most probable distribution for a system in contact with a heat reservoir). From these emerge Boltzmann's entropy S = k ln Ω and the partition function Z. The derivation is essentially a constrained optimization — maximize entropy subject to a fixed average energy — which connects directly to the Jaynes maximum entropy principle and to Lagrange multipliers from constrained optimization.
 

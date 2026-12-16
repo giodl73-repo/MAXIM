@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/planetary-science/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/planetary-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ Spectroscopy (remote sensing)Giant impact simulations (SPH/AMR codes)
 ---
 
 ## The Solar System at a Glance
+
+The Solar System has four inner rocky planets and four outer giant planets, with the main asteroid belt between Mars and Jupiter [@planet-nasa-system].
 
 ```
 DISTANCE FROM SUN (AU, approximate)

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+For a system in thermal equilibrium with a heat bath, the probability of a microstate is proportional to the Boltzmann factor for its energy [@statistical-mechanics-source-00].
+
 The foundations of statistical mechanics rest on one core postulate (equal a priori probabilities for microstates) and one derivation (the Boltzmann distribution as the most probable distribution for a system in contact with a heat reservoir). From these emerge Boltzmann's entropy S = k ln Ω and the partition function Z. The derivation is essentially a constrained optimization — maximize entropy subject to a fixed average energy — which connects directly to the Jaynes maximum entropy principle and to Lagrange multipliers from constrained optimization.
 
 ```

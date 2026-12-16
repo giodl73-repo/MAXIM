@@ -153,6 +153,8 @@ Bentham operationalized Beccaria through utilitarianism and the Panopticon.
 
 ## Deterrence Theory: Formal Structure
 
+Research summarized by NIJ finds that the perceived likelihood of being caught generally matters more for deterrence than increases in punishment severity [@nij-five-things-deterrence].
+
 Deterrence is the behavioral mechanism through which punishment reduces crime.
 
 ### Types of Deterrence

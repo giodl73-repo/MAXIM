@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-METABOLISM-OVERVIEW.md or promote .proof/backfill/sources/biochemistry/proof-source/04-METABOLISM-OVERVIEW.source.md after review"
 proof_original: "04-METABOLISM-OVERVIEW.md"
+proof_repair_command: "proof backfill 04-METABOLISM-OVERVIEW.md --output-source .proof/backfill/sources/biochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ subgraphs.
 ---
 
 ## Energy Coupling — The Central Trick
+
+Cells can couple ATP hydrolysis to a reaction that would otherwise be energetically unfavorable [@openstax-bio2e-6-4-atp-adenosine-triphosphate].
 
 How does a cell run a reaction that wants to go the *wrong* way (ΔG > 0)? It
 **couples** it to ATP hydrolysis (strongly ΔG < 0). If the sum of the two ΔGs is

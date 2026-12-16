@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Cellular handover lets a mobile device change its serving cell while maintaining a connection [@telecommunications-source-04].
+
 Cellular networks divide a geographic area into cells, reuse frequencies between non-adjacent
 cells, and hand off mobiles between cells. Each generation fundamentally changed the radio
 access technology.

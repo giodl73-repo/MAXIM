@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-GAME-THEORY.md or promote .proof/backfill/sources/economics/proof-source/02-GAME-THEORY.source.md after review"
 proof_original: "02-GAME-THEORY.md"
+proof_repair_command: "proof backfill 02-GAME-THEORY.md --output-source .proof/backfill/sources/economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -73,6 +76,8 @@ APPLICATIONS IN TECH:
 ---
 
 ## Normal Form Games
+
+At a Nash equilibrium, each player’s strategy is a best response to the others’ strategies. Nash’s existence result for finite games allows players to randomize over their pure strategies [@nash1950-equilibrium].
 
 A game specified by:
 - N players

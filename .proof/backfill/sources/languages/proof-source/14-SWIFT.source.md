@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-SWIFT.md or promote .proof/backfill/sources/languages/proof-source/14-SWIFT.source.md after review"
 proof_original: "14-SWIFT.md"
+proof_repair_command: "proof backfill 14-SWIFT.md --output-source .proof/backfill/sources/languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -43,6 +46,8 @@ updated: null
 ---
 
 ## Memory Models — Conceptual Landscape
+
+Swift uses automatic reference counting to track and manage memory for class instances [@languages-swift-arc].
 
 ```
 SWIFT'S THREE MEMORY MODELS

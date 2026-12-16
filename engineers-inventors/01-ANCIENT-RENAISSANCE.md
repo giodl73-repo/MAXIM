@@ -174,6 +174,8 @@ ARCHIMEDES' π CALCULATION
 
 ## Vitruvius (80–15 BCE)
 
+Daniele Barbaro’s Renaissance translation of Vitruvius, illustrated in part by Andrea Palladio, shows how Roman architectural writing reached later generations of designers [@met-vitruvius-barbaro].
+
 ### Bio Snapshot
 
 Marcus Vitruvius Pollio. Roman military engineer under Julius Caesar. Later worked under Augustus. Wrote *De Architectura* (On Architecture) — ten books covering virtually all of Roman engineering knowledge. Never a famous architect in his time; rediscovered in the 15th century Renaissance, when it became foundational.

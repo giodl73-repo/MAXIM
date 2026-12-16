@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SCIENTIFIC-VISIONARIES.md or promote .proof/backfill/sources/visionaries/proof-source/03-SCIENTIFIC-VISIONARIES.source.md after review"
 proof_original: "03-SCIENTIFIC-VISIONARIES.md"
+proof_repair_command: "proof backfill 03-SCIENTIFIC-VISIONARIES.md --output-source .proof/backfill/sources/visionaries/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Scientific Visionaries: Leonardo, Darwin, Faraday, Tesla
 
 ## The Big Picture
+
+Darwin published his account of evolution by natural selection in the first edition of *On the Origin of Species* in 1859 [@visionaries-source-03].
 
 ```
   THE SCIENTIFIC VISIONARIES: WHAT MAKES THEM VISIONARY

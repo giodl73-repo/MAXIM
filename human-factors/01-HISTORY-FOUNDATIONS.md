@@ -98,6 +98,8 @@ guide sits somewhere on this arc.
 
 ## 1. Turn 1 — Scientific Management: Fit the Person to the Job (~1900–1940)
 
+Taylor proposed studying work movements and timings to develop standardized methods and train workers in their use [@taylor-scientific-management].
+
 The discipline's prehistory is **industrial efficiency**, not safety.
 
 - **Frederick W. Taylor**, *The Principles of Scientific Management* (**1911**): decompose a

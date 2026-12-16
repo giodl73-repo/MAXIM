@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BAROQUE-ROCOCO.md or promote .proof/backfill/sources/art-history/proof-source/04-BAROQUE-ROCOCO.source.md after review"
 proof_original: "04-BAROQUE-ROCOCO.md"
+proof_repair_command: "proof backfill 04-BAROQUE-ROCOCO.md --output-source .proof/backfill/sources/art-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -72,6 +75,8 @@ BAROQUE AND ROCOCO LANDSCAPE
 ---
 
 ## Caravaggio (1571–1610): Tenebrism and the Counter-Reformation
+
+The National Gallery dates its *Supper at Emmaus* to 1601. The apostles' outstretched gestures and the basket near the edge of the table bring the moment of recognition toward the viewer [@ngCaravaggioEmmaus].
 
 ### Tenebrism: The Technical System
 

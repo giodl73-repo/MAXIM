@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-GEOPOLITICS.md or promote .proof/backfill/sources/political-science/proof-source/03-GEOPOLITICS.source.md after review"
 proof_original: "03-GEOPOLITICS.md"
+proof_repair_command: "proof backfill 03-GEOPOLITICS.md --output-source .proof/backfill/sources/political-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -72,6 +75,8 @@ of extended commitments — you generally cannot simultaneously maximize all thr
 ---
 
 ## Section 1: Classical Geopolitical Theories
+
+Mackinder’s 1904 essay treated the Eurasian interior as a geographic pivot and argued that railways could change its strategic importance [@ps-mackinder-pivot].
 
 ### Mackinder's Heartland (1904, revised 1919, 1943)
 

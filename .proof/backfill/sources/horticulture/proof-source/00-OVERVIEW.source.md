@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/horticulture/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/horticulture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Horticulture — Landscape and Taxonomy
 
 ## The Big Picture
+
+Horticulture includes the production and improvement of fruits, vegetables, herbs, flowers, and ornamental plants [@ashs-horticulture].
 
 Horticulture is the science and practice of growing plants for human use and enjoyment — at a scale smaller and more diverse than agriculture, but more intensive and technically demanding per unit area.
 

@@ -62,6 +62,8 @@ metrics say when and how much; profiles say where.
 
 ## Instrumentation Without Cardinality Collapse
 
+The OpenTelemetry metrics SDK specifies cardinality limits and an overflow aggregation for measurements that would create excess attribute combinations. Keep dimensions bounded and check how overflow affects the view you use for diagnosis [@otelMetricsSdk].
+
 High-cardinality labels such as user ID, URL, file name, or arbitrary error text
 can overwhelm telemetry systems and leak data.
 

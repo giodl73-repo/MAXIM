@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MECHANICAL-ERA.md or promote .proof/backfill/sources/computing-pioneers/proof-source/01-MECHANICAL-ERA.source.md after review"
 proof_original: "01-MECHANICAL-ERA.md"
+proof_repair_command: "proof backfill 01-MECHANICAL-ERA.md --output-source .proof/backfill/sources/computing-pioneers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,10 @@ MECHANICAL COMPUTING: 1820–1900
 ---
 
 ## Charles Babbage (1791–1871)
+
+The Difference Engine was designed to tabulate functions using differences.
+The Analytical Engine was a more general programmable design with a store
+for numbers and a mill for arithmetic [@chmBabbageEngines].
 
 ### Bio Snapshot
 

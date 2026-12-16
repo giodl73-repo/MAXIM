@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-INDUSTRIAL-MYCOLOGY.md or promote .proof/backfill/sources/mycology/proof-source/09-INDUSTRIAL-MYCOLOGY.source.md after review"
 proof_original: "09-INDUSTRIAL-MYCOLOGY.md"
+proof_repair_command: "proof backfill 09-INDUSTRIAL-MYCOLOGY.md --output-source .proof/backfill/sources/mycology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Industrial Mycology
 
 ## The Big Picture
+
+Yeast fermentation produces carbon dioxide that expands in dough and helps bread rise [@mycology-source-09].
 
 ```
 +------------------------------------------------------------------+

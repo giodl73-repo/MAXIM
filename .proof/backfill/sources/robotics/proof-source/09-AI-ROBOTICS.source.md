@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-AI-ROBOTICS.md or promote .proof/backfill/sources/robotics/proof-source/09-AI-ROBOTICS.source.md after review"
 proof_original: "09-AI-ROBOTICS.md"
+proof_repair_command: "proof backfill 09-AI-ROBOTICS.md --output-source .proof/backfill/sources/robotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Robotics — AI and Learning-Based Robotics
 
 ## The Big Picture
+
+Behavior cloning is an imitation-learning approach that trains a robot policy from demonstrations [@robotics-source-00].
 
 Classical robotics = explicit models + hand-crafted controllers. AI robotics = learning
 from data + simulation. The frontier is merging both: learned models inside principled

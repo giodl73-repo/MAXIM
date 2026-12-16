@@ -61,6 +61,8 @@ NON-WESTERN ART: THE STRUCTURAL PROBLEM
 
 ## Chinese Literati Painting (Wenrenhua)
 
+The Met attributes *Night-Shining White* to Han Gan and describes the subject as a Tang emperor's horse [@metNightShiningWhite]. Read this court-associated subject with the [Tang reading path](../docs/art-history-reading-paths.md#tang-china-what-did-later-viewers-add-to-a-painting) before comparing it with the later scholar-painting tradition.
+
 ### The Ideal and Its Origins
 
 *Wenrenhua* (文人画) = literati painting; literally "cultured men's painting."

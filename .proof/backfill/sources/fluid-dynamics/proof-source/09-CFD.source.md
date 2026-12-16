@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CFD.md or promote .proof/backfill/sources/fluid-dynamics/proof-source/09-CFD.source.md after review"
 proof_original: "09-CFD.md"
+proof_repair_command: "proof backfill 09-CFD.md --output-source .proof/backfill/sources/fluid-dynamics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ CFD PIPELINE
 ---
 
 ## Finite Difference Method (FDM)
+
+Taylor expansion shows how the leading truncation error of a finite-difference derivative scales with grid spacing [@fnc-finite-difference-convergence].
 
 Approximate derivatives by finite differences on a structured grid.
 

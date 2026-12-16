@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-computer-interaction/03-input-output-modalities.source-record.md
 canonical_path: .proof/backfill/sources/human-computer-interaction/03-input-output-modalities.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-computer-interaction:03-input-output-modalities]
 concepts: [input-modalities, output-modalities, pointing, touch, gesture, voice, gaze, fitts-law-applied, hick-law-applied]
 root_concepts: [input-output-modalities]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `4` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CLASSICAL-HOLLYWOOD.md or promote .proof/backfill/sources/cinema-film/proof-source/05-CLASSICAL-HOLLYWOOD.source.md after review"
 proof_original: "05-CLASSICAL-HOLLYWOOD.md"
+proof_repair_command: "proof backfill 05-CLASSICAL-HOLLYWOOD.md --output-source .proof/backfill/sources/cinema-film/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -264,6 +267,8 @@ POST-PARAMOUNT STAR SYSTEM:
 ---
 
 ## Paramount Decree (1948)
+
+The 1948 Supreme Court decision and the resulting consent decrees are distinct stages. The Justice Department’s decree review identifies theater ownership, block booking, circuit dealing, resale price maintenance, and overbroad clearances among the issues the decrees addressed [@doj-paramount-decrees].
 
 ```
 UNITED STATES v. PARAMOUNT PICTURES (1948)

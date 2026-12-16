@@ -57,6 +57,8 @@ Units: phr = parts per hundred rubber/resin (mass basis).
 
 ## Stabilizers
 
+Antioxidant additives slow oxidative degradation during processing or service [@plast-additives-antioxidants].
+
 ### Antioxidants
 
 Polymers degrade by oxidative chain scission or cross-linking. During melt

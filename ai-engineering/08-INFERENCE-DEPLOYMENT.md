@@ -135,6 +135,8 @@ updated: null
 
 ### FlashAttention
 
+FlashAttention tiles the attention calculation to reduce transfers between GPU high-bandwidth memory and on-chip SRAM. It computes exact attention in the algorithmic sense while retaining the quadratic arithmetic cost of dense attention [@dao2022flashattention, §3].
+
 ```
   Standard attention: the memory bottleneck
   ──────────────────────────────────────────

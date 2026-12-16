@@ -63,6 +63,8 @@ and circular economy (how do we eliminate waste by design?).
 
 ## Life Cycle Assessment (LCA)
 
+ISO 14040 describes four phases of life cycle assessment: goal and scope definition, inventory analysis, impact assessment, and interpretation [@iso-14040-lca].
+
 LCA is the gold standard for environmental impact quantification — structurally identical to **total cost of ownership (TCO) analysis**, substituting environmental impact categories for currency. Define scope (functional unit = unit of service delivered), enumerate all impacts across the lifecycle (inventory = cost model), aggregate to impact scores (characterization = cost rollup), identify hotspots (sensitivity analysis = TCO decomposition). LCA uses kg CO2e and disability-adjusted life years instead of USD, but the analytical structure is the same framework any enterprise leader uses for infrastructure procurement decisions. ISO 14040 (principles) and ISO 14044 (requirements) define the methodology.
 
 ### Four Phases of LCA

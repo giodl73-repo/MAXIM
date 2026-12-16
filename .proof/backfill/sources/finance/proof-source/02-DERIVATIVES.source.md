@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-DERIVATIVES.md or promote .proof/backfill/sources/finance/proof-source/02-DERIVATIVES.source.md after review"
 proof_original: "02-DERIVATIVES.md"
+proof_repair_command: "proof backfill 02-DERIVATIVES.md --output-source .proof/backfill/sources/finance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -73,6 +76,8 @@ STRUCTURED PRODUCTS (combine multiple instruments):
 ---
 
 ## Options Fundamentals
+
+A call gives its holder the right to buy the underlying asset at the strike price. A put gives its holder the right to sell at that price, subject to the contract’s exercise terms [@sec-options-bulletin].
 
 ```
 CALL OPTION: right to BUY S at strike K at/before expiry T

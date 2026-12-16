@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-EARLY-RADIO.md or promote .proof/backfill/sources/radio-television/proof-source/02-EARLY-RADIO.source.md after review"
 proof_original: "02-EARLY-RADIO.md"
+proof_repair_command: "proof backfill 02-EARLY-RADIO.md --output-source .proof/backfill/sources/radio-television/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ EARLY RADIO DEVELOPMENT: INVENTION SEQUENCE
 ---
 
 ## Maxwell's Equations and the Prediction of Radio
+
+Maxwell’s equations predicted electromagnetic waves traveling at the speed of light. Hertz later generated and detected radio waves experimentally [@rtv-os-maxwell].
 
 ```
 MAXWELL'S EQUATIONS (1864)

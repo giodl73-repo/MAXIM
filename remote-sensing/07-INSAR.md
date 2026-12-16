@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Interferometry compares the phase of radar acquisitions to estimate quantities such as topography or changes in range along the sensor’s line of sight [@remote-sensing-03].
+
 InSAR (Interferometric Synthetic Aperture Radar) exploits the phase of SAR signals. Standard SAR uses amplitude (intensity); InSAR uses phase. Two SAR images of the same area from slightly different positions or times yield a phase difference map — an interferogram — that encodes topography (position difference) or surface deformation (time difference).
 
 ```

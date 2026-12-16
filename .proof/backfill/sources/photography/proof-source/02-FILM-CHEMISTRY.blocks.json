@@ -49,10 +49,10 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 192,
+      "line": 198,
       "heading_context": "### Development Sequence: Developer → Stop → Fix",
       "confidence": "candidate",
-      "text": "STEP 1: DEVELOPER (developing agent reduces Ag⁺ → Ag⁰ in exposed crystals)\n  D-76 (Kodak), HC-110, Rodinal, XTOL, ID-11\n  Temperature control critical: 20°C ± 0.1°C for consistent results\n  Agitation: ensures fresh developer contacts emulsion\n  Time: typically 6–15 minutes\n  Controlled by: time × temperature × dilution × agitation\n\nSTEP 2: STOP BATH (arrest development)\n  Dilute acetic acid (1–2%) — neutralizes alkaline developer rapidly\n  Without stop: overdevelopment as developer drains\n  Plain water rinse: acceptable for prints, less reliable for film\n\nSTEP 3: FIXER (sodium thiosulfate — dissolves unexposed Ag halide)\n  Na₂S₂O₃ + AgBr → [Ag(S₂O₃)₂]³⁻ (water-soluble silver thiosulfate complex)\n  Removes unexposed silver halide → image becomes stable, no longer light-sensitive\n  Ammonium thiosulfate (rapid fixer): 1–2 min for film vs 5–10 min sodium\n  Over-fixing: thiosulfate attacks developed silver → bleached, reduced density\n\nSTEP 4: WASH (remove fixer)\n  Residual fixer causes slow browning of image (oxidation of Ag)\n  Archival wash: 20 min running water; or hypo clear → wash for permanence\n  Hypo Clear (sodium sulfite wash): exchanges fixer for easily-washed compound\n\nSTEP 5: DRY\n  Photoflo (wetting agent): reduces surface tension → no drying marks",
+      "text": "STEP 1: DEVELOPER (developing agent reduces Ag⁺ → Ag⁰ in exposed crystals)\n  D-76 (Kodak), HC-110, Rodinal, XTOL, ID-11\n  Temperature control critical: 20°C ± 0.1°C for consistent results\n  Agitation: ensures fresh developer contacts emulsion\n  Time: typically 6–15 minutes\n  Controlled by: time × temperature × dilution × agitation\n\nSTEP 2: STOP BATH (arrest development)\n  Dilute acetic acid (1–2%) — neutralizes alkaline developer rapidly\n  Without stop: overdevelopment as developer drains\n  Plain water rinse: acceptable for prints, less reliable for film\n\nSTEP 3: FIXER (sodium thiosulfate — dissolves unexposed Ag halide)\n  AgBr(s) + 2 S₂O₃²⁻ → [Ag(S₂O₃)₂]³⁻ + Br⁻\n  Removes unexposed silver halide → image becomes stable, no longer light-sensitive\n  Ammonium thiosulfate (rapid fixer): 1–2 min for film vs 5–10 min sodium\n  Over-fixing: thiosulfate attacks developed silver → bleached, reduced density\n\nSTEP 4: WASH (remove fixer)\n  Residual fixer causes slow browning of image (oxidation of Ag)\n  Archival wash: 20 min running water; or hypo clear → wash for permanence\n  Hypo Clear (sodium sulfite wash): exchanges fixer for easily-washed compound\n\nSTEP 5: DRY\n  Photoflo (wetting agent): reduces surface tension → no drying marks",
       "notes": [
         "fenced visual/source block"
       ]
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 226,
+      "line": 232,
       "heading_context": "## Zone System — Adams' Visualization Framework",
       "confidence": "candidate",
       "text": "ZONE SYSTEM: 11 zones (0–X) from pure black to pure white\n\n  Zone 0:   Solid black (no detail) — shadows below exposure threshold\n  Zone I:   Near-black with slight texture\n  Zone II:  First visible shadow detail\n  Zone III: Dark shadow textures clearly visible\n  Zone IV:  Average dark skin, dark foliage\n  Zone V:   Middle gray (18% gray card — camera meter reference)\n  Zone VI:  Average Caucasian skin in diffuse light\n  Zone VII: Bright highlights with texture\n  Zone VIII: Very bright, near-featureless highlights\n  Zone IX:  Just-visible texture in near-white\n  Zone X:   Pure white (no detail)\n\nKEY INSIGHT: Exposure places zones; development controls their separation\n\n  Expose for shadows (you can't add detail to underexposed film)\n  Develop to control highlight density (development affects highlights most)\n\n  N development:   normal (EI = box speed)\n  N+1 development: increase contrast (expand tonal range)\n  N-1 development: decrease contrast (compress tonal range)\n  → Useful in flat or very contrasty lighting\n\nPre-visualization: \"see\" the final print tones before pressing shutter\n  → Choose exposure and development to realize that vision",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "chart_like",
-      "line": 261,
+      "line": 267,
       "heading_context": "## Color Film Chemistry",
       "confidence": "candidate",
       "text": "### Color Negative Film (C-41 Process)",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 265,
+      "line": 271,
       "heading_context": "### Color Negative Film (C-41 Process)",
       "confidence": "candidate",
       "text": "LAYER STRUCTURE (cross-section):\n  ┌─────────────────────────────────────────────────────┐\n  │  Protective overcoat                                │\n  ├─────────────────────────────────────────────────────┤\n  │  Blue-sensitive layer + yellow dye coupler           │\n  │  (yellow filter dye layer prevents blue below)       │\n  ├─────────────────────────────────────────────────────┤\n  │  Green-sensitive layer + magenta dye coupler        │\n  ├─────────────────────────────────────────────────────┤\n  │  Red-sensitive layer + cyan dye coupler              │\n  ├─────────────────────────────────────────────────────┤\n  │  Anti-halation layer (black)                        │\n  │  Polyester base (0.1–0.15mm)                        │\n  └─────────────────────────────────────────────────────┘\n\nDYE COUPLING DEVELOPMENT (C-41):\n  CD-4 color developer (para-phenylenediamine derivative)\n  Develops silver AND activates dye coupler:\n    Oxidized developer + coupler → colored dye\n    Yellow (where blue was absorbed), Magenta (green), Cyan (red)\n\n  After color development: bleach-fix (blix)\n    Bleach converts Ag⁰ → Ag⁺ (usually ferricyanide or persulfate)\n    Fix dissolves Ag⁺ (thiosulfate)\n    → Only the dye image remains (silver removed)\n\nCOLOR NEGATIVE:\n  Orange cast: orange mask corrects for impure dye absorption\n  (Cyan and magenta dyes also absorb some blue/green → mask compensates)\n  Negative in color: yellow where scene was blue, magenta where green, cyan where red",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 302,
+      "line": 308,
       "heading_context": "### Kodachrome — The Exceptional Case",
       "confidence": "candidate",
       "text": "KODACHROME UNIQUE SYSTEM:\n\nFilm layers: 3 silver halide layers, NO COUPLERS IN FILM\n\nDevelopment process (K-14):\n  1. Black-and-white develop all 3 layers (conventional B&W)\n  2. Reexpose only red-sensitive layer (from bottom with red light)\n  3. Color develop red layer → cyan dye forms (couplers in developer, not film)\n  4. Reexpose only blue-sensitive layer (from top with blue light)\n  5. Color develop blue layer → yellow dye\n  6. Fog remaining layer (green-sensitive) chemically\n  7. Color develop → magenta dye\n  8. Bleach-fix → remove all silver → pure dye image\n\nWhy Kodachrome had exceptional properties:\n  • No couplers in film → thinner emulsion layers → better sharpness\n  • Extremely stable dyes (inorganic couplers in developer)\n  • Archival stability: 100+ years without significant dye fade\n  • Limitation: process complexity → only Dwayne's Photo (closed 2010) for last years\n\nWhy it was discontinued:\n  • K-14 process uses benzene-derivative developers → toxic, expensive to handle\n  • Digital captured its market\n  • Last roll processed: December 30, 2010",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "chart_like",
-      "line": 329,
+      "line": 335,
       "heading_context": "### Kodachrome — The Exceptional Case",
       "confidence": "candidate",
       "text": "### E-6 / Ektachrome / Fujifilm Reversal Film",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "diagram_like",
-      "line": 333,
+      "line": 339,
       "heading_context": "### E-6 / Ektachrome / Fujifilm Reversal Film",
       "confidence": "candidate",
       "text": "E-6 PROCESS:\n  1. First developer: black-and-white develop all layers\n     (exposed silver halide → Ag⁰)\n  2. Reversal: remaining unexposed halide fogged chemically or by light\n  3. Color developer: forms dyes in fogged (formerly unexposed) areas\n  4. Bleach + fix: remove all silver\n  5. Result: positive dye image where original scene had highlights/colors\n\nKEY DIFFERENCE FROM NEGATIVE:\n  Slide film has very narrow exposure latitude (~3–5 stops vs 12+ for neg)\n  Overexpose → washed out highlights (no orange mask correction available)\n  Underexpose → shadow detail lost immediately\n  Must meter precisely — made photographers disciplined",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "diagram_like",
-      "line": 353,
+      "line": 359,
       "heading_context": "## Film Speed and Grain",
       "confidence": "candidate",
       "text": "ISO/ASA FILM SPEED:\n  Based on the exposure (H, in lux-seconds) needed to produce a defined density\n  ISO 400: needs 1/4 the light of ISO 100 for same density\n  Technical definition: ISO 100 → H = 0.8/100 ≈ 0.008 lux·s at the defined point\n\nSPEED-GRAIN-SHARPNESS TRADEOFF:\n  Higher ISO = larger crystals = less resolution + more visible grain\n  Acutance: edge sharpness (how abruptly density changes at an edge)\n  Resolution: how fine a repeating pattern can be distinguished\n  Grain: macro-texture visible in large prints\n\nModern fast film compromises:\n  T-grain design (Kodak T-MAX, Fuji Acros): tabular grains → fast but finer grain\n  Fuji Acros 100: arguably best sharpness/grain balance in modern film\n  Kodak Tri-X 400: classic cubic grain — more visible grain, loved aesthetically\n\nPUSH PROCESSING:\n  Expose at higher ISO than rated → shorter exposure time\n  Compensate: longer development (N+1 or N+2)\n  Effect: increased grain, increased contrast, loss of shadow detail\n  Useful: low light without changing lens; aesthetic grain effect",
@@ -137,7 +137,7 @@
     {
       "id": "block-13",
       "kind": "ascii_table_candidate",
-      "line": 401,
+      "line": 407,
       "heading_context": "## Common Confusion Points",
       "confidence": "candidate",
       "text": "D-76 at normal dilution vs dilute (1:1) gives different gradient (gamma) relationships. Overexposure + underdevelopment (N-1) produces a thick-based, low-contrast negative. Underexposure + overdevelopment (N+1) produces a thin, high-contrast negative. These are distinct manipulations.",

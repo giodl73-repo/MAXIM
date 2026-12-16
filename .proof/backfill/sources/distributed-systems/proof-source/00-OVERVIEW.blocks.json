@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 183,
+      "line": 185,
       "heading_context": "## The Fundamental Triangle: Consistency vs. Availability vs. Partition Tolerance",
       "confidence": "candidate",
       "text": "            Consistency\n               /\\\n              /  \\\n             /    \\\n            /  ?   \\\n           /        \\\n          +----------+\n   Availability    Partition\n                   Tolerance\n\nCAP says: pick 2. But partitions WILL happen.\nSo the real choice is: CP or AP during a partition.",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 206,
+      "line": 208,
       "heading_context": "## Where VSTS/Azure DevOps Sits in This Landscape",
       "confidence": "candidate",
       "text": "AZURE DEVOPS / VSTS                    DISTRIBUTED SYSTEMS CONCEPT\n+----------------------------------+   +----------------------------------+\n| Work item IDs are globally       |   | Sequence numbers require         |\n| unique and monotonically         | → | consensus or coordination        |\n| increasing                       |   | (Snowflake IDs, or a sequencer)  |\n+----------------------------------+   +----------------------------------+\n| Git repositories replicated     |   | Replication with strong          |\n| across datacenters for reads     | → | consistency for writes (leader), |\n| with geo-failover                |   | eventual for reads (followers)   |\n+----------------------------------+   +----------------------------------+\n| Build queue: multiple agents,   |   | Distributed job scheduling,       |\n| at-least-once delivery,         | → | idempotent execution, poison      |\n| retry with backoff               |   | message handling                 |\n+----------------------------------+   +----------------------------------+\n| Service Bus for inter-service   |   | Reliable messaging, at-least-    |\n| communication between ADO       | → | once delivery, consumer groups,  |\n| microservices                    |   | offset tracking                  |\n+----------------------------------+   +----------------------------------+\n| SQL Azure with retry logic for  |   | Network transience, partial       |\n| transient failures               | → | failure handling, idempotent     |\n|                                  |   | writes                           |\n+----------------------------------+   +----------------------------------+",

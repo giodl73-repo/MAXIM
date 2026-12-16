@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-WOOD-SELECTION.md or promote .proof/backfill/sources/woodworking/proof-source/01-WOOD-SELECTION.source.md after review"
 proof_original: "01-WOOD-SELECTION.md"
+proof_repair_command: "proof backfill 01-WOOD-SELECTION.md --output-source .proof/backfill/sources/woodworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Wood Selection: Species, Grain, Figure, Defects, Moisture Content
 
 ## The Big Picture
+
+Hardwood and softwood identify botanical groups, so a hardwood can be softer than some softwoods [@woodworking-source-01].
 
 Wood selection is the most consequential decision in a woodworking project. The wrong species or moisture content can doom a piece regardless of how well it's built. Get this right first.
 

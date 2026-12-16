@@ -50,6 +50,8 @@ ORDERS OF MAGNITUDE:
 
 ## Koenig Steam Press (1814)
 
+In 1814, *The Times* used Koenig and Bauer’s steam-powered cylinder presses to print its newspaper [@print-smg-koenig].
+
 The first application of steam power to printing — the enabling technology for the penny press and mass newspapers.
 
 ```

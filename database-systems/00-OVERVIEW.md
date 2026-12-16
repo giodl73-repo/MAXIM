@@ -172,7 +172,7 @@ Factual anchors you can trust throughout this directory:
 | **PostgreSQL** | Heap + B-tree, in-place | MVCC; default **Read Committed** | MVCC by tuple versioning; old versions vacuumed |
 | **MySQL / InnoDB** | Clustered B+tree (index-organized) | MVCC; default **Repeatable Read** | RR uses gap locks → blocks many phantoms |
 | **SQL Server** | Heap or clustered B+tree | Locking default **Read Committed**; RCSI/SI add MVCC | Snapshot isolation is opt-in per DB |
-| **SQLite** | B-tree, single file | Database-level locking; WAL mode | Serializable-ish via coarse locking |
+| **SQLite** | B-tree, single file | One writer at a time; WAL readers use snapshots | Isolation depends on journal mode and the shared-cache exception. [@sqliteIsolation] |
 | **Oracle** | Heap + B-tree | MVCC via undo segments; **Read Committed** default | "Serializable" is actually snapshot isolation |
 | **RocksDB / LevelDB** | LSM-tree | Library; pluggable | Storage engine *inside* other databases |
 | **Cassandra / Scylla** | LSM-tree | Tunable consistency, no cross-row txn (classic) | AP-leaning, quorum reads/writes |

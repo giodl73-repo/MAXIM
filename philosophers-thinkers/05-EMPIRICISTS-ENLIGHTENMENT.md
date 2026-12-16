@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Locke traces ideas to sensation, reflection on the mind's operations, or a combination of the two [@philosophers-thinkers-source-05].
+
 The Empiricists reject the Rationalist starting point. There are no innate ideas; the mind at birth is a tabula rasa (blank slate). All knowledge derives from experience — from sensory impressions. This isn't just epistemology; it's a political and moral program: if ideas come from experience, then human nature is malleable, education matters, and authority cannot appeal to innate natural hierarchy.
 
 ```

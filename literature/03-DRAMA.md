@@ -55,6 +55,8 @@ Drama is the literary mode in which characters speak and act before an audience 
 
 ## Layer 1: Aristotle's Poetics — The Formal Analysis
 
+In chapter 6 of the *Poetics*, Aristotle puts plot first among the parts of tragedy because tragedy represents action [@lit-aristotle-poetics].
+
 The **Poetics** (c. 335 BCE) is the foundational formal analysis of drama. It is not a prescriptive rulebook — Aristotle is analyzing existing practice (primarily Sophocles' Oedipus Rex). But it was read as prescriptive by Renaissance theorists, producing the "neoclassical rules."
 
 ### The Six Elements of Tragedy (in descending importance)

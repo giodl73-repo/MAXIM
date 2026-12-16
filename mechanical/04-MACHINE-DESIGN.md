@@ -161,6 +161,10 @@ Ductile materials redistribute stress at notch (q < 1). Brittle materials: q ≈
 
 ## Fatigue
 
+Repeated loading can cause fatigue failure. An S–N curve relates
+stress amplitude to cycles to failure under the stated test conditions
+[@mitOcwFatigue, Fatigue Failure].
+
 ### S-N (Wöhler) Curve
 
 ```

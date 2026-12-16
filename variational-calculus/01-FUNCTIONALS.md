@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+A functional assigns a scalar to an entire candidate function. An
+integral functional does this by accumulating a quantity along the
+candidate curve [@liberzonVariationalControl, §2.2].
+
 ## Functionals: From Functions to Numbers
 
 A **functional** is a map from a space of functions to the real numbers.

@@ -43,6 +43,8 @@ updated: null
 
 ## The Carbonate Minerals
 
+Calcite and aragonite are polymorphs: both have composition CaCO₃, with different crystal structures [@min-umn-calcite].
+
 ### Calcite Group
 
 ```

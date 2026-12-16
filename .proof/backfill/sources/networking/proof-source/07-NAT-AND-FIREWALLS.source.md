@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-NAT-AND-FIREWALLS.md or promote .proof/backfill/sources/networking/proof-source/07-NAT-AND-FIREWALLS.source.md after review"
 proof_original: "07-NAT-AND-FIREWALLS.md"
+proof_repair_command: "proof backfill 07-NAT-AND-FIREWALLS.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -72,6 +75,8 @@ NAT traversal.
 ---
 
 ## Why NAT Exists
+
+Network address and port translation lets multiple internal endpoints share a public IPv4 address by translating transport identifiers as well as addresses [@net-rfc3022].
 
 ```
    IPv4 = 32 bits = ~4.29 billion addresses. The Internet has FAR more

@@ -67,6 +67,10 @@ UNIX AND ITS DESCENDANTS: 1965–2000
 
 ## Ken Thompson (1943–present) and Dennis Ritchie (1941–2011)
 
+Ritchie and Thompson's 1974 paper documents the Unix file system, processes,
+and command interface. It gives a primary-source snapshot of the system
+several years after development began [@ritchieThompson1974Unix].
+
 ### Bio Snapshot
 
 **Thompson**: Bell Labs from 1966. Co-invented Unix, B language, C (with Ritchie). At Google from 2006 — co-designed the Go programming language with Rob Pike and Robert Griesemer. Turing Award 1983 (shared with Ritchie).

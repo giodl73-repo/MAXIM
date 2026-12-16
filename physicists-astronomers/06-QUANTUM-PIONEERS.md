@@ -345,6 +345,8 @@ at cat-scale.
 
 ## Max Born (1882–1970)
 
+In his Nobel lecture, Born traced the statistical interpretation to his work on collision problems, where the wave calculation gave probabilities for scattering outcomes [@bornNobelStatistics].
+
 ### Who He Was
 
 German-British physicist. Nobel Prize 1954 (delayed — the statistical

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-PALEOZOIC.md or promote .proof/backfill/sources/paleontology/proof-source/04-PALEOZOIC.source.md after review"
 proof_original: "04-PALEOZOIC.md"
+proof_repair_command: "proof backfill 04-PALEOZOIC.md --output-source .proof/backfill/sources/paleontology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ updated: null
 ---
 
 ## The Cambrian Explosion (538–510 Ma)
+
+The Cambrian fossil record documents a major diversification of animal forms [@paleo-nhm-cambrian].
 
 ```
 WHAT EXPLODED:

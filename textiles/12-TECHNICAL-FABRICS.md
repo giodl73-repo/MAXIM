@@ -21,6 +21,8 @@ updated: null
 
 ## Gore-Tex, Kevlar, Nomex, Smart Textiles — Engineering in Fiber Form
 
+Some waterproof-breathable laminates use a thin membrane made with expanded polytetrafluoroethylene or expanded polyethylene [@textiles-source-12].
+
 ## The Big Picture
 
 ```

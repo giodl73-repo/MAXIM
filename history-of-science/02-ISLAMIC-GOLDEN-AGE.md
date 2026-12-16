@@ -115,6 +115,8 @@ Diophantus's arithmetic --> al-Khwarizmi's algebra
 
 ## Layer 2: al-Khwarizmi — Algebra and the Algorithmic Tradition
 
+The Library of Congress provides a copy of al-Khwarizmi's treatise on calculation by completion and balancing. Distinguish the early medieval composition from the later witness that preserves it [@locAlKhwarizmiAlgebra].
+
 ### Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala
 
 Muhammad ibn Musa al-Khwarizmi (~780-850 CE) wrote a book whose title gives us the word **algebra** (al-jabr = "reunion of broken parts") and whose author's name gives us the word **algorithm** (Latinized as "algorismus" = al-Khwarizmi).

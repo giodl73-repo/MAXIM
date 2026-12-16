@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-WAL-AND-RECOVERY.md or promote .proof/backfill/sources/database-systems/proof-source/06-WAL-AND-RECOVERY.source.md after review"
 proof_original: "06-WAL-AND-RECOVERY.md"
+proof_repair_command: "proof backfill 06-WAL-AND-RECOVERY.md --output-source .proof/backfill/sources/database-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -177,9 +180,11 @@ flush cost against crash-recovery duration.
 
 ## Group commit and the COMMIT latency story
 
-The commit rule (log fsync before ack) means COMMIT latency is bounded by a disk flush. To
-amortize it, engines use **group commit**: batch the fsyncs of many concurrent transactions into
-one disk flush.
+For a locally synchronous PostgreSQL 18 commit, acknowledging success waits
+for the commit's WAL to reach durable local storage. One flush can cover
+multiple commit records. With asynchronous commit, the server can reply
+before that flush, so a crash may lose recent acknowledged changes.
+[@postgres18WalConfig] [@postgres18WalTuning]
 
 ```
    Without group commit: each COMMIT = its own fsync (slow under load)

@@ -45,6 +45,8 @@ updated: null
 
 ## Gibbs Phase Rule
 
+For a system at phase equilibrium with temperature and pressure available as variables, the Gibbs phase rule gives F = C − P + 2 [@mat-iupac-phase].
+
 $$\boxed{F = C - P + 2}$$
 
 F = degrees of freedom (independently variable: T, P, compositions)

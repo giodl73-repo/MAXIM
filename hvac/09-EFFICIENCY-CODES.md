@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+SEER2 summarizes seasonal cooling performance, while HSPF2 summarizes seasonal heating performance under the specified test procedures [@energystar-heat-pump-criteria].
+
 HVAC efficiency regulation operates at three levels: federal minimum standards (floor),
 voluntary programs (Energy Star, etc.), and building codes (IECC climate zones).
 The 2023 DOE test procedure change created widespread confusion — the same equipment

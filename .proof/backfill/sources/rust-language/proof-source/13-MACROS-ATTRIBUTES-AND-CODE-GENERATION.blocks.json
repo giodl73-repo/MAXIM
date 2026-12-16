@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 59,
+      "line": 61,
       "heading_context": "## Declarative Macros: `macro_rules!`",
       "confidence": "candidate",
       "text": "macro_rules! my_vec {\n    () => { Vec::new() };\n    ($($x:expr),+ $(,)?) => {{        // one-or-more exprs, optional trailing comma\n        let mut v = Vec::new();\n        $( v.push($x); )+             // repeat the push for each matched $x\n        v\n    }};\n}\nlet v = my_vec![1, 2, 3];            // expands to the push sequence",

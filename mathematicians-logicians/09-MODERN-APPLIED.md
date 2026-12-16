@@ -51,6 +51,8 @@ KEY THEME: These figures applied rigorous mathematical thinking
 
 ## Alan Turing (1912–1954)
 
+Turing’s 1936 work introduced a model of computation and used it to show that the general decision problem for first-order logic has no algorithmic solution [@mathbio-turing].
+
 ### Who He Was
 
 British mathematician, logician, and computer scientist. Developed the

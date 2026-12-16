@@ -25,6 +25,8 @@ T-SQL is your home base. This file isn't a tutorial — it's a bridge from the S
 
 ## DIALECT SNAPSHOT
 
+Use `ORDER BY` with `TOP` when the order must determine which rows are returned [@ql-tsql-top].
+
 | Attribute | Value |
 |-----------|-------|
 | Origin | Sybase SQL Server (1987) → Microsoft SQL Server (1989) |

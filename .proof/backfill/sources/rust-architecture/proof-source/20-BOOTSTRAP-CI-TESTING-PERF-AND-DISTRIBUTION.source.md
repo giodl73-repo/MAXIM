@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 20-BOOTSTRAP-CI-TESTING-PERF-AND-DISTRIBUTION.md or promote .proof/backfill/sources/rust-architecture/proof-source/20-BOOTSTRAP-CI-TESTING-PERF-AND-DISTRIBUTION.source.md after review"
 proof_original: "20-BOOTSTRAP-CI-TESTING-PERF-AND-DISTRIBUTION.md"
+proof_repair_command: "proof backfill 20-BOOTSTRAP-CI-TESTING-PERF-AND-DISTRIBUTION.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/20-BOOTSTRAP-CI-TESTING-PERF-AND-DISTRIBUTION.md
 canonical_path: rust-architecture/20-BOOTSTRAP-CI-TESTING-PERF-AND-DISTRIBUTION.md
-backsource_ids: [proof-backfill:rust-architecture:20-bootstrap-ci-perf-distribution]
+backsource_ids: [proof-backfill:rust-architecture:20-bootstrap-ci-perf-distribution, git-history:rust-architecture:20-bootstrap-ci-perf-distribution]
 concepts: [bootstrap, x.py, compiler testing, rustc-perf, crater, release distribution]
 root_concepts: [bootstrap]
 index_roles: [guide, root-concept]
@@ -96,6 +99,8 @@ same release funnel but answer different questions.
 ---
 
 ## Bootstrap Stages: What Is Built By What
+
+The prebuilt stage0 compiler and stage0 standard library are used to build the in-tree stage1 compiler. The stage labels describe which compiler built an artifact [@rustcBootstrap].
 
 `rustc` is written in Rust. That is the chicken-and-egg problem: to build rustc,
 you already need a Rust compiler. Rust solves it the conventional self-hosting

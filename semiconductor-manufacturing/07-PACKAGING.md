@@ -244,14 +244,19 @@ HYBRID BONDING PRODUCTS:
 
 ## Chiplet Architecture
 
+Chiplet packaging connects separately manufactured dies in a single
+package [@nistAdvancedPackagingChiplets, Chiplets R&D Area].
+
+For a simplified yield comparison, suppose each square centimetre has
+an independent 90% chance of being defect-free. A 10 cm² die then has
+about 35% yield (0.9¹⁰), and each 5 cm² die has about 59% yield (0.9⁵).
+Randomly pairing untested dies still gives about 35% before assembly
+losses. The packaging advantage comes from selecting good dies from
+each pool before pairing. Actual cost also depends on test coverage,
+assembly yield, and the cost of the package.
+
 ```
 CHIPLET DISAGGREGATION
-
-MOTIVATION:
-  Monolithic die: as die area increases, yield falls exponentially
-  10 cm² monolithic die at 90% yield/cm² → overall yield ≈ 1%
-  Split into 2×5 cm² chiplets at 95% yield/cm² → 90% system yield
-  → Yield economics drive chiplet adoption at leading edge
 
   Different functions benefit from different nodes:
   Logic: needs 3 nm for performance/power

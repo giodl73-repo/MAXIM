@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Hormones affect cells that have the appropriate receptors. Receptor location and signaling mechanisms vary with the type of hormone [@openstax-ap-17-2-hormones].
+
 ```
 ENDOCRINE SYSTEM = slow broadcast signaling via bloodstream
 (contrast: nervous = fast, wired; paracrine = local; immune = targeted)

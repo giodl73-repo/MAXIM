@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-APPLIED-ETHICS.md or promote .proof/backfill/sources/ethics/proof-source/06-APPLIED-ETHICS.source.md after review"
 proof_original: "06-APPLIED-ETHICS.md"
+proof_repair_command: "proof backfill 06-APPLIED-ETHICS.md --output-source .proof/backfill/sources/ethics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ updated: null
 ---
 
 ## Bioethics: Beauchamp-Childress Principlism
+
+Beauchamp and Childress organize the framework around respect for autonomy, nonmaleficence, beneficence, and justice [@oup-biomedical-ethics].
 
 ```
 BEAUCHAMP AND CHILDRESS: PRINCIPLES OF BIOMEDICAL ETHICS

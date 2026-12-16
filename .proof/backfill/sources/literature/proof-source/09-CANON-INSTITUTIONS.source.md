@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CANON-INSTITUTIONS.md or promote .proof/backfill/sources/literature/proof-source/09-CANON-INSTITUTIONS.source.md after review"
 proof_original: "09-CANON-INSTITUTIONS.md"
+proof_repair_command: "proof backfill 09-CANON-INSTITUTIONS.md --output-source .proof/backfill/sources/literature/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ The literary canon is the set of texts that a culture treats as centrally import
 ---
 
 ## Layer 1: How Canons Form — The Mechanisms
+
+Joseph Csicsila uses changing selections in American literature anthologies to trace shifts in academic judgments about which writers to teach [@lit-csicsila-canons].
 
 ### The Self-Reinforcing Loop
 

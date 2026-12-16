@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-SECURITY-SPECTRUM.md or promote .proof/backfill/sources/telecommunications/proof-source/10-SECURITY-SPECTRUM.source.md after review"
 proof_original: "10-SECURITY-SPECTRUM.md"
+proof_repair_command: "proof backfill 10-SECURITY-SPECTRUM.md --output-source .proof/backfill/sources/telecommunications/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Spectrum Security — A Layered Guide
 
 ## The Big Picture
+
+ITU rules classify interference as harmful when it endangers a safety service or seriously degrades, obstructs, or repeatedly interrupts a compliant radio service [@telecommunications-source-10].
 
 Wireless communications are inherently broadcast — anyone with a receiver can hear them.
 Spectrum security encompasses protecting confidentiality, preventing jamming, ensuring

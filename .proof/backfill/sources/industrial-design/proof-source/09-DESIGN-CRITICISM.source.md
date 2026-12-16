@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DESIGN-CRITICISM.md or promote .proof/backfill/sources/industrial-design/proof-source/09-DESIGN-CRITICISM.source.md after review"
 proof_original: "09-DESIGN-CRITICISM.md"
+proof_repair_command: "proof backfill 09-DESIGN-CRITICISM.md --output-source .proof/backfill/sources/industrial-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ classical axis; contemporary criticism adds ethics, politics, access, and power.
 ---
 
 ## The Function vs. Form Debate
+
+Sullivan developed his argument about form and function in the specific context of the tall office building, whose different uses could be expressed in its exterior [@sullivan-tall-office-building].
 
 **Louis Sullivan (1896):** "Form ever follows function." The originating statement, from
 the essay "The Tall Office Building Artistically Considered." Sullivan was arguing for a

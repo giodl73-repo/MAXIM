@@ -21,6 +21,10 @@ updated: null
 
 ## The Baroque Context
 
+Caravaggio’s Supper at Emmaus uses foreshortened gestures and objects
+near the picture edge to bring the scene toward the viewer.
+[@ngCaravaggioEmmaus].
+
 ```
 BAROQUE (c. 1600–1750) — Three overlapping phenomena:
 

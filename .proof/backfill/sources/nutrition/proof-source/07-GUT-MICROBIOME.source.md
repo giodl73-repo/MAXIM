@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-GUT-MICROBIOME.md or promote .proof/backfill/sources/nutrition/proof-source/07-GUT-MICROBIOME.source.md after review"
 proof_original: "07-GUT-MICROBIOME.md"
+proof_repair_command: "proof backfill 07-GUT-MICROBIOME.md --output-source .proof/backfill/sources/nutrition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -125,6 +128,8 @@ FUNCTIONAL ROLES:
 ---
 
 ## Gut Flora Diversity
+
+The Human Microbiome Project found substantial variation in microbial community composition among apparently healthy participants [@nut-hmp-diversity].
 
 ### Diversity Metrics
 

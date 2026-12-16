@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-COMPLEX-ANALYSIS.md or promote .proof/backfill/sources/mathematics/proof-source/14-COMPLEX-ANALYSIS.source.md after review"
 proof_original: "14-COMPLEX-ANALYSIS.md"
+proof_repair_command: "proof backfill 14-COMPLEX-ANALYSIS.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -102,6 +105,8 @@ the rotations/reflections of the Riemann sphere — a beautiful geometric fact.
 ---
 
 ## Holomorphic Functions: The Central Concept
+
+Holomorphicity requires complex differentiability on an open set. When the real and imaginary parts have continuous first partial derivatives there, the Cauchy–Riemann equations are sufficient for holomorphicity [@dlmfComplexVariables, §1.10].
 
 ### Complex Differentiability
 

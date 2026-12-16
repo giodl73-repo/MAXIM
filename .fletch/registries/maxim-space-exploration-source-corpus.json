@@ -4,7 +4,7 @@
   "registry_id": "maxim-space-exploration-source-corpus",
   "fletches": [
     {
-      "id": "maxim.space-exploration.source-corpus.pebble",
+      "id": "maxim.space-exploration.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-space-exploration-source-corpus",
+          "to": "maxim.space-exploration.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-source-corpus.json",
             "module": "space-exploration",
+            "guide": "space-exploration/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.space-exploration.orbital-mechanics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "space-exploration",
+            "guide": "space-exploration/01-ORBITAL-MECHANICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.space-exploration.propulsion.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "space-exploration",
+            "guide": "space-exploration/02-PROPULSION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.space-exploration.launch-vehicles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "space-exploration",
+            "guide": "space-exploration/03-LAUNCH-VEHICLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.space-exploration.reusability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "space-exploration",
+            "guide": "space-exploration/04-REUSABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.space-exploration.spacecraft-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "space-exploration",
+            "guide": "space-exploration/05-SPACECRAFT-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.space-exploration.mission-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "space-exploration",
+            "guide": "space-exploration/06-MISSION-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.space-exploration.human-spaceflight.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "space-exploration",
+            "guide": "space-exploration/07-HUMAN-SPACEFLIGHT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.space-exploration.space-economy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "space-exploration",
+            "guide": "space-exploration/08-SPACE-ECONOMY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.space-exploration.future-exploration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "space-exploration",
+            "guide": "space-exploration/09-FUTURE-EXPLORATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "space-exploration",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.source-corpus.pebble",
+          "to": "maxim.space-exploration.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "space-exploration",
             "guide": "space-exploration/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.space-exploration.overview.pebble",
+      "id": "maxim.space-exploration.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.overview.view",
+          "to": "maxim.space-exploration.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "space-exploration",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.space-exploration.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-overview.json",
-            "module": "space-exploration",
+            "guide": "space-exploration/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-space-exploration-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.source-corpus.pebble",
+          "to": "maxim.space-exploration.orbital-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "space-exploration",
             "guide": "space-exploration/01-ORBITAL-MECHANICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.space-exploration.orbital-mechanics.pebble",
+      "id": "maxim.space-exploration.orbital-mechanics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.orbital-mechanics.view",
+          "to": "maxim.space-exploration.orbital-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "space-exploration",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.space-exploration.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-orbital-mechanics.json",
-            "module": "space-exploration",
+            "guide": "space-exploration/01-ORBITAL-MECHANICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-space-exploration-orbital-mechanics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.source-corpus.pebble",
+          "to": "maxim.space-exploration.propulsion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "space-exploration",
             "guide": "space-exploration/02-PROPULSION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.space-exploration.propulsion.pebble",
+      "id": "maxim.space-exploration.propulsion.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.propulsion.view",
+          "to": "maxim.space-exploration.propulsion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "space-exploration",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.space-exploration.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-propulsion.json",
-            "module": "space-exploration",
+            "guide": "space-exploration/02-PROPULSION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-space-exploration-propulsion.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.source-corpus.pebble",
+          "to": "maxim.space-exploration.launch-vehicles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "space-exploration",
             "guide": "space-exploration/03-LAUNCH-VEHICLES.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.space-exploration.launch-vehicles.pebble",
+      "id": "maxim.space-exploration.launch-vehicles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.launch-vehicles.view",
+          "to": "maxim.space-exploration.launch-vehicles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "space-exploration",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.space-exploration.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-launch-vehicles.json",
-            "module": "space-exploration",
+            "guide": "space-exploration/03-LAUNCH-VEHICLES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-space-exploration-launch-vehicles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.source-corpus.pebble",
+          "to": "maxim.space-exploration.reusability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "space-exploration",
             "guide": "space-exploration/04-REUSABILITY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.space-exploration.reusability.pebble",
+      "id": "maxim.space-exploration.reusability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.reusability.view",
+          "to": "maxim.space-exploration.reusability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "space-exploration",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.space-exploration.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-reusability.json",
-            "module": "space-exploration",
+            "guide": "space-exploration/04-REUSABILITY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-space-exploration-reusability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.source-corpus.pebble",
+          "to": "maxim.space-exploration.spacecraft-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "space-exploration",
             "guide": "space-exploration/05-SPACECRAFT-DESIGN.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.space-exploration.spacecraft-design.pebble",
+      "id": "maxim.space-exploration.spacecraft-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.spacecraft-design.view",
+          "to": "maxim.space-exploration.spacecraft-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "space-exploration",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.space-exploration.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-spacecraft-design.json",
-            "module": "space-exploration",
+            "guide": "space-exploration/05-SPACECRAFT-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-space-exploration-spacecraft-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.source-corpus.pebble",
+          "to": "maxim.space-exploration.mission-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "space-exploration",
             "guide": "space-exploration/06-MISSION-DESIGN.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.space-exploration.mission-design.pebble",
+      "id": "maxim.space-exploration.mission-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.mission-design.view",
+          "to": "maxim.space-exploration.mission-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "space-exploration",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.space-exploration.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-mission-design.json",
-            "module": "space-exploration",
+            "guide": "space-exploration/06-MISSION-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-space-exploration-mission-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.source-corpus.pebble",
+          "to": "maxim.space-exploration.human-spaceflight.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "space-exploration",
             "guide": "space-exploration/07-HUMAN-SPACEFLIGHT.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.space-exploration.human-spaceflight.pebble",
+      "id": "maxim.space-exploration.human-spaceflight.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.human-spaceflight.view",
+          "to": "maxim.space-exploration.human-spaceflight.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "space-exploration",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.space-exploration.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-human-spaceflight.json",
-            "module": "space-exploration",
+            "guide": "space-exploration/07-HUMAN-SPACEFLIGHT.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-space-exploration-human-spaceflight.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.source-corpus.pebble",
+          "to": "maxim.space-exploration.space-economy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "space-exploration",
             "guide": "space-exploration/08-SPACE-ECONOMY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.space-exploration.space-economy.pebble",
+      "id": "maxim.space-exploration.space-economy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.space-economy.view",
+          "to": "maxim.space-exploration.space-economy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "space-exploration",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.space-exploration.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-space-economy.json",
-            "module": "space-exploration",
+            "guide": "space-exploration/08-SPACE-ECONOMY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-space-exploration-space-economy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.source-corpus.pebble",
+          "to": "maxim.space-exploration.future-exploration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "space-exploration",
             "guide": "space-exploration/09-FUTURE-EXPLORATION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.space-exploration.future-exploration.pebble",
+      "id": "maxim.space-exploration.future-exploration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.space-exploration.future-exploration.view",
+          "to": "maxim.space-exploration.future-exploration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "space-exploration",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.space-exploration.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-space-exploration-future-exploration.json",
-            "module": "space-exploration",
+            "guide": "space-exploration/09-FUTURE-EXPLORATION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-space-exploration-future-exploration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

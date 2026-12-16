@@ -57,6 +57,8 @@ allocation (target), and a service contract / SLA differentiated from competitor
 
 ## Step 1: Segmentation — Bases for Dividing a Market
 
+A consumer market can be segmented by geography, demographics, psychographics, or behavior [@mkt-os-segmentation].
+
 Segmentation groups buyers who respond similarly to a given marketing mix. The
 art is choosing the **basis** — the variable(s) you cut on. Four families,
 roughly in order of how *actionable* vs how *deep* they are.

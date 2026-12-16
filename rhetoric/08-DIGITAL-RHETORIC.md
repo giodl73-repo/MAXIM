@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Douglas Eyman examines how rhetorical theory applies to digital texts, media, and practices [@rhetoric-source-08].
+
 Digital rhetoric is the study of persuasion in networked digital environments. It extends classical rhetoric into conditions that classical theorists could not have anticipated: asynchronous global communication, algorithmic amplification, stripped context, anonymous authorship, and the speed at which assertions can circulate before being checked. The core classical concepts (ethos, logos, pathos, kairos) still apply — but each is transformed by the affordances of the medium.
 
 ```

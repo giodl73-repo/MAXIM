@@ -55,6 +55,8 @@ Computing eigenvalues and singular values is central to data analysis, stability
 
 ## Power Iteration
 
+For a diagonalizable matrix with a unique eigenvalue of largest magnitude, power iteration selects its eigendirection when the starting vector has a nonzero component in that direction in an eigenvector basis [@driscollBraunNumerical, Power iteration].
+
 **The simplest eigenvalue algorithm**: repeated matrix-vector products.
 
 ```

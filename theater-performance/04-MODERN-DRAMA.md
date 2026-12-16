@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Ibsen's 1879 play *A Doll's House* centers on Nora's struggle for independence within her marriage [@theater-performance-source-04].
+
 Modern drama (roughly 1870–1960) is defined by successive rejections: naturalism rejected romantic melodrama; expressionism rejected naturalism; Brecht rejected Aristotelian empathy; the Absurdists rejected logical plot progression. Each new form is a response to the failure of the previous one to capture "the truth" of human experience in a world after Darwin, Freud, Marx, and two World Wars.
 
 ```

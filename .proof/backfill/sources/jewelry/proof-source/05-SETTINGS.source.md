@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SETTINGS.md or promote .proof/backfill/sources/jewelry/proof-source/05-SETTINGS.source.md after review"
 proof_original: "05-SETTINGS.md"
+proof_repair_command: "proof backfill 05-SETTINGS.md --output-source .proof/backfill/sources/jewelry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ protection)   | Flush/|  Bezel |
 ---
 
 ## Prong Setting (Claw Setting)
+
+In a prong setting, metal projections rise from the base and bend over the gem's edge to secure it [@jewelry-gia-ring-settings].
 
 The default for solitaire diamonds. Maximizes light exposure, minimizes metal interference.
 

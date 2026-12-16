@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 17-ORGANIC-CHEMISTRY.md or promote .proof/backfill/sources/natural-sciences/proof-source/17-ORGANIC-CHEMISTRY.source.md after review"
 proof_original: "17-ORGANIC-CHEMISTRY.md"
+proof_repair_command: "proof backfill 17-ORGANIC-CHEMISTRY.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 17-ORGANIC-CHEMISTRY — Organic Chemistry
 
 ## Functional Groups, Reaction Mechanisms, Stereochemistry, Synthesis
+
+A functional group is a structural feature that gives an organic molecule characteristic chemical behavior [@ns-os-functional].
 
 ---
 

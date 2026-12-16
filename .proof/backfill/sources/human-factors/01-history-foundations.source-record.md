@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-factors/01-history-foundations.source-record.md
 canonical_path: .proof/backfill/sources/human-factors/01-history-foundations.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-factors:01-history-foundations]
 concepts: [history-of-human-factors, scientific-management, knobs-and-dials, aviation-psychology, fitts-list, systems-ergonomics, resilience-engineering]
 root_concepts: [history-foundations]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `3` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

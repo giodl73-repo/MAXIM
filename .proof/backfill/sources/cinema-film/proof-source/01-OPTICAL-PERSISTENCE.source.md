@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-OPTICAL-PERSISTENCE.md or promote .proof/backfill/sources/cinema-film/proof-source/01-OPTICAL-PERSISTENCE.source.md after review"
 proof_original: "01-OPTICAL-PERSISTENCE.md"
+proof_repair_command: "proof backfill 01-OPTICAL-PERSISTENCE.md --output-source .proof/backfill/sources/cinema-film/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -212,6 +215,8 @@ PRE-CINEMA OPTICAL DEVICES TIMELINE
 ---
 
 ## Eadweard Muybridge and Motion Decomposition (1872-1887)
+
+Muybridge’s 1878 photographic series lets readers inspect consecutive positions in a horse’s stride. The surviving plate held by the Library of Congress was made under Leland Stanford’s sponsorship [@loc-muybridge-horse].
 
 ```
 MUYBRIDGE'S MOTION STUDIES

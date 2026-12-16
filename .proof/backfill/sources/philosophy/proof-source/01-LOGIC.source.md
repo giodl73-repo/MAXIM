@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-LOGIC.md or promote .proof/backfill/sources/philosophy/proof-source/01-LOGIC.source.md after review"
 proof_original: "01-LOGIC.md"
+proof_repair_command: "proof backfill 01-LOGIC.md --output-source .proof/backfill/sources/philosophy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Big Picture: Logic Landscape
+
+Classical logical consequence holds when every interpretation that makes the premises true also makes the conclusion true [@phil-sep-classical-logic].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

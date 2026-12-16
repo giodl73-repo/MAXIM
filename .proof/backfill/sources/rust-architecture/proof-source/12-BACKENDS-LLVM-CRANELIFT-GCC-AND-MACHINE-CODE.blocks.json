@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 70,
+      "line": 72,
       "heading_context": "## The LLVM Path: Codegen Unit to Object File",
       "confidence": "candidate",
       "text": "+------------------+     +------------------+     +-------------------+\n| monomorphized    |     | rustc lowers to  |     | LLVM optimization |\n| MIR in one CGU   | --> | LLVM IR + attrs  | --> | pipeline          |\n+------------------+     +------------------+     +-------------------+\n          |                        |                        |\n          |                        | target datalayout      | -C opt-level\n          |                        | target-cpu/features    | -C target-cpu\n          v                        v                        v\n+-----------------------------------------------------------------------+\n|                         target object file                            |\n|             sections, relocations, symbols, debug info                |\n+-----------------------------------------------------------------------+",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 121,
+      "line": 123,
       "heading_context": "## Alternative Backends: Cranelift, GCC, and gccrs",
       "confidence": "candidate",
       "text": "Same rustc front/middle end\n        |\n        +--> LLVM backend       production default\n        +--> Cranelift backend  fast debug-loop backend\n        +--> GCC backend        experimental GCC/libgccjit path\n\nDifferent project:\n        gccrs = GCC reimplements a Rust front end",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 136,
+      "line": 138,
       "heading_context": "## Optimization Context: LTO, PGO, and BOLT",
       "confidence": "candidate",
       "text": "NORMAL:       crate -> CGUs -> objects -> linker\n\nTHIN LTO:     crate -> LLVM summaries --------+\n              crate -> LLVM summaries ----+   |\n                                           v   v\n                         cross-CGU/cross-crate LLVM import + inline\n                                           |\n                                           v\n                                      final objects\n\nPGO:          instrumented build -> run workload -> profile data\n                         |                         |\n                         +------ profile-use <----+\n\nBOLT:         final linked binary -> post-link layout optimizer",

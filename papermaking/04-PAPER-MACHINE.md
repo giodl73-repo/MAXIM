@@ -129,6 +129,10 @@ Controls the uniformity of fiber distribution across the machine width.
 
 ## Forming Section
 
+The forming surface lets water drain from the stock while retaining fibers
+as a wet sheet. Pressing and drying remove further water after the sheet
+has formed [@epaPapermaking].
+
 ### The Classic Fourdrinier
 
 ```

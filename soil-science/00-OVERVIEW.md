@@ -81,6 +81,10 @@ CRITICAL ZONE ARCHITECTURE:
 
 ## Soil Formation Factors (CLORPT)
 
+Climate, organisms, relief, parent material, and time interact as a soil
+profile develops. A change in one factor can produce a different soil
+even when the others are similar [@nrcsSoilFormation, Soil Formation].
+
 Hans Jenny's state factor model (1941): soil = f(climate, organisms, relief, parent material, time)
 
 ```

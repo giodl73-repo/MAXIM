@@ -56,6 +56,8 @@ becomes permanent.
 
 ## Classify Before Choosing a Mechanism
 
+A Kubernetes Secret is a separate resource for sensitive data. Kubernetes documents that Secrets are stored unencrypted in etcd by default, so check cluster encryption and access separately [@kubernetesSecrets].
+
 | Input class | Examples | Preferred ownership |
 |---|---|---|
 | Build identity | version, commit, feature set, target | embedded in artifact metadata |

@@ -21,6 +21,12 @@ updated: null
 
 ## The Big Picture
 
+Tversky and Kahneman described representativeness, availability, and
+adjustment from an anchor as shortcuts for judgment under uncertainty.
+Their examples illustrate conditions under which those shortcuts can
+lead to systematic error.
+[@tverskyKahnemanHeuristics1974].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    HEURISTICS LANDSCAPE                                     │

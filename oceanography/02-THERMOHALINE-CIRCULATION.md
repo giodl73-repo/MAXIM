@@ -126,6 +126,8 @@ AABW PROPERTIES:
 
 ## AMOC — Atlantic Meridional Overturning Circulation
 
+The Atlantic overturning includes a northward upper-ocean flow and a southward return at depth. The Gulf Stream is only one component of that larger circulation [@noaaAmocFactSheet].
+
 ```
 AMOC STRUCTURE (cross-section at 26°N):
 

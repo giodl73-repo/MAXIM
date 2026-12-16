@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CONSISTENCY-MODELS.md or promote .proof/backfill/sources/distributed-systems/proof-source/02-CONSISTENCY-MODELS.source.md after review"
 proof_original: "02-CONSISTENCY-MODELS.md"
+proof_repair_command: "proof backfill 02-CONSISTENCY-MODELS.md --output-source .proof/backfill/sources/distributed-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -149,7 +152,7 @@ DynamoDB uses vector clocks (or similar version vectors) to detect conflicting w
 
 ### Linearizability
 
-The strongest non-transaction consistency model.
+A linearizable history admits a legal sequential ordering in which each operation appears to take effect between its invocation and response. If one operation finishes before another begins, the ordering must preserve that precedence [@herlihy1990linearizability, §2].
 
 **Formal**: A history is linearizable if there exists a legal sequential execution of all operations (in real-time order) such that:
 1. Each operation appears to take effect instantaneously at some point between its invocation and response

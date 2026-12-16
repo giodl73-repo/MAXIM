@@ -4,7 +4,7 @@
   "registry_id": "maxim-composite-materials-source-corpus",
   "fletches": [
     {
-      "id": "maxim.composite-materials.source-corpus.pebble",
+      "id": "maxim.composite-materials.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-composite-materials-source-corpus",
+          "to": "maxim.composite-materials.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-source-corpus.json",
             "module": "composite-materials",
+            "guide": "composite-materials/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.composite-materials.fundamentals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "composite-materials",
+            "guide": "composite-materials/01-FUNDAMENTALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.composite-materials.fiber-types.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "composite-materials",
+            "guide": "composite-materials/02-FIBER-TYPES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.composite-materials.matrix-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "composite-materials",
+            "guide": "composite-materials/03-MATRIX-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.composite-materials.laminate-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "composite-materials",
+            "guide": "composite-materials/04-LAMINATE-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.composite-materials.manufacturing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "composite-materials",
+            "guide": "composite-materials/05-MANUFACTURING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.composite-materials.design-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "composite-materials",
+            "guide": "composite-materials/06-DESIGN-ANALYSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.composite-materials.boeing-787.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "composite-materials",
+            "guide": "composite-materials/07-BOEING-787.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.composite-materials.damage-inspection.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "composite-materials",
+            "guide": "composite-materials/08-DAMAGE-INSPECTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.composite-materials.end-of-life.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "composite-materials",
+            "guide": "composite-materials/09-END-OF-LIFE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "composite-materials",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.source-corpus.pebble",
+          "to": "maxim.composite-materials.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "composite-materials",
             "guide": "composite-materials/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.composite-materials.overview.pebble",
+      "id": "maxim.composite-materials.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.overview.view",
+          "to": "maxim.composite-materials.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "composite-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.composite-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-overview.json",
-            "module": "composite-materials",
+            "guide": "composite-materials/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-composite-materials-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.source-corpus.pebble",
+          "to": "maxim.composite-materials.fundamentals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "composite-materials",
             "guide": "composite-materials/01-FUNDAMENTALS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.composite-materials.fundamentals.pebble",
+      "id": "maxim.composite-materials.fundamentals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.fundamentals.view",
+          "to": "maxim.composite-materials.fundamentals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "composite-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.composite-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-fundamentals.json",
-            "module": "composite-materials",
+            "guide": "composite-materials/01-FUNDAMENTALS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-composite-materials-fundamentals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.source-corpus.pebble",
+          "to": "maxim.composite-materials.fiber-types.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "composite-materials",
             "guide": "composite-materials/02-FIBER-TYPES.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.composite-materials.fiber-types.pebble",
+      "id": "maxim.composite-materials.fiber-types.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.fiber-types.view",
+          "to": "maxim.composite-materials.fiber-types.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "composite-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.composite-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-fiber-types.json",
-            "module": "composite-materials",
+            "guide": "composite-materials/02-FIBER-TYPES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-composite-materials-fiber-types.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.source-corpus.pebble",
+          "to": "maxim.composite-materials.matrix-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "composite-materials",
             "guide": "composite-materials/03-MATRIX-SYSTEMS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.composite-materials.matrix-systems.pebble",
+      "id": "maxim.composite-materials.matrix-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.matrix-systems.view",
+          "to": "maxim.composite-materials.matrix-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "composite-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.composite-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-matrix-systems.json",
-            "module": "composite-materials",
+            "guide": "composite-materials/03-MATRIX-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-composite-materials-matrix-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.source-corpus.pebble",
+          "to": "maxim.composite-materials.laminate-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "composite-materials",
             "guide": "composite-materials/04-LAMINATE-THEORY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.composite-materials.laminate-theory.pebble",
+      "id": "maxim.composite-materials.laminate-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.laminate-theory.view",
+          "to": "maxim.composite-materials.laminate-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "composite-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.composite-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-laminate-theory.json",
-            "module": "composite-materials",
+            "guide": "composite-materials/04-LAMINATE-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-composite-materials-laminate-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.source-corpus.pebble",
+          "to": "maxim.composite-materials.manufacturing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "composite-materials",
             "guide": "composite-materials/05-MANUFACTURING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.composite-materials.manufacturing.pebble",
+      "id": "maxim.composite-materials.manufacturing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.manufacturing.view",
+          "to": "maxim.composite-materials.manufacturing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "composite-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.composite-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-manufacturing.json",
-            "module": "composite-materials",
+            "guide": "composite-materials/05-MANUFACTURING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-composite-materials-manufacturing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.source-corpus.pebble",
+          "to": "maxim.composite-materials.design-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "composite-materials",
             "guide": "composite-materials/06-DESIGN-ANALYSIS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.composite-materials.design-analysis.pebble",
+      "id": "maxim.composite-materials.design-analysis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.design-analysis.view",
+          "to": "maxim.composite-materials.design-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "composite-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.composite-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-design-analysis.json",
-            "module": "composite-materials",
+            "guide": "composite-materials/06-DESIGN-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-composite-materials-design-analysis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.source-corpus.pebble",
+          "to": "maxim.composite-materials.boeing-787.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "composite-materials",
             "guide": "composite-materials/07-BOEING-787.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.composite-materials.boeing-787.pebble",
+      "id": "maxim.composite-materials.boeing-787.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.boeing-787.view",
+          "to": "maxim.composite-materials.boeing-787.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "composite-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.composite-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-boeing-787.json",
-            "module": "composite-materials",
+            "guide": "composite-materials/07-BOEING-787.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-composite-materials-boeing-787.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.source-corpus.pebble",
+          "to": "maxim.composite-materials.damage-inspection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "composite-materials",
             "guide": "composite-materials/08-DAMAGE-INSPECTION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.composite-materials.damage-inspection.pebble",
+      "id": "maxim.composite-materials.damage-inspection.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.damage-inspection.view",
+          "to": "maxim.composite-materials.damage-inspection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "composite-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.composite-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-damage-inspection.json",
-            "module": "composite-materials",
+            "guide": "composite-materials/08-DAMAGE-INSPECTION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-composite-materials-damage-inspection.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.source-corpus.pebble",
+          "to": "maxim.composite-materials.end-of-life.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "composite-materials",
             "guide": "composite-materials/09-END-OF-LIFE.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.composite-materials.end-of-life.pebble",
+      "id": "maxim.composite-materials.end-of-life.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.composite-materials.end-of-life.view",
+          "to": "maxim.composite-materials.end-of-life.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "composite-materials",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.composite-materials.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-composite-materials-end-of-life.json",
-            "module": "composite-materials",
+            "guide": "composite-materials/09-END-OF-LIFE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-composite-materials-end-of-life.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

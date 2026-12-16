@@ -49,6 +49,8 @@ updated: null
 
 ## Linear Diophantine Equations
 
+When a and b are not both zero, the equation ax + by = c is solvable in integers exactly when gcd(a,b) divides c. Sufficiency follows by scaling a Bézout identity [@steinElementaryNumberTheory].
+
 ```
 PROBLEM: Find integer solutions to ax + by = c.
 

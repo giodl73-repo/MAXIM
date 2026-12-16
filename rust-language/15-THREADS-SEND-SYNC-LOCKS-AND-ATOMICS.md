@@ -163,9 +163,8 @@ lock-free structures without that rigor.
 
 ## Scoped Threads and Data Parallelism
 
-**Scoped threads** (`std::thread::scope`, stable since Rust 1.63) let child
-threads **borrow** local data because the scope guarantees they all finish before
-it returns — no `Arc`, no `'static` needed:
+Scoped threads can borrow local data because the scope joins any remaining
+scoped threads before it returns [@rustStdThreadScope].
 
 ```rust
 let data = vec![1, 2, 3];

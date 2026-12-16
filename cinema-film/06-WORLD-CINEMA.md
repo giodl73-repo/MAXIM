@@ -138,6 +138,8 @@ FILM NOIR LEGACY:
 
 ## Italian Neorealism (1945-1952)
 
+Vittorio De Sica’s *Bicycle Thieves* (1948) exemplifies neorealism through its use of nonprofessional performers and its focus on social conditions in postwar Italy [@bfi-bicycle-thieves].
+
 ```
 ITALIAN NEOREALISM
 

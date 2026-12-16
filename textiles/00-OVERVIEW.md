@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: A Six-Stage Supply Chain
 
+In a typical cotton textile supply chain, ginned fiber is spun into yarn before the yarn is made into fabric [@textiles-source-00].
+
 ```
 FIBER                YARN                FABRIC              FINISH              CUT & SEW           PRODUCT
 -----                ----                ------              ------              ---------           -------

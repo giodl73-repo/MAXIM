@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-JOINERY.md or promote .proof/backfill/sources/woodworking/proof-source/04-JOINERY.source.md after review"
 proof_original: "04-JOINERY.md"
+proof_repair_command: "proof backfill 04-JOINERY.md --output-source .proof/backfill/sources/woodworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Joinery: Mortise-Tenon, Dovetail, Box Joint, Floating Tenon
 
 ## The Big Picture
+
+A mortise-and-tenon joint fits a projection from one piece into a matching recess in another [@woodworking-source-04].
 
 Joinery is the engineering core of woodworking. Each joint type solves a specific mechanical problem with a specific combination of strength axes, glue surface area, and wood movement accommodation. Choosing the wrong joint is a structural engineering mistake, not just an aesthetic one.
 

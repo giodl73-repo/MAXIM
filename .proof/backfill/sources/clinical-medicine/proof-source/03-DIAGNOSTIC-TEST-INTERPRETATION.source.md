@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-DIAGNOSTIC-TEST-INTERPRETATION.md or promote .proof/backfill/sources/clinical-medicine/proof-source/03-DIAGNOSTIC-TEST-INTERPRETATION.source.md after review"
 proof_original: "03-DIAGNOSTIC-TEST-INTERPRETATION.md"
+proof_repair_command: "proof backfill 03-DIAGNOSTIC-TEST-INTERPRETATION.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/03-DIAGNOSTIC-TEST-INTERPRETATION.md
 canonical_path: clinical-medicine/03-DIAGNOSTIC-TEST-INTERPRETATION.md
-backsource_ids: [proof-backfill:clinical-medicine:03-diagnostic-test-interpretation]
+backsource_ids: [proof-backfill:clinical-medicine:03-diagnostic-test-interpretation, git-history:clinical-medicine:03-diagnostic-test-interpretation]
 concepts: [diagnostic-decision-theory, likelihood-ratio, bayesian-updating, predictive-value, test-treatment-threshold, value-of-information]
 root_concepts: [diagnostic-reasoning]
 index_roles: [guide, root-concept]
@@ -74,6 +77,8 @@ value below is illustrative and dated/attributed where it names a real instrumen
 ---
 
 ## The Big Picture: A Test Is a Belief-Update Operator, Not an Oracle
+
+Multiplying the pretest odds by the likelihood ratio for an observed result gives the post-test odds [@clinical-medicine-source-03].
 
 The novice mental model is "order test → test says yes/no → that is the answer." The
 expert model is a control loop: a test is an *operator* that transforms a **prior

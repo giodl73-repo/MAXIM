@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+A notochord and a dorsal hollow nerve cord are two chordate features. Compare
+these traits at the developmental stage when each is present
+[@openstaxVertebratesSummary, §29.1].
+
 ```
 PHYLUM CHORDATA — ~60,000 species
 

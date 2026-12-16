@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-GALACTIC-STRUCTURE.md or promote .proof/backfill/sources/astronomy/proof-source/06-GALACTIC-STRUCTURE.source.md after review"
 proof_original: "06-GALACTIC-STRUCTURE.md"
+proof_repair_command: "proof backfill 06-GALACTIC-STRUCTURE.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -279,6 +282,8 @@ The wave-orbit interaction has resonances when the orbital response frequency ma
 ---
 
 ## 4. Galactic Rotation Curve and the Dark Matter Halo
+
+The Milky Way’s outer rotation speeds remain higher than expected if most of its mass were concentrated in the bright central regions. Under ordinary gravity, the rotation curve supports an extended mass distribution [@openstaxMassOfGalaxy].
 
 ### 4.1 Force Balance and the Rotation Curve
 

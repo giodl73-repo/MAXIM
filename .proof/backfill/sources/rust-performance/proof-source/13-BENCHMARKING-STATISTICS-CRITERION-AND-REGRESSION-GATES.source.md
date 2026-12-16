@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-BENCHMARKING-STATISTICS-CRITERION-AND-REGRESSION-GATES.md or promote .proof/backfill/sources/rust-performance/proof-source/13-BENCHMARKING-STATISTICS-CRITERION-AND-REGRESSION-GATES.source.md after review"
 proof_original: "13-BENCHMARKING-STATISTICS-CRITERION-AND-REGRESSION-GATES.md"
+proof_repair_command: "proof backfill 13-BENCHMARKING-STATISTICS-CRITERION-AND-REGRESSION-GATES.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/13-BENCHMARKING-STATISTICS-CRITERION-AND-REGRESSION-GATES.md
 canonical_path: rust-performance/13-BENCHMARKING-STATISTICS-CRITERION-AND-REGRESSION-GATES.md
-backsource_ids: [proof-backfill:rust-performance:13-benchmarking-statistics-criterion-and-regression-gates]
+backsource_ids: [proof-backfill:rust-performance:13-benchmarking-statistics-criterion-and-regression-gates, git-history:rust-performance:13-benchmarking-statistics-criterion-and-regression-gates]
 concepts: [benchmarking, statistics, criterion, regression gates, microbenchmarks, performance ci]
 root_concepts: [performance benchmarking]
 index_roles: [guide, root-concept]
@@ -107,6 +110,8 @@ Benchmark release-like code. Criterion manages its benchmark profile through
 Cargo conventions, but inspect profile overrides and features in the repository.
 
 ## Protect the Benchmark from the Optimizer
+
+Use `std::hint::black_box` to discourage optimizations such as folding known benchmark inputs. Its effect is best effort and may vary by platform and compiler backend [@rustStdBlackBox].
 
 `std::hint::black_box` discourages constant folding/dead-code removal in
 benchmarks. Also:

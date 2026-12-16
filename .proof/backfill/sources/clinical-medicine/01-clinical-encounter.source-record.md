@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/clinical-medicine/01-clinical-encounter.source-record.md
 canonical_path: .proof/backfill/sources/clinical-medicine/01-clinical-encounter.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:clinical-medicine:01-clinical-encounter]
 concepts: [clinical-encounter, problem-representation, semantic-qualifiers, illness-scripts, hypothesis-driven-gathering]
 root_concepts: [clinical-reasoning]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `4` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/11-monomorphization-codegen-units-vtables.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/11-monomorphization-codegen-units-vtables.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:11-monomorphization-codegen-units-vtables]
 concepts: [monomorphization, instance collection, codegen units, vtables, dynamic dispatch, polymorphization]
 root_concepts: [monomorphization]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `11` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

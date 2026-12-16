@@ -48,6 +48,8 @@ updated: null
 
 ## Mineral Classification by Anion
 
+Many mineral classes are named for their principal anion or anion group, such as sulfide or carbonate. Native elements form a separate class [@min-bc-groups].
+
 ```
 MINERAL CLASSES (by dominant anion group)
 +------------------------------------------------------------------+

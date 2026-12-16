@@ -50,6 +50,8 @@ While energy flows through ecosystems and is lost as heat, nutrients cycle. The 
 
 ## Carbon Cycle
 
+Photosynthesis and respiration exchange carbon between organisms and the environment on shorter timescales than many exchanges involving sediments or rocks [@openstaxEcoCycles].
+
 ### Natural Carbon Cycle
 
 ```

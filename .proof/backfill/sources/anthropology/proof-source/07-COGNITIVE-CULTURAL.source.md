@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-COGNITIVE-CULTURAL.md or promote .proof/backfill/sources/anthropology/proof-source/07-COGNITIVE-CULTURAL.source.md after review"
 proof_original: "07-COGNITIVE-CULTURAL.md"
+proof_repair_command: "proof backfill 07-COGNITIVE-CULTURAL.md --output-source .proof/backfill/sources/anthropology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Cognitive and Cultural Anthropology
 
 ## The Big Picture
+
+Languages give communities ways to express and transmit categories, social
+roles, and local knowledge. Ethnographic comparison helps examine how
+language and culture interact in practice
+[@openstaxAnthroLanguageCulture, §6.3].
 
 ```
 +------------------------------------------------------------------+

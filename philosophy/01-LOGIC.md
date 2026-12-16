@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: Logic Landscape
 
+Classical logical consequence holds when every interpretation that makes the premises true also makes the conclusion true [@phil-sep-classical-logic].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                         LOGIC LANDSCAPE                                  │

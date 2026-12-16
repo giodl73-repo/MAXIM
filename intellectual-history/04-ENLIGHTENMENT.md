@@ -60,6 +60,8 @@ postcolonial and feminist scholarship.
 
 ## Core Enlightenment Ideas
 
+Enlightenment thought included both rationalist and empiricist approaches. Its thinkers differed over how reason and experience justify claims about the world [@sep-enlightenment].
+
 ### The Centrality of Reason
 
 ```

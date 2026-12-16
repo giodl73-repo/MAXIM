@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CLASSICAL-ARCHITECTURE.md or promote .proof/backfill/sources/artists-architects/proof-source/07-CLASSICAL-ARCHITECTURE.source.md after review"
 proof_original: "07-CLASSICAL-ARCHITECTURE.md"
+proof_repair_command: "proof backfill 07-CLASSICAL-ARCHITECTURE.md --output-source .proof/backfill/sources/artists-architects/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Classical Architecture — Vitruvius, Palladio, Wren, Vanbrugh, Soane
 
 ## The Classical System
+
+The Pantheon and the forums of Rome are surviving places to compare
+Roman building forms with their public settings. Both are documented in
+UNESCO’s record of Rome’s historic centre.
+[@unescoRomeArchitecture].
 
 Classical architecture is not one style — it is a system of related conventions derived from Greek and Roman building and codified by Vitruvius (c. 25 BCE) and later theorists.
 

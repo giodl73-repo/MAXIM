@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Neurons transmit signals, while glial cells support nervous tissue through functions such as regulating the local environment and forming myelin [@openstax-ap-12-2-nervous-tissue].
+
 ```
 NERVOUS SYSTEM
 ┌────────────────────────────────────────────────────────────────┐

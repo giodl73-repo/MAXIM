@@ -79,6 +79,8 @@ backends, or runtime configuration would model the system better.
 
 ## Feature Unification
 
+A dependency can receive features from more than one edge in the graph. Disabling its defaults on one edge still allows another edge to enable them [@cargoFeatures].
+
 Suppose two dependents request different features:
 
 ```text

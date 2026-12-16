@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Immune memory helps the body respond more quickly after a later encounter with an antigen it has previously recognized [@public-health-source-04].
+
 Every successful human pathogen has evolved mechanisms to defeat or evade at least
 some arm of the immune response. Understanding evasion explains why some viruses
 cause chronic infections, why some escape vaccines, and why cytokine storms occur

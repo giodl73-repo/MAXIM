@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-QUEUING-THEORY.md or promote .proof/backfill/sources/operations-research/proof-source/06-QUEUING-THEORY.source.md after review"
 proof_original: "06-QUEUING-THEORY.md"
+proof_repair_command: "proof backfill 06-QUEUING-THEORY.md --output-source .proof/backfill/sources/operations-research/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Queuing Theory — Little's Law, M/M/1, M/M/c, and Jackson Networks
 
 ## The Big Picture
+
+The first three fields in Kendall notation describe the arrival process, service-time distribution, and number of servers [@or-mit-queue].
 
 Queuing theory predicts **waiting** in systems where work arrives randomly and is served at finite rate. Its power is that a few parameters — arrival rate $\lambda$, service rate $\mu$, number of servers $c$ — determine the entire steady-state behavior, and one law (**Little's Law**) holds with *almost no assumptions*. The defining lesson: as utilization $\rho \to 1$, delay does not grow linearly — it **explodes hyperbolically**.
 

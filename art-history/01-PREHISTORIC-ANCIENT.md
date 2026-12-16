@@ -201,6 +201,8 @@ landscape scale preceding any urban environment.
 
 ## Ancient Egypt
 
+The Met catalogs a faience wedjat eye as an amulet from a bracelet and dates it to the New Kingdom. The record identifies a specific object, medium, and period for comparison with other examples [@metWedjatBracelet].
+
 ### The Egyptian Convention System
 
 Egyptian art is not failed naturalism. It is a rigorously codified symbolic system where

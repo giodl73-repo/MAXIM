@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+RNA abundance is one way to measure gene expression [@genomics-source-04].
+
 ```
 FROM DNA TO EXPRESSION MEASUREMENT
 =====================================

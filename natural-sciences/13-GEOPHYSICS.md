@@ -26,6 +26,8 @@ updated: null
 
 ## The Big Picture
 
+S waves cannot propagate through Earth’s liquid outer core [@usgsEarthInteriorWaves].
+
 ```
 LAYER           DEPTH (km)   DENSITY (g/cm³)  STATE       KEY EVIDENCE
 ──────────────────────────────────────────────────────────────────────────

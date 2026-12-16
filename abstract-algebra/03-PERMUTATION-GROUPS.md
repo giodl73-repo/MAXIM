@@ -175,6 +175,8 @@ CONSEQUENCES OF A_n BEING SIMPLE:
 
 ## Cayley's Theorem
 
+Left multiplication by each group element permutes the underlying set of the group. These permutations give an injective homomorphism into its symmetric group, since the permutation's value at the identity recovers the element [@judsonAbstractAlgebra, §9.1].
+
 ```
 THEOREM: Every group G is isomorphic to a subgroup of some symmetric group.
   Specifically: G embeds in S_{|G|} (or S_G where G acts on itself by left multiplication).

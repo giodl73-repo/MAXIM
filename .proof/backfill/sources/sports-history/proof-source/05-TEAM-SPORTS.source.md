@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TEAM-SPORTS.md or promote .proof/backfill/sources/sports-history/proof-source/05-TEAM-SPORTS.source.md after review"
 proof_original: "05-TEAM-SPORTS.md"
+proof_repair_command: "proof backfill 05-TEAM-SPORTS.md --output-source .proof/backfill/sources/sports-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Team Sports History
 
 ## The Big Picture
+
+James Naismith invented basketball in 1891 while teaching at the institution now known as Springfield College [@sports-history-source-05].
 
 ```
 +------------------------------------------------------------------+

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Variants in drug-metabolizing enzymes or transporters can change drug exposure and sometimes alter treatment effects or adverse-event risk [@pharmacology-source-09].
+
 Pharmacogenomics (PGx) is the study of how genetic variation affects drug response. It explains why the same drug and dose causes therapeutic success in one patient, toxicity in another, and no effect in a third. Personalized (precision) medicine uses genetic, genomic, and other molecular data to select the right drug at the right dose.
 
 ```

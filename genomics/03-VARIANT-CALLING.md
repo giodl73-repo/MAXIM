@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A single reference genome cannot represent every variant found across human populations [@genomics-source-03].
+
 ```
 VARIANT CALLING: FINDING WHAT DIFFERS FROM REFERENCE
 ======================================================

@@ -70,6 +70,8 @@ FIRING SEQUENCE: TEMPERATURE VS TRANSFORMATION
 
 ## The Cone System
 
+Pyrometric cones respond to heatwork, which depends on both temperature and time. The same cone can bend at different peak temperatures under different firing schedules [@ortonConeFaq].
+
 ```
 ORTON PYROMETRIC CONES
 =======================

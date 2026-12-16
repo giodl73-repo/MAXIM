@@ -48,6 +48,8 @@ updated: null
 
 ## Water Scarcity Concepts and Metrics
 
+SDG indicator 6.4.2 compares freshwater withdrawals to renewable freshwater resources after accounting for environmental flow requirements [@faoWaterStress].
+
 ```
 FALKENMARK WATER STRESS INDICATOR (1989):
   Per capita renewable freshwater availability:

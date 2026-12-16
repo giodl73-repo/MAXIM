@@ -51,6 +51,8 @@ Russell is also responsible for discovering the paradox in Frege's system and fo
 
 ## The Theory of Definite Descriptions
 
+Russell’s analysis of a sentence of the form ‘The F is G’ requires an F to exist, no more than one thing to be F, and that thing to be G [@phillang-sep-descriptions].
+
 The 1905 paper "On Denoting" is one of the most influential papers in 20th century philosophy. The question it answers: what do definite descriptions ("the X") contribute to meaning?
 
 ### The Problem with Frege's Account

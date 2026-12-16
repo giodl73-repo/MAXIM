@@ -46,6 +46,8 @@ Each property is a macroscopic expression of crystal structure + bonding
 
 ## Hardness
 
+The Mohs scale ranks minerals by scratch resistance. The numbers indicate order and have unequal intervals [@min-nps-mohs].
+
 ### Mohs Hardness Scale
 
 ```

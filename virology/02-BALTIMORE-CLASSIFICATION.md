@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+David Baltimore introduced a way to group viruses by how they express their genomes [@virology-source-02].
+
 David Baltimore (1971, Nobel 1975) proposed classifying viruses by the relationship
 between their genome and mRNA production. This is more fundamental than host range
 or disease type because it reveals the replication strategy.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-BRANDING.md or promote .proof/backfill/sources/marketing/proof-source/03-BRANDING.source.md after review"
 proof_original: "03-BRANDING.md"
+proof_repair_command: "proof backfill 03-BRANDING.md --output-source .proof/backfill/sources/marketing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ This guide covers the two dominant academic models — **Keller's CBBE** and
 ---
 
 ## Why Brand Equity Has Economic Value
+
+Keller defines customer-based brand equity through the change in a customer's response to marketing that comes from what the customer knows about the brand [@mkt-keller-equity].
 
 Brand equity is not a soft concept; it shows up in the financials in four ways.
 

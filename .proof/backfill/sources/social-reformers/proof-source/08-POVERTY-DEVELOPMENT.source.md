@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-POVERTY-DEVELOPMENT.md or promote .proof/backfill/sources/social-reformers/proof-source/08-POVERTY-DEVELOPMENT.source.md after review"
 proof_original: "08-POVERTY-DEVELOPMENT.md"
+proof_repair_command: "proof backfill 08-POVERTY-DEVELOPMENT.md --output-source .proof/backfill/sources/social-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Poverty and Development: Addams, Mother Teresa, Yunus, Sachs vs. Easterly
 
 ## The Big Picture
+
+Jane Addams and Ellen Gates Starr established Hull-House in Chicago in 1889 [@social-reformers-source-08].
 
 ```
   APPROACHES TO POVERTY: A SPECTRUM

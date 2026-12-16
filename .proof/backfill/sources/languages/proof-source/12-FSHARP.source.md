@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-FSHARP.md or promote .proof/backfill/sources/languages/proof-source/12-FSHARP.source.md after review"
 proof_original: "12-FSHARP.md"
+proof_repair_command: "proof backfill 12-FSHARP.md --output-source .proof/backfill/sources/languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Type System Snapshot
+
+The F# compiler can infer many types from how values and functions are used [@languages-fsharp-infer].
 
 | Axis | F# |
 |------|-----|

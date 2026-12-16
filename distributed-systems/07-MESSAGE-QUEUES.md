@@ -134,7 +134,7 @@ acks=all (acks=-1): Wait for all ISR replicas to acknowledge
 
 ## Exactly-Once Semantics
 
-Kafka's delivery guarantees have evolved:
+For Kafka-to-Kafka processing, a transaction can commit output records alongside the input consumer offsets. Downstream consumers use `read_committed` to hide aborted output. An external sink must cooperate to coordinate its own writes with offset progress [@apacheKafkaDesign].
 
 ```
 DELIVERY GUARANTEE LEVELS

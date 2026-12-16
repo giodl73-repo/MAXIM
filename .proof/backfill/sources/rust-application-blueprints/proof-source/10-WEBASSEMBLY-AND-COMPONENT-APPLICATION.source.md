@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-WEBASSEMBLY-AND-COMPONENT-APPLICATION.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/10-WEBASSEMBLY-AND-COMPONENT-APPLICATION.source.md after review"
 proof_original: "10-WEBASSEMBLY-AND-COMPONENT-APPLICATION.md"
+proof_repair_command: "proof backfill 10-WEBASSEMBLY-AND-COMPONENT-APPLICATION.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/10-WEBASSEMBLY-AND-COMPONENT-APPLICATION.md
 canonical_path: rust-application-blueprints/10-WEBASSEMBLY-AND-COMPONENT-APPLICATION.md
-backsource_ids: [proof-backfill:rust-application-blueprints:10-webassembly-and-component-application]
+backsource_ids: [proof-backfill:rust-application-blueprints:10-webassembly-and-component-application, git-history:rust-application-blueprints:10-webassembly-and-component-application]
 concepts: [webassembly, component model, wasi, browser wasm, host imports, capability security, interface versioning]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -79,6 +82,8 @@ crate should own representation conversion and exported/imported functions, not
 all domain behavior.
 
 ## Select the Execution Contract
+
+Rust's `wasm32-wasip2` target produces a WebAssembly component for WASI Preview 2. Choose a host that can instantiate components and supply the imports the application needs [@rustWasip2].
 
 | Environment | Inputs/outputs | Capability source |
 |-------------|----------------|-------------------|

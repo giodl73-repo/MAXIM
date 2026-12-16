@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INDUS-UNDECIPHERED.md or promote .proof/backfill/sources/epigraphy/proof-source/07-INDUS-UNDECIPHERED.source.md after review"
 proof_original: "07-INDUS-UNDECIPHERED.md"
+proof_repair_command: "proof backfill 07-INDUS-UNDECIPHERED.md --output-source .proof/backfill/sources/epigraphy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ or guessing the language -- an extremely high bar.
 ---
 
 ## Indus Valley Script: The Major Unsolved Problem
+
+The surviving corpus includes inscriptions on several kinds of objects, including seals and pottery. Context can inform how an object was used without establishing the reading of its signs [@harappaInscribedObjects].
 
 ### Basic Facts
 

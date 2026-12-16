@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DIGITAL-HUMANITIES.md or promote .proof/backfill/sources/historiography/proof-source/07-DIGITAL-HUMANITIES.source.md after review"
 proof_original: "07-DIGITAL-HUMANITIES.md"
+proof_repair_command: "proof backfill 07-DIGITAL-HUMANITIES.md --output-source .proof/backfill/sources/historiography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ DIGITAL HISTORY TOOLKIT
 ---
 
 ## Text Mining and Computational Reading
+
+Topic modeling can surface patterns worth investigating across a collection. Researchers still need to interpret the word groups and examine the passages that contribute to them [@indiana-text-analysis].
 
 ### The N-Gram Viewer and Distant Reading
 

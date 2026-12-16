@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-AUDIENCES.md or promote .proof/backfill/sources/media-studies/proof-source/07-AUDIENCES.source.md after review"
 proof_original: "07-AUDIENCES.md"
+proof_repair_command: "proof backfill 07-AUDIENCES.md --output-source .proof/backfill/sources/media-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Audience studies examines what people actually do with media -- not what it does
 ---
 
 ## Early Effects Research
+
+The two-step flow model emphasizes how opinion leaders can mediate the influence of mass media through interpersonal relationships [@media-katz-lazarsfeld].
 
 ### The Hypodermic Needle / Magic Bullet
 

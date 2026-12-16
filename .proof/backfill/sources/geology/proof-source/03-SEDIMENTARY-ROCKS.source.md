@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SEDIMENTARY-ROCKS.md or promote .proof/backfill/sources/geology/proof-source/03-SEDIMENTARY-ROCKS.source.md after review"
 proof_original: "03-SEDIMENTARY-ROCKS.md"
+proof_repair_command: "proof backfill 03-SEDIMENTARY-ROCKS.md --output-source .proof/backfill/sources/geology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -81,6 +84,8 @@ Hydration        CaSO₄ + 2H₂O → CaSO₄·2H₂O           Anhydrite → Gy
 
 ## Clastic Sedimentary Rocks — Grain Size Classification
 
+On the Udden–Wentworth scale, sand spans approximately 0.063 to 2 mm. Grain size narrows the classification, while the rounding of gravel-size clasts distinguishes conglomerate from breccia [@earleClasticRocks].
+
 **Wentworth scale** — particle size:
 
 ```
@@ -88,7 +93,7 @@ NAME         DIAMETER     SORTING     ROCK NAME
 -----------  -----------  ----------  ------------------
 Boulders     >256 mm      —           Conglomerate (rounded)
 Cobbles      64–256 mm                Breccia (angular)
-Mdports      4–64 mm                  (gravel → conglomerate)
+Pebbles      4–64 mm                  (gravel → conglomerate)
 Granules     2–4 mm
 Sand         0.063–2 mm   Good        Sandstone
              (0.25–0.5mm              (quartz dominant in mature)

@@ -240,6 +240,8 @@ produce good error messages.
 
 ## Hindley-Milner Inference, Worked
 
+Damas and Milner’s Algorithm W infers principal type schemes for the purely applicative fragment of ML. Other valid typings in that system can be obtained from the principal scheme by specialization [@damas-milner-types].
+
 The HM core: assign fresh type variables, collect constraints from the typing
 rules, solve by **unification**, then **generalize**. Here is `let id = \x -> x in
 id id` reconstructed.

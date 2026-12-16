@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-HEMODYNAMIC-DISORDERS-THROMBOSIS-AND-SHOCK.md or promote .proof/backfill/sources/pathology/proof-source/03-HEMODYNAMIC-DISORDERS-THROMBOSIS-AND-SHOCK.source.md after review"
 proof_original: "03-HEMODYNAMIC-DISORDERS-THROMBOSIS-AND-SHOCK.md"
+proof_repair_command: "proof backfill 03-HEMODYNAMIC-DISORDERS-THROMBOSIS-AND-SHOCK.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/03-HEMODYNAMIC-DISORDERS-THROMBOSIS-AND-SHOCK.md
 canonical_path: pathology/03-HEMODYNAMIC-DISORDERS-THROMBOSIS-AND-SHOCK.md
-backsource_ids: [proof-backfill:pathology:03-hemodynamic-disorders-thrombosis-and-shock]
+backsource_ids: [proof-backfill:pathology:03-hemodynamic-disorders-thrombosis-and-shock, git-history:pathology:03-hemodynamic-disorders-thrombosis-and-shock]
 concepts: [edema-congestion, hemostasis, virchow-triad, thrombosis-embolism-infarction, shock]
 root_concepts: [hemodynamics]
 index_roles: [guide, root-concept]
@@ -60,6 +63,8 @@ entities are named only to illustrate a mechanism; the catalog is `disease/`.*
 ---
 
 ## The Big Picture: The Circulation Is a Pressure/Flow/Volume System With a Self-Sealing Repair Layer
+
+Shock involves inadequate tissue perfusion and can arise through hypovolemic, cardiogenic, obstructive, or distributive mechanisms [@pathology-source-03].
 
 The novice mental model is "blood flows in tubes; clots are bad; bleeding is bad." The expert
 model has two coupled control problems. The first is **fluid balance** — keeping the right

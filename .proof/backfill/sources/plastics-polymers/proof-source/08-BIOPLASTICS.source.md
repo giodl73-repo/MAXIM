@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-BIOPLASTICS.md or promote .proof/backfill/sources/plastics-polymers/proof-source/08-BIOPLASTICS.source.md after review"
 proof_original: "08-BIOPLASTICS.md"
+proof_repair_command: "proof backfill 08-BIOPLASTICS.md --output-source .proof/backfill/sources/plastics-polymers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ Global bioplastics capacity: ~2.4 million t/yr (2023, European Bioplastics)
 ---
 
 ## Polylactic Acid (PLA)
+
+An industrial compostability claim applies to specified treatment conditions and does not imply that a product will break down in home compost or the open environment [@plast-eea-compostable].
 
 The dominant bio-based biodegradable polymer.
 

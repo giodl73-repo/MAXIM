@@ -223,6 +223,8 @@ A 200-ha square patch (~450 m side) has essentially **no interior habitat** if i
 
 ## Section 4 — Reforestation vs. Afforestation
 
+FAO distinguishes re-establishing forest on land classified as forest from establishing forest on land previously classified under a different use [@faoForestDefinitions].
+
 These terms are distinct and the distinction matters for carbon accounting and ecological outcomes.
 
 ```

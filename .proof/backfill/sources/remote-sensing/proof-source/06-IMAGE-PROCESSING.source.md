@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-IMAGE-PROCESSING.md or promote .proof/backfill/sources/remote-sensing/proof-source/06-IMAGE-PROCESSING.source.md after review"
 proof_original: "06-IMAGE-PROCESSING.md"
+proof_repair_command: "proof backfill 06-IMAGE-PROCESSING.md --output-source .proof/backfill/sources/remote-sensing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Image Processing: Geometric Correction, Atmospheric Correction, Classification
 
 ## The Big Picture
+
+Landsat surface reflectance products correct for atmospheric effects so measurements can be compared more reliably across scenes [@remote-sensing-06].
 
 An EO image is a measurement of electromagnetic energy, distorted by the sensor optics, the satellite's position and attitude, the atmosphere, and terrain geometry. Image processing removes these distortions and extracts thematic information. The pipeline is always: geometric -> radiometric -> thematic.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/variational-calculus/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/variational-calculus/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Variational Calculus — Landscape and Taxonomy
 
 ## The Big Picture
+
+Variational problems optimize a functional over admissible curves or
+functions. A first-variation equation identifies candidates. Existence
+of a minimizer and its optimality require additional arguments
+[@liberzonVariationalControl, §§2.3 and 2.6].
 
 Variational calculus asks: among all functions satisfying given constraints, which one
 **extremizes a given functional** (a real number assigned to each function)?

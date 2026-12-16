@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MOTORS-GENERATORS.md or promote .proof/backfill/sources/physics/proof-source/05-MOTORS-GENERATORS.source.md after review"
 proof_original: "05-MOTORS-GENERATORS.md"
+proof_repair_command: "proof backfill 05-MOTORS-GENERATORS.md --output-source .proof/backfill/sources/physics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -214,6 +217,8 @@ No magic, just charges being pushed by the magnetic force on them as they move.
 ---
 
 ## AC Generator (Alternator)
+
+For a coil turning at constant angular speed in a uniform magnetic field, the flux and induced emf are sinusoidal and a quarter cycle out of phase. The emf peaks as the flux passes through zero, where its rate of change is greatest [@openstaxElectricGenerators].
 
 Without a commutator — just slip rings that maintain continuous contact
 without reversing the current. Output is pure sinusoidal AC.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-WESTERN-EUROPE.md or promote .proof/backfill/sources/historical-geography/proof-source/03-WESTERN-EUROPE.source.md after review"
 proof_original: "03-WESTERN-EUROPE.md"
+proof_repair_command: "proof backfill 03-WESTERN-EUROPE.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Western Europe — France, Iberia, England, Italy
 
 ## The Big Picture (c. 1000–1500 CE)
+
+William of Normandy's victory at Hastings in 1066 opened the way to the Norman conquest of England [@historical-geography-source-03].
 
 ```
 WESTERN EUROPE c. 1000 CE

@@ -49,6 +49,8 @@ Representation theory studies how groups act on vector spaces — it is the brid
 
 ## 1. Representations of Finite Groups
 
+For a finite group over a field whose characteristic does not divide the group order, Maschke's theorem gives an invariant complement to every invariant subspace of a finite-dimensional representation [@etingofRepresentation].
+
 ### Definition
 
 A **(linear) representation** of group G on vector space V (over field k) is a group homomorphism:

@@ -60,6 +60,8 @@ build improvement can regress the daily leaf-edit loop, and vice versa.
 
 ## Cargo Timings
 
+`cargo build --timings` generates an HTML report with compilation unit durations and concurrency. Use it to find units worth investigating before opening a compiler pass profile [@cargoTimings].
+
 ```
 # Stable HTML timings report on current Cargo.
 cargo build --timings

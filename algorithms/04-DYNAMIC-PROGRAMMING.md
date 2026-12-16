@@ -61,6 +61,10 @@ subproblem DAG). Everything else is bookkeeping.
 
 ## Layer 1: The Two Preconditions and the DAG Framing
 
+In bottom-up dynamic programming, compute a state only after the states it
+depends on. A topological ordering of the dependency graph supplies a valid
+evaluation order [@mitIntroAlgorithms, Lectures 15 and 16].
+
 ```
    OPTIMAL SUBSTRUCTURE                     OVERLAPPING SUBPROBLEMS
    --------------------                     -----------------------

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-PROC-MACROS-CODE-GENERATION-AND-TOOL-DEPENDENCIES.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/13-PROC-MACROS-CODE-GENERATION-AND-TOOL-DEPENDENCIES.source.md after review"
 proof_original: "13-PROC-MACROS-CODE-GENERATION-AND-TOOL-DEPENDENCIES.md"
+proof_repair_command: "proof backfill 13-PROC-MACROS-CODE-GENERATION-AND-TOOL-DEPENDENCIES.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/13-PROC-MACROS-CODE-GENERATION-AND-TOOL-DEPENDENCIES.md
 canonical_path: rust-crate-ecosystem/13-PROC-MACROS-CODE-GENERATION-AND-TOOL-DEPENDENCIES.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:13-proc-macros-code-generation-tool-dependencies]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:13-proc-macros-code-generation-tool-dependencies, git-history:rust-crate-ecosystem:13-proc-macros-code-generation-tool-dependencies]
 concepts: [procedural macros, code generation, build dependencies, xtask, host tools]
 root_concepts: [rust code generation]
 index_roles: [guide, root-concept]
@@ -50,6 +53,8 @@ They can read files, environment variables, and credentials available to the
 build process unless the environment restricts them.
 
 ## Procedural Macros
+
+Procedural macros run during compilation and can access resources available to the compiler, including the filesystem. Include them when reviewing build-time dependencies [@rustRefProcMacros].
 
 A proc-macro package compiles for the host and exports compiler-loaded macro
 entry points.

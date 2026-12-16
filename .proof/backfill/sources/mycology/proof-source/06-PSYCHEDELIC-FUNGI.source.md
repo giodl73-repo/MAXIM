@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PSYCHEDELIC-FUNGI.md or promote .proof/backfill/sources/mycology/proof-source/06-PSYCHEDELIC-FUNGI.source.md after review"
 proof_original: "06-PSYCHEDELIC-FUNGI.md"
+proof_repair_command: "proof backfill 06-PSYCHEDELIC-FUNGI.md --output-source .proof/backfill/sources/mycology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Psychedelic Fungi
 
 ## The Big Picture
+
+Researchers are studying psilocybin for several mental health conditions, and evidence about its benefits and risks is still developing [@mycology-source-06].
 
 ```
 +------------------------------------------------------------------+

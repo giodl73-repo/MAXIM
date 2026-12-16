@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MICROSERVICES.md or promote .proof/backfill/sources/distributed-systems/proof-source/08-MICROSERVICES.source.md after review"
 proof_original: "08-MICROSERVICES.md"
+proof_repair_command: "proof backfill 08-MICROSERVICES.md --output-source .proof/backfill/sources/distributed-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -127,7 +130,7 @@ HEADER-BASED ROUTING:
 
 ## Circuit Breaker Pattern
 
-Prevents cascading failures by stopping calls to a service that is failing.
+A circuit breaker can reduce load on a failing dependency by temporarily rejecting calls. For retries, set an attempt limit and prefer one layer to retry. Independent retries at several layers can multiply load on an already overloaded dependency [@brooker2019retries].
 
 ### Circuit States
 

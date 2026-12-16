@@ -123,6 +123,8 @@ arbitrary intersection of σ-algebras is a σ-algebra.
 
 ## 2. Measures
 
+Countable additivity gives continuity from below for increasing sequences of measurable sets. The corresponding continuity from above for decreasing sequences requires the first set to have finite measure [@taoMeasureTheory].
+
 ### Measure Definition
 
 A **measure** μ on (Ω, ℱ) is a function μ: ℱ → [0,∞] satisfying:

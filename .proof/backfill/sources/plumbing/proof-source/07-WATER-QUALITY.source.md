@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-WATER-QUALITY.md or promote .proof/backfill/sources/plumbing/proof-source/07-WATER-QUALITY.source.md after review"
 proof_original: "07-WATER-QUALITY.md"
+proof_repair_command: "proof backfill 07-WATER-QUALITY.md --output-source .proof/backfill/sources/plumbing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Water Quality
 
 ## Hardness, Scaling, Softeners, Filtration, Lead Pipes
+
+Lead can enter tap water when lead-bearing service lines, solder, or plumbing fixtures corrode [@plumbing-source-07].
 
 ## The Big Picture
 

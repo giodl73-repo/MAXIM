@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-TRANSITION-4D5D.md or promote .proof/backfill/sources/periodic-table/proof-source/09-TRANSITION-4D5D.source.md after review"
 proof_original: "09-TRANSITION-4D5D.md"
+proof_repair_command: "proof backfill 09-TRANSITION-4D5D.md --output-source .proof/backfill/sources/periodic-table/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ states, stronger metal-metal bonds, relativistic effects, and the rarest/most va
 ---
 
 ## Relativistic Effects — Why Au Is Yellow and Hg Is Liquid
+
+Relativistic changes in gold’s electronic structure contribute to its distinctive optical absorption and yellow color [@pt-pyykko-gold].
 
 Heavy elements (Z > ~70) require relativistic quantum mechanics to explain their properties.
 The "standard" chemistry intuition fails here.

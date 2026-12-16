@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-INFORMATION-GEOMETRY.md or promote .proof/backfill/sources/information-theory/proof-source/09-INFORMATION-GEOMETRY.source.md after review"
 proof_original: "09-INFORMATION-GEOMETRY.md"
+proof_repair_command: "proof backfill 09-INFORMATION-GEOMETRY.md --output-source .proof/backfill/sources/information-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ The natural notion of distance is KL divergence.
 ---
 
 ## 1. Fisher Information Metric
+
+The Fisher information matrix defines a local metric for regular statistical models, expressing how readily nearby parameter values can be distinguished from observations [@nielsen-information-geometry].
 
 The Fisher information matrix measures how fast the likelihood changes as θ changes:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-REAL-TIME-PIPELINES.md or promote .proof/backfill/sources/computer-graphics/proof-source/09-REAL-TIME-PIPELINES.source.md after review"
 proof_original: "09-REAL-TIME-PIPELINES.md"
+proof_repair_command: "proof backfill 09-REAL-TIME-PIPELINES.md --output-source .proof/backfill/sources/computer-graphics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: computer-graphics/09-REAL-TIME-PIPELINES.md
 canonical_path: computer-graphics/09-REAL-TIME-PIPELINES.md
-backsource_ids: [proof-backfill:computer-graphics:09-realtime, git-history:computer-graphics:09-realtime]
+backsource_ids: [proof-backfill:computer-graphics:09-real-time-pipelines, git-history:computer-graphics:09-real-time-pipelines]
 concepts: [forward rendering, deferred shading, shadow mapping, post-processing, modern graphics APIs, frame budget]
 root_concepts: [real-time rendering]
 index_roles: [guide]
@@ -59,9 +62,10 @@ thing is choreographed over an explicit modern API.
 
 ## Layer 1: Forward vs Deferred Shading
 
-The central architecture decision. *Forward* shades each object against all lights as it
-rasterizes. *Deferred* first writes surface data to a **G-buffer**, then shades once per
-pixel in a separate pass.
+Forward shading computes lighting as geometry is rendered. Deferred
+shading first writes surface data such as normals, albedo, and depth to
+a G-buffer. A later lighting pass reads that data
+[@khronosVulkanSubpasses, Overview].
 
 ```
   FORWARD                                DEFERRED

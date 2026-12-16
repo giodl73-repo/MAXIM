@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-OPEN-OCEAN.md or promote .proof/backfill/sources/marine-biology/proof-source/04-OPEN-OCEAN.source.md after review"
 proof_original: "04-OPEN-OCEAN.md"
+proof_repair_command: "proof backfill 04-OPEN-OCEAN.md --output-source .proof/backfill/sources/marine-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ DEEP OCEAN — long-term carbon storage
 ---
 
 ## Primary Production: Rates and Limiting Factors
+
+Low nitrogen supply often limits productivity in low-latitude surface waters, while low iron availability can limit productivity in some nutrient-rich upwelling regions [@marbio-nutrient-limits].
 
 ```
 GLOBAL OCEAN PRIMARY PRODUCTION

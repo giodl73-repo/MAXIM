@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The canonical partition function normalizes the Boltzmann weights and determines the Helmholtz free energy [@statistical-mechanics-source-00].
+
 The canonical ensemble describes a system at fixed temperature T — in thermal contact with
 a large heat reservoir. Unlike the microcanonical ensemble (fixed E), energy fluctuates and
 the system samples all energy levels with probability e^{-βE}/Z. The partition function Z

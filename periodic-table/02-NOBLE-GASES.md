@@ -45,6 +45,8 @@ All are monatomic (no diatomic bonding — no reason to).
 
 ## Discovery Arc: The 1890s Revolution
 
+William Ramsay and Lord Rayleigh identified argon in the 1890s, opening the way to recognition of the noble gas group [@pt-ucl-ramsay].
+
 The discovery of noble gases is one of chemistry's great detective stories. Before 1894, Group 18
 **didn't exist** — the periodic table had no column for them.
 

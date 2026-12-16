@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ACUTE-AND-CHRONIC-CARE.md or promote .proof/backfill/sources/clinical-medicine/proof-source/05-ACUTE-AND-CHRONIC-CARE.source.md after review"
 proof_original: "05-ACUTE-AND-CHRONIC-CARE.md"
+proof_repair_command: "proof backfill 05-ACUTE-AND-CHRONIC-CARE.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/05-ACUTE-AND-CHRONIC-CARE.md
 canonical_path: clinical-medicine/05-ACUTE-AND-CHRONIC-CARE.md
-backsource_ids: [proof-backfill:clinical-medicine:05-acute-and-chronic-care]
+backsource_ids: [proof-backfill:clinical-medicine:05-acute-and-chronic-care, git-history:clinical-medicine:05-acute-and-chronic-care]
 concepts: [acute-care, chronic-care, illness-trajectory, chronic-care-model, triage-prioritization]
 root_concepts: [care-architecture]
 index_roles: [guide, root-concept]
@@ -56,6 +59,8 @@ deliberately out of scope.*
 ---
 
 ## The Big Picture: An Interrupt Handler and a Control Loop
+
+Chronic conditions often require ongoing management across multiple encounters, while services organized for acute illness typically handle individual episodes [@clinical-medicine-source-05].
 
 The novice model is one undifferentiated "treatment." The expert model runs **two different
 control systems** with opposite priorities. Acute care is an **interrupt handler**: a

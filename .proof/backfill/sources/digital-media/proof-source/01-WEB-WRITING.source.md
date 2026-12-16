@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-WEB-WRITING.md or promote .proof/backfill/sources/digital-media/proof-source/01-WEB-WRITING.source.md after review"
 proof_original: "01-WEB-WRITING.md"
+proof_repair_command: "proof backfill 01-WEB-WRITING.md --output-source .proof/backfill/sources/digital-media/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ PRINT READING                  WEB READING
 ---
 
 ## Eye Tracking Research (Nielsen Norman Group)
+
+Nielsen Norman Group’s eye-tracking work describes an F-shaped scan as one pattern that can emerge when users skim dense, weakly formatted text. Descriptive headings and clear visual groups can give readers more useful places to look [@nng-f-shaped-reading].
 
 Nielsen Norman Group (Jakob Nielsen + Don Norman) produced the foundational research on how people read web pages, starting in the 1990s and continuing through the 2010s:
 

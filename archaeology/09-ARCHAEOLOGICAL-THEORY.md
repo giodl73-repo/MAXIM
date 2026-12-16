@@ -126,6 +126,8 @@ WHAT CULTURE HISTORY GOT WRONG:
 
 ## Processualism / New Archaeology (1960s–1980s)
 
+In his 1962 article, Lewis Binford argued that archaeological evidence could be used to explain cultural processes and variation in addition to establishing artifact sequences [@binfordArchaeologyAnthropology].
+
 ### The Revolution
 
 **Lewis Binford** (1931–2011) is the central figure. His 1962 paper "Archaeology as Anthropology" is the manifesto:

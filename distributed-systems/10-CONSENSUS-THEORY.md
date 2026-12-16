@@ -81,6 +81,8 @@ CONSENSUS THEORY — THE CONSTRAINT STACK
 
 ### FLP Impossibility (Fischer, Lynch, Paterson — 1985)
 
+The result says that every deterministic consensus protocol in the paper’s asynchronous model permits an admissible execution that never decides, even with at most one process crash [@fischer1985flp, §3].
+
 The FLP result is arguably the most important negative result in distributed computing. It stands in the same tradition as the Halting Problem (Turing 1936) and Goedel's incompleteness theorems --- a proof that a seemingly natural goal is provably unachievable under stated assumptions.
 
 **Formal Statement**: There is no deterministic protocol that solves consensus in an asynchronous message-passing system if even one process can fail by crashing.

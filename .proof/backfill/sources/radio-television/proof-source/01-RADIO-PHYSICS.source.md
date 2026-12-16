@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-RADIO-PHYSICS.md or promote .proof/backfill/sources/radio-television/proof-source/01-RADIO-PHYSICS.source.md after review"
 proof_original: "01-RADIO-PHYSICS.md"
+proof_repair_command: "proof backfill 01-RADIO-PHYSICS.md --output-source .proof/backfill/sources/radio-television/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ KEY RELATIONSHIPS:
 ---
 
 ## Radio Wave Propagation Modes
+
+The ionosphere can bend some high-frequency radio waves back toward the surface, allowing reception beyond the line of sight [@rtv-noaa-hf].
 
 Different frequency bands propagate differently. This is physics, not policy, and it determines what frequencies are useful for which applications.
 

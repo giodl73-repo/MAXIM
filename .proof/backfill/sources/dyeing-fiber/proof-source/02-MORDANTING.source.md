@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MORDANTING.md or promote .proof/backfill/sources/dyeing-fiber/proof-source/02-MORDANTING.source.md after review"
 proof_original: "02-MORDANTING.md"
+proof_repair_command: "proof backfill 02-MORDANTING.md --output-source .proof/backfill/sources/dyeing-fiber/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ MORDANT COORDINATION CHEMISTRY
 ---
 
 ## The Five Classic Mordants
+
+Alum, ferrous sulfate, and copper sulfate are examples of textile mordants. The mordant can change the resulting color as well as help bind the dye to the fiber [@mfa-mordant].
 
 ### Alum (Potassium Aluminium Sulfate)
 

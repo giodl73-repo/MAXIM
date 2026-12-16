@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PRAGMATICS.md or promote .proof/backfill/sources/linguistics/proof-source/05-PRAGMATICS.source.md after review"
 proof_original: "05-PRAGMATICS.md"
+proof_repair_command: "proof backfill 05-PRAGMATICS.md --output-source .proof/backfill/sources/linguistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -86,7 +89,9 @@ COOPERATIVE PRINCIPLE:
 
 ## Part II: Implicature
 
-**Conversational implicature**: meaning that arises because the hearer assumes the speaker is being cooperative.
+In Grice's account, a conversational implicature is inferred from what was
+said, the context, and expectations about the exchange. Context can cancel
+an inference that the utterance would normally invite [@sepImplicature].
 
 ```
 MECHANISM:

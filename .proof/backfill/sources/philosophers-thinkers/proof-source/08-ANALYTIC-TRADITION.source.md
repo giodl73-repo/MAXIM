@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ANALYTIC-TRADITION.md or promote .proof/backfill/sources/philosophers-thinkers/proof-source/08-ANALYTIC-TRADITION.source.md after review"
 proof_original: "08-ANALYTIC-TRADITION.md"
+proof_repair_command: "proof backfill 08-ANALYTIC-TRADITION.md --output-source .proof/backfill/sources/philosophers-thinkers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: philosophers-thinkers/08-ANALYTIC-TRADITION.md
 canonical_path: philosophers-thinkers/08-ANALYTIC-TRADITION.md
-backsource_ids: [proof-backfill:philosophers-thinkers:08-analytic-tradition, git-history:philosophers-thinkers:08-analytic-tradition]
+backsource_ids: [proof-backfill:philosophers-thinkers:08-08-analytic-tradition, git-history:philosophers-thinkers:08-08-analytic-tradition]
 concepts: [analytic, tradition]
 root_concepts: [analytic, tradition]
 index_roles: [guide, root-concept]
@@ -26,6 +29,8 @@ updated: null
 # The Analytic Tradition — Frege, Russell, Wittgenstein, Quine, Davidson
 
 ## Why This Section Is Your Home Base
+
+Frege's 1879 *Begriffsschrift* introduced a system of modern quantificational logic [@philosophers-thinkers-source-08].
 
 The analytic tradition is the one that most directly overlaps with theoretical computer science. The connections are not superficial:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-VIRTUE-ETHICS.md or promote .proof/backfill/sources/ethics/proof-source/04-VIRTUE-ETHICS.source.md after review"
 proof_original: "04-VIRTUE-ETHICS.md"
+proof_repair_command: "proof backfill 04-VIRTUE-ETHICS.md --output-source .proof/backfill/sources/ethics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ updated: null
 ---
 
 ## Aristotle's Nicomachean Ethics
+
+For Aristotle, developing ethical virtue involves habituation and learning to respond appropriately to the circumstances of particular choices [@sep-aristotle-ethics].
 
 ### Eudaimonia and the Function Argument
 

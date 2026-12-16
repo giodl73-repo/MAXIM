@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A capsid is a protein coat that surrounds a viral genome [@virology-source-01].
+
 Viruses are minimal nucleic acid delivery systems. Structure is tightly optimized
 for: genome protection, receptor recognition, membrane penetration, and immune
 evasion. Everything else is stripped out.

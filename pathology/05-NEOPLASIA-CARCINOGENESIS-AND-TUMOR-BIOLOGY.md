@@ -58,6 +58,8 @@ mechanism; the catalog is `disease/`.*
 
 ## The Big Picture: A Neoplasm Is a Clone That Escaped the Controls on Cell Number
 
+Malignant tumors can invade nearby tissue and spread to distant sites [@pathology-source-05].
+
 The novice mental model is "cancer = fast-growing cells." The expert model is that a neoplasm
 is a **clone of cells that has acquired autonomy from the controls that normally regulate cell
 number** — it grows in a **heritable, self-directed** way that *persists after the initiating

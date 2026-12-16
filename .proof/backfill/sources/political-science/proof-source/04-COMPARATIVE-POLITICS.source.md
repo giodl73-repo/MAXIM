@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-COMPARATIVE-POLITICS.md or promote .proof/backfill/sources/political-science/proof-source/04-COMPARATIVE-POLITICS.source.md after review"
 proof_original: "04-COMPARATIVE-POLITICS.md"
+proof_repair_command: "proof backfill 04-COMPARATIVE-POLITICS.md --output-source .proof/backfill/sources/political-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ the spread of their ideal points in policy space.
 ---
 
 ## Section 1: Electoral Systems
+
+In list proportional representation, voters choose among lists and seats are allocated according to vote shares under the system’s allocation rules [@ps-idea-electoral].
 
 Electoral systems translate votes into seats — and the choice of system shapes
 the entire party system and policy outcomes.

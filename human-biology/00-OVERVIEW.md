@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Levels of Organization
 
+Cells form tissues, and multiple tissue types work together in organs. Organ systems coordinate those functions across the body [@openstax-ap-1-2-structural-organization-of-the-human-body].
+
 ```
 ORGANISM
   ~37 trillion cells, ~206 bones, ~600 muscles

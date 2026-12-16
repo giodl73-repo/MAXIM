@@ -39,9 +39,10 @@
       "accounting/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-accounting-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-accounting-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-accounting-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-accounting-source-corpus.mdport.json",
+    "mdport_pack_sections": 177,
     "guide_packs": [
       ".mdport/packs/maxim-accounting-overview.mdport.json",
       ".mdport/packs/maxim-accounting-double-entry.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-accounting-financial-analysis.mdport.json",
       ".mdport/packs/maxim-accounting-audit-and-controls.mdport.json"
     ],
+    "guide_pack_sections": {
+      "accounting/00-OVERVIEW.md": 14,
+      "accounting/01-DOUBLE-ENTRY.md": 18,
+      "accounting/02-BALANCE-SHEET.md": 17,
+      "accounting/03-INCOME-STATEMENT.md": 16,
+      "accounting/04-CASH-FLOW-STATEMENT.md": 16,
+      "accounting/05-ACCRUAL-VS-CASH.md": 19,
+      "accounting/06-COST-ACCOUNTING.md": 18,
+      "accounting/07-MANAGERIAL-ACCOUNTING.md": 20,
+      "accounting/08-FINANCIAL-ANALYSIS.md": 21,
+      "accounting/09-AUDIT-AND-CONTROLS.md": 18
+    },
     "fletch_registry": ".fletch/registries/maxim-accounting-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -54,6 +54,11 @@ A smooth manifold is a topological space that locally looks like R^n, with compa
 
 ## Formal Definition (Quick Reference)
 
+On overlapping chart domains, smooth compatibility is a condition on the
+coordinate transition maps. Their smoothness makes the notion of a smooth
+function independent of which compatible chart is used
+[@leeSmoothManifolds, Smooth Manifolds].
+
 The standard construction (Hausdorff + second-countable + smooth atlas with C^inf transition maps). The key subtleties worth flagging:
 
 ```

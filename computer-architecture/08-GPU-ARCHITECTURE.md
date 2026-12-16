@@ -86,6 +86,8 @@ A CPU is optimized for LATENCY — minimize the time to complete a single instru
 
 ## SIMT Execution Model
 
+NVIDIA groups threads into 32-thread warps. When threads in a warp follow different branch paths, fewer threads can participate in each path, reducing utilization [@nvidia-cuda-simt, SIMT Architecture].
+
 Single Instruction, Multiple Threads — GPU's version of SIMD.
 
 ### How SIMT Works

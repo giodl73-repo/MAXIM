@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-SCALA.md or promote .proof/backfill/sources/languages/proof-source/15-SCALA.source.md after review"
 proof_original: "15-SCALA.md"
+proof_repair_command: "proof backfill 15-SCALA.md --output-source .proof/backfill/sources/languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -43,6 +46,8 @@ updated: null
 ---
 
 ## Type Hierarchy and Implicits/Givens
+
+Scala 3 given instances supply values for contextual parameters [@languages-scala-given].
 
 Two things about Scala that bite everyone without a diagram: the unified type hierarchy (Nothing is the bottom type — not an exception, not a special case) and the implicit/given resolution order (the compiler is doing a structured search at each call site).
 

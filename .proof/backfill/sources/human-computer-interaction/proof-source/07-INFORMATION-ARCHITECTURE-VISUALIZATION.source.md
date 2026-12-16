@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INFORMATION-ARCHITECTURE-VISUALIZATION.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/07-INFORMATION-ARCHITECTURE-VISUALIZATION.source.md after review"
 proof_original: "07-INFORMATION-ARCHITECTURE-VISUALIZATION.md"
+proof_repair_command: "proof backfill 07-INFORMATION-ARCHITECTURE-VISUALIZATION.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/07-INFORMATION-ARCHITECTURE-VISUALIZATION.md
 canonical_path: human-computer-interaction/07-INFORMATION-ARCHITECTURE-VISUALIZATION.md
-backsource_ids: [proof-backfill:human-computer-interaction:07-information-architecture-visualization]
+backsource_ids: [proof-backfill:human-computer-interaction:07-information-architecture-visualization, git-history:human-computer-interaction:07-information-architecture-visualization]
 concepts: [information-architecture, navigation, findability, search-ux, data-visualization, visual-encoding, dashboards]
 root_concepts: [information-architecture-visualization]
 index_roles: [guide, root-concept]
@@ -86,6 +89,8 @@ validate a wire format against what the client must parse.
 ---
 
 ## 1. Information Architecture — Organizing, Labeling, Navigating, Searching
+
+A card sort helps a team learn how participants group related content, which can inform a proposed navigation structure [@dfe-card-sort].
 
 The classic decomposition (Rosenfeld, Morville & Arango, *Information Architecture*, "the polar bear
 book," 4th ed. **2015**; orig. 1998) is four interlocking systems:

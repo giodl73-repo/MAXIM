@@ -7,14 +7,14 @@
     "roundtrip_checked": 10,
     "roundtrip_passed": 10,
     "roundtrip_failed": 0,
-    "tables_extracted": 22,
-    "structured_blocks_extracted": 75,
+    "tables_extracted": 25,
+    "structured_blocks_extracted": 67,
     "blocks": {
-      "total": 580,
-      "prose": 468,
-      "fenced": 84,
-      "markdown_tables": 22,
-      "ascii_table_candidates": 40,
+      "total": 593,
+      "prose": 486,
+      "fenced": 76,
+      "markdown_tables": 25,
+      "ascii_table_candidates": 32,
       "chart_like": 6,
       "diagram_like": 29,
       "ambiguous": 0
@@ -24,59 +24,39 @@
     {
       "original_path": "networking\\00-OVERVIEW.md",
       "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 00-OVERVIEW.md or promote .proof/backfill/sources/networking/proof-source/00-OVERVIEW.source.md after review",
+      "repair_command": "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip",
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 55,
-        "prose": 43,
-        "fenced": 7,
-        "markdown_tables": 4,
-        "ascii_table_candidates": 4,
+        "total": 57,
+        "prose": 46,
+        "fenced": 5,
+        "markdown_tables": 5,
+        "ascii_table_candidates": 2,
         "chart_like": 1,
         "diagram_like": 2,
         "ambiguous": 0
       },
       "evidence": [
-        "line 33: fenced ASCII table candidate",
-        "line 73: fenced diagram-like block",
-        "line 86: markdown table candidate",
-        "line 122: markdown table candidate",
-        "line 141: fenced ASCII table candidate",
-        "line 183: fenced diagram-like block",
-        "line 225: fenced ASCII table candidate",
-        "line 253: fenced ASCII table candidate",
-        "line 273: markdown table candidate",
-        "line 285: markdown table candidate",
-        "line 302: chart-like block"
+        "line 33: markdown table candidate",
+        "line 61: fenced diagram-like block",
+        "line 74: markdown table candidate",
+        "line 110: markdown table candidate",
+        "line 129: fenced ASCII table candidate",
+        "line 171: fenced diagram-like block",
+        "line 213: fenced ASCII table candidate",
+        "line 247: markdown table candidate",
+        "line 259: markdown table candidate",
+        "line 276: chart-like block"
       ],
       "extractions": [
         {
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.tables.json",
           "confidence": "high",
-          "line": 86,
-          "columns": 3,
-          "rows": 5,
-          "notes": [
-            "extracted from markdown pipe table"
-          ]
-        },
-        {
-          "kind": "markdown_table",
-          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.tables.json",
-          "confidence": "high",
-          "line": 122,
-          "columns": 4,
-          "rows": 4,
-          "notes": [
-            "extracted from markdown pipe table"
-          ]
-        },
-        {
-          "kind": "markdown_table",
-          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.tables.json",
-          "confidence": "high",
-          "line": 273,
+          "line": 33,
           "columns": 2,
           "rows": 5,
           "notes": [
@@ -87,7 +67,40 @@
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.tables.json",
           "confidence": "high",
-          "line": 285,
+          "line": 74,
+          "columns": 3,
+          "rows": 5,
+          "notes": [
+            "extracted from markdown pipe table"
+          ]
+        },
+        {
+          "kind": "markdown_table",
+          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.tables.json",
+          "confidence": "high",
+          "line": 110,
+          "columns": 4,
+          "rows": 4,
+          "notes": [
+            "extracted from markdown pipe table"
+          ]
+        },
+        {
+          "kind": "markdown_table",
+          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.tables.json",
+          "confidence": "high",
+          "line": 247,
+          "columns": 2,
+          "rows": 5,
+          "notes": [
+            "extracted from markdown pipe table"
+          ]
+        },
+        {
+          "kind": "markdown_table",
+          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.tables.json",
+          "confidence": "high",
+          "line": 259,
           "columns": 3,
           "rows": 10,
           "notes": [
@@ -95,21 +108,10 @@
           ]
         },
         {
-          "kind": "ascii_table_candidate",
-          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.blocks.json",
-          "confidence": "candidate",
-          "line": 33,
-          "columns": 0,
-          "rows": 21,
-          "notes": [
-            "fenced visual/source block"
-          ]
-        },
-        {
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.blocks.json",
           "confidence": "candidate",
-          "line": 73,
+          "line": 61,
           "columns": 0,
           "rows": 10,
           "notes": [
@@ -120,7 +122,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.blocks.json",
           "confidence": "candidate",
-          "line": 141,
+          "line": 129,
           "columns": 0,
           "rows": 12,
           "notes": [
@@ -131,7 +133,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.blocks.json",
           "confidence": "candidate",
-          "line": 183,
+          "line": 171,
           "columns": 0,
           "rows": 30,
           "notes": [
@@ -142,20 +144,9 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.blocks.json",
           "confidence": "candidate",
-          "line": 225,
+          "line": 213,
           "columns": 0,
           "rows": 15,
-          "notes": [
-            "fenced visual/source block"
-          ]
-        },
-        {
-          "kind": "ascii_table_candidate",
-          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.blocks.json",
-          "confidence": "candidate",
-          "line": 253,
-          "columns": 0,
-          "rows": 17,
           "notes": [
             "fenced visual/source block"
           ]
@@ -164,7 +155,7 @@
           "kind": "chart_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\00-OVERVIEW.blocks.json",
           "confidence": "candidate",
-          "line": 302,
+          "line": 276,
           "columns": 0,
           "rows": 1,
           "notes": [
@@ -183,14 +174,17 @@
     {
       "original_path": "networking\\01-LINK-LAYER.md",
       "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\01-LINK-LAYER.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 01-LINK-LAYER.md or promote .proof/backfill/sources/networking/proof-source/01-LINK-LAYER.source.md after review",
+      "repair_command": "proof backfill 01-LINK-LAYER.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip",
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 62,
-        "prose": 51,
-        "fenced": 8,
+        "total": 64,
+        "prose": 54,
+        "fenced": 7,
         "markdown_tables": 2,
-        "ascii_table_candidates": 6,
+        "ascii_table_candidates": 5,
         "chart_like": 1,
         "diagram_like": 1,
         "ambiguous": 0
@@ -199,13 +193,12 @@
         "line 31: fenced ASCII table candidate",
         "line 75: fenced ASCII table candidate",
         "line 96: markdown table candidate",
-        "line 116: fenced ASCII table candidate",
-        "line 159: fenced ASCII table candidate",
-        "line 215: fenced ASCII table candidate",
-        "line 247: fenced ASCII table candidate",
-        "line 285: fenced diagram-like block",
-        "line 319: markdown table candidate",
-        "line 355: chart-like block"
+        "line 118: fenced ASCII table candidate",
+        "line 161: fenced ASCII table candidate",
+        "line 217: fenced ASCII table candidate",
+        "line 275: fenced diagram-like block",
+        "line 309: markdown table candidate",
+        "line 345: chart-like block"
       ],
       "extractions": [
         {
@@ -223,7 +216,7 @@
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\01-LINK-LAYER.tables.json",
           "confidence": "high",
-          "line": 319,
+          "line": 309,
           "columns": 3,
           "rows": 8,
           "notes": [
@@ -256,7 +249,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\01-LINK-LAYER.blocks.json",
           "confidence": "candidate",
-          "line": 116,
+          "line": 118,
           "columns": 0,
           "rows": 12,
           "notes": [
@@ -267,7 +260,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\01-LINK-LAYER.blocks.json",
           "confidence": "candidate",
-          "line": 159,
+          "line": 161,
           "columns": 0,
           "rows": 18,
           "notes": [
@@ -278,20 +271,9 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\01-LINK-LAYER.blocks.json",
           "confidence": "candidate",
-          "line": 215,
+          "line": 217,
           "columns": 0,
           "rows": 9,
-          "notes": [
-            "fenced visual/source block"
-          ]
-        },
-        {
-          "kind": "ascii_table_candidate",
-          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\01-LINK-LAYER.blocks.json",
-          "confidence": "candidate",
-          "line": 247,
-          "columns": 0,
-          "rows": 13,
           "notes": [
             "fenced visual/source block"
           ]
@@ -300,7 +282,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\01-LINK-LAYER.blocks.json",
           "confidence": "candidate",
-          "line": 285,
+          "line": 275,
           "columns": 0,
           "rows": 13,
           "notes": [
@@ -311,7 +293,7 @@
           "kind": "chart_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\01-LINK-LAYER.blocks.json",
           "confidence": "candidate",
-          "line": 355,
+          "line": 345,
           "columns": 0,
           "rows": 1,
           "notes": [
@@ -330,11 +312,14 @@
     {
       "original_path": "networking\\02-IP-ROUTING.md",
       "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 02-IP-ROUTING.md or promote .proof/backfill/sources/networking/proof-source/02-IP-ROUTING.source.md after review",
+      "repair_command": "proof backfill 02-IP-ROUTING.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip",
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 61,
-        "prose": 47,
+        "total": 62,
+        "prose": 48,
         "fenced": 8,
         "markdown_tables": 4,
         "ascii_table_candidates": 5,
@@ -344,23 +329,23 @@
       },
       "evidence": [
         "line 32: fenced ASCII table candidate",
-        "line 83: chart-like block",
-        "line 87: markdown table candidate",
-        "line 105: fenced ASCII table candidate",
-        "line 146: fenced ASCII table candidate",
-        "line 173: fenced ASCII table candidate",
-        "line 193: markdown table candidate",
-        "line 283: fenced ASCII table candidate",
-        "line 301: markdown table candidate",
-        "line 318: markdown table candidate",
-        "line 349: chart-like block"
+        "line 85: chart-like block",
+        "line 89: markdown table candidate",
+        "line 107: fenced ASCII table candidate",
+        "line 148: fenced ASCII table candidate",
+        "line 175: fenced ASCII table candidate",
+        "line 195: markdown table candidate",
+        "line 285: fenced ASCII table candidate",
+        "line 303: markdown table candidate",
+        "line 320: markdown table candidate",
+        "line 351: chart-like block"
       ],
       "extractions": [
         {
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.tables.json",
           "confidence": "high",
-          "line": 87,
+          "line": 89,
           "columns": 4,
           "rows": 6,
           "notes": [
@@ -371,7 +356,7 @@
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.tables.json",
           "confidence": "high",
-          "line": 193,
+          "line": 195,
           "columns": 3,
           "rows": 6,
           "notes": [
@@ -382,7 +367,7 @@
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.tables.json",
           "confidence": "high",
-          "line": 301,
+          "line": 303,
           "columns": 3,
           "rows": 6,
           "notes": [
@@ -393,7 +378,7 @@
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.tables.json",
           "confidence": "high",
-          "line": 318,
+          "line": 320,
           "columns": 2,
           "rows": 10,
           "notes": [
@@ -415,7 +400,7 @@
           "kind": "chart_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.blocks.json",
           "confidence": "candidate",
-          "line": 83,
+          "line": 85,
           "columns": 0,
           "rows": 1,
           "notes": [
@@ -426,7 +411,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.blocks.json",
           "confidence": "candidate",
-          "line": 105,
+          "line": 107,
           "columns": 0,
           "rows": 18,
           "notes": [
@@ -437,7 +422,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.blocks.json",
           "confidence": "candidate",
-          "line": 146,
+          "line": 148,
           "columns": 0,
           "rows": 15,
           "notes": [
@@ -448,7 +433,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.blocks.json",
           "confidence": "candidate",
-          "line": 173,
+          "line": 175,
           "columns": 0,
           "rows": 17,
           "notes": [
@@ -459,7 +444,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.blocks.json",
           "confidence": "candidate",
-          "line": 283,
+          "line": 285,
           "columns": 0,
           "rows": 15,
           "notes": [
@@ -470,7 +455,7 @@
           "kind": "chart_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\02-IP-ROUTING.blocks.json",
           "confidence": "candidate",
-          "line": 349,
+          "line": 351,
           "columns": 0,
           "rows": 1,
           "notes": [
@@ -489,11 +474,14 @@
     {
       "original_path": "networking\\03-TRANSPORT.md",
       "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\03-TRANSPORT.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 03-TRANSPORT.md or promote .proof/backfill/sources/networking/proof-source/03-TRANSPORT.source.md after review",
+      "repair_command": "proof backfill 03-TRANSPORT.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip",
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 66,
-        "prose": 54,
+        "total": 67,
+        "prose": 55,
         "fenced": 10,
         "markdown_tables": 2,
         "ascii_table_candidates": 5,
@@ -503,21 +491,21 @@
       },
       "evidence": [
         "line 31: fenced ASCII table candidate",
-        "line 87: markdown table candidate",
-        "line 104: fenced ASCII table candidate",
-        "line 139: fenced ASCII table candidate",
-        "line 162: fenced diagram-like block",
-        "line 189: fenced diagram-like block",
-        "line 277: fenced ASCII table candidate",
-        "line 302: fenced ASCII table candidate",
-        "line 344: markdown table candidate"
+        "line 89: markdown table candidate",
+        "line 106: fenced ASCII table candidate",
+        "line 141: fenced ASCII table candidate",
+        "line 164: fenced diagram-like block",
+        "line 191: fenced diagram-like block",
+        "line 279: fenced ASCII table candidate",
+        "line 304: fenced ASCII table candidate",
+        "line 346: markdown table candidate"
       ],
       "extractions": [
         {
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\03-TRANSPORT.tables.json",
           "confidence": "high",
-          "line": 87,
+          "line": 89,
           "columns": 3,
           "rows": 7,
           "notes": [
@@ -528,7 +516,7 @@
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\03-TRANSPORT.tables.json",
           "confidence": "high",
-          "line": 344,
+          "line": 346,
           "columns": 2,
           "rows": 10,
           "notes": [
@@ -550,7 +538,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\03-TRANSPORT.blocks.json",
           "confidence": "candidate",
-          "line": 104,
+          "line": 106,
           "columns": 0,
           "rows": 19,
           "notes": [
@@ -561,7 +549,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\03-TRANSPORT.blocks.json",
           "confidence": "candidate",
-          "line": 139,
+          "line": 141,
           "columns": 0,
           "rows": 20,
           "notes": [
@@ -572,7 +560,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\03-TRANSPORT.blocks.json",
           "confidence": "candidate",
-          "line": 162,
+          "line": 164,
           "columns": 0,
           "rows": 4,
           "notes": [
@@ -583,7 +571,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\03-TRANSPORT.blocks.json",
           "confidence": "candidate",
-          "line": 189,
+          "line": 191,
           "columns": 0,
           "rows": 12,
           "notes": [
@@ -594,7 +582,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\03-TRANSPORT.blocks.json",
           "confidence": "candidate",
-          "line": 277,
+          "line": 279,
           "columns": 0,
           "rows": 9,
           "notes": [
@@ -605,7 +593,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\03-TRANSPORT.blocks.json",
           "confidence": "candidate",
-          "line": 302,
+          "line": 304,
           "columns": 0,
           "rows": 24,
           "notes": [
@@ -624,11 +612,14 @@
     {
       "original_path": "networking\\04-CONGESTION-CONTROL.md",
       "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\04-CONGESTION-CONTROL.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 04-CONGESTION-CONTROL.md or promote .proof/backfill/sources/networking/proof-source/04-CONGESTION-CONTROL.source.md after review",
+      "repair_command": "proof backfill 04-CONGESTION-CONTROL.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip",
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 62,
-        "prose": 51,
+        "total": 63,
+        "prose": 52,
         "fenced": 9,
         "markdown_tables": 2,
         "ascii_table_candidates": 5,
@@ -638,20 +629,20 @@
       },
       "evidence": [
         "line 33: fenced ASCII table candidate",
-        "line 90: fenced ASCII table candidate",
-        "line 122: fenced ASCII table candidate",
-        "line 167: fenced ASCII table candidate",
-        "line 199: fenced ASCII table candidate",
-        "line 274: fenced diagram-like block",
-        "line 294: markdown table candidate",
-        "line 312: markdown table candidate"
+        "line 92: fenced ASCII table candidate",
+        "line 124: fenced ASCII table candidate",
+        "line 169: fenced ASCII table candidate",
+        "line 201: fenced ASCII table candidate",
+        "line 276: fenced diagram-like block",
+        "line 296: markdown table candidate",
+        "line 314: markdown table candidate"
       ],
       "extractions": [
         {
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\04-CONGESTION-CONTROL.tables.json",
           "confidence": "high",
-          "line": 294,
+          "line": 296,
           "columns": 5,
           "rows": 4,
           "notes": [
@@ -662,7 +653,7 @@
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\04-CONGESTION-CONTROL.tables.json",
           "confidence": "high",
-          "line": 312,
+          "line": 314,
           "columns": 2,
           "rows": 10,
           "notes": [
@@ -684,7 +675,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\04-CONGESTION-CONTROL.blocks.json",
           "confidence": "candidate",
-          "line": 90,
+          "line": 92,
           "columns": 0,
           "rows": 14,
           "notes": [
@@ -695,7 +686,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\04-CONGESTION-CONTROL.blocks.json",
           "confidence": "candidate",
-          "line": 122,
+          "line": 124,
           "columns": 0,
           "rows": 26,
           "notes": [
@@ -706,7 +697,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\04-CONGESTION-CONTROL.blocks.json",
           "confidence": "candidate",
-          "line": 167,
+          "line": 169,
           "columns": 0,
           "rows": 14,
           "notes": [
@@ -717,7 +708,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\04-CONGESTION-CONTROL.blocks.json",
           "confidence": "candidate",
-          "line": 199,
+          "line": 201,
           "columns": 0,
           "rows": 13,
           "notes": [
@@ -728,7 +719,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\04-CONGESTION-CONTROL.blocks.json",
           "confidence": "candidate",
-          "line": 274,
+          "line": 276,
           "columns": 0,
           "rows": 8,
           "notes": [
@@ -747,35 +738,37 @@
     {
       "original_path": "networking\\05-DNS.md",
       "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 05-DNS.md or promote .proof/backfill/sources/networking/proof-source/05-DNS.source.md after review",
+      "repair_command": "proof backfill 05-DNS.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip",
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 55,
-        "prose": 44,
-        "fenced": 8,
-        "markdown_tables": 3,
-        "ascii_table_candidates": 2,
+        "total": 56,
+        "prose": 46,
+        "fenced": 6,
+        "markdown_tables": 4,
+        "ascii_table_candidates": 0,
         "chart_like": 0,
         "diagram_like": 4,
         "ambiguous": 0
       },
       "evidence": [
-        "line 32: fenced ASCII table candidate",
-        "line 75: fenced diagram-like block",
-        "line 95: fenced diagram-like block",
-        "line 115: markdown table candidate",
-        "line 147: fenced diagram-like block",
-        "line 185: fenced diagram-like block",
-        "line 209: fenced ASCII table candidate",
-        "line 228: markdown table candidate",
-        "line 276: markdown table candidate"
+        "line 57: fenced diagram-like block",
+        "line 77: fenced diagram-like block",
+        "line 97: markdown table candidate",
+        "line 129: fenced diagram-like block",
+        "line 167: fenced diagram-like block",
+        "line 191: markdown table candidate",
+        "line 197: markdown table candidate",
+        "line 245: markdown table candidate"
       ],
       "extractions": [
         {
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.tables.json",
           "confidence": "high",
-          "line": 115,
+          "line": 97,
           "columns": 3,
           "rows": 10,
           "notes": [
@@ -786,7 +779,18 @@
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.tables.json",
           "confidence": "high",
-          "line": 228,
+          "line": 191,
+          "columns": 2,
+          "rows": 3,
+          "notes": [
+            "extracted from markdown pipe table"
+          ]
+        },
+        {
+          "kind": "markdown_table",
+          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.tables.json",
+          "confidence": "high",
+          "line": 197,
           "columns": 3,
           "rows": 4,
           "notes": [
@@ -797,7 +801,7 @@
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.tables.json",
           "confidence": "high",
-          "line": 276,
+          "line": 245,
           "columns": 2,
           "rows": 13,
           "notes": [
@@ -805,21 +809,10 @@
           ]
         },
         {
-          "kind": "ascii_table_candidate",
-          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.blocks.json",
-          "confidence": "candidate",
-          "line": 32,
-          "columns": 0,
-          "rows": 19,
-          "notes": [
-            "fenced visual/source block"
-          ]
-        },
-        {
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.blocks.json",
           "confidence": "candidate",
-          "line": 75,
+          "line": 57,
           "columns": 0,
           "rows": 17,
           "notes": [
@@ -830,7 +823,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.blocks.json",
           "confidence": "candidate",
-          "line": 95,
+          "line": 77,
           "columns": 0,
           "rows": 6,
           "notes": [
@@ -841,7 +834,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.blocks.json",
           "confidence": "candidate",
-          "line": 147,
+          "line": 129,
           "columns": 0,
           "rows": 12,
           "notes": [
@@ -852,20 +845,9 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.blocks.json",
           "confidence": "candidate",
-          "line": 185,
+          "line": 167,
           "columns": 0,
           "rows": 9,
-          "notes": [
-            "fenced visual/source block"
-          ]
-        },
-        {
-          "kind": "ascii_table_candidate",
-          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\05-DNS.blocks.json",
-          "confidence": "candidate",
-          "line": 209,
-          "columns": 0,
-          "rows": 16,
           "notes": [
             "fenced visual/source block"
           ]
@@ -882,34 +864,48 @@
     {
       "original_path": "networking\\06-TLS-AND-SECURITY.md",
       "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\06-TLS-AND-SECURITY.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 06-TLS-AND-SECURITY.md or promote .proof/backfill/sources/networking/proof-source/06-TLS-AND-SECURITY.source.md after review",
+      "repair_command": "proof backfill 06-TLS-AND-SECURITY.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip",
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 55,
-        "prose": 46,
-        "fenced": 8,
-        "markdown_tables": 1,
-        "ascii_table_candidates": 3,
+        "total": 57,
+        "prose": 48,
+        "fenced": 7,
+        "markdown_tables": 2,
+        "ascii_table_candidates": 2,
         "chart_like": 0,
         "diagram_like": 4,
         "ambiguous": 0
       },
       "evidence": [
         "line 33: fenced ASCII table candidate",
-        "line 67: fenced diagram-like block",
-        "line 97: fenced ASCII table candidate",
-        "line 128: fenced diagram-like block",
-        "line 151: fenced ASCII table candidate",
-        "line 233: fenced diagram-like block",
-        "line 267: fenced diagram-like block",
-        "line 292: markdown table candidate"
+        "line 69: fenced diagram-like block",
+        "line 99: fenced ASCII table candidate",
+        "line 130: fenced diagram-like block",
+        "line 153: markdown table candidate",
+        "line 230: fenced diagram-like block",
+        "line 264: fenced diagram-like block",
+        "line 289: markdown table candidate"
       ],
       "extractions": [
         {
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\06-TLS-AND-SECURITY.tables.json",
           "confidence": "high",
-          "line": 292,
+          "line": 153,
+          "columns": 2,
+          "rows": 7,
+          "notes": [
+            "extracted from markdown pipe table"
+          ]
+        },
+        {
+          "kind": "markdown_table",
+          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\06-TLS-AND-SECURITY.tables.json",
+          "confidence": "high",
+          "line": 289,
           "columns": 2,
           "rows": 11,
           "notes": [
@@ -931,7 +927,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\06-TLS-AND-SECURITY.blocks.json",
           "confidence": "candidate",
-          "line": 67,
+          "line": 69,
           "columns": 0,
           "rows": 12,
           "notes": [
@@ -942,7 +938,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\06-TLS-AND-SECURITY.blocks.json",
           "confidence": "candidate",
-          "line": 97,
+          "line": 99,
           "columns": 0,
           "rows": 22,
           "notes": [
@@ -953,20 +949,9 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\06-TLS-AND-SECURITY.blocks.json",
           "confidence": "candidate",
-          "line": 128,
+          "line": 130,
           "columns": 0,
           "rows": 6,
-          "notes": [
-            "fenced visual/source block"
-          ]
-        },
-        {
-          "kind": "ascii_table_candidate",
-          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\06-TLS-AND-SECURITY.blocks.json",
-          "confidence": "candidate",
-          "line": 151,
-          "columns": 0,
-          "rows": 14,
           "notes": [
             "fenced visual/source block"
           ]
@@ -975,7 +960,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\06-TLS-AND-SECURITY.blocks.json",
           "confidence": "candidate",
-          "line": 233,
+          "line": 230,
           "columns": 0,
           "rows": 10,
           "notes": [
@@ -986,7 +971,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\06-TLS-AND-SECURITY.blocks.json",
           "confidence": "candidate",
-          "line": 267,
+          "line": 264,
           "columns": 0,
           "rows": 12,
           "notes": [
@@ -1005,11 +990,14 @@
     {
       "original_path": "networking\\07-NAT-AND-FIREWALLS.md",
       "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 07-NAT-AND-FIREWALLS.md or promote .proof/backfill/sources/networking/proof-source/07-NAT-AND-FIREWALLS.source.md after review",
+      "repair_command": "proof backfill 07-NAT-AND-FIREWALLS.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip",
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 56,
-        "prose": 44,
+        "total": 57,
+        "prose": 45,
         "fenced": 10,
         "markdown_tables": 1,
         "ascii_table_candidates": 3,
@@ -1019,24 +1007,24 @@
       },
       "evidence": [
         "line 32: fenced ASCII table candidate",
-        "line 70: fenced diagram-like block",
-        "line 97: fenced ASCII table candidate",
-        "line 131: fenced diagram-like block",
-        "line 156: fenced diagram-like block",
-        "line 175: fenced diagram-like block",
-        "line 209: fenced diagram-like block",
-        "line 234: fenced diagram-like block",
-        "line 247: fenced ASCII table candidate",
-        "line 268: fenced diagram-like block",
-        "line 285: markdown table candidate",
-        "line 311: chart-like block"
+        "line 72: fenced diagram-like block",
+        "line 99: fenced ASCII table candidate",
+        "line 133: fenced diagram-like block",
+        "line 158: fenced diagram-like block",
+        "line 177: fenced diagram-like block",
+        "line 211: fenced diagram-like block",
+        "line 236: fenced diagram-like block",
+        "line 249: fenced ASCII table candidate",
+        "line 270: fenced diagram-like block",
+        "line 287: markdown table candidate",
+        "line 313: chart-like block"
       ],
       "extractions": [
         {
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.tables.json",
           "confidence": "high",
-          "line": 285,
+          "line": 287,
           "columns": 2,
           "rows": 10,
           "notes": [
@@ -1058,7 +1046,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.blocks.json",
           "confidence": "candidate",
-          "line": 70,
+          "line": 72,
           "columns": 0,
           "rows": 10,
           "notes": [
@@ -1069,7 +1057,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.blocks.json",
           "confidence": "candidate",
-          "line": 97,
+          "line": 99,
           "columns": 0,
           "rows": 18,
           "notes": [
@@ -1080,7 +1068,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.blocks.json",
           "confidence": "candidate",
-          "line": 131,
+          "line": 133,
           "columns": 0,
           "rows": 9,
           "notes": [
@@ -1091,7 +1079,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.blocks.json",
           "confidence": "candidate",
-          "line": 156,
+          "line": 158,
           "columns": 0,
           "rows": 14,
           "notes": [
@@ -1102,7 +1090,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.blocks.json",
           "confidence": "candidate",
-          "line": 175,
+          "line": 177,
           "columns": 0,
           "rows": 15,
           "notes": [
@@ -1113,7 +1101,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.blocks.json",
           "confidence": "candidate",
-          "line": 209,
+          "line": 211,
           "columns": 0,
           "rows": 9,
           "notes": [
@@ -1124,7 +1112,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.blocks.json",
           "confidence": "candidate",
-          "line": 234,
+          "line": 236,
           "columns": 0,
           "rows": 6,
           "notes": [
@@ -1135,7 +1123,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.blocks.json",
           "confidence": "candidate",
-          "line": 247,
+          "line": 249,
           "columns": 0,
           "rows": 13,
           "notes": [
@@ -1146,7 +1134,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.blocks.json",
           "confidence": "candidate",
-          "line": 268,
+          "line": 270,
           "columns": 0,
           "rows": 4,
           "notes": [
@@ -1157,7 +1145,7 @@
           "kind": "chart_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\07-NAT-AND-FIREWALLS.blocks.json",
           "confidence": "candidate",
-          "line": 311,
+          "line": 313,
           "columns": 0,
           "rows": 1,
           "notes": [
@@ -1176,37 +1164,39 @@
     {
       "original_path": "networking\\08-LOAD-BALANCING-CDN.md",
       "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 08-LOAD-BALANCING-CDN.md or promote .proof/backfill/sources/networking/proof-source/08-LOAD-BALANCING-CDN.source.md after review",
+      "repair_command": "proof backfill 08-LOAD-BALANCING-CDN.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip",
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 56,
-        "prose": 44,
-        "fenced": 9,
+        "total": 57,
+        "prose": 46,
+        "fenced": 8,
         "markdown_tables": 2,
-        "ascii_table_candidates": 1,
+        "ascii_table_candidates": 0,
         "chart_like": 1,
         "diagram_like": 7,
         "ambiguous": 0
       },
       "evidence": [
-        "line 32: fenced ASCII table candidate",
-        "line 75: fenced diagram-like block",
-        "line 93: markdown table candidate",
-        "line 113: fenced diagram-like block",
-        "line 153: fenced diagram-like block",
-        "line 180: fenced diagram-like block",
-        "line 195: fenced diagram-like block",
-        "line 226: fenced diagram-like block",
-        "line 249: fenced diagram-like block",
-        "line 280: markdown table candidate",
-        "line 299: chart-like block"
+        "line 58: fenced diagram-like block",
+        "line 76: markdown table candidate",
+        "line 96: fenced diagram-like block",
+        "line 136: fenced diagram-like block",
+        "line 163: fenced diagram-like block",
+        "line 178: fenced diagram-like block",
+        "line 209: fenced diagram-like block",
+        "line 232: fenced diagram-like block",
+        "line 263: markdown table candidate",
+        "line 282: chart-like block"
       ],
       "extractions": [
         {
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.tables.json",
           "confidence": "high",
-          "line": 93,
+          "line": 76,
           "columns": 3,
           "rows": 7,
           "notes": [
@@ -1217,7 +1207,7 @@
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.tables.json",
           "confidence": "high",
-          "line": 280,
+          "line": 263,
           "columns": 2,
           "rows": 12,
           "notes": [
@@ -1225,21 +1215,10 @@
           ]
         },
         {
-          "kind": "ascii_table_candidate",
-          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.blocks.json",
-          "confidence": "candidate",
-          "line": 32,
-          "columns": 0,
-          "rows": 20,
-          "notes": [
-            "fenced visual/source block"
-          ]
-        },
-        {
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.blocks.json",
           "confidence": "candidate",
-          "line": 75,
+          "line": 58,
           "columns": 0,
           "rows": 15,
           "notes": [
@@ -1250,7 +1229,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.blocks.json",
           "confidence": "candidate",
-          "line": 113,
+          "line": 96,
           "columns": 0,
           "rows": 9,
           "notes": [
@@ -1261,7 +1240,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.blocks.json",
           "confidence": "candidate",
-          "line": 153,
+          "line": 136,
           "columns": 0,
           "rows": 9,
           "notes": [
@@ -1272,7 +1251,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.blocks.json",
           "confidence": "candidate",
-          "line": 180,
+          "line": 163,
           "columns": 0,
           "rows": 10,
           "notes": [
@@ -1283,7 +1262,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.blocks.json",
           "confidence": "candidate",
-          "line": 195,
+          "line": 178,
           "columns": 0,
           "rows": 9,
           "notes": [
@@ -1294,7 +1273,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.blocks.json",
           "confidence": "candidate",
-          "line": 226,
+          "line": 209,
           "columns": 0,
           "rows": 10,
           "notes": [
@@ -1305,7 +1284,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.blocks.json",
           "confidence": "candidate",
-          "line": 249,
+          "line": 232,
           "columns": 0,
           "rows": 19,
           "notes": [
@@ -1316,7 +1295,7 @@
           "kind": "chart_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\08-LOAD-BALANCING-CDN.blocks.json",
           "confidence": "candidate",
-          "line": 299,
+          "line": 282,
           "columns": 0,
           "rows": 1,
           "notes": [
@@ -1335,34 +1314,36 @@
     {
       "original_path": "networking\\09-DATACENTER-NETWORKING.md",
       "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\09-DATACENTER-NETWORKING.source.md",
+      "generated_status": "generated_candidate",
+      "safe_edit_path": "edit 09-DATACENTER-NETWORKING.md or promote .proof/backfill/sources/networking/proof-source/09-DATACENTER-NETWORKING.source.md after review",
+      "repair_command": "proof backfill 09-DATACENTER-NETWORKING.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip",
       "classification": "literal_markdown",
       "confidence": "high",
       "blocks": {
-        "total": 52,
-        "prose": 44,
-        "fenced": 7,
+        "total": 53,
+        "prose": 46,
+        "fenced": 6,
         "markdown_tables": 1,
-        "ascii_table_candidates": 6,
+        "ascii_table_candidates": 5,
         "chart_like": 0,
         "diagram_like": 1,
         "ambiguous": 0
       },
       "evidence": [
         "line 34: fenced ASCII table candidate",
-        "line 72: fenced ASCII table candidate",
-        "line 105: fenced ASCII table candidate",
-        "line 148: fenced ASCII table candidate",
-        "line 191: fenced diagram-like block",
-        "line 222: fenced ASCII table candidate",
-        "line 260: fenced ASCII table candidate",
-        "line 281: markdown table candidate"
+        "line 74: fenced ASCII table candidate",
+        "line 107: fenced ASCII table candidate",
+        "line 150: fenced ASCII table candidate",
+        "line 193: fenced diagram-like block",
+        "line 243: fenced ASCII table candidate",
+        "line 264: markdown table candidate"
       ],
       "extractions": [
         {
           "kind": "markdown_table",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\09-DATACENTER-NETWORKING.tables.json",
           "confidence": "high",
-          "line": 281,
+          "line": 264,
           "columns": 2,
           "rows": 11,
           "notes": [
@@ -1384,7 +1365,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\09-DATACENTER-NETWORKING.blocks.json",
           "confidence": "candidate",
-          "line": 72,
+          "line": 74,
           "columns": 0,
           "rows": 17,
           "notes": [
@@ -1395,7 +1376,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\09-DATACENTER-NETWORKING.blocks.json",
           "confidence": "candidate",
-          "line": 105,
+          "line": 107,
           "columns": 0,
           "rows": 18,
           "notes": [
@@ -1406,7 +1387,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\09-DATACENTER-NETWORKING.blocks.json",
           "confidence": "candidate",
-          "line": 148,
+          "line": 150,
           "columns": 0,
           "rows": 15,
           "notes": [
@@ -1417,7 +1398,7 @@
           "kind": "diagram_like",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\09-DATACENTER-NETWORKING.blocks.json",
           "confidence": "candidate",
-          "line": 191,
+          "line": 193,
           "columns": 0,
           "rows": 12,
           "notes": [
@@ -1428,18 +1409,7 @@
           "kind": "ascii_table_candidate",
           "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\09-DATACENTER-NETWORKING.blocks.json",
           "confidence": "candidate",
-          "line": 222,
-          "columns": 0,
-          "rows": 18,
-          "notes": [
-            "fenced visual/source block"
-          ]
-        },
-        {
-          "kind": "ascii_table_candidate",
-          "generated_path": ".proof\\backfill\\sources\\networking\\proof-source\\09-DATACENTER-NETWORKING.blocks.json",
-          "confidence": "candidate",
-          "line": 260,
+          "line": 243,
           "columns": 0,
           "rows": 14,
           "notes": [

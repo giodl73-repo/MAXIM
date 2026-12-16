@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-WOMENS-RIGHTS.md or promote .proof/backfill/sources/social-reformers/proof-source/02-WOMENS-RIGHTS.source.md after review"
 proof_original: "02-WOMENS-RIGHTS.md"
+proof_repair_command: "proof backfill 02-WOMENS-RIGHTS.md --output-source .proof/backfill/sources/social-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: social-reformers/02-WOMENS-RIGHTS.md
 canonical_path: social-reformers/02-WOMENS-RIGHTS.md
-backsource_ids: [proof-backfill:social-reformers:02-womens-rights, git-history:social-reformers:02-womens-rights]
+backsource_ids: [proof-backfill:social-reformers:02-womens-rights-suffrage, git-history:social-reformers:02-womens-rights-suffrage]
 concepts: [womens, rights]
 root_concepts: [womens, rights]
 index_roles: [guide, root-concept]
@@ -26,6 +29,8 @@ updated: null
 # Women's Rights: Wollstonecraft, Stanton, Anthony, Pankhurst
 
 ## The Big Picture
+
+Elizabeth Cady Stanton helped draft the Declaration of Sentiments presented at the 1848 Seneca Falls Convention [@social-reformers-source-02].
 
 ```
   WOMEN'S RIGHTS: THREE CENTURIES, THREE PHASES

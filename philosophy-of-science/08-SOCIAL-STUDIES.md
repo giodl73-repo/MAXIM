@@ -57,6 +57,8 @@ From the 1970s onward, a new approach to studying science emerged: instead of as
 
 ## The Strong Programme (Edinburgh School)
 
+Bloor’s symmetry principle calls for explaining beliefs judged true and beliefs judged false using the same kinds of causes [@philsci-bloor-programme].
+
 ### Bloor's Tenets
 
 David Bloor, *Knowledge and Social Imagery* (1976), articulated the Strong Programme in four principles:

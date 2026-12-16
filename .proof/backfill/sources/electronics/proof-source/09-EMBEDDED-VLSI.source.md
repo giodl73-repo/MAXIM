@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-EMBEDDED-VLSI.md or promote .proof/backfill/sources/electronics/proof-source/09-EMBEDDED-VLSI.source.md after review"
 proof_original: "09-EMBEDDED-VLSI.md"
+proof_repair_command: "proof backfill 09-EMBEDDED-VLSI.md --output-source .proof/backfill/sources/electronics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -292,6 +295,8 @@ overflows are silent corruption bugs in bare-metal contexts.
 ---
 
 ## Part 2: VLSI Design Flow
+
+OpenROAD illustrates the physical implementation path from synthesizable Verilog to a chip layout represented in GDSII [@openroad-developer-guide].
 
 ### The Complete Flow
 

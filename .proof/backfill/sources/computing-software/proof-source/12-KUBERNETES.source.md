@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-KUBERNETES.md or promote .proof/backfill/sources/computing-software/proof-source/12-KUBERNETES.source.md after review"
 proof_original: "12-KUBERNETES.md"
+proof_repair_command: "proof backfill 12-KUBERNETES.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 12 — Kubernetes
 
 ## The Big Picture
+
+A Kubernetes Deployment manages Pods through ReplicaSets and reconciles them toward a declared state [@computing-source-12].
 
 ```
 The Problem Docker Alone Doesn't Solve

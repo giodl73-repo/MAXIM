@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+SLAM estimates a robot's location while building a map of the surrounding environment [@robotics-source-04].
+
 SLAM is the chicken-and-egg problem: you need a map to localize, and you need your
 pose to build a map. SLAM solves both simultaneously.
 

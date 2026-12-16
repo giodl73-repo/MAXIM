@@ -196,11 +196,11 @@ OFL LICENSE EXPLAINED:
     - May be bundled with software (e.g., in an app or website)
     - May be modified; modified versions must be released under OFL
     - Cannot be sold standalone (but can be bundled in paid products)
-    - Requires attribution only if embedded in document or software
-    - Font name cannot be used for modified versions
+    - Distributed font copies carry the copyright notice and license
+    - Modified versions require permission to use a Reserved Font Name
 
   Practical upshot:
-    Use in web projects: free, no attribution required in most cases
+    Distributing font files with a web project: include the notices
     Bundle in mobile app: allowed under OFL
     Modify and redistribute: allowed; must keep OFL license
     Cannot: charge money specifically for the font files themselves
@@ -272,6 +272,10 @@ COLOPHON FOUNDRY (London + Los Angeles, 2009)
 ---
 
 ## Font Licensing Models
+
+The SIL Open Font License 1.1 permits redistribution under specified
+conditions. Check the actual license file for the font, including whether
+the copyright holder declared a Reserved Font Name [@silOpenFontLicense].
 
 ```
 FONT LICENSING — COMPLETE BREAKDOWN

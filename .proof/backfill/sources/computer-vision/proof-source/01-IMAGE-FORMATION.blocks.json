@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 100,
+      "line": 102,
       "heading_context": "## Layer 2: Intrinsics — The Calibration Matrix K",
       "confidence": "candidate",
       "text": "        .                  .\n        |  fx   s    cx     |     fx, fy : focal length in PIXELS (f / pixel size)\n   K =  |   0   fy   cy     |     cx, cy : principal point (image center), in pixels\n        |   0    0    1     |     s      : skew (~0 for modern sensors)\n        '                  '\n\n   Full intrinsic projection (point already in camera frame):\n\n     .   .     .              . .     .\n     | u |     | fx   s    cx | | Xc/Zc |\n     | v |  ~  |  0   fy   cy | | Yc/Zc |     (homogeneous, defined up to scale)\n     | 1 |     |  0    0    1 | |   1   |\n     '   '     '              ' '     '",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 134,
+      "line": 136,
       "heading_context": "## Layer 3: Extrinsics — Where the Camera Is",
       "confidence": "candidate",
       "text": "   X_camera = R * X_world + t        (R: world->camera rotation; t: translation)\n\n   Equivalently, the camera CENTER in world coords is:   C = -R^T t\n\n   +              +   These 6 DOF (3 rotation + 3 translation) are the camera POSE.\n   | R   t |          Recovering pose from images = \"localization\" (guide 08 SLAM).\n   | 0   1 |\n   +              +   <- the 4x4 homogeneous form",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 145,
+      "line": 147,
       "heading_context": "## Layer 3: Extrinsics — Where the Camera Is",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------------------+\n|             INTRINSICS vs EXTRINSICS  (the two halves of calibration)        |\n|                                                                              |\n|  INTRINSICS  K                         EXTRINSICS  [R | t]                   |\n|  -----------                           -------------                         |\n|  inside the camera                     camera's pose in the world            |\n|  fx fy cx cy s   (5 DOF)               R (3 DOF) + t (3 DOF) = 6 DOF         |\n|  fixed per lens setup                  changes every time you move           |\n|  found ONCE by calibration             estimated PER frame                   |\n|                                                                              |\n|  Together:   P = K [R | t]   is the 3x4 PROJECTION MATRIX (11 DOF)           |\n+------------------------------------------------------------------------------+",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 199,
+      "line": 201,
       "heading_context": "## Layer 5: Lens Distortion — Where the Pinhole Lies",
       "confidence": "candidate",
       "text": "   Let r^2 = x_n^2 + y_n^2   (normalized, undistorted coords)\n\n   Radial:     x_d = x_n (1 + k1 r^2 + k2 r^4 + k3 r^6)\n               y_d = y_n (1 + k1 r^2 + k2 r^4 + k3 r^6)\n\n   Tangential: adds p1, p2 terms for lens-sensor misalignment\n\n   k1<0 -> barrel (wide angle);  k1>0 -> pincushion (telephoto)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 210,
+      "line": 212,
       "heading_context": "## Layer 5: Lens Distortion — Where the Pinhole Lies",
       "confidence": "candidate",
       "text": "   ideal grid          barrel (k1<0)        pincushion (k1>0)\n   .--+--+--.          .-+----+-.            .--+--+--.\n   |  |  |  |          | |    | |            \\  |  |  /\n   +--+--+--+          +-+----+-+             +-+--+-+\n   |  |  |  |          | |    | |             | |  | |\n   '--+--+--'          '-+----+-'            /  |  |  \\\n   straight            edges bow out         edges pinch in",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 231,
+      "line": 233,
       "heading_context": "## Layer 6: Sampling — Continuous Irradiance to Discrete Pixels",
       "confidence": "candidate",
       "text": "   continuous image  I(x,y)    --multiply by 2D comb (sensor grid)-->  I[m,n]\n\n   Nyquist in 2D: spatial frequencies above the pixel-pitch limit ALIAS.\n   Manifestation: moiré on fine textures (a striped shirt, a brick wall).\n   Mitigation: an optical low-pass (anti-aliasing) filter + lens MTF rolloff.",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "ascii_table_candidate",
-      "line": 257,
+      "line": 259,
       "heading_context": "## Layer 7: Color — From Spectrum to RGB",
       "confidence": "candidate",
       "text": "   BAYER PATTERN (2x2 tile)        each photosite sees ONE color;\n   +----+----+                     the other two are interpolated\n   |  R |  G |                     (demosaicing) from neighbors.\n   +----+----+                     50% green (matches eye sensitivity),\n   |  G |  B |                     25% red, 25% blue.\n   +----+----+",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "ascii_table_candidate",
-      "line": 266,
+      "line": 268,
       "heading_context": "## Layer 7: Color — From Spectrum to RGB",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------------------+\n|                       THE COLOR PIPELINE  (sensor -> usable RGB)             |\n|                                                                              |\n|  photons -> CFA mosaic -> demosaic -> white balance -> color space ->        |\n|             (raw Bayer)   (interp)    (illuminant)     (sRGB) -> gamma       |\n|                                                                              |\n|  Gamma: stored values are NONLINEAR (sRGB ~ 1/2.2). For most CV math you     |\n|  want LINEAR light -> linearize first, or your gradients/averages are wrong. |\n+------------------------------------------------------------------------------+",

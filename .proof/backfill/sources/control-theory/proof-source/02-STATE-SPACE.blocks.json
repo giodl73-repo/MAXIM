@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 242,
+      "line": 244,
       "heading_context": "## State Feedback Control",
       "confidence": "candidate",
       "text": "CLOSED-LOOP SYSTEM with state feedback:\n  u = -Kx + Nr   (K ∈ ℝᵐˣⁿ, N = precompensator for tracking)\n\n  ẋ = Ax + Bu = Ax + B(-Kx + Nr) = (A - BK)x + BNr\n  y  = Cx\n\n  Closed-loop A_cl = A - BK\n  Closed-loop eigenvalues = eigenvalues of (A - BK)\n\nGOAL: Choose K to place eigenvalues of A - BK at desired locations.\n\nPOLE PLACEMENT (arbitrary):\n  Theorem: If (A,B) is controllable, eigenvalues of (A-BK) can be\n  placed ANYWHERE in ℂ by appropriate choice of K.\n\n  SISO (m=1): Ackermann's formula\n    K = eₙᵀ 𝒞⁻¹ p(A)\n    where eₙᵀ = [0 ... 0 1], p(A) = desired characteristic polynomial evaluated at A\n\n  MIMO: more degrees of freedom; use place() algorithms or optimization",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 267,
+      "line": 269,
       "heading_context": "### Desired Pole Placement",
       "confidence": "candidate",
       "text": "DESIRED POLE LOCATIONS depend on specs:\n  Rise time tr: ωn ≈ 1.8/tr\n  Overshoot: ζ from OS% = exp(-πζ/√(1-ζ²))\n  Settling time: ζωn ≈ 4/ts (2% criterion)\n\n  Place dominant poles at s = -ζωn ± jωn√(1-ζ²)\n  Place remaining (n-2) poles 5-10× farther left (fast modes, negligible)\n\n  Rule of thumb: non-dominant poles at Re(s) < 5 × Re(dominant poles)\n\nENERGY CONSIDERATION:\n  Poles too far left → fast response but large u(t) values\n  Physical actuators have limits: don't place poles unrealistically fast",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 289,
+      "line": 291,
       "heading_context": "## State Observer (Luenberger Observer)",
       "confidence": "candidate",
       "text": "OBSERVER (ESTIMATOR):\n  x̂̇ = Ax̂ + Bu + L(y - Cx̂)\n     = (A - LC)x̂ + Bu + Ly\n\n  x̂ = estimated state\n  L ∈ ℝⁿˣᵖ = observer gain matrix (to be designed)\n\nESTIMATION ERROR:\n  Define ẽ = x - x̂\n\n  ẽ̇ = ẋ - x̂̇\n     = (Ax + Bu) - ((A - LC)x̂ + Bu + Ly)\n     = A(x - x̂) - LC(x - x̂)\n     = (A - LC)ẽ\n\n  Error dynamics: ẽ(t) = e^{(A-LC)t} ẽ(0)\n\n  Choose L so eigenvalues of (A - LC) are stable and fast\n  → error ẽ → 0 exponentially\n\nPOLE PLACEMENT FOR OBSERVER:\n  Theorem: If (A,C) is observable, eigenvalues of (A-LC) can be placed\n  anywhere by appropriate choice of L.\n  (Dual of state feedback! Just replace: A→Aᵀ, B→Cᵀ, K→Lᵀ)\n\nOBSERVER POLE PLACEMENT GUIDELINE:\n  Observer poles 3-10× faster than controller poles\n  (want estimation to converge before control loop cares)\n  But: faster observer → more noise amplification",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 403,
+      "line": 405,
       "heading_context": "## Discrete-Time State-Space",
       "confidence": "candidate",
       "text": "**Software systems bridge:** The discrete-time state equation x[k+1] = A_d x[k] + B_d u[k] is structurally identical to a state machine or actor model: current state + input yields next state. Every microservice with internal state (connection pool count, circuit breaker state, request queue depth) is a discrete-time state-space system. A_d captures how internal state propagates between time steps; B_d captures how external inputs (requests, events, configuration changes) perturb it. Modeling a service dependency graph as a coupled discrete state-space system is the formal version of what SREs do informally when reasoning about cascading failures.",

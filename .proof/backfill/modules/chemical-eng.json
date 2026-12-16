@@ -35,9 +35,10 @@
       "chemical-eng/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-chemical-eng-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-chemical-eng-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-chemical-eng-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-chemical-eng-source-corpus.mdport.json",
+    "mdport_pack_sections": 122,
     "guide_packs": [
       ".mdport/packs/maxim-chemical-eng-overview.mdport.json",
       ".mdport/packs/maxim-chemical-eng-thermo.mdport.json",
@@ -46,6 +47,14 @@
       ".mdport/packs/maxim-chemical-eng-separations.mdport.json",
       ".mdport/packs/maxim-chemical-eng-process-design.mdport.json"
     ],
+    "guide_pack_sections": {
+      "chemical-eng/00-OVERVIEW.md": 9,
+      "chemical-eng/01-THERMO.md": 21,
+      "chemical-eng/02-REACTION-ENGINEERING.md": 20,
+      "chemical-eng/03-TRANSPORT.md": 25,
+      "chemical-eng/04-SEPARATIONS.md": 20,
+      "chemical-eng/05-PROCESS-DESIGN.md": 27
+    },
     "fletch_registry": ".fletch/registries/maxim-chemical-eng-source-corpus.json"
   },
   "source_custody": {
@@ -54,7 +63,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 6 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 6 guides; Git provenance is recorded for 6 guides and pending for 0.",
+      "All 6 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -125,7 +135,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

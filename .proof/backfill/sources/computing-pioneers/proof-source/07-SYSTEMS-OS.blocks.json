@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 82,
+      "line": 86,
       "heading_context": "### Why Unix",
       "confidence": "candidate",
       "text": "UNIX DESIGN PRINCIPLES (as they emerged)\n==========================================\n\n  1. Write programs that do ONE thing and do it well.\n  2. Write programs to work together (pipes).\n  3. Write programs to handle text streams (universal interface).\n  4. Everything is a file.\n  5. The kernel does as little as possible.\n  6. Policy separate from mechanism.\n\n  EVERYTHING IS A FILE:\n  ┌────────────────────────────────────────────────────────┐\n  │  Regular file     /home/user/doc.txt                   │\n  │  Directory        /usr/bin/                            │\n  │  Block device     /dev/sda1  (hard disk partition)     │\n  │  Character device /dev/tty   (terminal)                │\n  │  Network socket   (file descriptor after accept())     │\n  │  Pipe             (file descriptor pair)               │\n  │  /proc entry      /proc/1234/status  (process state)   │\n  └────────────────────────────────────────────────────────┘\n  Same read()/write()/close() API for all of them.\n  A program doesn't need to know what it's reading from.\n\n  PIPES (Thompson's invention, 1972):\n  program1 | program2 | program3\n  Each program reads stdin, writes stdout.\n  Pipe connects stdout of one to stdin of next.\n  Compose complex behavior from simple programs.\n\n  ls -l | grep \"^d\" | sort -k5 -n | tail -10\n  (list dirs sorted by size, largest 10)\n  No program knows about the others.",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 121,
+      "line": 125,
       "heading_context": "### Unix Rewritten in C",
       "confidence": "candidate",
       "text": "BEFORE: Unix in assembly (PDP-11)\n  - Runs only on PDP-11\n  - Change hardware → rewrite OS from scratch\n  - Maintenance: requires assembly expertise\n\nAFTER: Unix in C\n  - Port the C compiler to new hardware\n  - Recompile Unix\n  - New hardware has Unix\n\n  UNIX PORTABILITY IN PRACTICE:\n  PDP-11 → VAX → 68000 → SPARC → MIPS → x86 → ARM → ...\n  The same OS, recompiled, on each new architecture.\n\n  This is still the model: Linux runs on x86, ARM, MIPS, RISC-V,\n  PowerPC, S/390 — same source code, recompiled.\n  Windows NT: same source code built for x86, ARM.",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 145,
+      "line": 149,
       "heading_context": "### C Language",
       "confidence": "candidate",
       "text": "C'S DESIGN PRINCIPLES\n=======================\n\n  Thin abstraction over hardware:\n    No runtime (no GC, no exceptions, no bounds checking)\n    Pointers = machine addresses\n    sizeof() returns bytes\n    Undefined behavior = trust the programmer\n\n  Direct hardware access:\n    Bitwise operations (& | ^ << >>)\n    Pointer arithmetic\n    Explicit memory management (malloc/free)\n    volatile for hardware registers\n\n  Portability through abstraction:\n    int, long, char — size defined relative to platform\n    (a design flaw, addressed by stdint.h later: int32_t, etc.)\n    #include <stdio.h> — standard library, implemented per platform\n\n  THE LINEAGE:\n  C (1972)\n  ├── C++ (Stroustrup, 1983) — adds OOP, templates, RAII\n  │     └── Java (Gosling, 1995) — GC, no pointers, JVM\n  │           └── C# (Hejlsberg, 2000) — Java++, CLR\n  │                 └── everything you write at Microsoft\n  └── Objective-C (Cox, 1983) — C + Smalltalk OOP\n        └── Swift (Lattner, 2014) — modern iOS/macOS language\n  C (1972)\n  └── Go (Pike, Griesemer, Thompson, 2007) — C philosophy, modern",

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Richard Feynman used his 1959 lecture *There’s Plenty of Room at the Bottom* to consider what might be possible at very small scales [@visionaries-source-08].
+
 ```
   TECHNOLOGICAL VISIONARIES: THE SPECTRUM OF GROUNDING
   =======================================================

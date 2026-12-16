@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Elizabeth Cady Stanton helped draft the Declaration of Sentiments presented at the 1848 Seneca Falls Convention [@social-reformers-source-02].
+
 ```
   WOMEN'S RIGHTS: THREE CENTURIES, THREE PHASES
   ================================================

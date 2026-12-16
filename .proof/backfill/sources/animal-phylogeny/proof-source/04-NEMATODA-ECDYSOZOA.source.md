@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-NEMATODA-ECDYSOZOA.md or promote .proof/backfill/sources/animal-phylogeny/proof-source/04-NEMATODA-ECDYSOZOA.source.md after review"
 proof_original: "04-NEMATODA-ECDYSOZOA.md"
+proof_repair_command: "proof backfill 04-NEMATODA-ECDYSOZOA.md --output-source .proof/backfill/sources/animal-phylogeny/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Nematoda & Ecdysozoa — The Molting Superphylum
 
 ## The Big Picture
+
+Nematodes belong to Ecdysozoa, whose members shed an external covering during
+development. The covering nematodes shed is a cuticle
+[@openstaxInvertebratesSummary, §28.5].
 
 ```
 ECDYSOZOA — defined by one character:

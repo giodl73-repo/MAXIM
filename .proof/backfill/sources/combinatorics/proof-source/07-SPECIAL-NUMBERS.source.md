@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SPECIAL-NUMBERS.md or promote .proof/backfill/sources/combinatorics/proof-source/07-SPECIAL-NUMBERS.source.md after review"
 proof_original: "07-SPECIAL-NUMBERS.md"
+proof_repair_command: "proof backfill 07-SPECIAL-NUMBERS.md --output-source .proof/backfill/sources/combinatorics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ a count on sight rather than re-deriving it.
 ---
 
 ## Layer 1 — Catalan Numbers
+
+The nth Catalan number counts paths of n up-steps and n down-steps that start at height zero and never drop below it [@stanleyCatalanPaths].
 
 ```
    C_n = (1/(n+1)) C(2n, n) = C(2n,n) - C(2n,n+1).

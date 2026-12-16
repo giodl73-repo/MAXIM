@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 175,
+      "line": 180,
       "heading_context": "## The Fundamental Theorem of Direct Methods",
       "confidence": "candidate",
       "text": "  THEOREM: J[u] has a minimizer on V = {u ∈ W^{1,p}: u|_{∂Ω} = g} if:\n\n  1. COERCIVITY:      J[u_n] → ∞ whenever ‖u_n‖_{W^{1,p}} → ∞\n                      (no escape to infinity)\n\n  2. WLSC:           J is weakly lower semicontinuous in W^{1,p}\n                      (limit infimum ≤ infimum of sequence)\n\n  PROOF:\n  Let m = inf_{u∈V} J[u] > −∞ (bounded below from coercivity).\n  Take minimizing sequence u_n: J[u_n] → m.\n  u_n is bounded in W^{1,p} (from coercivity).\n  Reflexivity → subsequence u_{n_k} ⇀ u* weakly in W^{1,p}.\n  wlsc: J[u*] ≤ lim inf J[u_{n_k}] = m.\n  Also J[u*] ≥ m (m is the infimum).\n  Conclusion: J[u*] = m — minimizer exists!  ■",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 198,
+      "line": 203,
       "heading_context": "## Growth Conditions and Coercivity",
       "confidence": "candidate",
       "text": "  COERCIVITY OF F:\n  J[u] = ∫_Ω F(x,u,∇u) dx is coercive if:\n  J[u] → ∞ as ‖u‖_{W^{1,p}} → ∞.\n\n  SUFFICIENT: F(x,u,A) ≥ α|A|^p − β  for some α>0, β≥0.\n  Then J[u] ≥ α∫|∇u|^p − β|Ω| ≥ α‖u‖^p_{W^{1,p}/C} − const.\n\n  p-GROWTH CONDITIONS:\n  Standard assumption: c₁|A|^p − C ≤ F(x,u,A) ≤ c₂(|A|^p + 1)\n  p = 2: natural for L² theory, linear elliptic PDEs\n  p = 1: total variation regularization (BV functions, L1 TV)\n  p → ∞: Lipschitz, Chebyshev approximation\n  1 < p < ∞: natural for nonlinear PDEs (p-Laplacian)\n\n  p-LAPLACIAN (prototype nonlinear elliptic):\n  J[u] = ∫|∇u|^p dx,  minimizer satisfies:\n  −Δ_p u = −div(|∇u|^{p-2}∇u) = 0\n\n  p=2: ordinary Laplacian\n  p=1: total variation (edge-preserving image denoising, ROF model)\n  p=∞: Lipschitz extension (infinity-Laplacian)",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 257,
+      "line": 262,
       "heading_context": "## Gamma-Convergence",
       "confidence": "candidate",
       "text": "  J_ε Γ-converges to J₀ if:\n\n  (1) LOWER BOUND: if u_ε → u, then J₀[u] ≤ lim inf J_ε[u_ε]\n  (2) UPPER BOUND (recovery): for all u, ∃u_ε → u with\n      J_ε[u_ε] → J₀[u]\n\n  KEY THEOREM: if J_ε Γ-converges to J₀ and u_ε minimize J_ε,\n  then u_ε converge to minimizer of J₀.\n\n  APPLICATIONS:\n  • HOMOGENIZATION: J_ε[u] = ∫ F(x/ε, ∇u) dx (rapidly oscillating coeff.)\n    Γ-limit = ∫ F_hom(∇u) dx  (effective homogeneous medium)\n  • PHASE TRANSITIONS: Modica-Mortola functional\n    J_ε[u] = ∫[ε|∇u|² + W(u)/ε] dx\n    Γ-limit = perimeter functional ∫|∇u| (phase interfaces)\n  • BRITTLE FRACTURE: Ambrosio-Tortorelli approximation of crack energy.\n  • MACHINE LEARNING: deep networks as Γ-limits of shallow networks??",

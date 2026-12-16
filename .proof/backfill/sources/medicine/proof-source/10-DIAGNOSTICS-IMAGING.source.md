@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-DIAGNOSTICS-IMAGING.md or promote .proof/backfill/sources/medicine/proof-source/10-DIAGNOSTICS-IMAGING.source.md after review"
 proof_original: "10-DIAGNOSTICS-IMAGING.md"
+proof_repair_command: "proof backfill 10-DIAGNOSTICS-IMAGING.md --output-source .proof/backfill/sources/medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 10 — Diagnostics & Imaging
 
 ## Laboratory Panels, Imaging Physics and Clinical Applications, Diagnostic Reasoning
+
+CT uses X-rays, while MRI and ultrasound produce images without ionizing radiation [@medicine-source-10].
 
 ---
 

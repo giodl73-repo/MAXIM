@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-IMMUNOMODULATORS.md or promote .proof/backfill/sources/medicine/proof-source/07-IMMUNOMODULATORS.source.md after review"
 proof_original: "07-IMMUNOMODULATORS.md"
+proof_repair_command: "proof backfill 07-IMMUNOMODULATORS.md --output-source .proof/backfill/sources/medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 07 — Immunomodulators
 
 ## Biologics (mAbs/Fusion Proteins), Transplant Immunosuppression, JAK Inhibitors, IVIG, Complement
+
+Disease-modifying antirheumatic drugs can slow the progression of rheumatoid arthritis [@medicine-source-07].
 
 ---
 

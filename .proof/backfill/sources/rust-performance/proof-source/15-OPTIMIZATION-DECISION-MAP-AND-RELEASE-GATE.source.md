@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-OPTIMIZATION-DECISION-MAP-AND-RELEASE-GATE.md or promote .proof/backfill/sources/rust-performance/proof-source/15-OPTIMIZATION-DECISION-MAP-AND-RELEASE-GATE.source.md after review"
 proof_original: "15-OPTIMIZATION-DECISION-MAP-AND-RELEASE-GATE.md"
+proof_repair_command: "proof backfill 15-OPTIMIZATION-DECISION-MAP-AND-RELEASE-GATE.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/15-OPTIMIZATION-DECISION-MAP-AND-RELEASE-GATE.md
 canonical_path: rust-performance/15-OPTIMIZATION-DECISION-MAP-AND-RELEASE-GATE.md
-backsource_ids: [proof-backfill:rust-performance:15-optimization-decision-map-and-release-gate]
+backsource_ids: [proof-backfill:rust-performance:15-optimization-decision-map-and-release-gate, git-history:rust-performance:15-optimization-decision-map-and-release-gate]
 concepts: [optimization decisions, release gate, performance evidence, rollback, workload matrix, risk]
 root_concepts: [performance release gate]
 index_roles: [guide, root-concept]
@@ -88,6 +91,8 @@ Benchmark [13] -> production canary [14] -> RELEASE GATE
 ```
 
 ## Evidence Packet
+
+Record the exact workload and metric used in the before-and-after measurement. Make the decision on the performance measure the release is intended to improve [@perfBookBenchmark].
 
 Every proposed performance release should carry:
 

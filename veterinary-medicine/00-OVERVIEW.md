@@ -72,6 +72,8 @@ heterogeneous nodes under economic and public-health constraints."
 
 ## What Veterinary Medicine Is — and Is Not
 
+Veterinarians care for animals and contribute to food safety, research, and public health [@veterinary-medicine-source-00].
+
 This directory is **comparative animal health**. It deliberately does not re-teach material
 that already has a home in the library.
 

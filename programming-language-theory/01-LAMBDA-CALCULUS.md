@@ -51,6 +51,8 @@ You know this. The question is: what aspects matter for understanding modern lan
 
 ## 1. Formal Machinery — The Parts That Matter
 
+Beta reduction applies an abstraction by substituting the argument for its bound variable in the body, while avoiding variable capture [@plt-sep-lambda].
+
 You know the Church calculus. The key formal details for PL work:
 
 **Capture-avoiding substitution** is the operational core:

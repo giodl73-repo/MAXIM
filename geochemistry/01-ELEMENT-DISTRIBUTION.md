@@ -51,6 +51,8 @@ ELEMENT DISTRIBUTION: HIERARCHY + FEEDBACKS
 
 ## Cosmic Abundances
 
+The composition of the solar photosphere provides an astronomical reference for comparing elemental abundances in other objects [@asplund-solar-composition].
+
 ### The Solar System Pattern
 
 ```

@@ -47,6 +47,8 @@ Rademacher complexity is a data-dependent measure of hypothesis class richness t
 
 ## Intuition via Memorization
 
+Empirical Rademacher complexity measures how well the functions in a class can correlate with independent random signs on a fixed sample [@mlt-bartlett-rademacher].
+
 ```
 THOUGHT EXPERIMENT
 ──────────────────

@@ -43,6 +43,8 @@ The trade-off: lower protein content, higher water content, less storage life.
 
 ## Potato (*Solanum tuberosum*): The Caloric Revolution
 
+The potato was first domesticated in the Andes, where thousands of edible varieties still grow [@cip-potato].
+
 ### Andean Origins
 
 ```

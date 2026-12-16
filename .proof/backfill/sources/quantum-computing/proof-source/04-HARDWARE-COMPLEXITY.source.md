@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-HARDWARE-COMPLEXITY.md or promote .proof/backfill/sources/quantum-computing/proof-source/04-HARDWARE-COMPLEXITY.source.md after review"
 proof_original: "04-HARDWARE-COMPLEXITY.md"
+proof_repair_command: "proof backfill 04-HARDWARE-COMPLEXITY.md --output-source .proof/backfill/sources/quantum-computing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Quantum Hardware, Complexity & Path to Fault Tolerance
 
 ## The Big Picture
+
+Under the assumptions of a fault-tolerance threshold theorem, sufficiently low physical error rates allow quantum error correction to support arbitrarily long computations [@quantum-computing-source-04].
 
 ```
 +------------------------------------------------------------------+

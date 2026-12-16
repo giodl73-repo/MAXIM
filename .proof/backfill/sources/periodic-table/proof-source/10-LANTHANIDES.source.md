@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-LANTHANIDES.md or promote .proof/backfill/sources/periodic-table/proof-source/10-LANTHANIDES.source.md after review"
 proof_original: "10-LANTHANIDES.md"
+proof_repair_command: "proof backfill 10-LANTHANIDES.md --output-source .proof/backfill/sources/periodic-table/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ IONIC RADIUS TREND:
 ---
 
 ## The Lanthanide Contraction — Core Phenomenon
+
+The radii of trivalent lanthanide ions generally decrease across the series as 4f electrons incompletely screen the increasing nuclear charge [@pt-ou-lanthanides].
 
 ### Why 4f Orbitals Don't Shield
 

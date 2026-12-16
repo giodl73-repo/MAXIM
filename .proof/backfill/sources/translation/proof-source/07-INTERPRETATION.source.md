@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INTERPRETATION.md or promote .proof/backfill/sources/translation/proof-source/07-INTERPRETATION.source.md after review"
 proof_original: "07-INTERPRETATION.md"
+proof_repair_command: "proof backfill 07-INTERPRETATION.md --output-source .proof/backfill/sources/translation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Simultaneous and Consecutive Interpretation
 
 ## The Big Picture
+
+Simultaneous interpreters render a message as the speaker delivers it, while consecutive interpreters speak after the speaker pauses [@translation-source-07].
 
 ```
 INTERPRETATION MODES — OVERVIEW

@@ -54,6 +54,8 @@ updated: null
 
 ## Jawless Vertebrates — The Foundation
 
+Hagfishes and lampreys are the two living lineages of jawless vertebrates [@paleo-atlas-jawless].
+
 ```
 EARLIEST VERTEBRATES:
   Cambrian chordates (~530–520 Ma):

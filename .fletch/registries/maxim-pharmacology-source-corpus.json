@@ -4,7 +4,7 @@
   "registry_id": "maxim-pharmacology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.pharmacology.source-corpus.pebble",
+      "id": "maxim.pharmacology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-pharmacology-source-corpus",
+          "to": "maxim.pharmacology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-source-corpus.json",
             "module": "pharmacology",
+            "guide": "pharmacology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pharmacology.receptor-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pharmacology",
+            "guide": "pharmacology/01-RECEPTOR-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pharmacology.pharmacokinetics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pharmacology",
+            "guide": "pharmacology/02-PHARMACOKINETICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pharmacology.pharmacodynamics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pharmacology",
+            "guide": "pharmacology/03-PHARMACODYNAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pharmacology.cyp-metabolism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pharmacology",
+            "guide": "pharmacology/04-CYP-METABOLISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pharmacology.cns-pharmacology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pharmacology",
+            "guide": "pharmacology/05-CNS-PHARMACOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pharmacology.cardiovascular.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pharmacology",
+            "guide": "pharmacology/06-CARDIOVASCULAR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pharmacology.chemotherapy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pharmacology",
+            "guide": "pharmacology/07-CHEMOTHERAPY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pharmacology.drug-development.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pharmacology",
+            "guide": "pharmacology/08-DRUG-DEVELOPMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pharmacology.personalized.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pharmacology",
+            "guide": "pharmacology/09-PERSONALIZED.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "pharmacology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.source-corpus.pebble",
+          "to": "maxim.pharmacology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pharmacology",
             "guide": "pharmacology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.pharmacology.overview.pebble",
+      "id": "maxim.pharmacology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.overview.view",
+          "to": "maxim.pharmacology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pharmacology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pharmacology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-overview.json",
-            "module": "pharmacology",
+            "guide": "pharmacology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pharmacology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.source-corpus.pebble",
+          "to": "maxim.pharmacology.receptor-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pharmacology",
             "guide": "pharmacology/01-RECEPTOR-THEORY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.pharmacology.receptor-theory.pebble",
+      "id": "maxim.pharmacology.receptor-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.receptor-theory.view",
+          "to": "maxim.pharmacology.receptor-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pharmacology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pharmacology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-receptor-theory.json",
-            "module": "pharmacology",
+            "guide": "pharmacology/01-RECEPTOR-THEORY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pharmacology-receptor-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.source-corpus.pebble",
+          "to": "maxim.pharmacology.pharmacokinetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pharmacology",
             "guide": "pharmacology/02-PHARMACOKINETICS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.pharmacology.pharmacokinetics.pebble",
+      "id": "maxim.pharmacology.pharmacokinetics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.pharmacokinetics.view",
+          "to": "maxim.pharmacology.pharmacokinetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pharmacology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pharmacology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-pharmacokinetics.json",
-            "module": "pharmacology",
+            "guide": "pharmacology/02-PHARMACOKINETICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pharmacology-pharmacokinetics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.source-corpus.pebble",
+          "to": "maxim.pharmacology.pharmacodynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pharmacology",
             "guide": "pharmacology/03-PHARMACODYNAMICS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.pharmacology.pharmacodynamics.pebble",
+      "id": "maxim.pharmacology.pharmacodynamics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.pharmacodynamics.view",
+          "to": "maxim.pharmacology.pharmacodynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pharmacology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pharmacology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-pharmacodynamics.json",
-            "module": "pharmacology",
+            "guide": "pharmacology/03-PHARMACODYNAMICS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pharmacology-pharmacodynamics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.source-corpus.pebble",
+          "to": "maxim.pharmacology.cyp-metabolism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pharmacology",
             "guide": "pharmacology/04-CYP-METABOLISM.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.pharmacology.cyp-metabolism.pebble",
+      "id": "maxim.pharmacology.cyp-metabolism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.cyp-metabolism.view",
+          "to": "maxim.pharmacology.cyp-metabolism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pharmacology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pharmacology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-cyp-metabolism.json",
-            "module": "pharmacology",
+            "guide": "pharmacology/04-CYP-METABOLISM.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pharmacology-cyp-metabolism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.source-corpus.pebble",
+          "to": "maxim.pharmacology.cns-pharmacology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pharmacology",
             "guide": "pharmacology/05-CNS-PHARMACOLOGY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.pharmacology.cns-pharmacology.pebble",
+      "id": "maxim.pharmacology.cns-pharmacology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.cns-pharmacology.view",
+          "to": "maxim.pharmacology.cns-pharmacology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pharmacology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pharmacology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-cns-pharmacology.json",
-            "module": "pharmacology",
+            "guide": "pharmacology/05-CNS-PHARMACOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pharmacology-cns-pharmacology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.source-corpus.pebble",
+          "to": "maxim.pharmacology.cardiovascular.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pharmacology",
             "guide": "pharmacology/06-CARDIOVASCULAR.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.pharmacology.cardiovascular.pebble",
+      "id": "maxim.pharmacology.cardiovascular.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.cardiovascular.view",
+          "to": "maxim.pharmacology.cardiovascular.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pharmacology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pharmacology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-cardiovascular.json",
-            "module": "pharmacology",
+            "guide": "pharmacology/06-CARDIOVASCULAR.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pharmacology-cardiovascular.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.source-corpus.pebble",
+          "to": "maxim.pharmacology.chemotherapy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pharmacology",
             "guide": "pharmacology/07-CHEMOTHERAPY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.pharmacology.chemotherapy.pebble",
+      "id": "maxim.pharmacology.chemotherapy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.chemotherapy.view",
+          "to": "maxim.pharmacology.chemotherapy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pharmacology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pharmacology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-chemotherapy.json",
-            "module": "pharmacology",
+            "guide": "pharmacology/07-CHEMOTHERAPY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pharmacology-chemotherapy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.source-corpus.pebble",
+          "to": "maxim.pharmacology.drug-development.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pharmacology",
             "guide": "pharmacology/08-DRUG-DEVELOPMENT.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.pharmacology.drug-development.pebble",
+      "id": "maxim.pharmacology.drug-development.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.drug-development.view",
+          "to": "maxim.pharmacology.drug-development.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pharmacology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pharmacology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-drug-development.json",
-            "module": "pharmacology",
+            "guide": "pharmacology/08-DRUG-DEVELOPMENT.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pharmacology-drug-development.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.source-corpus.pebble",
+          "to": "maxim.pharmacology.personalized.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pharmacology",
             "guide": "pharmacology/09-PERSONALIZED.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.pharmacology.personalized.pebble",
+      "id": "maxim.pharmacology.personalized.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pharmacology.personalized.view",
+          "to": "maxim.pharmacology.personalized.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pharmacology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pharmacology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pharmacology-personalized.json",
-            "module": "pharmacology",
+            "guide": "pharmacology/09-PERSONALIZED.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pharmacology-personalized.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

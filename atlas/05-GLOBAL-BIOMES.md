@@ -6,7 +6,10 @@
 
 ## Biome Map
 
-Earth's land surface divides into ~14 major biomes, distributed primarily by latitude and precipitation. Temperature sets the bands; moisture fills them in.
+Olson and colleagues classify 867 terrestrial ecoregions by biome and by
+biogeographic realm. Their map uses 14 biomes and eight realms
+[@olson2001ecoregions, p. 934]. The schematic below illustrates broad biome
+patterns. Use the paper's maps to look up individual ecoregion boundaries.
 
 <svg viewBox="-185 -90 370 180" width="960" height="480" xmlns="http://www.w3.org/2000/svg" style="background:#faf8f5; font-family: Georgia, serif;">
 
@@ -287,7 +290,7 @@ SOLAR ENERGY → TEMPERATURE → BIOME
 ## Cross-References
 
 - **Soil types** → [atlas/03-WORLD-SOILS.md](03-WORLD-SOILS.md)
-- **Climate classification** → [atlas/30-CLIMATE-CLASSIFICATION.md](30-CLIMATE-CLASSIFICATION.md) *(planned)*
+- [Climate classification](../geography/02-CLIMATE-ZONES.md)
 - **Ecology** → [ecology/](../ecology/00-OVERVIEW.md)
 - **Botany** → [botany/](../botany/00-OVERVIEW.md)
 - **Wind patterns** → [atlas/02-GLOBAL-WINDS.md](02-GLOBAL-WINDS.md)

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-WAVES-TIDES.md or promote .proof/backfill/sources/oceanography/proof-source/03-WAVES-TIDES.source.md after review"
 proof_original: "03-WAVES-TIDES.md"
+proof_repair_command: "proof backfill 03-WAVES-TIDES.md --output-source .proof/backfill/sources/oceanography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -243,6 +246,8 @@ TIDAL HARMONIC DECOMPOSITION:
 ---
 
 ## Dynamic Tides — Real Ocean Response
+
+Tides originate in the ocean and propagate as long-period waves. Coastal water levels reflect the response of the ocean and coastline as well as the astronomical forcing [@noaaTidesBasics].
 
 The equilibrium tide (two bulges following the Moon) is almost entirely wrong for the actual ocean because:
 1. Ocean basins have boundaries (continents)

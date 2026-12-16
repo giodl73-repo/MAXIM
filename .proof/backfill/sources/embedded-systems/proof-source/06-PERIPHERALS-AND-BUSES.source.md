@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PERIPHERALS-AND-BUSES.md or promote .proof/backfill/sources/embedded-systems/proof-source/06-PERIPHERALS-AND-BUSES.source.md after review"
 proof_original: "06-PERIPHERALS-AND-BUSES.md"
+proof_repair_command: "proof backfill 06-PERIPHERALS-AND-BUSES.md --output-source .proof/backfill/sources/embedded-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -101,6 +104,8 @@ everyone falls back to.)
 ---
 
 ## SPI — Fast, Full-Duplex, Master-Driven
+
+SPI configuration includes clock rate, polarity, phase, and bit order. Zephyr also represents duplex mode and chip-select behavior in its controller configuration [@zephyr-spi-config].
 
 SPI (Serial Peripheral Interface) is synchronous (shared clock), full-duplex
 (send and receive simultaneously), and the fastest common bus. The master

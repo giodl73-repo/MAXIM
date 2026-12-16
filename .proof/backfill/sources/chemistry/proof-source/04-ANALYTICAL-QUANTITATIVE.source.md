@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ANALYTICAL-QUANTITATIVE.md or promote .proof/backfill/sources/chemistry/proof-source/04-ANALYTICAL-QUANTITATIVE.source.md after review"
 proof_original: "04-ANALYTICAL-QUANTITATIVE.md"
+proof_repair_command: "proof backfill 04-ANALYTICAL-QUANTITATIVE.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -158,6 +161,8 @@ onto the electrode for ultratrace analysis.
 ---
 
 ## Calibration: Turning Signal into Concentration
+
+Standard additions keep the sample matrix in the calibration. When the concentration comes from extrapolating the response line, check that the linear response model applies over that range [@iupacAnalyticalCalibration].
 
 | Method | How | Use when |
 |---|---|---|

@@ -258,6 +258,8 @@ STEP 6: Document in a spec sheet
 
 ## Grid in Web Layout
 
+CSS Grid defines row and column tracks and allows items to span them. It can place items visually out of source order, so placement must preserve the meaning of sequential navigation [@w3cGridLayout].
+
 The web grid evolved directly from print, then diverged.
 
 ```

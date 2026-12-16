@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The anti-doping list distinguishes substances and methods prohibited at all times from those prohibited only in competition [@sports-science-source-07].
+
 Doping in sport is an arms race between performance biochemistry and analytical chemistry. Understanding it requires: knowing what the substances do physiologically, why they work, and why detection is hard. It is also a policy and measurement system — the WADA framework is a global governance structure with its own logic and limitations.
 
 ```

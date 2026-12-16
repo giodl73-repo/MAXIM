@@ -127,6 +127,8 @@ EXAMPLES:
 
 ## Quadratic Reciprocity — The Golden Theorem
 
+For distinct odd primes, interchanging numerator and denominator in the Legendre symbol changes its sign precisely when both primes are 3 modulo 4 [@steinElementaryNumberTheory].
+
 ### Statement
 
 ```

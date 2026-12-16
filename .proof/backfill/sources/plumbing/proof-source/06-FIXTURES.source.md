@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-FIXTURES.md or promote .proof/backfill/sources/plumbing/proof-source/06-FIXTURES.source.md after review"
 proof_original: "06-FIXTURES.md"
+proof_repair_command: "proof backfill 06-FIXTURES.md --output-source .proof/backfill/sources/plumbing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Fixtures
 
 ## Toilets, Faucets, Showers — Mechanisms, Water Efficiency, Code
+
+EPA's WaterSense specification sets a maximum rated flush volume of 1.28 gallons for qualifying single-flush tank-type toilets [@plumbing-source-06].
 
 ## The Big Picture
 

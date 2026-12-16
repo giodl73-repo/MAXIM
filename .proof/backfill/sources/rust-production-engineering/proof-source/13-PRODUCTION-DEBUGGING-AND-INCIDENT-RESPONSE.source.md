@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-PRODUCTION-DEBUGGING-AND-INCIDENT-RESPONSE.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/13-PRODUCTION-DEBUGGING-AND-INCIDENT-RESPONSE.source.md after review"
 proof_original: "13-PRODUCTION-DEBUGGING-AND-INCIDENT-RESPONSE.md"
+proof_repair_command: "proof backfill 13-PRODUCTION-DEBUGGING-AND-INCIDENT-RESPONSE.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/13-PRODUCTION-DEBUGGING-AND-INCIDENT-RESPONSE.md
 canonical_path: rust-production-engineering/13-PRODUCTION-DEBUGGING-AND-INCIDENT-RESPONSE.md
-backsource_ids: [proof-backfill:rust-production-engineering:13-production-debugging-incident-response]
+backsource_ids: [proof-backfill:rust-production-engineering:13-production-debugging-incident-response, git-history:rust-production-engineering:13-production-debugging-incident-response]
 concepts: [production debugging, incident response, triage, profiling, crash dumps, mitigation, postmortem]
 root_concepts: [incident response]
 index_roles: [guide]
@@ -53,6 +56,8 @@ Debugging is one incident track, not the whole response. A perfect root cause
 found after avoidable user harm is a failed incident process.
 
 ## First Questions
+
+Establish who coordinates the incident and who makes operational changes. A shared incident document keeps status and decisions visible while responders investigate [@sreIncidentManagement].
 
 | Question | Evidence |
 |---|---|

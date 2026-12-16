@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/comics-sequential-art/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/comics-sequential-art/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ updated: null
 ---
 
 ## The Form: What Makes Comics Comics
+
+Will Eisner uses sequential art as a framework for studying how artists arrange images and words. His guide discusses how frames, timing, and the relationship between image and text shape graphic storytelling [@eisner-sequential-art].
 
 The question "what is a comic?" has more substance than it appears.
 

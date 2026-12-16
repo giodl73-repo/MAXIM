@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-DEEP-SEA.md or promote .proof/backfill/sources/oceanography/proof-source/06-DEEP-SEA.source.md after review"
 proof_original: "06-DEEP-SEA.md"
+proof_repair_command: "proof backfill 06-DEEP-SEA.md --output-source .proof/backfill/sources/oceanography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -117,6 +120,8 @@ THE "TRENCH TRAP" EFFECT:
 ---
 
 ## Hydrothermal Vents
+
+At hydrothermal vents, chemosynthetic organisms use energy from chemical reactions to produce organic matter in the absence of sunlight [@noaaVentChemosynthesis].
 
 ### Discovery and Context
 

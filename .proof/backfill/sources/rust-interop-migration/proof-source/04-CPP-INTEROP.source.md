@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CPP-INTEROP.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/04-CPP-INTEROP.source.md after review"
 proof_original: "04-CPP-INTEROP.md"
+proof_repair_command: "proof backfill 04-CPP-INTEROP.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/04-CPP-INTEROP.md
 canonical_path: rust-interop-migration/04-CPP-INTEROP.md
-backsource_ids: [proof-backfill:rust-interop-migration:04-cpp-interop]
+backsource_ids: [proof-backfill:rust-interop-migration:04-cpp-interop, git-history:rust-interop-migration:04-cpp-interop]
 concepts: [C++ interop, cxx, autocxx, bindgen, C shim, exception translation, unique_ptr, C++ ABI]
 root_concepts: [C++ interop]
 index_roles: [guide, root-concept]
@@ -67,6 +70,8 @@ coupling.
 | Cross-process opportunity exists | Protocol boundary instead of in-process C++ ABI |
 
 ## A `cxx` Bridge
+
+CXX generates both sides of shared structs from declarations in its bridge module. The permitted field types still follow CXX's supported type mappings [@cxxSharedTypes].
 
 `cxx` defines a shared, checked bridge language and generates glue for both
 sides. It supports a deliberate subset rather than pretending arbitrary C++ and

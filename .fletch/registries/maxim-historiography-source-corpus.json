@@ -4,7 +4,7 @@
   "registry_id": "maxim-historiography-source-corpus",
   "fletches": [
     {
-      "id": "maxim.historiography.source-corpus.pebble",
+      "id": "maxim.historiography.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-historiography-source-corpus",
+          "to": "maxim.historiography.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-source-corpus.json",
             "module": "historiography",
+            "guide": "historiography/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.historiography.ancient-medieval.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/01-ANCIENT-MEDIEVAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.historiography.enlightenment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/02-ENLIGHTENMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.historiography.rankean-positivism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/03-RANKEAN-POSITIVISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.historiography.annales-school.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/04-ANNALES-SCHOOL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.historiography.social-cultural-turn.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/05-SOCIAL-CULTURAL-TURN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.historiography.postmodern-challenge.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/06-POSTMODERN-CHALLENGE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.historiography.digital-humanities.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/07-DIGITAL-HUMANITIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.historiography.global-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/08-GLOBAL-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.historiography.philosophy-of-hist.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "historiography",
+            "guide": "historiography/09-PHILOSOPHY-OF-HIST.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "historiography",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.source-corpus.pebble",
+          "to": "maxim.historiography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "historiography",
             "guide": "historiography/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.historiography.overview.pebble",
+      "id": "maxim.historiography.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.overview.view",
+          "to": "maxim.historiography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "historiography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.historiography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-overview.json",
-            "module": "historiography",
+            "guide": "historiography/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-historiography-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.source-corpus.pebble",
+          "to": "maxim.historiography.ancient-medieval.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "historiography",
             "guide": "historiography/01-ANCIENT-MEDIEVAL.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.historiography.ancient-medieval.pebble",
+      "id": "maxim.historiography.ancient-medieval.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.ancient-medieval.view",
+          "to": "maxim.historiography.ancient-medieval.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "historiography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.historiography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-ancient-medieval.json",
-            "module": "historiography",
+            "guide": "historiography/01-ANCIENT-MEDIEVAL.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-historiography-ancient-medieval.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.source-corpus.pebble",
+          "to": "maxim.historiography.enlightenment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "historiography",
             "guide": "historiography/02-ENLIGHTENMENT.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.historiography.enlightenment.pebble",
+      "id": "maxim.historiography.enlightenment.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.enlightenment.view",
+          "to": "maxim.historiography.enlightenment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "historiography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.historiography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-enlightenment.json",
-            "module": "historiography",
+            "guide": "historiography/02-ENLIGHTENMENT.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-historiography-enlightenment.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.source-corpus.pebble",
+          "to": "maxim.historiography.rankean-positivism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "historiography",
             "guide": "historiography/03-RANKEAN-POSITIVISM.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.historiography.rankean-positivism.pebble",
+      "id": "maxim.historiography.rankean-positivism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.rankean-positivism.view",
+          "to": "maxim.historiography.rankean-positivism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "historiography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.historiography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-rankean-positivism.json",
-            "module": "historiography",
+            "guide": "historiography/03-RANKEAN-POSITIVISM.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-historiography-rankean-positivism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.source-corpus.pebble",
+          "to": "maxim.historiography.annales-school.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "historiography",
             "guide": "historiography/04-ANNALES-SCHOOL.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.historiography.annales-school.pebble",
+      "id": "maxim.historiography.annales-school.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.annales-school.view",
+          "to": "maxim.historiography.annales-school.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "historiography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.historiography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-annales-school.json",
-            "module": "historiography",
+            "guide": "historiography/04-ANNALES-SCHOOL.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-historiography-annales-school.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.source-corpus.pebble",
+          "to": "maxim.historiography.social-cultural-turn.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "historiography",
             "guide": "historiography/05-SOCIAL-CULTURAL-TURN.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.historiography.social-cultural-turn.pebble",
+      "id": "maxim.historiography.social-cultural-turn.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.social-cultural-turn.view",
+          "to": "maxim.historiography.social-cultural-turn.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "historiography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.historiography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-social-cultural-turn.json",
-            "module": "historiography",
+            "guide": "historiography/05-SOCIAL-CULTURAL-TURN.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-historiography-social-cultural-turn.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.source-corpus.pebble",
+          "to": "maxim.historiography.postmodern-challenge.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "historiography",
             "guide": "historiography/06-POSTMODERN-CHALLENGE.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.historiography.postmodern-challenge.pebble",
+      "id": "maxim.historiography.postmodern-challenge.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.postmodern-challenge.view",
+          "to": "maxim.historiography.postmodern-challenge.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "historiography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.historiography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-postmodern-challenge.json",
-            "module": "historiography",
+            "guide": "historiography/06-POSTMODERN-CHALLENGE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-historiography-postmodern-challenge.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.source-corpus.pebble",
+          "to": "maxim.historiography.digital-humanities.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "historiography",
             "guide": "historiography/07-DIGITAL-HUMANITIES.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.historiography.digital-humanities.pebble",
+      "id": "maxim.historiography.digital-humanities.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.digital-humanities.view",
+          "to": "maxim.historiography.digital-humanities.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "historiography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.historiography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-digital-humanities.json",
-            "module": "historiography",
+            "guide": "historiography/07-DIGITAL-HUMANITIES.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-historiography-digital-humanities.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.source-corpus.pebble",
+          "to": "maxim.historiography.global-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "historiography",
             "guide": "historiography/08-GLOBAL-HISTORY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.historiography.global-history.pebble",
+      "id": "maxim.historiography.global-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.global-history.view",
+          "to": "maxim.historiography.global-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "historiography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.historiography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-global-history.json",
-            "module": "historiography",
+            "guide": "historiography/08-GLOBAL-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-historiography-global-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.source-corpus.pebble",
+          "to": "maxim.historiography.philosophy-of-hist.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "historiography",
             "guide": "historiography/09-PHILOSOPHY-OF-HIST.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.historiography.philosophy-of-hist.pebble",
+      "id": "maxim.historiography.philosophy-of-hist.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.historiography.philosophy-of-hist.view",
+          "to": "maxim.historiography.philosophy-of-hist.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "historiography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.historiography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-historiography-philosophy-of-hist.json",
-            "module": "historiography",
+            "guide": "historiography/09-PHILOSOPHY-OF-HIST.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-historiography-philosophy-of-hist.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -4,7 +4,7 @@
   "registry_id": "maxim-operations-research-source-corpus",
   "fletches": [
     {
-      "id": "maxim.operations-research.source-corpus.pebble",
+      "id": "maxim.operations-research.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-operations-research-source-corpus",
+          "to": "maxim.operations-research.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-source-corpus.json",
             "module": "operations-research",
+            "guide": "operations-research/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.operations-research.linear-programming.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "operations-research",
+            "guide": "operations-research/01-LINEAR-PROGRAMMING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.operations-research.duality.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "operations-research",
+            "guide": "operations-research/02-DUALITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.operations-research.integer-programming.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "operations-research",
+            "guide": "operations-research/03-INTEGER-PROGRAMMING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.operations-research.network-flows.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "operations-research",
+            "guide": "operations-research/04-NETWORK-FLOWS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.operations-research.nonlinear-convex.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "operations-research",
+            "guide": "operations-research/05-NONLINEAR-CONVEX.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.operations-research.queuing-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "operations-research",
+            "guide": "operations-research/06-QUEUING-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.operations-research.scheduling.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "operations-research",
+            "guide": "operations-research/07-SCHEDULING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.operations-research.simulation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "operations-research",
+            "guide": "operations-research/08-SIMULATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.operations-research.stochastic-and-dynamic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "operations-research",
+            "guide": "operations-research/09-STOCHASTIC-AND-DYNAMIC.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "operations-research",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.source-corpus.pebble",
+          "to": "maxim.operations-research.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "operations-research",
             "guide": "operations-research/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.operations-research.overview.pebble",
+      "id": "maxim.operations-research.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.overview.view",
+          "to": "maxim.operations-research.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "operations-research",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.operations-research.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-overview.json",
-            "module": "operations-research",
+            "guide": "operations-research/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-operations-research-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.source-corpus.pebble",
+          "to": "maxim.operations-research.linear-programming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "operations-research",
             "guide": "operations-research/01-LINEAR-PROGRAMMING.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.operations-research.linear-programming.pebble",
+      "id": "maxim.operations-research.linear-programming.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.linear-programming.view",
+          "to": "maxim.operations-research.linear-programming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "operations-research",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.operations-research.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-linear-programming.json",
-            "module": "operations-research",
+            "guide": "operations-research/01-LINEAR-PROGRAMMING.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-operations-research-linear-programming.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.source-corpus.pebble",
+          "to": "maxim.operations-research.duality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "operations-research",
             "guide": "operations-research/02-DUALITY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.operations-research.duality.pebble",
+      "id": "maxim.operations-research.duality.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.duality.view",
+          "to": "maxim.operations-research.duality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "operations-research",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.operations-research.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-duality.json",
-            "module": "operations-research",
+            "guide": "operations-research/02-DUALITY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-operations-research-duality.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.source-corpus.pebble",
+          "to": "maxim.operations-research.integer-programming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "operations-research",
             "guide": "operations-research/03-INTEGER-PROGRAMMING.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.operations-research.integer-programming.pebble",
+      "id": "maxim.operations-research.integer-programming.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.integer-programming.view",
+          "to": "maxim.operations-research.integer-programming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "operations-research",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.operations-research.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-integer-programming.json",
-            "module": "operations-research",
+            "guide": "operations-research/03-INTEGER-PROGRAMMING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-operations-research-integer-programming.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.source-corpus.pebble",
+          "to": "maxim.operations-research.network-flows.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "operations-research",
             "guide": "operations-research/04-NETWORK-FLOWS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.operations-research.network-flows.pebble",
+      "id": "maxim.operations-research.network-flows.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.network-flows.view",
+          "to": "maxim.operations-research.network-flows.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "operations-research",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.operations-research.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-network-flows.json",
-            "module": "operations-research",
+            "guide": "operations-research/04-NETWORK-FLOWS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-operations-research-network-flows.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.source-corpus.pebble",
+          "to": "maxim.operations-research.nonlinear-convex.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "operations-research",
             "guide": "operations-research/05-NONLINEAR-CONVEX.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.operations-research.nonlinear-convex.pebble",
+      "id": "maxim.operations-research.nonlinear-convex.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.nonlinear-convex.view",
+          "to": "maxim.operations-research.nonlinear-convex.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "operations-research",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.operations-research.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-nonlinear-convex.json",
-            "module": "operations-research",
+            "guide": "operations-research/05-NONLINEAR-CONVEX.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-operations-research-nonlinear-convex.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.source-corpus.pebble",
+          "to": "maxim.operations-research.queuing-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "operations-research",
             "guide": "operations-research/06-QUEUING-THEORY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.operations-research.queuing-theory.pebble",
+      "id": "maxim.operations-research.queuing-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.queuing-theory.view",
+          "to": "maxim.operations-research.queuing-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "operations-research",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.operations-research.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-queuing-theory.json",
-            "module": "operations-research",
+            "guide": "operations-research/06-QUEUING-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-operations-research-queuing-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.source-corpus.pebble",
+          "to": "maxim.operations-research.scheduling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "operations-research",
             "guide": "operations-research/07-SCHEDULING.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.operations-research.scheduling.pebble",
+      "id": "maxim.operations-research.scheduling.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.scheduling.view",
+          "to": "maxim.operations-research.scheduling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "operations-research",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.operations-research.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-scheduling.json",
-            "module": "operations-research",
+            "guide": "operations-research/07-SCHEDULING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-operations-research-scheduling.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.source-corpus.pebble",
+          "to": "maxim.operations-research.simulation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "operations-research",
             "guide": "operations-research/08-SIMULATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.operations-research.simulation.pebble",
+      "id": "maxim.operations-research.simulation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.simulation.view",
+          "to": "maxim.operations-research.simulation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "operations-research",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.operations-research.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-simulation.json",
-            "module": "operations-research",
+            "guide": "operations-research/08-SIMULATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-operations-research-simulation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.source-corpus.pebble",
+          "to": "maxim.operations-research.stochastic-and-dynamic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "operations-research",
             "guide": "operations-research/09-STOCHASTIC-AND-DYNAMIC.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.operations-research.stochastic-and-dynamic.pebble",
+      "id": "maxim.operations-research.stochastic-and-dynamic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.operations-research.stochastic-and-dynamic.view",
+          "to": "maxim.operations-research.stochastic-and-dynamic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "operations-research",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.operations-research.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-operations-research-stochastic-and-dynamic.json",
-            "module": "operations-research",
+            "guide": "operations-research/09-STOCHASTIC-AND-DYNAMIC.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-operations-research-stochastic-and-dynamic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

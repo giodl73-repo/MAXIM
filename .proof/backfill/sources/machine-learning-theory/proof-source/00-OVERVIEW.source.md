@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/machine-learning-theory/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/machine-learning-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ ML theory asks: *why does learning work at all?* Three lineages of answer, conve
 ---
 
 ## The Central Question
+
+Empirical risk is measured on the training sample, while true risk is the expected loss on an example drawn from the underlying distribution [@mlt-shalev-learning].
 
 You have a hypothesis class H (e.g., all linear classifiers, all depth-3 networks). You train on m samples from distribution D. Will your learned hypothesis generalize?
 

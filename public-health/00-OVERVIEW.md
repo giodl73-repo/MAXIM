@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Population vs. Clinical Medicine
 
+Public health agencies monitor population health, investigate hazards, and work with communities to improve health [@public-health-source-00].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                        HEALTH INTERVENTION SPECTRUM                         │

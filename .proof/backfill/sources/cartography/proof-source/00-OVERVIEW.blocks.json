@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 242,
+      "line": 244,
       "heading_context": "## The Projection Zoo — Preview",
       "confidence": "candidate",
       "text": "PROJECTION TRADEOFF SPACE\n══════════════════════════════════════════════════════════════\n\n  PRESERVE AREA              PRESERVE SHAPE\n  (equal-area)               (conformal)\n       │                          │\n  Mollweide               Mercator (cylindrical)\n  Gall-Peters             Lambert Conformal Conic\n  Goode's Homolosine      Stereographic\n  Albers Equal-Area       Transverse Mercator\n       │                          │\n       └──────────┬───────────────┘\n                  │\n            COMPROMISE\n            (neither perfectly)\n            ├── Robinson\n            ├── Winkel Tripel (National Geographic standard)\n            └── Natural Earth\n\n  SPECIAL PURPOSE:\n  ├── Gnomonic     — great circles as straight lines (navigation)\n  ├── Azimuthal equidistant — distances from center correct (polar)\n  └── Orthographic — looks like globe from space (aesthetic)\n\n══════════════════════════════════════════════════════════════",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 281,
+      "line": 283,
       "heading_context": "## Bridges",
       "confidence": "candidate",
       "text": "The tile scheme is a **quadtree**: zoom level z gives a 2^z x 2^z grid, and tile (z,x,y) contains exactly 4 children at (z+1, 2x, 2y), (z+1, 2x+1, 2y), (z+1, 2x, 2y+1), (z+1, 2x+1, 2y+1). The tile URL encodes the quadtree path. This is the same spatial indexing structure used in spatial databases (R-tree) and game engines (octree).",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 283,
+      "line": 285,
       "heading_context": "## Bridges",
       "confidence": "candidate",
       "text": "**GIS as spatial database**: GIS = relational database + geometry column type + spatial index (R-tree) + spatial predicates (ST_Intersects, ST_DWithin, ST_Buffer). Tomlinson's 1963 insight was that **map overlay = relational join** — two thematic layers overlaid spatially is the same operation as joining two tables on a shared key. PostGIS is PostgreSQL extended with this. Any database-familiar engineer can reason about GIS operations as SQL with a geometry type.",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 345,
+      "line": 347,
       "heading_context": "## Common Confusion Points",
       "confidence": "candidate",
       "text": "GIS is the discipline. ArcGIS (Esri) is one commercial implementation. QGIS (open-source), PostGIS (spatial database), GRASS, and Google Earth Engine are equally valid tools. The conceptual framework (spatial data + topology + overlay analysis) is tool-independent.",

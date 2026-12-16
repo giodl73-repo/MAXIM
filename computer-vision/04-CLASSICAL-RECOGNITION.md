@@ -48,6 +48,8 @@ one learned function.
 
 ## Layer 1: HOG — Histogram of Oriented Gradients
 
+Dalal and Triggs summarize local gradient directions in histograms and normalize groups of neighboring cells. Their pedestrian detection experiments showed that local contrast normalization mattered to performance [@dalal2005-hog, sections 3 and 6].
+
 HOG (Dalal & Triggs, 2005) is the workhorse descriptor for *detection of structured
 objects* — most famously pedestrians. The insight: object appearance and shape are
 captured well by the *distribution of local edge orientations*, independent of exact

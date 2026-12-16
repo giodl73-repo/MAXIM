@@ -60,6 +60,8 @@ updated: null
 
 ## Yoruba Mythology
 
+UNESCO describes the Ifá divination tradition as drawing on a corpus of verses interpreted by trained diviners [@myth-unesco-ifa].
+
 The Yoruba (southwestern Nigeria, Benin, Togo) have one of the most sophisticated and well-documented mythological systems in Africa. Yoruba religion also became globally influential through the African diaspora.
 
 ```

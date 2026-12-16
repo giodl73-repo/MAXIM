@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SAFETY-SYSTEMS-AND-HAZARD-ANALYSIS.md or promote .proof/backfill/sources/human-factors/proof-source/08-SAFETY-SYSTEMS-AND-HAZARD-ANALYSIS.source.md after review"
 proof_original: "08-SAFETY-SYSTEMS-AND-HAZARD-ANALYSIS.md"
+proof_repair_command: "proof backfill 08-SAFETY-SYSTEMS-AND-HAZARD-ANALYSIS.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/08-SAFETY-SYSTEMS-AND-HAZARD-ANALYSIS.md
 canonical_path: human-factors/08-SAFETY-SYSTEMS-AND-HAZARD-ANALYSIS.md
-backsource_ids: [proof-backfill:human-factors:08-safety-systems-and-hazard-analysis]
+backsource_ids: [proof-backfill:human-factors:08-safety-systems-and-hazard-analysis, git-history:human-factors:08-safety-systems-and-hazard-analysis]
 concepts: [defense-in-depth, swiss-cheese-model, barrier-analysis, hazop, bow-tie, human-inclusive-fmea, stamp-stpa]
 root_concepts: [safety-systems-hazard-analysis]
 index_roles: [guide, root-concept]
@@ -96,6 +99,8 @@ legitimate analysis — but naming a cause or apportioning blame is **not** this
 ---
 
 ## 1. Barriers and Defense-in-Depth
+
+Defense in depth uses multiple layers of protection so a failure in one layer can be caught or mitigated by another [@nrc-defense-in-depth].
 
 - **Reason's Swiss-cheese model** (`04`): defenses are layered; each has holes (latent + active);
   an accident needs the holes to **momentarily align**. Its lesson is *defense-in-depth* —

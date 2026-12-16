@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-NON-EQUILIBRIUM.md or promote .proof/backfill/sources/statistical-mechanics/proof-source/08-NON-EQUILIBRIUM.source.md after review"
 proof_original: "08-NON-EQUILIBRIUM.md"
+proof_repair_command: "proof backfill 08-NON-EQUILIBRIUM.md --output-source .proof/backfill/sources/statistical-mechanics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Non-Equilibrium Statistical Mechanics
 
 ## The Big Picture
+
+The Jarzynski equality relates an equilibrium free-energy difference to an exponential average of work measured during nonequilibrium transformations [@statistical-mechanics-source-08].
 
 Equilibrium statistical mechanics is about systems that have reached their steady state.
 Non-equilibrium statistical mechanics is about everything else: transport, fluctuations,

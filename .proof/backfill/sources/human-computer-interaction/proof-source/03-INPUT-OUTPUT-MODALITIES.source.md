@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-INPUT-OUTPUT-MODALITIES.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/03-INPUT-OUTPUT-MODALITIES.source.md after review"
 proof_original: "03-INPUT-OUTPUT-MODALITIES.md"
+proof_repair_command: "proof backfill 03-INPUT-OUTPUT-MODALITIES.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/03-INPUT-OUTPUT-MODALITIES.md
 canonical_path: human-computer-interaction/03-INPUT-OUTPUT-MODALITIES.md
-backsource_ids: [proof-backfill:human-computer-interaction:03-input-output-modalities]
+backsource_ids: [proof-backfill:human-computer-interaction:03-input-output-modalities, git-history:human-computer-interaction:03-input-output-modalities]
 concepts: [input-modalities, output-modalities, pointing, touch, gesture, voice, gaze, fitts-law-applied, hick-law-applied]
 root_concepts: [input-output-modalities]
 index_roles: [guide, root-concept]
@@ -98,6 +101,8 @@ a transport (low-latency small messages vs high-throughput bulk), except the cli
 ---
 
 ## 1. Pointing and Fitts' Law — Applied, Bounded, Dated
+
+Fitts’ law models the time needed for a rapid aimed movement using the distance to the target and the target’s width [@mackenzie-fitts-1992].
 
 The best-established applied law in interface design. **Fitts' Law** (Paul Fitts, **1954**) models
 the **movement time to acquire a target** as a function of distance and target size. HCI uses the

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Ancient Military Systems
 
+In ancient Athens, military roles were associated with wealth because citizens needed resources to equip themselves for some forms of service [@military-history-source-01].
+
 ```
 +------------------------------------------------------------------+
 |                ANCIENT WARFARE TECHNOLOGY TREE                   |

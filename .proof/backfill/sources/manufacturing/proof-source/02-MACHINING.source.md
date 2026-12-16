@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MACHINING.md or promote .proof/backfill/sources/manufacturing/proof-source/02-MACHINING.source.md after review"
 proof_original: "02-MACHINING.md"
+proof_repair_command: "proof backfill 02-MACHINING.md --output-source .proof/backfill/sources/manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -46,6 +49,8 @@ Broaching → splines, keyways
 ---
 
 ## Turning (Lathe Operations)
+
+In turning, the workpiece rotates while the cutting tool advances relative to its surface [@mfg-sandvik-turning].
 
 ### Process Physics
 

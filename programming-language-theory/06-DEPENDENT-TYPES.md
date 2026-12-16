@@ -59,6 +59,8 @@ Dependent types are types that depend on *values*. This collapses the distinctio
 
 ## 1. The Dependent Type Vocabulary
 
+A dependent function type permits the result type to refer to the function argument [@plt-lean-pi].
+
 **Π type (dependent product)**:
 ```
 Π (x:A). B(x)  — also written ∀(x:A), B(x) in Coq / ∀ x : A → B x in Agda

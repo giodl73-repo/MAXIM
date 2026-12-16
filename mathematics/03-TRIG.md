@@ -71,6 +71,8 @@ THE LANDSCAPE
 
 ## 1. The Unit Circle — The Only Definition That Matters
 
+On the unit circle, cosine is the horizontal coordinate and sine is the vertical coordinate. The identity sin² θ + cos² θ = 1 follows from the equation of the circle [@openstaxUnitCircle].
+
 Forget SOH-CAH-TOA. The real definition:
 
 ```

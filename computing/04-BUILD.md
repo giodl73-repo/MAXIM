@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: computing/04-BUILD.md
 canonical_path: computing/04-BUILD.md
-backsource_ids: [proof-backfill:computing-software:04-build, git-history:computing-software:04-build]
+backsource_ids: [proof-backfill:computing-software:04-build-tools-bundlers, git-history:computing-software:04-build-tools-bundlers]
 concepts: [build tools, bundlers, transpilers, vite, webpack, rollup, esbuild, swc, frontend toolchains]
 root_concepts: [build tools, bundlers]
 index_roles: [guide, root-concept]
@@ -20,6 +20,8 @@ updated: null
 # Build Tools & Bundlers — A Layered Guide
 
 ## The Big Picture
+
+Vite can bundle an application into static assets for production hosting [@computing-source-04].
 
 Build tools solve a problem that doesn't exist in .NET: browsers can't natively consume a modern frontend codebase. You need a build step to transform it into something a browser can load efficiently.
 

@@ -143,7 +143,7 @@ DynamoDB uses vector clocks (or similar version vectors) to detect conflicting w
 
 ### Linearizability
 
-The strongest non-transaction consistency model.
+A linearizable history admits a legal sequential ordering in which each operation appears to take effect between its invocation and response. If one operation finishes before another begins, the ordering must preserve that precedence [@herlihy1990linearizability, §2].
 
 **Formal**: A history is linearizable if there exists a legal sequential execution of all operations (in real-time order) such that:
 1. Each operation appears to take effect instantaneously at some point between its invocation and response

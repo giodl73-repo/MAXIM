@@ -125,6 +125,8 @@ choice; the ownership direction is not.
 
 ## Cross-Cutting Concerns as Explicit Policy
 
+Use Cargo features for build-time capabilities that compose additively. Make mutually exclusive operational policies explicit in runtime configuration where the same binary must support several deployments [@cargoFeatures].
+
 | Concern | Contract question | Failure if implicit |
 |---------|-------------------|---------------------|
 | Config | precedence, validation, reload, secret redaction? | different instances run different policy |

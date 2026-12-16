@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 16-AMERICAS-PRE-COLUMBIAN.md or promote .proof/backfill/sources/historical-geography/proof-source/16-AMERICAS-PRE-COLUMBIAN.source.md after review"
 proof_original: "16-AMERICAS-PRE-COLUMBIAN.md"
+proof_repair_command: "proof backfill 16-AMERICAS-PRE-COLUMBIAN.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Pre-Columbian Americas — Aztec, Inca, Maya, and North America
 
 ## The Big Picture
+
+The Inca used the Andean road network, known as the Qhapaq Ñan, for communication, trade, and defense [@historical-geography-source-16].
 
 ```
 AMERICAS — MAJOR CIVILIZATIONS c. 1400 CE:

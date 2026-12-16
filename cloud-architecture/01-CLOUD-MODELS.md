@@ -53,6 +53,8 @@ CLOUD SERVICE MODEL SPECTRUM
 
 ## Shared Responsibility Model
 
+In Microsoft’s model, customers remain responsible for their data, accounts, and identities across IaaS, PaaS, and SaaS. Responsibility for the operating system shifts from the customer in IaaS to Microsoft in PaaS and SaaS [@azure-shared-responsibility].
+
 The shared responsibility model defines who is accountable for security at each layer. In many security breaches, the root cause is the customer's failure to meet their responsibilities (misconfiguration, unpatched code, weak credentials).
 
 ```

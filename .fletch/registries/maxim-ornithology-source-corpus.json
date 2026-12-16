@@ -4,7 +4,7 @@
   "registry_id": "maxim-ornithology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.ornithology.source-corpus.pebble",
+      "id": "maxim.ornithology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-ornithology-source-corpus",
+          "to": "maxim.ornithology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-source-corpus.json",
             "module": "ornithology",
+            "guide": "ornithology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ornithology.avian-evolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ornithology",
+            "guide": "ornithology/01-AVIAN-EVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ornithology.flight-mechanics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ornithology",
+            "guide": "ornithology/02-FLIGHT-MECHANICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ornithology.systematics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ornithology",
+            "guide": "ornithology/03-SYSTEMATICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ornithology.migration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ornithology",
+            "guide": "ornithology/04-MIGRATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ornithology.song-communication.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ornithology",
+            "guide": "ornithology/05-SONG-COMMUNICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ornithology.breeding.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ornithology",
+            "guide": "ornithology/06-BREEDING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ornithology.ecology-foraging.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ornithology",
+            "guide": "ornithology/07-ECOLOGY-FORAGING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ornithology.biogeography.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ornithology",
+            "guide": "ornithology/08-BIOGEOGRAPHY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ornithology.conservation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ornithology",
+            "guide": "ornithology/09-CONSERVATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "ornithology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.source-corpus.pebble",
+          "to": "maxim.ornithology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ornithology",
             "guide": "ornithology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.ornithology.overview.pebble",
+      "id": "maxim.ornithology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.overview.view",
+          "to": "maxim.ornithology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ornithology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ornithology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-overview.json",
-            "module": "ornithology",
+            "guide": "ornithology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ornithology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.source-corpus.pebble",
+          "to": "maxim.ornithology.avian-evolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ornithology",
             "guide": "ornithology/01-AVIAN-EVOLUTION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.ornithology.avian-evolution.pebble",
+      "id": "maxim.ornithology.avian-evolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.avian-evolution.view",
+          "to": "maxim.ornithology.avian-evolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ornithology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ornithology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-avian-evolution.json",
-            "module": "ornithology",
+            "guide": "ornithology/01-AVIAN-EVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ornithology-avian-evolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.source-corpus.pebble",
+          "to": "maxim.ornithology.flight-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ornithology",
             "guide": "ornithology/02-FLIGHT-MECHANICS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.ornithology.flight-mechanics.pebble",
+      "id": "maxim.ornithology.flight-mechanics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.flight-mechanics.view",
+          "to": "maxim.ornithology.flight-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ornithology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ornithology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-flight-mechanics.json",
-            "module": "ornithology",
+            "guide": "ornithology/02-FLIGHT-MECHANICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ornithology-flight-mechanics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.source-corpus.pebble",
+          "to": "maxim.ornithology.systematics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ornithology",
             "guide": "ornithology/03-SYSTEMATICS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.ornithology.systematics.pebble",
+      "id": "maxim.ornithology.systematics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.systematics.view",
+          "to": "maxim.ornithology.systematics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ornithology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ornithology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-systematics.json",
-            "module": "ornithology",
+            "guide": "ornithology/03-SYSTEMATICS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ornithology-systematics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.source-corpus.pebble",
+          "to": "maxim.ornithology.migration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ornithology",
             "guide": "ornithology/04-MIGRATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.ornithology.migration.pebble",
+      "id": "maxim.ornithology.migration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.migration.view",
+          "to": "maxim.ornithology.migration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ornithology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ornithology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-migration.json",
-            "module": "ornithology",
+            "guide": "ornithology/04-MIGRATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ornithology-migration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.source-corpus.pebble",
+          "to": "maxim.ornithology.song-communication.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ornithology",
             "guide": "ornithology/05-SONG-COMMUNICATION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.ornithology.song-communication.pebble",
+      "id": "maxim.ornithology.song-communication.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.song-communication.view",
+          "to": "maxim.ornithology.song-communication.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ornithology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ornithology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-song-communication.json",
-            "module": "ornithology",
+            "guide": "ornithology/05-SONG-COMMUNICATION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ornithology-song-communication.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.source-corpus.pebble",
+          "to": "maxim.ornithology.breeding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ornithology",
             "guide": "ornithology/06-BREEDING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.ornithology.breeding.pebble",
+      "id": "maxim.ornithology.breeding.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.breeding.view",
+          "to": "maxim.ornithology.breeding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ornithology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ornithology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-breeding.json",
-            "module": "ornithology",
+            "guide": "ornithology/06-BREEDING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ornithology-breeding.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.source-corpus.pebble",
+          "to": "maxim.ornithology.ecology-foraging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ornithology",
             "guide": "ornithology/07-ECOLOGY-FORAGING.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.ornithology.ecology-foraging.pebble",
+      "id": "maxim.ornithology.ecology-foraging.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.ecology-foraging.view",
+          "to": "maxim.ornithology.ecology-foraging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ornithology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ornithology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-ecology-foraging.json",
-            "module": "ornithology",
+            "guide": "ornithology/07-ECOLOGY-FORAGING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ornithology-ecology-foraging.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.source-corpus.pebble",
+          "to": "maxim.ornithology.biogeography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ornithology",
             "guide": "ornithology/08-BIOGEOGRAPHY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.ornithology.biogeography.pebble",
+      "id": "maxim.ornithology.biogeography.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.biogeography.view",
+          "to": "maxim.ornithology.biogeography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ornithology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ornithology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-biogeography.json",
-            "module": "ornithology",
+            "guide": "ornithology/08-BIOGEOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ornithology-biogeography.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.source-corpus.pebble",
+          "to": "maxim.ornithology.conservation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ornithology",
             "guide": "ornithology/09-CONSERVATION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.ornithology.conservation.pebble",
+      "id": "maxim.ornithology.conservation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ornithology.conservation.view",
+          "to": "maxim.ornithology.conservation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ornithology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ornithology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ornithology-conservation.json",
-            "module": "ornithology",
+            "guide": "ornithology/09-CONSERVATION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ornithology-conservation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

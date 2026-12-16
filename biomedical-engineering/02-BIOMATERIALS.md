@@ -55,6 +55,8 @@ host, and must perform its mechanical function for the device's intended lifetim
 
 ## Metals
 
+FDA’s material safety summaries cover several implant metals, including titanium and cobalt-chromium alloys. The reports assemble evidence about biological responses and known gaps [@fda-device-material-safety].
+
 Metals dominate load-bearing implant applications because of their high strength, toughness,
 and fatigue resistance. The challenge is corrosion, ion release, and MRI compatibility.
 

@@ -48,6 +48,8 @@ REVELATION PRINCIPLE:
 
 ## Revelation Principle
 
+Myerson’s auction formulation shows that outcomes from a Bayesian equilibrium of an auction can be reproduced by a direct mechanism in which reporting one’s type truthfully is itself an equilibrium [@myerson1981-auction].
+
 ```
 DIRECT MECHANISM: agents report their types; mechanism implements outcome
   (mechanism = game form + outcome function)

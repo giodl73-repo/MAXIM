@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/dendrology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/dendrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Dendrology — Tree Biology, Wood, and Forests: The Full Landscape
 
 ## The Big Picture
+
+Wood anatomy helps distinguish tree groups using features such as vessels, tracheids, and rays visible in suitable sections [@woodHandbookStructure].
 
 Dendrology sits at the intersection of plant biology, ecology, materials science, and earth history. A tree is simultaneously a hydraulic machine, a carbon factory, a structural engineer, and an ecological keystone. The field spans four interconnected domains:
 

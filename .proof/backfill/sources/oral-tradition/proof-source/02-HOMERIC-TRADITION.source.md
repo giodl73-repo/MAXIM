@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-HOMERIC-TRADITION.md or promote .proof/backfill/sources/oral-tradition/proof-source/02-HOMERIC-TRADITION.source.md after review"
 proof_original: "02-HOMERIC-TRADITION.md"
+proof_repair_command: "proof backfill 02-HOMERIC-TRADITION.md --output-source .proof/backfill/sources/oral-tradition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ THE HOMERIC QUESTION LANDSCAPE
 ---
 
 ## Evidence for Oral Composition in Homer
+
+Parry argued that recurring groups of Homeric expressions fit particular positions in the verse and form part of a traditional system [@oral-parry-homer].
 
 ### 1. Formula Density and Economy
 

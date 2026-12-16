@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Material balances track flows of substances through a process. Energy balances relate heat, work, and energy carried by those streams [@rsc-material-energy-balances].
+
 Chemical engineering is the discipline of **transforming raw materials into useful products at scale**.
 The distinguishing word is *scale*: a chemist makes 1 gram in a lab; a chemical engineer makes
 100,000 tons per year safely and economically. The field sits at the intersection of chemistry,

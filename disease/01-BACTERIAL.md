@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Antibiotics treat certain bacterial infections, and some bacterial infections resolve without them [@disease-source-01].
+
 ```
 BACTERIA
 ┌──────────────────────────────┬────────────────────────────────┐

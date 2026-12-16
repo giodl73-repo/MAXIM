@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-EAST-ASIAN.md or promote .proof/backfill/sources/religious-studies/proof-source/03-EAST-ASIAN.source.md after review"
 proof_original: "03-EAST-ASIAN.md"
+proof_repair_command: "proof backfill 03-EAST-ASIAN.md --output-source .proof/backfill/sources/religious-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -80,6 +83,8 @@ arrived in China via the Silk Road (~1st c CE), then spread to Korea, Japan, Vie
 ---
 
 ## Daoism
+
+The *Daodejing* and the *Zhuangzi* are central texts in the classical Daoist philosophical tradition [@rs-sep-daoism].
 
 ### Philosophical Daoism — The Daodejing
 

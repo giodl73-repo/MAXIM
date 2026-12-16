@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MECHANISM-DESIGN.md or promote .proof/backfill/sources/game-theory/proof-source/03-MECHANISM-DESIGN.source.md after review"
 proof_original: "03-MECHANISM-DESIGN.md"
+proof_repair_command: "proof backfill 03-MECHANISM-DESIGN.md --output-source .proof/backfill/sources/game-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ social outcome, what rules should we impose so that rational agents produce that
 ---
 
 ## The Revelation Principle
+
+For dominant-strategy implementation, a direct mechanism can take reported types and simulate the corresponding dominant strategies in the original mechanism. Truthful reporting then reproduces the original outcome in dominant strategies [@roughgardenMechanismDesign, lecture 4].
 
 This is the foundational simplification theorem of mechanism design.
 

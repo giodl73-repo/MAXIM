@@ -61,6 +61,8 @@ twice the total work may still look faster at one core count and collapse later.
 
 ## Locks: Cost Is Mostly Contention
 
+A relaxed atomic operation gives atomicity for that access but does not order other memory accesses. The choice of ordering must follow the synchronization contract before it is tuned for speed [@rustStdOrdering].
+
 An uncontended mutex is often cheap. The expensive path includes cache
 coherence, parking, scheduler wakeups, and queueing behind long critical
 sections.

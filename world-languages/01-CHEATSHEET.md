@@ -77,6 +77,8 @@ For tonal languages: tones omitted in tables; see per-language files for tone ma
 
 ## Numbers 0–10
 
+In French, *bonjour* is a standard greeting, while *salut* is informal [@world-languages-source-01].
+
 ```
 +--------+--------+---------+---------+---------+---------+---------+---------+
 | #      | EN     | ES      | PT      | FR      | DE      | RU      | AR      |

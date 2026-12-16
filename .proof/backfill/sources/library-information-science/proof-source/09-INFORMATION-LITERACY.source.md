@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-INFORMATION-LITERACY.md or promote .proof/backfill/sources/library-information-science/proof-source/09-INFORMATION-LITERACY.source.md after review"
 proof_original: "09-INFORMATION-LITERACY.md"
+proof_repair_command: "proof backfill 09-INFORMATION-LITERACY.md --output-source .proof/backfill/sources/library-information-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/09-INFORMATION-LITERACY.md
 canonical_path: library-information-science/09-INFORMATION-LITERACY.md
-backsource_ids: [proof-backfill:library-information-science:09-literacy, git-history:library-information-science:09-literacy]
+backsource_ids: [proof-backfill:library-information-science:09-information-literacy, git-history:library-information-science:09-information-literacy]
 concepts: [information literacy, search strategy, source evaluation, lateral reading, information ethics, copyright, information economics, ACRL Framework]
 root_concepts: [information literacy]
 index_roles: [guide]
@@ -104,6 +107,8 @@ specialized index are different instruments with different precision/recall prof
 ---
 
 ## Source Evaluation — Credibility as a Verdict
+
+The ACRL framework treats authority as contextual: which expertise matters depends on the information need and how the source will be used [@lis-acrl-framework].
 
 The hardest and most important competency. The old "CRAAP" checklist (Currency,
 Relevance, Authority, Accuracy, Purpose) treats a source in isolation — and research

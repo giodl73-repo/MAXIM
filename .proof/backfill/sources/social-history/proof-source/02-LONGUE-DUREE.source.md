@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-LONGUE-DUREE.md or promote .proof/backfill/sources/social-history/proof-source/02-LONGUE-DUREE.source.md after review"
 proof_original: "02-LONGUE-DUREE.md"
+proof_repair_command: "proof backfill 02-LONGUE-DUREE.md --output-source .proof/backfill/sources/social-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Braudel and the Longue Durée
 
 ## The Big Picture
+
+Braudel's 1958 essay distinguishes the slow movement of historical structures from shorter cycles and individual events [@social-history-source-02].
 
 Fernand Braudel's "longue durée" (long duration) is the most influential concept in 20th-century
 French historiography. The idea: history operates at multiple temporal scales simultaneously —

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-NANOSCALE-PHYSICS.md or promote .proof/backfill/sources/nanotechnology/proof-source/01-NANOSCALE-PHYSICS.source.md after review"
 proof_original: "01-NANOSCALE-PHYSICS.md"
+proof_repair_command: "proof backfill 01-NANOSCALE-PHYSICS.md --output-source .proof/backfill/sources/nanotechnology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Nanoscale Physics: Quantum Confinement, Surface-to-Volume, van der Waals
 
 ## The Big Picture
+
+Quantum confinement can change the allowed electron energies in a semiconductor particle as its size decreases [@nanotechnology-source-02].
 
 Below ~100 nm, three physical regimes shift simultaneously. Classical mechanics yields to
 quantum mechanics for electrons. Bulk thermodynamics yields to surface thermodynamics for

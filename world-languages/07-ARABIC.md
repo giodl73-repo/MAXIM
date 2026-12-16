@@ -21,6 +21,8 @@ updated: null
 
 ## Profile at a Glance
 
+Modern Standard Arabic is used in formal writing and news, while speakers commonly use regional varieties in everyday conversation [@world-languages-source-07].
+
 ```
 +--------------------------------------------------------------------+
 | ARABIC (العربية al-ʿArabiyya)                                      |

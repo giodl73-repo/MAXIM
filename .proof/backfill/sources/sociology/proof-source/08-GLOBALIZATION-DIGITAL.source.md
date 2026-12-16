@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-GLOBALIZATION-DIGITAL.md or promote .proof/backfill/sources/sociology/proof-source/08-GLOBALIZATION-DIGITAL.source.md after review"
 proof_original: "08-GLOBALIZATION-DIGITAL.md"
+proof_repair_command: "proof backfill 08-GLOBALIZATION-DIGITAL.md --output-source .proof/backfill/sources/sociology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Globalization and the Digital
 
 ## The Big Picture
+
+The International Telecommunication Union estimated that in 2024, 83 percent of urban residents used the internet worldwide, compared with 48 percent of rural residents [@sociology-source-08].
 
 Globalization is the **compression of time and space** through intensification of cross-border flows of capital, goods, information, people, and culture. The digital revolution has accelerated every dimension of globalization while creating new asymmetries — a "network society" (Castells) in which power flows through informational networks, and a "surveillance capitalism" (Zuboff) in which human behavioral data becomes the raw material of a new economic logic.
 

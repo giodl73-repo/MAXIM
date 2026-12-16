@@ -50,6 +50,8 @@ At room temperature:
 
 ## Dislocation Theory
 
+The Burgers vector is perpendicular to the line of a pure edge dislocation and parallel to the line of a pure screw dislocation [@mp-mit-dislocations].
+
 ### Edge and Screw Dislocations
 
 ```

@@ -67,6 +67,8 @@ updated: null
 
 ## Frederick Douglass (1818–1895)
 
+Douglass began publishing *The North Star* in Rochester, New York, in 1847 [@reform-loc-douglass].
+
 ### Who He Was
 
 Douglass was born into slavery in Maryland, taught himself to read (against the law), escaped in 1838 at age 20, and became the most effective antislavery voice in America. His *Narrative of the Life of Frederick Douglass, an American Slave* (1845) was a bestseller. He founded the *North Star* newspaper in 1847. He advised Lincoln during the Civil War. He later served as US Marshal for the District of Columbia, Minister to Haiti.

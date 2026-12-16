@@ -59,6 +59,8 @@ COMPRESSIBLE FLOW — REGIMES BY MACH NUMBER
 
 ## Governing Equations — Compressible Euler
 
+Compressible Euler flow retains mass, momentum, and energy conservation while neglecting viscous stresses and conductive heat flux. Inviscid flow can still be rotational or unsteady [@nasa-euler-analysis].
+
 For inviscid compressible flow (Euler equations):
 
     ∂ρ/∂t + ∇·(ρ**v**) = 0    (mass)

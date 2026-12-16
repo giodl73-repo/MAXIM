@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Jules David Prown treats artifacts as evidence for studying the culture that produced and used them [@social-history-source-07].
+
 Material culture history studies the physical objects, artifacts, environments, and substances
 that humans make, use, and inhabit. Things are not just passive products of society — they shape
 human practice, embody social relations, and carry meanings. The "material turn" in the 1990s-2000s

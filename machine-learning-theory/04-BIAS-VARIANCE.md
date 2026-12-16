@@ -57,6 +57,8 @@ The bias-variance decomposition is a formal analysis of generalization error as 
 
 ## Formal Decomposition
 
+For squared prediction loss at a fixed input, expected test error decomposes into squared bias, estimator variance, and conditional outcome variance [@mlt-toronto-bias].
+
 **Setup**: Regression with squared loss. Data generated as y = f(x) + ε where E[ε] = 0, Var[ε] = σ².
 
 ```

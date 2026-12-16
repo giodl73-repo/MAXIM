@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-TECHNOLOGICAL-VISIONARIES.md or promote .proof/backfill/sources/visionaries/proof-source/08-TECHNOLOGICAL-VISIONARIES.source.md after review"
 proof_original: "08-TECHNOLOGICAL-VISIONARIES.md"
+proof_repair_command: "proof backfill 08-TECHNOLOGICAL-VISIONARIES.md --output-source .proof/backfill/sources/visionaries/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Technological Visionaries: Fuller, Feynman, Drexler, Kurzweil, Bostrom
 
 ## The Big Picture
+
+Richard Feynman used his 1959 lecture *There’s Plenty of Room at the Bottom* to consider what might be possible at very small scales [@visionaries-source-08].
 
 ```
   TECHNOLOGICAL VISIONARIES: THE SPECTRUM OF GROUNDING

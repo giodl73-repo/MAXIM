@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The test pyramid places fast unit tests at its base and slower end-to-end tests near its top [@computing-source-18].
+
 ```
 The Testing Landscape
 ======================

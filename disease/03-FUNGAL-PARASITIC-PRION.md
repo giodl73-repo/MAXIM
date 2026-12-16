@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Ringworm is a fungal infection that can affect the skin, scalp, or nails [@disease-source-03].
+
 ```
 THREE PATHOGEN CLASSES THAT DON'T FIT BACTERIAL/VIRAL:
 

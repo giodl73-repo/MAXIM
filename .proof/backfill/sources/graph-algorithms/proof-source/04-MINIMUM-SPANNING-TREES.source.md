@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MINIMUM-SPANNING-TREES.md or promote .proof/backfill/sources/graph-algorithms/proof-source/04-MINIMUM-SPANNING-TREES.source.md after review"
 proof_original: "04-MINIMUM-SPANNING-TREES.md"
+proof_repair_command: "proof backfill 04-MINIMUM-SPANNING-TREES.md --output-source .proof/backfill/sources/graph-algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -78,6 +81,8 @@ never a mistake.
 ---
 
 ## The Two Structural Theorems
+
+For a connected undirected weighted graph, a lightest edge crossing a cut belongs to some minimum spanning tree. If it is uniquely lightest across the cut, it belongs to every minimum spanning tree [@ericksonAlgorithms, Minimum Spanning Trees].
 
 Everything rests on these. They are about *which edges must or must not appear*,
 independent of any algorithm.

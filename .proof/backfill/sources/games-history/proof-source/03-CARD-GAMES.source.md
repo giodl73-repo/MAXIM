@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CARD-GAMES.md or promote .proof/backfill/sources/games-history/proof-source/03-CARD-GAMES.source.md after review"
 proof_original: "03-CARD-GAMES.md"
+proof_repair_command: "proof backfill 03-CARD-GAMES.md --output-source .proof/backfill/sources/games-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -124,6 +127,8 @@ DIRECT DESCENDANTS:
 ---
 
 ## Section 2: European Transformation — Suits and Courts
+
+The complete fifty-two-card Cloisters deck uses hunting-themed suits. Its imagery documents a European suit system different from the familiar hearts, diamonds, clubs, and spades [@metCloistersDeck].
 
 ### German Innovation: Stencil Printing
 

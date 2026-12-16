@@ -52,6 +52,8 @@ BRICKLAYING WORKFLOW
 
 ## Bond Patterns
 
+In a half running bond, the vertical joints in each course are offset by half a brick from those in the adjacent courses [@mas-bia-bond].
+
 ### Running Bond (Stretcher Bond)
 
 The most structurally efficient and most common bond. Each unit overlaps the one below by half its length (1/2 bond) or 1/3 of its length (1/3 bond).

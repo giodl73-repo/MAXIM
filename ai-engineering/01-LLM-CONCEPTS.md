@@ -447,6 +447,8 @@ Structured output:
 
 ### RAG — Retrieval-Augmented Generation
 
+Lewis and colleagues combined a pretrained generator with a retrievable document index and compared ways of conditioning generation on retrieved passages. Retrieval makes external material available to the model. Check separately whether the right passage was retrieved and whether the answer follows it [@lewis2020rag, §2].
+
 ```
 RAG Architecture
 =================

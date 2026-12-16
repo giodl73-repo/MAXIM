@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The U.S. Census Bureau counts people living alone as households and distinguishes family households from nonfamily households [@sociology-source-06].
+
 Family is the primary institution of reproduction, socialization, and care — but its form is neither universal nor static. Demography provides the quantitative framework: birth rates, death rates, marriage rates, and their long-run trends tell us about structural change in societies. Sociology asks why those numbers shift and what they mean for inequality, care, and the organization of daily life.
 
 ```

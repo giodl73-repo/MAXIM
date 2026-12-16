@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-CICD.md or promote .proof/backfill/sources/computing-software/proof-source/13-CICD.source.md after review"
 proof_original: "13-CICD.md"
+proof_repair_command: "proof backfill 13-CICD.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 13 — CI/CD Modern
 
 ## The Big Picture
+
+A GitHub Actions workflow can run build and test tools in response to a push [@computing-source-13].
 
 This guide covers GitHub Actions and Azure Pipelines YAML syntax. You built VSTS — the concepts are yours. The delta is syntax and ecosystem.
 

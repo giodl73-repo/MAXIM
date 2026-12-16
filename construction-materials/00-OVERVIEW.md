@@ -414,6 +414,8 @@ MATERIALS EVOLUTION ARC
 
 ## Why Embodied Carbon Now Matters
 
+The RICS framework separates emissions from making and transporting products, constructing the building, using it, and dealing with it at end of life. This makes it possible to see when a material choice changes emissions [@rics-whole-life-carbon, section 2].
+
 ```
 CARBON BUDGET SHIFT: OPERATIONAL vs EMBODIED
 ──────────────────────────────────────────────────────────────────────────────

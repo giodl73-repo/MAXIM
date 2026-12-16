@@ -4,7 +4,7 @@
   "registry_id": "maxim-engineers-inventors-source-corpus",
   "fletches": [
     {
-      "id": "maxim.engineers-inventors.source-corpus.pebble",
+      "id": "maxim.engineers-inventors.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-engineers-inventors-source-corpus",
+          "to": "maxim.engineers-inventors.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-source-corpus.json",
             "module": "engineers-inventors",
+            "guide": "engineers-inventors/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.engineers-inventors.ancient-renaissance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "engineers-inventors",
+            "guide": "engineers-inventors/01-ANCIENT-RENAISSANCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.engineers-inventors.industrial-revolution-engineers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "engineers-inventors",
+            "guide": "engineers-inventors/02-INDUSTRIAL-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.engineers-inventors.electrical-pioneers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "engineers-inventors",
+            "guide": "engineers-inventors/03-ELECTRICAL-PIONEERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.engineers-inventors.transportation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "engineers-inventors",
+            "guide": "engineers-inventors/04-TRANSPORTATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.engineers-inventors.structures-materials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "engineers-inventors",
+            "guide": "engineers-inventors/05-STRUCTURES-MATERIALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.engineers-inventors.computing-hardware.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "engineers-inventors",
+            "guide": "engineers-inventors/06-COMPUTING-HARDWARE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.engineers-inventors.communications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "engineers-inventors",
+            "guide": "engineers-inventors/07-COMMUNICATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.engineers-inventors.aerospace.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "engineers-inventors",
+            "guide": "engineers-inventors/08-AEROSPACE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.engineers-inventors.modern-innovators.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "engineers-inventors",
+            "guide": "engineers-inventors/09-MODERN-INNOVATORS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "engineers-inventors",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
+          "to": "maxim.engineers-inventors.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "engineers-inventors",
             "guide": "engineers-inventors/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.engineers-inventors.overview.pebble",
+      "id": "maxim.engineers-inventors.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.overview.view",
+          "to": "maxim.engineers-inventors.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "engineers-inventors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-overview.json",
-            "module": "engineers-inventors",
+            "guide": "engineers-inventors/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-engineers-inventors-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
+          "to": "maxim.engineers-inventors.ancient-renaissance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "engineers-inventors",
             "guide": "engineers-inventors/01-ANCIENT-RENAISSANCE.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.engineers-inventors.ancient-renaissance.pebble",
+      "id": "maxim.engineers-inventors.ancient-renaissance.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.ancient-renaissance.view",
+          "to": "maxim.engineers-inventors.ancient-renaissance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "engineers-inventors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-ancient-renaissance.json",
-            "module": "engineers-inventors",
+            "guide": "engineers-inventors/01-ANCIENT-RENAISSANCE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-engineers-inventors-ancient-renaissance.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
+          "to": "maxim.engineers-inventors.industrial-revolution-engineers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "engineers-inventors",
             "guide": "engineers-inventors/02-INDUSTRIAL-REVOLUTION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.engineers-inventors.industrial-revolution-engineers.pebble",
+      "id": "maxim.engineers-inventors.industrial-revolution-engineers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.industrial-revolution-engineers.view",
+          "to": "maxim.engineers-inventors.industrial-revolution-engineers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "engineers-inventors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-industrial-revolution-engineers.json",
-            "module": "engineers-inventors",
+            "guide": "engineers-inventors/02-INDUSTRIAL-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-engineers-inventors-industrial-revolution-engineers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
+          "to": "maxim.engineers-inventors.electrical-pioneers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "engineers-inventors",
             "guide": "engineers-inventors/03-ELECTRICAL-PIONEERS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.engineers-inventors.electrical-pioneers.pebble",
+      "id": "maxim.engineers-inventors.electrical-pioneers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.electrical-pioneers.view",
+          "to": "maxim.engineers-inventors.electrical-pioneers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "engineers-inventors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-electrical-pioneers.json",
-            "module": "engineers-inventors",
+            "guide": "engineers-inventors/03-ELECTRICAL-PIONEERS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-engineers-inventors-electrical-pioneers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
+          "to": "maxim.engineers-inventors.transportation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "engineers-inventors",
             "guide": "engineers-inventors/04-TRANSPORTATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.engineers-inventors.transportation.pebble",
+      "id": "maxim.engineers-inventors.transportation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.transportation.view",
+          "to": "maxim.engineers-inventors.transportation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "engineers-inventors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-transportation.json",
-            "module": "engineers-inventors",
+            "guide": "engineers-inventors/04-TRANSPORTATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-engineers-inventors-transportation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
+          "to": "maxim.engineers-inventors.structures-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "engineers-inventors",
             "guide": "engineers-inventors/05-STRUCTURES-MATERIALS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.engineers-inventors.structures-materials.pebble",
+      "id": "maxim.engineers-inventors.structures-materials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.structures-materials.view",
+          "to": "maxim.engineers-inventors.structures-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "engineers-inventors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-structures-materials.json",
-            "module": "engineers-inventors",
+            "guide": "engineers-inventors/05-STRUCTURES-MATERIALS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-engineers-inventors-structures-materials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
+          "to": "maxim.engineers-inventors.computing-hardware.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "engineers-inventors",
             "guide": "engineers-inventors/06-COMPUTING-HARDWARE.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.engineers-inventors.computing-hardware.pebble",
+      "id": "maxim.engineers-inventors.computing-hardware.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.computing-hardware.view",
+          "to": "maxim.engineers-inventors.computing-hardware.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "engineers-inventors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-computing-hardware.json",
-            "module": "engineers-inventors",
+            "guide": "engineers-inventors/06-COMPUTING-HARDWARE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-engineers-inventors-computing-hardware.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
+          "to": "maxim.engineers-inventors.communications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "engineers-inventors",
             "guide": "engineers-inventors/07-COMMUNICATIONS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.engineers-inventors.communications.pebble",
+      "id": "maxim.engineers-inventors.communications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.communications.view",
+          "to": "maxim.engineers-inventors.communications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "engineers-inventors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-communications.json",
-            "module": "engineers-inventors",
+            "guide": "engineers-inventors/07-COMMUNICATIONS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-engineers-inventors-communications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
+          "to": "maxim.engineers-inventors.aerospace.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "engineers-inventors",
             "guide": "engineers-inventors/08-AEROSPACE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.engineers-inventors.aerospace.pebble",
+      "id": "maxim.engineers-inventors.aerospace.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.aerospace.view",
+          "to": "maxim.engineers-inventors.aerospace.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "engineers-inventors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-aerospace.json",
-            "module": "engineers-inventors",
+            "guide": "engineers-inventors/08-AEROSPACE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-engineers-inventors-aerospace.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
+          "to": "maxim.engineers-inventors.modern-innovators.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "engineers-inventors",
             "guide": "engineers-inventors/09-MODERN-INNOVATORS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.engineers-inventors.modern-innovators.pebble",
+      "id": "maxim.engineers-inventors.modern-innovators.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.engineers-inventors.modern-innovators.view",
+          "to": "maxim.engineers-inventors.modern-innovators.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "engineers-inventors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.engineers-inventors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-engineers-inventors-modern-innovators.json",
-            "module": "engineers-inventors",
+            "guide": "engineers-inventors/09-MODERN-INNOVATORS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-engineers-inventors-modern-innovators.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

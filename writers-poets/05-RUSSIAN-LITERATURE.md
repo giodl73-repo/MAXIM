@@ -21,6 +21,8 @@ updated: null
 
 ## The Russian Literary Context
 
+Alexander Pushkin wrote *Eugene Onegin* as a novel in verse [@writers-poets-source-05].
+
 Russian literature develops roughly 100 years later than Western European literature but compresses that development rapidly and produces some of the most significant works in any tradition. The context:
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MDP-FOUNDATIONS.md or promote .proof/backfill/sources/reinforcement-learning/proof-source/01-MDP-FOUNDATIONS.source.md after review"
 proof_original: "01-MDP-FOUNDATIONS.md"
+proof_repair_command: "proof backfill 01-MDP-FOUNDATIONS.md --output-source .proof/backfill/sources/reinforcement-learning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ conditions every algorithm is secretly solving.
 ---
 
 ## The Markov Decision Process
+
+In an MDP, the current state and action determine the conditional distribution of the next state and reward [@sutton-barto-reinforcement].
 
 An MDP is the tuple `(S, A, p, gamma)`:
 

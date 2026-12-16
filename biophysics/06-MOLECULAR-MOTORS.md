@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Tracking individual kinesin molecules showed that motion along a microtubule occurs in discrete steps [@svoboda-kinesin-stepping].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                 MOLECULAR MOTORS LANDSCAPE                               │

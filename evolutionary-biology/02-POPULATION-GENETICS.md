@@ -50,6 +50,8 @@ evolutionary biology.
 
 ## Hardy-Weinberg Equilibrium — Derivation
 
+For two alleles with frequencies p and q, random union of gametes gives expected genotype proportions p², 2pq, and q². The equilibrium model also specifies conditions under which allele frequencies stay constant across generations [@openstaxPopulationEvolution].
+
 Hardy (mathematician) and Weinberg (physician) independently derived this in 1908.
 It is a theorem, not an empirical observation.
 

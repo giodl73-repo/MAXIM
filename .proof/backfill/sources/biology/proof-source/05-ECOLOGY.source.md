@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ECOLOGY.md or promote .proof/backfill/sources/biology/proof-source/05-ECOLOGY.source.md after review"
 proof_original: "05-ECOLOGY.md"
+proof_repair_command: "proof backfill 05-ECOLOGY.md --output-source .proof/backfill/sources/biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -234,6 +237,10 @@ FOOD WEB STRUCTURE:
 ---
 
 ## Biogeochemical Cycles
+
+Matter can cycle through an ecosystem. Energy flows through food webs,
+with only part of the energy at one trophic level available to the next
+[@openstaxBioEnergyFlow].
 
 ```
 CARBON CYCLE:

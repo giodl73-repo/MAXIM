@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Sociologists study interactions among people as well as the patterns and institutions that organize societies [@sociology-source-00].
+
 Sociology is the systematic study of **social structure and collective behavior** — patterns, institutions, and forces that shape human action at the group level. The fundamental claim: individual behavior cannot be fully explained without the social context that produces it.
 
 ```

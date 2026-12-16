@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 115,
+      "line": 117,
       "heading_context": "## Hygiene: Spans Carry Expansion History",
       "confidence": "candidate",
       "text": "caller source token                 macro-generated token\n+----------------------+            +----------------------+\n| ident: tmp           |            | ident: tmp           |\n| span: caller ctxt    |            | span: expansion ctxt |\n+----------------------+            +----------------------+\n          |                                      |\n          +------------------+-------------------+\n                             v\n                   resolver compares names plus context,\n                   not spelling alone",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 130,
+      "line": 132,
       "heading_context": "## Hygiene: Spans Carry Expansion History",
       "confidence": "candidate",
       "text": "macro_rules! make_tmp {\n    () => {{\n        let tmp = 1;\n        tmp\n    }};\n}\n\nfn main() {\n    let tmp = 40;\n    let x = make_tmp!() + tmp; // 41; macro-local `tmp` is distinct\n}",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 169,
+      "line": 171,
       "heading_context": "## Name Resolution: Modules, Imports, and Namespaces",
       "confidence": "candidate",
       "text": "+-------------------+        +-------------------+        +-------------------+\n|module declarations| -----> | import graph      | -----> | path bindings     |\n|expansion adds defs| <----- | use / glob / pub  |        | DefId/Res records |\n+-------------------+        +-------------------+        +-------------------+",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 239,
+      "line": 241,
       "heading_context": "# Cargo visibility into host/target units, including proc macros.",
       "confidence": "candidate",
       "text": "pub mod api {\n    pub struct Widget;\n}\n\npub use crate::api::Widget;\n\nmacro_rules! make_widget {\n    () => { Widget };\n}\n\nfn f() -> Widget {\n    make_widget!()\n}",

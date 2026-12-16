@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Inverse dynamics computes the joint forces and torques required for a specified motion [@robotics-source-02].
+
 Kinematics ignores forces. Dynamics answers: what joint torques produce a desired motion?
 This is the physics layer that sits between the control law and the actuators.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-POSTWAR-CONTEMPORARY.md or promote .proof/backfill/sources/art-history/proof-source/09-POSTWAR-CONTEMPORARY.source.md after review"
 proof_original: "09-POSTWAR-CONTEMPORARY.md"
+proof_repair_command: "proof backfill 09-POSTWAR-CONTEMPORARY.md --output-source .proof/backfill/sources/art-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ POSTWAR ART: SEQUENCE AND LOGIC
 ---
 
 ## Pop Art (1956–1970)
+
+Warhol's *Campbell's Soup Cans* comprises 32 canvases, one for each soup variety represented in the series. The repeated format makes the changing labels legible as differences within a familiar commercial image [@momaCampbellsSoup].
 
 ### The Context: Consumer Culture and Mass Media
 

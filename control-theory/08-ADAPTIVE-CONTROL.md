@@ -56,6 +56,8 @@ updated: null
 
 ## Model Reference Adaptive Control (MRAC)
 
+Model reference adaptive control specifies the desired response through a reference model. The adaptation law uses the tracking error between the plant and reference model to update controller parameters [@mit-mrac].
+
 ### Setup
 
 ```

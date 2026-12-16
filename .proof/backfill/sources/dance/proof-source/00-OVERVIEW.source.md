@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/dance/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/dance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -199,6 +202,8 @@ NYCB aesthetic                        |
 ---
 
 ## Dance Notation Systems
+
+Labanotation uses a staff to record movement. A symbol’s form, placement, and length can identify its direction, level, body part, and duration [@dnb-labanotation-fundamentals].
 
 Notation is to dance what musical score is to music -- a **formal language** encoding movement in two dimensions. Labanotation has an alphabet (symbols for body parts, directions, durations), syntax rules (symbol placement on the staff determines timing and body part), and compositional closure. Eshkol-Wachman notation is a coordinate-based formal specification language — body segments as vectors, movements as angular changes in a spherical coordinate frame. Any engineer from formal language theory maps "notation system" to "formal grammar with defined semantics" immediately.
 

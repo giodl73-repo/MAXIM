@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-REPRODUCTIVE.md or promote .proof/backfill/sources/human-biology/proof-source/09-REPRODUCTIVE.source.md after review"
 proof_original: "09-REPRODUCTIVE.md"
+proof_repair_command: "proof backfill 09-REPRODUCTIVE.md --output-source .proof/backfill/sources/human-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Reproductive System
 
 ## The Big Picture
+
+Meiosis reduces chromosome number during the production of gametes. A typical mature human gamete carries one set of 23 chromosomes [@openstax-ap-27-1-anatomy-and-physiology-of-the-testicular-reproductive-system].
 
 ```
 REPRODUCTIVE SYSTEM: Gametogenesis + Hormonal signaling + Fertilization + Development

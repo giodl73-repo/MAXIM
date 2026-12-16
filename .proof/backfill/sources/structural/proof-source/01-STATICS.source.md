@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-STATICS.md or promote .proof/backfill/sources/structural/proof-source/01-STATICS.source.md after review"
 proof_original: "01-STATICS.md"
+proof_repair_command: "proof backfill 01-STATICS.md --output-source .proof/backfill/sources/structural/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 01 — Engineering Statics
 
 ## The Big Picture
+
+Static equilibrium requires both the net force and the net moment on a rigid body to be zero [@structural-source-01].
 
 ### Equilibrium, Free Bodies, Trusses, Frames, Distributed Loads
 

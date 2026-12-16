@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 85,
+      "line": 87,
       "heading_context": "## Layer 2 — The Binomial Theorem",
       "confidence": "candidate",
       "text": "              n\n   (x + y)^n = SUM  C(n,k) x^k y^(n-k)\n             k=0\n\n   PROOF (combinatorial):  expanding the product of n factors (x+y),\n   each term picks x or y from each factor. A term with exactly k\n   x's appears once per k-subset of the n factors => C(n,k) copies of\n   x^k y^(n-k).  No algebra needed; just the rule of product + counting.",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 133,
+      "line": 135,
       "heading_context": "### The identity catalog",
       "confidence": "candidate",
       "text": "+----------------------------------------------------------------------+\n|  IDENTITY            STATEMENT                  PROOF IDEA           |\n+----------------------------------------------------------------------+\n|  Symmetry      C(n,k) = C(n,n-k)               complement the subset |\n|  Pascal        C(n,k)=C(n-1,k-1)+C(n-1,k)      condition on elt n    |\n|  Absorption    k C(n,k) = n C(n-1,k-1)         pick subset + a       |\n|                                                \"leader\" two ways     |\n|  Trinomial     C(n,k)C(k,j)=C(n,j)C(n-j,k-j)   subset-of-subset      |\n|  Hockey stick  SUM_{i=k}^n C(i,k)=C(n+1,k+1)   condition on max elt  |\n|  Vandermonde   SUM_j C(m,j)C(n,k-j)=C(m+n,k)   split set into m,n    |\n|  Row sum       SUM_k C(n,k) = 2^n              all subsets           |\n+----------------------------------------------------------------------+",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 161,
+      "line": 163,
       "heading_context": "### Vandermonde's identity (the most useful)",
       "confidence": "candidate",
       "text": "just `(1+x)^m (1+x)^n = (1+x)^{m+n}` read coefficient-by-coefficient (`03`).",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 185,
+      "line": 187,
       "heading_context": "## Layer 4 — Multinomial Coefficients",
       "confidence": "candidate",
       "text": "   MULTINOMIAL COEFFICIENT\n                    n!\n   C(n; k1,...,km)= -----------------   ,   k1 + ... + km = n\n                    k1! k2! ... km!\n\n   = # of ways to partition n distinct items into labeled groups\n     of sizes k1, k2, ..., km\n   = # of distinct arrangements of a multiset with ki copies of symbol i\n\n   MULTINOMIAL THEOREM\n   (x1 + ... + xm)^n = SUM_{k1+...+km=n} C(n; k1,...,km) x1^k1 ... xm^km",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "chart_like",
-      "line": 260,
+      "line": 262,
       "heading_context": "### \"When is an identity easier to prove combinatorially vs algebraically?\"",
       "confidence": "candidate",
       "text": "### \"C(n,k) when k > n, or k < 0?\"",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 271,
+      "line": 273,
       "heading_context": "### \"Is Vandermonde the same as the binomial theorem?\"",
       "confidence": "candidate",
       "text": "`(1+x)^m(1+x)^n = (1+x)^{m+n}`. Most binomial-sum identities are \"read off a",

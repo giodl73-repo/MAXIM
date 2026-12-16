@@ -59,6 +59,8 @@ Social control theory asks the opposite question from strain theory: not "why do
 
 ## Hirschi's Social Bond Theory (1969)
 
+Hirschi’s theory identifies attachment, commitment, involvement, and belief as four elements of the social bond [@jstor-social-control-delinquency].
+
 *Causes of Delinquency* is the foundational text. Hirschi surveyed 4,000 California teenagers and showed that delinquency was inversely related to bonds to conventional society.
 
 ### The Four Bonds

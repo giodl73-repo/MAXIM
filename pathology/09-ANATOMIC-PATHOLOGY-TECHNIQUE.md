@@ -75,6 +75,8 @@ personal-specimen interpretation, never forensic/legal advice.*
 
 ## The Big Picture: The Slide Is a Lossy, Irreversible Compile of the Specimen
 
+In routine surgical pathology, paraffin-embedded tissue can be cut into thin sections and mounted on glass slides for microscopy [@pathology-source-09].
+
 The novice mental model is "cut a piece, put it on glass, look at it." The expert model is
 a **staged, lossy, largely irreversible compilation**: a large three-dimensional biological
 object is transformed through a pipeline of steps, each of which *preserves* some

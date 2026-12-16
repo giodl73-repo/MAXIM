@@ -4,7 +4,7 @@
   "registry_id": "maxim-history-of-science-source-corpus",
   "fletches": [
     {
-      "id": "maxim.history-of-science.source-corpus.pebble",
+      "id": "maxim.history-of-science.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-history-of-science-source-corpus",
+          "to": "maxim.history-of-science.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-source-corpus.json",
             "module": "history-of-science",
+            "guide": "history-of-science/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.history-of-science.ancient-natural-philosophy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "history-of-science",
+            "guide": "history-of-science/01-ANCIENT-NATURAL-PHILOSOPHY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.history-of-science.islamic-golden-age.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "history-of-science",
+            "guide": "history-of-science/02-ISLAMIC-GOLDEN-AGE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.history-of-science.scientific-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "history-of-science",
+            "guide": "history-of-science/03-SCIENTIFIC-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.history-of-science.chemistry-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "history-of-science",
+            "guide": "history-of-science/04-CHEMISTRY-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.history-of-science.physics-19th-century.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "history-of-science",
+            "guide": "history-of-science/05-PHYSICS-19TH-CENTURY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.history-of-science.relativity-quantum-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "history-of-science",
+            "guide": "history-of-science/06-RELATIVITY-QUANTUM-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.history-of-science.biology-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "history-of-science",
+            "guide": "history-of-science/07-BIOLOGY-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.history-of-science.big-science.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "history-of-science",
+            "guide": "history-of-science/08-BIG-SCIENCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.history-of-science.contemporary-science.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "history-of-science",
+            "guide": "history-of-science/09-CONTEMPORARY-SCIENCE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "history-of-science",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.source-corpus.pebble",
+          "to": "maxim.history-of-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "history-of-science",
             "guide": "history-of-science/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.history-of-science.overview.pebble",
+      "id": "maxim.history-of-science.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.overview.view",
+          "to": "maxim.history-of-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "history-of-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.history-of-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-overview.json",
-            "module": "history-of-science",
+            "guide": "history-of-science/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-history-of-science-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.source-corpus.pebble",
+          "to": "maxim.history-of-science.ancient-natural-philosophy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "history-of-science",
             "guide": "history-of-science/01-ANCIENT-NATURAL-PHILOSOPHY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.history-of-science.ancient-natural-philosophy.pebble",
+      "id": "maxim.history-of-science.ancient-natural-philosophy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.ancient-natural-philosophy.view",
+          "to": "maxim.history-of-science.ancient-natural-philosophy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "history-of-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.history-of-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-ancient-natural-philosophy.json",
-            "module": "history-of-science",
+            "guide": "history-of-science/01-ANCIENT-NATURAL-PHILOSOPHY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-history-of-science-ancient-natural-philosophy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.source-corpus.pebble",
+          "to": "maxim.history-of-science.islamic-golden-age.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "history-of-science",
             "guide": "history-of-science/02-ISLAMIC-GOLDEN-AGE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.history-of-science.islamic-golden-age.pebble",
+      "id": "maxim.history-of-science.islamic-golden-age.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.islamic-golden-age.view",
+          "to": "maxim.history-of-science.islamic-golden-age.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "history-of-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.history-of-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-islamic-golden-age.json",
-            "module": "history-of-science",
+            "guide": "history-of-science/02-ISLAMIC-GOLDEN-AGE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-history-of-science-islamic-golden-age.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.source-corpus.pebble",
+          "to": "maxim.history-of-science.scientific-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "history-of-science",
             "guide": "history-of-science/03-SCIENTIFIC-REVOLUTION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.history-of-science.scientific-revolution.pebble",
+      "id": "maxim.history-of-science.scientific-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.scientific-revolution.view",
+          "to": "maxim.history-of-science.scientific-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "history-of-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.history-of-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-scientific-revolution.json",
-            "module": "history-of-science",
+            "guide": "history-of-science/03-SCIENTIFIC-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-history-of-science-scientific-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.source-corpus.pebble",
+          "to": "maxim.history-of-science.chemistry-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "history-of-science",
             "guide": "history-of-science/04-CHEMISTRY-REVOLUTION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.history-of-science.chemistry-revolution.pebble",
+      "id": "maxim.history-of-science.chemistry-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.chemistry-revolution.view",
+          "to": "maxim.history-of-science.chemistry-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "history-of-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.history-of-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-chemistry-revolution.json",
-            "module": "history-of-science",
+            "guide": "history-of-science/04-CHEMISTRY-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-history-of-science-chemistry-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.source-corpus.pebble",
+          "to": "maxim.history-of-science.physics-19th-century.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "history-of-science",
             "guide": "history-of-science/05-PHYSICS-19TH-CENTURY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.history-of-science.physics-19th-century.pebble",
+      "id": "maxim.history-of-science.physics-19th-century.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.physics-19th-century.view",
+          "to": "maxim.history-of-science.physics-19th-century.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "history-of-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.history-of-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-physics-19th-century.json",
-            "module": "history-of-science",
+            "guide": "history-of-science/05-PHYSICS-19TH-CENTURY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-history-of-science-physics-19th-century.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.source-corpus.pebble",
+          "to": "maxim.history-of-science.relativity-quantum-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "history-of-science",
             "guide": "history-of-science/06-RELATIVITY-QUANTUM-REVOLUTION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.history-of-science.relativity-quantum-revolution.pebble",
+      "id": "maxim.history-of-science.relativity-quantum-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.relativity-quantum-revolution.view",
+          "to": "maxim.history-of-science.relativity-quantum-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "history-of-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.history-of-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-relativity-quantum-revolution.json",
-            "module": "history-of-science",
+            "guide": "history-of-science/06-RELATIVITY-QUANTUM-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-history-of-science-relativity-quantum-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.source-corpus.pebble",
+          "to": "maxim.history-of-science.biology-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "history-of-science",
             "guide": "history-of-science/07-BIOLOGY-REVOLUTION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.history-of-science.biology-revolution.pebble",
+      "id": "maxim.history-of-science.biology-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.biology-revolution.view",
+          "to": "maxim.history-of-science.biology-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "history-of-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.history-of-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-biology-revolution.json",
-            "module": "history-of-science",
+            "guide": "history-of-science/07-BIOLOGY-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-history-of-science-biology-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.source-corpus.pebble",
+          "to": "maxim.history-of-science.big-science.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "history-of-science",
             "guide": "history-of-science/08-BIG-SCIENCE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.history-of-science.big-science.pebble",
+      "id": "maxim.history-of-science.big-science.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.big-science.view",
+          "to": "maxim.history-of-science.big-science.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "history-of-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.history-of-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-big-science.json",
-            "module": "history-of-science",
+            "guide": "history-of-science/08-BIG-SCIENCE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-history-of-science-big-science.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.source-corpus.pebble",
+          "to": "maxim.history-of-science.contemporary-science.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "history-of-science",
             "guide": "history-of-science/09-CONTEMPORARY-SCIENCE.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.history-of-science.contemporary-science.pebble",
+      "id": "maxim.history-of-science.contemporary-science.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.history-of-science.contemporary-science.view",
+          "to": "maxim.history-of-science.contemporary-science.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "history-of-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.history-of-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-history-of-science-contemporary-science.json",
-            "module": "history-of-science",
+            "guide": "history-of-science/09-CONTEMPORARY-SCIENCE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-history-of-science-contemporary-science.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -42,6 +42,8 @@ Colonialism         Easily destroyed, replanted Groves = generational wealth
 
 ## Olive (*Olea europaea*): Mediterranean Civilization Anchor
 
+The common olive is a Mediterranean evergreen grown for its fruit, which ripens from green to black [@rhs-common-olive].
+
 ### Domestication and Biology
 
 ```

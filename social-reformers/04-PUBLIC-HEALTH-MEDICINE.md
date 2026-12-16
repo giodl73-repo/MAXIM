@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Florence Nightingale used statistics and diagrams to show that disease killed more British soldiers in the Crimean War than battlefield injuries did [@social-reformers-source-04].
+
 ```
   PUBLIC HEALTH REFORM: DATA, INSTITUTIONS, AND RESISTANCE
   ==========================================================

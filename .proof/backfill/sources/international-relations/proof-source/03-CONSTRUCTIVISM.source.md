@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CONSTRUCTIVISM.md or promote .proof/backfill/sources/international-relations/proof-source/03-CONSTRUCTIVISM.source.md after review"
 proof_original: "03-CONSTRUCTIVISM.md"
+proof_repair_command: "proof backfill 03-CONSTRUCTIVISM.md --output-source .proof/backfill/sources/international-relations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ CONSTRUCTIVISM — CORE CLAIMS
 ---
 
 ## Wendt: Anarchy Is What States Make of It
+
+Wendt treats self-help as an institution produced through interaction among states [@ir-wendt-anarchy].
 
 Alexander Wendt ("Anarchy Is What States Make of It," *International Organization*, 1992; *Social Theory of International Politics*, 1999) is the central constructivist text.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DIRECT-METHODS.md or promote .proof/backfill/sources/variational-calculus/proof-source/07-DIRECT-METHODS.source.md after review"
 proof_original: "07-DIRECT-METHODS.md"
+proof_repair_command: "proof backfill 07-DIRECT-METHODS.md --output-source .proof/backfill/sources/variational-calculus/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -177,6 +180,11 @@ Sobolev spaces provide the natural habitat for variational problems:
 ---
 
 ## The Fundamental Theorem of Direct Methods
+
+The direct method extracts a convergent subsequence from a minimizing
+sequence, checks that its limit remains admissible, and uses lower
+semicontinuity to show that the limit attains the infimum
+[@struweVariationalDirectMethod, §1.1].
 
 ```
   THEOREM: J[u] has a minimizer on V = {u ∈ W^{1,p}: u|_{∂Ω} = g} if:

@@ -4,7 +4,7 @@
   "registry_id": "maxim-artists-architects-source-corpus",
   "fletches": [
     {
-      "id": "maxim.artists-architects.source-corpus.pebble",
+      "id": "maxim.artists-architects.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-artists-architects-source-corpus",
+          "to": "maxim.artists-architects.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-source-corpus.json",
             "module": "artists-architects",
+            "guide": "artists-architects/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.artists-architects.renaissance-masters.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "artists-architects",
+            "guide": "artists-architects/01-RENAISSANCE-MASTERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.artists-architects.baroque-dutch.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "artists-architects",
+            "guide": "artists-architects/02-BAROQUE-DUTCH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.artists-architects.18th-19th-century.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "artists-architects",
+            "guide": "artists-architects/03-18TH-19TH-CENTURY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.artists-architects.04-impressionism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "artists-architects",
+            "guide": "artists-architects/04-IMPRESSIONISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.artists-architects.post-impressionism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "artists-architects",
+            "guide": "artists-architects/05-POST-IMPRESSIONISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.artists-architects.modern-art.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "artists-architects",
+            "guide": "artists-architects/06-MODERN-ART.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.artists-architects.classical-architecture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "artists-architects",
+            "guide": "artists-architects/07-CLASSICAL-ARCHITECTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.artists-architects.modern-architecture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "artists-architects",
+            "guide": "artists-architects/08-MODERN-ARCHITECTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.artists-architects.contemporary.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "artists-architects",
+            "guide": "artists-architects/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "artists-architects",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.source-corpus.pebble",
+          "to": "maxim.artists-architects.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "artists-architects",
             "guide": "artists-architects/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.artists-architects.overview.pebble",
+      "id": "maxim.artists-architects.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.overview.view",
+          "to": "maxim.artists-architects.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "artists-architects",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.artists-architects.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-overview.json",
-            "module": "artists-architects",
+            "guide": "artists-architects/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-artists-architects-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.source-corpus.pebble",
+          "to": "maxim.artists-architects.renaissance-masters.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "artists-architects",
             "guide": "artists-architects/01-RENAISSANCE-MASTERS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.artists-architects.renaissance-masters.pebble",
+      "id": "maxim.artists-architects.renaissance-masters.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.renaissance-masters.view",
+          "to": "maxim.artists-architects.renaissance-masters.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "artists-architects",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.artists-architects.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-renaissance-masters.json",
-            "module": "artists-architects",
+            "guide": "artists-architects/01-RENAISSANCE-MASTERS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-artists-architects-renaissance-masters.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.source-corpus.pebble",
+          "to": "maxim.artists-architects.baroque-dutch.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "artists-architects",
             "guide": "artists-architects/02-BAROQUE-DUTCH.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.artists-architects.baroque-dutch.pebble",
+      "id": "maxim.artists-architects.baroque-dutch.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.baroque-dutch.view",
+          "to": "maxim.artists-architects.baroque-dutch.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "artists-architects",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.artists-architects.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-baroque-dutch.json",
-            "module": "artists-architects",
+            "guide": "artists-architects/02-BAROQUE-DUTCH.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-artists-architects-baroque-dutch.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.source-corpus.pebble",
+          "to": "maxim.artists-architects.18th-19th-century.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "artists-architects",
             "guide": "artists-architects/03-18TH-19TH-CENTURY.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.artists-architects.18th-19th-century.pebble",
+      "id": "maxim.artists-architects.18th-19th-century.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.18th-19th-century.view",
+          "to": "maxim.artists-architects.18th-19th-century.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "artists-architects",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.artists-architects.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-18th-19th-century.json",
-            "module": "artists-architects",
+            "guide": "artists-architects/03-18TH-19TH-CENTURY.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-artists-architects-18th-19th-century.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.source-corpus.pebble",
+          "to": "maxim.artists-architects.04-impressionism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "artists-architects",
             "guide": "artists-architects/04-IMPRESSIONISM.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.artists-architects.04-impressionism.pebble",
+      "id": "maxim.artists-architects.04-impressionism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.04-impressionism.view",
+          "to": "maxim.artists-architects.04-impressionism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "artists-architects",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.artists-architects.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-04-impressionism.json",
-            "module": "artists-architects",
+            "guide": "artists-architects/04-IMPRESSIONISM.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-artists-architects-04-impressionism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.source-corpus.pebble",
+          "to": "maxim.artists-architects.post-impressionism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "artists-architects",
             "guide": "artists-architects/05-POST-IMPRESSIONISM.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.artists-architects.post-impressionism.pebble",
+      "id": "maxim.artists-architects.post-impressionism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.post-impressionism.view",
+          "to": "maxim.artists-architects.post-impressionism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "artists-architects",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.artists-architects.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-post-impressionism.json",
-            "module": "artists-architects",
+            "guide": "artists-architects/05-POST-IMPRESSIONISM.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-artists-architects-post-impressionism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.source-corpus.pebble",
+          "to": "maxim.artists-architects.modern-art.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "artists-architects",
             "guide": "artists-architects/06-MODERN-ART.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.artists-architects.modern-art.pebble",
+      "id": "maxim.artists-architects.modern-art.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.modern-art.view",
+          "to": "maxim.artists-architects.modern-art.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "artists-architects",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.artists-architects.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-modern-art.json",
-            "module": "artists-architects",
+            "guide": "artists-architects/06-MODERN-ART.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-artists-architects-modern-art.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.source-corpus.pebble",
+          "to": "maxim.artists-architects.classical-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "artists-architects",
             "guide": "artists-architects/07-CLASSICAL-ARCHITECTURE.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.artists-architects.classical-architecture.pebble",
+      "id": "maxim.artists-architects.classical-architecture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.classical-architecture.view",
+          "to": "maxim.artists-architects.classical-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "artists-architects",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.artists-architects.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-classical-architecture.json",
-            "module": "artists-architects",
+            "guide": "artists-architects/07-CLASSICAL-ARCHITECTURE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-artists-architects-classical-architecture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.source-corpus.pebble",
+          "to": "maxim.artists-architects.modern-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "artists-architects",
             "guide": "artists-architects/08-MODERN-ARCHITECTURE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.artists-architects.modern-architecture.pebble",
+      "id": "maxim.artists-architects.modern-architecture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.modern-architecture.view",
+          "to": "maxim.artists-architects.modern-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "artists-architects",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.artists-architects.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-modern-architecture.json",
-            "module": "artists-architects",
+            "guide": "artists-architects/08-MODERN-ARCHITECTURE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-artists-architects-modern-architecture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.source-corpus.pebble",
+          "to": "maxim.artists-architects.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "artists-architects",
             "guide": "artists-architects/09-CONTEMPORARY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.artists-architects.contemporary.pebble",
+      "id": "maxim.artists-architects.contemporary.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.artists-architects.contemporary.view",
+          "to": "maxim.artists-architects.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "artists-architects",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.artists-architects.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-artists-architects-contemporary.json",
-            "module": "artists-architects",
+            "guide": "artists-architects/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-artists-architects-contemporary.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

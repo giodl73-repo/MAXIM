@@ -29,27 +29,7 @@ hierarchically delegated, aggressively cached key-value store that answers tens
 of trillions of queries a day — and it does it with a tree of authority where no
 single organization holds the whole database.
 
-```
-                       THE DNS HIERARCHY (a delegated tree)
-                                  . (root)
-                                  |  managed by 13 root server "letters"
-                                  |  (a..m), each an ANYCAST cluster
-            +---------------------+---------------------+
-            |                     |                     |
-          .com (TLD)            .org                  .uk
-          managed by            managed by            managed by
-          a registry            a registry            a registry
-            |
-        example.com (authoritative zone)
-          managed by example's own/hosted nameservers
-            |
-        +---+---------+-----------+
-        |             |           |
-      www.          api.         mail.    <- records live in the zone
-
-   DELEGATION: each level only knows WHO to ask next, not the final answer.
-   "Ask the root who runs .com; ask .com who runs example.com; ask THEM."
-```
+The root zone delegates top-level domains such as `.com`, `.org`, and `.uk`. The `.com` servers can refer a resolver to the authoritative servers for `example.com`. Those servers hold records for names such as `www.example.com`, `api.example.com`, and `mail.example.com`.
 
 The defining property is **delegation**: each level of the tree doesn't hold the
 answer, it holds a *referral* to the nameserver one level down. Resolution walks
@@ -66,6 +46,8 @@ reach the authoritative servers at all.
 ---
 
 ## The Resolution Walk
+
+A recursive DNS resolver can follow referrals from name servers to find an answer and cache it according to its time to live [@net-rfc1034].
 
 Two kinds of query exist, and the difference is the heart of how DNS scales. Your
 machine sends a **recursive** query to a resolver ("get me the final answer");
@@ -206,24 +188,11 @@ reappears as the core CDN/edge mechanism in 08.
 Classic DNS is **plaintext over UDP/53** — anyone on the path can see (and tamper
 with) your queries. Two protocols encrypt it, both using TLS (06):
 
-```
-   PLAINTEXT DNS (UDP/53)
-     query "example.com" visible to your ISP, Wi-Fi operator, anyone on path.
-
-   DoT — DNS over TLS (RFC 7858)
-     +-------------------------------+
-     | DNS query wrapped in TLS      |   dedicated port 853 (TCP)
-     +-------------------------------+   network operators CAN see it's DNS
-     | TLS                           |   (distinct port) but not the content
-     +-------------------------------+
-
-   DoH — DNS over HTTPS (RFC 8484)
-     +-------------------------------+
-     | DNS query as an HTTPS request |   port 443, looks like normal web
-     +-------------------------------+   traffic -> harder to block or even
-     | HTTPS / TLS                   |   distinguish from other HTTPS
-     +-------------------------------+
-```
+| Transport | What is visible on path |
+| --- | --- |
+| Plaintext DNS | Query and response content |
+| DNS over TLS (DoT) | The encrypted connection, commonly on TCP port 853 |
+| DNS over HTTPS (DoH) | The HTTPS connection, commonly on port 443 |
 
 | | DoT | DoH |
 |---|---|---|

@@ -331,6 +331,8 @@ intumescent collar or sleeve that clamps pipe, collapses it as pipe burns away.
 
 ## 8. Joint Design and Application
 
+ASTM C1193 describes how sealant selection, joint design, backing materials, substrate preparation, and installation affect the performance of sealed joints [@astm-c1193-09, scope].
+
 ### Geometry: The 2:1 Width-to-Depth Rule
 
 ```

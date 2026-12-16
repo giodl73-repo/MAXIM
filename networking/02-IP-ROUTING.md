@@ -65,6 +65,8 @@ Keeping these two scopes separate is the key mental model of the entire layer.
 
 ## IPv4 Addressing
 
+CIDR writes an IPv4 network prefix as an address followed by a slash and the number of significant leading bits [@net-rfc4632].
+
 An **IPv4** address is **32 bits**, written as four dotted decimal octets:
 `192.168.1.10`. That gives **~4.29 billion** (2^32) addresses — which the
 Internet exhausted, driving NAT (07) and IPv6.

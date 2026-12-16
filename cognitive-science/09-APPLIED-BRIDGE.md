@@ -194,6 +194,8 @@ A framework for modeling user task performance:
 
 ## Learning Science — What Actually Works
 
+Dunlosky and colleagues rated practice testing and distributed practice as high-utility techniques, based on evidence across learners, study materials, and ways of measuring learning [@dunlosky-learning-techniques].
+
 These findings have survived the replication crisis and have large effect sizes.
 
 ### Spacing Effect (Distributed Practice)

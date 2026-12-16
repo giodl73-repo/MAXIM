@@ -69,6 +69,8 @@ others); compilers run them in a target-tuned order with cleanup passes between.
 
 ## Instruction Selection
 
+LLVM’s SelectionDAG path represents operations and dependencies in a graph, legalizes unsupported types and operations, and selects target instructions. LLVM also provides the GlobalISel framework [@llvm-codegen].
+
 Map IR operations onto target instructions. The catch: real ISAs have complex
 instructions that implement *several* IR ops at once (`lea`, fused multiply-add,
 addressing modes), so the goal is to **cover the IR with the cheapest set of tiles.**

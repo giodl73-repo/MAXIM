@@ -4,7 +4,7 @@
   "registry_id": "maxim-biophysics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.biophysics.source-corpus.pebble",
+      "id": "maxim.biophysics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-biophysics-source-corpus",
+          "to": "maxim.biophysics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-source-corpus.json",
             "module": "biophysics",
+            "guide": "biophysics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biophysics.thermodynamics-bio.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biophysics",
+            "guide": "biophysics/01-THERMODYNAMICS-BIO.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biophysics.protein-folding.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biophysics",
+            "guide": "biophysics/02-PROTEIN-FOLDING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biophysics.structural-methods.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biophysics",
+            "guide": "biophysics/03-STRUCTURAL-METHODS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biophysics.membrane-biophysics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biophysics",
+            "guide": "biophysics/04-MEMBRANE-BIOPHYSICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biophysics.hodgkin-huxley.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biophysics",
+            "guide": "biophysics/05-HODGKIN-HUXLEY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biophysics.molecular-motors.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biophysics",
+            "guide": "biophysics/06-MOLECULAR-MOTORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biophysics.single-molecule.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biophysics",
+            "guide": "biophysics/07-SINGLE-MOLECULE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biophysics.stochastic-bio.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biophysics",
+            "guide": "biophysics/08-STOCHASTIC-BIO.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biophysics.alphafold-era.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biophysics",
+            "guide": "biophysics/09-ALPHAFOLD-ERA.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "biophysics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.source-corpus.pebble",
+          "to": "maxim.biophysics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biophysics",
             "guide": "biophysics/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.biophysics.overview.pebble",
+      "id": "maxim.biophysics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.overview.view",
+          "to": "maxim.biophysics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biophysics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biophysics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-overview.json",
-            "module": "biophysics",
+            "guide": "biophysics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biophysics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.source-corpus.pebble",
+          "to": "maxim.biophysics.thermodynamics-bio.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biophysics",
             "guide": "biophysics/01-THERMODYNAMICS-BIO.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.biophysics.thermodynamics-bio.pebble",
+      "id": "maxim.biophysics.thermodynamics-bio.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.thermodynamics-bio.view",
+          "to": "maxim.biophysics.thermodynamics-bio.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biophysics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biophysics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-thermodynamics-bio.json",
-            "module": "biophysics",
+            "guide": "biophysics/01-THERMODYNAMICS-BIO.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biophysics-thermodynamics-bio.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.source-corpus.pebble",
+          "to": "maxim.biophysics.protein-folding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biophysics",
             "guide": "biophysics/02-PROTEIN-FOLDING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.biophysics.protein-folding.pebble",
+      "id": "maxim.biophysics.protein-folding.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.protein-folding.view",
+          "to": "maxim.biophysics.protein-folding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biophysics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biophysics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-protein-folding.json",
-            "module": "biophysics",
+            "guide": "biophysics/02-PROTEIN-FOLDING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biophysics-protein-folding.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.source-corpus.pebble",
+          "to": "maxim.biophysics.structural-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biophysics",
             "guide": "biophysics/03-STRUCTURAL-METHODS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.biophysics.structural-methods.pebble",
+      "id": "maxim.biophysics.structural-methods.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.structural-methods.view",
+          "to": "maxim.biophysics.structural-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biophysics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biophysics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-structural-methods.json",
-            "module": "biophysics",
+            "guide": "biophysics/03-STRUCTURAL-METHODS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biophysics-structural-methods.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.source-corpus.pebble",
+          "to": "maxim.biophysics.membrane-biophysics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biophysics",
             "guide": "biophysics/04-MEMBRANE-BIOPHYSICS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.biophysics.membrane-biophysics.pebble",
+      "id": "maxim.biophysics.membrane-biophysics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.membrane-biophysics.view",
+          "to": "maxim.biophysics.membrane-biophysics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biophysics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biophysics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-membrane-biophysics.json",
-            "module": "biophysics",
+            "guide": "biophysics/04-MEMBRANE-BIOPHYSICS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biophysics-membrane-biophysics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.source-corpus.pebble",
+          "to": "maxim.biophysics.hodgkin-huxley.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biophysics",
             "guide": "biophysics/05-HODGKIN-HUXLEY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.biophysics.hodgkin-huxley.pebble",
+      "id": "maxim.biophysics.hodgkin-huxley.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.hodgkin-huxley.view",
+          "to": "maxim.biophysics.hodgkin-huxley.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biophysics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biophysics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-hodgkin-huxley.json",
-            "module": "biophysics",
+            "guide": "biophysics/05-HODGKIN-HUXLEY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biophysics-hodgkin-huxley.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.source-corpus.pebble",
+          "to": "maxim.biophysics.molecular-motors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biophysics",
             "guide": "biophysics/06-MOLECULAR-MOTORS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.biophysics.molecular-motors.pebble",
+      "id": "maxim.biophysics.molecular-motors.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.molecular-motors.view",
+          "to": "maxim.biophysics.molecular-motors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biophysics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biophysics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-molecular-motors.json",
-            "module": "biophysics",
+            "guide": "biophysics/06-MOLECULAR-MOTORS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biophysics-molecular-motors.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.source-corpus.pebble",
+          "to": "maxim.biophysics.single-molecule.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biophysics",
             "guide": "biophysics/07-SINGLE-MOLECULE.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.biophysics.single-molecule.pebble",
+      "id": "maxim.biophysics.single-molecule.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.single-molecule.view",
+          "to": "maxim.biophysics.single-molecule.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biophysics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biophysics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-single-molecule.json",
-            "module": "biophysics",
+            "guide": "biophysics/07-SINGLE-MOLECULE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biophysics-single-molecule.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.source-corpus.pebble",
+          "to": "maxim.biophysics.stochastic-bio.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biophysics",
             "guide": "biophysics/08-STOCHASTIC-BIO.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.biophysics.stochastic-bio.pebble",
+      "id": "maxim.biophysics.stochastic-bio.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.stochastic-bio.view",
+          "to": "maxim.biophysics.stochastic-bio.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biophysics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biophysics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-stochastic-bio.json",
-            "module": "biophysics",
+            "guide": "biophysics/08-STOCHASTIC-BIO.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biophysics-stochastic-bio.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.source-corpus.pebble",
+          "to": "maxim.biophysics.alphafold-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biophysics",
             "guide": "biophysics/09-ALPHAFOLD-ERA.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.biophysics.alphafold-era.pebble",
+      "id": "maxim.biophysics.alphafold-era.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biophysics.alphafold-era.view",
+          "to": "maxim.biophysics.alphafold-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biophysics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biophysics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biophysics-alphafold-era.json",
-            "module": "biophysics",
+            "guide": "biophysics/09-ALPHAFOLD-ERA.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biophysics-alphafold-era.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

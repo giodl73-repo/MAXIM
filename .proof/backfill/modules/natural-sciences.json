@@ -48,9 +48,10 @@
       "natural-sciences/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-natural-sciences-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-natural-sciences-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-natural-sciences-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-natural-sciences-source-corpus.mdport.json",
+    "mdport_pack_sections": 433,
     "guide_packs": [
       ".mdport/packs/maxim-natural-sciences-overview.mdport.json",
       ".mdport/packs/maxim-natural-sciences-atomic-quantum.mdport.json",
@@ -72,6 +73,27 @@
       ".mdport/packs/maxim-natural-sciences-organic-chemistry.mdport.json",
       ".mdport/packs/maxim-natural-sciences-ecology.mdport.json"
     ],
+    "guide_pack_sections": {
+      "natural-sciences/00-OVERVIEW.md": 16,
+      "natural-sciences/01-ATOMIC-QUANTUM.md": 23,
+      "natural-sciences/02-BONDING.md": 28,
+      "natural-sciences/03-THERMOCHEM.md": 32,
+      "natural-sciences/04-KINETICS.md": 27,
+      "natural-sciences/05-ELECTROCHEMISTRY.md": 22,
+      "natural-sciences/06-BIOMOLECULES.md": 27,
+      "natural-sciences/07-ENZYMES.md": 27,
+      "natural-sciences/08-METABOLISM.md": 18,
+      "natural-sciences/09-MOLECULAR-BIO.md": 24,
+      "natural-sciences/10-CELL-BIOLOGY.md": 18,
+      "natural-sciences/11-EVOLUTION-GENETICS.md": 27,
+      "natural-sciences/12-SYSTEMS-SYNTHETIC.md": 25,
+      "natural-sciences/13-GEOPHYSICS.md": 24,
+      "natural-sciences/14-ATMOSPHERE-CLIMATE.md": 24,
+      "natural-sciences/15-PLASMA-FUNDAMENTALS.md": 20,
+      "natural-sciences/16-PLASMA-DYNAMICS.md": 21,
+      "natural-sciences/17-ORGANIC-CHEMISTRY.md": 16,
+      "natural-sciences/18-ECOLOGY.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-natural-sciences-source-corpus.json"
   },
   "source_custody": {
@@ -80,7 +102,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 19 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 19 guides; Git provenance is recorded for 19 guides and pending for 0.",
+      "All 19 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -281,7 +304,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

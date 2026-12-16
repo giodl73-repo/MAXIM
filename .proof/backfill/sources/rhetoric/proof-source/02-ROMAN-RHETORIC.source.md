@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ROMAN-RHETORIC.md or promote .proof/backfill/sources/rhetoric/proof-source/02-ROMAN-RHETORIC.source.md after review"
 proof_original: "02-ROMAN-RHETORIC.md"
+proof_repair_command: "proof backfill 02-ROMAN-RHETORIC.md --output-source .proof/backfill/sources/rhetoric/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Roman Rhetoric
 
 ## The Big Picture
+
+Quintilian reviews competing definitions of rhetoric before defending its connection to speaking well [@rhetoric-source-02].
 
 Roman rhetoric is Greek rhetoric institutionalized, expanded, and systematized for a society in which public speaking was the path to political power. Cicero and Quintilian are not just important figures in rhetorical history — they are the defining voices of Western humanist education for 1,500 years.
 

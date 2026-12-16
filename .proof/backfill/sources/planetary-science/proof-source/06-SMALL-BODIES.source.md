@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SMALL-BODIES.md or promote .proof/backfill/sources/planetary-science/proof-source/06-SMALL-BODIES.source.md after review"
 proof_original: "06-SMALL-BODIES.md"
+proof_repair_command: "proof backfill 06-SMALL-BODIES.md --output-source .proof/backfill/sources/planetary-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Small bodies are the leftover building blocks of planet formation — frozen rec
 ---
 
 ## Asteroid Taxonomy
+
+NASA’s introductory asteroid grouping describes C-type asteroids as carbon-rich, S-types as stony, and M-types as metallic [@planet-nasa-asteroids].
 
 ### By Orbit
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-PHILOSOPHY-OF-MIND.md or promote .proof/backfill/sources/philosophy/proof-source/04-PHILOSOPHY-OF-MIND.source.md after review"
 proof_original: "04-PHILOSOPHY-OF-MIND.md"
+proof_repair_command: "proof backfill 04-PHILOSOPHY-OF-MIND.md --output-source .proof/backfill/sources/philosophy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Big Picture: Philosophy of Mind
+
+Functionalist theories identify mental states by the causal roles they play between inputs, other mental states, and behavior [@philmind-sep-functionalism].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-AMPLIFIERS.md or promote .proof/backfill/sources/electronics/proof-source/04-AMPLIFIERS.source.md after review"
 proof_original: "04-AMPLIFIERS.md"
+proof_repair_command: "proof backfill 04-AMPLIFIERS.md --output-source .proof/backfill/sources/electronics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -106,6 +109,8 @@ AMPLIFIER LANDSCAPE
 ---
 
 ## 2. MOSFET — Field Effect Transistor
+
+The small-signal model describes changes in drain current around a chosen DC bias point. The large-signal transfer characteristic helps establish that bias point [@mit-circuits-lecture-notes].
 
 ### Physical Operation (Behavioral Model)
 

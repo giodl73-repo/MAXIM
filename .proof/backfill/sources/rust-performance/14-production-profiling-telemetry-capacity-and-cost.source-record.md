@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-performance/14-production-profiling-telemetry-capacity-and-cost.source-record.md
 canonical_path: .proof/backfill/sources/rust-performance/14-production-profiling-telemetry-capacity-and-cost.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-performance:14-production-profiling-telemetry-capacity-and-cost]
 concepts: [production profiling, telemetry, capacity planning, cost efficiency, observability, canary]
 root_concepts: [production performance]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `3` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

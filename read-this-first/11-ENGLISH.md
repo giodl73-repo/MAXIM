@@ -26,6 +26,8 @@
 
 ## How English is written on the page
 
+The English alphabet has 26 letters, each with an uppercase and lowercase form [@read-this-first-source-11].
+
 Before reading words, know how the page works.
 
 ```

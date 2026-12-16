@@ -118,6 +118,8 @@ MODERN EXAMPLES:
 
 ## Invisible Editing
 
+An eyeline match uses the direction of a character’s glance to help the viewer place the object in the next shot. Keeping the shot arrangement consistent with the axis of action helps preserve that spatial relationship [@yale-film-editing, sections 1–2].
+
 ```
 INVISIBLE EDITING: THE GRAMMAR OF SEAMLESSNESS
 

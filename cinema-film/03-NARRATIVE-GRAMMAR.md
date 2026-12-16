@@ -268,6 +268,8 @@ CROSSING THE LINE (violation):
 
 ## The Continuity Editing Rules
 
+The 180-degree guideline keeps the camera on one side of the axis of action so that alternating shots preserve the apparent left-right relationship between subjects [@yale-film-editing, section 2].
+
 ```
 CONTINUITY EDITING CONVENTIONS
 

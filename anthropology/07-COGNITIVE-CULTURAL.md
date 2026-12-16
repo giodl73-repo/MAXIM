@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Languages give communities ways to express and transmit categories, social
+roles, and local knowledge. Ethnographic comparison helps examine how
+language and culture interact in practice
+[@openstaxAnthroLanguageCulture, §6.3].
+
 ```
 +------------------------------------------------------------------+
 |             COGNITIVE AND CULTURAL ANTHROPOLOGY                  |

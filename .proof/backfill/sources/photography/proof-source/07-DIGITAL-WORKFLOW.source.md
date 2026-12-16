@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DIGITAL-WORKFLOW.md or promote .proof/backfill/sources/photography/proof-source/07-DIGITAL-WORKFLOW.source.md after review"
 proof_original: "07-DIGITAL-WORKFLOW.md"
+proof_repair_command: "proof backfill 07-DIGITAL-WORKFLOW.md --output-source .proof/backfill/sources/photography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,18 +73,23 @@ KEY PRINCIPLE:
 
 ## RAW Format
 
+Raw formats differ by camera and container. Adobe documents that DNG can
+store mosaic samples or linear data that has already been demosaiced
+[@adobeDngConverter]. Sample bit depth gives the number of available code
+values. Usable dynamic range also depends on noise and saturation.
+
 ### What RAW Actually Contains
 
 ```
 RAW FILE CONTENTS:
   Unprocessed (or minimally processed) sensor data:
-  → Bayer CFA values: one color channel per pixel, linear luminance
+  → Mosaic data: a filtered sample per site on a Bayer sensor
   → Typically 12 or 14-bit integer values (4096 or 16384 levels)
   → Metadata: camera model, lens, shutter speed, aperture, ISO, GPS
   → White balance setting (recorded but NOT baked in — can be changed)
   → JPEG preview (embedded; used by card readers/OS, not actual image data)
   → Color matrix: transforms sensor's native primaries to camera color space
-  → Tone curve: recorded (if applied to JPEG preview) but raw data is always linear
+  → A rendered preview may apply a tone curve independently of the raw data
 
   WHAT IT IS NOT:
   Not "unprocessed" — it IS processed:
@@ -102,11 +110,11 @@ PROPRIETARY vs DNG:
   → Cons: lossy conversion possible; Adobe controls spec; camera maker RAW may have private data
 
 BIT DEPTH AND DYNAMIC RANGE:
-  12-bit: 4,096 levels; ~12 stops possible; compressed RAW (cRAW) often 12-bit
-  14-bit: 16,384 levels; ~14 stops; standard lossless RAW for most modern cameras
-  16-bit: 65,536 levels; possible in some medium format + Phase One → extra shadow detail
-  → 14-bit vs 12-bit: ~2 stops more shadow recovery; visible in extreme edits
-  → Bit depth is the ceiling — actual DR still limited by sensor's shot noise floor
+  12-bit: 4,096 possible code values
+  14-bit: 16,384 possible code values
+  16-bit: 65,536 possible code values
+  → More code values can reduce quantization error
+  → Usable dynamic range depends on saturation, noise, and the readout mode
 
 LINEAR DATA:
   Sensor response is approximately linear: 2× photons = 2× signal

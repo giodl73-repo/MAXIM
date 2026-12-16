@@ -57,6 +57,8 @@ RELATIONSHIP:
 
 ## The Resilience Triangle
 
+Plotting service performance over time captures both the initial drop after a disruption and the duration of recovery. The area of lost performance summarizes their combined effect [@bruneau-seismic-resilience].
+
 ```
 RESILIENCE TRIANGLE (Bruneau et al., 2003)
 ==========================================

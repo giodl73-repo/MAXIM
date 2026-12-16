@@ -52,6 +52,8 @@ RANKEAN REVOLUTION
 
 ## Leopold von Ranke (1795-1886)
 
+Ranke’s library offers evidence of how he assembled and assessed historical sources to pursue his ideal of objective history [@muir-ranke-library].
+
 ```
 RANKE'S FAMOUS FORMULA
 

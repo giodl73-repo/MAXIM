@@ -56,6 +56,8 @@ analysis, machine learning on geometric data, robotics, and computer vision.
 
 ## Fourier Analysis on Groups (Peter-Weyl as Generalized Fourier)
 
+For a compact matrix group, the matrix coefficients of finite-dimensional representations are dense in the continuous complex-valued functions in the uniform norm [@lie-cap-peter-weyl].
+
 Classical Fourier analysis on R or S^1 generalizes to any locally compact group via
 representation theory. The Peter-Weyl theorem (03-REPRESENTATIONS.md) is the compact group
 version.

@@ -57,6 +57,12 @@ painful rebalancing.
 
 ## Partitioning schemes
 
+In PostgreSQL 18 declarative partitioning, partition bounds let the planner
+or executor skip partitions that cannot satisfy a predicate. That local
+optimization does not require distributing the partitions over servers.
+Cross-server placement adds separate routing and transaction concerns.
+[@postgres18Partitioning, §5.12.4]
+
 ### Range partitioning
 
 Assign contiguous key ranges to shards.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-DOUBLE-ENTRY.md or promote .proof/backfill/sources/accounting/proof-source/01-DOUBLE-ENTRY.source.md after review"
 proof_original: "01-DOUBLE-ENTRY.md"
+proof_repair_command: "proof backfill 01-DOUBLE-ENTRY.md --output-source .proof/backfill/sources/accounting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -27,6 +30,10 @@ updated: null
 
 ## The Big Picture
 
+Each journal entry affects at least two accounts. Its total debits equal its
+total credits, even when one side of the entry is split across several
+accounts [@openstaxAccrualAccounting, Double-Entry Accounting].
+
 Double-entry is a 500-year-old (Pacioli, 1494) error-detecting code for a ledger. The whole
 system is built to keep one equation true after every recorded event:
 
@@ -43,7 +50,7 @@ system is built to keep one equation true after every recorded event:
 |   total DEBITS posted  ==  total CREDITS posted   (always, forever)     |
 +-------------------------------------------------------------------------+
                                   |
-          +-----------------------+------------------------+
+          <-----------------------+------------------------>
           |                       |                        |
           v                       v                        v
    +-------------+        +---------------+        +----------------+

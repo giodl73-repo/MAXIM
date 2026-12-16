@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-TRANSACTIONS-MVCC.md or promote .proof/backfill/sources/database-systems/proof-source/04-TRANSACTIONS-MVCC.source.md after review"
 proof_original: "04-TRANSACTIONS-MVCC.md"
+proof_repair_command: "proof backfill 04-TRANSACTIONS-MVCC.md --output-source .proof/backfill/sources/database-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -125,6 +128,11 @@ the loser retries.
 ---
 
 ## Optimistic Concurrency: MVCC mechanics
+
+PostgreSQL 18 uses snapshots to decide which row versions a statement may see.
+It also has table and row locks. Conflicting writers can wait, and a query
+that explicitly locks a row interacts with other transactions differently
+from a plain snapshot read. [@postgres18Mvcc] [@postgres18Locks]
 
 MVCC keeps **multiple versions of each row**. A write doesn't overwrite — it creates a new
 version stamped with the writing transaction's id. A reader sees the version that was committed

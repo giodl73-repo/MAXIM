@@ -72,6 +72,8 @@ right is information-science heritage.
 
 ## Ranganathan's Five Laws — The Field's Axioms
 
+S. R. Ranganathan first published *The Five Laws of Library Science* in 1931 [@lis-ranganathan-laws].
+
 S. R. Ranganathan, an Indian mathematician-turned-librarian, published the *Five
 Laws of Library Science* in 1931. Treat them the way you would treat the axioms of
 a design discipline: terse, deceptively simple, and generative of everything that

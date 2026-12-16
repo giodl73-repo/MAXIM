@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SEAKEEPING.md or promote .proof/backfill/sources/naval-architecture/proof-source/05-SEAKEEPING.source.md after review"
 proof_original: "05-SEAKEEPING.md"
+proof_repair_command: "proof backfill 05-SEAKEEPING.md --output-source .proof/backfill/sources/naval-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ transfer-function → output pipeline, exactly as in linear systems theory.
 ---
 
 ## Layer 1: The Six Degrees of Freedom
+
+The six rigid-body motions consist of translations (surge, sway, and heave) and rotations (roll, pitch, and yaw) [@nav-ittc-seakeeping].
 
 A rigid ship in the sea has six rigid-body motions — three translations and three
 rotations. Three are *restored* (they have a stiffness and oscillate); three are *free*

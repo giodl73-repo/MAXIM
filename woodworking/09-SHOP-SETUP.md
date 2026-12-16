@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Local exhaust ventilation controls wood dust by capturing it at or near the machine that produces it [@woodworking-source-09].
+
 The shop is a system: machine positions determine workflow; electrical infrastructure determines what machines can run; dust collection determines health risk; and the workbench is the primary work surface for everything done by hand. Getting the infrastructure right before buying more machines pays dividends for years.
 
 ```

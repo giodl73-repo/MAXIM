@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MEMORY-HISTORY.md or promote .proof/backfill/sources/social-history/proof-source/08-MEMORY-HISTORY.source.md after review"
 proof_original: "08-MEMORY-HISTORY.md"
+proof_repair_command: "proof backfill 08-MEMORY-HISTORY.md --output-source .proof/backfill/sources/social-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Collective Memory and Public History
 
 ## The Big Picture
+
+Maurice Halbwachs examines how social groups shape what people remember and how they remember it [@social-history-source-08].
 
 Memory studies examines how communities remember (and forget) the past, how commemoration
 works, and the relationship between official history and lived memory. Pierre Nora's concept

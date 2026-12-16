@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Operational semantics gives rules for program execution, and a type system can then be studied through theorems about how well-typed programs execute [@plt-sf-plf].
+
 PLT is the mathematical study of programming languages: what they mean, what they can express, how they ensure correctness. The central unifying insight — the Curry-Howard correspondence — reveals that type systems are logics, programs are proofs, and computation is proof normalization. This is not a metaphor; it is a theorem.
 
 You know lambda calculus. You know type theory from MIT TCS. This module is about where all of that surfaces in production systems — and where the field is going.

@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+Population genetics describes evolution through changes in allele frequencies over generations [@openstaxPopulationEvolution].
+
 ```
 LEVELS OF ANALYSIS:
   Molecular genetics    — DNA sequence, mutation, repair, recombination

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ESTATE-DISCOVERY-MIGRATION-ECONOMICS-AND-BOUNDARY-SELECTION.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/01-ESTATE-DISCOVERY-MIGRATION-ECONOMICS-AND-BOUNDARY-SELECTION.source.md after review"
 proof_original: "01-ESTATE-DISCOVERY-MIGRATION-ECONOMICS-AND-BOUNDARY-SELECTION.md"
+proof_repair_command: "proof backfill 01-ESTATE-DISCOVERY-MIGRATION-ECONOMICS-AND-BOUNDARY-SELECTION.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/01-ESTATE-DISCOVERY-MIGRATION-ECONOMICS-AND-BOUNDARY-SELECTION.md
 canonical_path: rust-interop-migration/01-ESTATE-DISCOVERY-MIGRATION-ECONOMICS-AND-BOUNDARY-SELECTION.md
-backsource_ids: [proof-backfill:rust-interop-migration:01-estate-discovery-migration-economics-boundary-selection]
+backsource_ids: [proof-backfill:rust-interop-migration:01-estate-discovery-migration-economics-boundary-selection, git-history:rust-interop-migration:01-estate-discovery-migration-economics-boundary-selection]
 concepts: [estate discovery, migration economics, boundary selection, dependency graph, data gravity, blast radius, reversibility]
 root_concepts: [migration boundary selection]
 index_roles: [guide, root-concept]
@@ -59,6 +62,8 @@ economically credible.
 ```
 
 ## Inventory the Estate, Not Just the Repository
+
+Identify which user-facing paths can move independently. A phased replacement needs a way to route migrated behavior to the new implementation while the remaining behavior stays available [@fowlerStrangler].
 
 A repository graph misses deployment and operational coupling. Build an estate
 inventory with one row per deployable or loadable artifact:

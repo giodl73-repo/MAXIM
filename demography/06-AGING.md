@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Sustained declines in fertility reduce the relative share of younger
+age groups, and better survival to older ages increases the relative
+share at older ages. Both changes contribute to population ageing
+[@unWpp2024Summary, Figure 1.8].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    GLOBAL POPULATION AGING                                  │

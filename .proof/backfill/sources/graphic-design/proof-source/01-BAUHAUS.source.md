@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-BAUHAUS.md or promote .proof/backfill/sources/graphic-design/proof-source/01-BAUHAUS.source.md after review"
 proof_original: "01-BAUHAUS.md"
+proof_repair_command: "proof backfill 01-BAUHAUS.md --output-source .proof/backfill/sources/graphic-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -205,6 +208,8 @@ Weaving              Gunta Stolzl      1920s  Elevated textiles to art
 ---
 
 ## The Three Phases and Their Shift
+
+The school opened in Weimar in 1919, relocated to Dessau in 1925, and spent its final period in Berlin before closing in 1933 [@gettyBauhausHistory].
 
 ```
 WEIMAR (1919-1925)

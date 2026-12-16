@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 289,
+      "line": 292,
       "heading_context": "## Additive Manufacturing",
       "confidence": "candidate",
       "text": "Process        Material        Mechanism           Characteristics\n──────────────────────────────────────────────────────────────────\nFDM/FFF        Thermoplastics  Extruded filament   Cheap, anisotropic, rough\n               (PLA, ABS, PEEK)\n\nSLA/DLP        Photopolymer    UV curing           Smooth, brittle, limited materials\n               resin\n\nSLS (powder    Nylon, PC,      Laser sintering     No support needed, porous\nbed, polymer)  glass-filled    of powder           unless infiltrated\n\nDMLS/SLM       Metal powder    Laser melting       Near-full density, support needed\n(powder bed,   (Ti, IN718,     of metal bed        for overhangs, residual stress\nmetal)         SS, AlSi10Mg)\n\nEBM            Ti, Co-Cr       Electron beam melt  In vacuum, less residual stress\n               metal powder    in vacuum           than SLM\n\nDED (directed  Metal powder    Blown powder or     Repair, cladding, large parts\nenergy dep.)   or wire         wire melted by\n                               laser/arc",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 335,
+      "line": 338,
       "heading_context": "### ISO Tolerance System",
       "confidence": "candidate",
       "text": "IT grades (International Tolerance):\n  IT01–IT2: precision gauges\n  IT3–IT7:  precision fits, bearings\n  IT7–IT11: general machining\n  IT12–IT16: rough machining, casting\n\nFundamental deviation: position of tolerance zone relative to zero line\n  Lowercase letter → shaft: a through z\n  Uppercase letter → hole: A through Z\n\nCommon fits:\n  H7/h6: Clearance fit (running fit, easy assembly)\n  H7/k6: Transition fit (could be clearance or interference)\n  H7/p6: Press fit (interference, require pressing in)\n  H7/s6: Force fit (heavy press, or shrink fit)",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 357,
+      "line": 360,
       "heading_context": "### GD&T (Geometric Dimensioning and Tolerancing)",
       "confidence": "candidate",
       "text": "Feature control frame: ┤ symbol │ tolerance │ datum(s) ├\n\nKey symbols:\n  ─┤⊙├─ Circularity (roundness): deviation from perfect circle\n  ─┤⌭├─ Cylindricity: combined roundness + straightness\n  ─┤//├─ Parallelism: relative to datum\n  ─┤⊥├─ Perpendicularity: 90° to datum\n  ─┤∠├─ Angularity: at specified angle to datum\n  ─┤◎├─ Position: true position (replaces ± for holes)\n  ─┤⌖├─ Concentricity / Runout\n  ─┤↗├─ Profile of a line/surface\n\nMaximum Material Condition (MMC): feature at largest material (smallest hole, largest shaft)\nLeast Material Condition (LMC): feature at smallest material\nRegardless of Feature Size (RFS): tolerance applies regardless of actual size",

@@ -171,6 +171,11 @@ Key: in FOL, validity means true in every possible domain and every interpretati
 
 ## Quantifier Rules and Laws
 
+Quantifier order can change a sentence's meaning. A statement that
+everyone has some neighbor allows a different neighbor for each person.
+The reversed quantifier order requires one person to be everyone's
+neighbor [@forallxCalgary, chapter 25].
+
 ### Quantifier Equivalences
 
 ```

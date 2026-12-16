@@ -66,6 +66,8 @@ GLOBAL BURDEN:
 
 ## Undernutrition
 
+WHO distinguishes wasting (low weight for height), stunting (low height for age), and underweight (low weight for age) [@nut-who-malnutrition].
+
 ### Kwashiorkor and Marasmus
 
 ```

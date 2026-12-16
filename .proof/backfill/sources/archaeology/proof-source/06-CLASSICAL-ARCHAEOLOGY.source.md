@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CLASSICAL-ARCHAEOLOGY.md or promote .proof/backfill/sources/archaeology/proof-source/06-CLASSICAL-ARCHAEOLOGY.source.md after review"
 proof_original: "06-CLASSICAL-ARCHAEOLOGY.md"
+proof_repair_command: "proof backfill 06-CLASSICAL-ARCHAEOLOGY.md --output-source .proof/backfill/sources/archaeology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -87,6 +90,8 @@ POTTERY CHRONOLOGY:
 ---
 
 ## Roman Urban Form
+
+The 79 CE eruption buried buildings in Pompeii, but archaeological evidence also records activity after the eruption. Interpreting a find requires distinguishing those later traces from the eruption deposits [@pompeiiAfterEruption].
 
 ```
 ROMAN CITY PLANNING (standardized grid):

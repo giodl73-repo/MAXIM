@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NARRATIVE-SEMIOTICS.md or promote .proof/backfill/sources/semiotics/proof-source/06-NARRATIVE-SEMIOTICS.source.md after review"
 proof_original: "06-NARRATIVE-SEMIOTICS.md"
+proof_repair_command: "proof backfill 06-NARRATIVE-SEMIOTICS.md --output-source .proof/backfill/sources/semiotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Narrative Semiotics: Greimas and Propp
 
 ## The Project of Narrative Semiotics
+
+Propp analyzes folktales by comparing the functions of characters' actions across stories [@semiotics-source-06].
 
 Narrative semiotics asks: is there a deep structure underlying all narratives? If signs function through relational systems of differences (Saussure), do narratives have an analogous underlying grammar that generates surface stories?
 

@@ -57,6 +57,8 @@ and historiography internationally.
 
 ## Structuralism: Saussure's Legacy
 
+Saussure’s model relates the signifier, such as a sound pattern, to the signified concept. Their association makes up the sign [@chandler-semiotics-basics].
+
 ### Ferdinand de Saussure (1857-1913)
 
 ```

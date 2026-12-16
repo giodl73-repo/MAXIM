@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANCIENT-GREEK.md or promote .proof/backfill/sources/philosophers-thinkers/proof-source/01-ANCIENT-GREEK.source.md after review"
 proof_original: "01-ANCIENT-GREEK.md"
+proof_repair_command: "proof backfill 01-ANCIENT-GREEK.md --output-source .proof/backfill/sources/philosophers-thinkers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Ancient Greek Philosophy — Pre-Socratics, Socrates, Plato, Aristotle
 
 ## Intellectual Lineage
+
+Socrates is a central speaker in many of Plato's dialogues, where his questions test the claims of other speakers [@philosophers-thinkers-source-01].
 
 ```
 PRE-SOCRATICS (600–400 BCE)

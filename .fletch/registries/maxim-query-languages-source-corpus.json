@@ -4,7 +4,7 @@
   "registry_id": "maxim-query-languages-source-corpus",
   "fletches": [
     {
-      "id": "maxim.query-languages.source-corpus.pebble",
+      "id": "maxim.query-languages.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,132 @@
       ],
       "edges": [
         {
-          "to": "maxim-query-languages-source-corpus",
+          "to": "maxim.query-languages.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-source-corpus.json",
             "module": "query-languages",
+            "guide": "query-languages/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.sql-core.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/01-SQL-CORE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.postgresql.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/02-POSTGRESQL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.tsql.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/03-TSQL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.mysql.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/04-MYSQL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.sqlite.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/05-SQLITE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.kql.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/06-KQL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.analytical.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/07-ANALYTICAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.sparksql.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/08-SPARKSQL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.duckdb.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/09-DUCKDB.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.mongodb.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/10-MONGODB.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.redis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/11-REDIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.query-languages.graphql.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "query-languages",
+            "guide": "query-languages/12-GRAPHQL.md",
             "custody": "partial"
           }
         }
@@ -35,14 +155,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "query-languages",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +178,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/00-OVERVIEW.md",
@@ -91,7 +212,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.overview.pebble",
+      "id": "maxim.query-languages.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +222,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.overview.view",
+          "to": "maxim.query-languages.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-overview.json",
-            "module": "query-languages",
+            "guide": "query-languages/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +238,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +399,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.sql-core.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/01-SQL-CORE.md",
@@ -320,7 +433,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.sql-core.pebble",
+      "id": "maxim.query-languages.sql-core.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +443,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.sql-core.view",
+          "to": "maxim.query-languages.sql-core.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-sql-core.json",
-            "module": "query-languages",
+            "guide": "query-languages/01-SQL-CORE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +459,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-sql-core.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +620,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.postgresql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/02-POSTGRESQL.md",
@@ -549,7 +654,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.postgresql.pebble",
+      "id": "maxim.query-languages.postgresql.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +664,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.postgresql.view",
+          "to": "maxim.query-languages.postgresql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-postgresql.json",
-            "module": "query-languages",
+            "guide": "query-languages/02-POSTGRESQL.md",
             "custody": "partial"
           }
         }
@@ -584,13 +680,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-postgresql.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +841,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.tsql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/03-TSQL.md",
@@ -778,7 +875,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.tsql.pebble",
+      "id": "maxim.query-languages.tsql.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +885,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.tsql.view",
+          "to": "maxim.query-languages.tsql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-tsql.json",
-            "module": "query-languages",
+            "guide": "query-languages/03-TSQL.md",
             "custody": "partial"
           }
         }
@@ -813,13 +901,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-tsql.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1062,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.mysql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/04-MYSQL.md",
@@ -1007,7 +1096,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.mysql.pebble",
+      "id": "maxim.query-languages.mysql.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1106,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.mysql.view",
+          "to": "maxim.query-languages.mysql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-mysql.json",
-            "module": "query-languages",
+            "guide": "query-languages/04-MYSQL.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1122,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-mysql.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1283,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.sqlite.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/05-SQLITE.md",
@@ -1236,7 +1317,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.sqlite.pebble",
+      "id": "maxim.query-languages.sqlite.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1327,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.sqlite.view",
+          "to": "maxim.query-languages.sqlite.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-sqlite.json",
-            "module": "query-languages",
+            "guide": "query-languages/05-SQLITE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1343,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-sqlite.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1504,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.kql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/06-KQL.md",
@@ -1465,7 +1538,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.kql.pebble",
+      "id": "maxim.query-languages.kql.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1548,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.kql.view",
+          "to": "maxim.query-languages.kql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-kql.json",
-            "module": "query-languages",
+            "guide": "query-languages/06-KQL.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1564,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-kql.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1725,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.analytical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/07-ANALYTICAL.md",
@@ -1694,7 +1759,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.analytical.pebble",
+      "id": "maxim.query-languages.analytical.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1769,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.analytical.view",
+          "to": "maxim.query-languages.analytical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-analytical.json",
-            "module": "query-languages",
+            "guide": "query-languages/07-ANALYTICAL.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1785,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-analytical.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1946,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.sparksql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/08-SPARKSQL.md",
@@ -1923,7 +1980,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.sparksql.pebble",
+      "id": "maxim.query-languages.sparksql.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1990,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.sparksql.view",
+          "to": "maxim.query-languages.sparksql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-sparksql.json",
-            "module": "query-languages",
+            "guide": "query-languages/08-SPARKSQL.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +2006,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-sparksql.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2167,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.duckdb.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/09-DUCKDB.md",
@@ -2152,7 +2201,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.duckdb.pebble",
+      "id": "maxim.query-languages.duckdb.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2211,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.duckdb.view",
+          "to": "maxim.query-languages.duckdb.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-duckdb.json",
-            "module": "query-languages",
+            "guide": "query-languages/09-DUCKDB.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2227,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-duckdb.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2388,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.mongodb.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/10-MONGODB.md",
@@ -2381,7 +2422,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.mongodb.pebble",
+      "id": "maxim.query-languages.mongodb.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2432,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.mongodb.view",
+          "to": "maxim.query-languages.mongodb.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-mongodb.json",
-            "module": "query-languages",
+            "guide": "query-languages/10-MONGODB.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2448,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-mongodb.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2576,9 +2609,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.redis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/11-REDIS.md",
@@ -2610,7 +2643,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.redis.pebble",
+      "id": "maxim.query-languages.redis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2620,21 +2653,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.redis.view",
+          "to": "maxim.query-languages.redis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-redis.json",
-            "module": "query-languages",
+            "guide": "query-languages/11-REDIS.md",
             "custody": "partial"
           }
         }
@@ -2645,13 +2669,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-redis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2805,9 +2830,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.source-corpus.pebble",
+          "to": "maxim.query-languages.graphql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "query-languages",
             "guide": "query-languages/12-GRAPHQL.md",
@@ -2839,7 +2864,7 @@
       }
     },
     {
-      "id": "maxim.query-languages.graphql.pebble",
+      "id": "maxim.query-languages.graphql.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2849,21 +2874,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.query-languages.graphql.view",
+          "to": "maxim.query-languages.graphql.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "query-languages",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.query-languages.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-query-languages-graphql.json",
-            "module": "query-languages",
+            "guide": "query-languages/12-GRAPHQL.md",
             "custody": "partial"
           }
         }
@@ -2874,13 +2890,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-query-languages-graphql.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

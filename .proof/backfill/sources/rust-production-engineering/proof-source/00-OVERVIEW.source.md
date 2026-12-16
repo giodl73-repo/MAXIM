@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/00-OVERVIEW.md
 canonical_path: rust-production-engineering/00-OVERVIEW.md
-backsource_ids: [proof-backfill:rust-production-engineering:00-overview]
+backsource_ids: [proof-backfill:rust-production-engineering:00-overview, git-history:rust-production-engineering:00-overview]
 concepts: [rust production engineering, operability, reliability, deployment, observability, release gates, reading paths]
 root_concepts: [rust production engineering]
 index_roles: [guide, root-concept]
@@ -76,6 +79,8 @@ This module names concrete tools where useful while preserving those
 boundaries.
 
 ## The Operating Loop
+
+Assign an incident commander and define responsibilities for operations and communication before an incident. The same process can scale down for a small team [@sreIncidentManagement].
 
 ```
 design contract

@@ -21,6 +21,8 @@ updated: null
 
 ## Neurodegenerative, Epilepsy, Stroke, Mood, Psychosis
 
+Neurological conditions can affect the brain, spinal cord, or peripheral nerves [@disease-source-08].
+
 ---
 
 ## The Big Picture

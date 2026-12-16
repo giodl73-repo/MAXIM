@@ -57,6 +57,10 @@ COMPUTATIONAL PHOTOGRAPHY — TAXONOMY:
 
 ## HDR — High Dynamic Range
 
+Debevec and Malik use differently exposed photographs of a scene to estimate
+the imaging response and recover a relative radiance map. Tone mapping that
+map for display is a separate step [@debevecMalik1997Hdr].
+
 ### Capture
 
 ```

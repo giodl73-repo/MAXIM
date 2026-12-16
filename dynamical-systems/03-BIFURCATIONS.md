@@ -179,6 +179,8 @@ leaps to a distant attractor. Engineers fear subcritical bifurcations for exactl
 
 ## Hopf (birth of oscillation)
 
+A generic Hopf bifurcation requires a conjugate eigenvalue pair to cross the imaginary axis transversely, with the other eigenvalues off the axis and a nonzero first Lyapunov coefficient. The coefficient’s sign distinguishes supercritical and subcritical cases [@kuznetsov-hopf].
+
 The only one of the four that needs **two dimensions** and produces a **limit cycle**. A complex
 conjugate eigenvalue pair `λ = α(μ) ± iω` crosses the imaginary axis: `α(μ)` changes sign while
 `ω ≠ 0`. The fixed point's spiral flips stability and sheds (or absorbs) a periodic orbit.

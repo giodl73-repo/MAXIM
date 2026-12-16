@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Selective serotonin reuptake inhibitors and serotonin-norepinephrine reuptake inhibitors are distinct classes of antidepressants [@medicine-source-04].
+
 CNS pharmacology targets the chemical signaling systems of the brain. Each major neurotransmitter system has distinct anatomy, receptor types, and drugs that modulate it. The blood-brain barrier is an additional PK constraint.
 
 ```

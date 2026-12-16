@@ -39,9 +39,10 @@
       "philosophers-thinkers/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-philosophers-thinkers-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-philosophers-thinkers-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-philosophers-thinkers-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-philosophers-thinkers-source-corpus.mdport.json",
+    "mdport_pack_sections": 202,
     "guide_packs": [
       ".mdport/packs/maxim-philosophers-thinkers-overview.mdport.json",
       ".mdport/packs/maxim-philosophers-thinkers-ancient-greek.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-philosophers-thinkers-08-analytic-tradition.mdport.json",
       ".mdport/packs/maxim-philosophers-thinkers-20th-century-continental.mdport.json"
     ],
+    "guide_pack_sections": {
+      "philosophers-thinkers/00-OVERVIEW.md": 8,
+      "philosophers-thinkers/01-ANCIENT-GREEK.md": 17,
+      "philosophers-thinkers/02-HELLENISTIC-ROMAN.md": 20,
+      "philosophers-thinkers/03-MEDIEVAL-ISLAMIC.md": 22,
+      "philosophers-thinkers/04-RATIONALISTS.md": 21,
+      "philosophers-thinkers/05-EMPIRICISTS-ENLIGHTENMENT.md": 23,
+      "philosophers-thinkers/06-KANT-GERMAN-IDEALISM.md": 19,
+      "philosophers-thinkers/07-19TH-CENTURY.md": 25,
+      "philosophers-thinkers/08-ANALYTIC-TRADITION.md": 24,
+      "philosophers-thinkers/09-20TH-CENTURY-CONTINENTAL.md": 23
+    },
     "fletch_registry": ".fletch/registries/maxim-philosophers-thinkers-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

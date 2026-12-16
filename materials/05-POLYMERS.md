@@ -44,6 +44,8 @@ updated: null
 
 ## Chain Architecture
 
+IUPAC defines a branched polymer as one composed of branched macromolecules [@mat-iupac-branch].
+
 ### Repeat Units and Molecular Weight
 
 A polymer is built from repeating monomer units:

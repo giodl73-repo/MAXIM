@@ -21,6 +21,8 @@ updated: null
 
 ## Who Was Saussure
 
+Saussure treats the linguistic sign as the association of a concept with a sound-image [@semiotics-source-01].
+
 Ferdinand de Saussure (1857–1913) is the founding figure of modern linguistics and, through his influence on structuralism, of semiotics broadly. His Cours de linguistique générale (Course in General Linguistics, 1916) was published posthumously from student notes — he never published it himself. Despite this, it became one of the most influential texts of the 20th century, launching structuralism in linguistics, anthropology, literary theory, and philosophy.
 
 His central move: shift linguistics from the historical/comparative study of language change (19th-century philology) to the synchronic study of language as a system of differences.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ROMAN-MEDIEVAL.md or promote .proof/backfill/sources/theater-performance/proof-source/02-ROMAN-MEDIEVAL.source.md after review"
 proof_original: "02-ROMAN-MEDIEVAL.md"
+proof_repair_command: "proof backfill 02-ROMAN-MEDIEVAL.md --output-source .proof/backfill/sources/theater-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Roman and Medieval Theater
 
 ## The Big Picture
+
+English medieval mystery cycles such as those of York and Chester dramatize episodes from biblical history [@theater-performance-source-02].
 
 Roman theater adapted and transformed Greek models; medieval theater largely reinvented theatrical performance from scratch after the near-total collapse of professional theater in late antiquity. These two periods bracket the gap — what survived, what was lost, and how theatrical performance re-emerged through the Church's own rituals.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MIND-BODY-PROBLEM.md or promote .proof/backfill/sources/philosophy-of-mind/proof-source/01-MIND-BODY-PROBLEM.source.md after review"
 proof_original: "01-MIND-BODY-PROBLEM.md"
+proof_repair_command: "proof backfill 01-MIND-BODY-PROBLEM.md --output-source .proof/backfill/sources/philosophy-of-mind/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ updated: null
 ---
 
 ## Descartes' Substance Dualism
+
+Descartes distinguishes mind, whose principal attribute is thought, from body, whose principal attribute is extension [@philmind-sep-descartes].
 
 ### The Setup
 

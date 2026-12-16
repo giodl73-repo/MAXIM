@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CYCLONES-ANTICYCLONES.md or promote .proof/backfill/sources/meteorology/proof-source/04-CYCLONES-ANTICYCLONES.source.md after review"
 proof_original: "04-CYCLONES-ANTICYCLONES.md"
+proof_repair_command: "proof backfill 04-CYCLONES-ANTICYCLONES.md --output-source .proof/backfill/sources/meteorology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cyclones and Anticyclones — Lifecycle, Vorticity, Blocking
 
 ## The Big Picture
+
+Rising air in a low can cool and condense if moisture is available. Sinking air in a high tends to warm and inhibit cloud formation [@metOfficeHighLow].
 
 Cyclones (low pressure) and anticyclones (high pressure) are the dominant synoptic-scale weather systems of the mid-latitudes. Their development is governed by vorticity dynamics and the interaction between surface boundary conditions (fronts, temperature gradients) and upper-level flow (jet stream, Rossby waves). Understanding their lifecycle is the core of operational forecasting.
 

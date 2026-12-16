@@ -56,6 +56,8 @@ This file covers the number-theoretic foundations and hardness reductions.
 
 ## RSA — The Full Picture
 
+PKCS #1 specifies the RSA mathematical primitives separately from encryption schemes such as RSAES-OAEP, which uses a randomized encoding before the public-key operation [@rfc8017Rsa, §§5 and 7.1].
+
 ### Setup and Correctness
 
 ```

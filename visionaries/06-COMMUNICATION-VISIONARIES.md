@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In his 1960 paper *Man-Computer Symbiosis*, J. C. R. Licklider proposed close cooperation between people and computers in problem solving [@visionaries-source-06].
+
 ```
   THE INTELLECTUAL LINEAGE: HOW MEDIA SHAPES THOUGHT
   ====================================================

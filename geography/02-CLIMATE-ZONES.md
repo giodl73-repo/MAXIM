@@ -22,11 +22,13 @@ updated: null
 ## The Big Picture
 
 Climate is the statistical description of atmospheric conditions over decades.
-The Köppen classification is the canonical system — empirically derived from
-vegetation distributions in the 1900s, it remains the standard framework.
+The Köppen–Geiger system classifies climates using monthly temperature and
+precipitation. Its categories were designed to reflect broad vegetation
+patterns [@beck2018koppen, Background & Summary].
 Every climate zone is the product of four interacting controls: latitude,
-altitude, continentality, and ocean currents. Biomes map onto climate zones
-with remarkable fidelity — you can reconstruct one from the other.
+altitude, continentality, and ocean currents. Climate helps explain broad
+vegetation patterns. Individual ecoregions also reflect their characteristic
+species and ecological history [@olson2001ecoregions, pp. 933–934].
 
 ```
 +----------------------------------------------------------------------+
@@ -116,6 +118,10 @@ with remarkable fidelity — you can reconstruct one from the other.
 
 ## Section 2: Köppen Classification
 
+The examples below illustrate the groups. For the full decision rules used
+in the 2018 global map, see [@beck2018koppen, Table 1]. The C/D boundary
+varies by implementation. The examples below use −3°C and Beck et al. use 0°C.
+
 ```
   SYSTEM OVERVIEW:
   Five primary groups based on temperature + precipitation thresholds
@@ -123,13 +129,13 @@ with remarkable fidelity — you can reconstruct one from the other.
 
   A — TROPICAL (all months ≥18°C):
   ┌──────────────────────────────────────────────────────────────┐
-  │ Af (Tropical Rainforest): no dry month (<60mm)               │
+  │ Af (Tropical Rainforest): driest month ≥60 mm               │
   │   Amazon, Congo, SE Asia (Borneo, Sumatra)                   │
   │   Characteristics: high humidity, minimal temperature range, │
   │   highest biodiversity on Earth                              │
   │                                                              │
-  │ Am (Tropical Monsoon): brief dry season but ≥100mm wettest   │
-  │   month; makes up for dry season                             │
+  │ Am (Tropical Monsoon): driest month <60 mm but at least      │
+  │   100 − (annual precipitation in mm / 25)                    │
   │   Sri Lanka, coastal SE Asia, parts of Amazon                │
   │                                                              │
   │ Aw (Tropical Savanna): distinct dry season (<60mm/month)     │
@@ -137,7 +143,7 @@ with remarkable fidelity — you can reconstruct one from the other.
   │   Wet + dry season follows ITCZ migration                    │
   └──────────────────────────────────────────────────────────────┘
 
-  B — DRY (evapotranspiration > precipitation):
+  B — DRY (below a precipitation threshold based on heat and seasonality):
   ┌──────────────────────────────────────────────────────────────┐
   │ BW (Desert): extreme aridity                                 │
   │   BWh: hot desert — Sahara, Arabian, Sonoran, Australian     │

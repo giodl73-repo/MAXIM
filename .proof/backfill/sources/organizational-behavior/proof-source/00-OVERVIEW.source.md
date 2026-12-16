@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/organizational-behavior/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/organizational-behavior/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ ADJACENT DISCIPLINES:
 ---
 
 ## From Engineering Org Experience to OB as a Discipline
+
+Organizational behavior examines interactions among individual, group, and organizational processes [@ob-openstax-model].
 
 If you run engineering organizations, you are already practicing applied OB — the academic field is the systematic formalization of what you observe empirically. The value of the formal study is not novelty but precision: it names the mechanisms, identifies which interventions have replicable effects vs. which are organizational mythology, and provides a framework for diagnosing failure modes rather than attributing them to individual character.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 18-ECOLOGY.md or promote .proof/backfill/sources/natural-sciences/proof-source/18-ECOLOGY.source.md after review"
 proof_original: "18-ECOLOGY.md"
+proof_repair_command: "proof backfill 18-ECOLOGY.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 18-ECOLOGY — Ecology
 
 ## Ecosystems, Population Dynamics, Food Webs, Biogeochemical Cycles, Conservation
+
+A food web connects multiple feeding pathways and depicts how energy moves among organisms in an ecosystem [@openstaxEcoEnergy].
 
 ---
 

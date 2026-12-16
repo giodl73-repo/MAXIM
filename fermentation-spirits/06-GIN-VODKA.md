@@ -49,6 +49,8 @@ HISTORICAL FLOW:
 
 ## Vodka
 
+The U.S. standard classifies vodka as a type of neutral spirit and permits limited additions of sugar and citric acid [@cfr-vodka-neutral-spirits].
+
 ### The Neutral Spirit Paradox
 
 ```

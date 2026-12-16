@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-RIEMANN-SURFACES.md or promote .proof/backfill/sources/complex-analysis/proof-source/05-RIEMANN-SURFACES.source.md after review"
 proof_original: "05-RIEMANN-SURFACES.md"
+proof_repair_command: "proof backfill 05-RIEMANN-SURFACES.md --output-source .proof/backfill/sources/complex-analysis/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ RIEMANN SURFACES — CONCEPTUAL MAP
 ---
 
 ## What is a Riemann Surface?
+
+On overlaps of charts, the coordinate changes of a Riemann surface are holomorphic, and interchanging the charts gives the holomorphic inverse [@mitRiemannSurfaceNotes, p. 4].
 
 **Definition**: A Riemann surface S is a connected Hausdorff topological space equipped with a **complex analytic atlas**: a collection of homeomorphisms (charts) φᵢ: Uᵢ → Vᵢ ⊂ ℂ covering S, such that all transition maps φⱼ ∘ φᵢ⁻¹ are holomorphic where defined.
 

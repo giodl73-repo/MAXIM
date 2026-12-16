@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-TOPOLOGY.md or promote .proof/backfill/sources/mathematics/proof-source/08-TOPOLOGY.source.md after review"
 proof_original: "08-TOPOLOGY.md"
+proof_repair_command: "proof backfill 08-TOPOLOGY.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -169,6 +172,8 @@ A **topology** on X is a collection τ of subsets of X (the "open sets") satisfy
 ---
 
 ## 3. Homeomorphisms — Topological Equivalence
+
+A homeomorphism is a continuous bijection whose inverse is continuous. For a continuous bijection from a compact space to a Hausdorff space, continuity of the inverse follows from those hypotheses [@leinsterGeneralTopology, Lemma B6.7].
 
 ### 3.1 Definition
 

@@ -170,7 +170,7 @@
     {
       "id": "block-16",
       "kind": "diagram_like",
-      "line": 496,
+      "line": 498,
       "heading_context": "## 9. Transformer (Architecture)",
       "confidence": "candidate",
       "text": "  Q, K entries ~ N(0,1) independently\n  (Q·K^T)_{ij} = Σ_{l=1}^{d_k} q_{il} k_{jl}\n  E[(q_il k_jl)²] = 1  (product of two unit Gaussian vars)\n  Var(q_i · k_j) = d_k  →  std(q_i · k_j) = √d_k\n\n  Without scaling: softmax input std grows as √d_k\n  For d_k=64: std≈8 → extreme softmax → near one-hot → vanishing gradient on non-max\n  With /√d_k: normalize to unit std → well-conditioned softmax",
@@ -181,7 +181,7 @@
     {
       "id": "block-17",
       "kind": "diagram_like",
-      "line": 508,
+      "line": 510,
       "heading_context": "## 9. Transformer (Architecture)",
       "confidence": "candidate",
       "text": "  PE(pos, 2i)   = sin(pos / 10000^{2i/d_model})\n  PE(pos, 2i+1) = cos(pos / 10000^{2i/d_model})\n\n  Linear attention property: PE(pos+k) can be expressed as linear function of PE(pos)\n  Proof: sin(a+b) = sin(a)cos(b) + cos(a)sin(b) — each frequency dimension rotates\n  The rotation matrix Mₖ exists such that PE(pos+k) = Mₖ PE(pos)\n  → Relative position can be computed from absolute encodings\n\n  Why not learned? Generalize to sequence lengths longer than training.\n  Modern: RoPE (rotary position embedding) — directly bakes rotation into Q,K matrices",
@@ -192,7 +192,7 @@
     {
       "id": "block-18",
       "kind": "diagram_like",
-      "line": 522,
+      "line": 524,
       "heading_context": "## 9. Transformer (Architecture)",
       "confidence": "candidate",
       "text": "  x → LayerNorm → MultiHeadSelfAttention → (+) → x'\n  x' → LayerNorm → FFN(2-layer MLP, d_ff=4d_model, GELU) → (+) → output\n\n  Pre-norm (modern): LayerNorm before sublayer, not after (stable training)\n  Post-norm (original): LayerNorm after residual connection",
@@ -203,7 +203,7 @@
     {
       "id": "block-19",
       "kind": "diagram_like",
-      "line": 537,
+      "line": 539,
       "heading_context": "## 10. BERT and Bidirectional Pretraining",
       "confidence": "candidate",
       "text": "  Architecture: Transformer encoder (no decoder)\n\n  Two pretraining tasks:\n\n  1. Masked Language Model (MLM):\n     15% of tokens replaced:\n       80% → [MASK]\n       10% → random word\n       10% → unchanged\n     Predict original token at masked positions\n     Loss: CE on masked positions only\n\n  2. Next Sentence Prediction (NSP):\n     Input: [CLS] Sentence A [SEP] Sentence B [SEP]\n     Binary classification: is B the next sentence after A?\n     (Later work: NSP is not helpful; dropped in RoBERTa)\n\n  Input representation:\n    Token embedding + Segment embedding (A vs B) + Position embedding\n    [CLS] token: classification representation (attended over all tokens)",
@@ -214,7 +214,7 @@
     {
       "id": "block-20",
       "kind": "diagram_like",
-      "line": 561,
+      "line": 563,
       "heading_context": "## 10. BERT and Bidirectional Pretraining",
       "confidence": "candidate",
       "text": "  BERT (encoder):  bidirectional — attends to all positions in both directions\n    → strong representations for classification, NER, QA (understanding)\n    → can't generate left-to-right (masked positions in training)\n\n  GPT (decoder):   causal/autoregressive — attends only to past positions\n    → natural for text generation\n    → left-to-right language model: P(w_t | w_1,...,w_{t-1})\n\n  T5 (encoder-decoder): encoder sees full input, decoder generates output\n    → general-purpose: translation, summarization, QA all as text-to-text",
@@ -225,7 +225,7 @@
     {
       "id": "block-21",
       "kind": "diagram_like",
-      "line": 575,
+      "line": 577,
       "heading_context": "## 10. BERT and Bidirectional Pretraining",
       "confidence": "candidate",
       "text": "  Classification: [CLS] → dense → softmax\n  Sequence labeling (NER): each token → dense → softmax\n  Span extraction (QA): start/end head over all positions\n  ≤ 10K labeled examples typically sufficient (BERT features are powerful)",
@@ -236,7 +236,7 @@
     {
       "id": "block-22",
       "kind": "diagram_like",
-      "line": 596,
+      "line": 598,
       "heading_context": "## 11. Scaling Laws and LLMs",
       "confidence": "candidate",
       "text": "  L(N, D) = E + A/N^α + B/D^β\n\n  Optimal for fixed compute C ≈ 6ND:\n    N_opt ∝ C^{0.5}\n    D_opt ∝ C^{0.5}\n    → N ≈ 20D  (train for 20 tokens per parameter)\n\n  GPT-3 (175B, 300B tokens): undertrained — should have used ~3.5T tokens\n  Chinchilla (70B, 1.4T tokens): better than GPT-3 with less compute",

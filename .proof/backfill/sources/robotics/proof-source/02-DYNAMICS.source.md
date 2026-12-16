@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-DYNAMICS.md or promote .proof/backfill/sources/robotics/proof-source/02-DYNAMICS.source.md after review"
 proof_original: "02-DYNAMICS.md"
+proof_repair_command: "proof backfill 02-DYNAMICS.md --output-source .proof/backfill/sources/robotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Robotics — Dynamics
 
 ## The Big Picture
+
+Inverse dynamics computes the joint forces and torques required for a specified motion [@robotics-source-02].
 
 Kinematics ignores forces. Dynamics answers: what joint torques produce a desired motion?
 This is the physics layer that sits between the control law and the actuators.

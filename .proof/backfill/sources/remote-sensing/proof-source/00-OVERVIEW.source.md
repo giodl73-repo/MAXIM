@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/remote-sensing/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/remote-sensing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -28,6 +31,8 @@ updated: null
 *Seeing from afar. Measuring what you cannot touch.*
 
 ## The Big Picture
+
+Remote sensing measures properties of a target from a distance, often by recording radiation reflected or emitted by the surface [@remote-sensing-00].
 
 Remote sensing acquires information about a target without physical contact. A sensor collects energy — reflected sunlight, emitted thermal radiation, or backscattered radar pulses — and from that signal alone reconstructs what the surface looks like, what it is made of, and how it is changing. The entire field is organized along three axes: **what energy you measure** (EM spectrum band), **where you measure from** (platform), and **what question you are answering** (application domain).
 

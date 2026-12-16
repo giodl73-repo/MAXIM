@@ -49,6 +49,8 @@ The Neural Tangent Kernel (NTK, Jacot et al. 2018) characterizes the dynamics of
 
 ## Gradient Descent as Kernel Regression
 
+In the infinite-width limit studied by Jacot and colleagues, the neural tangent kernel approaches a fixed limiting kernel during training [@mlt-jacot-ntk].
+
 **Start with the continuous-time gradient flow** (infinitesimal learning rate):
 
 ```

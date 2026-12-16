@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-HTTP-AND-API-SERVICE.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/03-HTTP-AND-API-SERVICE.source.md after review"
 proof_original: "03-HTTP-AND-API-SERVICE.md"
+proof_repair_command: "proof backfill 03-HTTP-AND-API-SERVICE.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/03-HTTP-AND-API-SERVICE.md
 canonical_path: rust-application-blueprints/03-HTTP-AND-API-SERVICE.md
-backsource_ids: [proof-backfill:rust-application-blueprints:03-http-and-api-service]
+backsource_ids: [proof-backfill:rust-application-blueprints:03-http-and-api-service, git-history:rust-application-blueprints:03-http-and-api-service]
 concepts: [http service, api contract, request lifecycle, backpressure, graceful shutdown, database migration]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -84,6 +87,8 @@ Keep framework extractors, response builders, and middleware errors out of the
 domain and application crates.
 
 ## Request Lifecycle and Authority
+
+HTTP calls a method idempotent when repeated identical requests have the same intended effect as one request. The server may still log each request or return different responses [@rfc9110, §9.2.2].
 
 ```
 accept connection/request

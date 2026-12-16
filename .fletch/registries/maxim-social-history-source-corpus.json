@@ -4,7 +4,7 @@
   "registry_id": "maxim-social-history-source-corpus",
   "fletches": [
     {
-      "id": "maxim.social-history.source-corpus.pebble",
+      "id": "maxim.social-history.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-social-history-source-corpus",
+          "to": "maxim.social-history.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-source-corpus.json",
             "module": "social-history",
+            "guide": "social-history/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-history.annales-school.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-history",
+            "guide": "social-history/01-ANNALES-SCHOOL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-history.longue-duree.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-history",
+            "guide": "social-history/02-LONGUE-DUREE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-history.history-from-below.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-history",
+            "guide": "social-history/03-HISTORY-FROM-BELOW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-history.quantitative-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-history",
+            "guide": "social-history/04-QUANTITATIVE-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-history.gender-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-history",
+            "guide": "social-history/05-GENDER-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-history.postcolonial.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-history",
+            "guide": "social-history/06-POSTCOLONIAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-history.material-culture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-history",
+            "guide": "social-history/07-MATERIAL-CULTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-history.memory-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-history",
+            "guide": "social-history/08-MEMORY-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.social-history.digital-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "social-history",
+            "guide": "social-history/09-DIGITAL-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "social-history",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.source-corpus.pebble",
+          "to": "maxim.social-history.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-history",
             "guide": "social-history/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.social-history.overview.pebble",
+      "id": "maxim.social-history.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.overview.view",
+          "to": "maxim.social-history.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-overview.json",
-            "module": "social-history",
+            "guide": "social-history/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-history-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.source-corpus.pebble",
+          "to": "maxim.social-history.annales-school.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-history",
             "guide": "social-history/01-ANNALES-SCHOOL.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.social-history.annales-school.pebble",
+      "id": "maxim.social-history.annales-school.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.annales-school.view",
+          "to": "maxim.social-history.annales-school.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-annales-school.json",
-            "module": "social-history",
+            "guide": "social-history/01-ANNALES-SCHOOL.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-history-annales-school.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.source-corpus.pebble",
+          "to": "maxim.social-history.longue-duree.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-history",
             "guide": "social-history/02-LONGUE-DUREE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.social-history.longue-duree.pebble",
+      "id": "maxim.social-history.longue-duree.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.longue-duree.view",
+          "to": "maxim.social-history.longue-duree.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-longue-duree.json",
-            "module": "social-history",
+            "guide": "social-history/02-LONGUE-DUREE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-history-longue-duree.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.source-corpus.pebble",
+          "to": "maxim.social-history.history-from-below.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-history",
             "guide": "social-history/03-HISTORY-FROM-BELOW.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.social-history.history-from-below.pebble",
+      "id": "maxim.social-history.history-from-below.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.history-from-below.view",
+          "to": "maxim.social-history.history-from-below.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-history-from-below.json",
-            "module": "social-history",
+            "guide": "social-history/03-HISTORY-FROM-BELOW.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-history-history-from-below.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.source-corpus.pebble",
+          "to": "maxim.social-history.quantitative-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-history",
             "guide": "social-history/04-QUANTITATIVE-HISTORY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.social-history.quantitative-history.pebble",
+      "id": "maxim.social-history.quantitative-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.quantitative-history.view",
+          "to": "maxim.social-history.quantitative-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-quantitative-history.json",
-            "module": "social-history",
+            "guide": "social-history/04-QUANTITATIVE-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-history-quantitative-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.source-corpus.pebble",
+          "to": "maxim.social-history.gender-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-history",
             "guide": "social-history/05-GENDER-HISTORY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.social-history.gender-history.pebble",
+      "id": "maxim.social-history.gender-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.gender-history.view",
+          "to": "maxim.social-history.gender-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-gender-history.json",
-            "module": "social-history",
+            "guide": "social-history/05-GENDER-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-history-gender-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.source-corpus.pebble",
+          "to": "maxim.social-history.postcolonial.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-history",
             "guide": "social-history/06-POSTCOLONIAL.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.social-history.postcolonial.pebble",
+      "id": "maxim.social-history.postcolonial.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.postcolonial.view",
+          "to": "maxim.social-history.postcolonial.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-postcolonial.json",
-            "module": "social-history",
+            "guide": "social-history/06-POSTCOLONIAL.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-history-postcolonial.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.source-corpus.pebble",
+          "to": "maxim.social-history.material-culture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-history",
             "guide": "social-history/07-MATERIAL-CULTURE.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.social-history.material-culture.pebble",
+      "id": "maxim.social-history.material-culture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.material-culture.view",
+          "to": "maxim.social-history.material-culture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-material-culture.json",
-            "module": "social-history",
+            "guide": "social-history/07-MATERIAL-CULTURE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-history-material-culture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.source-corpus.pebble",
+          "to": "maxim.social-history.memory-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-history",
             "guide": "social-history/08-MEMORY-HISTORY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.social-history.memory-history.pebble",
+      "id": "maxim.social-history.memory-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.memory-history.view",
+          "to": "maxim.social-history.memory-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-memory-history.json",
-            "module": "social-history",
+            "guide": "social-history/08-MEMORY-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-history-memory-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.source-corpus.pebble",
+          "to": "maxim.social-history.digital-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "social-history",
             "guide": "social-history/09-DIGITAL-HISTORY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.social-history.digital-history.pebble",
+      "id": "maxim.social-history.digital-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.social-history.digital-history.view",
+          "to": "maxim.social-history.digital-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "social-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.social-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-social-history-digital-history.json",
-            "module": "social-history",
+            "guide": "social-history/09-DIGITAL-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-social-history-digital-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -55,6 +55,8 @@ ANNALES: THREE GENERATIONS
 
 ## Marc Bloch (1886-1944): Method and Feudal Society
 
+In The Historian’s Craft, Bloch examines how historians observe the past through evidence and test what their sources can tell them [@bloch-historians-craft].
+
 Bloch was arguably the more methodologically innovative of the two founders. His arrest and execution by the Gestapo in 1944 cut short the most influential practitioner of early Annales method:
 
 ```

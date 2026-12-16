@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-FABRIC-CONSTRUCTION.md or promote .proof/backfill/sources/textiles/proof-source/05-FABRIC-CONSTRUCTION.source.md after review"
 proof_original: "05-FABRIC-CONSTRUCTION.md"
+proof_repair_command: "proof backfill 05-FABRIC-CONSTRUCTION.md --output-source .proof/backfill/sources/textiles/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Fabric Construction
 
 ## Weaving, Knitting, Felting, Nonwovens — How Yarn Becomes Cloth
+
+Weaving interlaces yarns, knitting interloops them, and nonwoven construction can bond fibers directly [@textiles-source-05].
 
 ## The Big Picture: Four Fundamentally Different Methods
 

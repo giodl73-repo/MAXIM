@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MINERAL-IDENTIFICATION.md or promote .proof/backfill/sources/mineralogy/proof-source/09-MINERAL-IDENTIFICATION.source.md after review"
 proof_original: "09-MINERAL-IDENTIFICATION.md"
+proof_repair_command: "proof backfill 09-MINERAL-IDENTIFICATION.md --output-source .proof/backfill/sources/mineralogy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ updated: null
 ---
 
 ## Level 1: Hand Specimen Identification
+
+Hand-specimen identification combines observations such as luster and cleavage with tests such as hardness and streak [@min-mit-identification].
 
 The field geologist's toolkit: observation and a few simple tests.
 

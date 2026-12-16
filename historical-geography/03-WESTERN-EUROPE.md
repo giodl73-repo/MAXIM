@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture (c. 1000–1500 CE)
 
+William of Normandy's victory at Hastings in 1066 opened the way to the Norman conquest of England [@historical-geography-source-03].
+
 ```
 WESTERN EUROPE c. 1000 CE
 

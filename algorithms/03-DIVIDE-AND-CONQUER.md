@@ -70,6 +70,10 @@ by being clever in the combine step.
 
 ## Layer 1: The Template and the Two Canonical Sorts
 
+Merge sort recursively sorts two halves, then merges them in linear time.
+Balanced splitting gives logarithmic depth, so the total work is O(n log n)
+[@mitIntroAlgorithms, Lecture 3].
+
 ```
   divide_and_conquer(P):
      if |P| small: return base_solve(P)        # base case

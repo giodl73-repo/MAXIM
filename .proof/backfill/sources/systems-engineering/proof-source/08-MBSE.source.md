@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MBSE.md or promote .proof/backfill/sources/systems-engineering/proof-source/08-MBSE.source.md after review"
 proof_original: "08-MBSE.md"
+proof_repair_command: "proof backfill 08-MBSE.md --output-source .proof/backfill/sources/systems-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Model-Based Systems Engineering (MBSE)
 
 ## The Big Picture
+
+Model-based systems engineering uses models to support requirements, design, analysis, verification, and validation across the system life cycle [@systems-engineering-source-08].
 
 MBSE replaces document-centric SE with a central authoritative model. Instead of a pile of documents (SRS, ICD, architecture description) that go out of sync with each other, the model IS the design. Documents are generated views of the model.
 

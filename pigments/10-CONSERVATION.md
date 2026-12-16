@@ -45,6 +45,8 @@ updated: null
 
 ## Why Pigments Degrade
 
+Visible light can fade sensitive colorants, and the damage accumulates with exposure [@pig-cci-light].
+
 ### Photodegradation (Organic Pigments)
 
 ```

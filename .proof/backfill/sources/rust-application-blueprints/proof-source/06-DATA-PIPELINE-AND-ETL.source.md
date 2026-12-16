@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-DATA-PIPELINE-AND-ETL.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/06-DATA-PIPELINE-AND-ETL.source.md after review"
 proof_original: "06-DATA-PIPELINE-AND-ETL.md"
+proof_repair_command: "proof backfill 06-DATA-PIPELINE-AND-ETL.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/06-DATA-PIPELINE-AND-ETL.md
 canonical_path: rust-application-blueprints/06-DATA-PIPELINE-AND-ETL.md
-backsource_ids: [proof-backfill:rust-application-blueprints:06-data-pipeline-and-etl]
+backsource_ids: [proof-backfill:rust-application-blueprints:06-data-pipeline-and-etl, git-history:rust-application-blueprints:06-data-pipeline-and-etl]
 concepts: [data pipeline, etl, schema contract, watermark, lineage, reconciliation, dataset publication]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -111,6 +114,8 @@ completeness relative to an ordering domain; late data policy must say when that
 claim can be revised.
 
 ## Transform, Quality, and Rejection
+
+Arrow defines a columnar representation for in-memory data. It can carry typed batches between pipeline stages, while your pipeline still defines which schema changes and invalid rows it accepts [@arrowColumnar].
 
 | Rule class | Example outcome |
 |------------|-----------------|

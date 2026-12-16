@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-LEARNING-BASED-CONTROL.md or promote .proof/backfill/sources/control-theory/proof-source/09-LEARNING-BASED-CONTROL.source.md after review"
 proof_original: "09-LEARNING-BASED-CONTROL.md"
+proof_repair_command: "proof backfill 09-LEARNING-BASED-CONTROL.md --output-source .proof/backfill/sources/control-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -122,6 +125,8 @@ SAC (Soft Actor-Critic):
 ---
 
 ## 2. Model-Based RL
+
+Dyna illustrates how a learned model can complement experience from the real environment. The model generates simulated transitions for planning while real transitions update both the learned model and the value estimates [@sutton-barto-reinforcement, section 8.2].
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐

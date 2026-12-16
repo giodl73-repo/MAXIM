@@ -55,6 +55,8 @@ The 30 years from Einstein's annus mirabilis (1905) to the stabilization of quan
 
 ## Layer 1: Einstein's Special Relativity (1905)
 
+The Library of Congress lists *On the Electrodynamics of Moving Bodies* separately from Einstein's paper on a body's inertia and energy content. Both appeared in 1905, but they make different arguments [@locEinstein1905].
+
 ### The Annus Mirabilis
 
 In 1905, Albert Einstein (26 years old, Patent Office clerk in Bern) published four papers that each would have been sufficient to establish a major physicist's reputation:

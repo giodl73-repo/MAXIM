@@ -229,6 +229,10 @@ FOOD WEB STRUCTURE:
 
 ## Biogeochemical Cycles
 
+Matter can cycle through an ecosystem. Energy flows through food webs,
+with only part of the energy at one trophic level available to the next
+[@openstaxBioEnergyFlow].
+
 ```
 CARBON CYCLE:
   Input: photosynthesis (CO₂ → organic C)

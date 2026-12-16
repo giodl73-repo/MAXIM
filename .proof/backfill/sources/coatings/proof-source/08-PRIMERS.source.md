@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PRIMERS.md or promote .proof/backfill/sources/coatings/proof-source/08-PRIMERS.source.md after review"
 proof_original: "08-PRIMERS.md"
+proof_repair_command: "proof backfill 08-PRIMERS.md --output-source .proof/backfill/sources/coatings/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ vs. 1 coat primer + 2 coats topcoat if done right the first time.
 ---
 
 ## 1. The Stain-Blocking Spectrum
+
+When water-soluble wood extractives can bleed through a finish, the USDA Wood Handbook describes using a stain-blocking primer before the topcoat [@usda-finishing-wood, chapter 16 Water-Soluble Extractives].
 
 Understanding when each primer tier is needed is the core skill.
 

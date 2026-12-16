@@ -25,6 +25,10 @@ updated: null
 
 ## Big Picture: Flight Mechanics Stack
 
+Static stability concerns the initial tendency after a disturbance.
+Dynamic stability describes how the subsequent motion evolves over
+time [@faaPilotHandbook25c, Chapter 5].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                         FLIGHT MECHANICS FRAMEWORK                          │

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SPINNING.md or promote .proof/backfill/sources/dyeing-fiber/proof-source/05-SPINNING.source.md after review"
 proof_original: "05-SPINNING.md"
+proof_repair_command: "proof backfill 05-SPINNING.md --output-source .proof/backfill/sources/dyeing-fiber/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -90,6 +93,8 @@ YARN GEOMETRY:
 ---
 
 ## Drop Spindle: Gravity-Driven Spinning
+
+A spindle whorl helps keep the spindle rotating as twist enters the drawn fibers and turns them into yarn [@ashmolean-spinning].
 
 The oldest spinning tool. A shaft with a whorl (flywheel) that stores rotational momentum. Available worldwide from Neolithic period forward:
 

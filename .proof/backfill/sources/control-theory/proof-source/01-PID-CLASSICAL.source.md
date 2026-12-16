@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PID-CLASSICAL.md or promote .proof/backfill/sources/control-theory/proof-source/01-PID-CLASSICAL.source.md after review"
 proof_original: "01-PID-CLASSICAL.md"
+proof_repair_command: "proof backfill 01-PID-CLASSICAL.md --output-source .proof/backfill/sources/control-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -111,6 +114,8 @@ WINDUP (actuator saturates):      Add anti-windup: clamp integrator when saturat
 ---
 
 ## Anti-Windup
+
+If an actuator saturates while an integral term continues to accumulate error, the stored integral can delay recovery when the system returns to its controllable range. Anti-windup mechanisms use saturation information to limit this accumulation [@astrom-murray-feedback, chapter 11].
 
 ## Engineering Bridge: Anti-Windup as Backpressure
 

@@ -81,6 +81,8 @@ current wall clock.
 
 ## Time, Window, and Overlap Contracts
 
+Use `Instant` for measuring elapsed time within a run. Keep wall-clock timestamps and schedule time zones explicit when identifying which input window a job should process [@rustStdInstant].
+
 | Question | Choices |
 |----------|---------|
 | Window basis | event time, source commit time, or scheduler time |

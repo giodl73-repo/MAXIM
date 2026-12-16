@@ -153,6 +153,8 @@ onto the electrode for ultratrace analysis.
 
 ## Calibration: Turning Signal into Concentration
 
+Standard additions keep the sample matrix in the calibration. When the concentration comes from extrapolating the response line, check that the linear response model applies over that range [@iupacAnalyticalCalibration].
+
 | Method | How | Use when |
 |---|---|---|
 | External standard | build curve from pure standards; read unknown against it | matrix is clean/reproducible |

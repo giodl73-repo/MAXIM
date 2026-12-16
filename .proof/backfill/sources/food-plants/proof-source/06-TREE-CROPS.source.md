@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-TREE-CROPS.md or promote .proof/backfill/sources/food-plants/proof-source/06-TREE-CROPS.source.md after review"
 proof_original: "06-TREE-CROPS.md"
+proof_repair_command: "proof backfill 06-TREE-CROPS.md --output-source .proof/backfill/sources/food-plants/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -47,6 +50,8 @@ Colonialism         Easily destroyed, replanted Groves = generational wealth
 ---
 
 ## Olive (*Olea europaea*): Mediterranean Civilization Anchor
+
+The common olive is a Mediterranean evergreen grown for its fruit, which ripens from green to black [@rhs-common-olive].
 
 ### Domestication and Biology
 

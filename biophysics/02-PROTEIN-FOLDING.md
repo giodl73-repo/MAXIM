@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Anfinsen’s ribonuclease experiments showed that, under suitable conditions, a protein could regain its active conformation after unfolding [@anfinsen-nobel-lecture].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                   PROTEIN FOLDING LANDSCAPE                              │

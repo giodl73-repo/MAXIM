@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-HOX-GENES.md or promote .proof/backfill/sources/developmental-biology/proof-source/04-HOX-GENES.source.md after review"
 proof_original: "04-HOX-GENES.md"
+proof_repair_command: "proof backfill 04-HOX-GENES.md --output-source .proof/backfill/sources/developmental-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # HOX Genes and Axial Patterning
 
 ## The Big Picture
+
+In fruit flies, homeotic selector genes help determine segment identity along the head-to-tail axis [@homeotic-selector-genes].
 
 HOX genes are master transcription factors that specify positional identity along the anterior-posterior body axis. Their discovery — and the finding that they are conserved from insects to humans — was one of the most spectacular discoveries in 20th-century biology.
 

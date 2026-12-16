@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+In air and other fluids, a sound wave carries pressure variations through the
+medium. The fluid particles oscillate locally while the disturbance travels
+[@openstaxSoundWaves, §17.1].
+
 Acoustics is the physics and engineering of mechanical waves in elastic media.
 Sound is a longitudinal pressure wave: molecules oscillate parallel to the direction of propagation.
 

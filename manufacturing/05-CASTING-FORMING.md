@@ -49,6 +49,8 @@ FORMATIVE MANUFACTURING MAP
 
 ## Sand Casting
 
+In conventional sand casting, a reusable pattern can shape a mold that is broken to remove the casting [@mfg-asm-expendable].
+
 ### Process Flow
 
 ```

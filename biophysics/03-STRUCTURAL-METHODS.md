@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The Protein Data Bank records how a structure was determined and distinguishes methods such as X-ray diffraction, electron microscopy, and solution NMR [@rcsb-method-attributes].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │              STRUCTURAL BIOLOGY METHOD LANDSCAPE                         │

@@ -102,6 +102,8 @@ CALIFORNIA MISSIONS (21 missions, 1769–1833):
 
 ## Plantation Archaeology and the Archaeology of the Enslaved
 
+The Mulberry Row reassessment combines artifacts and features with documentary evidence to interpret a changing work and living area at Monticello [@monticelloMulberryRow].
+
 This is among the most politically significant subfields of historical archaeology — because the written record was produced by enslavers, not the enslaved.
 
 ```

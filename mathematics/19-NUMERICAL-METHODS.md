@@ -65,6 +65,8 @@ with error analysis as the unifying thread.
 
 ## 1. Floating-Point Arithmetic
 
+When two previously rounded values are nearly equal, subtraction can expose their existing rounding errors. Reformulating the calculation can reduce this loss of relative accuracy [@goldberg1991FloatingPoint].
+
 ### 1.1 IEEE 754 Representation
 
 ```

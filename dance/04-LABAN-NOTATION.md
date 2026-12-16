@@ -52,6 +52,8 @@ Rudolf Laban (1879-1958) created two distinct but related systems: Labanotation 
 
 ## Labanotation: The Score System
 
+In Labanotation, a direction symbol’s shape indicates where a movement goes, shading indicates its level, and vertical length represents its duration [@dnb-labanotation-fundamentals].
+
 Labanotation is a staff-based notation system. Unlike musical notation (horizontal time axis), Labanotation uses a **vertical time axis** -- you read from bottom to top, as the body moves upward through time.
 
 ### The Staff Structure

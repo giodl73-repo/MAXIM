@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-CERAMIC-TRADES.md or promote .proof/backfill/sources/ceramics/proof-source/10-CERAMIC-TRADES.source.md after review"
 proof_original: "10-CERAMIC-TRADES.md"
+proof_repair_command: "proof backfill 10-CERAMIC-TRADES.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Ceramic Trades — Potter, Kiln Master, Tile Maker, Porcelain Painter
 
 ## The Big Picture
+
+The U.S. Bureau of Labor Statistics lists ceramic artists among craft artists and describes techniques including shaping clay on a wheel and firing finished forms [@blsCraftFineArtists].
 
 Ceramics is one of humanity's oldest continuous industries. The trades within it span from the industrial production worker doing one narrow task 500 times a day to the studio artist who controls the entire process from clay to sale. Understanding the trade structure illuminates why certain ceramic traditions look the way they do.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PLANT-DEFENSES.md or promote .proof/backfill/sources/botany/proof-source/08-PLANT-DEFENSES.source.md after review"
 proof_original: "08-PLANT-DEFENSES.md"
+proof_repair_command: "proof backfill 08-PLANT-DEFENSES.md --output-source .proof/backfill/sources/botany/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Plant Defenses — Alkaloids, Terpenes, Phenolics, and the Arms Race
 
 ## The Big Picture
+
+Some plants have epidermal hairs called trichomes that can discourage herbivory. Trichomes can also serve other functions, including reducing water loss [@openstaxPlantStems].
 
 Plants cannot run away. Their defense system is entirely chemical — a library of ~200,000 known secondary metabolites evolved specifically to deter, damage, or manipulate herbivores, pathogens, and competitors. These same compounds are why food is flavorful, why medicine works, and why some plants are toxic.
 

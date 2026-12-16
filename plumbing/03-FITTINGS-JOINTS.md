@@ -21,6 +21,8 @@ updated: null
 
 ## Eight Ways to Connect Pipes
 
+In a soldered copper joint, capillary action draws molten solder into the narrow gap between the tube and fitting [@plumbing-source-03].
+
 ## The Big Picture
 
 ```

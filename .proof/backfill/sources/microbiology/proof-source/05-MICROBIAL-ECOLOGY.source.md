@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MICROBIAL-ECOLOGY.md or promote .proof/backfill/sources/microbiology/proof-source/05-MICROBIAL-ECOLOGY.source.md after review"
 proof_original: "05-MICROBIAL-ECOLOGY.md"
+proof_repair_command: "proof backfill 05-MICROBIAL-ECOLOGY.md --output-source .proof/backfill/sources/microbiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Microbial Ecology
 
 ## The Big Picture
+
+Microorganisms help cycle carbon, nitrogen, and sulfur between living organisms and the environment [@microbiology-source-05].
 
 ```
 MICROBIAL ECOLOGY: MICROBES AS ECOSYSTEM ENGINEERS

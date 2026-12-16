@@ -65,6 +65,8 @@ on which that safe code relies**.
 
 ## Unsafe Is a Universal Obligation
 
+An `unsafe fn` may impose conditions that its caller must meet. A safe wrapper must establish those conditions for all inputs its safe API accepts [@rustRefUnsafe].
+
 An `unsafe` block says the compiler cannot prove some required fact. The author
 must make the missing facts explicit:
 

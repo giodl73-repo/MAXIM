@@ -76,6 +76,8 @@ updated: null
 
 ## Entropy: The Fundamental Measure
 
+Shannon’s framework separates the problem of representing a source efficiently from the problem of transmitting its messages reliably through a noisy channel [@shannon-communication-1948].
+
 Shannon's entropy of a discrete random variable X with distribution p:
 
 $$\boxed{H(X) = -\sum_{x} p(x) \log_2 p(x) \text{ bits}}$$

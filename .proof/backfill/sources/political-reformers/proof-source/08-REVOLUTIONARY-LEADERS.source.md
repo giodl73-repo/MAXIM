@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-REVOLUTIONARY-LEADERS.md or promote .proof/backfill/sources/political-reformers/proof-source/08-REVOLUTIONARY-LEADERS.source.md after review"
 proof_original: "08-REVOLUTIONARY-LEADERS.md"
+proof_repair_command: "proof backfill 08-REVOLUTIONARY-LEADERS.md --output-source .proof/backfill/sources/political-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -73,6 +76,8 @@ updated: null
 ---
 
 ## Vladimir Ilyich Lenin (1870–1924)
+
+In an October 1921 report, Lenin described the New Economic Policy as an abrupt departure from the Soviet government’s previous economic approach [@reform-lenin-nep].
 
 ### The Theory: Vanguard Party
 

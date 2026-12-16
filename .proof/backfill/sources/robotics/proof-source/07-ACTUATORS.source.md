@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ACTUATORS.md or promote .proof/backfill/sources/robotics/proof-source/07-ACTUATORS.source.md after review"
 proof_original: "07-ACTUATORS.md"
+proof_repair_command: "proof backfill 07-ACTUATORS.md --output-source .proof/backfill/sources/robotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Robotics — Actuators
 
 ## The Big Picture
+
+Gearing changes the effective inertia of a motor rotor as seen at the joint [@robotics-source-02].
 
 Actuators are where computation meets physics. Every joint torque from the controller
 must be physically produced by a motor, drive, and transmission. The choice of actuator

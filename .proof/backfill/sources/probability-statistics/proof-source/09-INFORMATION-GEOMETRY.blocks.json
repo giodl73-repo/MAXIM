@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 171,
+      "line": 173,
       "heading_context": "## Wasserstein Geometry vs. KL Geometry",
       "confidence": "candidate",
       "text": "  KL DIVERGENCE (Fisher geometry)           WASSERSTEIN DISTANCE (optimal transport)\n  ──────────────────────────────────────    ──────────────────────────────────────\n  D_KL(p||q) = ∫ p log(p/q)               W_p(mu, nu) = (inf_gamma ∫ d(x,y)^p d gamma)^{1/p}\n  Requires: p << q (absolute continuity)   Works for: any distributions on metric space\n  Ignores ground metric on X               Respects ground metric (geometry of X matters)\n  Not a true distance (asymmetric)         True distance (symmetric, triangle inequality)\n\n  WHEN TO USE KL:                          WHEN TO USE WASSERSTEIN:\n  Parametric families (exponential family)  Distributions with non-overlapping support\n  MLE (= forward KL minimization)           GANs (Wasserstein GAN avoids mode collapse)\n  Variational inference                     Domain adaptation (transport plan = alignment)\n  Information-theoretic problems            Distributional robustness (Wasserstein balls)\n  Fisher-Rao is natural metric              Generates useful interpolations (displacement)\n\n  KEY DIFFERENCE:\n  KL = ∞ when supports don't overlap.      Wasserstein is always finite on compact spaces.\n  This is why KL-based training (standard   Wasserstein GAN replaces KL with W_1,\n  GAN) suffers mode collapse: generator     giving gradients even when generator and\n  can't \"see\" the target when supports      data distributions don't overlap.\n  are disjoint.",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 344,
+      "line": 346,
       "heading_context": "## Connections to Other Library Directories",
       "confidence": "candidate",
       "text": "  information-theory/\n    Entropy: H(p) = -E_p[log p] (this is the log-partition minus energy)\n    KL divergence D_KL(p||q) = E_p[log p/q] (basis of 09-INFORMATION-GEOMETRY)\n    Mutual information I(X;Y) = D_KL(p(X,Y) || p(X)p(Y))\n    Channel capacity = geometric optimization on simplex of input distributions\n\n  differential-geometry/\n    The statistical manifold IS a Riemannian manifold (see 04-RIEMANNIAN-GEOMETRY)\n    Connections, curvature, geodesics all apply (see 05-CONNECTIONS, 06-CURVATURE)\n    The e- and m-connections are the two canonical affine connections on S\n    Lie groups appear: exponential map on statistical manifold ~ exponential family\n\n  data-science/\n    Natural gradient -> K-FAC -> Adam optimizer (deep learning)\n    Variational inference = reverse KL minimization on posterior manifold\n    VAE (Variational Autoencoder) = ELBO optimization (ELBO = -KL + log likelihood)\n    Gaussian processes: the Fisher metric for GP family gives natural GP updates",

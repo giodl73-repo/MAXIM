@@ -182,6 +182,8 @@ Minard made several other flow maps (cotton trade, wine exports) using the same 
 
 ## Choropleth Maps
 
+Use a denominator that matches the comparison, such as population for a per-person rate or area for density. Totals can be shown with proportional symbols instead [@psuChoroplethStandardization].
+
 The most common thematic map type, and the most frequently misused.
 
 ```

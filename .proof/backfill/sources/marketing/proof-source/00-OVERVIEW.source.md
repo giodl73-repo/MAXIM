@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/marketing/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/marketing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ This guide is the map. Each numbered guide drills into one layer.
 ---
 
 ## The Marketing Concept (and what it replaced)
+
+The marketing concept starts with customer needs and uses them to guide decisions about what the organization offers [@mkt-os-concept].
 
 The single most important idea in modern marketing is also the oldest debate:
 *what orients the firm?* The field evolved through distinct orientations.

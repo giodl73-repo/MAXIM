@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Braudel's 1958 essay distinguishes the slow movement of historical structures from shorter cycles and individual events [@social-history-source-02].
+
 Fernand Braudel's "longue durée" (long duration) is the most influential concept in 20th-century
 French historiography. The idea: history operates at multiple temporal scales simultaneously —
 from the very slow geological and climatic rhythms that barely move in human time, through

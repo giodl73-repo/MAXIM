@@ -56,6 +56,8 @@ The solar system formed from a collapsing molecular cloud ~4.567 billion years a
 
 ## Stage 1: The Protoplanetary Disk
 
+As the solar nebula collapsed, material settled into a disk around the growing Sun, and solids in the disk accreted into larger bodies [@planet-nasa-formation].
+
 A collapsing molecular cloud conserves angular momentum → flattens into a disk. The proto-Sun sits at the center; temperature decreases outward.
 
 ```

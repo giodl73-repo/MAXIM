@@ -414,6 +414,8 @@ MECHANISTIC INTERPRETABILITY:
 
 ## AI Governance
 
+NIST organizes its voluntary AI risk management framework around Govern, Map, Measure, and Manage, with governance informing the other functions [@nist-ai-rmf].
+
 ```
 EU AI ACT (2024)
 =================

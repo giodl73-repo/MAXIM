@@ -125,6 +125,8 @@ EXAMPLE SETTS by yarn weight:
 
 ## The Three Primary Weave Structures
 
+In plain weave, the weft passes over and under alternate warp threads, reversing the sequence on the next pass [@gwu-textile-terms].
+
 All weave structures are variations on three parent structures:
 
 ### Plain Weave (Tabby)

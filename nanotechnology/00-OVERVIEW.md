@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Around 1 to 100 nanometers, some materials exhibit physical or chemical properties that differ from those of the bulk material [@nanotechnology-source-00].
+
 Nanotechnology operates in the 1–100 nm regime where quantum mechanics, surface chemistry,
 and thermal fluctuations dominate over classical mechanics. This is not just "small engineering"
 — it is a different physical regime with different governing equations.

@@ -55,6 +55,8 @@ Selectivity = which traits predict survival (lower hazard ratio in Cox model ter
 
 ## Background Extinction vs. Mass Extinction
 
+Mass extinction involves a large loss of species across the globe over a geologically short interval [@paleo-nhm-extinction].
+
 ```
 NORMAL (BACKGROUND) EXTINCTION:
   ~0.1–1 extinction/million species-years (varies by clade and time)

@@ -39,9 +39,10 @@
       "coatings/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-coatings-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-coatings-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-coatings-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-coatings-source-corpus.mdport.json",
+    "mdport_pack_sections": 181,
     "guide_packs": [
       ".mdport/packs/maxim-coatings-overview.mdport.json",
       ".mdport/packs/maxim-coatings-paint-history.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-coatings-primers.mdport.json",
       ".mdport/packs/maxim-coatings-surface-prep.mdport.json"
     ],
+    "guide_pack_sections": {
+      "coatings/00-OVERVIEW.md": 12,
+      "coatings/01-PAINT-HISTORY.md": 18,
+      "coatings/02-PAINT-COMPOSITION.md": 23,
+      "coatings/03-WOOD-STAINS.md": 18,
+      "coatings/04-VARNISH-LACQUER.md": 13,
+      "coatings/05-INDUSTRIAL-COATINGS.md": 13,
+      "coatings/06-ADHESIVES.md": 15,
+      "coatings/07-SEALANTS-CAULKS.md": 25,
+      "coatings/08-PRIMERS.md": 26,
+      "coatings/09-SURFACE-PREP.md": 18
+    },
     "fletch_registry": ".fletch/registries/maxim-coatings-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

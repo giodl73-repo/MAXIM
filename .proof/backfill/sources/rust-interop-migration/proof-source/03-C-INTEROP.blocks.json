@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 169,
+      "line": 171,
       "heading_context": "## Calling C from Rust",
       "confidence": "candidate",
       "text": "use std::ffi::{c_char, c_int, CString};\n\n#[link(name = \"legacy\")]\nunsafe extern \"C\" {\n    fn legacy_open(path: *const c_char) -> c_int;\n}\n\npub fn open(path: &str) -> Result<(), i32> {\n    let path = CString::new(path).map_err(|_| -1)?;\n    let rc = unsafe { legacy_open(path.as_ptr()) };\n    if rc == 0 { Ok(()) } else { Err(rc) }\n}",

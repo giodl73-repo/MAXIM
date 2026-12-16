@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 173,
+      "line": 177,
       "heading_context": "### The Web Proposal",
       "confidence": "candidate",
       "text": "THE WEB'S THREE COMPONENTS (Berners-Lee, 1989–1991)\n=====================================================\n\n  URI / URL — Uniform Resource Identifier / Locator\n  ──────────────────────────────────────────────────\n  A universal naming scheme for any resource.\n  http://info.cern.ch/hypertext/WWW/TheProject.html\n\n  scheme://host[:port]/path?query#fragment\n  http://     — protocol\n  info.cern.ch — hostname (resolved via DNS)\n  /hypertext/WWW/TheProject.html — path to resource\n\n  Critical: the namespace is globally distributed.\n  No central registry controls what URLs exist under a domain.\n\n  HTTP — HyperText Transfer Protocol\n  ────────────────────────────────────\n  Request-response protocol.\n  Stateless: each request independent.\n  Verbs: GET, POST (originally); later PUT, DELETE, PATCH.\n\n  GET /hypertext/WWW/TheProject.html HTTP/1.0\n  Host: info.cern.ch\n\n  HTTP/1.0 200 OK\n  Content-Type: text/html\n  [body follows]\n\n  Statelessness is a design choice (not a limitation):\n  Scales horizontally — any server can handle any request.\n  Session state managed by cookies (Netscape, 1994) or tokens.\n\n  HTML — HyperText Markup Language\n  ──────────────────────────────────\n  Markup language for documents with links.\n  Derived from SGML.\n\n  <a href=\"http://other-site.com/document\">link text</a>\n  The href attribute is the hypertext — the link to another document.\n\n  HTML was intentionally simple: easy to parse, easy to write,\n  graceful degradation (unknown tags ignored).\n  This permissiveness led to decades of browser quirks.",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 231,
+      "line": 235,
       "heading_context": "### The Gift to the World",
       "confidence": "candidate",
       "text": "COUNTERFACTUAL: PATENTED WEB\n==============================\n\n  Every web server → license fee\n  Every browser → license fee\n  Every web page → potentially licensed content\n\n  The web would likely have developed as fragmented\n  proprietary systems, similar to CompuServe, AOL, MSN\n  — walled gardens with incompatible protocols.\n\n  The open web's economic value:\n    Estimated at $1–2 trillion/year globally (Deloitte, 2012).\n    All of e-commerce, all of search advertising, all of SaaS.\n    Berners-Lee captured essentially none of this.\n\n  Compare: Qualcomm's CDMA patents earn ~$7 billion/year.\n           Berners-Lee's HTTP patents: $0.",

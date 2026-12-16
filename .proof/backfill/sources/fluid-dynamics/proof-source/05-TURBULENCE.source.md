@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TURBULENCE.md or promote .proof/backfill/sources/fluid-dynamics/proof-source/05-TURBULENCE.source.md after review"
 proof_original: "05-TURBULENCE.md"
+proof_repair_command: "proof backfill 05-TURBULENCE.md --output-source .proof/backfill/sources/fluid-dynamics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ TURBULENCE — CONCEPTUAL MAP
 ---
 
 ## Reynolds Decomposition and RANS
+
+RANS models provide different ways to close the averaged equations. The Turbulence Modeling Resource documents model equations and supplies cases for implementation verification and validation [@tmbwg-rans-models].
 
 The most common approach to turbulence: decompose velocity into mean + fluctuation.
 

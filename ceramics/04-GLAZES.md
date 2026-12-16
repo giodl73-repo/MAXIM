@@ -155,6 +155,8 @@ PbO               Lead oxide (historical) BANNED for food ware; was the
 
 ## Glaze Surface Types
 
+A glaze can be transparent or opaque. Surface appearance and opacity are separate characteristics, so a glossy glaze need not be transparent [@wamCeramicsCare].
+
 ```
 GLOSS
 ======

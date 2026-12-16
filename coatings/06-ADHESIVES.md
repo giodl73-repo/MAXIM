@@ -499,6 +499,8 @@ ADHESIVE BOND MECHANISMS:
 
 ## Structural Load Path Bridge
 
+The USDA Wood Handbook treats the wood, adhesive, and interphase as links in the bonded assembly. Good wetting and contact help transfer load between the wood and adhesive [@usda-wood-adhesive-bonding, Bond Formation and Performance].
+
 Adhesive joint design is applied structural engineering — the same load path thinking applies:
 
 ```

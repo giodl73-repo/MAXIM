@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Ascomycetes form sexual spores in asci, while basidiomycetes form them on basidia [@mycology-source-02].
+
 ```
 +------------------------------------------------------------------+
 |                    KINGDOM FUNGI PHYLOGENY                       |

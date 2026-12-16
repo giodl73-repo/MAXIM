@@ -68,6 +68,8 @@ GLASSMAKING SUPPLY CHAIN
 
 ## Three Main Glass Families
 
+Commercial glass is grouped by composition for a purpose, such as comparing manufacturing processes. Soda-lime, borosilicate, and fused silica are common examples, rather than an exhaustive classification [@epaGlassManufacturing].
+
 The composition determines nearly everything about the material properties.
 
 ```

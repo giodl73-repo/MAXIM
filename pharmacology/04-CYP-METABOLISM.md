@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Inhibition or induction of CYP enzymes can change exposure to drugs that those enzymes metabolize [@pharmacology-source-04].
+
 The cytochrome P450 (CYP) enzyme family is the primary metabolic system for drugs. CYP enzymes are the source of most clinically significant drug-drug interactions (DDIs) and the target of pharmacogenomic variation that explains why patients respond differently to the same drug.
 
 ```

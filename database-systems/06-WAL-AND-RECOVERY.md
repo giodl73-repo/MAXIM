@@ -171,9 +171,11 @@ flush cost against crash-recovery duration.
 
 ## Group commit and the COMMIT latency story
 
-The commit rule (log fsync before ack) means COMMIT latency is bounded by a disk flush. To
-amortize it, engines use **group commit**: batch the fsyncs of many concurrent transactions into
-one disk flush.
+For a locally synchronous PostgreSQL 18 commit, acknowledging success waits
+for the commit's WAL to reach durable local storage. One flush can cover
+multiple commit records. With asynchronous commit, the server can reply
+before that flush, so a crash may lose recent acknowledged changes.
+[@postgres18WalConfig] [@postgres18WalTuning]
 
 ```
    Without group commit: each COMMIT = its own fsync (slow under load)

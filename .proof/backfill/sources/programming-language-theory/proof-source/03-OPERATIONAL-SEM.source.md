@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-OPERATIONAL-SEM.md or promote .proof/backfill/sources/programming-language-theory/proof-source/03-OPERATIONAL-SEM.source.md after review"
 proof_original: "03-OPERATIONAL-SEM.md"
+proof_repair_command: "proof backfill 03-OPERATIONAL-SEM.md --output-source .proof/backfill/sources/programming-language-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ Operational semantics gives programming languages precise mathematical meaning b
 ---
 
 ## 1. Big-Step Semantics (Natural Semantics)
+
+A big-step semantics for an imperative language relates a command and its initial state to the resulting state of a terminating execution [@plt-sf-imp].
 
 Gilles Kahn (1987) formalized big-step semantics. The judgment is `e ⇓ v`: expression e evaluates to value v.
 

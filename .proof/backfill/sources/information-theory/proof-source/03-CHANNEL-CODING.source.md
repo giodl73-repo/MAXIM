@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CHANNEL-CODING.md or promote .proof/backfill/sources/information-theory/proof-source/03-CHANNEL-CODING.source.md after review"
 proof_original: "03-CHANNEL-CODING.md"
+proof_repair_command: "proof backfill 03-CHANNEL-CODING.md --output-source .proof/backfill/sources/information-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ PRACTICAL CODES vs SHANNON LIMIT:
 ---
 
 ## Channel Capacity
+
+For a discrete memoryless channel, capacity is the maximum mutual information between input and output over input distributions [@mit-information-theory-2016].
 
 ### Binary Symmetric Channel (BSC)
 

@@ -145,6 +145,10 @@ A connection has an associated **torsion tensor**:
 
 ## Levi-Civita Connection
 
+A Riemannian metric determines a unique connection on the tangent
+bundle that preserves the metric and has zero torsion
+[@leeRiemannianManifolds, The Levi-Civita Connection].
+
 **Fundamental theorem of Riemannian geometry**: On a Riemannian manifold (M,g), there exists a unique connection nabla that is:
 1. **Torsion-free**: nabla_X Y - nabla_Y X = [X,Y]
 2. **Metric-compatible**: nabla_X g = 0, i.e., X(g(Y,Z)) = g(nabla_X Y, Z) + g(Y, nabla_X Z)

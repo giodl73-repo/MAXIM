@@ -4,7 +4,7 @@
   "registry_id": "maxim-public-health-source-corpus",
   "fletches": [
     {
-      "id": "maxim.public-health.source-corpus.pebble",
+      "id": "maxim.public-health.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-public-health-source-corpus",
+          "to": "maxim.public-health.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-source-corpus.json",
             "module": "public-health",
+            "guide": "public-health/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.public-health.epidemiology-fundamentals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-health",
+            "guide": "public-health/01-EPIDEMIOLOGY-FUNDAMENTALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.public-health.disease-surveillance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-health",
+            "guide": "public-health/02-DISEASE-SURVEILLANCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.public-health.infectious-disease-control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-health",
+            "guide": "public-health/03-INFECTIOUS-DISEASE-CONTROL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.public-health.vaccines-immunization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-health",
+            "guide": "public-health/04-VACCINES-IMMUNIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.public-health.chronic-disease.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-health",
+            "guide": "public-health/05-CHRONIC-DISEASE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.public-health.environmental-health.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-health",
+            "guide": "public-health/06-ENVIRONMENTAL-HEALTH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.public-health.global-health.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-health",
+            "guide": "public-health/07-GLOBAL-HEALTH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.public-health.health-policy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-health",
+            "guide": "public-health/08-HEALTH-POLICY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.public-health.pandemic-response.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-health",
+            "guide": "public-health/09-PANDEMIC-RESPONSE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.public-health.health-metrics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "public-health",
+            "guide": "public-health/10-HEALTH-METRICS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "public-health",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.public-health.overview.pebble",
+      "id": "maxim.public-health.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.overview.view",
+          "to": "maxim.public-health.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-overview.json",
-            "module": "public-health",
+            "guide": "public-health/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.epidemiology-fundamentals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/01-EPIDEMIOLOGY-FUNDAMENTALS.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.public-health.epidemiology-fundamentals.pebble",
+      "id": "maxim.public-health.epidemiology-fundamentals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.epidemiology-fundamentals.view",
+          "to": "maxim.public-health.epidemiology-fundamentals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-epidemiology-fundamentals.json",
-            "module": "public-health",
+            "guide": "public-health/01-EPIDEMIOLOGY-FUNDAMENTALS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-epidemiology-fundamentals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.disease-surveillance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/02-DISEASE-SURVEILLANCE.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.public-health.disease-surveillance.pebble",
+      "id": "maxim.public-health.disease-surveillance.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.disease-surveillance.view",
+          "to": "maxim.public-health.disease-surveillance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-disease-surveillance.json",
-            "module": "public-health",
+            "guide": "public-health/02-DISEASE-SURVEILLANCE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-disease-surveillance.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.infectious-disease-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/03-INFECTIOUS-DISEASE-CONTROL.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.public-health.infectious-disease-control.pebble",
+      "id": "maxim.public-health.infectious-disease-control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.infectious-disease-control.view",
+          "to": "maxim.public-health.infectious-disease-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-infectious-disease-control.json",
-            "module": "public-health",
+            "guide": "public-health/03-INFECTIOUS-DISEASE-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-infectious-disease-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.vaccines-immunization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/04-VACCINES-IMMUNIZATION.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.public-health.vaccines-immunization.pebble",
+      "id": "maxim.public-health.vaccines-immunization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.vaccines-immunization.view",
+          "to": "maxim.public-health.vaccines-immunization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-vaccines-immunization.json",
-            "module": "public-health",
+            "guide": "public-health/04-VACCINES-IMMUNIZATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-vaccines-immunization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.chronic-disease.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/05-CHRONIC-DISEASE.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.public-health.chronic-disease.pebble",
+      "id": "maxim.public-health.chronic-disease.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.chronic-disease.view",
+          "to": "maxim.public-health.chronic-disease.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-chronic-disease.json",
-            "module": "public-health",
+            "guide": "public-health/05-CHRONIC-DISEASE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-chronic-disease.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.environmental-health.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/06-ENVIRONMENTAL-HEALTH.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.public-health.environmental-health.pebble",
+      "id": "maxim.public-health.environmental-health.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.environmental-health.view",
+          "to": "maxim.public-health.environmental-health.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-environmental-health.json",
-            "module": "public-health",
+            "guide": "public-health/06-ENVIRONMENTAL-HEALTH.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-environmental-health.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.global-health.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/07-GLOBAL-HEALTH.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.public-health.global-health.pebble",
+      "id": "maxim.public-health.global-health.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.global-health.view",
+          "to": "maxim.public-health.global-health.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-global-health.json",
-            "module": "public-health",
+            "guide": "public-health/07-GLOBAL-HEALTH.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-global-health.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.health-policy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/08-HEALTH-POLICY.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.public-health.health-policy.pebble",
+      "id": "maxim.public-health.health-policy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.health-policy.view",
+          "to": "maxim.public-health.health-policy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-health-policy.json",
-            "module": "public-health",
+            "guide": "public-health/08-HEALTH-POLICY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-health-policy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.pandemic-response.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/09-PANDEMIC-RESPONSE.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.public-health.pandemic-response.pebble",
+      "id": "maxim.public-health.pandemic-response.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.pandemic-response.view",
+          "to": "maxim.public-health.pandemic-response.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-pandemic-response.json",
-            "module": "public-health",
+            "guide": "public-health/09-PANDEMIC-RESPONSE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-pandemic-response.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.source-corpus.pebble",
+          "to": "maxim.public-health.health-metrics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "public-health",
             "guide": "public-health/10-HEALTH-METRICS.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.public-health.health-metrics.pebble",
+      "id": "maxim.public-health.health-metrics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.public-health.health-metrics.view",
+          "to": "maxim.public-health.health-metrics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "public-health",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.public-health.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-public-health-health-metrics.json",
-            "module": "public-health",
+            "guide": "public-health/10-HEALTH-METRICS.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-public-health-health-metrics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

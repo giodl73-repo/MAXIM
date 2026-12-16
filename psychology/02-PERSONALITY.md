@@ -48,6 +48,8 @@ replicated across cultures, and predictively valid. MBTI is not this.
 
 ## Section 1: Big Five Origins
 
+Goldberg’s lexical studies recovered a five-factor structure from ratings of personality-descriptive terms [@psych-goldberg-five].
+
 ### The Lexical Hypothesis
 
 ```

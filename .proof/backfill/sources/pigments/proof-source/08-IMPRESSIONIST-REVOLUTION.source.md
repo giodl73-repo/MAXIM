@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-IMPRESSIONIST-REVOLUTION.md or promote .proof/backfill/sources/pigments/proof-source/08-IMPRESSIONIST-REVOLUTION.source.md after review"
 proof_original: "08-IMPRESSIONIST-REVOLUTION.md"
+proof_repair_command: "proof backfill 08-IMPRESSIONIST-REVOLUTION.md --output-source .proof/backfill/sources/pigments/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ updated: null
 ---
 
 ## Tube Paint (1841) — The Portable Revolution
+
+John Goffe Rand patented a collapsible container for paints in 1841 [@pig-smithsonian-rand].
 
 ### John Goffe Rand's Invention
 

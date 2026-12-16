@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-STABILITY-AND-LINEARIZATION.md or promote .proof/backfill/sources/dynamical-systems/proof-source/02-STABILITY-AND-LINEARIZATION.source.md after review"
 proof_original: "02-STABILITY-AND-LINEARIZATION.md"
+proof_repair_command: "proof backfill 02-STABILITY-AND-LINEARIZATION.md --output-source .proof/backfill/sources/dynamical-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ The rule in one line:
 ---
 
 ## The Jacobian and the Linearization Theorem
+
+Near a hyperbolic equilibrium, the Hartman–Grobman theorem relates the nonlinear local phase portrait to its linearization by a homeomorphism. In continuous time, hyperbolicity excludes eigenvalues with zero real part [@merry-sixty-lectures, lecture 32].
 
 Near a fixed point `x*`, write `u = x − x*`. Taylor-expanding `f`:
 

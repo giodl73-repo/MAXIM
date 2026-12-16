@@ -4,7 +4,7 @@
   "registry_id": "maxim-philosophy-of-mind-source-corpus",
   "fletches": [
     {
-      "id": "maxim.philosophy-of-mind.source-corpus.pebble",
+      "id": "maxim.philosophy-of-mind.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-philosophy-of-mind-source-corpus",
+          "to": "maxim.philosophy-of-mind.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-source-corpus.json",
             "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy-of-mind.mind-body-problem.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/01-MIND-BODY-PROBLEM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy-of-mind.functionalism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/02-FUNCTIONALISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy-of-mind.hard-problem.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/03-HARD-PROBLEM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy-of-mind.chinese-room.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/04-CHINESE-ROOM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy-of-mind.qualia-phenomenology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/05-QUALIA-PHENOMENOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy-of-mind.free-will.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/06-FREE-WILL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy-of-mind.eliminativism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/07-ELIMINATIVISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy-of-mind.embodied-cognition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/08-EMBODIED-COGNITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.philosophy-of-mind.ai-consciousness.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/09-AI-CONSCIOUSNESS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "philosophy-of-mind",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
+          "to": "maxim.philosophy-of-mind.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy-of-mind",
             "guide": "philosophy-of-mind/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.philosophy-of-mind.overview.pebble",
+      "id": "maxim.philosophy-of-mind.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.overview.view",
+          "to": "maxim.philosophy-of-mind.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy-of-mind",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-overview.json",
-            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-of-mind-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
+          "to": "maxim.philosophy-of-mind.mind-body-problem.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy-of-mind",
             "guide": "philosophy-of-mind/01-MIND-BODY-PROBLEM.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.philosophy-of-mind.mind-body-problem.pebble",
+      "id": "maxim.philosophy-of-mind.mind-body-problem.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.mind-body-problem.view",
+          "to": "maxim.philosophy-of-mind.mind-body-problem.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy-of-mind",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-mind-body-problem.json",
-            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/01-MIND-BODY-PROBLEM.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-of-mind-mind-body-problem.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
+          "to": "maxim.philosophy-of-mind.functionalism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy-of-mind",
             "guide": "philosophy-of-mind/02-FUNCTIONALISM.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.philosophy-of-mind.functionalism.pebble",
+      "id": "maxim.philosophy-of-mind.functionalism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.functionalism.view",
+          "to": "maxim.philosophy-of-mind.functionalism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy-of-mind",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-functionalism.json",
-            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/02-FUNCTIONALISM.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-of-mind-functionalism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
+          "to": "maxim.philosophy-of-mind.hard-problem.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy-of-mind",
             "guide": "philosophy-of-mind/03-HARD-PROBLEM.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.philosophy-of-mind.hard-problem.pebble",
+      "id": "maxim.philosophy-of-mind.hard-problem.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.hard-problem.view",
+          "to": "maxim.philosophy-of-mind.hard-problem.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy-of-mind",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-hard-problem.json",
-            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/03-HARD-PROBLEM.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-of-mind-hard-problem.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
+          "to": "maxim.philosophy-of-mind.chinese-room.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy-of-mind",
             "guide": "philosophy-of-mind/04-CHINESE-ROOM.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.philosophy-of-mind.chinese-room.pebble",
+      "id": "maxim.philosophy-of-mind.chinese-room.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.chinese-room.view",
+          "to": "maxim.philosophy-of-mind.chinese-room.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy-of-mind",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-chinese-room.json",
-            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/04-CHINESE-ROOM.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-of-mind-chinese-room.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
+          "to": "maxim.philosophy-of-mind.qualia-phenomenology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy-of-mind",
             "guide": "philosophy-of-mind/05-QUALIA-PHENOMENOLOGY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.philosophy-of-mind.qualia-phenomenology.pebble",
+      "id": "maxim.philosophy-of-mind.qualia-phenomenology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.qualia-phenomenology.view",
+          "to": "maxim.philosophy-of-mind.qualia-phenomenology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy-of-mind",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-qualia-phenomenology.json",
-            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/05-QUALIA-PHENOMENOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-of-mind-qualia-phenomenology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
+          "to": "maxim.philosophy-of-mind.free-will.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy-of-mind",
             "guide": "philosophy-of-mind/06-FREE-WILL.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.philosophy-of-mind.free-will.pebble",
+      "id": "maxim.philosophy-of-mind.free-will.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.free-will.view",
+          "to": "maxim.philosophy-of-mind.free-will.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy-of-mind",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-free-will.json",
-            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/06-FREE-WILL.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-of-mind-free-will.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
+          "to": "maxim.philosophy-of-mind.eliminativism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy-of-mind",
             "guide": "philosophy-of-mind/07-ELIMINATIVISM.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.philosophy-of-mind.eliminativism.pebble",
+      "id": "maxim.philosophy-of-mind.eliminativism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.eliminativism.view",
+          "to": "maxim.philosophy-of-mind.eliminativism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy-of-mind",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-eliminativism.json",
-            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/07-ELIMINATIVISM.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-of-mind-eliminativism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
+          "to": "maxim.philosophy-of-mind.embodied-cognition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy-of-mind",
             "guide": "philosophy-of-mind/08-EMBODIED-COGNITION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.philosophy-of-mind.embodied-cognition.pebble",
+      "id": "maxim.philosophy-of-mind.embodied-cognition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.embodied-cognition.view",
+          "to": "maxim.philosophy-of-mind.embodied-cognition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy-of-mind",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-embodied-cognition.json",
-            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/08-EMBODIED-COGNITION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-of-mind-embodied-cognition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
+          "to": "maxim.philosophy-of-mind.ai-consciousness.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "philosophy-of-mind",
             "guide": "philosophy-of-mind/09-AI-CONSCIOUSNESS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.philosophy-of-mind.ai-consciousness.pebble",
+      "id": "maxim.philosophy-of-mind.ai-consciousness.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.philosophy-of-mind.ai-consciousness.view",
+          "to": "maxim.philosophy-of-mind.ai-consciousness.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "philosophy-of-mind",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.philosophy-of-mind.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-philosophy-of-mind-ai-consciousness.json",
-            "module": "philosophy-of-mind",
+            "guide": "philosophy-of-mind/09-AI-CONSCIOUSNESS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-philosophy-of-mind-ai-consciousness.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

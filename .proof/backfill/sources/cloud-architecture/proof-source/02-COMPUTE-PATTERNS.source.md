@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-COMPUTE-PATTERNS.md or promote .proof/backfill/sources/cloud-architecture/proof-source/02-COMPUTE-PATTERNS.source.md after review"
 proof_original: "02-COMPUTE-PATTERNS.md"
+proof_repair_command: "proof backfill 02-COMPUTE-PATTERNS.md --output-source .proof/backfill/sources/cloud-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -132,6 +135,8 @@ AVAILABILITY ZONES (2+ VMs):  99.99% (52min/year)
 ---
 
 ## Pricing Models: Reserved vs. Spot vs. On-Demand
+
+Azure Spot workloads must be able to resume or move when a VM is evicted. Capacity to replace an evicted VM can be unavailable, so redeployment may have to wait [@azure-spot-eviction].
 
 ```
 ON-DEMAND PRICING:

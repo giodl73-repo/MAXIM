@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-performance/15-optimization-decision-map-and-release-gate.source-record.md
 canonical_path: .proof/backfill/sources/rust-performance/15-optimization-decision-map-and-release-gate.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-performance:15-optimization-decision-map-and-release-gate]
 concepts: [optimization decisions, release gate, performance evidence, rollback, workload matrix, risk]
 root_concepts: [performance release gate]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `3` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

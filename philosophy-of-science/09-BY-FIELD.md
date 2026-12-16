@@ -51,6 +51,8 @@ General philosophy of science (demarcation, realism, causation) plays out differ
 
 ## Philosophy of Physics
 
+The quantum measurement problem concerns how definite measurement outcomes arise given the theory’s standard dynamics [@philsci-sep-qm].
+
 ### The Quantum Mechanics Interpretation Problem
 
 QM is the most predictively accurate physical theory ever developed. Its formalism is unambiguous. Its **interpretation** — what it says about reality — is genuinely contested, with multiple incompatible accounts consistent with all observational data. This is underdetermination of theory by evidence in its purest form.

@@ -92,9 +92,9 @@ fn public_add_works() { assert_eq!(add(1, 1), 2); }
 
 ## Doc Tests: Documentation That Cannot Rot
 
-Code blocks in `///` doc comments are **compiled and executed** by `cargo test`.
-This is Rust's signature feature: your examples cannot drift out of sync with the
-API, because a broken example fails CI.
+By default, `cargo test` compiles and runs eligible Rust examples in library
+documentation. Use a doctest to check that the example still compiles and
+produces the documented result [@rustdocDocumentationTests].
 
 ```rust
 /// Adds two numbers.
@@ -108,7 +108,8 @@ pub fn add(a: i32, b: i32) -> i32 { a + b }
 
 Doc-test knobs: hide setup lines with a leading `#`, use ` ```no_run ` (compile
 but don't execute — for network/IO examples), ` ```ignore ` (don't compile), and
-` ```compile_fail ` (assert it fails to compile). `cargo doc --open` renders the
+` ```compile_fail ` (assert compilation fails, regardless of the diagnostic).
+`cargo doc --open` renders the
 HTML; `#![deny(missing_docs)]` forces every public item to be documented.
 
 ## Examples and Compile-Fail Tests

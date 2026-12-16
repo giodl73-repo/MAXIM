@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-FLOODS-DROUGHTS.md or promote .proof/backfill/sources/hydrology/proof-source/08-FLOODS-DROUGHTS.source.md after review"
 proof_original: "08-FLOODS-DROUGHTS.md"
+proof_repair_command: "proof backfill 08-FLOODS-DROUGHTS.md --output-source .proof/backfill/sources/hydrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ updated: null
 ---
 
 ## Flood Frequency Analysis
+
+A 100-year flood is a magnitude with an estimated 1% annual exceedance probability under the fitted conditions. Such floods can occur in consecutive years [@usgsHundredYearFlood].
 
 ### Statistical Foundation
 

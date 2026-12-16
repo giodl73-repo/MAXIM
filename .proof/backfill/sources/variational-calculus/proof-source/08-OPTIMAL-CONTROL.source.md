@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-OPTIMAL-CONTROL.md or promote .proof/backfill/sources/variational-calculus/proof-source/08-OPTIMAL-CONTROL.source.md after review"
 proof_original: "08-OPTIMAL-CONTROL.md"
+proof_repair_command: "proof backfill 08-OPTIMAL-CONTROL.md --output-source .proof/backfill/sources/variational-calculus/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -82,6 +85,11 @@ The transition arises when the control is constrained:
 ---
 
 ## Pontryagin Maximum Principle (PMP)
+
+The maximum principle gives necessary conditions on an optimal state
+and control. It introduces an adjoint and a Hamiltonian condition,
+with the sign convention set by the formulation of the objective
+[@liberzonVariationalControl, Chapter 4].
 
 Lev Pontryagin (1956) — one of the major results of 20th-century mathematics.
 

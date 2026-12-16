@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-EVOLUTION.md or promote .proof/backfill/sources/biology/proof-source/04-EVOLUTION.source.md after review"
 proof_original: "04-EVOLUTION.md"
+proof_repair_command: "proof backfill 04-EVOLUTION.md --output-source .proof/backfill/sources/biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -117,6 +120,10 @@ Evo-devo insight: morphological change ≈ regulatory rewiring, not new proteins
 ```
 
 ## Natural Selection
+
+Selection changes the frequencies of heritable variants in a population
+when those variants affect reproductive success in a given environment
+[@openstaxBioAdaptiveEvolution].
 
 ```
 DARWINIAN REQUIREMENTS (all three must hold):

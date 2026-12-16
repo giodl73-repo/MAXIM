@@ -154,6 +154,8 @@ EXPLAINS:
 
 ## Metamerism
 
+Two surfaces can have different spectral reflectance curves and still match under one illuminant. Under another illuminant, the same surfaces can produce different tristimulus values [@datacolor-metamerism, p. 2].
+
 ```
 DEFINITION:
   Two stimuli with DIFFERENT spectral power distributions

@@ -4,7 +4,7 @@
   "registry_id": "maxim-industrial-design-source-corpus",
   "fletches": [
     {
-      "id": "maxim.industrial-design.source-corpus.pebble",
+      "id": "maxim.industrial-design.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-industrial-design-source-corpus",
+          "to": "maxim.industrial-design.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-source-corpus.json",
             "module": "industrial-design",
+            "guide": "industrial-design/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.industrial-design.history-movements.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "industrial-design",
+            "guide": "industrial-design/01-HISTORY-MOVEMENTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.industrial-design.braun-rams.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "industrial-design",
+            "guide": "industrial-design/02-BRAUN-RAMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.industrial-design.design-process.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "industrial-design",
+            "guide": "industrial-design/03-DESIGN-PROCESS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.industrial-design.materials-manufacturing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "industrial-design",
+            "guide": "industrial-design/04-MATERIALS-MANUFACTURING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.industrial-design.ergonomics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "industrial-design",
+            "guide": "industrial-design/05-ERGONOMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.industrial-design.interaction-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "industrial-design",
+            "guide": "industrial-design/06-INTERACTION-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.industrial-design.sustainability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "industrial-design",
+            "guide": "industrial-design/07-SUSTAINABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.industrial-design.contemporary-practice.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "industrial-design",
+            "guide": "industrial-design/08-CONTEMPORARY-PRACTICE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.industrial-design.design-criticism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "industrial-design",
+            "guide": "industrial-design/09-DESIGN-CRITICISM.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "industrial-design",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.source-corpus.pebble",
+          "to": "maxim.industrial-design.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "industrial-design",
             "guide": "industrial-design/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.industrial-design.overview.pebble",
+      "id": "maxim.industrial-design.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.overview.view",
+          "to": "maxim.industrial-design.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "industrial-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.industrial-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-overview.json",
-            "module": "industrial-design",
+            "guide": "industrial-design/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-industrial-design-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.source-corpus.pebble",
+          "to": "maxim.industrial-design.history-movements.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "industrial-design",
             "guide": "industrial-design/01-HISTORY-MOVEMENTS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.industrial-design.history-movements.pebble",
+      "id": "maxim.industrial-design.history-movements.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.history-movements.view",
+          "to": "maxim.industrial-design.history-movements.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "industrial-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.industrial-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-history-movements.json",
-            "module": "industrial-design",
+            "guide": "industrial-design/01-HISTORY-MOVEMENTS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-industrial-design-history-movements.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.source-corpus.pebble",
+          "to": "maxim.industrial-design.braun-rams.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "industrial-design",
             "guide": "industrial-design/02-BRAUN-RAMS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.industrial-design.braun-rams.pebble",
+      "id": "maxim.industrial-design.braun-rams.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.braun-rams.view",
+          "to": "maxim.industrial-design.braun-rams.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "industrial-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.industrial-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-braun-rams.json",
-            "module": "industrial-design",
+            "guide": "industrial-design/02-BRAUN-RAMS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-industrial-design-braun-rams.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.source-corpus.pebble",
+          "to": "maxim.industrial-design.design-process.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "industrial-design",
             "guide": "industrial-design/03-DESIGN-PROCESS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.industrial-design.design-process.pebble",
+      "id": "maxim.industrial-design.design-process.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.design-process.view",
+          "to": "maxim.industrial-design.design-process.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "industrial-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.industrial-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-design-process.json",
-            "module": "industrial-design",
+            "guide": "industrial-design/03-DESIGN-PROCESS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-industrial-design-design-process.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.source-corpus.pebble",
+          "to": "maxim.industrial-design.materials-manufacturing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "industrial-design",
             "guide": "industrial-design/04-MATERIALS-MANUFACTURING.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.industrial-design.materials-manufacturing.pebble",
+      "id": "maxim.industrial-design.materials-manufacturing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.materials-manufacturing.view",
+          "to": "maxim.industrial-design.materials-manufacturing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "industrial-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.industrial-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-materials-manufacturing.json",
-            "module": "industrial-design",
+            "guide": "industrial-design/04-MATERIALS-MANUFACTURING.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-industrial-design-materials-manufacturing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.source-corpus.pebble",
+          "to": "maxim.industrial-design.ergonomics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "industrial-design",
             "guide": "industrial-design/05-ERGONOMICS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.industrial-design.ergonomics.pebble",
+      "id": "maxim.industrial-design.ergonomics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.ergonomics.view",
+          "to": "maxim.industrial-design.ergonomics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "industrial-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.industrial-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-ergonomics.json",
-            "module": "industrial-design",
+            "guide": "industrial-design/05-ERGONOMICS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-industrial-design-ergonomics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.source-corpus.pebble",
+          "to": "maxim.industrial-design.interaction-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "industrial-design",
             "guide": "industrial-design/06-INTERACTION-DESIGN.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.industrial-design.interaction-design.pebble",
+      "id": "maxim.industrial-design.interaction-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.interaction-design.view",
+          "to": "maxim.industrial-design.interaction-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "industrial-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.industrial-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-interaction-design.json",
-            "module": "industrial-design",
+            "guide": "industrial-design/06-INTERACTION-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-industrial-design-interaction-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.source-corpus.pebble",
+          "to": "maxim.industrial-design.sustainability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "industrial-design",
             "guide": "industrial-design/07-SUSTAINABILITY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.industrial-design.sustainability.pebble",
+      "id": "maxim.industrial-design.sustainability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.sustainability.view",
+          "to": "maxim.industrial-design.sustainability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "industrial-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.industrial-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-sustainability.json",
-            "module": "industrial-design",
+            "guide": "industrial-design/07-SUSTAINABILITY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-industrial-design-sustainability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.source-corpus.pebble",
+          "to": "maxim.industrial-design.contemporary-practice.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "industrial-design",
             "guide": "industrial-design/08-CONTEMPORARY-PRACTICE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.industrial-design.contemporary-practice.pebble",
+      "id": "maxim.industrial-design.contemporary-practice.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.contemporary-practice.view",
+          "to": "maxim.industrial-design.contemporary-practice.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "industrial-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.industrial-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-contemporary-practice.json",
-            "module": "industrial-design",
+            "guide": "industrial-design/08-CONTEMPORARY-PRACTICE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-industrial-design-contemporary-practice.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.source-corpus.pebble",
+          "to": "maxim.industrial-design.design-criticism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "industrial-design",
             "guide": "industrial-design/09-DESIGN-CRITICISM.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.industrial-design.design-criticism.pebble",
+      "id": "maxim.industrial-design.design-criticism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.industrial-design.design-criticism.view",
+          "to": "maxim.industrial-design.design-criticism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "industrial-design",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.industrial-design.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-industrial-design-design-criticism.json",
-            "module": "industrial-design",
+            "guide": "industrial-design/09-DESIGN-CRITICISM.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-industrial-design-design-criticism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

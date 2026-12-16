@@ -62,6 +62,8 @@ updated: null
 
 ## What Literature Is (and Is Not)
 
+Genre gives readers a vocabulary for comparing the conventions of prose fiction, drama, and poetry [@lit-utkal-genres].
+
 Literature distinguished from adjacent fields:
 
 ```

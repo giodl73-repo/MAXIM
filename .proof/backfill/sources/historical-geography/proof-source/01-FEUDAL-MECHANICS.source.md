@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-FEUDAL-MECHANICS.md or promote .proof/backfill/sources/historical-geography/proof-source/01-FEUDAL-MECHANICS.source.md after review"
 proof_original: "01-FEUDAL-MECHANICS.md"
+proof_repair_command: "proof backfill 01-FEUDAL-MECHANICS.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Feudal Mechanics — How the System Actually Worked
 
 ## The Core Contract
+
+The conventional model of Western European feudalism connects a grant called a fief with obligations between a lord and a vassal [@historical-geography-source-01].
 
 Feudalism is not an ideology — it's a **security and resource allocation system** that emerged from the collapse of centralized Roman administration. When you can't pay a professional army and a bureaucracy, you substitute: land for cash, personal loyalty for institutional law.
 

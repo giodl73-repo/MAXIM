@@ -4,7 +4,7 @@
   "registry_id": "maxim-architecture-source-corpus",
   "fletches": [
     {
-      "id": "maxim.architecture.source-corpus.pebble",
+      "id": "maxim.architecture.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,82 @@
       ],
       "edges": [
         {
-          "to": "maxim-architecture-source-corpus",
+          "to": "maxim.architecture.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-architecture-source-corpus.json",
             "module": "architecture",
+            "guide": "architecture/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.architecture.spatial-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/01-SPATIAL-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.architecture.structural-logic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/02-STRUCTURAL-LOGIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.architecture.environmental.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/03-ENVIRONMENTAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.architecture.building-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/04-BUILDING-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.architecture.design-process.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/05-DESIGN-PROCESS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.architecture.contemporary-movements.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/06-CONTEMPORARY-MOVEMENTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.architecture.urban-architecture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "architecture",
+            "guide": "architecture/07-URBAN-ARCHITECTURE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +105,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "architecture",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +128,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.source-corpus.pebble",
+          "to": "maxim.architecture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "architecture",
             "guide": "architecture/00-OVERVIEW.md",
@@ -91,7 +162,7 @@
       }
     },
     {
-      "id": "maxim.architecture.overview.pebble",
+      "id": "maxim.architecture.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +172,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.overview.view",
+          "to": "maxim.architecture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-architecture-overview.json",
-            "module": "architecture",
+            "guide": "architecture/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +188,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-architecture-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +349,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.source-corpus.pebble",
+          "to": "maxim.architecture.spatial-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "architecture",
             "guide": "architecture/01-SPATIAL-DESIGN.md",
@@ -320,7 +383,7 @@
       }
     },
     {
-      "id": "maxim.architecture.spatial-design.pebble",
+      "id": "maxim.architecture.spatial-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +393,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.spatial-design.view",
+          "to": "maxim.architecture.spatial-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-architecture-spatial-design.json",
-            "module": "architecture",
+            "guide": "architecture/01-SPATIAL-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -355,13 +409,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-architecture-spatial-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +570,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.source-corpus.pebble",
+          "to": "maxim.architecture.structural-logic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "architecture",
             "guide": "architecture/02-STRUCTURAL-LOGIC.md",
@@ -549,7 +604,7 @@
       }
     },
     {
-      "id": "maxim.architecture.structural-logic.pebble",
+      "id": "maxim.architecture.structural-logic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +614,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.structural-logic.view",
+          "to": "maxim.architecture.structural-logic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-architecture-structural-logic.json",
-            "module": "architecture",
+            "guide": "architecture/02-STRUCTURAL-LOGIC.md",
             "custody": "partial"
           }
         }
@@ -584,13 +630,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-architecture-structural-logic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +791,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.source-corpus.pebble",
+          "to": "maxim.architecture.environmental.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "architecture",
             "guide": "architecture/03-ENVIRONMENTAL.md",
@@ -778,7 +825,7 @@
       }
     },
     {
-      "id": "maxim.architecture.environmental.pebble",
+      "id": "maxim.architecture.environmental.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +835,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.environmental.view",
+          "to": "maxim.architecture.environmental.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-architecture-environmental.json",
-            "module": "architecture",
+            "guide": "architecture/03-ENVIRONMENTAL.md",
             "custody": "partial"
           }
         }
@@ -813,13 +851,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-architecture-environmental.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1012,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.source-corpus.pebble",
+          "to": "maxim.architecture.building-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "architecture",
             "guide": "architecture/04-BUILDING-SYSTEMS.md",
@@ -1007,7 +1046,7 @@
       }
     },
     {
-      "id": "maxim.architecture.building-systems.pebble",
+      "id": "maxim.architecture.building-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1056,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.building-systems.view",
+          "to": "maxim.architecture.building-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-architecture-building-systems.json",
-            "module": "architecture",
+            "guide": "architecture/04-BUILDING-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1072,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-architecture-building-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1233,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.source-corpus.pebble",
+          "to": "maxim.architecture.design-process.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "architecture",
             "guide": "architecture/05-DESIGN-PROCESS.md",
@@ -1236,7 +1267,7 @@
       }
     },
     {
-      "id": "maxim.architecture.design-process.pebble",
+      "id": "maxim.architecture.design-process.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1277,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.design-process.view",
+          "to": "maxim.architecture.design-process.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-architecture-design-process.json",
-            "module": "architecture",
+            "guide": "architecture/05-DESIGN-PROCESS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1293,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-architecture-design-process.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1454,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.source-corpus.pebble",
+          "to": "maxim.architecture.contemporary-movements.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "architecture",
             "guide": "architecture/06-CONTEMPORARY-MOVEMENTS.md",
@@ -1465,7 +1488,7 @@
       }
     },
     {
-      "id": "maxim.architecture.contemporary-movements.pebble",
+      "id": "maxim.architecture.contemporary-movements.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1498,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.contemporary-movements.view",
+          "to": "maxim.architecture.contemporary-movements.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-architecture-contemporary-movements.json",
-            "module": "architecture",
+            "guide": "architecture/06-CONTEMPORARY-MOVEMENTS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1514,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-architecture-contemporary-movements.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1675,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.source-corpus.pebble",
+          "to": "maxim.architecture.urban-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "architecture",
             "guide": "architecture/07-URBAN-ARCHITECTURE.md",
@@ -1694,7 +1709,7 @@
       }
     },
     {
-      "id": "maxim.architecture.urban-architecture.pebble",
+      "id": "maxim.architecture.urban-architecture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1719,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.architecture.urban-architecture.view",
+          "to": "maxim.architecture.urban-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-architecture-urban-architecture.json",
-            "module": "architecture",
+            "guide": "architecture/07-URBAN-ARCHITECTURE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1735,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-architecture-urban-architecture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

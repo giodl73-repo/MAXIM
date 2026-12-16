@@ -21,6 +21,8 @@ updated: null
 
 ## Why This Region Is the Feudal Mechanics Heartland
 
+In 1742, the Habsburg monarchy ceded most of Silesia to Prussia while retaining districts in the southwest [@historical-geography-source-06].
+
 Central European micro-territories — Silesia, Pomerania, Brandenburg, Lusatia, Meissen, Thuringia, the Palatinates, the Alpine lands — are where feudal mechanics play out in maximum density. Every rule about inheritance, sub-infeudation, title transfer, dynastic extinction, and Habsburg accumulation has its best example here.
 
 ```

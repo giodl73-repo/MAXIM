@@ -42,6 +42,8 @@ route ambiguous or high-impact terms through qualified counsel.
 
 ## Manifest License Fields
 
+Cargo uses `license` for an SPDX license expression and `license-file` to name a file containing license terms. Keep the published package metadata and referenced files together in review [@cargoManifestFormat].
+
 Preferred SPDX expression:
 
 ```toml

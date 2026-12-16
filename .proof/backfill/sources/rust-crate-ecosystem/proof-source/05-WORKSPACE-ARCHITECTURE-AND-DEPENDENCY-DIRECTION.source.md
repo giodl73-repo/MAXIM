@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-WORKSPACE-ARCHITECTURE-AND-DEPENDENCY-DIRECTION.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/05-WORKSPACE-ARCHITECTURE-AND-DEPENDENCY-DIRECTION.source.md after review"
 proof_original: "05-WORKSPACE-ARCHITECTURE-AND-DEPENDENCY-DIRECTION.md"
+proof_repair_command: "proof backfill 05-WORKSPACE-ARCHITECTURE-AND-DEPENDENCY-DIRECTION.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/05-WORKSPACE-ARCHITECTURE-AND-DEPENDENCY-DIRECTION.md
 canonical_path: rust-crate-ecosystem/05-WORKSPACE-ARCHITECTURE-AND-DEPENDENCY-DIRECTION.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:05-workspace-architecture-dependency-direction]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:05-workspace-architecture-dependency-direction, git-history:rust-crate-ecosystem:05-workspace-architecture-dependency-direction]
 concepts: [cargo workspace, crate architecture, dependency direction, internal crates, workspace dependencies]
 root_concepts: [cargo workspace]
 index_roles: [guide, root-concept]
@@ -55,6 +58,8 @@ Cargo rejects package dependency cycles, but an acyclic graph can still be
 poorly directed, overly granular, or coupled through public re-exports.
 
 ## Workspace Mechanics
+
+The workspace root can declare common dependencies under `workspace.dependencies`. Each member opts in by setting `workspace = true` on its dependency entry [@cargoWorkspaces].
 
 ```toml
 [workspace]

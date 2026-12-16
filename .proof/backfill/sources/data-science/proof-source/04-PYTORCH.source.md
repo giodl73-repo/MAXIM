@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-PYTORCH.md or promote .proof/backfill/sources/data-science/proof-source/04-PYTORCH.source.md after review"
 proof_original: "04-PYTORCH.md"
+proof_repair_command: "proof backfill 04-PYTORCH.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -159,6 +162,8 @@ t[t > 0]         # boolean mask → 1D tensor
 ---
 
 ## Autograd
+
+In ordinary eager execution, PyTorch records a graph of operations during the forward pass for use in reverse-mode differentiation. The graph can change on each iteration because it follows the operations that actually ran [@pytorch-autograd-mechanics].
 
 Autograd is the automatic differentiation engine. Every `torch.Tensor` has a
 `requires_grad` flag. When set, PyTorch tracks all operations on it and builds

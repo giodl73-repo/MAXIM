@@ -365,6 +365,8 @@ LATIN AMERICA COMPARISON:
 
 ## The Oil Shocks
 
+Arab oil exporters imposed an embargo on the United States and several other countries in 1973. The episode prompted U.S. measures that included creating the Strategic Petroleum Reserve [@us-state-oil-embargo].
+
 ### 1973: The First Shock
 
 The 1973 oil embargo was both an economic disruption and a geopolitical turning point.

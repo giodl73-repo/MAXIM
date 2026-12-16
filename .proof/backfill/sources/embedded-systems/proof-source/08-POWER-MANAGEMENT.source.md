@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-POWER-MANAGEMENT.md or promote .proof/backfill/sources/embedded-systems/proof-source/08-POWER-MANAGEMENT.source.md after review"
 proof_original: "08-POWER-MANAGEMENT.md"
+proof_repair_command: "proof backfill 08-POWER-MANAGEMENT.md --output-source .proof/backfill/sources/embedded-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ the two levers — and the second usually matters more.
 ---
 
 ## Sleep Modes — The Power/Wake-Time Trade
+
+Zephyr records the minimum time to spend in a power state and the worst-case time needed to exit it as separate properties [@zephyr-power-state].
 
 MCUs offer a ladder of low-power modes. Deeper sleep = lower current but more
 state lost and *longer* to wake. The art is matching the mode to how long you'll

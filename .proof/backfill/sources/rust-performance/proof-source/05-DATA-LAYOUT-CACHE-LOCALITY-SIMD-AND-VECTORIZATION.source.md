@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-DATA-LAYOUT-CACHE-LOCALITY-SIMD-AND-VECTORIZATION.md or promote .proof/backfill/sources/rust-performance/proof-source/05-DATA-LAYOUT-CACHE-LOCALITY-SIMD-AND-VECTORIZATION.source.md after review"
 proof_original: "05-DATA-LAYOUT-CACHE-LOCALITY-SIMD-AND-VECTORIZATION.md"
+proof_repair_command: "proof backfill 05-DATA-LAYOUT-CACHE-LOCALITY-SIMD-AND-VECTORIZATION.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/05-DATA-LAYOUT-CACHE-LOCALITY-SIMD-AND-VECTORIZATION.md
 canonical_path: rust-performance/05-DATA-LAYOUT-CACHE-LOCALITY-SIMD-AND-VECTORIZATION.md
-backsource_ids: [proof-backfill:rust-performance:05-data-layout-cache-locality-simd-and-vectorization]
+backsource_ids: [proof-backfill:rust-performance:05-data-layout-cache-locality-simd-and-vectorization, git-history:rust-performance:05-data-layout-cache-locality-simd-and-vectorization]
 concepts: [data layout, cache locality, simd, vectorization, alignment, array of structs, structure of arrays]
 root_concepts: [data layout]
 index_roles: [guide, root-concept]
@@ -49,6 +52,8 @@ language implementation's needs and is not a stable external ABI.
 ```
 
 ## Layout Contracts
+
+The default Rust representation permits fields to be reordered. Use an explicit representation when layout is part of an external interface, and check each field type against that interface's layout contract [@rustRefTypeLayout].
 
 | Representation | Contract | Use |
 |----------------|----------|-----|

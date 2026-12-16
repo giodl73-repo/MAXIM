@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+The Bauhaus heritage property includes sites in Weimar, Dessau, and
+Bernau. Its record connects the school's teaching with buildings
+produced during its history.
+[@unescoBauhausArchitecture].
+
 Modernism in architecture is a program, not just a style. The program: reject all
 historical ornament, embrace industrial production methods, design rationally for
 function, and produce a universal architecture for the modern age. The structural

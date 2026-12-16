@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-UNDERWATER-ACOUSTICS.md or promote .proof/backfill/sources/acoustics/proof-source/07-UNDERWATER-ACOUSTICS.source.md after review"
 proof_original: "07-UNDERWATER-ACOUSTICS.md"
+proof_repair_command: "proof backfill 07-UNDERWATER-ACOUSTICS.md --output-source .proof/backfill/sources/acoustics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Underwater Acoustics — A Layered Guide
 
 ## The Big Picture
+
+Sound speed in seawater varies with temperature, salinity, and pressure. A
+depth profile with a speed minimum can form a channel that guides sound over
+long distances [@dositsSoundSpeed].
 
 Sound is the dominant information-carrying wave in the ocean. EM waves attenuate within
 meters in seawater; sound can travel thousands of kilometers. This makes acoustics the

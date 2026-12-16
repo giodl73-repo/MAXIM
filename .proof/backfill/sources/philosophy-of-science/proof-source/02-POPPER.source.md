@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-POPPER.md or promote .proof/backfill/sources/philosophy-of-science/proof-source/02-POPPER.source.md after review"
 proof_original: "02-POPPER.md"
+proof_repair_command: "proof backfill 02-POPPER.md --output-source .proof/backfill/sources/philosophy-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ Karl Popper's core move: flip the positivists' question. They asked "what makes 
 ---
 
 ## The Problem of Induction
+
+Popper distinguishes the logical asymmetry between verifying universal claims and falsifying them from the practical difficulty of deciding whether a particular observation is reliable [@philsci-sep-popper].
 
 ### Hume's Challenge
 

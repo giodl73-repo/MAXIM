@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-GEOTECHNICAL.md or promote .proof/backfill/sources/structural/proof-source/04-GEOTECHNICAL.source.md after review"
 proof_original: "04-GEOTECHNICAL.md"
+proof_repair_command: "proof backfill 04-GEOTECHNICAL.md --output-source .proof/backfill/sources/structural/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 04 — Geotechnical Engineering
 
 ## Soil Mechanics, Foundations, Slopes, Earth Pressure
+
+Geotechnical site investigation combines field observations and testing with laboratory data to characterize the soil and rock used in design [@fhwa-subsurface-investigation].
 
 ```
 THE GEOTECHNICAL PROBLEM

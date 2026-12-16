@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-INFORMATION-GEOMETRY.md or promote .proof/backfill/sources/probability-statistics/proof-source/09-INFORMATION-GEOMETRY.source.md after review"
 proof_original: "09-INFORMATION-GEOMETRY.md"
+proof_repair_command: "proof backfill 09-INFORMATION-GEOMETRY.md --output-source .proof/backfill/sources/probability-statistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -124,7 +127,9 @@ A parametric family {p(x; theta) : theta in Theta subset R^k} is a **statistical
 
 ## KL Divergence as Geometry
 
-The KL divergence is not a metric (it is asymmetric, doesn't satisfy triangle inequality), but it is the natural divergence on the statistical manifold.
+KL divergence is generally asymmetric. On a regular parametric family,
+it induces the Fisher information metric through its local quadratic
+term [@nielsen2020geometry].
 
 ```
   D_KL(p || q) = Integral p(x) log(p(x)/q(x)) dx

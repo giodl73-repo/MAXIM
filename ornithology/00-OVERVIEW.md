@@ -377,9 +377,10 @@ Field bird identification is a classification pipeline that maps directly to ML 
 
 **"Reptiles" is paraphyletic**: Birds are crown reptiles (Archosauria). A cladogram of reptiles without birds is paraphyletic. Crocodilians are the sister group — more closely related to birds than to lizards or snakes.
 
-**Ratites are not monophyletic**: Classic view: ratites (flightless paleognaths) form a natural group. Molecular data: kiwis are closer to extinct moas; ostriches are the sister to all other paleognaths; flightlessness evolved independently multiple times (2-5 events) in the group.
-
-**Tinamous are ratites that fly**: Tinamous (South America) have a similar molecular position to ratites but retain flight. They have a deeply keeled sternum — flight muscles intact. This is part of the evidence for multiple independent flightlessness in the clade.
+**Tinamous and ratites:** Flying tinamous fall within the paleognath radiation
+that includes the flightless birds grouped as ratites. A group defined by
+flightlessness alone leaves out some descendants of its common ancestor.
+This topology supports multiple losses of flight. [@harshman2008ratites]
 
 **Passeriformes phylogeny is still being resolved**: Internal ordinal topology within Neoaves was one of the most difficult problems in vertebrate phylogenetics. Different datasets (Jarvis 2014 vs Prum 2015) produced different topologies. The Neoaves radiation was rapid (10-15 My after K-Pg) → poor lineage sorting signal.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A disability-adjusted life year combines years lost to premature death with years lived with disability [@public-health-source-10].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    HEALTH MEASUREMENT LANDSCAPE                             │

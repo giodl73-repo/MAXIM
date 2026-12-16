@@ -158,6 +158,8 @@ Priestley's discovery is the clearest example of **theory-laden observation**: h
 
 ## Layer 3: Lavoisier — The Program of Quantitative Chemistry
 
+Lavoisier's *Traité élémentaire de chimie*, published in Paris in 1789, is a primary source for his presentation of chemical nomenclature and experimental practice [@lavoisier1789Traite].
+
 ### Who Lavoisier Was
 
 Antoine Lavoisier (1743-1794) was not primarily a discoverer of new substances — he was a systematizer who redesigned chemical theory through quantitative measurement.

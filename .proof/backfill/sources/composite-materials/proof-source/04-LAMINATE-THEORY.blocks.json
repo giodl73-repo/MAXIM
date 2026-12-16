@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 111,
+      "line": 113,
       "heading_context": "## The ABD Matrix",
       "confidence": "candidate",
       "text": "   {N}   [A  B] {ε⁰}\n   {M} = [B  D] {κ}\n\n   Written out:\n   [Nx]   [A11 A12 A16 | B11 B12 B16] [ε⁰x]\n   [Ny]   [A12 A22 A26 | B12 B22 B26] [ε⁰y]\n   [Nxy]  [A16 A26 A66 | B16 B26 B66] [γ⁰xy]\n   ─────  ─────────────────────────── ──────\n   [Mx]   [B11 B12 B16 | D11 D12 D16] [κx]\n   [My]   [B12 B22 B26 | D12 D22 D26] [κy]\n   [Mxy]  [B16 B26 B66 | D16 D26 D66] [κxy]",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "chart_like",
-      "line": 146,
+      "line": 148,
       "heading_context": "## Stacking Sequence Effects",
       "confidence": "candidate",
       "text": "### Symmetric Laminates: B = 0",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 152,
+      "line": 154,
       "heading_context": "### Symmetric Laminates: B = 0",
       "confidence": "candidate",
       "text": "   SYMMETRIC NOTATION: [0/45/-45/90]s\n   The 's' means reflect: [0/45/-45/90/90/-45/45/0]\n   → 8 plies total\n   → B = 0 → no extension-bending coupling\n   → No curvature on cooling from cure temperature\n\n   ASYMMETRIC EXAMPLE: [0/45/-45/90]\n   4 plies, B ≠ 0\n   Flat when hot, warped when cool\n   Only use asymmetric if warped shape is desired (e.g., snap-through)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "chart_like",
-      "line": 165,
+      "line": 167,
       "heading_context": "### Symmetric Laminates: B = 0",
       "confidence": "candidate",
       "text": "### Balanced Laminates: A16 = A26 = 0",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 170,
+      "line": 172,
       "heading_context": "### Balanced Laminates: A16 = A26 = 0",
       "confidence": "candidate",
       "text": "   BALANCED: [0/+45/-45/90]s (balanced and symmetric)\n   → A16 = A26 = 0 (no shear-extension coupling)\n   → D16 ≠ 0 unless also [0/+45/-45/90/90/-45/+45/0] (mid-plane symmetry only)\n\n   QUASI-ISOTROPIC: [0/+45/-45/90]s\n   → A matrix is isotropic in-plane: A11 = A22, A16 = A26 = 0\n   → But D matrix is NOT isotropic (bending stiffness varies with direction)\n   → \"Quasi-isotropic\" means in-plane only",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "ascii_table_candidate",
-      "line": 183,
+      "line": 185,
       "heading_context": "### Common Stacking Sequences",
       "confidence": "candidate",
       "text": "   [0]n     — Unidirectional, maximum E1, minimum E2\n              All load must be in fiber direction\n              UD test specimens only\n\n   [0/90]s  — Cross-ply, balanced symmetric\n              E = average of E1 and E2 in both directions\n              Good for biaxial loading (tanks, pressure vessels)\n\n   [0/+45/-45/90]s — Quasi-isotropic (QI)\n              In-plane: same E in any direction = E_QI\n              E_QI ≈ (E1 + E2 + 2·E1·ν21)/(2·(1-ν12·ν21)) ... (complex)\n              Approximate: E_QI ≈ 3/8·E1 + 5/8·E2 (crude)\n              For CF/epoxy: E_QI ≈ 50–55 GPa vs. E1 = 130–165 GPa\n              Aviation preference: simple analysis, no directional optimization\n\n   [0/±60]s — Quasi-isotropic 3-direction (triaxial braid equivalent)\n              Three balanced directions at 60°\n\n   [+45/-45]s — Pure shear panel, optimized for shear webs\n               High G_xy, low E_x and E_y",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "diagram_like",
-      "line": 248,
+      "line": 250,
       "heading_context": "### Thermal Residual Stress",
       "confidence": "candidate",
       "text": "   CURING AT 180°C, COOLING TO 25°C:\n   ──────────────────────────────────\n   ΔT = -155°C\n\n   Each ply has CTE:\n   α1 ≈ 0.1×10⁻⁶/°C (carbon fiber CTE in fiber direction — very small)\n   α2 ≈ 28×10⁻⁶/°C  (transverse — epoxy dominates)\n\n   In a [0/90]s laminate:\n   0° plies want to shrink more in transverse direction\n   90° plies constrain that shrinkage\n   → Residual compressive stress in fiber direction of 0° plies\n   → Residual tensile stress perpendicular to fibers in 0° plies\n\n   Residual thermal stress can be significant fraction of failure stress\n   → This is why cure simulation and residual stress analysis matters for\n     thick sections and asymmetric laminates",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "diagram_like",
-      "line": 270,
+      "line": 272,
       "heading_context": "### Hygroscopic Swelling",
       "confidence": "candidate",
       "text": "   MOISTURE CONCENTRATION: Mm (kg moisture / kg resin)\n   Typical saturation: 2–5% (epoxy)\n\n   Swelling coefficient:\n   β1 = 0 (no fiber direction swelling — fiber restrains)\n   β2 = 0.005–0.010 mm/mm per %MM (transverse swelling)\n\n   Effect: moisture partially cancels thermal residual stress\n   (thermal: shrinkage; moisture: expansion)\n   Engineering use: wet/hot condition often near stress-free from these\n                    competing effects\n\n   IMPORTANT: moisture reduces Tg → reduces hot/wet allowables",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "diagram_like",
-      "line": 307,
+      "line": 309,
       "heading_context": "### Tsai-Wu Criterion (interaction)",
       "confidence": "candidate",
       "text": "   F1·σ1 + F2·σ2 + F11·σ1² + F22·σ2² + F66·τ12² + 2F12·σ1·σ2 = 1\n\n   Failure index (FI) = left side; FI ≥ 1 → failure\n   Reserve factor (RF) = 1/√FI (how far to scale loads for failure)\n\n   Coefficients:\n   F1  = 1/X1T - 1/X1C         F2  = 1/X2T - 1/X2C\n   F11 = 1/(X1T·X1C)           F22 = 1/(X2T·X2C)\n   F66 = 1/S12²                 F12 = interaction term (empirical, -½√(F11·F22))\n\n   Tsai-Wu is a good default criterion for initial design in aerospace.",
@@ -137,7 +137,7 @@
     {
       "id": "block-13",
       "kind": "ascii_table_candidate",
-      "line": 340,
+      "line": 342,
       "heading_context": "## Effective Laminate Properties",
       "confidence": "candidate",
       "text": "   Ex  = 1/(a11·h)          (in-plane modulus in x)\n   Ey  = 1/(a22·h)\n   Gxy = 1/(a66·h)\n   νxy = -a12/a11\n\n   For [0/+45/-45/90]s CF/epoxy IM7 (each ply 0.125 mm):\n   Total thickness: 8 × 0.125 = 1.0 mm\n   Ex ≈ Ey ≈ 55 GPa  (quasi-isotropic — equal in all directions)\n   Gxy ≈ 21 GPa\n   νxy ≈ 0.31\n\n   Bending stiffness dominated by outer plies (× z³ in D):\n   [0/+45/-45/90]s vs [90/+45/-45/0]s: same [A], different [D]\n   Outer 0° plies → higher bending stiffness in fiber direction\n   Design: put stiff plies on outside for bending-critical structures",

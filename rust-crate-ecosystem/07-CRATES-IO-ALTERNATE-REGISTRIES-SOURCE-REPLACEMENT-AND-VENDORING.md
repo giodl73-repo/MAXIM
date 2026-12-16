@@ -96,6 +96,8 @@ manifest.
 
 ## Source Replacement
 
+Cargo expects a replacement source to provide the same package contents as the original source. Use a patch when the point is to substitute a modified package [@cargoSourceReplacement].
+
 Source replacement redirects one source to another expected to contain the same
 package set, such as an internal mirror or vendor directory.
 

@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 186,
+      "line": 188,
       "heading_context": "## Hopf (birth of oscillation)",
       "confidence": "candidate",
       "text": "   EIGENVALUE CROSSING:                NORMAL FORM (polar, r = amplitude):\n        Im                                 r' = mu*r - r^3   (supercritical)\n         ^   lambda(mu)                    theta' = omega + ...\n         |  o-->|-->o   as mu increases\n   ------+------|------> Re             Fixed pt r=0 ringed by a limit cycle\n         |  o-->|-->o                   at r* = sqrt(mu) when mu > 0.\n         |     mu=0 (cross axis)\n                                        Compare: this is the PITCHFORK normal\n   pair moves from LHP (stable spiral)  form in the RADIUS r -- a \"rotating\n   to RHP (unstable spiral)             pitchfork.\" Amplitude ~ sqrt(mu).\n\n   SUPERCRITICAL HOPF:                  SUBCRITICAL HOPF:\n        amplitude                            amplitude\n          | ___ stable cycle (~sqrt mu)        |\\  unstable cycle (mu<0)\n          |/                                   | \\   then JUMP to far cycle\n       ---*------> mu  (soft onset)         ---*----> mu  (hard onset, hysteresis)\n        stable->unstable fixed pt            dangerous: oscillation appears\n                                             with finite amplitude abruptly",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 254,
+      "line": 256,
       "heading_context": "## Worked Example: Classifying a Bifurcation",
       "confidence": "candidate",
       "text": "   x' = mu - x - e^{-x}                 (a 1D system, parameter mu)\n\n   1. Fixed points: mu = x + e^{-x}.  Let g(x) = x + e^{-x}; g'(x) = 1 - e^{-x}.\n      g has a MINIMUM at x=0 where g(0)=1, g'(0)=0.  So:\n        mu < 1:  no solution (line mu below the min) -> NO fixed points.\n        mu = 1:  tangency at x=0 -> ONE fixed point.\n        mu > 1:  TWO fixed points (one on each side of x=0).\n\n   2. Two fixed points born from nothing as mu increases through 1\n      => SADDLE-NODE bifurcation at (mu, x) = (1, 0).\n\n   3. Confirm with the normal form: near x=0, e^{-x} ~ 1 - x + x^2/2, so\n        x' ~ mu - x - (1 - x + x^2/2) = (mu - 1) - x^2/2.\n      Let nu = mu - 1:  x' = nu - x^2/2  -- the saddle-node normal form. QED.",

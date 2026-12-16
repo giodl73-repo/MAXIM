@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-INFECTIOUS-DISEASE.md or promote .proof/backfill/sources/veterinary-medicine/proof-source/03-INFECTIOUS-DISEASE.source.md after review"
 proof_original: "03-INFECTIOUS-DISEASE.md"
+proof_repair_command: "proof backfill 03-INFECTIOUS-DISEASE.md --output-source .proof/backfill/sources/veterinary-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ this file is the animal-disease roster and the agent classes.
 ---
 
 ## Prions — Disease With No Genome
+
+Routine hand hygiene and cleaning are part of infection prevention in veterinary practices [@veterinary-medicine-source-03].
 
 Prions are the strangest agent: a misfolded version of a normal host protein (PrP) that
 induces neighboring normal proteins to misfold, accumulating until the brain becomes spongy.

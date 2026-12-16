@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The actinide series runs from actinium through lawrencium, atomic numbers 89 to 103 [@pt-iupac-table].
+
 The 5f series: all radioactive, the elements that defined the 20th century through nuclear weapons
 and power, and the heaviest atoms synthesized by human hands.
 

@@ -45,6 +45,8 @@ F's small size → electron-electron repulsion in compact 2p shell overrides exp
 
 ## Oxidizing Power vs Electronegativity
 
+Electronegativity describes how strongly an atom attracts shared electrons in a bond. Fluorine ranks highest on the Pauling scale [@pt-os-covalent].
+
 These are related but distinct:
 
 ```

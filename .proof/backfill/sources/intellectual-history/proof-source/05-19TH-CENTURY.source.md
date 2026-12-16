@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-19TH-CENTURY.md or promote .proof/backfill/sources/intellectual-history/proof-source/05-19TH-CENTURY.source.md after review"
 proof_original: "05-19TH-CENTURY.md"
+proof_repair_command: "proof backfill 05-19TH-CENTURY.md --output-source .proof/backfill/sources/intellectual-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ Together they are the intellectual roots of modernity and its discontents.
 ---
 
 ## Charles Darwin: Evolution by Natural Selection
+
+The joint publication of Darwin’s and Wallace’s work in 1858 places Wallace alongside Darwin in the history of natural selection [@nhm-natural-selection].
 
 ### The Argument
 

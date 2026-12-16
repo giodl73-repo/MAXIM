@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 145,
+      "line": 147,
       "heading_context": "## Maximal Munch — The Rule That Makes Lexing Work",
       "confidence": "candidate",
       "text": "  Input:  \"if x>=10\"\n\n  Naive (shortest match) would stop at the first accepting state:\n     \"i\" -> IDENT? but DFA can keep going...\n\n  Maximal munch: keep consuming while a transition exists; remember the\n  LAST accepting state seen; when stuck, emit the token for that state and\n  rewind input to just after it.\n\n  position ->  i  f     x     >  =     1  0\n               ^^                ^^^^         ^^^^\n               \"if\" is a keyword (longest match beats IDENT \"i\",\"if\")\n                                 \">=\"  beats \">\" then \"=\"\n                                              \"10\" is one INT, not \"1\",\"0\"",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 200,
+      "line": 202,
       "heading_context": "## Keywords vs Identifiers — The Standard Trick",
       "confidence": "candidate",
       "text": "  +----------------+      lex with IDENT regex      +------------------+\n  | char stream    | -----------------------------> | lexeme \"return\"  |\n  +----------------+                                 +--------+--------+\n                                                              |\n                                              hash-table lookup in keyword set\n                                                              |\n                                         +--------------------+-------------+\n                                         |                                  |\n                                   in keyword set?                    not found\n                                         |                                  |\n                                         v                                  v\n                                 emit KW_RETURN                       emit IDENT(\"foo\")",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 224,
+      "line": 226,
       "heading_context": "## Lexer Generators — and Why Many Modern Lexers Are Hand-Written",
       "confidence": "candidate",
       "text": "   GENERATED                                 HAND-WRITTEN\n   =========                                 ============\n   You write token regexes;                  You write the state machine\n   a tool emits the DFA table + driver.      (or just a switch loop) directly.\n\n   +----------+   +--------+   +---------+    +---------------------------+\n   | lex/flex |   | re2c   |   | Logos   |    | clang, Roslyn, V8, rustc  |\n   | (C)      |   | (C/C++)|   | (Rust   |    | hand-written lexers       |\n   |          |   | inline |   |  proc-  |    |                           |\n   |          |   |  DFA)  |   |  macro) |    | Why: error messages,      |\n   +----------+   +--------+   +---------+    | speed, incremental relex, |\n                                              | weird context-sensitive   |\n   Pros: declarative, correct by             | rules, trivia (comments/  |\n     construction, fast to change.           | whitespace) attachment.   |\n   Cons: generic error messages, awkward                                  |\n     for context-sensitive tokens.          +---------------------------+",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 265,
+      "line": 267,
       "heading_context": "## Beyond Pure Regular: Where Lexers Cheat",
       "confidence": "candidate",
       "text": "  Python indentation (off-side rule):\n     The lexer keeps an INDENT STACK and emits synthetic INDENT/DEDENT\n     tokens. A pure DFA has no stack -> this is the lexer doing a tiny\n     bit of the parser's job.\n\n  String interpolation  \"$\"+expr+\"\":\n     Lexer modes / a mode stack. Entering ${ switches to \"expression mode\";\n     the matching } pops back to \"string mode\".\n\n  Nested comments  /* ... /* ... */ ... */ :\n     Requires a counter -> not regular (matched nesting is context-free).\n     Lexers special-case it with a depth counter.",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 305,
+      "line": 307,
       "heading_context": "## The Token Stream — What Sema and the Parser Receive",
       "confidence": "candidate",
       "text": "  source:  return x + 1;\n\n  +---------------------------------------------------------------+\n  | KW_RETURN  span=[0,6)                                         |\n  | IDENT \"x\"  span=[7,8)                                         |\n  | PLUS       span=[9,10)                                        |\n  | INT 1      span=[11,12)   value=1                             |\n  | SEMI       span=[12,13)                                       |\n  | EOF                                                           |\n  +---------------------------------------------------------------+\n       ^                ^                       ^\n       kind             lexeme/value            source span (for errors)",

@@ -88,6 +88,10 @@ must *not* be gamma-decoded. Mixing this up is a pervasive bug — see `08`.
 
 ## Layer 2: The Sampling Problem
 
+A texture may have more detail than the screen samples can resolve.
+Filtering over the area that contributes to a sample reduces the
+aliasing caused by undersampling [@pbrtTextureAntialiasing, §10.1.4].
+
 A texture is a discrete grid of texels; the screen is a discrete grid of pixels; they
 rarely line up. Two regimes:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SINGLE-CELL-ORIGINS.md or promote .proof/backfill/sources/animal-phylogeny/proof-source/01-SINGLE-CELL-ORIGINS.source.md after review"
 proof_original: "01-SINGLE-CELL-ORIGINS.md"
+proof_repair_command: "proof backfill 01-SINGLE-CELL-ORIGINS.md --output-source .proof/backfill/sources/animal-phylogeny/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Single-Cell Origins — From LUCA to the First Animals
 
 ## The Big Picture
+
+Choanoflagellates are close living relatives of animals. Their single-celled
+and colonial forms help frame comparisons with early animal evolution
+[@openstaxProtistGroups, Opisthokonts].
 
 ```
 +---------------------------------------------------------------+

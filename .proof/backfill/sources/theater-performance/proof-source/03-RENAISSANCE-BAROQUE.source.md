@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RENAISSANCE-BAROQUE.md or promote .proof/backfill/sources/theater-performance/proof-source/03-RENAISSANCE-BAROQUE.source.md after review"
 proof_original: "03-RENAISSANCE-BAROQUE.md"
+proof_repair_command: "proof backfill 03-RENAISSANCE-BAROQUE.md --output-source .proof/backfill/sources/theater-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Renaissance and Baroque Theater
 
 ## The Big Picture
+
+London's Globe opened in 1599 and staged some of Shakespeare's best-known plays [@theater-performance-source-03].
 
 The Renaissance (roughly 1450–1600) and Baroque (1600–1750) periods produced the most theatrically diverse century and a half in history: the Elizabethan public theater in England, the Spanish Golden Age, Italian perspective scenery, and the invention of opera — all within 150 years. The printed text also transformed theater: Shakespeare's plays survived because of print; the theater itself remained oral and performative.
 

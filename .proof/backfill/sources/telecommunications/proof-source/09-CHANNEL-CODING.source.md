@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CHANNEL-CODING.md or promote .proof/backfill/sources/telecommunications/proof-source/09-CHANNEL-CODING.source.md after review"
 proof_original: "09-CHANNEL-CODING.md"
+proof_repair_command: "proof backfill 09-CHANNEL-CODING.md --output-source .proof/backfill/sources/telecommunications/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Channel Coding — A Layered Guide
 
 ## The Big Picture
+
+An error-correcting code adds redundancy so a receiver can recover from some errors introduced by the channel [@telecommunications-source-09].
 
 Channel coding adds redundancy to information to detect and correct errors introduced by
 a noisy channel. Shannon's theorem proves a capacity limit exists; modern codes approach it.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CODE-GENERATION.md or promote .proof/backfill/sources/compilers/proof-source/08-CODE-GENERATION.source.md after review"
 proof_original: "08-CODE-GENERATION.md"
+proof_repair_command: "proof backfill 08-CODE-GENERATION.md --output-source .proof/backfill/sources/compilers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -74,6 +77,8 @@ others); compilers run them in a target-tuned order with cleanup passes between.
 ---
 
 ## Instruction Selection
+
+LLVM’s SelectionDAG path represents operations and dependencies in a graph, legalizes unsupported types and operations, and selects target instructions. LLVM also provides the GlobalISel framework [@llvm-codegen].
 
 Map IR operations onto target instructions. The catch: real ISAs have complex
 instructions that implement *several* IR ops at once (`lea`, fused multiply-add,

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Wood anatomy helps distinguish tree groups using features such as vessels, tracheids, and rays visible in suitable sections [@woodHandbookStructure].
+
 Dendrology sits at the intersection of plant biology, ecology, materials science, and earth history. A tree is simultaneously a hydraulic machine, a carbon factory, a structural engineer, and an ecological keystone. The field spans four interconnected domains:
 
 ```

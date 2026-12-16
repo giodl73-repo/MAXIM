@@ -277,6 +277,8 @@ Parameterization in climate models is the same contract boundary as a well-defin
 
 ## CMIP and Ensemble Methods
 
+CMIP6 uses a common set of baseline experiments, known as the DECK, and a historical experiment to characterize models. Research groups can then run additional coordinated experiments for particular scientific questions [@eyring2016-cmip6].
+
 ### CMIP6: The Model Comparison Framework
 
 ```

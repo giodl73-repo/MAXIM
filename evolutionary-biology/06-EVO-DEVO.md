@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Homeotic genes help specify identities of body regions during animal development. Hox genes are one group of these developmental regulators [@openstaxAnimalDevelopment].
+
 Evo-Devo studies how changes in developmental programs cause morphological evolution.
 It bridges genetics, developmental biology, and evolutionary biology — and explains
 why a small number of "toolkit" genes control the body plans of all animals.

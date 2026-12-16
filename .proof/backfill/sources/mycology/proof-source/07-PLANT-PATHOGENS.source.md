@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-PLANT-PATHOGENS.md or promote .proof/backfill/sources/mycology/proof-source/07-PLANT-PATHOGENS.source.md after review"
 proof_original: "07-PLANT-PATHOGENS.md"
+proof_repair_command: "proof backfill 07-PLANT-PATHOGENS.md --output-source .proof/backfill/sources/mycology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Fungal Plant Pathogens
 
 ## The Big Picture
+
+Rust diseases are named for the rust-colored spore masses that some species produce on affected plants [@mycology-source-07].
 
 ```
 +------------------------------------------------------------------+

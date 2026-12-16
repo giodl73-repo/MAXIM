@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-MAINTENANCE-STEWARDSHIP-BUS-FACTOR-AND-FORKS.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/10-MAINTENANCE-STEWARDSHIP-BUS-FACTOR-AND-FORKS.source.md after review"
 proof_original: "10-MAINTENANCE-STEWARDSHIP-BUS-FACTOR-AND-FORKS.md"
+proof_repair_command: "proof backfill 10-MAINTENANCE-STEWARDSHIP-BUS-FACTOR-AND-FORKS.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/10-MAINTENANCE-STEWARDSHIP-BUS-FACTOR-AND-FORKS.md
 canonical_path: rust-crate-ecosystem/10-MAINTENANCE-STEWARDSHIP-BUS-FACTOR-AND-FORKS.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:10-maintenance-stewardship-bus-factor-forks]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:10-maintenance-stewardship-bus-factor-forks, git-history:rust-crate-ecosystem:10-maintenance-stewardship-bus-factor-forks]
 concepts: [crate maintenance, stewardship, bus factor, dependency fork, maintainer continuity]
 root_concepts: [dependency stewardship]
 index_roles: [guide, root-concept]
@@ -65,6 +68,8 @@ Stable software can be quiet. The critical question is whether someone credible
 can respond when the ecosystem, compiler, target, or security context changes.
 
 ## Stewardship Review
+
+Cargo distinguishes individual owners and team owners. Individual owners can manage ownership, so a team listed as an owner does not by itself establish that someone can add a successor [@cargoOwnerCommand].
 
 ```
 Who can merge?

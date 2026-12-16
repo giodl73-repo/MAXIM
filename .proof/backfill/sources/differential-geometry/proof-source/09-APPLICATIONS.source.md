@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-APPLICATIONS.md or promote .proof/backfill/sources/differential-geometry/proof-source/09-APPLICATIONS.source.md after review"
 proof_original: "09-APPLICATIONS.md"
+proof_repair_command: "proof backfill 09-APPLICATIONS.md --output-source .proof/backfill/sources/differential-geometry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -77,6 +80,9 @@ DG APPLICATIONS - 6 DOMAINS WITH SOURCE MODULES
 ---
 
 ## General Relativity
+
+In the idealized free-fall model, a massive test body follows a timelike
+geodesic in spacetime [@posselGravityCurvature].
 
 **The manifold setup**: Spacetime is a 4-dimensional smooth manifold M with a **Lorentzian metric** g of signature (-,+,+,+):
 

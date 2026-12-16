@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SPECIFICATION.md or promote .proof/backfill/sources/formal-methods/proof-source/05-SPECIFICATION.source.md after review"
 proof_original: "05-SPECIFICATION.md"
+proof_repair_command: "proof backfill 05-SPECIFICATION.md --output-source .proof/backfill/sources/formal-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ verification: it is design clarity and communication.
 ---
 
 ## TLA+: Temporal Logic of Actions
+
+A typical TLA+ specification distinguishes the predicate for initial states from the action describing allowed transitions [@lamport-specifying-systems].
 
 TLA+ (Leslie Lamport, 1994) is the dominant formal specification language for
 distributed systems. The design philosophy: distributed systems ARE state machines,

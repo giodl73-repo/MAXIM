@@ -151,6 +151,8 @@ Number of ways to partition n objects into groups of sizes n₁,...,nₖ.
 
 ## 2. Generating Functions
 
+In an ordinary generating function the coefficient of xⁿ is the nth sequence term. Treating the function as a formal power series makes coefficient extraction independent of numerical convergence [@stanleyEnumerative].
+
 Generating functions convert combinatorial recurrences into algebraic manipulations.
 The **mental model**: sequences ↔ formal power series — same as z-transforms for
 counting.

@@ -106,6 +106,8 @@ are common engineering conveniences, but they are not the language contract.
 
 ## Hygiene: Spans Carry Expansion History
 
+The compiler associates expansion information with spans so resolution can distinguish contexts originating in different macro expansions [@rustcMacroExpansion].
+
 Hygiene prevents identifiers introduced by a macro from accidentally capturing or
 colliding with identifiers at the call site. Rust implements this by carrying a
 `SyntaxContext` as part of each token's span [04]. That context records expansion

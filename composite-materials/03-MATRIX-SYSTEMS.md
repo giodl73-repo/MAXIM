@@ -292,6 +292,8 @@ Dominant thermoplastic composite matrix for high-performance applications.
 
 ## Matrix Selection Decision Map
 
+The FAA airframe handbook distinguishes thermosetting matrices, which harden through cure, from thermoplastic matrices, which soften again when reheated [@faa-airframe-31b, chapter 7 Matrix Materials].
+
 ```
    SELECTION CRITERIA:
    ─────────────────────

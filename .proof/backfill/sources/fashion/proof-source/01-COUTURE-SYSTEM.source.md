@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-COUTURE-SYSTEM.md or promote .proof/backfill/sources/fashion/proof-source/01-COUTURE-SYSTEM.source.md after review"
 proof_original: "01-COUTURE-SYSTEM.md"
+proof_repair_command: "proof backfill 01-COUTURE-SYSTEM.md --output-source .proof/backfill/sources/fashion/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ updated: null
 ---
 
 ## History of Haute Couture
+
+Charles Frederick Worth and Otto Bobergh opened their Paris shop in 1858. Worth showed finished designs on live models so customers could select a design for their own order [@met-worth-walking-dress].
 
 ### Charles Frederick Worth: The Invention of the System
 

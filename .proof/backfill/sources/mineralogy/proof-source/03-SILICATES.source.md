@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SILICATES.md or promote .proof/backfill/sources/mineralogy/proof-source/03-SILICATES.source.md after review"
 proof_original: "03-SILICATES.md"
+proof_repair_command: "proof backfill 03-SILICATES.md --output-source .proof/backfill/sources/mineralogy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ The Si:O ratio drops systematically as connectivity increases: isolated (1:4) â†
 ---
 
 ## The SiOâ‚„ Tetrahedron
+
+Silicate tetrahedra can share oxygen atoms at their corners, linking into structures such as chains, sheets, and frameworks [@min-ou-silicates].
 
 ```
       O

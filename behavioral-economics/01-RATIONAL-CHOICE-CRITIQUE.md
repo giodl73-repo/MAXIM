@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Expected utility supplies a benchmark for choices under risk. The
+certainty effect in Kahneman and Tversky's experiments showed how
+responses changed when a probable outcome became certain.
+[@kahnemanTverskyProspect1979].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │              RATIONAL CHOICE THEORY — LANDSCAPE AND CRITIQUE                │

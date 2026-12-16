@@ -102,6 +102,8 @@ Optimization finds the minimum (or maximum) of an objective function, possibly s
 
 ## Newton and Quasi-Newton Methods
 
+With a positive-definite Hessian and a nonzero gradient, the Newton direction is a descent direction. Backtracking can shorten the step when the full update fails the decrease test [@boydVandenbergheConvex, §9.5].
+
 **Newton's method** uses second-order information:
 
 ```

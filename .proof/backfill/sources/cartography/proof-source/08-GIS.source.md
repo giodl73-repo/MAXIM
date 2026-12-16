@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-GIS.md or promote .proof/backfill/sources/cartography/proof-source/08-GIS.source.md after review"
 proof_original: "08-GIS.md"
+proof_repair_command: "proof backfill 08-GIS.md --output-source .proof/backfill/sources/cartography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -203,6 +206,8 @@ In practice, GIS workflows combine vector and raster: extract elevation values a
 ---
 
 ## Spatial Reference Systems and EPSG Codes
+
+Assigning a layer’s CRS tells the software how to interpret existing coordinates. Reprojecting uses that interpretation to compute coordinates in another CRS [@qgisProjectionGuide].
 
 ```
 COORDINATE REFERENCE SYSTEMS IN GIS

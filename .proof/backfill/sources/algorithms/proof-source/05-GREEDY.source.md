@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-GREEDY.md or promote .proof/backfill/sources/algorithms/proof-source/05-GREEDY.source.md after review"
 proof_original: "05-GREEDY.md"
+proof_repair_command: "proof backfill 05-GREEDY.md --output-source .proof/backfill/sources/algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,10 @@ matroid certificate — otherwise it is a heuristic, and you must say so.
 ---
 
 ## Layer 1: The Anatomy of a Greedy Algorithm
+
+An exchange argument can justify a greedy choice by showing how to modify an
+optimal solution to include that choice while preserving feasibility and
+value [@ericksonAlgorithms, Chapter 4].
 
 ```
    greedy(items):

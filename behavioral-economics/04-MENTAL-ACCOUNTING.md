@@ -21,6 +21,11 @@ updated: null
 
 ## Thaler's Mental Accounting Framework
 
+Mental accounting describes how people group and evaluate expenditures
+and outcomes. Treating budgets as separate accounts can make the use of
+money depend on which account it came from.
+[@thalerMentalAccounting1999].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    MENTAL ACCOUNTING ARCHITECTURE                           │

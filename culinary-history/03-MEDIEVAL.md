@@ -43,6 +43,8 @@ Famine every 5-10 years               Never goes hungry
 
 ## The Spice Trade: Economics and Infrastructure
 
+Medieval demand for imported spices involved cooking as well as contemporary beliefs about their effects on health. Routes, prices, and consumer preferences all matter when explaining the trade [@oup-medieval-spice-trade].
+
 ### Why Spices Were Worth Their Weight in Silver
 
 Spices weren't primarily flavor — they were display, medicine, and preservation.

@@ -102,6 +102,8 @@ boundaries, a worked case, and the reader aids.
 
 ## 1. Workload Is Supply vs Demand — Multiple Resource Theory
 
+Multiple resource theory predicts interference between concurrent tasks based partly on how much they draw upon the same processing resources [@wickens-multiple-resources].
+
 The naive model treats attention as a **single** pool: one tank that any task drains. It
 predicts that two tasks interfere in proportion to their combined difficulty — and it is
 wrong in a specific, useful way. Wickens' **Multiple Resource Theory (MRT, 1984/2002)**

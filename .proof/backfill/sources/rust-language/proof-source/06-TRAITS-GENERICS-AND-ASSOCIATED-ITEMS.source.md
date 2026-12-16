@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-TRAITS-GENERICS-AND-ASSOCIATED-ITEMS.md or promote .proof/backfill/sources/rust-language/proof-source/06-TRAITS-GENERICS-AND-ASSOCIATED-ITEMS.source.md after review"
 proof_original: "06-TRAITS-GENERICS-AND-ASSOCIATED-ITEMS.md"
+proof_repair_command: "proof backfill 06-TRAITS-GENERICS-AND-ASSOCIATED-ITEMS.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/06-TRAITS-GENERICS-AND-ASSOCIATED-ITEMS.md
 canonical_path: rust-language/06-TRAITS-GENERICS-AND-ASSOCIATED-ITEMS.md
-backsource_ids: [proof-backfill:rust-language:06-traits-generics-and-associated-items]
+backsource_ids: [proof-backfill:rust-language:06-traits-generics-and-associated-items, git-history:rust-language:06-traits-generics-and-associated-items]
 concepts: [traits, generics, bounds, where clauses, associated types, associated constants, coherence, orphan rule, blanket impls, supertraits]
 root_concepts: [traits]
 index_roles: [guide, root-concept]
@@ -116,6 +119,8 @@ cannot, such as `where Vec<T>: Clone` or `where for<'a> &'a T: Iterator`. Reach
 for `where` once bounds get long or involve associated types.
 
 ## Associated Types vs Generic Parameters
+
+An implementation supplies the associated types required by its trait. Generic parameters on the trait instead form part of the trait being implemented [@rustRefTraits].
 
 This is the distinction that separates people who "know traits" from people who
 have used them. An **associated type** is an output type the *implementer* fixes;

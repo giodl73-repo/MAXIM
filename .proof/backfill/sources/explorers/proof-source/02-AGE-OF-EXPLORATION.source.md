@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-AGE-OF-EXPLORATION.md or promote .proof/backfill/sources/explorers/proof-source/02-AGE-OF-EXPLORATION.source.md after review"
 proof_original: "02-AGE-OF-EXPLORATION.md"
+proof_repair_command: "proof backfill 02-AGE-OF-EXPLORATION.md --output-source .proof/backfill/sources/explorers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ THE AGE OF EUROPEAN EXPLORATION: 1415–1522
 ---
 
 ## Vasco da Gama (1460–1524)
+
+Da Gama left Lisbon in 1497 and reached the Indian port of Calicut in 1498 after sailing around Africa [@ignca-da-gama-calicut].
 
 ### Bio Snapshot
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+During organogenesis, cells derived from the germ layers differentiate and organize into the tissues of developing organs [@openstax-development-organogenesis].
+
 Organogenesis (Weeks 4-8 in humans) is when specific organ structures form from the three germ layers. Each organ involves: specification of a progenitor field, inductive interactions between tissue layers, branching morphogenesis, and refinement by apoptosis and mechanical forces.
 
 ```

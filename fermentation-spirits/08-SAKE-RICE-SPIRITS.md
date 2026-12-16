@@ -47,6 +47,8 @@ updated: null
 
 ## Sake: Parallel Fermentation
 
+In multiple parallel fermentation, kōji enzymes release sugars from rice starch in the mash while yeast ferments those sugars [@jss-how-sake-made].
+
 ### The Core Innovation
 
 ```

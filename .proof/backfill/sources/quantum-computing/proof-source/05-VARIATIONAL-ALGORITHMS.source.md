@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-VARIATIONAL-ALGORITHMS.md or promote .proof/backfill/sources/quantum-computing/proof-source/05-VARIATIONAL-ALGORITHMS.source.md after review"
 proof_original: "05-VARIATIONAL-ALGORITHMS.md"
+proof_repair_command: "proof backfill 05-VARIATIONAL-ALGORITHMS.md --output-source .proof/backfill/sources/quantum-computing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Variational Quantum Algorithms
 
 ## Big Picture: The Hybrid Classical-Quantum Loop
+
+Variational quantum algorithms use a classical optimizer to adjust the parameters of a quantum circuit [@quantum-computing-source-05].
 
 ```
 

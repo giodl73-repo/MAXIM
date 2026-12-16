@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 102,
+      "line": 107,
       "heading_context": "## Geometry of OLS",
       "confidence": "candidate",
       "text": "  col(X)              col(X)^perp\n  +---------+         +---------+\n  |         |         |         |\n  |  X beta |         |    e    |\n  |   = Hy  |   +     | = (I-H)y|\n  |         |         |         |\n  +---------+         +---------+\n             --------------------\n                   Y = Hy + (I-H)Y\n\n  OLS minimizes ||Y - X beta||^2 by projecting Y onto col(X).\n  beta_hat is the coefficients in this projection.\n\n  Pythagorean theorem: ||Y||^2 = ||X beta_hat||^2 + ||e||^2\n  R^2 = cos^2(angle between Y and col(X))",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 137,
+      "line": 142,
       "heading_context": "## Generalized Linear Models",
       "confidence": "candidate",
       "text": "  1. RANDOM component: Y ~ Exponential family distribution\n     (Bernoulli, Poisson, Gamma, Inverse-Gaussian, ...)\n\n  2. SYSTEMATIC component: eta = X beta  (linear predictor)\n\n  3. LINK function: g(mu) = eta  where mu = E[Y|X]\n     g is a monotone function connecting mean to linear predictor.\n\n  Common GLM instances:\n  +------------------+-------------+----------+-------------------+\n  | Name             | Distribution| Link g() | Use Case          |\n  +------------------+-------------+----------+-------------------+\n  | Linear regression| Normal      | identity | Continuous Y      |\n  | Logistic regr.   | Bernoulli   | logit    | Binary outcome    |\n  | Probit regr.     | Bernoulli   | probit   | Binary outcome    |\n  | Poisson regr.    | Poisson     | log      | Count data        |\n  | Neg. Binomial    | Neg. Binom  | log      | Overdispersed cts |\n  | Gamma regression | Gamma       | log/inv  | Positive Y, skewed|\n  | Multinomial      | Multinomial | logit    | Multi-class       |\n  +------------------+-------------+----------+-------------------+",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 189,
+      "line": 194,
       "heading_context": "## Regularization: Ridge, Lasso, Elastic Net",
       "confidence": "candidate",
       "text": "  beta_hat_ridge = argmin ||Y - X beta||^2 + lambda ||beta||^2\n\n  Closed form: beta_hat = (X^T X + lambda I)^{-1} X^T Y\n\n  Effect of lambda:\n  - lambda=0: OLS (no regularization)\n  - lambda->inf: beta_hat -> 0 (full regularization)\n\n  SVD form: beta_ridge = V diag(s_i / (s_i^2 + lambda)) U^T Y\n  Small eigenvalues s_i get more shrinkage.\n\n  BAYESIAN INTERPRETATION: Ridge = MAP with Normal(0, sigma^2/lambda) prior on beta.\n  DOES NOT do variable selection: all coefficients are nonzero.\n  Best for: multicollinearity, all predictors genuinely relevant.",

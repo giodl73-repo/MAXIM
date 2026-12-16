@@ -21,6 +21,8 @@ updated: null
 
 ## Bronchodilators, Inhaled Steroids, PPIs, Antiemetics, Motility
 
+Proton pump inhibitors reduce the amount of acid the stomach makes [@medicine-source-08].
+
 ---
 
 ## Big Picture: Respiratory & GI Drug Targets

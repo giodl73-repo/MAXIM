@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/visionaries/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/visionaries/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Visionaries — Overview
 
 ## What a Visionary Is
+
+Thomas More's *Utopia* gave later writers a name for imagined societies when it was published in 1516 [@visionaries-source-00].
 
 A visionary is not simply someone who was ahead of their time. They are someone who *identified a possibility space* — described what could exist before it existed — in a way that structured subsequent development. The best of them did this through specific, rigorous work: Turing's mathematical description of universal computation; Shannon's theorems about channel capacity; Wiener's cybernetics papers. The worst of them mistook speculation for prediction and produced frameworks that were intellectually stimulating but empirically wrong (Teilhard de Chardin's Omega Point; Kurzweil's singularity timeline).
 

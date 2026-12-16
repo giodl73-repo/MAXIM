@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+An optical fiber uses a core with a higher refractive index than its cladding to guide light [@telecommunications-source-06].
+
 Optical fiber carries the vast majority of the world's long-haul data traffic.
 A single fiber pair can carry terabits per second across oceans.
 

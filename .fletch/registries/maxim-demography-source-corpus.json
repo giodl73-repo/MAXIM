@@ -4,7 +4,7 @@
   "registry_id": "maxim-demography-source-corpus",
   "fletches": [
     {
-      "id": "maxim.demography.source-corpus.pebble",
+      "id": "maxim.demography.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-demography-source-corpus",
+          "to": "maxim.demography.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-demography-source-corpus.json",
             "module": "demography",
+            "guide": "demography/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.population-dynamics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/01-POPULATION-DYNAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.fertility.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/02-FERTILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.mortality-life-expectancy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/03-MORTALITY-LIFE-EXPECTANCY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.migration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/04-MIGRATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.demographic-transition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/05-DEMOGRAPHIC-TRANSITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.aging.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/06-AGING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.urbanization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/07-URBANIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.population-projections.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/08-POPULATION-PROJECTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.demography.demographic-dividend.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "demography",
+            "guide": "demography/09-DEMOGRAPHIC-DIVIDEND.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "demography",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.source-corpus.pebble",
+          "to": "maxim.demography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "demography",
             "guide": "demography/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.demography.overview.pebble",
+      "id": "maxim.demography.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.overview.view",
+          "to": "maxim.demography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "demography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.demography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-demography-overview.json",
-            "module": "demography",
+            "guide": "demography/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-demography-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.source-corpus.pebble",
+          "to": "maxim.demography.population-dynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "demography",
             "guide": "demography/01-POPULATION-DYNAMICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.demography.population-dynamics.pebble",
+      "id": "maxim.demography.population-dynamics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.population-dynamics.view",
+          "to": "maxim.demography.population-dynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "demography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.demography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-demography-population-dynamics.json",
-            "module": "demography",
+            "guide": "demography/01-POPULATION-DYNAMICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-demography-population-dynamics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.source-corpus.pebble",
+          "to": "maxim.demography.fertility.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "demography",
             "guide": "demography/02-FERTILITY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.demography.fertility.pebble",
+      "id": "maxim.demography.fertility.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.fertility.view",
+          "to": "maxim.demography.fertility.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "demography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.demography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-demography-fertility.json",
-            "module": "demography",
+            "guide": "demography/02-FERTILITY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-demography-fertility.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.source-corpus.pebble",
+          "to": "maxim.demography.mortality-life-expectancy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "demography",
             "guide": "demography/03-MORTALITY-LIFE-EXPECTANCY.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.demography.mortality-life-expectancy.pebble",
+      "id": "maxim.demography.mortality-life-expectancy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.mortality-life-expectancy.view",
+          "to": "maxim.demography.mortality-life-expectancy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "demography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.demography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-demography-mortality-life-expectancy.json",
-            "module": "demography",
+            "guide": "demography/03-MORTALITY-LIFE-EXPECTANCY.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-demography-mortality-life-expectancy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.source-corpus.pebble",
+          "to": "maxim.demography.migration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "demography",
             "guide": "demography/04-MIGRATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.demography.migration.pebble",
+      "id": "maxim.demography.migration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.migration.view",
+          "to": "maxim.demography.migration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "demography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.demography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-demography-migration.json",
-            "module": "demography",
+            "guide": "demography/04-MIGRATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-demography-migration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.source-corpus.pebble",
+          "to": "maxim.demography.demographic-transition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "demography",
             "guide": "demography/05-DEMOGRAPHIC-TRANSITION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.demography.demographic-transition.pebble",
+      "id": "maxim.demography.demographic-transition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.demographic-transition.view",
+          "to": "maxim.demography.demographic-transition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "demography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.demography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-demography-demographic-transition.json",
-            "module": "demography",
+            "guide": "demography/05-DEMOGRAPHIC-TRANSITION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-demography-demographic-transition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.source-corpus.pebble",
+          "to": "maxim.demography.aging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "demography",
             "guide": "demography/06-AGING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.demography.aging.pebble",
+      "id": "maxim.demography.aging.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.aging.view",
+          "to": "maxim.demography.aging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "demography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.demography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-demography-aging.json",
-            "module": "demography",
+            "guide": "demography/06-AGING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-demography-aging.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.source-corpus.pebble",
+          "to": "maxim.demography.urbanization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "demography",
             "guide": "demography/07-URBANIZATION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.demography.urbanization.pebble",
+      "id": "maxim.demography.urbanization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.urbanization.view",
+          "to": "maxim.demography.urbanization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "demography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.demography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-demography-urbanization.json",
-            "module": "demography",
+            "guide": "demography/07-URBANIZATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-demography-urbanization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.source-corpus.pebble",
+          "to": "maxim.demography.population-projections.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "demography",
             "guide": "demography/08-POPULATION-PROJECTIONS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.demography.population-projections.pebble",
+      "id": "maxim.demography.population-projections.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.population-projections.view",
+          "to": "maxim.demography.population-projections.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "demography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.demography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-demography-population-projections.json",
-            "module": "demography",
+            "guide": "demography/08-POPULATION-PROJECTIONS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-demography-population-projections.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.source-corpus.pebble",
+          "to": "maxim.demography.demographic-dividend.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "demography",
             "guide": "demography/09-DEMOGRAPHIC-DIVIDEND.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.demography.demographic-dividend.pebble",
+      "id": "maxim.demography.demographic-dividend.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.demography.demographic-dividend.view",
+          "to": "maxim.demography.demographic-dividend.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "demography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.demography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-demography-demographic-dividend.json",
-            "module": "demography",
+            "guide": "demography/09-DEMOGRAPHIC-DIVIDEND.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-demography-demographic-dividend.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

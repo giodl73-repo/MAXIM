@@ -4,7 +4,7 @@
   "registry_id": "maxim-hydrology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.hydrology.source-corpus.pebble",
+      "id": "maxim.hydrology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-hydrology-source-corpus",
+          "to": "maxim.hydrology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-source-corpus.json",
             "module": "hydrology",
+            "guide": "hydrology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hydrology.precipitation-runoff.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/01-PRECIPITATION-RUNOFF.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hydrology.watershed-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/02-WATERSHED-ANALYSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hydrology.groundwater.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/03-GROUNDWATER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hydrology.rivers-floodplains.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/04-RIVERS-FLOODPLAINS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hydrology.lakes-wetlands.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/05-LAKES-WETLANDS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hydrology.water-engineering.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/06-WATER-ENGINEERING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hydrology.water-quality.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/07-WATER-QUALITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hydrology.floods-droughts.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/08-FLOODS-DROUGHTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hydrology.global-freshwater.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hydrology",
+            "guide": "hydrology/09-GLOBAL-FRESHWATER.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "hydrology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.source-corpus.pebble",
+          "to": "maxim.hydrology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hydrology",
             "guide": "hydrology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.hydrology.overview.pebble",
+      "id": "maxim.hydrology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.overview.view",
+          "to": "maxim.hydrology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hydrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hydrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-overview.json",
-            "module": "hydrology",
+            "guide": "hydrology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hydrology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.source-corpus.pebble",
+          "to": "maxim.hydrology.precipitation-runoff.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hydrology",
             "guide": "hydrology/01-PRECIPITATION-RUNOFF.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.hydrology.precipitation-runoff.pebble",
+      "id": "maxim.hydrology.precipitation-runoff.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.precipitation-runoff.view",
+          "to": "maxim.hydrology.precipitation-runoff.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hydrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hydrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-precipitation-runoff.json",
-            "module": "hydrology",
+            "guide": "hydrology/01-PRECIPITATION-RUNOFF.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hydrology-precipitation-runoff.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.source-corpus.pebble",
+          "to": "maxim.hydrology.watershed-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hydrology",
             "guide": "hydrology/02-WATERSHED-ANALYSIS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.hydrology.watershed-analysis.pebble",
+      "id": "maxim.hydrology.watershed-analysis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.watershed-analysis.view",
+          "to": "maxim.hydrology.watershed-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hydrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hydrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-watershed-analysis.json",
-            "module": "hydrology",
+            "guide": "hydrology/02-WATERSHED-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hydrology-watershed-analysis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.source-corpus.pebble",
+          "to": "maxim.hydrology.groundwater.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hydrology",
             "guide": "hydrology/03-GROUNDWATER.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.hydrology.groundwater.pebble",
+      "id": "maxim.hydrology.groundwater.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.groundwater.view",
+          "to": "maxim.hydrology.groundwater.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hydrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hydrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-groundwater.json",
-            "module": "hydrology",
+            "guide": "hydrology/03-GROUNDWATER.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hydrology-groundwater.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.source-corpus.pebble",
+          "to": "maxim.hydrology.rivers-floodplains.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hydrology",
             "guide": "hydrology/04-RIVERS-FLOODPLAINS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.hydrology.rivers-floodplains.pebble",
+      "id": "maxim.hydrology.rivers-floodplains.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.rivers-floodplains.view",
+          "to": "maxim.hydrology.rivers-floodplains.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hydrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hydrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-rivers-floodplains.json",
-            "module": "hydrology",
+            "guide": "hydrology/04-RIVERS-FLOODPLAINS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hydrology-rivers-floodplains.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.source-corpus.pebble",
+          "to": "maxim.hydrology.lakes-wetlands.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hydrology",
             "guide": "hydrology/05-LAKES-WETLANDS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.hydrology.lakes-wetlands.pebble",
+      "id": "maxim.hydrology.lakes-wetlands.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.lakes-wetlands.view",
+          "to": "maxim.hydrology.lakes-wetlands.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hydrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hydrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-lakes-wetlands.json",
-            "module": "hydrology",
+            "guide": "hydrology/05-LAKES-WETLANDS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hydrology-lakes-wetlands.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.source-corpus.pebble",
+          "to": "maxim.hydrology.water-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hydrology",
             "guide": "hydrology/06-WATER-ENGINEERING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.hydrology.water-engineering.pebble",
+      "id": "maxim.hydrology.water-engineering.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.water-engineering.view",
+          "to": "maxim.hydrology.water-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hydrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hydrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-water-engineering.json",
-            "module": "hydrology",
+            "guide": "hydrology/06-WATER-ENGINEERING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hydrology-water-engineering.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.source-corpus.pebble",
+          "to": "maxim.hydrology.water-quality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hydrology",
             "guide": "hydrology/07-WATER-QUALITY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.hydrology.water-quality.pebble",
+      "id": "maxim.hydrology.water-quality.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.water-quality.view",
+          "to": "maxim.hydrology.water-quality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hydrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hydrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-water-quality.json",
-            "module": "hydrology",
+            "guide": "hydrology/07-WATER-QUALITY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hydrology-water-quality.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.source-corpus.pebble",
+          "to": "maxim.hydrology.floods-droughts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hydrology",
             "guide": "hydrology/08-FLOODS-DROUGHTS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.hydrology.floods-droughts.pebble",
+      "id": "maxim.hydrology.floods-droughts.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.floods-droughts.view",
+          "to": "maxim.hydrology.floods-droughts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hydrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hydrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-floods-droughts.json",
-            "module": "hydrology",
+            "guide": "hydrology/08-FLOODS-DROUGHTS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hydrology-floods-droughts.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.source-corpus.pebble",
+          "to": "maxim.hydrology.global-freshwater.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hydrology",
             "guide": "hydrology/09-GLOBAL-FRESHWATER.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.hydrology.global-freshwater.pebble",
+      "id": "maxim.hydrology.global-freshwater.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hydrology.global-freshwater.view",
+          "to": "maxim.hydrology.global-freshwater.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hydrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hydrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hydrology-global-freshwater.json",
-            "module": "hydrology",
+            "guide": "hydrology/09-GLOBAL-FRESHWATER.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hydrology-global-freshwater.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

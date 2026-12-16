@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/00-OVERVIEW.md
 canonical_path: human-computer-interaction/00-OVERVIEW.md
-backsource_ids: [proof-backfill:human-computer-interaction:00-overview]
+backsource_ids: [proof-backfill:human-computer-interaction:00-overview, git-history:human-computer-interaction:00-overview]
 concepts: [human-computer-interaction, discipline-map, design-evaluate-loop, ownership-boundaries, safety-ethics-contract]
 root_concepts: [human-computer-interaction]
 index_roles: [guide, root-concept]
@@ -57,6 +60,8 @@ published sources.*
 ---
 
 ## The Big Picture: A Lifecycle Wrapped in Cross-Cutting Concerns
+
+ISO 9241-210 places human-centred design activities throughout the life cycle of interactive systems [@iso-hcd-9241-210].
 
 HCI is the discipline of **designing and evaluating interactive computing systems for human
 use**. The single most important structural decision (ratified in the module architecture) is

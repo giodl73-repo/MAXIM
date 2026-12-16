@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Three Separate Trees
 
+A building's plumbing includes water distribution and a separate drain, waste, and vent system that carries wastewater away [@plumbing-source-00].
+
 Residential plumbing is three independent pipe systems sharing the same walls:
 
 ```

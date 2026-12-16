@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MISSION-DESIGN.md or promote .proof/backfill/sources/space-exploration/proof-source/06-MISSION-DESIGN.source.md after review"
 proof_original: "06-MISSION-DESIGN.md"
+proof_repair_command: "proof backfill 06-MISSION-DESIGN.md --output-source .proof/backfill/sources/space-exploration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Mission Design: Interplanetary Trajectories
 
 ## The Big Picture
+
+Voyager 2 used flybys of Jupiter, Saturn, and Uranus to reach progressively more distant planets [@space-exploration-source-06].
 
 Interplanetary mission design is the art of finding trajectories from Earth to a target body that satisfy constraints on launch vehicle capability, mission duration, spacecraft mass, and arrival conditions. The fundamental tool is the patched conic approximation; the gold standard is full numerical integration.
 

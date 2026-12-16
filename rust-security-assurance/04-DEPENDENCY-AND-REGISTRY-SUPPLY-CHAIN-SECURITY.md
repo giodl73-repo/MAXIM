@@ -63,6 +63,8 @@ downstream users.
 
 ## Inspect Resolution, Features, and Targets
 
+`cargo tree -e features` can show why Cargo enabled a feature. Capture the target and command options with the graph to make dependency review reproducible [@cargoTreeCommand].
+
 From the workspace root, using the approved Cargo toolchain:
 
 ```text

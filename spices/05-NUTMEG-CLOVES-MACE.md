@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Nutmeg is the seed kernel of *Myristica fragrans*, while mace comes from the lacy aril around that seed [@spices-source-05].
+
 ```
 +------------------------------------------------------------------+
 |           THE SPICE ISLANDS - CAPITALISM'S ORIGIN STORY          |

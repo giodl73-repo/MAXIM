@@ -94,6 +94,11 @@ is even possible (`09`).
 
 ## The Three Paradigms on One Axis
 
+Choose a method by the structure of the subproblems. Recursion can split a
+problem into smaller cases, dynamic programming can reuse repeated
+subproblems, and greedy methods require a proof that the local choice
+preserves optimality [@ericksonAlgorithms, Chapters 1–4].
+
 The paradigms are not a menu of unrelated tricks. They are three answers to the
 same structural question.
 

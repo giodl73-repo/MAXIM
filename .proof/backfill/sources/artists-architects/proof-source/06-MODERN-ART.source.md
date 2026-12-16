@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MODERN-ART.md or promote .proof/backfill/sources/artists-architects/proof-source/06-MODERN-ART.source.md after review"
 proof_original: "06-MODERN-ART.md"
+proof_repair_command: "proof backfill 06-MODERN-ART.md --output-source .proof/backfill/sources/artists-architects/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Modern Art — Picasso, Matisse, Duchamp, Kandinsky, Mondrian
 
 ## The Modern Art Revolution (1905–1940)
+
+Picasso and Braque developed Cubism together. Their paintings broke with
+fixed-point perspective by bringing multiple views of a subject into a
+single composition.
+[@metCubism].
 
 Modern art was not a single movement but a series of overlapping revolutions that dismantled every assumption of Western painting:
 

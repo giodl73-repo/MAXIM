@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SONG-COMMUNICATION.md or promote .proof/backfill/sources/ornithology/proof-source/05-SONG-COMMUNICATION.source.md after review"
 proof_original: "05-SONG-COMMUNICATION.md"
+proof_repair_command: "proof backfill 05-SONG-COMMUNICATION.md --output-source .proof/backfill/sources/ornithology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -147,6 +150,11 @@ SONG LEARNING PHASES:
 ---
 
 ## Song Learning: The Process
+
+Marler and Tamura documented local song dialects and experimental evidence
+of copying in white-crowned sparrows. Treat this as evidence for cultural
+transmission in that species, with developmental timing and learning
+patterns that can vary across birds [@marlerTamura1964Song].
 
 ```
 SONG LEARNING DEVELOPMENTAL SEQUENCE

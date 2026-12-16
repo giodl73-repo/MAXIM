@@ -65,6 +65,8 @@ Apply it to a treatment plant, a contaminant plume, an LCA inventory, a carbon a
 
 ## The Regulatory Backbone
 
+The U.S. Clean Water Act establishes a framework for surface water quality standards and generally requires a permit for point-source discharges of pollutants into navigable waters [@epa-clean-water-act-summary].
+
 Six federal statutes partition the field. Every practitioner needs to know which statute
 governs which medium and what the key mechanism is.
 

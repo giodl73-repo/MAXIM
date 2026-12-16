@@ -105,6 +105,8 @@ flags after Cargo has made that decision.
 
 ## Resolution, Lockfiles, and Workspaces
 
+Packages in a single workspace share a `Cargo.lock` at the workspace root [@cargoWorkspaces].
+
 The resolver chooses concrete package versions satisfying all requirements. The
 important contrast with NuGet/Maven-style mental models is that Cargo allows
 multiple SemVer-incompatible versions of the same crate to coexist in the same

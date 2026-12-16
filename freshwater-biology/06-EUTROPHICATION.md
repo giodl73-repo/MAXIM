@@ -60,6 +60,8 @@ EUTROPHICATION CASCADE
 
 ## Section 1 — Trophic State Classification
 
+Carlson’s index can use chlorophyll a, total phosphorus, or Secchi depth to describe lake trophic state [@sdsu-trophic-state].
+
 Lakes are classified by productivity/nutrient status along a continuum:
 
 ```

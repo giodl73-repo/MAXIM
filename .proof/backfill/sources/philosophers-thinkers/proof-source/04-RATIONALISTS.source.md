@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-RATIONALISTS.md or promote .proof/backfill/sources/philosophers-thinkers/proof-source/04-RATIONALISTS.source.md after review"
 proof_original: "04-RATIONALISTS.md"
+proof_repair_command: "proof backfill 04-RATIONALISTS.md --output-source .proof/backfill/sources/philosophers-thinkers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Rationalists — Descartes, Spinoza, Leibniz
 
 ## The Big Picture
+
+Descartes uses methodological doubt to test which beliefs can withstand skeptical scrutiny [@philosophers-thinkers-source-04].
 
 The Rationalists share a conviction: **reason, not experience, is the primary source of genuine knowledge**. Clear and distinct ideas, grasped by the intellect alone, provide certainty that sense experience never can. They build their systems top-down — from first principles.
 

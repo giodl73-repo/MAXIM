@@ -52,6 +52,8 @@ The NATO/ICAO phonetic alphabet is a **noise-robust spelling alphabet**: each le
 
 ## The 26-Word Alphabet
 
+The official international radiotelephony alphabet spells the words for A and J as Alfa and Juliett [@icao-spelling-alphabet].
+
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │           NATO/ICAO PHONETIC ALPHABET                           │

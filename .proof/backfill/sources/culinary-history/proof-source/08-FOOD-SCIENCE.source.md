@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-FOOD-SCIENCE.md or promote .proof/backfill/sources/culinary-history/proof-source/08-FOOD-SCIENCE.source.md after review"
 proof_original: "08-FOOD-SCIENCE.md"
+proof_repair_command: "proof backfill 08-FOOD-SCIENCE.md --output-source .proof/backfill/sources/culinary-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ PRECISION COOKING:
 ---
 
 ## The Maillard Reaction
+
+Maillard browning begins when a reducing sugar reacts with an amino group. Subsequent reactions can produce flavor compounds and brown pigments, with the course of the reaction affected by temperature, pH, and the ingredients present [@maillard-mechanisms-review].
 
 ### Discovery and Mechanism
 

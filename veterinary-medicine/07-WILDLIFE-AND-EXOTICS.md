@@ -58,6 +58,8 @@ substrate; `ecology/` for population context; file 04 for wildlife as disease re
 
 ## Exotic Pets — Many Phyla, One Clinic
 
+Captive reptiles need access to a range of temperatures so they can regulate body temperature by moving within their enclosure [@veterinary-medicine-source-07].
+
 "Exotics" lumps together animals from across the tree of life, unified only by being kept as
 pets and being non-traditional. The clinical reality is that each requires its own normal.
 

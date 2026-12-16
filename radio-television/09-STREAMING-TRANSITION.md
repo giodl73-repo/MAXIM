@@ -66,6 +66,8 @@ PHASE 4: CONSOLIDATION + PROFITABILITY PRESSURE (2023+)
 
 ## Netflix: The Pivot Company
 
+Netflix introduced an online viewing feature for subscribers in 2007 while continuing to operate its DVD-by-mail service [@rtv-netflix-2007].
+
 ```
 NETFLIX HISTORY: THREE DISTINCT BUSINESS MODELS
 

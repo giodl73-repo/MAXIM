@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-DRUG-DEVELOPMENT.md or promote .proof/backfill/sources/pharmacology/proof-source/08-DRUG-DEVELOPMENT.source.md after review"
 proof_original: "08-DRUG-DEVELOPMENT.md"
+proof_repair_command: "proof backfill 08-DRUG-DEVELOPMENT.md --output-source .proof/backfill/sources/pharmacology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Drug Development: Discovery to Approval
 
 ## The Big Picture
+
+In the United States, drug development includes preclinical research and clinical studies before FDA review, followed by safety monitoring after approval [@pharmacology-source-08].
 
 Drug development is a 10-15 year, $2-3 billion process from identifying a target to a marketed drug. Failure rates are staggering: ~90% of drugs that enter clinical trials never reach approval. Understanding the pipeline architecture clarifies why drugs cost what they do and why failures are economically catastrophic.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-COLLECTION-MANAGEMENT.md or promote .proof/backfill/sources/library-information-science/proof-source/07-COLLECTION-MANAGEMENT.source.md after review"
 proof_original: "07-COLLECTION-MANAGEMENT.md"
+proof_repair_command: "proof backfill 07-COLLECTION-MANAGEMENT.md --output-source .proof/backfill/sources/library-information-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/07-COLLECTION-MANAGEMENT.md
 canonical_path: library-information-science/07-COLLECTION-MANAGEMENT.md
-backsource_ids: [proof-backfill:library-information-science:07-collection, git-history:library-information-science:07-collection]
+backsource_ids: [proof-backfill:library-information-science:07-collection-management, git-history:library-information-science:07-collection-management]
 concepts: [collection management, acquisition, deselection, weeding, scholarly communication, open access, serials crisis, licensing]
 root_concepts: [collection management]
 index_roles: [guide]
@@ -92,6 +95,8 @@ and risk in ways that map directly onto cloud/SaaS purchasing.
 ---
 
 ## Deselection (Weeding) — Pruning the Asset
+
+The ALA treats weeding as part of routine collection maintenance and recommends documenting deselection criteria in the collection policy [@lis-ala-weeding].
 
 The counterintuitive professional discipline: a good collection is *weeded*. Removing
 low-value items (deselection, or "weeding") keeps the collection relevant, navigable,

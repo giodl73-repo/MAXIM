@@ -47,6 +47,8 @@ updated: null
 
 ## Aristotle's Nicomachean Ethics
 
+For Aristotle, developing ethical virtue involves habituation and learning to respond appropriately to the circumstances of particular choices [@sep-aristotle-ethics].
+
 ### Eudaimonia and the Function Argument
 
 ```

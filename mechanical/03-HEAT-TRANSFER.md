@@ -61,6 +61,10 @@ All three often act simultaneously in real problems
 
 ## Conduction
 
+For steady one-dimensional conduction through a flat slab of constant
+thermal conductivity, heat transfer increases with the temperature
+difference and decreases as the slab gets thicker [@openstaxHeatTransfer, Conduction].
+
 ### Fourier's Law
 
 ```

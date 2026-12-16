@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 130,
+      "line": 132,
       "heading_context": "## Own Native Resources with `SafeHandle`",
       "confidence": "candidate",
       "text": "  Rust: parser_new -> opaque pointer\n                   |\n                   v\n  C#: SafeParserHandle\n      owns pointer, prevents premature collection during calls\n                   |\n                   v\n  SafeHandle.ReleaseHandle -> Rust parser_free",

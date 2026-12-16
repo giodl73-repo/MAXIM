@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-URBAN-ECONOMICS.md or promote .proof/backfill/sources/urban-planning/proof-source/06-URBAN-ECONOMICS.source.md after review"
 proof_original: "06-URBAN-ECONOMICS.md"
+proof_repair_command: "proof backfill 06-URBAN-ECONOMICS.md --output-source .proof/backfill/sources/urban-planning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Urban Economics
 
 ## The Big Picture
+
+Urban economists explain some benefits of economic concentration through sharing facilities and inputs, matching people to jobs, and learning from one another [@urban-planning-source-06].
 
 Urban economics explains why cities exist, why they grow, why some thrive and others decline, and how economic activity distributes across space. The central puzzle: why are people and firms so much more productive when they are near each other?
 

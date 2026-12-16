@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SPECIALTY-INTERFACES.md or promote .proof/backfill/sources/clinical-medicine/proof-source/08-SPECIALTY-INTERFACES.source.md after review"
 proof_original: "08-SPECIALTY-INTERFACES.md"
+proof_repair_command: "proof backfill 08-SPECIALTY-INTERFACES.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/08-SPECIALTY-INTERFACES.md
 canonical_path: clinical-medicine/08-SPECIALTY-INTERFACES.md
-backsource_ids: [proof-backfill:clinical-medicine:08-specialty-interfaces]
+backsource_ids: [proof-backfill:clinical-medicine:08-specialty-interfaces, git-history:clinical-medicine:08-specialty-interfaces]
 concepts: [specialty-interfaces, care-levels, referral, consultation, comanagement, closed-loop-followup, practice-variation]
 root_concepts: [care-architecture]
 index_roles: [guide, root-concept]
@@ -59,6 +62,8 @@ triggers.*
 ---
 
 ## The Big Picture: Medicine Is a Distributed System of Services
+
+A referral should convey the reason for the request and the information the receiving clinician needs to take over the relevant part of care [@clinical-medicine-source-08].
 
 A single clinician cannot hold the whole of medicine at expert depth, so the
 discipline is **partitioned into services** with defined responsibilities and

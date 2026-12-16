@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SCHEDULED-AND-BATCH-JOB.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/05-SCHEDULED-AND-BATCH-JOB.source.md after review"
 proof_original: "05-SCHEDULED-AND-BATCH-JOB.md"
+proof_repair_command: "proof backfill 05-SCHEDULED-AND-BATCH-JOB.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/05-SCHEDULED-AND-BATCH-JOB.md
 canonical_path: rust-application-blueprints/05-SCHEDULED-AND-BATCH-JOB.md
-backsource_ids: [proof-backfill:rust-application-blueprints:05-scheduled-and-batch-job]
+backsource_ids: [proof-backfill:rust-application-blueprints:05-scheduled-and-batch-job, git-history:rust-application-blueprints:05-scheduled-and-batch-job]
 concepts: [scheduled job, batch processing, run ledger, checkpoint, partition, overlap policy, rerun]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -86,6 +89,8 @@ That makes reruns and incident recovery deliberate rather than dependent on the
 current wall clock.
 
 ## Time, Window, and Overlap Contracts
+
+Use `Instant` for measuring elapsed time within a run. Keep wall-clock timestamps and schedule time zones explicit when identifying which input window a job should process [@rustStdInstant].
 
 | Question | Choices |
 |----------|---------|

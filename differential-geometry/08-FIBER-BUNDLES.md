@@ -130,6 +130,10 @@ A **vector bundle** is a fiber bundle where F = R^k and transition functions are
 
 ## Principal Bundles
 
+In a principal bundle, the structure group acts freely and transitively
+on each fiber. A local trivialization identifies the action with right
+multiplication on the group factor [@uvaPrincipalBundles, p. 6].
+
 A **principal G-bundle** is a fiber bundle P -> M with fiber G (the structure group) acting freely and transitively on each fiber:
 
 ```

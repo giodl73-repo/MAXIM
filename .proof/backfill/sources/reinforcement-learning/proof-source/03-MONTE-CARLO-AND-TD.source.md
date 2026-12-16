@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MONTE-CARLO-AND-TD.md or promote .proof/backfill/sources/reinforcement-learning/proof-source/03-MONTE-CARLO-AND-TD.source.md after review"
 proof_original: "03-MONTE-CARLO-AND-TD.md"
+proof_repair_command: "proof backfill 03-MONTE-CARLO-AND-TD.md --output-source .proof/backfill/sources/reinforcement-learning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ own estimate (biased by that estimate, low variance). TD(lambda) interpolates.
 ---
 
 ## Monte Carlo Prediction
+
+First-visit Monte Carlo prediction averages the returns following the first visit to a state in each sampled episode [@sutton-barto-reinforcement].
 
 Estimate `v_pi(s)` by *averaging actual returns* observed after visiting `s`. No
 model, no bootstrapping — just the law of large numbers.

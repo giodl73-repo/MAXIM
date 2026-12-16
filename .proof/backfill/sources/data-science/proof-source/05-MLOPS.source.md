@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MLOPS.md or promote .proof/backfill/sources/data-science/proof-source/05-MLOPS.source.md after review"
 proof_original: "05-MLOPS.md"
+proof_repair_command: "proof backfill 05-MLOPS.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ behavior. This requires versioning data, not just code.
 ---
 
 ## Experiment Tracking
+
+MLflow Tracking records experiment runs with parameters, metrics, and output artifacts. Comparing these records lets a reader connect a result to the configuration that produced it [@mlflow-tracking].
 
 ### Why Tracking Matters
 

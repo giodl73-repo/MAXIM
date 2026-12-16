@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+HTTP defines request methods and response status codes that clients and servers use to communicate [@computing-source-08].
+
 A backend API is a contract between a server and its clients. The three dominant paradigms differ in *who defines the contract*, *how queries are shaped*, and *how much type safety you get end-to-end*.
 
 ```

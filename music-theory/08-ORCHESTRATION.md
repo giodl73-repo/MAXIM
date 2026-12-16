@@ -58,6 +58,8 @@ SCORE READING ORDER (top to bottom in full score):
 
 ## String Family
 
+The standard bowed orchestral string section includes violins, violas, cellos, and double basses [@music-vsl-strings].
+
 The backbone of the orchestra — provide homogeneous, blending texture:
 
 ```

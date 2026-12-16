@@ -89,6 +89,8 @@ HIGH DISTURBANCE:
 
 ## Fire Ecology — Fire as Ecosystem Process
 
+Fire intensity describes energy release, whereas fire severity describes effects on the ecosystem, such as changes to vegetation or soil [@keaneFireEcology].
+
 Fire is one of the oldest and most pervasive disturbances. Many biomes co-evolved with fire:
 
 ```

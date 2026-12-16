@@ -83,6 +83,8 @@ IMPACT:
 
 ## PostScript: The Technical Foundation
 
+PostScript described a page as a program the printer could interpret. The Apple LaserWriter helped bring that approach to desktop publishing [@chmPostScript].
+
 ```
 POSTSCRIPT (Adobe, 1985)
   A programming language describing pages in device-independent terms.

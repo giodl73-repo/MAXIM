@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-INTERNATIONAL-INSTITUTIONS.md or promote .proof/backfill/sources/international-relations/proof-source/06-INTERNATIONAL-INSTITUTIONS.source.md after review"
 proof_original: "06-INTERNATIONAL-INSTITUTIONS.md"
+proof_repair_command: "proof backfill 06-INTERNATIONAL-INSTITUTIONS.md --output-source .proof/backfill/sources/international-relations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ INTERNATIONAL INSTITUTIONS — THE SYSTEM
 ---
 
 ## United Nations System
+
+Articles 24 and 25 assign the Security Council primary responsibility for maintaining international peace and security and establish members' obligation to carry out its decisions in accordance with the Charter [@ir-un-charter].
 
 ### Charter and Structure
 

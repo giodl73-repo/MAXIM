@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-FINISHING.md or promote .proof/backfill/sources/woodworking/proof-source/06-FINISHING.source.md after review"
 proof_original: "06-FINISHING.md"
+proof_repair_command: "proof backfill 06-FINISHING.md --output-source .proof/backfill/sources/woodworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Finishing: Oils, Shellac, Lacquer, Varnish, Water-Based
 
 ## The Big Picture
+
+A penetrating finish soaks into the wood, while a film-forming finish such as varnish builds a layer on the surface [@woodworking-source-06].
 
 Wood finish serves two functions: protection (from moisture, scratches, staining) and appearance (color, sheen, depth). The chemistry of the finish determines how it cures, how it builds, how to repair it, and whether it's compatible with other finishes. Getting the chemistry wrong — applying incompatible products — can prevent curing or cause permanent adhesion failure.
 

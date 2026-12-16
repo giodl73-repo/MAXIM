@@ -19,19 +19,21 @@ updated: null
 ---
 # 09 — Surface Preparation
 
-## The Most Critical Step — Cleaning, Profiling, Why 80% of Failures Are Prep Failures
+## Cleaning, Profiling, and Coating Failure
 
 ---
 
 ## The Prime Directive
+
+For steel bridge overcoating, the Federal Highway Administration identifies two functions of surface preparation: removing contaminants and producing a surface profile that helps the coating adhere to the steel [@fhwa-steel-coating-20065, chapter 1].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                                                                             │
 │   "The coating is only as good as the surface it's applied to."             │
 │                                                                             │
-│   Industry data: ~80% of premature coating failures trace to surface        │
-│   preparation failures — not coating failures.                              │
+│   Residual contamination can undermine adhesion before the coating          │
+│   shows visible signs of failure.                                           │
 │                                                                             │
 │   The expensive mistake: you can't see prep failure until the coating       │
 │   fails, by which point the substrate damage has compounded.                │

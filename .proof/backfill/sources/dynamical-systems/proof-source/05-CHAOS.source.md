@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CHAOS.md or promote .proof/backfill/sources/dynamical-systems/proof-source/05-CHAOS.source.md after review"
 proof_original: "05-CHAOS.md"
+proof_repair_command: "proof backfill 05-CHAOS.md --output-source .proof/backfill/sources/dynamical-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -119,6 +122,8 @@ bifurcation) repeated at every scale. Each doubling looks like the previous one 
 ---
 
 ## Feigenbaum Universality (the crown jewel)
+
+Feigenbaum’s period-doubling scaling concerns a class of maps with the same critical-point order. The familiar parameter-scaling constant near 4.669 is associated with the quadratic case [@feigenbaum1978-universality].
 
 Let `r_n` be the parameter value where the period jumps from `2^{n-1}` to `2^n`. The gaps shrink
 geometrically, and the ratio converges to a **universal constant**:

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+State revolving funds can provide below-market loans for public drinking water and wastewater infrastructure [@urban-planning-source-04].
+
 Urban infrastructure is the physical capital that makes cities function: water, sewer, roads, bridges, power, parks, fiber. It is long-lived (50-100 year design life), capital-intensive, politically difficult to fund, and almost always underfunded in operations and maintenance. The fundamental challenge: build cheaply now, pay dearly for maintenance later.
 
 ```

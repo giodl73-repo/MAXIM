@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-DSP.md or promote .proof/backfill/sources/electronics/proof-source/06-DSP.source.md after review"
 proof_original: "06-DSP.md"
+proof_repair_command: "proof backfill 06-DSP.md --output-source .proof/backfill/sources/electronics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ DSP LANDSCAPE
 ---
 
 ## 1. FIR Filters
+
+An FIR filter has a finite-duration impulse response. Choosing symmetric coefficients is one way to obtain linear phase [@mathworks-fir-design].
 
 ### Definition
 

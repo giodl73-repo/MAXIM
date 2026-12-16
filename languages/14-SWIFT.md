@@ -38,6 +38,8 @@ updated: null
 
 ## Memory Models — Conceptual Landscape
 
+Swift uses automatic reference counting to track and manage memory for class instances [@languages-swift-arc].
+
 ```
 SWIFT'S THREE MEMORY MODELS
 ┌─────────────────────────────────────────────────────────────────────┐

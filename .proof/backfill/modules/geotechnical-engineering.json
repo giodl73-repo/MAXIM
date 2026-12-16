@@ -39,9 +39,10 @@
       "geotechnical-engineering/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-geotechnical-engineering-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-geotechnical-engineering-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-geotechnical-engineering-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-geotechnical-engineering-source-corpus.mdport.json",
+    "mdport_pack_sections": 189,
     "guide_packs": [
       ".mdport/packs/maxim-geotechnical-engineering-overview.mdport.json",
       ".mdport/packs/maxim-geotechnical-engineering-soil-classification.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-geotechnical-engineering-retaining.mdport.json",
       ".mdport/packs/maxim-geotechnical-engineering-ground-improvement.mdport.json"
     ],
+    "guide_pack_sections": {
+      "geotechnical-engineering/00-OVERVIEW.md": 12,
+      "geotechnical-engineering/01-SOIL-CLASSIFICATION.md": 18,
+      "geotechnical-engineering/02-EFFECTIVE-STRESS.md": 17,
+      "geotechnical-engineering/03-CONSOLIDATION.md": 23,
+      "geotechnical-engineering/04-SHEAR-STRENGTH.md": 18,
+      "geotechnical-engineering/05-SLOPE-STABILITY.md": 18,
+      "geotechnical-engineering/06-SHALLOW-FOUNDATIONS.md": 19,
+      "geotechnical-engineering/07-DEEP-FOUNDATIONS.md": 25,
+      "geotechnical-engineering/08-RETAINING.md": 18,
+      "geotechnical-engineering/09-GROUND-IMPROVEMENT.md": 21
+    },
     "fletch_registry": ".fletch/registries/maxim-geotechnical-engineering-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

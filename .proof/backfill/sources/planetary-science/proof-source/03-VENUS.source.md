@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-VENUS.md or promote .proof/backfill/sources/planetary-science/proof-source/03-VENUS.source.md after review"
 proof_original: "03-VENUS.md"
+proof_repair_command: "proof backfill 03-VENUS.md --output-source .proof/backfill/sources/planetary-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ Venus is Earth's twin by mass and size but has diverged into a hellscape: 737 K 
 ---
 
 ## The Atmosphere: Structure
+
+Venus has a dense atmosphere dominated by carbon dioxide and clouds that contain sulfuric acid droplets [@planet-nasa-venus].
 
 ```
 VENUS ATMOSPHERIC STRUCTURE

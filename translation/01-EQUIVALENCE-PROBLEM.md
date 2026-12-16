@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Roman Jakobson argues that a translated message can convey meaning even where individual units in two languages lack exact equivalents [@translation-source-01].
+
 ```
 THE EQUIVALENCE PROBLEM — THEORETICAL MAP
 ════════════════════════════════════════════════════════════════════

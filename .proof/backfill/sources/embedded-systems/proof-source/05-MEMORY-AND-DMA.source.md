@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MEMORY-AND-DMA.md or promote .proof/backfill/sources/embedded-systems/proof-source/05-MEMORY-AND-DMA.source.md after review"
 proof_original: "05-MEMORY-AND-DMA.md"
+proof_repair_command: "proof backfill 05-MEMORY-AND-DMA.md --output-source .proof/backfill/sources/embedded-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -242,6 +245,8 @@ DMA touch different banks and don't fight.
 ---
 
 ## Cache Coherence on MCUs — The DMA Trap
+
+Zephyr generally leaves cache coherency to the application. Check the DMA buffer’s cache settings and the platform’s cache maintenance requirements before relying on data written by the CPU or DMA engine [@zephyr-dma].
 
 Most small Cortex-M (M0–M4) have **no data cache**, so this section doesn't
 apply to them — SRAM accesses are direct. But the Cortex-M7 (and A-class)

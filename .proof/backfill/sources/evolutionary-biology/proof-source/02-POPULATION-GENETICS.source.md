@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-POPULATION-GENETICS.md or promote .proof/backfill/sources/evolutionary-biology/proof-source/02-POPULATION-GENETICS.source.md after review"
 proof_original: "02-POPULATION-GENETICS.md"
+proof_repair_command: "proof backfill 02-POPULATION-GENETICS.md --output-source .proof/backfill/sources/evolutionary-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ evolutionary biology.
 ---
 
 ## Hardy-Weinberg Equilibrium — Derivation
+
+For two alleles with frequencies p and q, random union of gametes gives expected genotype proportions p², 2pq, and q². The equilibrium model also specifies conditions under which allele frequencies stay constant across generations [@openstaxPopulationEvolution].
 
 Hardy (mathematician) and Weinberg (physician) independently derived this in 1908.
 It is a theorem, not an empirical observation.

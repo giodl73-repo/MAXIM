@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-GEOCHRONOLOGY.md or promote .proof/backfill/sources/geochemistry/proof-source/03-GEOCHRONOLOGY.source.md after review"
 proof_original: "03-GEOCHRONOLOGY.md"
+proof_repair_command: "proof backfill 03-GEOCHRONOLOGY.md --output-source .proof/backfill/sources/geochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ GEOCHRONOLOGY: METHODS ORDERED BY CLOSURE TEMPERATURE
 ---
 
 ## U-Pb Geochronology: The Gold Standard
+
+Uranium-238 and uranium-235 decay to different lead isotopes. Comparing the ages from the two decay chains provides an internal consistency check [@vermeesch-isoplotr].
 
 ### Why U-Pb is the Best System
 

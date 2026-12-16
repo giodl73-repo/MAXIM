@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ODES.md or promote .proof/backfill/sources/numerical-methods/proof-source/06-ODES.source.md after review"
 proof_original: "06-ODES.md"
+proof_repair_command: "proof backfill 06-ODES.md --output-source .proof/backfill/sources/numerical-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ ODE solvers advance a system state forward in time. The key challenges: accuracy
 ---
 
 ## Euler's Method and Basic Analysis
+
+For a sufficiently smooth solution and a right-hand side that is Lipschitz in the state, forward Euler has a one-step error of order h² starting from the exact state and global error of order h over a fixed interval [@driscollBraunNumerical, Euler’s method].
 
 **Euler's method** (simplest explicit method):
 

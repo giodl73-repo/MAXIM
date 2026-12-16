@@ -87,6 +87,8 @@ UNIVERSAL COEFFICIENT THEOREM:
 
 ## The Cup Product
 
+The cup product of classes in degrees p and q gives a class in degree p + q. This multiplication supplies information about the cohomology ring beyond its individual groups [@hatcherAlgebraicTopology, §3.2].
+
 ### Construction
 
 ```

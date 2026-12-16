@@ -39,9 +39,10 @@
       "compilers/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-compilers-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-compilers-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-compilers-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-compilers-source-corpus.mdport.json",
+    "mdport_pack_sections": 133,
     "guide_packs": [
       ".mdport/packs/maxim-compilers-overview.mdport.json",
       ".mdport/packs/maxim-compilers-lexing.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-compilers-code-generation.mdport.json",
       ".mdport/packs/maxim-compilers-runtime-and-gc.mdport.json"
     ],
+    "guide_pack_sections": {
+      "compilers/00-OVERVIEW.md": 11,
+      "compilers/01-LEXING.md": 15,
+      "compilers/02-PARSING.md": 13,
+      "compilers/03-SEMANTIC-ANALYSIS.md": 14,
+      "compilers/04-INTERMEDIATE-REPRESENTATION.md": 14,
+      "compilers/05-DATAFLOW-ANALYSIS.md": 12,
+      "compilers/06-OPTIMIZATION.md": 18,
+      "compilers/07-REGISTER-ALLOCATION.md": 12,
+      "compilers/08-CODE-GENERATION.md": 10,
+      "compilers/09-RUNTIME-AND-GC.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-compilers-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -158,6 +158,8 @@ ASTRONOMY
 
 ## The Deep-Time Ladder — Cosmic Distance Meets Cosmic Time
 
+Annual parallax uses the shift of a nearby star against more distant objects as Earth changes position in its orbit. The parallax angle is half the full apparent displacement for observations at opposite ends of the baseline [@openstaxStellarParallax].
+
 In astronomy, measuring distance *is* measuring time. Light has finite speed. Every rung of the distance ladder is also a clock calibration.
 
 ```

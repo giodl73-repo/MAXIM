@@ -21,6 +21,8 @@ updated: null
 
 ## Study Design, Transmission, R₀, Outbreak Investigation, Screening, Global Burden
 
+Epidemiology examines how health outcomes are distributed across populations, what influences them, and how that evidence can guide public health action [@disease-source-10].
+
 ---
 
 ## The Big Picture

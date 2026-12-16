@@ -54,6 +54,8 @@ AQUATIC FOOD WEB — LAKE SYSTEM
 
 ## Section 1 — The Carpenter Lake Experiments
 
+The whole-lake experiments compared food-web and nutrient manipulations against an unmanipulated reference lake to examine their effects on lake productivity [@carpenter-whole-lake-experiments].
+
 Stephen Carpenter and colleagues at the University of Wisconsin conducted whole-lake experiments (1985–1990s) at the UNDERC facility that definitively demonstrated top-down trophic cascades in lake ecosystems.
 
 ### Experimental Design

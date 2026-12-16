@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A PostgreSQL transaction groups operations into a unit that can either commit together or roll back together [@computing-source-09].
+
 The database landscape has fragmented — not because SQL is broken, but because different workloads genuinely need different storage models. PostgreSQL still handles 90% of cases well. The ecosystem around it has matured dramatically.
 
 ```

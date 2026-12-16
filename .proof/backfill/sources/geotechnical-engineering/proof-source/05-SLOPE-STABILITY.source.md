@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SLOPE-STABILITY.md or promote .proof/backfill/sources/geotechnical-engineering/proof-source/05-SLOPE-STABILITY.source.md after review"
 proof_original: "05-SLOPE-STABILITY.md"
+proof_repair_command: "proof backfill 05-SLOPE-STABILITY.md --output-source .proof/backfill/sources/geotechnical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Slope Stability: Limit Equilibrium, Bishop Method, Seismic Stability
 
 ## The Big Picture
+
+Limit-equilibrium methods assess the balance of driving and resisting effects along assumed failure surfaces [@usace-slope-stability].
 
 Slopes fail when driving forces (gravity component along failure surface) exceed resisting forces (shear strength along the surface). Limit equilibrium methods find the ratio of available shear strength to mobilized shear stress — the factor of safety — along a trial failure surface. The minimum F over all possible surfaces determines stability.
 

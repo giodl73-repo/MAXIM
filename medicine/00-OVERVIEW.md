@@ -21,6 +21,8 @@ updated: null
 
 ## PK/PD, Drug Development, Regulatory, Special Populations
 
+Pharmacokinetics describes how drug concentrations change as the body absorbs, distributes, metabolizes, and eliminates a drug [@medicine-source-00].
+
 ---
 
 **Systems Bridge:** Pharmacokinetics and pharmacodynamics are input/output/feedback control theory applied to drug delivery. PK (what the body does to the drug) is the pipeline from dosing to concentration at the target site: ADME are the transforms at each stage (absorption = ingestion into the pipeline; distribution = routing to compartments; metabolism = transformation stage; elimination = drain). PD (what the drug does to the body) is the response function: given concentration at the target, what is the output effect? The dose-response curve is the transfer function. Steady-state concentration is what you converge to when input rate equals elimination rate — the system's equilibrium point. The therapeutic index (TI = TD50/ED50) is a safety margin: how far is the effective dose from the toxic dose? Narrow TI drugs (digoxin, warfarin, lithium, aminoglycosides) require monitoring because the operating point is close to the failure threshold — small perturbations (drug interactions, renal function changes) push the system into the toxic region. This is the same as numerical stability bounds: an algorithm that works near the edge of its valid input range requires more careful handling than one with wide margins.

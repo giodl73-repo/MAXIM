@@ -84,6 +84,8 @@ robustness.
 
 ## Layer 2: Bundle Adjustment — The Optimizer That Ties It Together
 
+Bundle adjustment jointly refines camera parameters and reconstructed structure. A common objective penalizes differences between observed image features and projected estimates [@triggs-bundle-adjustment, section 2].
+
 Bundle adjustment (BA) is the gold-standard refinement: jointly adjust *all* camera
 parameters and *all* 3D points to minimize the total **reprojection error** — the
 pixel distance between each observed feature and where its 3D point projects.

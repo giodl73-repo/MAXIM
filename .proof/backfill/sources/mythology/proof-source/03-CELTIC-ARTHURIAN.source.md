@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CELTIC-ARTHURIAN.md or promote .proof/backfill/sources/mythology/proof-source/03-CELTIC-ARTHURIAN.source.md after review"
 proof_original: "03-CELTIC-ARTHURIAN.md"
+proof_repair_command: "proof backfill 03-CELTIC-ARTHURIAN.md --output-source .proof/backfill/sources/mythology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ Celtic mythology survives almost entirely through manuscripts written by **Chris
 ---
 
 ## Irish Mythology — The Mythological Cycle
+
+The medieval Irish *Cath Maige Tuired* recounts a battle between the Tuatha Dé Danann and the Fomorians [@myth-celt-tuired].
 
 The Mythological Cycle tells the pre-history of Ireland through five successive invasions (Lebor Gabála Érenn, "Book of Invasions"):
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INCARCERATION.md or promote .proof/backfill/sources/criminology/proof-source/07-INCARCERATION.source.md after review"
 proof_original: "07-INCARCERATION.md"
+proof_repair_command: "proof backfill 07-INCARCERATION.md --output-source .proof/backfill/sources/criminology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ The United States incarcerates at a rate 5-10x higher than comparable democratic
 ---
 
 ## The Historical Arc
+
+The National Academies attributes much of the U.S. increase in incarceration to policy choices that expanded prison use for lesser offenses, increased time served, and intensified punishment for drug offenses [@nas-growth-incarceration].
 
 ```
   US INCARCERATION RATE (per 100,000)

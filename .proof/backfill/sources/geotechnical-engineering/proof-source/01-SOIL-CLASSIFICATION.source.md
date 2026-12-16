@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SOIL-CLASSIFICATION.md or promote .proof/backfill/sources/geotechnical-engineering/proof-source/01-SOIL-CLASSIFICATION.source.md after review"
 proof_original: "01-SOIL-CLASSIFICATION.md"
+proof_repair_command: "proof backfill 01-SOIL-CLASSIFICATION.md --output-source .proof/backfill/sources/geotechnical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Soil Classification: USCS, Atterberg Limits, Sieve Analysis
 
 ## The Big Picture
+
+The Unified Soil Classification System uses particle-size distribution and the plasticity of fines to distinguish soil groups [@fhwa-soils-foundations-vol1].
 
 Classifying soil is the first step in predicting its engineering behavior. Two systems dominate: the **Unified Soil Classification System (USCS)**, used for most geotechnical work, and the **AASHTO** system, used for road subgrade design. Classification tells you: how strong is this material likely to be? How much will it settle? Will it shrink and swell? Is it susceptible to frost heave?
 

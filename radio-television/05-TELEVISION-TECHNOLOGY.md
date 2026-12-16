@@ -66,6 +66,8 @@ DIGITAL BROADCAST:
 
 ## Mechanical Television: Nipkow Disc
 
+A Nipkow disk uses a spiral of holes to scan successive lines of an image as the disk rotates [@rtv-si-nipkow].
+
 ```
 NIPKOW DISC (1884)
 

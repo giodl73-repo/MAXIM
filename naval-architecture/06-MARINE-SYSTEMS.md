@@ -61,6 +61,8 @@ designs and runs them.
 
 ## Layer 1: Shipboard Electrical Power
 
+SOLAS specifies an emergency source of electrical power for cargo ships covered by Regulation 43, with arrangements to preserve emergency supply after a casualty affecting the main source [@nav-solas-emergency].
+
 A ship runs an isolated electrical grid — its own generation, distribution, and protection,
 with no infinite bus behind it. Power comes from **diesel generators** (gensets), a
 **shaft generator** off the main engine, and increasingly batteries; in diesel-electric

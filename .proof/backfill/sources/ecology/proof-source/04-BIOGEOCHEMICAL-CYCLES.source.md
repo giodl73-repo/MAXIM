@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BIOGEOCHEMICAL-CYCLES.md or promote .proof/backfill/sources/ecology/proof-source/04-BIOGEOCHEMICAL-CYCLES.source.md after review"
 proof_original: "04-BIOGEOCHEMICAL-CYCLES.md"
+proof_repair_command: "proof backfill 04-BIOGEOCHEMICAL-CYCLES.md --output-source .proof/backfill/sources/ecology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ While energy flows through ecosystems and is lost as heat, nutrients cycle. The 
 ---
 
 ## Carbon Cycle
+
+Photosynthesis and respiration exchange carbon between organisms and the environment on shorter timescales than many exchanges involving sediments or rocks [@openstaxEcoCycles].
 
 ### Natural Carbon Cycle
 

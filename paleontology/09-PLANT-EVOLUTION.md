@@ -53,6 +53,8 @@ The plant world is fundamentally about solving the same problem at each step: ho
 
 ## Algae — The Aquatic Foundation
 
+Phylogenomic studies identify the Zygnematophyceae as the closest living algal relatives of land plants [@paleo-land-plant-origins].
+
 ```
 ALGAE IS NOT A NATURAL GROUP:
   "Algae" = polyphyletic collection of photosynthetic aquatic organisms

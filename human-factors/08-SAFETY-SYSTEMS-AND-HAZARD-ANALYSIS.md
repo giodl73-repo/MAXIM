@@ -91,6 +91,8 @@ legitimate analysis — but naming a cause or apportioning blame is **not** this
 
 ## 1. Barriers and Defense-in-Depth
 
+Defense in depth uses multiple layers of protection so a failure in one layer can be caught or mitigated by another [@nrc-defense-in-depth].
+
 - **Reason's Swiss-cheese model** (`04`): defenses are layered; each has holes (latent + active);
   an accident needs the holes to **momentarily align**. Its lesson is *defense-in-depth* —
   independent layers so one hole is not a path — and its trap is *false independence* (holes that

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Amitai Etzioni distinguished voluntary, coercive, and utilitarian organizations by the basis of participation [@sociology-source-03].
+
 Organizations are **goal-directed social systems** with formal structures, boundaries, and members. Institutions are **persistent, taken-for-granted rules, norms, and cognitive frameworks** that constrain and enable organizational behavior. Understanding their relationship is central to explaining why organizations behave as they do — which is often not primarily about efficiency.
 
 ```

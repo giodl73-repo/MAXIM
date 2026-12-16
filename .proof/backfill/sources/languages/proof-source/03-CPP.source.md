@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CPP.md or promote .proof/backfill/sources/languages/proof-source/03-CPP.source.md after review"
 proof_original: "03-CPP.md"
+proof_repair_command: "proof backfill 03-CPP.md --output-source .proof/backfill/sources/languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Type System Snapshot
+
+An object’s lifetime generally begins after suitably aligned storage is obtained and its initialization is complete [@languages-cpp-draft].
 
 | Axis | C++ |
 |------|-----|

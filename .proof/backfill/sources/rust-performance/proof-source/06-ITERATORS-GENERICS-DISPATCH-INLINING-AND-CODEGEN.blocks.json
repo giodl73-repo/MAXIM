@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 92,
+      "line": 94,
       "heading_context": "## Static and Dynamic Dispatch",
       "confidence": "candidate",
       "text": "generic T: Trait             &dyn Trait / Box<dyn Trait>\n       |                              |\n       v                              v\nmonomorphize per type          fat pointer + vtable call\n       |                              |\ndirect call/inlining           indirect call, type erased",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 115,
+      "line": 117,
       "heading_context": "## Monomorphization and Code Size",
       "confidence": "candidate",
       "text": "parse<T1>  parse<T2>  parse<T3> ... -> distinct mono items\n              |\n              +-> compile time\n              +-> instruction-cache pressure\n              +-> binary size",

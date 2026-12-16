@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-factors/04-human-error-taxonomies.source-record.md
 canonical_path: .proof/backfill/sources/human-factors/04-human-error-taxonomies.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-factors:04-human-error-taxonomies]
 concepts: [human-error, slips-lapses-mistakes, skill-rule-knowledge, violations, latent-conditions, active-failures, systems-view-of-error]
 root_concepts: [human-error-taxonomies]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `6` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

@@ -4,7 +4,7 @@
   "registry_id": "maxim-information-theory-source-corpus",
   "fletches": [
     {
-      "id": "maxim.information-theory.source-corpus.pebble",
+      "id": "maxim.information-theory.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-information-theory-source-corpus",
+          "to": "maxim.information-theory.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-source-corpus.json",
             "module": "information-theory",
+            "guide": "information-theory/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.information-theory.entropy-information.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "information-theory",
+            "guide": "information-theory/01-ENTROPY-INFORMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.information-theory.source-coding.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "information-theory",
+            "guide": "information-theory/02-SOURCE-CODING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.information-theory.channel-coding.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "information-theory",
+            "guide": "information-theory/03-CHANNEL-CODING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.information-theory.ml-cryptography-bridge.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "information-theory",
+            "guide": "information-theory/04-ML-CRYPTOGRAPHY-BRIDGE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.information-theory.rate-distortion.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "information-theory",
+            "guide": "information-theory/05-RATE-DISTORTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.information-theory.network-information-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "information-theory",
+            "guide": "information-theory/06-NETWORK-INFORMATION-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.information-theory.algorithmic-information.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "information-theory",
+            "guide": "information-theory/07-ALGORITHMIC-INFORMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.information-theory.quantum-information.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "information-theory",
+            "guide": "information-theory/08-QUANTUM-INFORMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.information-theory.information-geometry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "information-theory",
+            "guide": "information-theory/09-INFORMATION-GEOMETRY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "information-theory",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-corpus.pebble",
+          "to": "maxim.information-theory.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "information-theory",
             "guide": "information-theory/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.information-theory.overview.pebble",
+      "id": "maxim.information-theory.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.overview.view",
+          "to": "maxim.information-theory.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "information-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.information-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-overview.json",
-            "module": "information-theory",
+            "guide": "information-theory/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-information-theory-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-corpus.pebble",
+          "to": "maxim.information-theory.entropy-information.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "information-theory",
             "guide": "information-theory/01-ENTROPY-INFORMATION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.information-theory.entropy-information.pebble",
+      "id": "maxim.information-theory.entropy-information.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.entropy-information.view",
+          "to": "maxim.information-theory.entropy-information.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "information-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.information-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-entropy-information.json",
-            "module": "information-theory",
+            "guide": "information-theory/01-ENTROPY-INFORMATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-information-theory-entropy-information.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-corpus.pebble",
+          "to": "maxim.information-theory.source-coding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "information-theory",
             "guide": "information-theory/02-SOURCE-CODING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.information-theory.source-coding.pebble",
+      "id": "maxim.information-theory.source-coding.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-coding.view",
+          "to": "maxim.information-theory.source-coding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "information-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.information-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-source-coding.json",
-            "module": "information-theory",
+            "guide": "information-theory/02-SOURCE-CODING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-information-theory-source-coding.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-corpus.pebble",
+          "to": "maxim.information-theory.channel-coding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "information-theory",
             "guide": "information-theory/03-CHANNEL-CODING.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.information-theory.channel-coding.pebble",
+      "id": "maxim.information-theory.channel-coding.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.channel-coding.view",
+          "to": "maxim.information-theory.channel-coding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "information-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.information-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-channel-coding.json",
-            "module": "information-theory",
+            "guide": "information-theory/03-CHANNEL-CODING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-information-theory-channel-coding.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-corpus.pebble",
+          "to": "maxim.information-theory.ml-cryptography-bridge.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "information-theory",
             "guide": "information-theory/04-ML-CRYPTOGRAPHY-BRIDGE.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.information-theory.ml-cryptography-bridge.pebble",
+      "id": "maxim.information-theory.ml-cryptography-bridge.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.ml-cryptography-bridge.view",
+          "to": "maxim.information-theory.ml-cryptography-bridge.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "information-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.information-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-ml-cryptography-bridge.json",
-            "module": "information-theory",
+            "guide": "information-theory/04-ML-CRYPTOGRAPHY-BRIDGE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-information-theory-ml-cryptography-bridge.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-corpus.pebble",
+          "to": "maxim.information-theory.rate-distortion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "information-theory",
             "guide": "information-theory/05-RATE-DISTORTION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.information-theory.rate-distortion.pebble",
+      "id": "maxim.information-theory.rate-distortion.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.rate-distortion.view",
+          "to": "maxim.information-theory.rate-distortion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "information-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.information-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-rate-distortion.json",
-            "module": "information-theory",
+            "guide": "information-theory/05-RATE-DISTORTION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-information-theory-rate-distortion.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-corpus.pebble",
+          "to": "maxim.information-theory.network-information-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "information-theory",
             "guide": "information-theory/06-NETWORK-INFORMATION-THEORY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.information-theory.network-information-theory.pebble",
+      "id": "maxim.information-theory.network-information-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.network-information-theory.view",
+          "to": "maxim.information-theory.network-information-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "information-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.information-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-network-information-theory.json",
-            "module": "information-theory",
+            "guide": "information-theory/06-NETWORK-INFORMATION-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-information-theory-network-information-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-corpus.pebble",
+          "to": "maxim.information-theory.algorithmic-information.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "information-theory",
             "guide": "information-theory/07-ALGORITHMIC-INFORMATION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.information-theory.algorithmic-information.pebble",
+      "id": "maxim.information-theory.algorithmic-information.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.algorithmic-information.view",
+          "to": "maxim.information-theory.algorithmic-information.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "information-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.information-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-algorithmic-information.json",
-            "module": "information-theory",
+            "guide": "information-theory/07-ALGORITHMIC-INFORMATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-information-theory-algorithmic-information.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-corpus.pebble",
+          "to": "maxim.information-theory.quantum-information.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "information-theory",
             "guide": "information-theory/08-QUANTUM-INFORMATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.information-theory.quantum-information.pebble",
+      "id": "maxim.information-theory.quantum-information.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.quantum-information.view",
+          "to": "maxim.information-theory.quantum-information.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "information-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.information-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-quantum-information.json",
-            "module": "information-theory",
+            "guide": "information-theory/08-QUANTUM-INFORMATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-information-theory-quantum-information.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.source-corpus.pebble",
+          "to": "maxim.information-theory.information-geometry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "information-theory",
             "guide": "information-theory/09-INFORMATION-GEOMETRY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.information-theory.information-geometry.pebble",
+      "id": "maxim.information-theory.information-geometry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.information-theory.information-geometry.view",
+          "to": "maxim.information-theory.information-geometry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "information-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.information-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-information-theory-information-geometry.json",
-            "module": "information-theory",
+            "guide": "information-theory/09-INFORMATION-GEOMETRY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-information-theory-information-geometry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

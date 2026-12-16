@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-REGENERATION.md or promote .proof/backfill/sources/developmental-biology/proof-source/09-REGENERATION.source.md after review"
 proof_original: "09-REGENERATION.md"
+proof_repair_command: "proof backfill 09-REGENERATION.md --output-source .proof/backfill/sources/developmental-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Regeneration: From Planaria to Mammals
 
 ## The Big Picture
+
+Cell tracing in axolotl limbs found that many blastema cells retain restrictions associated with their tissue of origin [@kragl-axolotl-regeneration].
 
 Regeneration is the ability to replace lost or damaged body parts — from complete whole-body reconstruction to the limited compensatory growth mammals manage. The field maps a spectrum from near-unlimited biological "source code" re-execution to the scar-forming default of the mammalian immune response.
 

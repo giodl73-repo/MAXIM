@@ -21,6 +21,8 @@ updated: null
 
 ## The Trade Hierarchy — From Cutter to Seamstress to Tailor
 
+The seam allowance is the distance between the stitching line and the cut edge of the fabric [@textiles-source-11].
+
 ## The Big Picture
 
 ```

@@ -88,6 +88,8 @@ and policy for missing telemetry.
 
 ## Burn-Rate Alerts
 
+Burn rate measures error budget consumption relative to the rate that would exhaust the budget over the SLO window. Use both short and long windows to detect sustained excessive burn while dropping alerts promptly after recovery [@sreAlertingSlos].
+
 An error budget converts objective breach into a rate. Fast-burn alerts detect
 severe failures over short and longer confirmation windows; slow-burn alerts
 detect persistent degradation. Page only when timely human action can improve

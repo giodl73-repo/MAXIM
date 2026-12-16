@@ -21,6 +21,8 @@ updated: null
 
 ## The Core Contract
 
+The conventional model of Western European feudalism connects a grant called a fief with obligations between a lord and a vassal [@historical-geography-source-01].
+
 Feudalism is not an ideology — it's a **security and resource allocation system** that emerged from the collapse of centralized Roman administration. When you can't pay a professional army and a bureaucracy, you substitute: land for cash, personal loyalty for institutional law.
 
 ```

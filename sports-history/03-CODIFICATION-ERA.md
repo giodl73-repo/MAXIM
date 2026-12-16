@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Representatives of clubs playing different forms of football founded England's Football Association in 1863 to establish a common code of rules [@sports-history-source-03].
+
 ```
 +------------------------------------------------------------------+
 |           19TH CENTURY SPORT CODIFICATION (England)              |

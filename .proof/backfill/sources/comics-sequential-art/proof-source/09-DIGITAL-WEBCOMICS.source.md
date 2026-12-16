@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DIGITAL-WEBCOMICS.md or promote .proof/backfill/sources/comics-sequential-art/proof-source/09-DIGITAL-WEBCOMICS.source.md after review"
 proof_original: "09-DIGITAL-WEBCOMICS.md"
+proof_repair_command: "proof backfill 09-DIGITAL-WEBCOMICS.md --output-source .proof/backfill/sources/comics-sequential-art/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -114,6 +117,8 @@ WEBCOMICS COME OF AGE (2000-2010)
 ---
 
 ## McCloud's "Infinite Canvas" (2000)
+
+McCloud’s infinite canvas treats the display as a movable view into a larger comic. He traces the idea to an early digital proposal that let readers zoom from a broad view of the whole work into individual panels [@mccloud-infinite-canvas].
 
 ```
 SCOTT McCLOUD'S "REINVENTING COMICS" (2000)

@@ -53,6 +53,8 @@ updated: null
 
 ## The Taxonomy of Fashion Production
 
+In France, haute couture became a legally registered designation in 1945. The federation traces its couture and ready-to-wear organizations through distinct histories [@fhcm-our-history].
+
 ```
 +--------------------+----------+--------+---------------+-----------+
 | TIER               | VOLUME   | PRICE  | PRODUCTION    | AUDIENCE  |

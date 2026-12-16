@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-COUNTING-BASICS.md or promote .proof/backfill/sources/combinatorics/proof-source/01-COUNTING-BASICS.source.md after review"
 proof_original: "01-COUNTING-BASICS.md"
+proof_repair_command: "proof backfill 01-COUNTING-BASICS.md --output-source .proof/backfill/sources/combinatorics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ unifying frame for elementary counting.
 ---
 
 ## Layer 1 — The Two Rules
+
+The product rule applies when the number of choices at each stage is fixed across all permitted earlier choices. When branch sizes differ, partition into cases and sum their sizes [@mitCountingText, ch. 14].
 
 ```
 +---------------------------------------------------------------+

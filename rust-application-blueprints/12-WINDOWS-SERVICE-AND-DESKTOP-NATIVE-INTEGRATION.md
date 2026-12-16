@@ -88,6 +88,8 @@ API feature sets it uses.
 
 ## Service Lifecycle
 
+A Windows service registers its control handler with the Service Control Manager and reports service status during initialization. Keep those lifecycle responsibilities in the service adapter [@windowsServiceMain].
+
 ```
 SCM start
    |

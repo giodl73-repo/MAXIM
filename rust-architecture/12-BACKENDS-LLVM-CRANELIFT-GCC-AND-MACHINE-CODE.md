@@ -52,6 +52,8 @@ Read the boundary literally: rustc decides what Rust means; the backend decides 
 
 ## Boundary: What rustc Hands to a Backend
 
+In the LLVM path, rustc translates MIR into LLVM IR before LLVM optimizes it and produces machine code. LLVM IR is specific to that backend path [@rustcCodegen].
+
 | Layer | Authority | What exists here | Stability |
 |-------|-----------|------------------|-----------|
 | Language surface | Rust Reference, RFCs, editions | Type system, traits, unsafe rules, ABI names | Contract-ish when documented |

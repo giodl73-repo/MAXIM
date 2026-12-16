@@ -76,6 +76,8 @@ Cantor set: totally disconnected + compact + perfect (no isolated points).
 
 ## Path-Connected Spaces
 
+Every path-connected space is connected. If a separation existed, a path joining points on opposite sides would pull it back to a separation of the interval [@leinsterGeneralTopology, §C3].
+
 ```
 PATH: A continuous map γ: [0,1] → X. Start γ(0), end γ(1).
 

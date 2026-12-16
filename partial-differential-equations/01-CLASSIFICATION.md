@@ -23,6 +23,8 @@ updated: null
 
 ## Why Classification Matters
 
+For the principal part A uₓₓ + 2B uₓᵧ + C uᵧᵧ, the sign of B² − AC distinguishes hyperbolic (positive), parabolic (zero), and elliptic (negative) cases [@pde-ivrii-classification].
+
 Classification is not taxonomy — it determines everything downstream:
 
 ```

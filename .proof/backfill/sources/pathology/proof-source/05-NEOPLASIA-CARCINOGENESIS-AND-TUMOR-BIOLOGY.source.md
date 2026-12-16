@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-NEOPLASIA-CARCINOGENESIS-AND-TUMOR-BIOLOGY.md or promote .proof/backfill/sources/pathology/proof-source/05-NEOPLASIA-CARCINOGENESIS-AND-TUMOR-BIOLOGY.source.md after review"
 proof_original: "05-NEOPLASIA-CARCINOGENESIS-AND-TUMOR-BIOLOGY.md"
+proof_repair_command: "proof backfill 05-NEOPLASIA-CARCINOGENESIS-AND-TUMOR-BIOLOGY.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/05-NEOPLASIA-CARCINOGENESIS-AND-TUMOR-BIOLOGY.md
 canonical_path: pathology/05-NEOPLASIA-CARCINOGENESIS-AND-TUMOR-BIOLOGY.md
-backsource_ids: [proof-backfill:pathology:05-neoplasia-carcinogenesis-and-tumor-biology]
+backsource_ids: [proof-backfill:pathology:05-neoplasia-carcinogenesis-and-tumor-biology, git-history:pathology:05-neoplasia-carcinogenesis-and-tumor-biology]
 concepts: [neoplasia-autonomy, differentiation-anaplasia, nomenclature-principles, hallmarks-of-cancer, carcinogenesis, invasion-metastasis]
 root_concepts: [neoplasia]
 index_roles: [guide, root-concept]
@@ -63,6 +66,8 @@ mechanism; the catalog is `disease/`.*
 ---
 
 ## The Big Picture: A Neoplasm Is a Clone That Escaped the Controls on Cell Number
+
+Malignant tumors can invade nearby tissue and spread to distant sites [@pathology-source-05].
 
 The novice mental model is "cancer = fast-growing cells." The expert model is that a neoplasm
 is a **clone of cells that has acquired autonomy from the controls that normally regulate cell

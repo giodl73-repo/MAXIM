@@ -4,7 +4,7 @@
   "registry_id": "maxim-paleontology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.paleontology.source-corpus.pebble",
+      "id": "maxim.paleontology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-paleontology-source-corpus",
+          "to": "maxim.paleontology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-source-corpus.json",
             "module": "paleontology",
+            "guide": "paleontology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.paleontology.stratigraphy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/01-STRATIGRAPHY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.paleontology.fossilization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/02-FOSSILIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.paleontology.precambrian.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/03-PRECAMBRIAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.paleontology.paleozoic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/04-PALEOZOIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.paleontology.mesozoic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/05-MESOZOIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.paleontology.cenozoic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/06-CENOZOIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.paleontology.mass-extinctions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/07-MASS-EXTINCTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.paleontology.vertebrate-evolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/08-VERTEBRATE-EVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.paleontology.plant-evolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/09-PLANT-EVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.paleontology.paleoclimatology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "paleontology",
+            "guide": "paleontology/10-PALEOCLIMATOLOGY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "paleontology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.overview.pebble",
+      "id": "maxim.paleontology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.overview.view",
+          "to": "maxim.paleontology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-overview.json",
-            "module": "paleontology",
+            "guide": "paleontology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.stratigraphy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/01-STRATIGRAPHY.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.stratigraphy.pebble",
+      "id": "maxim.paleontology.stratigraphy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.stratigraphy.view",
+          "to": "maxim.paleontology.stratigraphy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-stratigraphy.json",
-            "module": "paleontology",
+            "guide": "paleontology/01-STRATIGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-stratigraphy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.fossilization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/02-FOSSILIZATION.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.fossilization.pebble",
+      "id": "maxim.paleontology.fossilization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.fossilization.view",
+          "to": "maxim.paleontology.fossilization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-fossilization.json",
-            "module": "paleontology",
+            "guide": "paleontology/02-FOSSILIZATION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-fossilization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.precambrian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/03-PRECAMBRIAN.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.precambrian.pebble",
+      "id": "maxim.paleontology.precambrian.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.precambrian.view",
+          "to": "maxim.paleontology.precambrian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-precambrian.json",
-            "module": "paleontology",
+            "guide": "paleontology/03-PRECAMBRIAN.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-precambrian.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.paleozoic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/04-PALEOZOIC.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.paleozoic.pebble",
+      "id": "maxim.paleontology.paleozoic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.paleozoic.view",
+          "to": "maxim.paleontology.paleozoic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-paleozoic.json",
-            "module": "paleontology",
+            "guide": "paleontology/04-PALEOZOIC.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-paleozoic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.mesozoic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/05-MESOZOIC.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.mesozoic.pebble",
+      "id": "maxim.paleontology.mesozoic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.mesozoic.view",
+          "to": "maxim.paleontology.mesozoic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-mesozoic.json",
-            "module": "paleontology",
+            "guide": "paleontology/05-MESOZOIC.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-mesozoic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.cenozoic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/06-CENOZOIC.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.cenozoic.pebble",
+      "id": "maxim.paleontology.cenozoic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.cenozoic.view",
+          "to": "maxim.paleontology.cenozoic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-cenozoic.json",
-            "module": "paleontology",
+            "guide": "paleontology/06-CENOZOIC.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-cenozoic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.mass-extinctions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/07-MASS-EXTINCTIONS.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.mass-extinctions.pebble",
+      "id": "maxim.paleontology.mass-extinctions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.mass-extinctions.view",
+          "to": "maxim.paleontology.mass-extinctions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-mass-extinctions.json",
-            "module": "paleontology",
+            "guide": "paleontology/07-MASS-EXTINCTIONS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-mass-extinctions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.vertebrate-evolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/08-VERTEBRATE-EVOLUTION.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.vertebrate-evolution.pebble",
+      "id": "maxim.paleontology.vertebrate-evolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.vertebrate-evolution.view",
+          "to": "maxim.paleontology.vertebrate-evolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-vertebrate-evolution.json",
-            "module": "paleontology",
+            "guide": "paleontology/08-VERTEBRATE-EVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-vertebrate-evolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.plant-evolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/09-PLANT-EVOLUTION.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.plant-evolution.pebble",
+      "id": "maxim.paleontology.plant-evolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.plant-evolution.view",
+          "to": "maxim.paleontology.plant-evolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-plant-evolution.json",
-            "module": "paleontology",
+            "guide": "paleontology/09-PLANT-EVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-plant-evolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.source-corpus.pebble",
+          "to": "maxim.paleontology.paleoclimatology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "paleontology",
             "guide": "paleontology/10-PALEOCLIMATOLOGY.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.paleontology.paleoclimatology.pebble",
+      "id": "maxim.paleontology.paleoclimatology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.paleontology.paleoclimatology.view",
+          "to": "maxim.paleontology.paleoclimatology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "paleontology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.paleontology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-paleontology-paleoclimatology.json",
-            "module": "paleontology",
+            "guide": "paleontology/10-PALEOCLIMATOLOGY.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-paleontology-paleoclimatology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 154,
+      "line": 156,
       "heading_context": "## RPITIT and async fn in traits (recent, now stable)",
       "confidence": "candidate",
       "text": "trait Fetch {\n    fn ids(&self) -> impl Iterator<Item = u64>;   // RPITIT (stable since 1.75)\n    async fn get(&self, id: u64) -> String;       // AFIT (stable since 1.75)\n}",

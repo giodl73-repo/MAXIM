@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PAINT-COMPOSITION.md or promote .proof/backfill/sources/coatings/proof-source/02-PAINT-COMPOSITION.source.md after review"
 proof_original: "02-PAINT-COMPOSITION.md"
+proof_repair_command: "proof backfill 02-PAINT-COMPOSITION.md --output-source .proof/backfill/sources/coatings/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -236,6 +239,8 @@ WHAT HAPPENS ON DRYING:
 ---
 
 ## Critical PVC Concept: Pigment Volume Concentration
+
+Pigment volume concentration expresses pigment as a fraction of the dry coating volume. Changing it can affect gloss and permeability, and properties may change abruptly near the critical concentration for a given pigment–binder combination [@pigment-coating-properties].
 
 ```
   PVC = (Volume of pigment + extenders) / (Total dry film volume)

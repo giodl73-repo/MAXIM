@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-BRICKLAYING.md or promote .proof/backfill/sources/masonry/proof-source/03-BRICKLAYING.source.md after review"
 proof_original: "03-BRICKLAYING.md"
+proof_repair_command: "proof backfill 03-BRICKLAYING.md --output-source .proof/backfill/sources/masonry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ BRICKLAYING WORKFLOW
 ---
 
 ## Bond Patterns
+
+In a half running bond, the vertical joints in each course are offset by half a brick from those in the adjacent courses [@mas-bia-bond].
 
 ### Running Bond (Stretcher Bond)
 

@@ -98,6 +98,8 @@ Interpolation constructs a function passing through given data points. Approxima
 
 ## Runge's Phenomenon — Why High-Degree Polynomials Fail
 
+Increasing polynomial degree on equally spaced nodes can make endpoint errors worse even for a smooth function. Clustering nodes near the endpoints, as Chebyshev nodes do, addresses this interpolation instability [@driscollBraunNumerical, ch. 9].
+
 A critical warning: high-degree polynomial interpolation on equally-spaced nodes can oscillate wildly near the endpoints.
 
 ```

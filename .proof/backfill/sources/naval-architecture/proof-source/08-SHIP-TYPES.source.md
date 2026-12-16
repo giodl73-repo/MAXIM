@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SHIP-TYPES.md or promote .proof/backfill/sources/naval-architecture/proof-source/08-SHIP-TYPES.source.md after review"
 proof_original: "08-SHIP-TYPES.md"
+proof_repair_command: "proof backfill 08-SHIP-TYPES.md --output-source .proof/backfill/sources/naval-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ optimization target differs.
 ---
 
 ## Layer 1: Dry Bulk and General Cargo
+
+SOLAS defines a bulk carrier by its primary intended cargo: dry cargo carried in bulk [@nav-solas-bulk].
 
 The oldest and simplest mission: move solid cargo. The split is **bulk** (loose,
 poured — grain, coal, ore) versus **unitized** (in containers or on pallets).

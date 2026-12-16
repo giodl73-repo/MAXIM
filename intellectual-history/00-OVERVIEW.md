@@ -67,6 +67,8 @@ and why do some prevail while others vanish?
 
 ## The Central Questions
 
+Intellectual history asks how people used ideas in specific settings and how those ideas acquired new meanings as they traveled [@gordon-intellectual-history].
+
 Intellectual history revolves around a few persistent methodological disputes:
 
 ```

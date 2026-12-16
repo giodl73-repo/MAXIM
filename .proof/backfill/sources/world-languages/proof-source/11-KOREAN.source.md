@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-KOREAN.md or promote .proof/backfill/sources/world-languages/proof-source/11-KOREAN.source.md after review"
 proof_original: "11-KOREAN.md"
+proof_repair_command: "proof backfill 11-KOREAN.md --output-source .proof/backfill/sources/world-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Korean — Language Reference (Deep Dive)
 
 ## Profile at a Glance
+
+King Sejong promulgated Hangeul in 1446 after its creation in 1443 [@world-languages-source-11].
 
 ```
 +--------------------------------------------------------------------+

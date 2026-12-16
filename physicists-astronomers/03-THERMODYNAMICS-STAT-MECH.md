@@ -49,6 +49,8 @@ GIBBS'S SYNTHESIS: Put it all on rigorous mathematical footing.
 
 ## Sadi Carnot (1796–1832)
 
+A reversible engine operating between two heat reservoirs reaches an efficiency limit set by the absolute temperatures of those reservoirs [@openstaxCarnotCycle].
+
 ### Who He Was
 
 French military engineer. Published one book: *Réflexions sur la puissance motrice

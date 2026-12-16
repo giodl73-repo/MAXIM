@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-STAGECRAFT.md or promote .proof/backfill/sources/theater-performance/proof-source/06-STAGECRAFT.source.md after review"
 proof_original: "06-STAGECRAFT.md"
+proof_repair_command: "proof backfill 06-STAGECRAFT.md --output-source .proof/backfill/sources/theater-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Stagecraft and Production Design
 
 ## The Big Picture
+
+Stage lighting supports visibility and can shape the composition and mood of a scene [@theater-performance-source-06].
 
 Stagecraft is the technical art of making theater happen: scene design, lighting, sound, costume, and the organizational structure (production management, dramaturgy) that integrates them. It is simultaneously art (vision), engineering (execution), and project management (coordination).
 

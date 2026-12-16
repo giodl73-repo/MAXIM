@@ -48,6 +48,8 @@ contract sound.
 
 ## Specify the ABI Contract
 
+Document ownership, destruction, and unwinding rules alongside the native types and calling convention. For calls that may unwind across the boundary, choose the ABI according to the language contract [@rustNomiconFfi].
+
 | Contract | Questions |
 |----------|-----------|
 | Calling convention | Is `extern "C"` or another ABI correct for every target? |

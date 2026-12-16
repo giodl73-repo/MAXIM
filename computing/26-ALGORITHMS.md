@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Breadth-first search finds paths with the fewest edges from a source in an unweighted graph [@computing-source-26].
+
 You have MIT 6.006 and 6.046 under your belt. This is not a tutorial — it is a **structured recall document** bridging theory to where it surfaces in production systems, modern runtimes, and distributed infrastructure. It also covers post-2000 developments: cache-oblivious models, streaming algorithms, parameterized complexity, and where classical algorithms live in real codebases.
 
 ```

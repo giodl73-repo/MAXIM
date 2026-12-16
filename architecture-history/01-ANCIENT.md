@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+The Pantheon, the Roman forums, and Trajan's Column survive within the
+historic centre of Rome. They give readers distinct examples of Roman
+architecture and public monuments.
+[@unescoRomeArchitecture].
+
 Three civilizations, three structural strategies, three worldviews encoded in stone.
 The thread connecting them: how do you create an impressive interior space using
 materials that cannot take tension?

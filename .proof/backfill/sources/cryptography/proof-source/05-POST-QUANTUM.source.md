@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-POST-QUANTUM.md or promote .proof/backfill/sources/cryptography/proof-source/05-POST-QUANTUM.source.md after review"
 proof_original: "05-POST-QUANTUM.md"
+proof_repair_command: "proof backfill 05-POST-QUANTUM.md --output-source .proof/backfill/sources/cryptography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 05 — Post-Quantum Cryptography
 
 ## Quantum Threat, Lattice Problems, NIST PQC Standards, Migration
+
+The first three finalized NIST post-quantum standards cover a key-encapsulation mechanism and two digital signature schemes [@cryptography-source-05].
 
 ---
 

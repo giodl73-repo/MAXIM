@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NUTRITION-PERFORMANCE.md or promote .proof/backfill/sources/sports-science/proof-source/06-NUTRITION-PERFORMANCE.source.md after review"
 proof_original: "06-NUTRITION-PERFORMANCE.md"
+proof_repair_command: "proof backfill 06-NUTRITION-PERFORMANCE.md --output-source .proof/backfill/sources/sports-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Sports Nutrition and Ergogenic Aids
 
 ## The Big Picture
+
+Sports nutrition recommendations account for the type, amount, and timing of food and fluids in relation to exercise and recovery [@sports-science-source-06].
 
 Sports nutrition is the application of nutritional science to optimize training adaptation and competitive performance. The key insight: fueling strategy is as trainable as any physical quality.
 

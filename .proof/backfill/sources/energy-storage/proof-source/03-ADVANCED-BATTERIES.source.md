@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ADVANCED-BATTERIES.md or promote .proof/backfill/sources/energy-storage/proof-source/03-ADVANCED-BATTERIES.source.md after review"
 proof_original: "03-ADVANCED-BATTERIES.md"
+proof_repair_command: "proof backfill 03-ADVANCED-BATTERIES.md --output-source .proof/backfill/sources/energy-storage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ CHALLENGE HIERARCHY:
 ---
 
 ## Solid-State Batteries
+
+A solid electrolyte must conduct ions and maintain contact with the electrodes. One manufacturing challenge is getting that material into gaps between cathode particles [@argonne-solid-state-batteries].
 
 ### Why Solid State?
 

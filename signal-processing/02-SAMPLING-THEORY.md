@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A bandlimited signal can be reconstructed exactly from uniform samples taken at more than twice its highest frequency [@signal-processing-source-02].
+
 Sampling converts a continuous-time signal into a discrete-time sequence.
 The Nyquist-Shannon theorem tells you exactly what you lose (and don't lose) in this conversion.
 

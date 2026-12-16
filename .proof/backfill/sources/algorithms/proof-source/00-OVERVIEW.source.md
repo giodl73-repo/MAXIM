@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/algorithms/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -99,6 +102,11 @@ is even possible (`09`).
 ---
 
 ## The Three Paradigms on One Axis
+
+Choose a method by the structure of the subproblems. Recursion can split a
+problem into smaller cases, dynamic programming can reuse repeated
+subproblems, and greedy methods require a proof that the local choice
+preserves optimality [@ericksonAlgorithms, Chapters 1–4].
 
 The paradigms are not a menu of unrelated tricks. They are three answers to the
 same structural question.

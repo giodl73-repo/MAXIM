@@ -250,6 +250,8 @@ individual user to the planet and to society — the widest form of the metric-i
 
 ## 7. The Ethics Contract and Professional Refusal
 
+The ACM Code asks computing professionals to consider who could be harmed by their work and take steps to prevent or mitigate harm [@acm-code-ethics].
+
 The module's five pillars (`00`), restated as a **professional's operating contract**, plus the act
 that enforces them — **refusal**:
 

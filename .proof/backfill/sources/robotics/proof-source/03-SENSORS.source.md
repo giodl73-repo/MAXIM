@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SENSORS.md or promote .proof/backfill/sources/robotics/proof-source/03-SENSORS.source.md after review"
 proof_original: "03-SENSORS.md"
+proof_repair_command: "proof backfill 03-SENSORS.md --output-source .proof/backfill/sources/robotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Robotics — Sensors
 
 ## The Big Picture
+
+Joint encoders measure a robot's internal configuration, while sensors such as cameras and lidar measure properties of its surroundings [@robotics-source-03].
 
 Sensors are the robot's interface to physical reality. Two categories:
 proprioceptive (self-sensing: what are my joints doing?) and exteroceptive

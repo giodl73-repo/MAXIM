@@ -22,10 +22,10 @@ updated: null
 > **Navigation** — This file is ~51KB / ~1,400 lines. Use your editor's symbol search or Ctrl+F on the section headers below to jump directly to a language or topic.
 >
 > **Part 1 — Mainstream & Enterprise** (C, C++, Java, C#, Python, JavaScript, TypeScript):
-> [C](#c-1) · [C++](#c-2) · [Java](#java-1) · [C# (Home Base)](#c-home-base) · [Python](#python-1) · [JavaScript](#javascript-1) · [TypeScript](#typescript-1)
+> [C](#c) · [C++](#c_1) · [Java](#java) · [C# (Home Base)](#c-home-base) · [Python](#python) · [JavaScript](#javascript) · [TypeScript](#typescript)
 >
 > **Part 2 — Systems, Functional & Specialist** (Rust, Go, Swift, Kotlin, Haskell, F#, Scala, Ruby, SQL):
-> [Rust](#rust-1) · [Go](#go-1) · [Haskell](#haskell-1) · [F#](#f-1) · [Kotlin](#kotlin-1) · [Swift](#swift-1) · [Scala](#scala-1) · [Ruby](#ruby-1) · [SQL](#sql-1)
+> [Rust](#rust) · [Go](#go) · [Haskell](#haskell) · [F#](#f) · [Kotlin](#kotlin) · [Swift](#swift) · [Scala](#scala) · [Ruby](#ruby) · [SQL](#sql)
 >
 > **Comparison tables** (feature-first, all 16 languages): Variable Declaration · Equality · Logical/Bitwise · Delimiters · Collections · Conditionals · Strings · Null/Option · Functions · Error Handling
 
@@ -37,6 +37,8 @@ language quick cards second (language-first lookup).
 ## Part 1: Mainstream & Enterprise Languages
 
 ## Part A — Comparison Tables
+
+TypeScript’s type annotations are removed when emitting JavaScript, a distinction that matters when comparing declaration syntax [@languages-ts-handbook].
 
 ### 1. Variable Declaration
 
@@ -691,7 +693,7 @@ ERROR    error "msg"  (impure)  Maybe / Either for pure error handling
 
 ---
 
-### F#
+### F&#35;
 
 ```
 BINDING  early (+ method dispatch for .NET)   TYPING  static, strong, HM inference

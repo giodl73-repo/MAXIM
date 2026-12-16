@@ -105,6 +105,8 @@ The dominant approach for application engineers. Trains a tiny fraction of param
 
 ### LoRA (Low-Rank Adaptation)
 
+LoRA freezes the pretrained weight matrix and learns a low-rank update for each adapted matrix. The number of trained parameters depends on the rank and which matrices are adapted [@hu2021lora, §4.1].
+
 ```
   LoRA: The Core Idea (Hu et al. 2021)
   ─────────────────────────────────────────────────────────────────

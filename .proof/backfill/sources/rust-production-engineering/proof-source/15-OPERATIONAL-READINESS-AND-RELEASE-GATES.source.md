@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-OPERATIONAL-READINESS-AND-RELEASE-GATES.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/15-OPERATIONAL-READINESS-AND-RELEASE-GATES.source.md after review"
 proof_original: "15-OPERATIONAL-READINESS-AND-RELEASE-GATES.md"
+proof_repair_command: "proof backfill 15-OPERATIONAL-READINESS-AND-RELEASE-GATES.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/15-OPERATIONAL-READINESS-AND-RELEASE-GATES.md
 canonical_path: rust-production-engineering/15-OPERATIONAL-READINESS-AND-RELEASE-GATES.md
-backsource_ids: [proof-backfill:rust-production-engineering:15-operational-readiness-release-gates]
+backsource_ids: [proof-backfill:rust-production-engineering:15-operational-readiness-release-gates, git-history:rust-production-engineering:15-operational-readiness-release-gates]
 concepts: [operational readiness, release gates, production readiness review, evidence, rollout, rollback, risk acceptance]
 root_concepts: [operational readiness]
 index_roles: [guide]
@@ -70,6 +73,8 @@ device, desktop agent, and multi-region service require different evidence, but
 none should leave its relevant failure model implicit.
 
 ## Mandatory Evidence Set
+
+Run the build with the same target and profile used for the release. `--locked` checks dependency resolution against the lockfile, while the release record identifies which artifact passed the gates [@cargoBuildCommand].
 
 ```
 artifact:

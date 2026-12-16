@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+In a simple credit sale, accrual accounting can recognize earned revenue
+before cash is collected. The later collection reduces the receivable and
+increases cash [@openstaxAccrualAccounting, Revenue Recognition].
+
 There are two clocks an accounting system can run on. **Cash basis** records a transaction
 when money moves. **Accrual basis** records it when the economic *event* occurs — the sale is
 made, the cost is incurred — regardless of when cash settles. GAAP and IFRS require accrual

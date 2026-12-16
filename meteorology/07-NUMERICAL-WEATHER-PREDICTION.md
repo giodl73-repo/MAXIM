@@ -218,6 +218,8 @@ SOLUTION: 4D-Variational Data Assimilation (4D-Var):
 
 ## Ensemble Forecasting — Quantifying Uncertainty
 
+Forecast ensembles sample uncertainty associated with imperfect initial conditions and imperfect models. The spread can vary substantially from one weather situation to another [@ecmwfForecastUncertainty].
+
 Since exact future state is unknowable beyond ~2 weeks, run **many slightly different forecasts** to map out the probability distribution:
 
 ```

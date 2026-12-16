@@ -204,6 +204,10 @@ AGULHAS CURRENT:
 
 ### Surface Ekman Layer
 
+In the Ekman spiral, wind stress and friction drive currents that
+weaken and turn with depth [@noaaEkmanSpiral]. The idealized model below
+distinguishes the surface current from the direction of net transport.
+
 ```
 EKMAN SPIRAL:
   Wind stress at surface → stress transmitted downward by turbulent viscosity
@@ -259,6 +263,8 @@ SUBPOLAR GYRE:
 ---
 
 ## Coastal Upwelling
+
+When winds drive surface water offshore, deeper water can rise near the coast to replace it. Winds that pile water against the coast can instead favor downwelling [@noaaCoastalUpwelling].
 
 ```
 EKMAN OFFSHORE TRANSPORT → UPWELLING:
@@ -346,7 +352,10 @@ SUBMESOSCALE (<10 km):
 
 **Geostrophic balance is NOT the same as atmospheric geostrophic wind**: The math is identical, but the ocean current goes parallel to isobars of dynamic height (not sea level directly). Also, the ocean has baroclinic shear (thermal wind), so geostrophic velocity varies with depth.
 
-**Ekman transport is 90° to the wind, not in the direction of wind**: This surprises everyone at first. A northward wind in the Northern Hemisphere drives net Ekman transport to the EAST (90° to the right). Only the very surface (first mm) moves roughly in the wind direction; the integral of the entire Ekman layer is always 90° perpendicular.
+**Ekman transport in the idealized model** is the current summed through
+the surface layer. A northward wind in the Northern Hemisphere drives
+net transport eastward. The surface current itself turns by a smaller
+angle in the model, and real currents vary with local conditions.
 
 **Trade winds blow westward, but Ekman transport drives convergence, not simple westward drift**: The subtropical gyre converges because the trade winds (westward south) and westerlies (eastward north) have their Ekman transports pointing TOWARD each other (both toward the gyre center).
 

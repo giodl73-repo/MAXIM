@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-RAW-MATERIALS.md or promote .proof/backfill/sources/papermaking/proof-source/02-RAW-MATERIALS.source.md after review"
 proof_original: "02-RAW-MATERIALS.md"
+proof_repair_command: "proof backfill 02-RAW-MATERIALS.md --output-source .proof/backfill/sources/papermaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,11 @@ updated: null
 ---
 
 ## Wood Chemistry: The Three Components
+
+Cellulose, hemicelluloses, and lignin form the main structural network of
+wood cell walls. Their proportions and chemistry vary with the wood.
+Extractives and inorganic constituents also contribute to the material
+that enters pulping [@usfsWoodCellWall].
 
 Wood is not just cellulose — it's a composite of three polymers:
 
@@ -260,16 +268,12 @@ Applications of cotton pulp:
 
 ## Recycled Fiber
 
-### Global Recycling Rates
+### Recycling Rates
 
-```
-   PAPER RECYCLING RATE BY REGION (2022 est.):
-   ─────────────────────────────────────────────
-   Germany: ~80%     Japan: ~83%     EU avg: ~72%
-   USA: ~68%         China: ~49%     Global avg: ~58%
-
-   ~50% of all global paper production now uses recycled fiber
-```
+The [recycling-rate discussion](09-SUSTAINABILITY.md#measuring-recycling-rates)
+explains how collection estimates depend on the grade and the recovery
+denominator. Collection rate and the recycled content of new paper measure
+different parts of the material flow.
 
 ### Recovered Paper Grades
 

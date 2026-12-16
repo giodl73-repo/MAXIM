@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-GROUNDWATER.md or promote .proof/backfill/sources/hydrology/proof-source/03-GROUNDWATER.source.md after review"
 proof_original: "03-GROUNDWATER.md"
+proof_repair_command: "proof backfill 03-GROUNDWATER.md --output-source .proof/backfill/sources/hydrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ updated: null
 ---
 
 ## Darcy's Law — The Fundamental Equation
+
+Darcy’s law relates specific discharge to the hydraulic head gradient through hydraulic conductivity. The negative sign indicates flow toward lower head [@usgsGroundwaterHydraulics].
 
 ### The Ohm's Law Analog
 

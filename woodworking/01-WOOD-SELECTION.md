@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Hardwood and softwood identify botanical groups, so a hardwood can be softer than some softwoods [@woodworking-source-01].
+
 Wood selection is the most consequential decision in a woodworking project. The wrong species or moisture content can doom a piece regardless of how well it's built. Get this right first.
 
 ```

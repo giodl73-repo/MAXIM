@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-ALPHAFOLD-ERA.md or promote .proof/backfill/sources/biophysics/proof-source/09-ALPHAFOLD-ERA.source.md after review"
 proof_original: "09-ALPHAFOLD-ERA.md"
+proof_repair_command: "proof backfill 09-ALPHAFOLD-ERA.md --output-source .proof/backfill/sources/biophysics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The AlphaFold Era — Architecture, Database, and What Remains Unsolved
 
 ## The Big Picture
+
+A predicted structure is a hypothesis about molecular geometry. Comparisons with deposited experimental structures show why predictions still need independent evidence [@alphafold-predictions-hypotheses].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Jawless, cartilaginous, and bony fishes represent different branches of
+vertebrate evolution. Living jawless fishes include hagfishes and lampreys
+[@openstaxVertebratesSummary, §29.2].
+
 ```
 "FISH" IS NOT A CLADE.
 It's a grade — the paraphyletic collection of non-tetrapod vertebrates.

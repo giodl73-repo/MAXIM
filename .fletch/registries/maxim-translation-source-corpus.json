@@ -4,7 +4,7 @@
   "registry_id": "maxim-translation-source-corpus",
   "fletches": [
     {
-      "id": "maxim.translation.source-corpus.pebble",
+      "id": "maxim.translation.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-translation-source-corpus",
+          "to": "maxim.translation.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-translation-source-corpus.json",
             "module": "translation",
+            "guide": "translation/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.translation.equivalence-problem.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "translation",
+            "guide": "translation/01-EQUIVALENCE-PROBLEM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.translation.history-translation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "translation",
+            "guide": "translation/02-HISTORY-TRANSLATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.translation.bible-translation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "translation",
+            "guide": "translation/03-BIBLE-TRANSLATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.translation.literary-translation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "translation",
+            "guide": "translation/04-LITERARY-TRANSLATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.translation.nabokov.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "translation",
+            "guide": "translation/05-NABOKOV.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.translation.untranslatability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "translation",
+            "guide": "translation/06-UNTRANSLATABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.translation.interpretation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "translation",
+            "guide": "translation/07-INTERPRETATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.translation.machine-translation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "translation",
+            "guide": "translation/08-MACHINE-TRANSLATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.translation.bleu-nmt.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "translation",
+            "guide": "translation/09-BLEU-NMT.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "translation",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.source-corpus.pebble",
+          "to": "maxim.translation.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "translation",
             "guide": "translation/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.translation.overview.pebble",
+      "id": "maxim.translation.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.overview.view",
+          "to": "maxim.translation.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "translation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.translation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-translation-overview.json",
-            "module": "translation",
+            "guide": "translation/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-translation-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.source-corpus.pebble",
+          "to": "maxim.translation.equivalence-problem.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "translation",
             "guide": "translation/01-EQUIVALENCE-PROBLEM.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.translation.equivalence-problem.pebble",
+      "id": "maxim.translation.equivalence-problem.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.equivalence-problem.view",
+          "to": "maxim.translation.equivalence-problem.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "translation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.translation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-translation-equivalence-problem.json",
-            "module": "translation",
+            "guide": "translation/01-EQUIVALENCE-PROBLEM.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-translation-equivalence-problem.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.source-corpus.pebble",
+          "to": "maxim.translation.history-translation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "translation",
             "guide": "translation/02-HISTORY-TRANSLATION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.translation.history-translation.pebble",
+      "id": "maxim.translation.history-translation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.history-translation.view",
+          "to": "maxim.translation.history-translation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "translation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.translation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-translation-history-translation.json",
-            "module": "translation",
+            "guide": "translation/02-HISTORY-TRANSLATION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-translation-history-translation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.source-corpus.pebble",
+          "to": "maxim.translation.bible-translation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "translation",
             "guide": "translation/03-BIBLE-TRANSLATION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.translation.bible-translation.pebble",
+      "id": "maxim.translation.bible-translation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.bible-translation.view",
+          "to": "maxim.translation.bible-translation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "translation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.translation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-translation-bible-translation.json",
-            "module": "translation",
+            "guide": "translation/03-BIBLE-TRANSLATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-translation-bible-translation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.source-corpus.pebble",
+          "to": "maxim.translation.literary-translation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "translation",
             "guide": "translation/04-LITERARY-TRANSLATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.translation.literary-translation.pebble",
+      "id": "maxim.translation.literary-translation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.literary-translation.view",
+          "to": "maxim.translation.literary-translation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "translation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.translation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-translation-literary-translation.json",
-            "module": "translation",
+            "guide": "translation/04-LITERARY-TRANSLATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-translation-literary-translation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.source-corpus.pebble",
+          "to": "maxim.translation.nabokov.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "translation",
             "guide": "translation/05-NABOKOV.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.translation.nabokov.pebble",
+      "id": "maxim.translation.nabokov.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.nabokov.view",
+          "to": "maxim.translation.nabokov.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "translation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.translation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-translation-nabokov.json",
-            "module": "translation",
+            "guide": "translation/05-NABOKOV.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-translation-nabokov.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.source-corpus.pebble",
+          "to": "maxim.translation.untranslatability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "translation",
             "guide": "translation/06-UNTRANSLATABILITY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.translation.untranslatability.pebble",
+      "id": "maxim.translation.untranslatability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.untranslatability.view",
+          "to": "maxim.translation.untranslatability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "translation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.translation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-translation-untranslatability.json",
-            "module": "translation",
+            "guide": "translation/06-UNTRANSLATABILITY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-translation-untranslatability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.source-corpus.pebble",
+          "to": "maxim.translation.interpretation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "translation",
             "guide": "translation/07-INTERPRETATION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.translation.interpretation.pebble",
+      "id": "maxim.translation.interpretation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.interpretation.view",
+          "to": "maxim.translation.interpretation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "translation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.translation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-translation-interpretation.json",
-            "module": "translation",
+            "guide": "translation/07-INTERPRETATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-translation-interpretation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.source-corpus.pebble",
+          "to": "maxim.translation.machine-translation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "translation",
             "guide": "translation/08-MACHINE-TRANSLATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.translation.machine-translation.pebble",
+      "id": "maxim.translation.machine-translation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.machine-translation.view",
+          "to": "maxim.translation.machine-translation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "translation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.translation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-translation-machine-translation.json",
-            "module": "translation",
+            "guide": "translation/08-MACHINE-TRANSLATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-translation-machine-translation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.source-corpus.pebble",
+          "to": "maxim.translation.bleu-nmt.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "translation",
             "guide": "translation/09-BLEU-NMT.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.translation.bleu-nmt.pebble",
+      "id": "maxim.translation.bleu-nmt.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.translation.bleu-nmt.view",
+          "to": "maxim.translation.bleu-nmt.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "translation",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.translation.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-translation-bleu-nmt.json",
-            "module": "translation",
+            "guide": "translation/09-BLEU-NMT.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-translation-bleu-nmt.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

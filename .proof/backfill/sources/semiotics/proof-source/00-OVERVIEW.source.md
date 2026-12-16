@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/semiotics/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/semiotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Semiotics — Landscape and Taxonomy
 
 ## The Big Picture
+
+Semiotics studies signs and the systems through which they produce meaning [@semiotics-source-00].
 
 Semiotics is the study of signs and sign systems — how meaning is produced, transmitted, and interpreted. It is broader than linguistics: any systematic process of meaning-making is semiotic. This includes visual design, architecture, film, music, ritual, and — crucially — programming languages, APIs, and user interfaces.
 

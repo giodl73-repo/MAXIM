@@ -53,6 +53,8 @@ Every garment is a solution to a constraint-satisfaction problem. The body is th
 
 ## Silhouette — The Primary Signal
 
+Dior’s 1947 collection shows how rounded shoulders, a narrowed waist, and a fuller skirt can work together to reshape a garment’s outline [@museo-traje-dior-new-look].
+
 Silhouette is the outline of the garment on the body when seen in profile or at distance. It is the first thing the eye reads — before color, before fabric, before any detail. A designer who controls silhouette controls the conversation.
 
 ```

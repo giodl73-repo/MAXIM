@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NETWORK-ERA.md or promote .proof/backfill/sources/radio-television/proof-source/06-NETWORK-ERA.source.md after review"
 proof_original: "06-NETWORK-ERA.md"
+proof_repair_command: "proof backfill 06-NETWORK-ERA.md --output-source .proof/backfill/sources/radio-television/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ PROGRAMMING SCHEDULE:
 ---
 
 ## The Big Three Networks
+
+The FCC’s Prime Time Access Rule limited how much network programming affiliates in major U.S. markets could air during prime time [@rtv-mbc-prime].
 
 ```
 ABC, CBS, NBC: COMPARATIVE HISTORY

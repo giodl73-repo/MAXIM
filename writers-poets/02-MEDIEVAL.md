@@ -21,6 +21,8 @@ updated: null
 
 ## The Medieval Literary Context
 
+Chaucer frames *The Canterbury Tales* as a storytelling contest among pilgrims traveling to Canterbury [@writers-poets-source-02].
+
 Medieval literature is not a single tradition — it spans roughly 1000 years, multiple languages, and radically different cultural contexts. The key move from ancient to medieval: literature becomes primarily religious in organization and purpose, and then — in the 12th–14th centuries — the vernacular languages (Italian, French, English, German) assert themselves against Latin.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ROLLING-DRAWING.md or promote .proof/backfill/sources/metalworking/proof-source/04-ROLLING-DRAWING.source.md after review"
 proof_original: "04-ROLLING-DRAWING.md"
+proof_repair_command: "proof backfill 04-ROLLING-DRAWING.md --output-source .proof/backfill/sources/metalworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ PROCESS HIERARCHY:
 ---
 
 ## Hot Rolling
+
+Hot working takes place at a temperature high enough for recrystallization, with the applicable temperature depending on the material and process [@metal-asm-deformation].
 
 ### Process Mechanics
 

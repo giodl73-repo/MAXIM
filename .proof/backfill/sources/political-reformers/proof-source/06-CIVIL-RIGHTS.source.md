@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CIVIL-RIGHTS.md or promote .proof/backfill/sources/political-reformers/proof-source/06-CIVIL-RIGHTS.source.md after review"
 proof_original: "06-CIVIL-RIGHTS.md"
+proof_repair_command: "proof backfill 06-CIVIL-RIGHTS.md --output-source .proof/backfill/sources/political-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -72,6 +75,8 @@ updated: null
 ---
 
 ## Frederick Douglass (1818–1895)
+
+Douglass began publishing *The North Star* in Rochester, New York, in 1847 [@reform-loc-douglass].
 
 ### Who He Was
 

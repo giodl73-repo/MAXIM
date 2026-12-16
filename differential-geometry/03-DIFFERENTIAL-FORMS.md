@@ -195,6 +195,11 @@ The fundamental reason k-forms are the right things to integrate:
 
 ## Stokes' Theorem
 
+For a compact oriented smooth manifold with boundary, Stokes' theorem
+relates the integral of the exterior derivative to the integral of the
+form on the boundary with its induced orientation
+[@leeSmoothManifolds, Integration on Manifolds].
+
 The master theorem:
 
 ```

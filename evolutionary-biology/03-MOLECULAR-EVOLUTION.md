@@ -174,6 +174,8 @@ models like PAML M7/M8 is required to detect this.
 
 ## Molecular Clock
 
+Sequence divergence alone gives genetic distance. Estimating elapsed time requires a rate model and independent calibration, such as evidence from dated fossils [@molecularClockCalibration].
+
 ## Codon Usage Bias
 
 The genetic code is degenerate: most amino acids are encoded by 2–6 synonymous

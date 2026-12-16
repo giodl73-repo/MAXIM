@@ -50,6 +50,8 @@ updated: null
 
 ## Part 1: Topological Data Analysis (TDA)
 
+Persistent homology follows classes through a nested sequence of complexes. A class’s lifetime is measured relative to that filtration [@edelsbrunnerPersistence].
+
 ### The Core Problem
 
 ```

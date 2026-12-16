@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/graph-algorithms/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/graph-algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -34,39 +37,7 @@ chain — representation fixes the cost model, traversal is the primitive every
 later algorithm specializes, and the complexity cliff between P and NP-hard cuts
 the whole field in two.
 
-```
-  graph-algorithms/ : REPRESENTATION -> TRAVERSAL -> POLYNOMIAL CORE -> THE CLIFF -> ESCAPE HATCHES
-  ============================================================================================
-
-   01 REPRESENTATION          02 TRAVERSAL              03-05 POLYNOMIAL CORE
-   +------------------+       +------------------+      +-------------------------+
-   | adjacency list   |       | BFS  (layers)    |      | 03 shortest paths       |
-   | adjacency matrix |  -->  | DFS  (recursion) | -->  |    Dijkstra/B-F/F-W/A*  |
-   | edge list / CSR  |       | topo sort (DAG)  |      | 04 spanning trees       |
-   | directed/weighted|       | components/cycle |      |    Prim/Kruskal/UF      |
-   +------------------+       +------------------+      | 05 connectivity         |
-        |  fixes V,E              | O(V+E) frontier     |    SCC/bridges/2-SAT    |
-        |  cost model             | for both BFS/DFS    +-------------------------+
-        v                         v                              |  all P-time
-   "every bound below       "every algorithm below               v
-    is stated in V and E"    is a decorated DFS/BFS"     ==================================
-                                                          THE CLIFF (P vs NP-hard)
-                                                          ==================================
-                                                          06 MAX-FLOW / MATCHING  (still P)
-                                                             max-flow = min-cut; LP dual
-                                                                |  reduction frontier
-                                                                v
-                                                          07 NP-HARD GRAPHS
-                                                             TSP, vertex cover, coloring,
-                                                             clique, independent set
-                                                                |  no poly algo (unless P=NP)
-                                                    +-----------+-----------+
-                                                    v                       v
-                                          08 SPECTRAL & RANDOM    09 PLANARITY & STRUCTURE
-                                          Laplacian, PageRank,    Euler V-E+F=2, minors,
-                                          random walks, expanders treewidth, embeddings
-                                          (linear-algebra escape) (structural escape)
-```
+Start with graph representation to establish the cost model, then study breadth-first search, depth-first search, and topological ordering. These lead into shortest paths, spanning trees, connectivity, and flow. NP-hard problems introduce reductions and approximation, while spectral methods and planarity offer different ways to exploit structure.
 
 **Read this left to right as a dependency chain.** You cannot state a bound
 without a representation (`01`). Every algorithm in `03`–`07` is a traversal
@@ -80,35 +51,37 @@ or exploit structure.
 ## The Five Strata
 
 ```
-+--------------------------------------------------------------------------+
+┼──────────────────────────────────────────────────────────────────────────┼
 | STRATUM 0 — REPRESENTATION (01)                                          |
 |   How V vertices and E edges live in memory. Determines whether an       |
 |   edge-existence query is O(1) (matrix) or O(deg v) (list), and whether  |
 |   you pay O(V^2) or O(V+E) space. EVERY bound below is quoted in V, E.   |
-+--------------------------------------------------------------------------+
+┼──────────────────────────────────────────────────────────────────────────┼
 | STRATUM 1 — TRAVERSAL (02)                                               |
 |   BFS and DFS, both O(V+E) on an adjacency list. Topological sort,       |
 |   connected components, cycle detection are all DFS/BFS with one extra   |
 |   array. This is the universal primitive.                               |
-+--------------------------------------------------------------------------+
+┼──────────────────────────────────────────────────────────────────────────┼
 | STRATUM 2 — POLYNOMIAL CORE (03, 04, 05)                                 |
 |   Shortest paths, minimum spanning trees, strong connectivity. All       |
 |   solvable in low-degree polynomial time. The "solved" part of the field.|
-+--------------------------------------------------------------------------+
+┼──────────────────────────────────────────────────────────────────────────┼
 | STRATUM 3 — FLOW: THE LP BRIDGE (06)                                     |
 |   Max-flow/min-cut and bipartite matching. Still polynomial, but it is   |
 |   the linear-programming dual frontier — the last big P-time conquest    |
 |   and the gateway to operations-research/.                              |
-+--------------------------------------------------------------------------+
+┼──────────────────────────────────────────────────────────────────────────┼
 | STRATUM 4 — THE HARD SIDE (07, 08, 09)                                   |
 |   NP-hard graph problems (07) and the two ways around them: spectral     |
 |   relaxation (08) and structural parameterization (09).                 |
-+--------------------------------------------------------------------------+
+┼──────────────────────────────────────────────────────────────────────────┼
 ```
 
 ---
 
 ## The One Table That Orients Everything
+
+Pick the shortest-path algorithm after checking the weight and structure assumptions. Breadth-first search gives minimum edge counts, while directed acyclic graphs admit a topological-order algorithm even with negative weights [@ericksonAlgorithms, Shortest Paths].
 
 The single most common mistake is misquoting a
 bound or forgetting a precondition. Here is the canonical reference — memorize
@@ -164,32 +137,7 @@ to `operations-research/02-DUALITY.md` and `04-NETWORK-FLOWS.md`.
 
 ## How the Files Chain
 
-```
-        01 REPRESENTATION
-              |  (fixes the cost model in V, E)
-              v
-        02 TRAVERSAL  ----------------+-----------------+
-         BFS / DFS / topo             |                 |
-              |                       |                 |
-   +----------+----------+            |                 |
-   v          v          v            v                 v
-  03 SHORTEST 04 MST    05 STRONG    06 FLOW           (DFS is the
-  PATHS       Prim/     CONNECTIVITY  max-flow          engine inside
-  Dijkstra    Kruskal   SCC/bridges   = min-cut         05's low-link
-  Bellman-F   union-    2-SAT         matching          and 09's planar
-  Floyd-W     find                     |                test)
-   |                                    | reduction
-   |  (all polynomial)                  v
-   +------------------------------> 07 NP-HARD GRAPHS
-                                     TSP/cover/coloring/clique
-                                        |
-                              +---------+---------+
-                              v                   v
-                       08 SPECTRAL          09 PLANARITY
-                       & RANDOM             & STRUCTURE
-                       (relax to            (exploit
-                        linear algebra)      structure)
-```
+Read representation and traversal first. Then choose the shortest-path, spanning-tree, connectivity, or flow guide for the problem at hand. The remaining guides cover NP-hard graph problems, spectral methods, and planarity.
 
 ---
 

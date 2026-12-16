@@ -298,6 +298,8 @@ whether the system degrades gracefully or collapses catastrophically.*
 
 ## Reading This Volume
 
+A trophic budget follows energy through producers and consumers. Matter can cycle through the system while energy is transferred and dissipated [@openstaxEcoEnergy].
+
 Each directory in NW-IV is a different zoom level of the same systems story.
 Read them in any order, but understand what each one foregrounds:
 

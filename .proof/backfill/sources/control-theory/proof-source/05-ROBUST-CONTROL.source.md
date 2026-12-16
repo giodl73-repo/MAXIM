@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ROBUST-CONTROL.md or promote .proof/backfill/sources/control-theory/proof-source/05-ROBUST-CONTROL.source.md after review"
 proof_original: "05-ROBUST-CONTROL.md"
+proof_repair_command: "proof backfill 05-ROBUST-CONTROL.md --output-source .proof/backfill/sources/control-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -117,6 +120,8 @@ EXAMPLE — Aircraft pitch axis:
 ---
 
 ## Small Gain Theorem
+
+A well-posed feedback interconnection of two finite-gain stable systems is finite-gain stable if the product of their gains, measured in the same signal norm, is strictly less than one [@dahleh-small-gain, section 20.6].
 
 ### Statement and Derivation
 

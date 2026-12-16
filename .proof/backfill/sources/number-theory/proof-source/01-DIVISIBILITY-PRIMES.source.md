@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-DIVISIBILITY-PRIMES.md or promote .proof/backfill/sources/number-theory/proof-source/01-DIVISIBILITY-PRIMES.source.md after review"
 proof_original: "01-DIVISIBILITY-PRIMES.md"
+proof_repair_command: "proof backfill 01-DIVISIBILITY-PRIMES.md --output-source .proof/backfill/sources/number-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -106,6 +109,8 @@ Application: Find modular inverse of a mod n.
 ---
 
 ## GCD, LCM, and Bezout
+
+Bézout’s identity expresses the greatest common divisor of two integers as an integer linear combination of them [@steinElementaryNumberTheory].
 
 ### Key Properties
 

@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: Metaphysics Landscape
 
+Contemporary metaphysics includes questions about what exists and about the nature of modality, time, and persistence [@phil-sep-metaphysics].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                         METAPHYSICS                                      │

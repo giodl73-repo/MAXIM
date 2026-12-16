@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Affinity describes how readily a drug binds a receptor, while intrinsic efficacy describes how strongly the bound drug activates it [@pharmacology-source-01].
+
 Receptor theory is the mathematical and mechanistic framework for how drugs interact with their molecular targets. It predicts drug effect from concentration and provides the language for comparing drugs.
 
 ```

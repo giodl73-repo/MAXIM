@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Gearing changes the effective inertia of a motor rotor as seen at the joint [@robotics-source-02].
+
 Actuators are where computation meets physics. Every joint torque from the controller
 must be physically produced by a motor, drive, and transmission. The choice of actuator
 determines what the robot can do.

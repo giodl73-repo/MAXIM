@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-RIVER-ECOLOGY.md or promote .proof/backfill/sources/freshwater-biology/proof-source/02-RIVER-ECOLOGY.source.md after review"
 proof_original: "02-RIVER-ECOLOGY.md"
+proof_repair_command: "proof backfill 02-RIVER-ECOLOGY.md --output-source .proof/backfill/sources/freshwater-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ RIVER ECOLOGY — THREE DIMENSIONS
 ---
 
 ## Section 1 — River Continuum Concept (Vannote et al. 1980)
+
+The river continuum concept links changes in stream communities and resource use to physical gradients from headwaters downstream [@vannote-river-continuum].
 
 The RCC is the most influential theoretical framework in stream ecology. Its central claim: communities in streams are predictably structured by longitudinal gradients in physical conditions.
 

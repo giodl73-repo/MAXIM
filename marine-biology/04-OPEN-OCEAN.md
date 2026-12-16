@@ -71,6 +71,8 @@ DEEP OCEAN — long-term carbon storage
 
 ## Primary Production: Rates and Limiting Factors
 
+Low nitrogen supply often limits productivity in low-latitude surface waters, while low iron availability can limit productivity in some nutrient-rich upwelling regions [@marbio-nutrient-limits].
+
 ```
 GLOBAL OCEAN PRIMARY PRODUCTION
 =================================

@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 109,
+      "line": 111,
       "heading_context": "### Continuous Images",
       "confidence": "candidate",
       "text": "THEOREM: If f: X → Y is continuous and X is compact, then f(X) is compact.\n  Proof: Let {Vα} cover f(X). Then {f^{-1}(Vα)} covers X.\n  Finite subcover: f^{-1}(Vα₁),...,f^{-1}(Vαₙ). → Vα₁,...,Vαₙ cover f(X). □\n\nCOROLLARIES:\n  Extreme Value Theorem: If f: X → R is continuous and X is compact,\n    then f attains its maximum and minimum.\n    (f(X) is compact → closed + bounded → has sup and inf, attained.)\n\n  Uniform Continuity: If f: X → Y with X compact metric, then f is uniformly continuous.\n    (Key in Riemann integration: any continuous function on [a,b] is integrable.)",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 125,
+      "line": 127,
       "heading_context": "### Compact + Hausdorff = Very Nice",
       "confidence": "candidate",
       "text": "In a compact Hausdorff space:\n  Every closed subset is compact.\n  Every compact subset is closed.\n  Normal: disjoint closed sets have disjoint open neighborhoods. (T₄)\n  Continuous bijection → homeomorphism.\n    (Proof: closed → compact → image closed → f^{-1} continuous.)\n\n  The category of compact Hausdorff spaces is particularly well-behaved:\n  Stone-Čech compactification: every Tychonoff (T₃.₅) space X embeds in\n    a compact Hausdorff space βX, the Stone-Čech compactification.\n    βX is characterized by: every bounded continuous f: X→R extends to βX.",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 177,
+      "line": 179,
       "heading_context": "### Arzelà-Ascoli Theorem",
       "confidence": "candidate",
       "text": "THEOREM: A subset F ⊆ C([a,b]) is compact (in the sup metric) iff:\n  (1) F is uniformly bounded: ∃M: |f(x)| ≤ M for all f ∈ F, x ∈ [a,b].\n  (2) F is equicontinuous: ∀ε>0 ∃δ>0: |x-y|<δ → |f(x)-f(y)|<ε for all f ∈ F.\n\nWHY EQUICONTINUITY?\n  In infinite dimensions, closed + bounded ≠ compact.\n  Equicontinuity replaces \"bounded\" as the key extra condition.\n  Uniform bound gives pointwise compactness; equicontinuity gives no \"wild oscillations.\"\n\nAPPLICATIONS:\n  Existence proofs in ODEs and PDEs.\n  Schauder fixed-point theorem (compact convex operator has fixed point).\n  Compactness of solution sets.\n\nDIAGONALIZATION ARGUMENT:\n  Proof: Take a sequence (fₙ) in F. Choose a dense subset {rₖ} ⊆ [a,b].\n  Since (fₙ(r₁)) is bounded: has convergent subsequence fₙ₁.\n  From (fₙ₁(r₂)) bounded: extract fₙ₂.\n  Diagonal: fₙₙ converges at every rₖ.\n  Equicontinuity → uniformly Cauchy everywhere → uniform limit exists. □",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 202,
+      "line": 204,
       "heading_context": "### Compact Operators",
       "confidence": "candidate",
       "text": "COMPACT OPERATOR T: B(X, Y) (between Banach spaces):\n  T is compact if T maps bounded sets to precompact sets.\n  Equivalently: every bounded sequence (xₙ) has a subsequence with (Txₙ) convergent.\n\nFINITE-RANK OPERATORS are compact.\nLIMIT OF COMPACT OPERATORS is compact.\n\nSPECTRAL THEORY:\n  If T: H → H is a compact self-adjoint operator on Hilbert space:\n  H has an orthonormal basis of eigenvectors.\n  Eigenvalues accumulate only at 0.\n  This is the Hilbert-Schmidt theorem — infinite-dimensional analogue of diagonalization.\n\nFREDHOLM THEORY:\n  If K is compact: I-K has finite-dimensional kernel and cokernel.\n  \"Fredholm alternative\": either Kx = y has a unique solution, or Kx = 0 has nonzero solutions.\n  Used in: integral equations, elliptic PDEs.",

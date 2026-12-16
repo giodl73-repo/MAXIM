@@ -4,7 +4,7 @@
   "registry_id": "maxim-medicine-source-corpus",
   "fletches": [
     {
-      "id": "maxim.medicine.source-corpus.pebble",
+      "id": "maxim.medicine.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-medicine-source-corpus",
+          "to": "maxim.medicine.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-source-corpus.json",
             "module": "medicine",
+            "guide": "medicine/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.medicine.antibiotics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "medicine",
+            "guide": "medicine/01-ANTIBIOTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.medicine.antivirals-vaccines.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "medicine",
+            "guide": "medicine/02-ANTIVIRALS-VACCINES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.medicine.cardiovascular-drugs.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "medicine",
+            "guide": "medicine/03-CARDIOVASCULAR-DRUGS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.medicine.cns-drugs.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "medicine",
+            "guide": "medicine/04-CNS-DRUGS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.medicine.endocrine-metabolic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "medicine",
+            "guide": "medicine/05-ENDOCRINE-METABOLIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.medicine.cancer-drugs.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "medicine",
+            "guide": "medicine/06-CANCER-DRUGS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.medicine.immunomodulators.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "medicine",
+            "guide": "medicine/07-IMMUNOMODULATORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.medicine.respiratory-gi.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "medicine",
+            "guide": "medicine/08-RESPIRATORY-GI.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.medicine.anesthesia-surgery.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "medicine",
+            "guide": "medicine/09-ANESTHESIA-SURGERY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.medicine.diagnostics-imaging.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "medicine",
+            "guide": "medicine/10-DIAGNOSTICS-IMAGING.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "medicine",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.medicine.overview.pebble",
+      "id": "maxim.medicine.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.overview.view",
+          "to": "maxim.medicine.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-overview.json",
-            "module": "medicine",
+            "guide": "medicine/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.antibiotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/01-ANTIBIOTICS.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.medicine.antibiotics.pebble",
+      "id": "maxim.medicine.antibiotics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.antibiotics.view",
+          "to": "maxim.medicine.antibiotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-antibiotics.json",
-            "module": "medicine",
+            "guide": "medicine/01-ANTIBIOTICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-antibiotics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.antivirals-vaccines.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/02-ANTIVIRALS-VACCINES.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.medicine.antivirals-vaccines.pebble",
+      "id": "maxim.medicine.antivirals-vaccines.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.antivirals-vaccines.view",
+          "to": "maxim.medicine.antivirals-vaccines.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-antivirals-vaccines.json",
-            "module": "medicine",
+            "guide": "medicine/02-ANTIVIRALS-VACCINES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-antivirals-vaccines.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.cardiovascular-drugs.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/03-CARDIOVASCULAR-DRUGS.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.medicine.cardiovascular-drugs.pebble",
+      "id": "maxim.medicine.cardiovascular-drugs.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.cardiovascular-drugs.view",
+          "to": "maxim.medicine.cardiovascular-drugs.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-cardiovascular-drugs.json",
-            "module": "medicine",
+            "guide": "medicine/03-CARDIOVASCULAR-DRUGS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-cardiovascular-drugs.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.cns-drugs.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/04-CNS-DRUGS.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.medicine.cns-drugs.pebble",
+      "id": "maxim.medicine.cns-drugs.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.cns-drugs.view",
+          "to": "maxim.medicine.cns-drugs.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-cns-drugs.json",
-            "module": "medicine",
+            "guide": "medicine/04-CNS-DRUGS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-cns-drugs.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.endocrine-metabolic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/05-ENDOCRINE-METABOLIC.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.medicine.endocrine-metabolic.pebble",
+      "id": "maxim.medicine.endocrine-metabolic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.endocrine-metabolic.view",
+          "to": "maxim.medicine.endocrine-metabolic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-endocrine-metabolic.json",
-            "module": "medicine",
+            "guide": "medicine/05-ENDOCRINE-METABOLIC.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-endocrine-metabolic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.cancer-drugs.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/06-CANCER-DRUGS.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.medicine.cancer-drugs.pebble",
+      "id": "maxim.medicine.cancer-drugs.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.cancer-drugs.view",
+          "to": "maxim.medicine.cancer-drugs.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-cancer-drugs.json",
-            "module": "medicine",
+            "guide": "medicine/06-CANCER-DRUGS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-cancer-drugs.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.immunomodulators.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/07-IMMUNOMODULATORS.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.medicine.immunomodulators.pebble",
+      "id": "maxim.medicine.immunomodulators.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.immunomodulators.view",
+          "to": "maxim.medicine.immunomodulators.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-immunomodulators.json",
-            "module": "medicine",
+            "guide": "medicine/07-IMMUNOMODULATORS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-immunomodulators.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.respiratory-gi.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/08-RESPIRATORY-GI.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.medicine.respiratory-gi.pebble",
+      "id": "maxim.medicine.respiratory-gi.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.respiratory-gi.view",
+          "to": "maxim.medicine.respiratory-gi.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-respiratory-gi.json",
-            "module": "medicine",
+            "guide": "medicine/08-RESPIRATORY-GI.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-respiratory-gi.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.anesthesia-surgery.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/09-ANESTHESIA-SURGERY.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.medicine.anesthesia-surgery.pebble",
+      "id": "maxim.medicine.anesthesia-surgery.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.anesthesia-surgery.view",
+          "to": "maxim.medicine.anesthesia-surgery.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-anesthesia-surgery.json",
-            "module": "medicine",
+            "guide": "medicine/09-ANESTHESIA-SURGERY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-anesthesia-surgery.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.source-corpus.pebble",
+          "to": "maxim.medicine.diagnostics-imaging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "medicine",
             "guide": "medicine/10-DIAGNOSTICS-IMAGING.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.medicine.diagnostics-imaging.pebble",
+      "id": "maxim.medicine.diagnostics-imaging.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.medicine.diagnostics-imaging.view",
+          "to": "maxim.medicine.diagnostics-imaging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-medicine-diagnostics-imaging.json",
-            "module": "medicine",
+            "guide": "medicine/10-DIAGNOSTICS-IMAGING.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-medicine-diagnostics-imaging.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

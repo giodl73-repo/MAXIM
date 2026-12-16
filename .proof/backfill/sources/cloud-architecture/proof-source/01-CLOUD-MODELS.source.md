@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CLOUD-MODELS.md or promote .proof/backfill/sources/cloud-architecture/proof-source/01-CLOUD-MODELS.source.md after review"
 proof_original: "01-CLOUD-MODELS.md"
+proof_repair_command: "proof backfill 01-CLOUD-MODELS.md --output-source .proof/backfill/sources/cloud-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ CLOUD SERVICE MODEL SPECTRUM
 ---
 
 ## Shared Responsibility Model
+
+In Microsoft’s model, customers remain responsible for their data, accounts, and identities across IaaS, PaaS, and SaaS. Responsibility for the operating system shifts from the customer in IaaS to Microsoft in PaaS and SaaS [@azure-shared-responsibility].
 
 The shared responsibility model defines who is accountable for security at each layer. In many security breaches, the root cause is the customer's failure to meet their responsibilities (misconfiguration, unpatched code, weak credentials).
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PHOTOSYNTHESIS-AND-CARBON.md or promote .proof/backfill/sources/biochemistry/proof-source/08-PHOTOSYNTHESIS-AND-CARBON.source.md after review"
 proof_original: "08-PHOTOSYNTHESIS-AND-CARBON.md"
+proof_repair_command: "proof backfill 08-PHOTOSYNTHESIS-AND-CARBON.md --output-source .proof/backfill/sources/biochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: biochemistry/08-PHOTOSYNTHESIS-AND-CARBON.md
 canonical_path: biochemistry/08-PHOTOSYNTHESIS-AND-CARBON.md
-backsource_ids: [proof-backfill:biochemistry:08-photosynthesis-and-carbon, git-history:biochemistry:08-photosynthesis]
+backsource_ids: [proof-backfill:biochemistry:08-photosynthesis-and-carbon, git-history:biochemistry:08-photosynthesis-and-carbon]
 concepts: [photosynthesis, light reactions, Calvin cycle, carbon fixation, C4, CAM, RuBisCO]
 root_concepts: [photosynthesis]
 index_roles: [guide]
@@ -78,6 +81,8 @@ instead of by burning fuel.
 ---
 
 ## The Light Reactions — Photons to Currency
+
+Light-dependent reactions make ATP and NADPH, which provide energy and reducing power for carbon fixation [@openstax-bio2e-8-2-the-light-dependent-reactions-of-photosynthesis].
 
 Light reactions happen in the **thylakoid membrane** of the chloroplast. Two
 **photosystems** (PSII and PSI) absorb light via chlorophyll, boosting electrons to

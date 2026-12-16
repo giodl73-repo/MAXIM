@@ -56,6 +56,8 @@ COGNITIVE CONSEQUENCE DEBATE:
 
 ## Method of Loci (Memory Palace)
 
+The method of loci associates items with distinct places on a familiar route so that mentally revisiting the route cues recall [@oral-dresler-loci].
+
 ### Origin and Classical Elaboration
 
 The method of loci (loci = plural of locus, Latin "place") is the oldest documented Western mnemonic technique. Its origin story:

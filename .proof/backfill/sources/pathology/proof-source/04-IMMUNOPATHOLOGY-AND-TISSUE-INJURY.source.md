@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-IMMUNOPATHOLOGY-AND-TISSUE-INJURY.md or promote .proof/backfill/sources/pathology/proof-source/04-IMMUNOPATHOLOGY-AND-TISSUE-INJURY.source.md after review"
 proof_original: "04-IMMUNOPATHOLOGY-AND-TISSUE-INJURY.md"
+proof_repair_command: "proof backfill 04-IMMUNOPATHOLOGY-AND-TISSUE-INJURY.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/04-IMMUNOPATHOLOGY-AND-TISSUE-INJURY.md
 canonical_path: pathology/04-IMMUNOPATHOLOGY-AND-TISSUE-INJURY.md
-backsource_ids: [proof-backfill:pathology:04-immunopathology-and-tissue-injury]
+backsource_ids: [proof-backfill:pathology:04-immunopathology-and-tissue-injury, git-history:pathology:04-immunopathology-and-tissue-injury]
 concepts: [hypersensitivity, autoimmunity, transplant-rejection, immunodeficiency-lesion, amyloid-deposition]
 root_concepts: [immunopathology]
 index_roles: [guide, root-concept]
@@ -60,6 +63,8 @@ and immune-cell biology is `immunology/`.*
 ---
 
 ## The Big Picture: Immunopathology Is Friendly Fire — a Defense System Injuring Its Own Host
+
+Type I hypersensitivity involves IgE, while type IV hypersensitivity is mediated by T cells [@pathology-source-04].
 
 The novice mental model is "the immune system fights infection; sometimes it's weak." The
 expert model is that the immune system is a **powerful weapons platform** whose whole job is to

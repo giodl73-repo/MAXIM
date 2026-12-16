@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-MANAGERIAL-ACCOUNTING.md or promote .proof/backfill/sources/accounting/proof-source/07-MANAGERIAL-ACCOUNTING.source.md after review"
 proof_original: "07-MANAGERIAL-ACCOUNTING.md"
+proof_repair_command: "proof backfill 07-MANAGERIAL-ACCOUNTING.md --output-source .proof/backfill/sources/accounting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Managerial Accounting — Decisions, Budgets, Variances
 
 ## The Big Picture
+
+Managerial accounting provides financial and operational information to
+internal decision makers for planning, control, and evaluation
+[@openstaxManagerialAccounting, §1.2].
 
 Managerial accounting is the **forward-looking, internal** discipline that turns the cost
 data of file 06 into plans (budgets), control (variance analysis), internal pricing

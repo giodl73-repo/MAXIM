@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-FORGING.md or promote .proof/backfill/sources/metalworking/proof-source/03-FORGING.source.md after review"
 proof_original: "03-FORGING.md"
+proof_repair_command: "proof backfill 03-FORGING.md --output-source .proof/backfill/sources/metalworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ WHY FORGING BEATS CASTING FOR CRITICAL APPLICATIONS:
 ---
 
 ## Temperature Regimes
+
+Forging processes can deform metal in the hot or cold condition, depending on the workpiece and the process [@metal-fia-forging].
 
 ### Hot Forging
 

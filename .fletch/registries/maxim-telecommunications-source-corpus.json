@@ -4,7 +4,7 @@
   "registry_id": "maxim-telecommunications-source-corpus",
   "fletches": [
     {
-      "id": "maxim.telecommunications.source-corpus.pebble",
+      "id": "maxim.telecommunications.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-telecommunications-source-corpus",
+          "to": "maxim.telecommunications.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-source-corpus.json",
             "module": "telecommunications",
+            "guide": "telecommunications/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.telecommunications.electromagnetic-spectrum.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "telecommunications",
+            "guide": "telecommunications/01-ELECTROMAGNETIC-SPECTRUM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.telecommunications.modulation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "telecommunications",
+            "guide": "telecommunications/02-MODULATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.telecommunications.radio-broadcasting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "telecommunications",
+            "guide": "telecommunications/03-RADIO-BROADCASTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.telecommunications.cellular-networks.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "telecommunications",
+            "guide": "telecommunications/04-CELLULAR-NETWORKS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.telecommunications.satellite-communications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "telecommunications",
+            "guide": "telecommunications/05-SATELLITE-COMMUNICATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.telecommunications.optical-communications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "telecommunications",
+            "guide": "telecommunications/06-OPTICAL-COMMUNICATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.telecommunications.internet-backbone.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "telecommunications",
+            "guide": "telecommunications/07-INTERNET-BACKBONE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.telecommunications.wireless-standards.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "telecommunications",
+            "guide": "telecommunications/08-WIRELESS-STANDARDS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.telecommunications.channel-coding.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "telecommunications",
+            "guide": "telecommunications/09-CHANNEL-CODING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.telecommunications.security-spectrum.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "telecommunications",
+            "guide": "telecommunications/10-SECURITY-SPECTRUM.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "telecommunications",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.overview.pebble",
+      "id": "maxim.telecommunications.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.overview.view",
+          "to": "maxim.telecommunications.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-overview.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.electromagnetic-spectrum.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/01-ELECTROMAGNETIC-SPECTRUM.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.electromagnetic-spectrum.pebble",
+      "id": "maxim.telecommunications.electromagnetic-spectrum.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.electromagnetic-spectrum.view",
+          "to": "maxim.telecommunications.electromagnetic-spectrum.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-electromagnetic-spectrum.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/01-ELECTROMAGNETIC-SPECTRUM.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-electromagnetic-spectrum.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.modulation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/02-MODULATION.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.modulation.pebble",
+      "id": "maxim.telecommunications.modulation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.modulation.view",
+          "to": "maxim.telecommunications.modulation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-modulation.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/02-MODULATION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-modulation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.radio-broadcasting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/03-RADIO-BROADCASTING.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.radio-broadcasting.pebble",
+      "id": "maxim.telecommunications.radio-broadcasting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.radio-broadcasting.view",
+          "to": "maxim.telecommunications.radio-broadcasting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-radio-broadcasting.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/03-RADIO-BROADCASTING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-radio-broadcasting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.cellular-networks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/04-CELLULAR-NETWORKS.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.cellular-networks.pebble",
+      "id": "maxim.telecommunications.cellular-networks.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.cellular-networks.view",
+          "to": "maxim.telecommunications.cellular-networks.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-cellular-networks.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/04-CELLULAR-NETWORKS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-cellular-networks.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.satellite-communications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/05-SATELLITE-COMMUNICATIONS.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.satellite-communications.pebble",
+      "id": "maxim.telecommunications.satellite-communications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.satellite-communications.view",
+          "to": "maxim.telecommunications.satellite-communications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-satellite-communications.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/05-SATELLITE-COMMUNICATIONS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-satellite-communications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.optical-communications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/06-OPTICAL-COMMUNICATIONS.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.optical-communications.pebble",
+      "id": "maxim.telecommunications.optical-communications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.optical-communications.view",
+          "to": "maxim.telecommunications.optical-communications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-optical-communications.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/06-OPTICAL-COMMUNICATIONS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-optical-communications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.internet-backbone.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/07-INTERNET-BACKBONE.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.internet-backbone.pebble",
+      "id": "maxim.telecommunications.internet-backbone.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.internet-backbone.view",
+          "to": "maxim.telecommunications.internet-backbone.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-internet-backbone.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/07-INTERNET-BACKBONE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-internet-backbone.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.wireless-standards.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/08-WIRELESS-STANDARDS.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.wireless-standards.pebble",
+      "id": "maxim.telecommunications.wireless-standards.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.wireless-standards.view",
+          "to": "maxim.telecommunications.wireless-standards.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-wireless-standards.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/08-WIRELESS-STANDARDS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-wireless-standards.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.channel-coding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/09-CHANNEL-CODING.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.channel-coding.pebble",
+      "id": "maxim.telecommunications.channel-coding.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.channel-coding.view",
+          "to": "maxim.telecommunications.channel-coding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-channel-coding.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/09-CHANNEL-CODING.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-channel-coding.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.source-corpus.pebble",
+          "to": "maxim.telecommunications.security-spectrum.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "telecommunications",
             "guide": "telecommunications/10-SECURITY-SPECTRUM.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.telecommunications.security-spectrum.pebble",
+      "id": "maxim.telecommunications.security-spectrum.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.telecommunications.security-spectrum.view",
+          "to": "maxim.telecommunications.security-spectrum.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "telecommunications",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.telecommunications.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-telecommunications-security-spectrum.json",
-            "module": "telecommunications",
+            "guide": "telecommunications/10-SECURITY-SPECTRUM.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-telecommunications-security-spectrum.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

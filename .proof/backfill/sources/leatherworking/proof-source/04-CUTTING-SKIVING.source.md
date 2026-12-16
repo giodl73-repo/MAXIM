@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CUTTING-SKIVING.md or promote .proof/backfill/sources/leatherworking/proof-source/04-CUTTING-SKIVING.source.md after review"
 proof_original: "04-CUTTING-SKIVING.md"
+proof_repair_command: "proof backfill 04-CUTTING-SKIVING.md --output-source .proof/backfill/sources/leatherworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -179,6 +182,8 @@ ROLLING CUTTER + RULER:
 ---
 
 ## Skiving — Edge Thinning
+
+Skiving bevels the leather edge by shaving away material. Thinning overlapping edges reduces bulk where they join [@leather-govinfo-craft].
 
 Skiving is the process of reducing leather thickness at edges, folds, and seam areas. Critical for producing clean folds, reducing bulk at stitched edges, and creating professional-looking folded handles and bag edges.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Neutral alkali-metal atoms have one electron in their outermost s subshell [@pt-os-electronic].
+
 Group 1 is the most reactive column of metals. Each member has exactly **one valence electron**
 in an ns¹ configuration — one electron it desperately wants to lose.
 

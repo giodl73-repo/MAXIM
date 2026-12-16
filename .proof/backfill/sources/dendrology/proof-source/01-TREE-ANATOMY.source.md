@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-TREE-ANATOMY.md or promote .proof/backfill/sources/dendrology/proof-source/01-TREE-ANATOMY.source.md after review"
 proof_original: "01-TREE-ANATOMY.md"
+proof_repair_command: "proof backfill 01-TREE-ANATOMY.md --output-source .proof/backfill/sources/dendrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ TREE CROSS-SECTION — FULL TISSUE MAP
 ---
 
 ## Section 1 — The Vascular Cambium
+
+In woody stems, the vascular cambium produces secondary xylem toward the center and secondary phloem toward the outside [@openstaxPlantStems].
 
 The cambium is the primary engine of secondary growth (girth increase). It is a single meristematic cylinder producing new cells on both its inner and outer faces.
 

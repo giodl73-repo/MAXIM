@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SPECTRAL-ESTIMATION.md or promote .proof/backfill/sources/signal-processing/proof-source/07-SPECTRAL-ESTIMATION.source.md after review"
 proof_original: "07-SPECTRAL-ESTIMATION.md"
+proof_repair_command: "proof backfill 07-SPECTRAL-ESTIMATION.md --output-source .proof/backfill/sources/signal-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Spectral Estimation — A Layered Guide
 
 ## The Big Picture
+
+Welch's method estimates power spectral density by averaging modified periodograms from segments of the input [@signal-processing-source-07].
 
 Spectral estimation is the problem of estimating the PSD of a random process from a
 finite observed record. The fundamental challenge: you never have the true, infinite-length

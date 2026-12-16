@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Medieval Military Balance of Power
 
+After the Norman Conquest, castles in England served as centers of administration and local control [@military-history-source-02].
+
 ```
 +------------------------------------------------------------------+
 |              MEDIEVAL MILITARY TECHNOLOGY EVOLUTION              |

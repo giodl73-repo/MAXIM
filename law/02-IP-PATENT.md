@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: IP Landscape
 
+A U.S. patent gives its holder the right to exclude others from activities such as making, using, or selling the claimed invention [@law-uspto-patent].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                    INTELLECTUAL PROPERTY TAXONOMY                        │

@@ -204,6 +204,8 @@ RELATEDNESS FROM aDNA:
 
 ## XRF Compositional Analysis
 
+XRF identifies elements from their characteristic X-ray emissions. Corrosion or surface alteration can affect measurements, so the surface result does not automatically represent the bulk alloy [@historicEnglandTintagelXrf].
+
 **X-Ray Fluorescence (XRF)**: identifies and quantifies elements in artifacts by their characteristic X-ray emission (see mineralogy/09-MINERAL-IDENTIFICATION for physics).
 
 ```

@@ -39,9 +39,10 @@
       "translation/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-translation-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-translation-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-translation-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-translation-source-corpus.mdport.json",
+    "mdport_pack_sections": 137,
     "guide_packs": [
       ".mdport/packs/maxim-translation-overview.mdport.json",
       ".mdport/packs/maxim-translation-equivalence-problem.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-translation-machine-translation.mdport.json",
       ".mdport/packs/maxim-translation-bleu-nmt.mdport.json"
     ],
+    "guide_pack_sections": {
+      "translation/00-OVERVIEW.md": 9,
+      "translation/01-EQUIVALENCE-PROBLEM.md": 12,
+      "translation/02-HISTORY-TRANSLATION.md": 16,
+      "translation/03-BIBLE-TRANSLATION.md": 18,
+      "translation/04-LITERARY-TRANSLATION.md": 15,
+      "translation/05-NABOKOV.md": 12,
+      "translation/06-UNTRANSLATABILITY.md": 11,
+      "translation/07-INTERPRETATION.md": 13,
+      "translation/08-MACHINE-TRANSLATION.md": 17,
+      "translation/09-BLEU-NMT.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-translation-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

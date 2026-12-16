@@ -45,6 +45,8 @@ WORKFLOW: DESIGN TO CHIP
 
 ## CNC Coordinate Systems
 
+LinuxCNC distinguishes machine coordinates from work coordinate systems and uses `G54` through `G59.3` to select among nine work offsets [@mfg-linuxcnc-coordinates].
+
 ### Machine Coordinate System
 
 ```

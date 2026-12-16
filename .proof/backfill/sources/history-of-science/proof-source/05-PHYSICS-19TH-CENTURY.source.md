@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PHYSICS-19TH-CENTURY.md or promote .proof/backfill/sources/history-of-science/proof-source/05-PHYSICS-19TH-CENTURY.source.md after review"
 proof_original: "05-PHYSICS-19TH-CENTURY.md"
+proof_repair_command: "proof backfill 05-PHYSICS-19TH-CENTURY.md --output-source .proof/backfill/sources/history-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -263,6 +266,8 @@ radioactivity. Correct physics + wrong physical model = wrong result.
 ---
 
 ## Layer 2: Electromagnetism — Fields and the Unification of Light
+
+Maxwell's 1865 paper connected electromagnetic theory with light by comparing the calculated propagation speed of electromagnetic disturbances with measured values for light. The equations in modern vector form are a later presentation [@maxwell1865Field].
 
 ### Faraday — The Field Concept
 

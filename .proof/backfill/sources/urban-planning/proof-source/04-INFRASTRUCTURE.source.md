@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-INFRASTRUCTURE.md or promote .proof/backfill/sources/urban-planning/proof-source/04-INFRASTRUCTURE.source.md after review"
 proof_original: "04-INFRASTRUCTURE.md"
+proof_repair_command: "proof backfill 04-INFRASTRUCTURE.md --output-source .proof/backfill/sources/urban-planning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Urban Infrastructure Planning and Finance
 
 ## The Big Picture
+
+State revolving funds can provide below-market loans for public drinking water and wastewater infrastructure [@urban-planning-source-04].
 
 Urban infrastructure is the physical capital that makes cities function: water, sewer, roads, bridges, power, parks, fiber. It is long-lived (50-100 year design life), capital-intensive, politically difficult to fund, and almost always underfunded in operations and maintenance. The fundamental challenge: build cheaply now, pay dearly for maintenance later.
 

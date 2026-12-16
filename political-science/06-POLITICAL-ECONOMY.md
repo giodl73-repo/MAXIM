@@ -48,6 +48,8 @@ means holding economic and political logic simultaneously.
 
 ## Section 1: Trade Theory and Its Political Limits
 
+Comparative advantage depends on who can produce a good at lower opportunity cost [@ps-os-comparative].
+
 ### Classical and Neoclassical Trade Theory
 
 ```

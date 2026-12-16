@@ -85,6 +85,8 @@ Sea surface ──────────────────────�
 
 ## Horizontal Zonation
 
+The neritic zone encompasses ocean waters over the continental shelf. The oceanic zone extends beyond the shelf [@marbio-noaa-zones].
+
 Depth is not the only axis. Horizontal distance from shore structures marine biology:
 
 ```

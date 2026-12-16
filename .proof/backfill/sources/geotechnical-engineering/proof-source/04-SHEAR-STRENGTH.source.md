@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SHEAR-STRENGTH.md or promote .proof/backfill/sources/geotechnical-engineering/proof-source/04-SHEAR-STRENGTH.source.md after review"
 proof_original: "04-SHEAR-STRENGTH.md"
+proof_repair_command: "proof backfill 04-SHEAR-STRENGTH.md --output-source .proof/backfill/sources/geotechnical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Shear Strength: Mohr-Coulomb, Triaxial Tests, Critical State, Residual Strength
 
 ## The Big Picture
+
+Measured shear strength parameters can vary with the loading conditions, confinement, and density of the material [@fhwa-aggregate-strength].
 
 Soil fails in shear — not compression or tension. When you push soil to its limit (under a footing, inside a slope, behind a retaining wall), it mobilizes shearing resistance along a failure surface. Understanding what governs that resistance — and how it changes with drainage conditions and stress history — is the core of geotechnical strength analysis.
 

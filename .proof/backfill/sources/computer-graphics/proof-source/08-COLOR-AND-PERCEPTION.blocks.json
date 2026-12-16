@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 181,
+      "line": 185,
       "heading_context": "### Bit Depth and Banding",
       "confidence": "candidate",
       "text": "   8-bit  (256 levels/channel)  sRGB-encoded -> just enough for SDR; banding in smooth\n                                gradients if you do linear math then re-quantize to 8-bit\n   10-bit (1024 levels)         HDR10 displays; far less banding; Rec.2020 + PQ\n   16-bit half-float            HDR RENDER targets (the linear working buffer; values >1)\n   32-bit float                 depth, accumulation, GPGPU\n\n   BANDING: too few codes across a gradient -> visible steps. Mitigate with DITHER\n   (add sub-LSB noise before quantizing) -> trades banding for imperceptible noise.",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 204,
+      "line": 208,
       "heading_context": "## Layer 4: HDR and Tone Mapping",
       "confidence": "candidate",
       "text": "  HDR RENDERING:\n     shade in floating-point linear -> values can be 0 .. thousands (no clamping yet)\n\n  EXPOSURE:\n     scale by an exposure factor (like a camera's aperture/ISO) -> chooses what's\n     \"middle gray\" before compression (often auto-exposure from scene luminance)\n\n  TONE MAPPING:  map [0, inf) -> [0, 1] for the display (an S-curve, like film)\n\n     naive CLAMP:  min(x, 1)   -> highlights blow out to flat white (ugly)\n     Reinhard:     x / (1 + x) -> simple, desaturates highlights\n     filmic / ACES -> film-like S-curve; preserves highlight color & contrast (standard)\n\n     output       1 |        _____------  (ACES rolls off highlights gracefully)\n     (display)      |     _/\n                    |   /\n                  0 |_/______________ input radiance (linear, unbounded)",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 244,
+      "line": 248,
       "heading_context": "### Chromatic Adaptation and White Balance",
       "confidence": "candidate",
       "text": "  WHITE POINT: the chromaticity the pipeline treats as \"neutral white\".\n     D65  (~6500 K)  the sRGB / Rec.709 / Rec.2020 standard white (daylight)\n     D50  (~5000 K)  print / graphic-arts standard\n\n  CHROMATIC ADAPTATION: convert colors from one white point to another so neutrals\n  stay neutral. The standard method (Bradford transform) is a 3x3 matrix applied in\n  a cone-response (\"LMS\") space:\n\n     XYZ --M_Bradford--> LMS --scale by (dest white / src white)--> LMS' --inverse--> XYZ'\n\n  This is the rendering analogue of CAMERA WHITE BALANCE: re-neutralize the dominant\n  illuminant so the scene reads correctly.",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "ascii_table_candidate",
-      "line": 266,
+      "line": 270,
       "heading_context": "## Layer 5: The Full Color-Correct Pipeline",
       "confidence": "candidate",
       "text": "  ASSET (sRGB albedo)  --decode-->  LINEAR\n  ASSET (normal/rough) --as is-->   LINEAR (never encoded)\n                                       |\n                        all lighting math (BRDF, sum lights,        [04]\n                        blend, filter, mipmap, AA) IN LINEAR        [05]\n                                       |\n                                   HDR radiance (floating-point, unbounded)\n                                       |\n                                   exposure  (scene -> usable range)\n                                       |\n                                   tone map  (HDR -> display range; ACES filmic)\n                                       |\n                          +------------+------------+\n                          |                         |\n                      SDR display               HDR display\n                      encode sRGB               encode PQ/HLG, Rec.2020\n                      [0,1], 8-bit              absolute nits, 10-bit+",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "diagram_like",
-      "line": 299,
+      "line": 303,
       "heading_context": "## Worked Example: The Gamma-Space Averaging Bug",
       "confidence": "candidate",
       "text": "  WRONG (average in encoded/sRGB space):\n     result = (1.0 + 0.0) / 2 = 0.5 (sRGB)\n     decode to check perceived linear: 0.5^2.2 ~ 0.218 linear\n     -> the eye sees a gray that is only ~22% of full brightness: TOO DARK.\n        Edges look like they have a dark halo.\n\n  RIGHT (decode -> average -> encode):\n     decode: white 1.0 -> 1.0 linear ; black 0.0 -> 0.0 linear\n     average: (1.0 + 0.0)/2 = 0.5 LINEAR     (genuinely half the light: correct)\n     encode for display: 0.5^(1/2.2) ~ 0.73 sRGB\n     -> stored value 0.73, which the display decodes back to 0.5 linear. Proper mid-gray.\n\n  Difference: 0.73 vs 0.50 stored -> a very visible error. This is exactly why\n  AA edges, downscaled images, and alpha blends look dirty without linear handling.",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "chart_like",
-      "line": 360,
+      "line": 364,
       "heading_context": "### \"If I just store and display sRGB, why convert to linear at all?\"",
       "confidence": "candidate",
       "text": "### \"Gamma 2.2 vs sRGB — same thing?\"",

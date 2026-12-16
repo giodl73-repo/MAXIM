@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Behavior cloning is an imitation-learning approach that trains a robot policy from demonstrations [@robotics-source-00].
+
 Classical robotics = explicit models + hand-crafted controllers. AI robotics = learning
 from data + simulation. The frontier is merging both: learned models inside principled
 control frameworks.

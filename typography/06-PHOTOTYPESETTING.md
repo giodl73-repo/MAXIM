@@ -59,6 +59,8 @@ DIGITAL FRONT-END (1980s): Transition to PostScript
 
 ## Generation 1: Mechanical Phototypesetting (1950s)
 
+The Photon used negative images of letters stored on a glass disc. The disc was a reusable source for photographic exposure in place of a supply of cast sorts [@photonDisc].
+
 ### Why Phototypesetting at All?
 
 The driving force was the printing industry's shift to **offset lithography**. Traditional letterpress printing (raised type → ink → paper) required heavy metal formes. Offset lithography (image on flat plate → transfers via rubber blanket → paper) was cheaper, faster, and produced higher quality at scale — but it needed film negatives as the intermediate, not metal type.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-HEAT-PUMPS.md or promote .proof/backfill/sources/hvac/proof-source/05-HEAT-PUMPS.source.md after review"
 proof_original: "05-HEAT-PUMPS.md"
+proof_repair_command: "proof backfill 05-HEAT-PUMPS.md --output-source .proof/backfill/sources/hvac/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Heat Pumps
 
 ## The Big Picture
+
+Air-source heat pumps transfer heat between a building and the outdoor air. Ductless mini-splits can deliver that heating and cooling without a central duct system [@doe-heat-pump-savings].
 
 A heat pump is a refrigeration system with a reversing valve. In cooling mode it's an
 air conditioner. In heating mode it runs the refrigerant cycle backwards — extracting

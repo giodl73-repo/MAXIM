@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Fringing reefs grow close to shore, barrier reefs are separated from land by a lagoon, and atolls form rings around lagoons [@noaa-reef-types].
+
 A reef is a carbonate structure built by organisms faster than it is destroyed by physical and biological erosion. The key insight: reefs are not passive rock — they are dynamic accretion systems in near-equilibrium. Remove the animals and the reef erodes away within decades.
 
 ```

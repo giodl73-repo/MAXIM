@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+A sidewalk serves people moving along the street and people using
+adjacent buildings or street amenities. A clear walking zone helps keep
+these activities compatible.
+[@nactoSidewalkDesign].
+
 No building exists in isolation. Every building is simultaneously a private artifact (serving its program and client) and a public artifact (contributing to or degrading the city around it). Urban architecture is the discipline of managing both dimensions at once.
 
 ```

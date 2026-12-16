@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/economic-history/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/economic-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -117,6 +120,8 @@ Controversy: Critics said the counterfactual was too clean.
 ---
 
 ## Key Datasets
+
+The Maddison Project Database 2023 release includes historical GDP per capita and population estimates for 169 countries and aggregate regions, with the latest observations in 2022. The starting date varies by series [@maddison-project-2023].
 
 ### Maddison Project (GDP Estimates)
 

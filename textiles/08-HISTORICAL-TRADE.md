@@ -21,6 +21,8 @@ updated: null
 
 ## Silk Road, Cotton Slavery, Wool and Medieval Europe — Cloth as Economic Engine
 
+Indian textiles circulated widely in East and Southeast Asian trade for centuries [@textiles-source-08].
+
 ```
 TEXTILE TRADE GEOGRAPHY AND TIMELINE
 

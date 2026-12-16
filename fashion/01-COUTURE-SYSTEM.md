@@ -47,6 +47,8 @@ updated: null
 
 ## History of Haute Couture
 
+Charles Frederick Worth and Otto Bobergh opened their Paris shop in 1858. Worth showed finished designs on live models so customers could select a design for their own order [@met-worth-walking-dress].
+
 ### Charles Frederick Worth: The Invention of the System
 
 ```

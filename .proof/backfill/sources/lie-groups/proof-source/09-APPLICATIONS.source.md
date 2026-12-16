@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-APPLICATIONS.md or promote .proof/backfill/sources/lie-groups/proof-source/09-APPLICATIONS.source.md after review"
 proof_original: "09-APPLICATIONS.md"
+proof_repair_command: "proof backfill 09-APPLICATIONS.md --output-source .proof/backfill/sources/lie-groups/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ analysis, machine learning on geometric data, robotics, and computer vision.
 ---
 
 ## Fourier Analysis on Groups (Peter-Weyl as Generalized Fourier)
+
+For a compact matrix group, the matrix coefficients of finite-dimensional representations are dense in the continuous complex-valued functions in the uniform norm [@lie-cap-peter-weyl].
 
 Classical Fourier analysis on R or S^1 generalizes to any locally compact group via
 representation theory. The Peter-Weyl theorem (03-REPRESENTATIONS.md) is the compact group

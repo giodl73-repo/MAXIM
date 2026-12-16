@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+U.S. EPA programs address high-impact HFC refrigerants through production and consumption limits, reclamation and emissions management, and sector-specific technology transitions [@epa-refrigerant-programs].
+
 Refrigerant selection is driven by three competing concerns: thermodynamic performance,
 safety (flammability/toxicity), and environmental impact (ozone depletion and climate).
 The industry has been forced through three major transitions in 40 years, with a fourth

@@ -54,6 +54,8 @@ behavior. This requires versioning data, not just code.
 
 ## Experiment Tracking
 
+MLflow Tracking records experiment runs with parameters, metrics, and output artifacts. Comparing these records lets a reader connect a result to the configuration that produced it [@mlflow-tracking].
+
 ### Why Tracking Matters
 
 Without tracking, ML experiments are ephemeral. You run 50 variants of a model,

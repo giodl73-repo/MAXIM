@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ECOLOGY-NICHES.md or promote .proof/backfill/sources/zoology/proof-source/08-ECOLOGY-NICHES.source.md after review"
 proof_original: "08-ECOLOGY-NICHES.md"
+proof_repair_command: "proof backfill 08-ECOLOGY-NICHES.md --output-source .proof/backfill/sources/zoology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Ecology, Niches, and Trophic Roles
 
 ## The Big Picture
+
+Energy transfer between trophic levels is inefficient, which helps limit the length of food chains [@openstaxEcoEnergy].
 
 Ecological niche theory is the framework for understanding how species partition resources and coexist (or fail to). Hutchinson's hypervolume niche formalization, Lotka-Volterra competition models, and food web theory together describe how energy flows through ecosystems and why particular species combinations are stable. Zoology contributes the animal components — primary and secondary consumers, apex predators, scavengers — to these frameworks.
 

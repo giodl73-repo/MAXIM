@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Sport and exercise science draws on physiology, biomechanics, and psychology to study movement and performance [@sports-science-source-00].
+
 Sports science is the application of scientific disciplines to athletic performance, health, and injury prevention. It is fundamentally a systems optimization problem: the human body as a complex adaptive system being tuned for a specific output.
 
 ```

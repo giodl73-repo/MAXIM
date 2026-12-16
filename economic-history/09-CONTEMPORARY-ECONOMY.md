@@ -383,6 +383,8 @@ GLOBAL VALUE CHAINS:
 
 ## China's Rise
 
+China became the WTO’s 143rd member on December 11, 2001. The accession record links the protocol and schedules of commitments associated with membership [@wto-china-accession].
+
 ```
 CHINA'S ECONOMIC DEVELOPMENT PATH
 ====================================

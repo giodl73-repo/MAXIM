@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-GENDER-HISTORY.md or promote .proof/backfill/sources/social-history/proof-source/05-GENDER-HISTORY.source.md after review"
 proof_original: "05-GENDER-HISTORY.md"
+proof_repair_command: "proof backfill 05-GENDER-HISTORY.md --output-source .proof/backfill/sources/social-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Gender History and Feminist Historiography
 
 ## The Big Picture
+
+Joan W. Scott uses gender as a category for analyzing both social relationships and the expression of power [@social-history-source-05].
 
 Gender history emerged from women's history in the 1970s and evolved into a broader analytical
 approach. Joan Scott's 1986 essay "Gender: A Useful Category of Historical Analysis" marked the

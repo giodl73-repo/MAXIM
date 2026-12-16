@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-BACKENDS-LLVM-CRANELIFT-GCC-AND-MACHINE-CODE.md or promote .proof/backfill/sources/rust-architecture/proof-source/12-BACKENDS-LLVM-CRANELIFT-GCC-AND-MACHINE-CODE.source.md after review"
 proof_original: "12-BACKENDS-LLVM-CRANELIFT-GCC-AND-MACHINE-CODE.md"
+proof_repair_command: "proof backfill 12-BACKENDS-LLVM-CRANELIFT-GCC-AND-MACHINE-CODE.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/12-BACKENDS-LLVM-CRANELIFT-GCC-AND-MACHINE-CODE.md
 canonical_path: rust-architecture/12-BACKENDS-LLVM-CRANELIFT-GCC-AND-MACHINE-CODE.md
-backsource_ids: [proof-backfill:rust-architecture:12-backends-llvm-cranelift-gcc]
+backsource_ids: [proof-backfill:rust-architecture:12-backends-llvm-cranelift-gcc, git-history:rust-architecture:12-backends-llvm-cranelift-gcc]
 concepts: [codegen backend, llvm, cranelift, gcc backend, lto, pgo]
 root_concepts: [codegen backend]
 index_roles: [guide, root-concept]
@@ -57,6 +60,8 @@ Read the boundary literally: rustc decides what Rust means; the backend decides 
 ---
 
 ## Boundary: What rustc Hands to a Backend
+
+In the LLVM path, rustc translates MIR into LLVM IR before LLVM optimizes it and produces machine code. LLVM IR is specific to that backend path [@rustcCodegen].
 
 | Layer | Authority | What exists here | Stability |
 |-------|-----------|------------------|-----------|

@@ -54,6 +54,8 @@ artifacts come from.
 
 ## MRI Physics
 
+MRI uses a strong magnetic field and radiofrequency pulses. After a pulse, receiver coils detect signals from hydrogen nuclei as their magnetization evolves [@nibib-mri-fact-sheet].
+
 ### Nuclear Magnetic Resonance
 
 MRI exploits the quantum mechanical property of spin in hydrogen nuclei (protons), which

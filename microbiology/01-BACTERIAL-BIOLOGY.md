@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A bacterial cell lacks a membrane-bound nucleus and typically has its chromosome in a region called the nucleoid [@microbiology-source-01].
+
 ```
 BACTERIAL CELL: A SIMPLE BUT SOPHISTICATED AGENT
 ==================================================

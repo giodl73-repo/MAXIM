@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-INDUSTRY-40.md or promote .proof/backfill/sources/manufacturing/proof-source/09-INDUSTRY-40.source.md after review"
 proof_original: "09-INDUSTRY-40.md"
+proof_repair_command: "proof backfill 09-INDUSTRY-40.md --output-source .proof/backfill/sources/manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Industry 4.0: Cyber-Physical Manufacturing
 
 ## The Big Picture
+
+Standardized interfaces and reference models help digital twins exchange information across manufacturing systems [@mfg-nist-twins].
 
 Industry 4.0 is the integration of digital systems with physical manufacturing — creating cyber-physical systems (CPS) where machines, products, and processes generate data, communicate, and adapt autonomously. It's not a single technology but a convergence of multiple enabling layers.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-QUANTUM-BRIDGE.md or promote .proof/backfill/sources/physics/proof-source/08-QUANTUM-BRIDGE.source.md after review"
 proof_original: "08-QUANTUM-BRIDGE.md"
+proof_repair_command: "proof backfill 08-QUANTUM-BRIDGE.md --output-source .proof/backfill/sources/physics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -107,6 +110,8 @@ Planck thought quantization was a mathematical trick. Einstein took it seriously
 ---
 
 ## Failure 2 — Photoelectric Effect and the Photon
+
+In the single-photon photoelectric model, the threshold frequency is the work function divided by Planck’s constant. Above threshold, increasing frequency raises the maximum photoelectron kinetic energy [@openstaxPhotoelectricEffect].
 
 Shine light on a metal. Electrons are ejected. Classical prediction: any
 frequency, with enough intensity, should eject electrons.

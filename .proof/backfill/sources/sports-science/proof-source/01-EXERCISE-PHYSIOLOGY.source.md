@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-EXERCISE-PHYSIOLOGY.md or promote .proof/backfill/sources/sports-science/proof-source/01-EXERCISE-PHYSIOLOGY.source.md after review"
 proof_original: "01-EXERCISE-PHYSIOLOGY.md"
+proof_repair_command: "proof backfill 01-EXERCISE-PHYSIOLOGY.md --output-source .proof/backfill/sources/sports-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Exercise Physiology: Energy Systems
 
 ## The Big Picture
+
+Aerobic and anaerobic energy systems contribute during the same effort, and their relative contributions change with exercise duration [@sports-science-source-01].
 
 The body has three energy systems for regenerating ATP. They operate in parallel but at different rates and predominate at different exercise durations. Understanding them is the foundation for designing any training program.
 

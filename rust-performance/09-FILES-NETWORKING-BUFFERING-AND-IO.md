@@ -76,6 +76,8 @@ cache pressure, latency, or memory per connection dominates.
 
 ## Correct Read/Write Loops
 
+`Write::write` may report that it consumed only a prefix. `write_all` keeps writing until the whole buffer is accepted or an error occurs [@rustStdWrite].
+
 I/O APIs can complete partially. Use helpers such as `read_exact` and `write_all`
 when their semantics match:
 

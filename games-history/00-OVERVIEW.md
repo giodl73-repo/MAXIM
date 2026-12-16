@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Surviving boards and pieces can document the material form of a game. Rule reconstructions can require evidence from other objects and later texts [@metAncientBoardGames].
+
 ```
 GAMES AS HUMAN UNIVERSAL — 5,000 Years of Formalized Play
 ===========================================================

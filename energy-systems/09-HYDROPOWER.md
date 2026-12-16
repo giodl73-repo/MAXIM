@@ -71,6 +71,8 @@ HYDROPOWER'S UNIQUE GRID ROLE:
 
 ## Fundamental Physics — Head, Flow, and Power
 
+Hydropower potential grows with both the rate of water flow and the change in elevation, called head [@doe-hydropower-works].
+
 ```
 HYDROPOWER EQUATION:
 

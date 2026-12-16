@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-COLD-WAR.md or promote .proof/backfill/sources/political-history/proof-source/05-COLD-WAR.source.md after review"
 proof_original: "05-COLD-WAR.md"
+proof_repair_command: "proof backfill 05-COLD-WAR.md --output-source .proof/backfill/sources/political-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ COLD WAR HISTORIOGRAPHY — SCHOOLS OVER TIME
 ---
 
 ## Orthodox Interpretation
+
+In 1983, John Lewis Gaddis proposed a post-revisionist synthesis of competing explanations for the Cold War’s origins [@phist-gaddis-origins].
 
 The standard post-WWII American narrative (Truman, Acheson, Dean Rusk; historians Arthur Schlesinger Jr., Herbert Feis):
 

@@ -78,6 +78,8 @@ PHYSICS THREAD: d-d transitions -> charge transfer -> π->π* -> band gap -> qua
 
 ## Pigment vs Dye — Fundamental Distinction
 
+A pigment is typically dispersed as insoluble particles in its medium, whereas a dye is ordinarily applied in solution [@pig-mfa-definition].
+
 ```
 PIGMENT                          DYE
 .----------------------------.   .----------------------------.

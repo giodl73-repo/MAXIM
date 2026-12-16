@@ -73,6 +73,8 @@ These have different resource and side-effect semantics. Do not label all four
 
 ## Callback ABI
 
+When a foreign library invokes callbacks asynchronously, coordinate deregistration with the lifetime of the Rust object used by the callback. Release that object only after the foreign side guarantees callbacks have stopped [@rustNomiconFfi].
+
 ```rust
 use std::ffi::c_void;
 

@@ -176,6 +176,8 @@ STABILITY CRITERION:
 
 ## Controllability
 
+For a finite-dimensional linear time-invariant model, full row rank of the reachability matrix means the inputs can drive the state from the origin to any desired state in finite time [@astrom-murray-feedback, chapter 7].
+
 A system is **controllable** if any initial state x₀ can be driven to any desired state
 xf in finite time by some input u(t).
 

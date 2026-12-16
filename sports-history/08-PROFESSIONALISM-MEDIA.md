@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The 1936 Berlin Olympics were the first Olympic Games televised live, with viewing in public television rooms in Germany [@sports-history-source-08].
+
 ```
 SPORT'S ECONOMIC TRANSFORMATION: 1850 → 2024
 ══════════════════════════════════════════════════════════════════════════════

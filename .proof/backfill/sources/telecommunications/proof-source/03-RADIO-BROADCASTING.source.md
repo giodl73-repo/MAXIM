@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RADIO-BROADCASTING.md or promote .proof/backfill/sources/telecommunications/proof-source/03-RADIO-BROADCASTING.source.md after review"
 proof_original: "03-RADIO-BROADCASTING.md"
+proof_repair_command: "proof backfill 03-RADIO-BROADCASTING.md --output-source .proof/backfill/sources/telecommunications/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Radio Broadcasting — A Layered Guide
 
 ## The Big Picture
+
+The U.S. broadcast rules describe AM modulation in terms of carrier amplitude and FM modulation in terms of frequency deviation [@telecommunications-source-03].
 
 Radio broadcasting converts information to EM waves and propagates them through space.
 The antenna is the critical interface between circuit and wave; the link budget quantifies

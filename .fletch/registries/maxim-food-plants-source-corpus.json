@@ -4,7 +4,7 @@
   "registry_id": "maxim-food-plants-source-corpus",
   "fletches": [
     {
-      "id": "maxim.food-plants.source-corpus.pebble",
+      "id": "maxim.food-plants.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-food-plants-source-corpus",
+          "to": "maxim.food-plants.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-source-corpus.json",
             "module": "food-plants",
+            "guide": "food-plants/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.food-plants.grains.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "food-plants",
+            "guide": "food-plants/01-GRAINS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.food-plants.legumes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "food-plants",
+            "guide": "food-plants/02-LEGUMES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.food-plants.root-tubers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "food-plants",
+            "guide": "food-plants/03-ROOT-TUBERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.food-plants.fruits.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "food-plants",
+            "guide": "food-plants/04-FRUITS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.food-plants.vegetables.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "food-plants",
+            "guide": "food-plants/05-VEGETABLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.food-plants.tree-crops.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "food-plants",
+            "guide": "food-plants/06-TREE-CROPS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.food-plants.sugar-crops.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "food-plants",
+            "guide": "food-plants/07-SUGAR-CROPS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.food-plants.stimulant-crops.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "food-plants",
+            "guide": "food-plants/08-STIMULANT-CROPS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.food-plants.modern-breeding.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "food-plants",
+            "guide": "food-plants/09-MODERN-BREEDING.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.source-corpus.pebble",
+          "to": "maxim.food-plants.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "food-plants",
             "guide": "food-plants/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.food-plants.overview.pebble",
+      "id": "maxim.food-plants.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.overview.view",
+          "to": "maxim.food-plants.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "food-plants",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.food-plants.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-overview.json",
-            "module": "food-plants",
+            "guide": "food-plants/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-food-plants-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.source-corpus.pebble",
+          "to": "maxim.food-plants.grains.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "food-plants",
             "guide": "food-plants/01-GRAINS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.food-plants.grains.pebble",
+      "id": "maxim.food-plants.grains.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.grains.view",
+          "to": "maxim.food-plants.grains.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "food-plants",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.food-plants.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-grains.json",
-            "module": "food-plants",
+            "guide": "food-plants/01-GRAINS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-food-plants-grains.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.source-corpus.pebble",
+          "to": "maxim.food-plants.legumes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "food-plants",
             "guide": "food-plants/02-LEGUMES.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.food-plants.legumes.pebble",
+      "id": "maxim.food-plants.legumes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.legumes.view",
+          "to": "maxim.food-plants.legumes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "food-plants",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.food-plants.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-legumes.json",
-            "module": "food-plants",
+            "guide": "food-plants/02-LEGUMES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-food-plants-legumes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.source-corpus.pebble",
+          "to": "maxim.food-plants.root-tubers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "food-plants",
             "guide": "food-plants/03-ROOT-TUBERS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.food-plants.root-tubers.pebble",
+      "id": "maxim.food-plants.root-tubers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.root-tubers.view",
+          "to": "maxim.food-plants.root-tubers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "food-plants",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.food-plants.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-root-tubers.json",
-            "module": "food-plants",
+            "guide": "food-plants/03-ROOT-TUBERS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-food-plants-root-tubers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.source-corpus.pebble",
+          "to": "maxim.food-plants.fruits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "food-plants",
             "guide": "food-plants/04-FRUITS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.food-plants.fruits.pebble",
+      "id": "maxim.food-plants.fruits.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.fruits.view",
+          "to": "maxim.food-plants.fruits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "food-plants",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.food-plants.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-fruits.json",
-            "module": "food-plants",
+            "guide": "food-plants/04-FRUITS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-food-plants-fruits.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.source-corpus.pebble",
+          "to": "maxim.food-plants.vegetables.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "food-plants",
             "guide": "food-plants/05-VEGETABLES.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.food-plants.vegetables.pebble",
+      "id": "maxim.food-plants.vegetables.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.vegetables.view",
+          "to": "maxim.food-plants.vegetables.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "food-plants",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.food-plants.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-vegetables.json",
-            "module": "food-plants",
+            "guide": "food-plants/05-VEGETABLES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-food-plants-vegetables.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,12 +1474,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.source-corpus.pebble",
+          "to": "maxim.food-plants.tree-crops.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/06-TREE-MDCROPS.md",
+            "guide": "food-plants/06-TREE-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1460,12 +1503,12 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/06-TREE-MDCROPS.md",
+        "guide": "food-plants/06-TREE-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
     {
-      "id": "maxim.food-plants.tree-crops.pebble",
+      "id": "maxim.food-plants.tree-crops.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.tree-crops.view",
+          "to": "maxim.food-plants.tree-crops.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "food-plants",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.food-plants.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-tree-crops.json",
-            "module": "food-plants",
+            "guide": "food-plants/06-TREE-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1500,20 +1534,21 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-food-plants-tree-crops.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/06-TREE-MDCROPS.md",
+        "guide": "food-plants/06-TREE-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -1523,7 +1558,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/food-plants/proof-source/06-TREE-MDCROPS.source.md"
+          "url": ".proof/backfill/sources/food-plants/proof-source/06-TREE-CROPS.source.md"
         }
       ],
       "edges": [
@@ -1533,7 +1568,7 @@
           "label": "Literal PROOF source for guide view",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/06-TREE-MDCROPS.md",
+            "guide": "food-plants/06-TREE-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1545,7 +1580,7 @@
         "container": null,
         "schema": "proof.source.literal_markdown.v1",
         "record_shape": "literal-source",
-        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/06-TREE-MDCROPS.source.md"
+        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/06-TREE-CROPS.source.md"
       },
       "tags": [
         "source-corpus",
@@ -1557,7 +1592,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/06-TREE-MDCROPS.md",
+        "guide": "food-plants/06-TREE-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -1567,7 +1602,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/food-plants/proof-source/06-TREE-MDCROPS.tables.json"
+          "url": ".proof/backfill/sources/food-plants/proof-source/06-TREE-CROPS.tables.json"
         }
       ],
       "edges": [
@@ -1577,7 +1612,7 @@
           "label": "PROOF markdown table sidecar",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/06-TREE-MDCROPS.md",
+            "guide": "food-plants/06-TREE-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1589,7 +1624,7 @@
         "container": null,
         "schema": "proof.backfill.tables.v1",
         "record_shape": "table-sidecar",
-        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/06-TREE-MDCROPS.tables.json"
+        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/06-TREE-CROPS.tables.json"
       },
       "tags": [
         "source-corpus",
@@ -1601,7 +1636,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/06-TREE-MDCROPS.md",
+        "guide": "food-plants/06-TREE-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -1611,7 +1646,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/food-plants/proof-source/06-TREE-MDCROPS.blocks.json"
+          "url": ".proof/backfill/sources/food-plants/proof-source/06-TREE-CROPS.blocks.json"
         }
       ],
       "edges": [
@@ -1621,7 +1656,7 @@
           "label": "PROOF structured block sidecar",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/06-TREE-MDCROPS.md",
+            "guide": "food-plants/06-TREE-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1633,7 +1668,7 @@
         "container": null,
         "schema": "proof.backfill.blocks.v1",
         "record_shape": "structured-block-sidecar",
-        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/06-TREE-MDCROPS.blocks.json"
+        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/06-TREE-CROPS.blocks.json"
       },
       "tags": [
         "source-corpus",
@@ -1645,7 +1680,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/06-TREE-MDCROPS.md",
+        "guide": "food-plants/06-TREE-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -1660,12 +1695,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.source-corpus.pebble",
+          "to": "maxim.food-plants.sugar-crops.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/07-SUGAR-MDCROPS.md",
+            "guide": "food-plants/07-SUGAR-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1689,12 +1724,12 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/07-SUGAR-MDCROPS.md",
+        "guide": "food-plants/07-SUGAR-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
     {
-      "id": "maxim.food-plants.sugar-crops.pebble",
+      "id": "maxim.food-plants.sugar-crops.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.sugar-crops.view",
+          "to": "maxim.food-plants.sugar-crops.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "food-plants",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.food-plants.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-sugar-crops.json",
-            "module": "food-plants",
+            "guide": "food-plants/07-SUGAR-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1729,20 +1755,21 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-food-plants-sugar-crops.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/07-SUGAR-MDCROPS.md",
+        "guide": "food-plants/07-SUGAR-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -1752,7 +1779,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-MDCROPS.source.md"
+          "url": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-CROPS.source.md"
         }
       ],
       "edges": [
@@ -1762,7 +1789,7 @@
           "label": "Literal PROOF source for guide view",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/07-SUGAR-MDCROPS.md",
+            "guide": "food-plants/07-SUGAR-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1774,7 +1801,7 @@
         "container": null,
         "schema": "proof.source.literal_markdown.v1",
         "record_shape": "literal-source",
-        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-MDCROPS.source.md"
+        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-CROPS.source.md"
       },
       "tags": [
         "source-corpus",
@@ -1786,7 +1813,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/07-SUGAR-MDCROPS.md",
+        "guide": "food-plants/07-SUGAR-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -1796,7 +1823,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-MDCROPS.tables.json"
+          "url": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-CROPS.tables.json"
         }
       ],
       "edges": [
@@ -1806,7 +1833,7 @@
           "label": "PROOF markdown table sidecar",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/07-SUGAR-MDCROPS.md",
+            "guide": "food-plants/07-SUGAR-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1818,7 +1845,7 @@
         "container": null,
         "schema": "proof.backfill.tables.v1",
         "record_shape": "table-sidecar",
-        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-MDCROPS.tables.json"
+        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-CROPS.tables.json"
       },
       "tags": [
         "source-corpus",
@@ -1830,7 +1857,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/07-SUGAR-MDCROPS.md",
+        "guide": "food-plants/07-SUGAR-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -1840,7 +1867,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-MDCROPS.blocks.json"
+          "url": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-CROPS.blocks.json"
         }
       ],
       "edges": [
@@ -1850,7 +1877,7 @@
           "label": "PROOF structured block sidecar",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/07-SUGAR-MDCROPS.md",
+            "guide": "food-plants/07-SUGAR-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1862,7 +1889,7 @@
         "container": null,
         "schema": "proof.backfill.blocks.v1",
         "record_shape": "structured-block-sidecar",
-        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-MDCROPS.blocks.json"
+        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/07-SUGAR-CROPS.blocks.json"
       },
       "tags": [
         "source-corpus",
@@ -1874,7 +1901,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/07-SUGAR-MDCROPS.md",
+        "guide": "food-plants/07-SUGAR-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -1889,12 +1916,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.source-corpus.pebble",
+          "to": "maxim.food-plants.stimulant-crops.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/08-STIMULANT-MDCROPS.md",
+            "guide": "food-plants/08-STIMULANT-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1918,12 +1945,12 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/08-STIMULANT-MDCROPS.md",
+        "guide": "food-plants/08-STIMULANT-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
     {
-      "id": "maxim.food-plants.stimulant-crops.pebble",
+      "id": "maxim.food-plants.stimulant-crops.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.stimulant-crops.view",
+          "to": "maxim.food-plants.stimulant-crops.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "food-plants",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.food-plants.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-stimulant-crops.json",
-            "module": "food-plants",
+            "guide": "food-plants/08-STIMULANT-CROPS.md",
             "custody": "partial"
           }
         }
@@ -1958,20 +1976,21 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-food-plants-stimulant-crops.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/08-STIMULANT-MDCROPS.md",
+        "guide": "food-plants/08-STIMULANT-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -1981,7 +2000,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-MDCROPS.source.md"
+          "url": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-CROPS.source.md"
         }
       ],
       "edges": [
@@ -1991,7 +2010,7 @@
           "label": "Literal PROOF source for guide view",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/08-STIMULANT-MDCROPS.md",
+            "guide": "food-plants/08-STIMULANT-CROPS.md",
             "custody": "partial"
           }
         }
@@ -2003,7 +2022,7 @@
         "container": null,
         "schema": "proof.source.literal_markdown.v1",
         "record_shape": "literal-source",
-        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-MDCROPS.source.md"
+        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-CROPS.source.md"
       },
       "tags": [
         "source-corpus",
@@ -2015,7 +2034,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/08-STIMULANT-MDCROPS.md",
+        "guide": "food-plants/08-STIMULANT-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -2025,7 +2044,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-MDCROPS.tables.json"
+          "url": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-CROPS.tables.json"
         }
       ],
       "edges": [
@@ -2035,7 +2054,7 @@
           "label": "PROOF markdown table sidecar",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/08-STIMULANT-MDCROPS.md",
+            "guide": "food-plants/08-STIMULANT-CROPS.md",
             "custody": "partial"
           }
         }
@@ -2047,7 +2066,7 @@
         "container": null,
         "schema": "proof.backfill.tables.v1",
         "record_shape": "table-sidecar",
-        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-MDCROPS.tables.json"
+        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-CROPS.tables.json"
       },
       "tags": [
         "source-corpus",
@@ -2059,7 +2078,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/08-STIMULANT-MDCROPS.md",
+        "guide": "food-plants/08-STIMULANT-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -2069,7 +2088,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-MDCROPS.blocks.json"
+          "url": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-CROPS.blocks.json"
         }
       ],
       "edges": [
@@ -2079,7 +2098,7 @@
           "label": "PROOF structured block sidecar",
           "metadata": {
             "module": "food-plants",
-            "guide": "food-plants/08-STIMULANT-MDCROPS.md",
+            "guide": "food-plants/08-STIMULANT-CROPS.md",
             "custody": "partial"
           }
         }
@@ -2091,7 +2110,7 @@
         "container": null,
         "schema": "proof.backfill.blocks.v1",
         "record_shape": "structured-block-sidecar",
-        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-MDCROPS.blocks.json"
+        "preferred_local": ".proof/backfill/sources/food-plants/proof-source/08-STIMULANT-CROPS.blocks.json"
       },
       "tags": [
         "source-corpus",
@@ -2103,7 +2122,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "food-plants",
-        "guide": "food-plants/08-STIMULANT-MDCROPS.md",
+        "guide": "food-plants/08-STIMULANT-CROPS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.source-corpus.pebble",
+          "to": "maxim.food-plants.modern-breeding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "food-plants",
             "guide": "food-plants/09-MODERN-BREEDING.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.food-plants.modern-breeding.pebble",
+      "id": "maxim.food-plants.modern-breeding.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.food-plants.modern-breeding.view",
+          "to": "maxim.food-plants.modern-breeding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "food-plants",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.food-plants.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-food-plants-modern-breeding.json",
-            "module": "food-plants",
+            "guide": "food-plants/09-MODERN-BREEDING.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-food-plants-modern-breeding.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

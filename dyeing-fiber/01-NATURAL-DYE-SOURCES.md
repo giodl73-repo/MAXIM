@@ -63,6 +63,8 @@ NATURAL DYE SOURCE TAXONOMY
 
 ## The Indigoid Dyes: Blue Chemistry
 
+Indigofera and woad both provide precursors that can be oxidized to form indigotin, the water-insoluble blue colorant [@mfa-indigo].
+
 ### Woad (Isatis tinctoria)
 
 Woad is a brassica (mustard family) native to Central Asia, cultivated throughout Europe for centuries as the primary blue dye. The blue comes not from a simple compound but from an indigo precursor:

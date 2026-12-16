@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 19-RUSTDOC-RUSTFMT-CLIPPY-RUST-ANALYZER-AND-MIRI.md or promote .proof/backfill/sources/rust-architecture/proof-source/19-RUSTDOC-RUSTFMT-CLIPPY-RUST-ANALYZER-AND-MIRI.source.md after review"
 proof_original: "19-RUSTDOC-RUSTFMT-CLIPPY-RUST-ANALYZER-AND-MIRI.md"
+proof_repair_command: "proof backfill 19-RUSTDOC-RUSTFMT-CLIPPY-RUST-ANALYZER-AND-MIRI.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/19-RUSTDOC-RUSTFMT-CLIPPY-RUST-ANALYZER-AND-MIRI.md
 canonical_path: rust-architecture/19-RUSTDOC-RUSTFMT-CLIPPY-RUST-ANALYZER-AND-MIRI.md
-backsource_ids: [proof-backfill:rust-architecture:19-ecosystem-tools-rustdoc-clippy-ra-miri]
+backsource_ids: [proof-backfill:rust-architecture:19-ecosystem-tools-rustdoc-clippy-ra-miri, git-history:rust-architecture:19-ecosystem-tools-rustdoc-clippy-ra-miri]
 concepts: [rustdoc, rustfmt, clippy, rust-analyzer, miri, compiler internal apis]
 root_concepts: [rust tooling]
 index_roles: [guide, root-concept]
@@ -90,6 +93,8 @@ parallel analysis implementation.
 ---
 
 ## rustdoc and rustfmt: Documents and Syntax
+
+Rustdoc can extract Rust examples from documentation and run them as tests. A `no_run` example is checked by the compiler without executing its body [@rustdocDocumentationTests].
 
 `rustdoc` is not a Markdown scraper. It runs enough of the compiler front end to
 understand items, names, cfgs, types, intra-doc links, visibility, and examples.

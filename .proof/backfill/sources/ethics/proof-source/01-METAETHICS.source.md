@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-METAETHICS.md or promote .proof/backfill/sources/ethics/proof-source/01-METAETHICS.source.md after review"
 proof_original: "01-METAETHICS.md"
+proof_repair_command: "proof backfill 01-METAETHICS.md --output-source .proof/backfill/sources/ethics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ updated: null
 ---
 
 ## Moral Realism
+
+Moral realists generally take moral claims to be capable of truth or falsity and hold that some are true. Realists can still disagree about what makes them true [@sep-moral-realism].
 
 ### Naturalism
 

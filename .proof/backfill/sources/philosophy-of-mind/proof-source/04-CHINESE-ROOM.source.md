@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CHINESE-ROOM.md or promote .proof/backfill/sources/philosophy-of-mind/proof-source/04-CHINESE-ROOM.source.md after review"
 proof_original: "04-CHINESE-ROOM.md"
+proof_repair_command: "proof backfill 04-CHINESE-ROOM.md --output-source .proof/backfill/sources/philosophy-of-mind/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ Searle's Chinese Room (1980) is the most influential and most debated argument i
 ---
 
 ## The Argument
+
+Searle uses the room to argue that executing a program for manipulating symbols is insufficient for understanding their meaning [@philmind-sep-chinese-room].
 
 ### The Scenario
 

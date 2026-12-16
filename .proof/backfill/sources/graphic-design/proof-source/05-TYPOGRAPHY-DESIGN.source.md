@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TYPOGRAPHY-DESIGN.md or promote .proof/backfill/sources/graphic-design/proof-source/05-TYPOGRAPHY-DESIGN.source.md after review"
 proof_original: "05-TYPOGRAPHY-DESIGN.md"
+proof_repair_command: "proof backfill 05-TYPOGRAPHY-DESIGN.md --output-source .proof/backfill/sources/graphic-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -200,6 +203,8 @@ CONTRAST WITHIN HIERARCHY:
 ---
 
 ## Typographic Spacing
+
+OpenType pair positioning allows a font to specify an adjustment for particular glyph pairs or classes. This is the mechanism behind many font-provided kerning adjustments [@openTypeGlyphPosition, PairPos].
 
 ### Tracking and Kerning
 

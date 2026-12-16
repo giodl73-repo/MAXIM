@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 112,
+      "line": 114,
       "heading_context": "## Layer 3: The Quality Tools",
       "confidence": "candidate",
       "text": "   SOURCE  --cargo fmt-->  FORMATTED  --cargo clippy-->  LINT-CLEAN  --cargo test-->  VERIFIED\n             (style)                     (idioms/bugs)                  (correctness)",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 134,
+      "line": 136,
       "heading_context": "## The Inner Loop, Concretely",
       "confidence": "candidate",
       "text": "   edit  ->  rust-analyzer flags errors inline (sub-second)\n     |\n     v\n   cargo check        (fast: no codegen)          <-- run constantly\n     |\n     v\n   cargo test         (correctness)               <-- run before commit\n     |\n     v\n   cargo clippy -- -D warnings ; cargo fmt --check   <-- run in CI + pre-commit\n     |\n     v\n   cargo build --release  (ship)                  <-- only when producing artifacts",

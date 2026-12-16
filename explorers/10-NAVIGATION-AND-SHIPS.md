@@ -61,6 +61,8 @@ THE TECHNOLOGY STACK OF EXPLORATION
 
 ## Part I: Navigation
 
+A marine timekeeper preserves the time at a reference meridian. Comparing it with local time at sea gives a difference that can be converted into longitude [@rmg-harrison-timekeepers].
+
 ### The Core Problem
 
 Navigation answers four questions:

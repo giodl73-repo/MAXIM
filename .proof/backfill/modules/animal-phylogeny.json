@@ -42,9 +42,10 @@
       "animal-phylogeny/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-animal-phylogeny-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-animal-phylogeny-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-animal-phylogeny-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-animal-phylogeny-source-corpus.mdport.json",
+    "mdport_pack_sections": 268,
     "guide_packs": [
       ".mdport/packs/maxim-animal-phylogeny-overview.mdport.json",
       ".mdport/packs/maxim-animal-phylogeny-single-cell-origins.mdport.json",
@@ -60,6 +61,21 @@
       ".mdport/packs/maxim-animal-phylogeny-reptilia-birds.mdport.json",
       ".mdport/packs/maxim-animal-phylogeny-mammalia.mdport.json"
     ],
+    "guide_pack_sections": {
+      "animal-phylogeny/00-OVERVIEW.md": 14,
+      "animal-phylogeny/01-SINGLE-CELL-ORIGINS.md": 16,
+      "animal-phylogeny/02-EARLY-ANIMALS.md": 21,
+      "animal-phylogeny/03-LOPHOTROCHOZOA-WORMS.md": 24,
+      "animal-phylogeny/04-NEMATODA-ECDYSOZOA.md": 21,
+      "animal-phylogeny/05-MOLLUSCA.md": 28,
+      "animal-phylogeny/06-ARTHROPODA.md": 25,
+      "animal-phylogeny/07-DEUTEROSTOMES-ECHINODERMS.md": 19,
+      "animal-phylogeny/08-CHORDATA-ORIGINS.md": 18,
+      "animal-phylogeny/09-FISH.md": 19,
+      "animal-phylogeny/10-AMPHIBIA.md": 20,
+      "animal-phylogeny/11-REPTILIA-BIRDS.md": 21,
+      "animal-phylogeny/12-MAMMALIA.md": 22
+    },
     "fletch_registry": ".fletch/registries/maxim-animal-phylogeny-source-corpus.json"
   },
   "source_custody": {
@@ -68,7 +84,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 13 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 13 guides; Git provenance is recorded for 13 guides and pending for 0.",
+      "All 13 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -209,7 +226,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

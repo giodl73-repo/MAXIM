@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/clinical-medicine/06-multimorbidity-and-geriatrics.source-record.md
 canonical_path: .proof/backfill/sources/clinical-medicine/06-multimorbidity-and-geriatrics.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:clinical-medicine:06-multimorbidity-and-geriatrics]
 concepts: [multimorbidity, competing-risks, treatment-burden, prescribing-cascade, deprescribing, time-to-benefit]
 root_concepts: [care-architecture]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

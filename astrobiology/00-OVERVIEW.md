@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Astrobiology distinguishes environments that could support life from
+evidence that life is present. Europa Clipper illustrates the
+distinction by investigating Europa’s habitability.
+[@nasaEuropaClipperScience].
+
 ```
 +-----------------------------------------------------------------------+
 |                        ASTROBIOLOGY                                   |

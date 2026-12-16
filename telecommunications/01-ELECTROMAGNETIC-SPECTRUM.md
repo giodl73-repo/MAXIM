@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Radio waves occupy the long-wavelength end of the electromagnetic spectrum [@telecommunications-source-01].
+
 The EM spectrum is a physical resource. Each frequency band has unique propagation
 characteristics that determine what it's useful for.
 

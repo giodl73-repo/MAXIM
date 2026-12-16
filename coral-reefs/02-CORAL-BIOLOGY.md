@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Stony corals build skeletons of aragonite, a form of calcium carbonate. The skeletal cup of an individual polyp is called a corallite [@noaa-coral-skeleton].
+
 Coral is an animal — phylum Cnidaria, class Anthozoa. Each coral "head" is a colony of genetically identical polyps sharing a basal tissue layer (coenosarc) and a communal skeleton. The polyp is a simple sac-like animal but its capacity to precision-engineer an aragonite skeleton, maintain an endosymbiosis, and coordinate colonial growth makes it the architect of the ocean's most structurally complex habitat.
 
 ```

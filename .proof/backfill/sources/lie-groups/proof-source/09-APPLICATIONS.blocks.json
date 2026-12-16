@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 64,
+      "line": 66,
       "heading_context": "## Fourier Analysis on Groups (Peter-Weyl as Generalized Fourier)",
       "confidence": "candidate",
       "text": "G = S^1 = U(1):\n  Irreps: rho_n: e^{i theta} |-> e^{i n theta}  for n in Z (1-dim reps)\n  Characters: chi_n(g) = rho_n(g) = e^{i n theta}\n  Fourier expansion: f(theta) = sum_n f_hat(n) e^{i n theta}\n  Parseval: ||f||^2_{L^2} = sum_n |f_hat(n)|^2",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 170,
+      "line": 172,
       "heading_context": "## Robotics: SE(3) Rigid Body Motion",
       "confidence": "candidate",
       "text": "se(3) = so(3) semi-direct R^3\nElements: (omega, v) where omega in so(3) (angular velocity), v in R^3 (linear velocity)\n\nIn matrix form (homogeneous coordinates, 4x4 matrices):\n  (omega, v) <-->  [[ omega_skew | v ],\n                    [    0       | 0 ]]",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 192,
+      "line": 194,
       "heading_context": "## Robotics: SE(3) Rigid Body Motion",
       "confidence": "candidate",
       "text": "exp(omega_skew, v) = ?\n\nIf omega != 0, let theta = |omega|, u = omega/theta:\n  R = I + sin(theta)/theta * omega_skew + (1-cos(theta))/theta^2 * omega_skew^2\n  t = (I - R) * (omega x v) / theta^2 + omega * (omega . v) / theta^2\n\n(Closed-form formula for exp in SE(3))",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 203,
+      "line": 205,
       "heading_context": "## Robotics: SE(3) Rigid Body Motion",
       "confidence": "candidate",
       "text": "exp(theta * n_skew) = I + sin(theta) n_skew + (1-cos(theta)) n_skew^2",

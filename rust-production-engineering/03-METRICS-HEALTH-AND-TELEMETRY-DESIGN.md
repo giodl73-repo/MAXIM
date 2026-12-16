@@ -47,6 +47,8 @@ details only when they help answer or explain those questions.
 
 ## Metric Types and Semantics
 
+Prometheus counters increase or reset. Use a gauge for a quantity such as current queue depth, which can rise and fall [@prometheusMetricTypes].
+
 | Type | Good use | Frequent mistake |
 |---|---|---|
 | Counter | requests, failures, bytes, retries | resetting or treating as current state |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ACTIVE-SENSORS-SAR.md or promote .proof/backfill/sources/remote-sensing/proof-source/03-ACTIVE-SENSORS-SAR.source.md after review"
 proof_original: "03-ACTIVE-SENSORS-SAR.md"
+proof_repair_command: "proof backfill 03-ACTIVE-SENSORS-SAR.md --output-source .proof/backfill/sources/remote-sensing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Active Sensors and SAR: Synthetic Aperture Radar
 
 ## The Big Picture
+
+Synthetic aperture radar transmits microwave pulses and processes returns acquired along the platform’s path to form an image [@remote-sensing-03].
 
 SAR (Synthetic Aperture Radar) transmits coherent microwave pulses and records both the amplitude and phase of the return signal. The "synthetic aperture" is the key trick: by processing the Doppler history of returns as the satellite moves along its orbit, it synthesizes an antenna far larger than physically possible. The result: fine azimuth resolution despite a small physical antenna, and penetration through cloud, smoke, and vegetation canopy.
 

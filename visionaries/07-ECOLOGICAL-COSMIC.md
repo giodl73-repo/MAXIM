@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+James Lovelock and Lynn Margulis proposed that feedback between living organisms and their environment could help regulate atmospheric conditions [@visionaries-source-07].
+
 ```
   THE GRAND SYNTHESIZERS: EARTH AND COSMOS AS SYSTEMS
   =====================================================

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CROSS-PLATFORM.md or promote .proof/backfill/sources/os/proof-source/07-CROSS-PLATFORM.source.md after review"
 proof_original: "07-CROSS-PLATFORM.md"
+proof_repair_command: "proof backfill 07-CROSS-PLATFORM.md --output-source .proof/backfill/sources/os/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -71,6 +74,8 @@ OS-LEVEL DIVERGENCE LANDSCAPE
 ```
 
 ## OS-Level Portability — Where Code Breaks Across Platforms
+
+POSIX specifies operating-system interfaces, a shell, and common utilities to support application portability at the source-code level [@os-ieee-posix].
 
 ### Filesystem Path Differences
 

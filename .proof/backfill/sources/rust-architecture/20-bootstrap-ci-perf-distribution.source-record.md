@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/20-bootstrap-ci-perf-distribution.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/20-bootstrap-ci-perf-distribution.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:20-bootstrap-ci-perf-distribution]
 concepts: [bootstrap, x.py, compiler testing, rustc-perf, crater, release distribution]
 root_concepts: [bootstrap]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `7` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

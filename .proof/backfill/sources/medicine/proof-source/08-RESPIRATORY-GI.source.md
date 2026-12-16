@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-RESPIRATORY-GI.md or promote .proof/backfill/sources/medicine/proof-source/08-RESPIRATORY-GI.source.md after review"
 proof_original: "08-RESPIRATORY-GI.md"
+proof_repair_command: "proof backfill 08-RESPIRATORY-GI.md --output-source .proof/backfill/sources/medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 08 — Respiratory & GI Drugs
 
 ## Bronchodilators, Inhaled Steroids, PPIs, Antiemetics, Motility
+
+Proton pump inhibitors reduce the amount of acid the stomach makes [@medicine-source-08].
 
 ---
 

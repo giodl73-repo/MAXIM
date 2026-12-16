@@ -112,6 +112,8 @@ Controversy: Critics said the counterfactual was too clean.
 
 ## Key Datasets
 
+The Maddison Project Database 2023 release includes historical GDP per capita and population estimates for 169 countries and aggregate regions, with the latest observations in 2022. The starting date varies by series [@maddison-project-2023].
+
 ### Maddison Project (GDP Estimates)
 
 Angus Maddison (1926-2010) constructed GDP per capita estimates back to 1 CE. The Maddison Project (University of Groningen) has extended and revised this work.

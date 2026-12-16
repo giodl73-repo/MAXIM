@@ -51,6 +51,8 @@ financial crisis exposed massive failures in every layer of this framework.
 
 ## Value at Risk (VaR)
 
+Value at Risk specifies a loss threshold for a chosen time horizon and confidence level. Expected shortfall summarizes the average size of losses in the tail [@bis-market-risk-tail-measures].
+
 The most widely used single risk metric (and widely criticized):
 
 ```

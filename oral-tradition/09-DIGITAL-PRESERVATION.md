@@ -54,6 +54,8 @@ DIGITAL PRESERVATION LANDSCAPE FOR ORAL TRADITION
 
 ## Recording Standards
 
+IASA recommends recording archival field audio as linear PCM, with at least a 48 kHz sampling rate and 24-bit resolution [@oral-iasa-recording].
+
 ```
 ARCHIVAL AUDIO STANDARDS
 ==========================

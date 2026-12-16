@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ASYMMETRIC.md or promote .proof/backfill/sources/cryptography/proof-source/02-ASYMMETRIC.source.md after review"
 proof_original: "02-ASYMMETRIC.md"
+proof_repair_command: "proof backfill 02-ASYMMETRIC.md --output-source .proof/backfill/sources/cryptography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 02 — Asymmetric Cryptography
 
 ## RSA, Diffie-Hellman, Elliptic Curves, Pairings, KEM-DEM
+
+A digital signature is generated with a private key and verified with its corresponding public key [@cryptography-source-02].
 
 ---
 

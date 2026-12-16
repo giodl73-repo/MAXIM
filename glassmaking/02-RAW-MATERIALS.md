@@ -46,6 +46,8 @@ Note: proportions target finished glass composition;
 
 ## Silica Sand
 
+In conventional soda-lime glassmaking, sand supplies silica and the batch can also include limestone, soda ash, and recycled glass. Batch ingredients and the oxide composition of the finished glass describe different things [@epaGlassManufacturing].
+
 ```
 SILICA (SiO₂) — THE NETWORK FORMER
 =====================================

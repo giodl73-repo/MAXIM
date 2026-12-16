@@ -31,6 +31,8 @@ knowing exactly where the losses hide, why each one is there, and which are nego
 
 ## The Big Picture — Exergy Destruction Chain
 
+An energy balance and an exergy balance answer different questions. In the handbook’s Rankine-cycle example, the condenser rejects substantial heat, while most of the exergy loss occurs in the boiler through combustion and heat transfer [@engineering-handbook-second-law].
+
 ```
 PRIMARY ENERGY SOURCES                            EXERGY CONTENT
 ┌────────────────────────────────────────────────────────────────────────────┐

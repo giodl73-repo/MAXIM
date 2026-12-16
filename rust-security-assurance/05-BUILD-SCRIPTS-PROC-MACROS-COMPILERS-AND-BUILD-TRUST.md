@@ -50,6 +50,8 @@ tree built on a mutable, secret-rich runner is not a reproducible trust claim.
 
 ## Host Code: Build Scripts and Proc Macros
 
+Procedural macros run during compilation with access to resources available to the compiler. Review newly introduced procedural macros alongside other code your build executes [@rustRefProcMacros].
+
 | Unit | How it executes | Typical authority |
 |------|-----------------|-------------------|
 | `build.rs` | Cargo compiles and runs a host executable | read env/files, run tools, write `OUT_DIR`, emit Cargo directives; OS policy may allow more |

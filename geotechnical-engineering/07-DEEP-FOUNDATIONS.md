@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A driven pile’s axial compressive resistance can include contributions from the shaft and the toe [@fhwa-driven-pile-example].
+
 Deep foundations transfer load to soil or rock at depth, bypassing near-surface soils that are too weak, compressible, or unstable to support the structure. The mechanism is either end bearing (load transferred to strong material at pile tip) or skin friction (load transferred along the pile shaft through interface shear) or — usually — both.
 
 ```

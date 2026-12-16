@@ -49,6 +49,8 @@ attribute.
 
 ## Distinguish the Evidence Types
 
+SLSA build provenance describes how an artifact was produced and identifies it in the statement's subject. Verify that subject against the artifact being reviewed before relying on its build details [@slsaProvenance11].
+
 | Artifact | Answers | Does not answer |
 |----------|---------|-----------------|
 | `Cargo.lock` | selected Cargo package sources/versions for a resolution | native/runtime components, builder integrity, publisher intent |

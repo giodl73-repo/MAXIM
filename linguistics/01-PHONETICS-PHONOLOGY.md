@@ -50,6 +50,11 @@ Two related but distinct disciplines:
 
 ## Part I: The IPA — International Phonetic Alphabet
 
+The official IPA chart organizes consonants by properties including place and
+manner of articulation, and vowels by tongue height and backness. A
+transcription can use diacritics when the basic symbols are insufficient
+[@ipaOfficialChart].
+
 Every human language sound maps to exactly one IPA symbol. The IPA is organized by **place** and **manner** of articulation.
 
 ### Consonant Chart: Place × Manner

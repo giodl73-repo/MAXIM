@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-INTEGRAL-THEOREMS.md or promote .proof/backfill/sources/mathematics/proof-source/02-INTEGRAL-THEOREMS.source.md after review"
 proof_original: "02-INTEGRAL-THEOREMS.md"
+proof_repair_command: "proof backfill 02-INTEGRAL-THEOREMS.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -276,6 +279,8 @@ Maxwell's equations take the same coordinate-free form in curved spacetime.
 ---
 
 ## Divergence Theorem
+
+For a continuously differentiable vector field on a region with a piecewise smooth closed boundary, the theorem equates the volume integral of divergence with flux through the outward-oriented boundary [@openstaxDivergence].
 
 ```
   ∫∫∫_V (∇·F) dV  =  ∮∮_S F·dA

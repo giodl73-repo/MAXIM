@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BATCH.md or promote .proof/backfill/sources/scripting/proof-source/02-BATCH.source.md after review"
 proof_original: "02-BATCH.md"
+proof_repair_command: "proof backfill 02-BATCH.md --output-source .proof/backfill/sources/scripting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -96,6 +99,8 @@ Side-by-side execution model comparison:
 ---
 
 ## Language Snapshot
+
+Windows uses cmd.exe to interpret commands and execute batch files [@scripting-source-02].
 
 | Attribute | Value |
 |-----------|-------|

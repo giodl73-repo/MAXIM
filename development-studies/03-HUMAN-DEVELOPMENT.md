@@ -58,6 +58,8 @@ The capabilities approach is a fundamental critique of income-based development 
 
 ## 1. Sen's Capabilities Approach
 
+In the capability approach, functionings are what a person actually does or is, while capabilities are the genuine opportunities to achieve those functionings [@sep-capability-approach].
+
 Amartya Sen developed the capabilities approach in a series of works: *Equality of What?* (Tanner Lecture 1979), *Commodities and Capabilities* (1985), *Development as Freedom* (1999).
 
 **Core distinction**:

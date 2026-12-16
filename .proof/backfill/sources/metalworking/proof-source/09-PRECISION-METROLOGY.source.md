@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PRECISION-METROLOGY.md or promote .proof/backfill/sources/metalworking/proof-source/09-PRECISION-METROLOGY.source.md after review"
 proof_original: "09-PRECISION-METROLOGY.md"
+proof_repair_command: "proof backfill 09-PRECISION-METROLOGY.md --output-source .proof/backfill/sources/metalworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ TOLERANCE MAGNITUDE EXAMPLES:
 ---
 
 ## Dimensional Tolerances and ISO 286 Fits
+
+ISO 286-1 defines the basis of the ISO tolerance code for linear sizes and the terminology for deviations and fits [@metal-iso-fits].
 
 ### ISO 286 System
 

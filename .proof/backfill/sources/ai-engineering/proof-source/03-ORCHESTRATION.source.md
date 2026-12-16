@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ORCHESTRATION.md or promote .proof/backfill/sources/ai-engineering/proof-source/03-ORCHESTRATION.source.md after review"
 proof_original: "03-ORCHESTRATION.md"
+proof_repair_command: "proof backfill 03-ORCHESTRATION.md --output-source .proof/backfill/sources/ai-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -721,6 +724,8 @@ that will need any of those properties, start with LangGraph.
 ```
 
 ### The "No Framework" Option
+
+For a fixed workflow, direct model calls and ordinary application code can be enough. Start with the simplest implementation and add orchestration when the evaluation shows you need capabilities such as branching or state management [@anthropicEffectiveAgents].
 
 For many production systems, the right answer is the Anthropic SDK directly:
 

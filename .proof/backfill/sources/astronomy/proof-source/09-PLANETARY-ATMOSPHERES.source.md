@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PLANETARY-ATMOSPHERES.md or promote .proof/backfill/sources/astronomy/proof-source/09-PLANETARY-ATMOSPHERES.source.md after review"
 proof_original: "09-PLANETARY-ATMOSPHERES.md"
+proof_repair_command: "proof backfill 09-PLANETARY-ATMOSPHERES.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -307,6 +310,8 @@ P level    Layer            Feature
 ---
 
 ## 7. Biosignatures in Spectra
+
+Atmospheric oxygen can accumulate through nonbiological processes. Interpreting a spectral oxygen detection requires other observations and a model of the planet’s atmosphere and environment [@schwietermanBiosignatureOverview].
 
 ### The Thermodynamic Argument
 

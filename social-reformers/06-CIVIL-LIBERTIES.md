@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Thurgood Marshall was lead counsel in the litigation that led to the 1954 *Brown v. Board of Education* decision [@social-reformers-source-06].
+
 ```
   AMERICAN CIVIL LIBERTIES: THE LEGAL ARCHITECTURE
   ==================================================

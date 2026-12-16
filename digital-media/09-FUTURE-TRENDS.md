@@ -196,6 +196,8 @@ CONTENT CREATION FOR SPATIAL:
 
 ## Decentralized Social: ActivityPub and AT Protocol
 
+ActivityPub specifies a client-to-server protocol for account activity and a server-to-server protocol for federation. An implementation can support one or both parts [@w3c-activitypub].
+
 ```
 DECENTRALIZED SOCIAL PROTOCOL LANDSCAPE
 =========================================

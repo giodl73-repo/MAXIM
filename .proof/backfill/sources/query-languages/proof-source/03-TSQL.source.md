@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-TSQL.md or promote .proof/backfill/sources/query-languages/proof-source/03-TSQL.source.md after review"
 proof_original: "03-TSQL.md"
+proof_repair_command: "proof backfill 03-TSQL.md --output-source .proof/backfill/sources/query-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ T-SQL is your home base. This file isn't a tutorial — it's a bridge from the S
 ---
 
 ## DIALECT SNAPSHOT
+
+Use `ORDER BY` with `TOP` when the order must determine which rows are returned [@ql-tsql-top].
 
 | Attribute | Value |
 |-----------|-------|

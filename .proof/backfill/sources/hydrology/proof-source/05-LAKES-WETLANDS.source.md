@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-LAKES-WETLANDS.md or promote .proof/backfill/sources/hydrology/proof-source/05-LAKES-WETLANDS.source.md after review"
 proof_original: "05-LAKES-WETLANDS.md"
+proof_repair_command: "proof backfill 05-LAKES-WETLANDS.md --output-source .proof/backfill/sources/hydrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -203,6 +206,8 @@ MITIGATION APPROACHES:
 ---
 
 ## Lake Water Balance and Residence Time
+
+A lake water budget must account for surface flows, groundwater exchange, precipitation, and evaporation. When storage changes, it must also account for the amount retained or released [@epaLakeRestoration].
 
 ```
 LAKE WATER BALANCE:

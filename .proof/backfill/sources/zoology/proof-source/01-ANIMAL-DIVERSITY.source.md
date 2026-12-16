@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANIMAL-DIVERSITY.md or promote .proof/backfill/sources/zoology/proof-source/01-ANIMAL-DIVERSITY.source.md after review"
 proof_original: "01-ANIMAL-DIVERSITY.md"
+proof_repair_command: "proof backfill 01-ANIMAL-DIVERSITY.md --output-source .proof/backfill/sources/zoology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Animal Diversity and Phylogeny
 
 ## The Big Picture
+
+Animal phylogenies draw on anatomy, development, and genetic evidence to infer relationships [@zoology-source-01].
 
 Animal phylogeny has been transformed by molecular data. The deep topology — Bilateria splitting into Protostomia and Deuterostomia; Ecdysozoa and Lophotrochozoa within Protostomia — was largely unknown before 1997 (Aguinaldo et al.). Most "classic" animal relationships based on morphology were wrong. The molecular tree is now well-resolved at the phylum level; within-phylum relationships and species-level systematics remain active research.
 

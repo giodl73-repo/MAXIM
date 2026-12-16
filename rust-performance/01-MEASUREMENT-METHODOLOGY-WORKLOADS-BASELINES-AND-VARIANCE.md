@@ -86,6 +86,8 @@ large UTF-8 records with malformed tails.
 
 ## Baselines and Experimental Design
 
+Measure the baseline and candidate under comparable conditions. Repeat the runs and look at their variation before attributing a difference to the code change [@perfBookBenchmark].
+
 The safest comparison is an interleaved A/B sequence on the same host:
 
 ```

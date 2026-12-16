@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-BILLIARDS-POOL.md or promote .proof/backfill/sources/games-history/proof-source/05-BILLIARDS-POOL.source.md after review"
 proof_original: "05-BILLIARDS-POOL.md"
+proof_repair_command: "proof backfill 05-BILLIARDS-POOL.md --output-source .proof/backfill/sources/games-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -273,6 +276,8 @@ Pool hall culture, 1920s-1960s:
 ---
 
 ## Section 5: Snooker — The British Apex
+
+The sport’s governing body traces snooker’s origins to British Army players in Jubbulpore, now Jabalpur, in 1875 [@wpbsaSnookerHistory].
 
 ### Origin Story
 

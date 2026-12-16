@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-BOARD-GAMES-MODERN.md or promote .proof/backfill/sources/games-history/proof-source/07-BOARD-GAMES-MODERN.source.md after review"
 proof_original: "07-BOARD-GAMES-MODERN.md"
+proof_repair_command: "proof backfill 07-BOARD-GAMES-MODERN.md --output-source .proof/backfill/sources/games-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ Warhammer 40K         Taboo, Cranium         Pathfinder
 ---
 
 ## Section 1: Monopoly — Corrupted Origins
+
+Elizabeth Magie obtained a patent for The Landlord’s Game in 1904. Its design grew out of her interest in sharing ideas about land ownership and economic rent [@locMagieLandlordGame].
 
 ### The Landlord's Game (1903)
 

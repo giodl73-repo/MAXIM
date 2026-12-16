@@ -123,6 +123,8 @@ every HAL — typed access to fixed addresses.
 
 ## `volatile` — The Most Important Keyword in Embedded
 
+GCC can reorder ordinary memory accesses around a volatile access. If those accesses must be ordered, use the synchronization mechanism required by the target and toolchain [@gcc-volatiles].
+
 The optimizing compiler assumes memory only changes when *your code* changes
 it. Hardware registers violate that assumption: an input register changes
 because a pin moved; a status flag clears itself when read. Without `volatile`,

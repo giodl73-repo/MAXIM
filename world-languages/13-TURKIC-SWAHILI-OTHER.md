@@ -21,6 +21,8 @@ updated: null
 
 ## Overview
 
+Swahili is a Bantu language that serves as a lingua franca across much of East Africa [@world-languages-source-13].
+
 ```
 DIVERSE LANGUAGE PROFILES
 ===========================

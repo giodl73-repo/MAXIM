@@ -38,6 +38,8 @@ updated: null
 
 ## Type Hierarchy and Implicits/Givens
 
+Scala 3 given instances supply values for contextual parameters [@languages-scala-given].
+
 Two things about Scala that bite everyone without a diagram: the unified type hierarchy (Nothing is the bottom type — not an exception, not a special case) and the implicit/given resolution order (the compiler is doing a structured search at each call site).
 
 ```

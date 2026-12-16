@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MOVABLE-TYPE-EAST-ASIA.md or promote .proof/backfill/sources/printing-publishing/proof-source/03-MOVABLE-TYPE-EAST-ASIA.source.md after review"
 proof_original: "03-MOVABLE-TYPE-EAST-ASIA.md"
+proof_repair_command: "proof backfill 03-MOVABLE-TYPE-EAST-ASIA.md --output-source .proof/backfill/sources/printing-publishing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ EAST ASIAN MOVABLE TYPE TIMELINE
 ---
 
 ## Bi Sheng's Ceramic Type (~1040 CE)
+
+Shen Kuo describes Bi Sheng shaping individual characters in clay and firing them to make reusable printing types [@print-shen-bi].
 
 ```
 BI SHENG CERAMIC TYPE PROCESS

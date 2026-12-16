@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-RUSSIAN.md or promote .proof/backfill/sources/world-languages/proof-source/06-RUSSIAN.source.md after review"
 proof_original: "06-RUSSIAN.md"
+proof_repair_command: "proof backfill 06-RUSSIAN.md --output-source .proof/backfill/sources/world-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Russian — Language Reference
 
 ## Profile at a Glance
+
+Russian belongs to the East Slavic branch of Indo-European [@world-languages-source-06].
 
 ```
 +--------------------------------------------------------------------+

@@ -97,6 +97,8 @@ dimension** gives the answer in closed form:
 
 ## Iterated Function Systems: Fractals as Fixed Points
 
+On a complete metric space, a finite family of strict contractions has a unique nonempty compact invariant set. Iterating the corresponding set map from a nonempty compact set converges to that invariant set in Hausdorff distance [@hutchinson1981-fractals, section 3.1].
+
 The deepest unifying idea: a fractal is the **unique fixed point of a contraction on the space of
 compact sets**. This is the Banach fixed-point theorem applied to *shapes*.
 

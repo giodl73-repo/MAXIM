@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Digestion breaks food into molecules that can be absorbed. The small intestine transfers many digestion products across its lining into blood or lymph [@openstax-ap-23-7-chemical-digestion-and-absorption-a-closer-look].
+
 ```
 DIGESTIVE SYSTEM: 9-meter tube from mouth to anus
 Four functions: Ingestion → Digestion → Absorption → Excretion

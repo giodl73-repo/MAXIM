@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-WOOD-JOINERY.md or promote .proof/backfill/sources/furniture/proof-source/01-WOOD-JOINERY.source.md after review"
 proof_original: "01-WOOD-JOINERY.md"
+proof_repair_command: "proof backfill 01-WOOD-JOINERY.md --output-source .proof/backfill/sources/furniture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ THE JOINERY PROBLEM HIERARCHY
 ---
 
 ## Wood Anatomy
+
+As wood dries, it generally shrinks more tangentially, along the growth rings, than radially, across the rings. The difference helps explain why boards cut at different angles move differently [@fpl-wood-moisture-faq].
 
 Understanding joinery requires understanding what wood actually is.
 

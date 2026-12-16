@@ -229,6 +229,8 @@ in stereo (guide 06) and image stitching seam selection.
 
 ## Layer 6: Deep Segmentation — Learning the Labels
 
+U-Net uses a contracting path to gather context and an expanding path to recover spatial resolution. Connections from matching stages of the contracting path provide detail for localization [@ronneberger2015-unet, section 2].
+
 Classical methods group by *appearance*; deep methods group by learned *semantics*. The
 breakthrough was the **Fully Convolutional Network** (FCN, 2015): replace a
 classifier's dense layers with convolutions so the output is a dense label map at the
