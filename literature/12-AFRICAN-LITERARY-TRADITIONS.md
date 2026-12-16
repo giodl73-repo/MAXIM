@@ -87,3 +87,18 @@ the different relationships each work sets up between teller and listener.
 | A story nested inside another story | Salih’s narrator listening to Mustafa, then Couto’s first notebook |
 
 See also [West African Vernacular Print Traditions](30-WEST-AFRICAN-VERNACULAR-PRINT.md).
+
+## Related encyclopedia entries
+
+- [Swahili Utendi Poetry](32-SWAHILI-UTENDI-POETRY.md)
+- [Amharic Prose and the Ethiopian Novel](33-AMHARIC-PROSE-ETHIOPIAN-NOVEL.md)
+- [Somali Poetic Chains and the Deelley Debate](34-SOMALI-POETIC-CHAINS.md)
+- [Akan Proverb Collections and Literary Form](35-AKAN-PROVERB-COLLECTIONS.md)
+- [Yorùbá Praise Poetry and the Oríkì](36-YORUBA-ORIKI-PRAISE-POETRY.md)
+- [Hausa Popular Fiction and Market Publishing](37-HAUSA-POPULAR-FICTION-MARKET-PUBLISHING.md)
+- [Zulu Praise Poetry and the Imbongi](38-ZULU-PRAISE-POETRY-IMBONGI.md)
+- [Afrikaans Poetry and Translation Networks](39-AFRIKAANS-POETRY-TRANSLATION-NETWORKS.md)
+- [Portuguese-Language Literature in Angola](40-PORTUGUESE-LANGUAGE-LITERATURE-ANGOLA.md)
+- [Mozambican Fiction and the Postcolonial City](41-MOZAMBICAN-FICTION-POSTCOLONIAL-CITY.md)
+- [Senegalese Literature in French and Wolof](42-SENEGALESE-LITERATURE-FRENCH-WOLOF.md)
+- [Reading Things Fall Apart](43-THINGS-FALL-APART.md)

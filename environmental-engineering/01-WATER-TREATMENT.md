@@ -536,3 +536,7 @@ specific distribution system.
 adsorb PFAS — they do not destroy it. The exhausted media then contains concentrated
 PFAS and must itself be properly disposed (high-temperature incineration >1100°C or
 permitted landfill). Treatment shifts the problem, it does not eliminate it.
+
+## Related encyclopedia entries
+
+- [Water Distribution Leakage and District Metering](11-WATER-DISTRIBUTION-LEAKAGE.md)

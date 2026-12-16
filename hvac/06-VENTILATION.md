@@ -344,3 +344,7 @@ furnace is possible.
 ventilation with a "boost factor" (e.g., run at 3× required CFM for ⅓ of the time).
 This is why Panasonic WhisperGreen with intermittent ventilation mode is a popular
 code compliance approach.
+
+## Related encyclopedia entries
+
+- [Passive Cooling in Hot Humid Buildings](10-PASSIVE-COOLING-HOT-HUMID.md)

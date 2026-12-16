@@ -58,3 +58,9 @@ See also [Disaster Recovery Administration](04-DISASTER-RECOVERY-ADMINISTRATION.
 See also [Public Libraries as Civic Institutions](05-PUBLIC-LIBRARY-INSTITUTIONS.md).
 
 See also [Public Utilities and Tariff Setting](07-PUBLIC-UTILITY-TARIFFS.md).
+
+## Related encyclopedia entries
+
+- [Municipal Boundary Changes and Service Districts](08-MUNICIPAL-BOUNDARY-CHANGES.md)
+- [Participatory Budgeting and Project Selection](09-PARTICIPATORY-BUDGETING.md)
+- [Federal Grants and Intergovernmental Bargaining](16-FEDERAL-GRANTS-BARGAINING.md)

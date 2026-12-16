@@ -50,3 +50,7 @@ See also [Persian literary traditions](18-PERSIAN-LITERARY-TRADITIONS.md).
 - Identify language, form, and edition.
 - Compare what gives a poem or prose account its authority.
 - Record the manuscript's place in transmission when it figures in the interpretation.
+
+## Related encyclopedia entries
+
+- [Uyghur Poetry and Manuscript Circulation](45-UYGHUR-POETRY-MANUSCRIPT-CIRCULATION.md)

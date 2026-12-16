@@ -51,3 +51,7 @@ See also [rural depopulation and service access](41-RURAL-DEPOPULATION-SERVICE-A
 - Define which service or authority is concentrated.
 - Compare major centers with outer-island stops and actual travel routes.
 - Use both population and access measures to interpret centralization.
+
+## Related encyclopedia entries
+
+- [Madagascar's Central Highlands and Political Centers](59-MADAGASCAR-CENTRAL-HIGHLANDS-POLITICAL-CENTERS.md)

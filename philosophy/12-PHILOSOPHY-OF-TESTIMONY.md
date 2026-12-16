@@ -51,3 +51,7 @@ See also [epistemology](02-EPISTEMOLOGY.md).
 - Identify what the speaker asserts and how they learned it.
 - Ask which grounds the theory requires from the listener.
 - Check what would defeat the belief and whether further reports are independent.
+
+## Related encyclopedia entries
+
+- [William James and Pragmatic Belief](22-WILLIAM-JAMES-PRAGMATIC-BELIEF.md)

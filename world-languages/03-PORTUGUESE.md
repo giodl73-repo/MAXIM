@@ -346,3 +346,7 @@ In temporal/conditional clauses about future events, Portuguese demands
 future subjunctive where Spanish uses present subjunctive:
   Spanish: "Cuando llegues..." (present subj)
   Portuguese: "Quando chegares..." (future subj) or "Quando chegar" (EP)
+
+## Related encyclopedia entries
+
+- [Portuguese in Angola, Mozambique, and Timor-Leste](15-PORTUGUESE-ANGOLA-MOZAMBIQUE-TIMOR.md)

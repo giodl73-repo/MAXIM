@@ -599,3 +599,7 @@ egg yolk binder, applied at room temperature. Both precede oil paint by centurie
 **Fayum portraits**: These are not Egyptian in style — they are Greco-Roman portrait
 paintings inserted into Egyptian mummy wrappings. They represent cultural fusion, not
 Egyptian continuity.
+
+## Related encyclopedia entries
+
+- [Ancient Greek Vase Painting and Workshop Attribution](20-GREEK-VASE-PAINTING-ATTRIBUTION.md)
