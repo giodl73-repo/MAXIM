@@ -63,3 +63,16 @@ Compare these institutions with Christianity in a setting outside Europe, such a
 | Is a practice representative? | Comparison across named communities and periods |
 
 See also [Quaker Traditions and Institutions](22-QUAKER-TRADITIONS.md).
+
+## Related encyclopedia entries
+
+- [Eastern Orthodox Christianity and Conciliar Authority](25-EASTERN-ORTHODOX-CONCILIAR-AUTHORITY.md)
+- [Oriental Orthodox Churches and Liturgical Families](26-ORIENTAL-ORTHODOX-LITURGICAL-FAMILIES.md)
+- [Roman Catholic Religious Orders and Their Rules](27-ROMAN-CATHOLIC-RELIGIOUS-ORDERS.md)
+- [Lutheran Traditions and Confessional Documents](28-LUTHERAN-CONFESSIONAL-DOCUMENTS.md)
+- [Reformed Churches and the Presbytery](29-REFORMED-CHURCHES-PRESBYTERY.md)
+- [Methodism and the Class Meeting](30-METHODISM-CLASS-MEETING.md)
+- [Anabaptist Traditions and Congregational Discipline](31-ANABAPTIST-CONGREGATIONAL-DISCIPLINE.md)
+- [Pentecostal Worship and Global Congregations](32-PENTECOSTAL-WORSHIP.md)
+- [Early Christian Catechesis and Initiation](34-EARLY-CHRISTIAN-CATECHESIS-INITIATION.md)
+- [Christian Hymnals and Congregational Song](35-CHRISTIAN-HYMNALS-CONGREGATIONAL-SONG.md)

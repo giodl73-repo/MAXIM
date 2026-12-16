@@ -653,3 +653,7 @@ The Selimiye Mosque's dome is structurally more efficient than Hagia Sophia's â€
 achieved a slightly larger diameter with significantly thinner walls and more visible
 structural logic. The ornamental complexity sits on top of very sophisticated structural
 thinking.
+
+## Related encyclopedia entries
+
+- [Ottoman Tilework and Architectural Programs](10-OTTOMAN-TILEWORK-PROGRAMS.md)

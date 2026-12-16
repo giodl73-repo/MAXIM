@@ -351,3 +351,7 @@ His major philosophical work addresses a crisis: educated Jews who know Aristotl
 **Averroes' "double truth" doctrine** — This is largely a misreading promoted by his critics. Averroes argued that philosophy and religion address the same truth at different levels (demonstrative, dialectical, rhetorical). The "two truths can contradict" reading was attributed to him to justify condemnation.
 
 **Scholasticism as sterile logic-chopping** — This is the Renaissance humanist caricature. Scholastic disputation (quaestio format: objections → response → replies to objections) is a rigorous method for exposing conceptual difficulties. Aquinas' Summa Theologiae is one of the most systematically organized philosophical works in any tradition.
+
+## Related encyclopedia entries
+
+- [Al-Farabi on the Virtuous City](../philosophy/21-AL-FARABI-VIRTUOUS-CITY.md)

@@ -51,3 +51,7 @@ See also [religion and society](06-SOCIOLOGY-RELIGION.md).
 - Identify the ritual destination and religious purpose.
 - Map where travelers could join, stop, and receive assistance.
 - Match named routes and buildings to the period under discussion.
+
+## Related encyclopedia entries
+
+- [Red Sea Pilgrimage Ports and Seasonal Movement](../historical-geography/57-RED-SEA-PILGRIMAGE-PORTS.md)

@@ -51,3 +51,7 @@ See also [translation](08-TRANSLATION.md) and [Persian literary traditions](18-P
 - Identify the translator, edition, and sequence you read.
 - Compare placement and form as well as dictionary meaning.
 - Trace which version reviews, reprints, or later authors actually cite.
+
+## Related encyclopedia entries
+
+- [Classical Sanskrit Court Poetry](46-CLASSICAL-SANSKRIT-COURT-POETRY.md)

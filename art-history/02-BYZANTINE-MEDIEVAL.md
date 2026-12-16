@@ -533,3 +533,7 @@ Justinian). The structural problem: how to set a circular dome on a square base.
 Solution: pendentives (spherical triangles filling the corners) transition between
 square and circle. The dome appears to float on a ring of windows — the effect is
 deliberate: the Emperor enters under the celestial vault.
+
+## Related encyclopedia entries
+
+- [Byzantine Mosaic Programs and Viewing Distance](21-BYZANTINE-MOSAIC-PROGRAMS.md)

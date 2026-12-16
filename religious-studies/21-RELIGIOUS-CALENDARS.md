@@ -51,3 +51,7 @@ See also [Islam](10-ISLAM.md) and [Judaism](11-JUDAISM.md).
 - Identify the calendar rule and the day boundary.
 - Check whether a leap month or sighting affects the answer.
 - Name the community or authority when the observed date is the question.
+
+## Related encyclopedia entries
+
+- [Ethiopian Orthodox Christianity and the Liturgical Year](36-ETHIOPIAN-ORTHODOX-LITURGICAL-YEAR.md)

@@ -537,3 +537,7 @@ Machu Picchu is not Cusco and was not the Inca capital. It was almost certainly 
 European conquest of the Americas was primarily a demographic catastrophe via disease. Indigenous populations had no immunity to smallpox, measles, typhus, influenza. Estimates: 50–90% of pre-contact population died within 100 years of contact. This is the largest demographic collapse in recorded human history. Conquest with 168 men (Pizarro vs. the Inca) is only possible because the society was already collapsing from epidemic disease.
 
 See also [Andean Settlement and Exchange](20-ANDEAN-SETTLEMENT-EXCHANGE.md).
+
+## Related encyclopedia entries
+
+- [Mapuche Borderlands and Treaty Meetings](51-MAPUCHE-TREATY-MEETINGS.md)

@@ -113,3 +113,9 @@ historical context.
 | Nyaya testimony | What makes the speaker competent and the report intelligible? |
 | Mohist inclusive concern | Who entered the assessment of benefits and harms? |
 | Avicenna’s suspended person | What does the person take themselves to know, and what follows about the soul? |
+
+## Related encyclopedia entries
+
+- [Nāgārjuna on Dependence and Emptiness](23-NAGARJUNA-DEPENDENCE-EMPTINESS.md)
+- [Zhuangzi on Perspective and Skill](24-ZHUANGZI-PERSPECTIVE-AND-SKILL.md)
+- [Xunzi on Ritual and Human Nature](25-XUNZI-RITUAL-HUMAN-NATURE.md)

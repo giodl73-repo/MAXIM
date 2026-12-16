@@ -324,3 +324,7 @@ Neuroscience can answer the "easy problems" — how the brain implements functio
 
 **"Dualism was definitively refuted."**
 Substance dualism (Descartes) is almost universally rejected due to the interaction problem and the causal closure of the physical. But property dualism (Chalmers) is a serious, well-defended contemporary position held by prominent philosophers. "Dualism" in the substance sense is dead; in the property sense it is very much alive.
+
+## Related encyclopedia entries
+
+- [Augustine on Time and Memory](../philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md)

@@ -54,3 +54,11 @@ See also [public procurement](01-PUBLIC-PROCUREMENT.md).
 - Match disclosed records to the decision chronology before drawing conclusions.
 
 See also [Civil Service Recruitment and Merit Systems](06-CIVIL-SERVICE-MERIT.md).
+
+## Related encyclopedia entries
+
+- [Legislative Committees and Public Hearings](10-LEGISLATIVE-COMMITTEES-PUBLIC-HEARINGS.md)
+- [Ombuds Institutions and Administrative Complaints](11-OMBUDS-INSTITUTIONS.md)
+- [Public Consultation and the Administrative Record](13-PUBLIC-CONSULTATION-ADMINISTRATIVE-RECORD.md)
+- [National Statistical Offices and Institutional Independence](14-NATIONAL-STATISTICAL-OFFICES.md)
+- [Local Elections and Ballot Design](15-LOCAL-ELECTIONS-BALLOT-DESIGN.md)

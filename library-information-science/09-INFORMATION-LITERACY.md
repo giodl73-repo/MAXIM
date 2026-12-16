@@ -315,3 +315,7 @@ is non-rival with near-zero copy cost, so markets impose artificial scarcity
 good and the product; and access tracks ability to pay, producing the digital divide.
 Open access, content licensing, and the attention economy are all consequences of
 these properties — the same economics that govern software.
+
+## Related encyclopedia entries
+
+- [Bibliographies as Research Tools](10-BIBLIOGRAPHIES-AS-RESEARCH-TOOLS.md)
