@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/07-INFORMATION-ARCHITECTURE-VISUALIZATION.md
 canonical_path: human-computer-interaction/07-INFORMATION-ARCHITECTURE-VISUALIZATION.md
-backsource_ids: [proof-backfill:human-computer-interaction:07-information-architecture-visualization]
+backsource_ids: [proof-backfill:human-computer-interaction:07-information-architecture-visualization, git-history:human-computer-interaction:07-information-architecture-visualization]
 concepts: [information-architecture, navigation, findability, search-ux, data-visualization, visual-encoding, dashboards]
 root_concepts: [information-architecture-visualization]
 index_roles: [guide, root-concept]

@@ -28,6 +28,12 @@ updated: null
 ---
 # World Literature
 
+For a reading path through an Arabic ode, a maqama, and a novel, see [Arabic Literary Traditions](10-ARABIC-LITERARY-TRADITIONS.md).
+
+Continue with [Chinese Literary Traditions](11-CHINESE-LITERARY-TRADITIONS.md) for its worked comparison.
+
+Continue with [South Asian Literary Traditions](13-SOUTH-ASIAN-LITERARY-TRADITIONS.md) for a worked example.
+
 ## The Big Picture
 
 "World literature" is both a descriptive and a theoretical category. Descriptively, it refers to literary production across the world's traditions. Theoretically, it names a set of debates about how literary traditions relate to one another, how texts travel across languages and cultures, and whether there is a meaningful concept of global literary value.
@@ -734,3 +740,15 @@ Fantasy creates worlds that are not real. Magical realism depicts the real world
 
 **The ghazal is not just any Persian/Urdu poetry**
 It is a specific formal structure: pairs of rhyming lines (sher/bayt), a repeated radif (refrain word or phrase) after the qafia (rhyme word), and the poet's name or pseudonym in the final couplet (maqta). Each couplet is relatively independent — ghazals are characterized by the discontinuity between their couplets, held together only by the formal constraint, not by logical or narrative progression.
+
+See also [Japanese Literary Traditions](14-JAPANESE-LITERARY-TRADITIONS.md).
+
+See also [Spanish American Literary Traditions](15-SPANISH-AMERICAN-LITERARY-TRADITIONS.md).
+
+See also [Korean Literary Traditions](16-KOREAN-LITERARY-TRADITIONS.md).
+
+See also [Persian Literary Traditions](18-PERSIAN-LITERARY-TRADITIONS.md).
+
+See also [Vietnamese Literary Traditions](20-VIETNAMESE-LITERARY-TRADITIONS.md).
+
+See also [Indonesian Literary Traditions](22-INDONESIAN-LITERARY-TRADITIONS.md).

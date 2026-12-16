@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/09-INFORMATION-LITERACY.md
 canonical_path: library-information-science/09-INFORMATION-LITERACY.md
-backsource_ids: [proof-backfill:library-information-science:09-literacy, git-history:library-information-science:09-literacy]
+backsource_ids: [proof-backfill:library-information-science:09-information-literacy, git-history:library-information-science:09-information-literacy]
 concepts: [information literacy, search strategy, source evaluation, lateral reading, information ethics, copyright, information economics, ACRL Framework]
 root_concepts: [information literacy]
 index_roles: [guide]

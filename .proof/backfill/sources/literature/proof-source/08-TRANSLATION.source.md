@@ -508,3 +508,7 @@ Almost everything can be translated with enough explanation. The question is wha
 
 **Machine translation is not just "fast human translation"**
 Human translation involves understanding and interpretation — what does this text mean, in this context, for this purpose? Neural MT produces probable sequences given training data patterns. For routine, formulaic, high-resource-language text, this works well. For literary text, it systematically fails in ways that are characteristic of its training objective (fluency maximization), not random.
+
+See also [Eastern European Literary Translation Networks](26-EASTERN-EUROPEAN-TRANSLATION-NETWORKS.md).
+
+See also [Translation and the Reception of Poetry](31-TRANSLATION-RECEPTION-POETRY.md).

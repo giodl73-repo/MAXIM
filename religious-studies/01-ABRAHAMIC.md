@@ -19,6 +19,12 @@ updated: null
 ---
 # Abrahamic Religions — Judaism, Christianity, Islam
 
+Continue with [Christianity](09-CHRISTIANITY.md) for its worked comparison.
+
+Continue with [Islam](10-ISLAM.md) for a worked comparison.
+
+Continue with [Judaism](11-JUDAISM.md) for a worked comparison.
+
 ## The Big Picture
 
 Three traditions — Judaism, Christianity, Islam — share a genealogy, define themselves
@@ -220,9 +226,9 @@ How is Jesus related to God? This question drove three centuries of dispute.
 |  Jesus has two natures SO distinct they're nearly two persons.      |
 |  Mary = Christotokos (Christ-bearer), not Theotokos (God-bearer).   |
 |                                                                     |
-|  Monophysitism (condemned 451 CE, Chalcedon):                       |
-|  Jesus has ONE nature (divine absorbed human).                      |
-|  (Still held by Coptic, Ethiopian, Armenian churches)               |
+|  Oriental Orthodox churches did not receive Chalcedon (451).       |
+|  Their forms of miaphysite teaching affirm Christ's humanity       |
+|  and divinity united, without absorption of the human nature.      |
 |                                                                     |
 |  Chalcedonian formula (451 CE, still normative for                  |
 |  Catholic, Orthodox, Protestant):                                   |
@@ -230,6 +236,8 @@ How is Jesus related to God? This question drove three centuries of dispute.
 |   change, division, or separation. One person."                     |
 +---------------------------------------------------------------------+
 ```
+
+For the scope of the Chalcedonian dispute and the churches involved, see the World Council of Churches. [@expOriental]
 
 The Trinity: Father, Son, Holy Spirit — one God in three persons (hypostases).
 Not three gods (tritheism). Not one God in three modes (modalism/Sabellianism,

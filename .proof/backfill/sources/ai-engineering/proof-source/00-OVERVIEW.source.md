@@ -184,6 +184,10 @@ from answer correctness so this case can fail the citation check.
 E is an expected abstention because the approved corpus no longer contains
 the answer. In A the answer was present and retrieval missed it.
 
+Once you have labeled cases, use the
+[worked release decision](02-EVALS-HARNESS.md#worked-release-decision-for-a-document-assistant)
+to compare a candidate against the current configuration.
+
 ---
 
 ## Key Metrics That Drive Architecture Decisions

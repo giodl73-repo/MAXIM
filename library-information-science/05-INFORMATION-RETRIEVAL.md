@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/05-INFORMATION-RETRIEVAL.md
 canonical_path: library-information-science/05-INFORMATION-RETRIEVAL.md
-backsource_ids: [proof-backfill:library-information-science:05-retrieval, git-history:library-information-science:05-retrieval]
+backsource_ids: [proof-backfill:library-information-science:05-information-retrieval, git-history:library-information-science:05-information-retrieval]
 concepts: [information retrieval, Boolean retrieval, ranked retrieval, precision, recall, relevance, TF-IDF, BM25, inverted index, vector space model]
 root_concepts: [information retrieval]
 index_roles: [guide]

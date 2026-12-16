@@ -1,0 +1,65 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:religious-studies:christianity
+kind: guide
+module: religious-studies
+section: religious-studies
+title: "Christianity"
+status: in-review
+source_custody: partial
+current_path: religious-studies/09-CHRISTIANITY.md
+canonical_path: religious-studies/09-CHRISTIANITY.md
+backsource_ids: [proof-backfill:religious-studies:09-christianity]
+concepts: [christianity]
+root_concepts: [christianity]
+index_roles: [guide, root-concept]
+remap_from: []
+remap_to: []
+updated: null
+---
+# 09 — Christianity
+
+## The Big Picture
+
+```
+Jesus movements -> communities -> scriptures and institutions -> regional traditions
+                       |                    |                          |
+                 letters and worship     councils                local histories
+```
+
+## From communities to institutions
+
+Christian communities trace their origins to Jesus and the communities that formed around his followers in the first century. Read early letters as communications to particular communities. Later debates about scripture, ecclesial authority, and the status of Jesus brought bishops, councils, and local churches into arguments that unfolded over generations. See [Abrahamic Religions](01-ABRAHAMIC.md) for a comparative introduction. [@expChristianity]
+
+Christians use scripture in worship, instruction, and debate. The authority attached to church teaching, councils, and inherited practice varies across traditions. When a source invokes “the church,” identify which institution or community the author means. [@expChristianity]
+
+## Compare institutional arrangements
+
+| Tradition | A question for comparison |
+| --- | --- |
+| Roman Catholic | How do bishops, councils, and the bishop of Rome exercise authority? |
+| Eastern Orthodox | How do self-governing churches share a liturgical and conciliar tradition? |
+| Oriental Orthodox | How did churches including the Coptic and Armenian churches develop distinct institutions after disputes over Chalcedon? |
+| Protestant traditions | How did different reform movements change authority, worship, and access to scripture? |
+
+These rows give starting points. A regional history may also require studying the Church of the East, independent churches, or movements that cross denominational lines. The World Council of Churches provides a separate overview of the Oriental Orthodox family. [@expChristianity] [@expWorldwide] [@expOriental]
+
+## Worked comparison — Chalcedon and the Reformation
+
+Begin with Chalcedon in 451. Ask how arguments about Christ and the authority of a council shaped relationships between churches. Then compare sixteenth-century European reform movements, where reformers contested church authority and worship in a setting that also involved rulers, printers, and local institutions. The comparison brings two different kinds of division into focus. It also leaves open how quickly and in what ways ordinary communities changed. [@expChristianity]
+
+Compare these institutions with Christianity in a setting outside Europe, such as the long history of the Ethiopian Orthodox Church. A timeline centered on the European Reformation cannot explain the origins of that church. [@expChristianity]
+
+## Common Confusion Points
+
+**Traditions contain regional and institutional differences.** Name the church, place, period, and source before using a practice as representative of Christianity.
+
+## Decision Cheat Sheet
+
+| Question | Start with |
+| --- | --- |
+| How did an early community organize itself? | Letters, descriptions of worship, and local context |
+| What did a division concern? | The disputed teaching, the institution making the decision, and who accepted it |
+| Is a practice representative? | Comparison across named communities and periods |
+
+See also [Quaker Traditions and Institutions](22-QUAKER-TRADITIONS.md).

@@ -28,6 +28,8 @@ updated: null
 ---
 # 00 — Law Overview
 
+For an account of legal validity and how it bears on interpretation and obligation, see [Philosophy of Law](../philosophy/07-PHILOSOPHY-OF-LAW.md).
+
 ## Legal System Taxonomy, Legal Reasoning, Sources of Law
 
 ---
@@ -340,3 +342,5 @@ agencies that regulate all of the above. Criminal law adds state coercion.
 **Regulations have the force of law:** Administrative rules (CFR) are not suggestions. They are binding law, enforceable like statutes, issued by agencies under delegated statutory authority (Chevron deference historically; post-Loper Bright, courts interpret statutes de novo).
 
 **Punitive damages are civil, not criminal:** They can be enormous (BMW v. Gore established proportionality limits), but they're civil damages for outrageous conduct, not criminal punishment. No double jeopardy issue with both criminal conviction and civil punitive damages.
+
+See also [Collective Bargaining](08-COLLECTIVE-BARGAINING.md).

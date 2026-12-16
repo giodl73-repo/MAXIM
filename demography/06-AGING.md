@@ -280,3 +280,5 @@ LONG-TERM CARE:
 **Conventional OADR is increasingly misleading**: Age 65 was meaningful in 1935; less so today. A prospective or economic support ratio corrected for actual labor force behavior and health status gives a more accurate picture of actual support burden.
 
 **Immigration can slow aging but not reverse it**: Adding immigrants temporarily reduces OADR if migrants are working-age. But immigrants also age and their children may be smaller families. The aging effect is merely delayed, not eliminated. Only sustained high-fertility immigration with multigenerational below-replacement fertility can reverse aging — demographically implausible at required scale for most rich countries.
+
+See also [Pension Systems](../economics/06-PENSION-SYSTEMS.md).

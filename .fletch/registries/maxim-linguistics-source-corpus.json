@@ -112,6 +112,26 @@
             "guide": "linguistics/09-COMPUTATIONAL-LINGUISTICS.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.linguistics.linguistic-typology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.language-contact.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2344,6 +2364,448 @@
         "source_repo": "MAXIM",
         "module": "linguistics",
         "guide": "linguistics/09-COMPUTATIONAL-LINGUISTICS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.linguistic-typology.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-linguistics-linguistic-typology.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.linguistic-typology.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-linguistics-linguistic-typology.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.linguistic-typology.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-linguistics-linguistic-typology.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.linguistic-typology.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-linguistics-linguistic-typology.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.linguistic-typology.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/10-LINGUISTIC-TYPOLOGY.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.linguistic-typology.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/10-LINGUISTIC-TYPOLOGY.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.linguistic-typology.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/10-LINGUISTIC-TYPOLOGY.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.linguistic-typology.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/10-LINGUISTIC-TYPOLOGY.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.linguistic-typology.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/10-LINGUISTIC-TYPOLOGY.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.linguistic-typology.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/10-LINGUISTIC-TYPOLOGY.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/10-LINGUISTIC-TYPOLOGY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.language-contact.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-linguistics-language-contact.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.language-contact.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-linguistics-language-contact.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.language-contact.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-linguistics-language-contact.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.language-contact.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-linguistics-language-contact.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.language-contact.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/11-LANGUAGE-CONTACT.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.language-contact.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/11-LANGUAGE-CONTACT.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.language-contact.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/11-LANGUAGE-CONTACT.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.language-contact.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/11-LANGUAGE-CONTACT.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.linguistics.language-contact.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/linguistics/proof-source/11-LANGUAGE-CONTACT.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.linguistics.language-contact.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/11-LANGUAGE-CONTACT.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/linguistics/proof-source/11-LANGUAGE-CONTACT.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "linguistics",
+        "guide": "linguistics/11-LANGUAGE-CONTACT.md",
         "publication_state": "partial-source-custody"
       }
     }

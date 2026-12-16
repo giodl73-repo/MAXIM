@@ -92,6 +92,16 @@
             "guide": "law/07-INTERNATIONAL.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.law.collective-bargaining.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "law",
+            "guide": "law/08-COLLECTIVE-BARGAINING.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -1882,6 +1892,227 @@
         "source_repo": "MAXIM",
         "module": "law",
         "guide": "law/07-INTERNATIONAL.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.law.collective-bargaining.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-law-collective-bargaining.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.law.collective-bargaining.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "law",
+            "guide": "law/08-COLLECTIVE-BARGAINING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-law-collective-bargaining.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "law",
+        "guide": "law/08-COLLECTIVE-BARGAINING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.law.collective-bargaining.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-law-collective-bargaining.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.law.collective-bargaining.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "law",
+            "guide": "law/08-COLLECTIVE-BARGAINING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-law-collective-bargaining.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "law",
+        "guide": "law/08-COLLECTIVE-BARGAINING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.law.collective-bargaining.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/law/proof-source/08-COLLECTIVE-BARGAINING.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.law.collective-bargaining.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "law",
+            "guide": "law/08-COLLECTIVE-BARGAINING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/law/proof-source/08-COLLECTIVE-BARGAINING.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "law",
+        "guide": "law/08-COLLECTIVE-BARGAINING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.law.collective-bargaining.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/law/proof-source/08-COLLECTIVE-BARGAINING.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.law.collective-bargaining.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "law",
+            "guide": "law/08-COLLECTIVE-BARGAINING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/law/proof-source/08-COLLECTIVE-BARGAINING.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "law",
+        "guide": "law/08-COLLECTIVE-BARGAINING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.law.collective-bargaining.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/law/proof-source/08-COLLECTIVE-BARGAINING.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.law.collective-bargaining.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "law",
+            "guide": "law/08-COLLECTIVE-BARGAINING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/law/proof-source/08-COLLECTIVE-BARGAINING.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "law",
+        "guide": "law/08-COLLECTIVE-BARGAINING.md",
         "publication_state": "partial-source-custody"
       }
     }

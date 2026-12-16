@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/00-OVERVIEW.md
 canonical_path: human-computer-interaction/00-OVERVIEW.md
-backsource_ids: [proof-backfill:human-computer-interaction:00-overview]
+backsource_ids: [proof-backfill:human-computer-interaction:00-overview, git-history:human-computer-interaction:00-overview]
 concepts: [human-computer-interaction, discipline-map, design-evaluate-loop, ownership-boundaries, safety-ethics-contract]
 root_concepts: [human-computer-interaction]
 index_roles: [guide, root-concept]

@@ -28,6 +28,10 @@ updated: null
 ---
 # Dharmic Religions — Hinduism, Buddhism, Jainism, Sikhism
 
+Follow Buddhist institutions and transmission beyond the comparative survey in [Buddhism](08-BUDDHISM.md).
+
+Continue with [Hindu Traditions](12-HINDU-TRADITIONS.md) for a worked example.
+
 ## The Big Picture
 
 "Dharmic religions" is a modern scholarly grouping for traditions originating in the
@@ -451,3 +455,7 @@ not fatalism.
 polemical Mahayana label for Theravada. Theravada scholars reject it. The traditions
 differ in doctrine and emphasis but neither is superior; they preserved different
 aspects of early Buddhism.
+
+See also [Sikhism](14-SIKHISM.md).
+
+See also [Jainism](13-JAINISM.md).

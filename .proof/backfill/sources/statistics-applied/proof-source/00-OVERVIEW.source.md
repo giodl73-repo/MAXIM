@@ -28,6 +28,8 @@ updated: null
 ---
 # Applied Statistics — Overview
 
+Continue with [Survey Sampling and Nonresponse](06-SURVEY-SAMPLING.md) for a worked example.
+
 ## The Landscape
 
 ```
@@ -315,3 +317,15 @@ COMPLEMENTS:
 **Identification assumptions need different checks:** With adjustment for measured covariates, the observed data can reveal lack of treatment overlap. Conditional exchangeability also requires a causal argument about unmeasured confounding. An overlap diagnostic cannot establish that argument. [@hernan2020whatif, ch. 3]
 
 **Pre-registration doesn't prevent learning from data:** Pre-registration specifies the primary analysis. Post-hoc exploratory analyses are still valid — just labeled "exploratory." The distinction is between confirmatory (pre-registered, strict type I error) and exploratory (hypothesis-generating, not inferentially valid alone).
+
+See also [Census Fieldwork](07-CENSUS-FIELDWORK.md).
+
+See also [Censuses and Statistical Confidentiality](08-CENSUS-CONFIDENTIALITY.md).
+
+See also [Disability and Labor-Force Measurement](09-DISABILITY-LABOR-FORCE-MEASUREMENT.md).
+
+See also [How Inflation Indices Are Built](10-HOW-INFLATION-INDICES-ARE-BUILT.md).
+
+See also [Longitudinal Surveys and Panel Attrition](11-LONGITUDINAL-SURVEYS-ATTRITION.md).
+
+See also [Household Formation and Demographic Measurement](12-HOUSEHOLD-FORMATION-MEASUREMENT.md).

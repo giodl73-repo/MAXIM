@@ -208,6 +208,8 @@ consuming a vendor's service to running your own platform.
 
 ---
 
+For a museum example, see [Museum Studies](../museum-studies/00-OVERVIEW.md) to follow a donated textile from temporary custody and ownership review to a documented exhibition label.
+
 ## Old World → New World
 
 | Collection concept | Software / business equivalent |

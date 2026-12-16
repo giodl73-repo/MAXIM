@@ -28,6 +28,8 @@ updated: null
 ---
 # Assessment: Formative, Summative, and Authentic
 
+For a worked validity comparison outside school assessment, see [Psychological Measurement](../psychology/07-PSYCHOLOGICAL-MEASUREMENT.md).
+
 ## The Big Picture
 
 Assessment is the process of gathering evidence about student learning. The type, timing, and use of assessment determines whether it supports learning or merely measures it. The central distinction: formative assessment (assessment FOR learning, used to adjust instruction) vs. summative assessment (assessment OF learning, used to measure outcomes). These are different functions that require different designs.

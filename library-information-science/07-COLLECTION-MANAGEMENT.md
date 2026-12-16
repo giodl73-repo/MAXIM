@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/07-COLLECTION-MANAGEMENT.md
 canonical_path: library-information-science/07-COLLECTION-MANAGEMENT.md
-backsource_ids: [proof-backfill:library-information-science:07-collection, git-history:library-information-science:07-collection]
+backsource_ids: [proof-backfill:library-information-science:07-collection-management, git-history:library-information-science:07-collection-management]
 concepts: [collection management, acquisition, deselection, weeding, scholarly communication, open access, serials crisis, licensing]
 root_concepts: [collection management]
 index_roles: [guide]
@@ -198,6 +198,8 @@ operator of repositories* — a move up the value chain analogous to going from
 consuming a vendor's service to running your own platform.
 
 ---
+
+For a museum example, see [Museum Studies](../museum-studies/00-OVERVIEW.md) to follow a donated textile from temporary custody and ownership review to a documented exhibition label.
 
 ## Old World → New World
 

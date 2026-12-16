@@ -19,6 +19,10 @@ updated: null
 ---
 # World Languages — Overview & Taxonomy
 
+Continue with [Fingerspelling and Sign Language](../codes/06-FINGERSPELLING-SIGN.md) for a worked comparison.
+
+For cases of intergenerational transmission, see [Language Revitalization](../oral-tradition/09-DIGITAL-PRESERVATION.md#language-revitalization-documentation-is-not-enough).
+
 ## The Big Picture: Language Family Tree
 
 Glottolog classifies languages into families using published research on their historical relationships [@world-languages-source-00].

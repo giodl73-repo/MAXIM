@@ -28,6 +28,8 @@ updated: null
 ---
 # Sociolinguistics — Language and Society
 
+For cases of intergenerational transmission, see [Language Revitalization](../oral-tradition/09-DIGITAL-PRESERVATION.md#language-revitalization-documentation-is-not-enough).
+
 ## The Big Picture
 
 Sociolinguistics studies the relationship between language and social factors — who says what to whom, in which variety, and why.

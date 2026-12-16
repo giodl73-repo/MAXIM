@@ -318,6 +318,8 @@ They are fundamentally different engines. Serverless SQL: query files in ADLS, p
 
 ---
 
+For a worked replay that corrects a daily total after a late event, see [Data Engineering](../data-engineering/00-OVERVIEW.md). Use [Data Contracts and Schema Changes](../data-engineering/01-DATA-CONTRACTS.md) before changing an event field and [Dataset Documentation and Handoff](../data-engineering/02-DATASET-HANDOFF.md) before handing a published table to another team.
+
 ## Cross-References
 
 The [data governance walkthrough](../docs/data-governance-walkthrough.md#exercise-deletion-and-recovery)

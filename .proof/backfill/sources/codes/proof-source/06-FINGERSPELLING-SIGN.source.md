@@ -38,10 +38,9 @@ Fingerspelling (using handshapes to spell words letter-by-letter) is a **subset*
 │                                                                  │
 │  FINGERSPELLING                                                  │
 │  ┌──────────────────────────────────────────────────────────┐    │
-│  │ One-handed (ASL, most European countries)                │   │
+│  │ One-handed (ASL)                                         │   │
 │  │ — 26 handshapes, one per letter                          │   │
 │  │ — Used for: names, technical terms, initialisms          │   │
-│  │ — Typically 10–20% of an ASL conversation               │   │
 │  ├──────────────────────────────────────────────────────────┤   │
 │  │ Two-handed (BSL, Australian Auslan)                      │   │
 │  │ — Both hands together form each letter                   │   │
@@ -55,14 +54,37 @@ Fingerspelling (using handshapes to spell words letter-by-letter) is a **subset*
 │  │ — Spatial grammar (grammar encoded in 3D space)          │   │
 │  │ — Completely distinct from BSL, LSF, etc.                │   │
 │  ├──────────────────────────────────────────────────────────┤   │
-│  │ ~200+ distinct sign languages worldwide                  │   │
+│  │ Distinct sign languages worldwide                       │   │
 │  │ — BSL (British), LSF (French), DGS (German)             │   │
-│  │ — ISL (International), BANZSL (Aus/NZ/British family)   │   │
+│  │ — BANZSL (Aus/NZ/British family)                        │   │
 │  └──────────────────────────────────────────────────────────┘   │
 └──────────────────────────────────────────────────────────────────┘
 ```
 
 ---
+
+## Comparing signed languages as languages
+
+ASL and BSL have different manual alphabets. Signed languages can also differ
+in grammatical organization and the use of space. In ASL, certain verbs can
+use directionality for person marking, while research on Nicaraguan Sign
+Language traces differences across cohorts in how pointing and spatial
+modulation developed. Use named languages and conventional signs when
+comparing these patterns. A movement that looks similar across two languages
+can have a different grammatical role. [@expNidcdAsl] [@expSignAgreement]
+[@expSignPoints]
+
+**Worked comparison.** Imagine two annotated sequences. In one, the signer has
+associated two people with different locations and a verb movement relates the
+locations. In another, a finger points to a person physically present. Before
+calling either action agreement, check the verb class, whether the
+participants are present, and how the sign behaves when reference changes.
+Repeated examples in a named language help separate a recurring grammatical
+pattern from a single pointing gesture. [@expSignPoints] [@expSignAgreement]
+
+Children can acquire a signed language as a first language through early
+access to fluent signers. The availability and timing of accessible language
+input matter when comparing acquisition across children. [@expNidcdAsl]
 
 ## American Manual Alphabet (Fingerspelling)
 

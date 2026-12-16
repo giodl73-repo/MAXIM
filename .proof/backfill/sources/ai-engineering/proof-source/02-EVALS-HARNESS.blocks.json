@@ -137,7 +137,7 @@
     {
       "id": "block-13",
       "kind": "diagram_like",
-      "line": 663,
+      "line": 695,
       "heading_context": "## Eval-as-CI-Gate",
       "confidence": "candidate",
       "text": "# .github/workflows/eval.yml\nname: LLM Eval\n\non:\n  pull_request:\n    paths:\n      - 'src/prompts/**'\n      - 'src/llm/**'\n\njobs:\n  eval:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n\n      - name: Setup Node\n        uses: actions/setup-node@v4\n        with:\n          node-version: '20'\n\n      - name: Install PromptFoo\n        run: npm install -g promptfoo\n\n      - name: Run evals\n        env:\n          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}\n          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}\n        run: |\n          promptfoo eval --ci --output results.json\n          # --ci flag: exit code 1 if any assert fails\n\n      - name: Upload eval results\n        if: always()\n        uses: actions/upload-artifact@v4\n        with:\n          name: eval-results\n          path: results.json\n\n      - name: Comment PR with results\n        if: always()\n        uses: actions/github-script@v7\n        with:\n          script: |\n            const results = require('./results.json');\n            const passed = results.results.filter(r => r.success).length;\n            const total = results.results.length;\n            const body = `### LLM Eval Results\\n\\n✅ ${passed}/${total} passed`;\n            github.rest.issues.createComment({\n              ...context.repo,\n              issue_number: context.issue.number,\n              body\n            });",
@@ -148,7 +148,7 @@
     {
       "id": "block-14",
       "kind": "diagram_like",
-      "line": 720,
+      "line": 752,
       "heading_context": "### Practical Gate Thresholds",
       "confidence": "candidate",
       "text": "┌─────────────────────────────────────────────────────────────────────┐\n│  WHAT TO GATE ON                                                    │\n│                                                                     │\n│  ✅ Gate hard:   any deterministic assert fails (regex, schema)     │\n│  ✅ Gate hard:   LLM score drops > 5% from baseline                 │\n│  ⚠️  Warn only:  LLM score drops 1-5% (subjective judgment call)     │\n│  ✅ Gate hard:   red-team pass rate drops (security regression)     │\n│  ℹ️  Log only:   cost increase (alert but don't block)               │\n└─────────────────────────────────────────────────────────────────────┘",
@@ -159,7 +159,7 @@
     {
       "id": "block-15",
       "kind": "diagram_like",
-      "line": 746,
+      "line": 778,
       "heading_context": "### Test Case Sources",
       "confidence": "candidate",
       "text": "┌─────────────────────────────────────────────────────────────────────┐\n│  DATASET SOURCE HIERARCHY (most to least valuable)                  │\n│                                                                     │\n│  1. Real production inputs (sampled + de-identified)                │\n│     Catches distribution shift. Hardest to get.                     │\n│                                                                     │\n│  2. Expert-curated golden set                                       │\n│     Hand-authored by domain experts. Covers known edge cases.       │\n│                                                                     │\n│  3. Adversarial / red-team cases                                    │\n│     Injection attacks, edge case inputs, length extremes.           │\n│                                                                     │\n│  4. Synthetic — LLM-generated                                       │\n│     Fast to create, cheap. Risk: generator bias.                    │\n│     Validate before promoting to golden set (see process below).    │\n│                                                                     │\n│  5. Parametric / property-based (see 19-TESTING-EVOLUTION.md)       │\n│     Generate from a distribution. Finds boundary failures.          │\n└─────────────────────────────────────────────────────────────────────┘",
@@ -170,7 +170,7 @@
     {
       "id": "block-16",
       "kind": "diagram_like",
-      "line": 773,
+      "line": 805,
       "heading_context": "### Test Case Sources",
       "confidence": "candidate",
       "text": "Step 1: Generate with model A (e.g., GPT-4o)\n  → Produce (input, expected_output) pairs at scale\n\nStep 2: Human spot-check — random sample 10–20% of generated cases\n  → Domain expert reviews: is the expected_output actually correct?\n  → Mark each reviewed case as valid / invalid / needs_edit\n  → Reject the batch if error rate > 5%; adjust generation prompt\n\nStep 3: Cross-model grade with model B (different vendor, e.g., Claude)\n  → For each synthetic case, have model B score expected_output against rubric\n  → Model B has different blind spots — disagreement surfaces generator bias\n\nStep 4: Promote only cases where human_review = valid AND model_B_score >= threshold\n  → Rejected cases: discard or fix and re-review\n  → Accepted cases: add to golden set with source = \"synthetic:modelA:vYYYY-MM\"\n\nStep 5: Track synthetic vs. human-authored case performance separately\n  → If synthetic cases have 10% higher pass rate than human cases, they're too easy\n  → Synthetic set should have similar difficulty distribution to human-authored set",
@@ -181,7 +181,7 @@
     {
       "id": "block-17",
       "kind": "diagram_like",
-      "line": 908,
+      "line": 940,
       "heading_context": "## Connection to the Broader Arc",
       "confidence": "candidate",
       "text": "19-TESTING-EVOLUTION.md:\n  Era 5 → eval harnesses replace test pyramids for LLM systems\n\nThis guide (02-EVALS-HARNESS.md):\n  The engineering of those harnesses — tooling, scoring, CI integration\n\n03-ORCHESTRATION.md (next):\n  LangChain / LlamaIndex / Semantic Kernel — frameworks that produce\n  the traces and outputs these evals measure",

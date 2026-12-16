@@ -534,3 +534,5 @@ Counterfactual reasoning.          causation is exactly the mental
 **The B-theory doesn't deny that we experience time as flowing:** The B-theory says there's no objective "now" outside of individual perspective. Our experience of the present is a fact about where we are in the block universe — like the fact that "here" is where I am. The experience of time passing is real as experience; what the B-theorist denies is the metaphysical claim that one temporal position is objectively privileged.
 
 **Causal models are not just statistics:** Pearl's interventionist framework is designed to capture causal structure that survives intervention — which purely statistical models don't. When you ask "would X still cause Y if we intervened?" you're asking a Rung-2 question. Standard ML answers only Rung-1 questions, which is why it fails under distribution shift caused by interventions.
+
+See also [Philosophy of Causation](13-PHILOSOPHY-OF-CAUSATION.md).

@@ -624,3 +624,9 @@ about analytical precision, not endorsement.
 crowd ritual generates real emotional energy that people experience as coming
 from outside themselves. This doesn't require any metaphysical commitment.
 Collins's extension to interaction ritual chains makes it fully sociological.
+
+See also [Bahá’í Faith and Community Institutions](19-BAHAI-FAITH.md).
+
+See also [Religion and Pilgrimage Networks](20-RELIGION-PILGRIMAGE-NETWORKS.md).
+
+See also [Religious Conversion and Community Formation](23-RELIGIOUS-CONVERSION-COMMUNITY.md).

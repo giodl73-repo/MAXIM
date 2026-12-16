@@ -503,3 +503,5 @@ STANDPOINT EPISTEMOLOGY:
 **Internalism vs externalism is not about what beliefs you can form:** It's about what constitutes justification. Internalists say: what justifies your belief is always something you have access to by reflection. Externalists say: you can be justified even by factors you can't introspect (reliability of perceptual faculties, causal connections to the world).
 
 **Relativism is not the same as fallibilism:** Fallibilism: even our most careful beliefs might be wrong; knowledge doesn't require certainty. Relativism: truth is relative to persons/cultures. Fallibilism is widely accepted and correct. Strong relativism is self-undermining and rejected by most epistemologists.
+
+See also [Philosophy of Testimony](12-PHILOSOPHY-OF-TESTIMONY.md).

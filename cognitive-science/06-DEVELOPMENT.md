@@ -19,6 +19,8 @@ updated: null
 ---
 # Cognitive Development — Cognitive Science
 
+Continue with [Lifespan Development](../psychology/08-LIFESPAN-DEVELOPMENT.md) for its worked comparison.
+
 ## The Big Picture
 
 How does a mind build itself? Two foundational questions:

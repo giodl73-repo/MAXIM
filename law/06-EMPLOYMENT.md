@@ -341,3 +341,5 @@ DEVELOPER BEST PRACTICES:
 **ADEA waiver formalities are strict:** The OWBPA requirements for waiving ADEA claims are mandatory and non-waivable. If you give a 40+ employee a severance agreement and it doesn't include the 21-day consideration period (45 days for group layoffs) and 7-day revocation period, the ADEA waiver is void — even if employee signed it.
 
 **Harassment liability and the Faragher-Ellerth defense:** Employers are strictly liable when a supervisor takes a tangible employment action (firing, demotion, pay cut) against a harassed employee. The affirmative defense (we had a good policy; employee didn't report) is only available when no tangible action was taken. Run your harassment reporting procedures correctly — they're your actual legal protection.
+
+See also [Collective Bargaining](08-COLLECTIVE-BARGAINING.md).

@@ -496,3 +496,5 @@ RELATION TO FOL:
 **Curry-Howard doesn't make all types propositions:** The correspondence says: types ↔ propositions, terms ↔ proofs. Not every type in a real programming language has a clear propositional reading. The isomorphism is cleanest in simply typed or dependently typed calculi designed for it. Rust's type system has some correspondences but is not a proof assistant.
 
 **Modal logic S4 ≠ S5:** S5 collapses the accessibility relation to an equivalence relation — all worlds see all other worlds. S4 only has transitivity + reflexivity. S5 is the right system for absolute metaphysical necessity; S4 is right for provability. Using the wrong system leads to wrong conclusions about what's necessarily necessary.
+
+See also [Philosophy of Mathematical Proof](11-PHILOSOPHY-MATHEMATICAL-PROOF.md).

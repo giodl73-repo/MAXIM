@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/06-ARCHIVES-AND-PRESERVATION.md
 canonical_path: library-information-science/06-ARCHIVES-AND-PRESERVATION.md
-backsource_ids: [proof-backfill:library-information-science:06-archives, git-history:library-information-science:06-archives]
+backsource_ids: [proof-backfill:library-information-science:06-archives-and-preservation, git-history:library-information-science:06-archives-and-preservation]
 concepts: [archives, provenance, original order, respect des fonds, digital preservation, OAIS, fixity, migration, emulation]
 root_concepts: [archival science]
 index_roles: [guide]

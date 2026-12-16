@@ -3250,3 +3250,18 @@ citation failure, the expected abstention, and the original retrieval
 miss. The table and onward links rendered, and all ten module source
 round trips passed with no registry findings. This editorial update is
 newer than the packaged preview.
+
+## Public release
+
+MAXIM PR #9 merged as `7f0dedcc751d613e80f6e7060b0933c44f0f74fc`.
+The production Pages workflow passed the build and deployment jobs.
+The live Explore build receipt names the same commit. The production
+audit recorded 2,485 cited and indexed guides with complete directory
+and Explore coverage. Nine browser tests also passed against public
+Pages. The published AI Engineering, data governance, and Art History
+routes each showed the latest exercise text.
+
+MDKIT PR #24 published the shared citation tooling. PR #25 published
+the PROOF export fix, and MDKIT main passed its CLI and workbench
+workflows. The maintainer authorized the MAXIM release without
+independent claim review or unfamiliar-reader sessions.

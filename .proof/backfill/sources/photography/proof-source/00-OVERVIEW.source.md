@@ -266,3 +266,7 @@ RAW files have already been: demosaiced (Bayer interpolation), linearized, and h
 
 **Depth of field is a perceptual specification, not an optical boundary**
 There is no sharp boundary. DoF is defined by the "circle of confusion" — a blur diameter that appears sharp at a specific print size and viewing distance. On a 4" print at arms length, f/8 looks razor sharp throughout. On a 20×30" print, the same shot shows obvious fall-off. "Sharpness" is always relative to output size.
+
+See also [Photographic Books](10-PHOTOGRAPHIC-BOOKS.md).
+
+See also [Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md).

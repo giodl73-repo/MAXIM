@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/04-DESIGN-PROCESS.md
 canonical_path: human-computer-interaction/04-DESIGN-PROCESS.md
-backsource_ids: [proof-backfill:human-computer-interaction:04-design-process]
+backsource_ids: [proof-backfill:human-computer-interaction:04-design-process, git-history:human-computer-interaction:04-design-process]
 concepts: [user-centered-design, double-diamond, design-thinking, personas, scenarios, prototyping-fidelity, design-systems]
 root_concepts: [design-process]
 index_roles: [guide, root-concept]

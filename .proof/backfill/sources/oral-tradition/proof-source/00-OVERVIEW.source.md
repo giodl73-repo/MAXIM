@@ -28,6 +28,8 @@ updated: null
 ---
 # Oral Tradition: Memory, Performance, and Transmission — Landscape
 
+Continue with [African Literary Traditions](../literature/12-AFRICAN-LITERARY-TRADITIONS.md) for a worked comparison.
+
 ## The Big Picture
 
 ```

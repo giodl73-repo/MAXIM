@@ -494,3 +494,5 @@ THREE ANGLO-MARATHA WARS:
 
 **Why the Marathas matter for the South Asian arc:**
 The Mughal collapse did not produce British rule automatically — it produced a multi-decade interregnum during which the Marathas were the dominant power. British India was built not on Mughal ruins but on Maratha defeat. The Peshwa system also illustrates how confederal structures can expand rapidly but fail to coordinate when facing a unified adversary with naval logistics superiority.
+
+See also [Bengal Delta Settlement History](25-BENGAL-DELTA-SETTLEMENT.md).

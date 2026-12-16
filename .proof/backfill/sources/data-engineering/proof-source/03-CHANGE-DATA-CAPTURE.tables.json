@@ -1,0 +1,71 @@
+{
+  "schema_version": "1",
+  "source_markdown": "data-engineering\\03-CHANGE-DATA-CAPTURE.md",
+  "tables": [
+    {
+      "id": "table-1",
+      "line": 38,
+      "heading_context": "## Worked example — Maintain a current-state table",
+      "headers": [
+        "Step",
+        "Event",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Snapshot at 10",
+          "A = 12, B = 8",
+          "Two keys, total 20"
+        ],
+        [
+          "11",
+          "Update A to 17",
+          "Two keys, total 25"
+        ],
+        [
+          "12",
+          "Insert C = 5",
+          "Three keys, total 30"
+        ],
+        [
+          "13",
+          "Delete B",
+          "A and C, total 22"
+        ],
+        [
+          "Retry 12 after 13",
+          "Insert C = 5 again",
+          "Two keys, total 22"
+        ],
+        [
+          "Stale write for B at 10",
+          "Attempt to restore the old B = 8",
+          "B stays deleted, total 22"
+        ]
+      ]
+    },
+    {
+      "id": "table-2",
+      "line": 59,
+      "heading_context": "## Decision Cheat Sheet",
+      "headers": [
+        "Question",
+        "First check"
+      ],
+      "rows": [
+        [
+          "Where do streaming changes begin?",
+          "Boundary coordinated with the initial snapshot"
+        ],
+        [
+          "Can replay overwrite a newer value?",
+          "Stable event identity, per-key version, and delete handling"
+        ],
+        [
+          "Do source and sink agree?",
+          "Same logical point, key set, values, and aggregates"
+        ]
+      ]
+    }
+  ]
+}

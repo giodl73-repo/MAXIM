@@ -112,6 +112,26 @@
             "guide": "photography/09-HISTORY-ARC.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.photography.photographic-books.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.street-photography-public-realm.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2344,6 +2364,448 @@
         "source_repo": "MAXIM",
         "module": "photography",
         "guide": "photography/09-HISTORY-ARC.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.photographic-books.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-photography-photographic-books.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.photographic-books.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-photography-photographic-books.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.photographic-books.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-photography-photographic-books.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.photographic-books.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-photography-photographic-books.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.photographic-books.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/10-PHOTOGRAPHIC-BOOKS.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.photographic-books.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/10-PHOTOGRAPHIC-BOOKS.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.photographic-books.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/10-PHOTOGRAPHIC-BOOKS.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.photographic-books.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/10-PHOTOGRAPHIC-BOOKS.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.photographic-books.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/10-PHOTOGRAPHIC-BOOKS.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.photographic-books.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/10-PHOTOGRAPHIC-BOOKS.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/10-PHOTOGRAPHIC-BOOKS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.street-photography-public-realm.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-photography-street-photography-public-realm.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.street-photography-public-realm.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-photography-street-photography-public-realm.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.street-photography-public-realm.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-photography-street-photography-public-realm.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.street-photography-public-realm.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-photography-street-photography-public-realm.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.street-photography-public-realm.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.street-photography-public-realm.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.street-photography-public-realm.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.street-photography-public-realm.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.photography.street-photography-public-realm.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/photography/proof-source/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.photography.street-photography-public-realm.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/photography/proof-source/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "photography",
+        "guide": "photography/11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md",
         "publication_state": "partial-source-custody"
       }
     }

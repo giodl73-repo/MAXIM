@@ -28,6 +28,14 @@ updated: null
 ---
 # Literature — Overview and Landscape
 
+To compare an ode, a maqama, and a modern novel through specific works, see [Arabic Literary Traditions](10-ARABIC-LITERARY-TRADITIONS.md).
+
+Continue with [Chinese Literary Traditions](11-CHINESE-LITERARY-TRADITIONS.md) for its worked comparison.
+
+Continue with [African Literary Traditions](12-AFRICAN-LITERARY-TRADITIONS.md) for a worked comparison.
+
+Continue with [South Asian Literary Traditions](13-SOUTH-ASIAN-LITERARY-TRADITIONS.md) for a worked example.
+
 ## The Big Picture
 
 ```
@@ -426,3 +434,39 @@ Levi-Strauss applied Saussurean structural linguistics (sign as arbitrary relati
 
 **The canon is not "the best books"**
 It is the books that institutional infrastructure — universities, publishers, prizes — has made available and valorized. This does not mean the books are bad, only that selection is not neutral.
+
+See also [Japanese Literary Traditions](14-JAPANESE-LITERARY-TRADITIONS.md).
+
+See also [Spanish American Literary Traditions](15-SPANISH-AMERICAN-LITERARY-TRADITIONS.md).
+
+See also [Korean Literary Traditions](16-KOREAN-LITERARY-TRADITIONS.md).
+
+See also [Reading The Tale of Genji](17-READING-THE-TALE-OF-GENJI.md).
+
+See also [Persian Literary Traditions](18-PERSIAN-LITERARY-TRADITIONS.md).
+
+See also [Reading Don Quixote](19-READING-DON-QUIXOTE.md).
+
+See also [Vietnamese Literary Traditions](20-VIETNAMESE-LITERARY-TRADITIONS.md).
+
+See also [Reading the Shahnameh](21-READING-THE-SHAHNAMEH.md).
+
+See also [Indonesian Literary Traditions](22-INDONESIAN-LITERARY-TRADITIONS.md).
+
+See also [Reading the Popol Vuh](23-READING-THE-POPOL-VUH.md).
+
+See also [Ottoman Turkish Literary Traditions](24-OTTOMAN-TURKISH-LITERARY-TRADITIONS.md).
+
+See also [Reading Beloved](25-READING-BELOVED.md).
+
+See also [Eastern European Literary Translation Networks](26-EASTERN-EUROPEAN-TRANSLATION-NETWORKS.md).
+
+See also [Serialized Fiction and Periodicals](27-SERIALIZED-FICTION-PERIODICALS.md).
+
+See also [Caribbean Literary Traditions](28-CARIBBEAN-LITERARY-TRADITIONS.md).
+
+See also [Literary Periodization Across Languages](29-LITERARY-PERIODIZATION.md).
+
+See also [West African Vernacular Print Traditions](30-WEST-AFRICAN-VERNACULAR-PRINT.md).
+
+See also [Translation and the Reception of Poetry](31-TRANSLATION-RECEPTION-POETRY.md).

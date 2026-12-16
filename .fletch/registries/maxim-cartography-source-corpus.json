@@ -122,6 +122,16 @@
             "guide": "cartography/10-CARTOGRAPHIC-DESIGN.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.cartography.map-uncertainty.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "cartography",
+            "guide": "cartography/11-MAP-UNCERTAINTY.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2575,6 +2585,227 @@
         "source_repo": "MAXIM",
         "module": "cartography",
         "guide": "cartography/10-CARTOGRAPHIC-DESIGN.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.cartography.map-uncertainty.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-cartography-map-uncertainty.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.cartography.map-uncertainty.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "cartography",
+            "guide": "cartography/11-MAP-UNCERTAINTY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-cartography-map-uncertainty.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "cartography",
+        "guide": "cartography/11-MAP-UNCERTAINTY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.cartography.map-uncertainty.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-cartography-map-uncertainty.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.cartography.map-uncertainty.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "cartography",
+            "guide": "cartography/11-MAP-UNCERTAINTY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-cartography-map-uncertainty.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "cartography",
+        "guide": "cartography/11-MAP-UNCERTAINTY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.cartography.map-uncertainty.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/cartography/proof-source/11-MAP-UNCERTAINTY.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.cartography.map-uncertainty.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "cartography",
+            "guide": "cartography/11-MAP-UNCERTAINTY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/cartography/proof-source/11-MAP-UNCERTAINTY.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "cartography",
+        "guide": "cartography/11-MAP-UNCERTAINTY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.cartography.map-uncertainty.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/cartography/proof-source/11-MAP-UNCERTAINTY.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.cartography.map-uncertainty.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "cartography",
+            "guide": "cartography/11-MAP-UNCERTAINTY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/cartography/proof-source/11-MAP-UNCERTAINTY.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "cartography",
+        "guide": "cartography/11-MAP-UNCERTAINTY.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.cartography.map-uncertainty.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/cartography/proof-source/11-MAP-UNCERTAINTY.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.cartography.map-uncertainty.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "cartography",
+            "guide": "cartography/11-MAP-UNCERTAINTY.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/cartography/proof-source/11-MAP-UNCERTAINTY.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "cartography",
+        "guide": "cartography/11-MAP-UNCERTAINTY.md",
         "publication_state": "partial-source-custody"
       }
     }

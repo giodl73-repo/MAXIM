@@ -526,3 +526,5 @@ Butoh is a specific form that emerged in Japan in the late 1950s (Tatsumi Hijika
 
 **Cunningham separating music from dance was not indifference to music**
 Cunningham and John Cage were long-term artistic and personal collaborators. The separation was a principled aesthetic position: music and movement both exist in time, and their independent composition produces an unpredicted relationship in performance. This is not hostility to music but a different way of relating art forms — not hierarchy (music serves dance or dance serves music) but autonomous co-presence.
+
+See also [Dance Notation and Reconstruction](13-DANCE-NOTATION-RECONSTRUCTION.md).

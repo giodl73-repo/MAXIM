@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/08-DIGITAL-LIBRARIES.md
 canonical_path: library-information-science/08-DIGITAL-LIBRARIES.md
-backsource_ids: [proof-backfill:library-information-science:08-digital, git-history:library-information-science:08-digital]
+backsource_ids: [proof-backfill:library-information-science:08-digital-libraries, git-history:library-information-science:08-digital-libraries]
 concepts: [digital libraries, institutional repository, linked data, RDF, SPARQL, persistent identifiers, DOI, ARK, ORCID, OAI-PMH]
 root_concepts: [digital library]
 index_roles: [guide]

@@ -517,3 +517,5 @@ Saying "social life is performance" does not mean it is fake, shallow, or insinc
 
 **Liminality is not a permanent state**
 Liminality is valuable precisely because it is temporary. Its power (transformation, communitas, freedom from structure) depends on the return to structure that follows. A permanent liminality would not be transformative — it would be anomie. Turner was aware that some social movements try to make liminality permanent (utopian communities, communes) and that this usually fails or produces pathological results.
+
+See also [Oral Storytelling as Performance](12-ORAL-STORYTELLING-PERFORMANCE.md).

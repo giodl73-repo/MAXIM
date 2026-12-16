@@ -132,6 +132,16 @@
             "guide": "art-history/11-ART-MARKET.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.art-history.woodblock-printmaking.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "art-history",
+            "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -2806,6 +2816,227 @@
         "source_repo": "MAXIM",
         "module": "art-history",
         "guide": "art-history/11-ART-MARKET.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.art-history.woodblock-printmaking.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-art-history-woodblock-printmaking.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.art-history.woodblock-printmaking.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "art-history",
+            "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-art-history-woodblock-printmaking.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "art-history",
+        "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.art-history.woodblock-printmaking.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-art-history-woodblock-printmaking.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.art-history.woodblock-printmaking.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "art-history",
+            "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-art-history-woodblock-printmaking.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "art-history",
+        "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.art-history.woodblock-printmaking.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/art-history/proof-source/12-WOODBLOCK-PRINTMAKING.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.art-history.woodblock-printmaking.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "art-history",
+            "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/art-history/proof-source/12-WOODBLOCK-PRINTMAKING.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "art-history",
+        "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.art-history.woodblock-printmaking.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/art-history/proof-source/12-WOODBLOCK-PRINTMAKING.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.art-history.woodblock-printmaking.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "art-history",
+            "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/art-history/proof-source/12-WOODBLOCK-PRINTMAKING.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "art-history",
+        "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.art-history.woodblock-printmaking.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/art-history/proof-source/12-WOODBLOCK-PRINTMAKING.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.art-history.woodblock-printmaking.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "art-history",
+            "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/art-history/proof-source/12-WOODBLOCK-PRINTMAKING.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "art-history",
+        "guide": "art-history/12-WOODBLOCK-PRINTMAKING.md",
         "publication_state": "partial-source-custody"
       }
     }

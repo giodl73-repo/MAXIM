@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/04-INDEXING-AND-ABSTRACTING.md
 canonical_path: library-information-science/04-INDEXING-AND-ABSTRACTING.md
-backsource_ids: [proof-backfill:library-information-science:04-indexing, git-history:library-information-science:04-indexing]
+backsource_ids: [proof-backfill:library-information-science:04-indexing-and-abstracting, git-history:library-information-science:04-indexing-and-abstracting]
 concepts: [subject indexing, pre-coordination, post-coordination, abstracting, exhaustivity, specificity, aboutness, indexing language]
 root_concepts: [subject indexing]
 index_roles: [guide]

@@ -361,3 +361,7 @@ LATE ROMANTIC (~1860–1910):
 **Violas read alto clef:** The middle line of the staff = C₄ (middle C). Not treble, not bass. Alto clef is a C clef positioned on the middle line. Violists know it fluently; string players from violin don't.
 
 **"Brass section" balance:** Brass instruments are dramatically louder than woodwinds and strings in their normal playing range. A single forte trumpet can drown out 8 violins. Orchestrators must mark brass dynamics at least one level below the desired relative balance, and mark strings/woodwinds higher.
+
+See also [Early Sound Recording and Performance](10-EARLY-SOUND-RECORDING.md).
+
+See also [Chamber Music and Small Ensembles](11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md).

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/08-ACCESSIBILITY-INCLUSIVE-DESIGN.md
 canonical_path: human-computer-interaction/08-ACCESSIBILITY-INCLUSIVE-DESIGN.md
-backsource_ids: [proof-backfill:human-computer-interaction:08-accessibility-inclusive-design]
+backsource_ids: [proof-backfill:human-computer-interaction:08-accessibility-inclusive-design, git-history:human-computer-interaction:08-accessibility-inclusive-design]
 concepts: [accessibility, inclusive-design, disability-models, wcag, assistive-technology, accessibility-tree, conformance-vs-usability]
 root_concepts: [accessibility]
 index_roles: [guide, root-concept]
@@ -66,6 +66,8 @@ Recommendation and are bounded technical claims, not compliance rulings. Prevale
 tooling figures are attributed and treated as estimates that vary by region and year.*
 
 ---
+
+Continue with [Disability Rights Movements](../disability-studies/01-DISABILITY-RIGHTS-MOVEMENTS.md) for a worked example.
 
 ## The Big Picture: Five Independent Axes, Not One Nested Word
 
@@ -674,6 +676,8 @@ dated context only and routes duty and compliance to `law/` and qualified counse
 is exactly why it must not be read as legal advice.
 
 ---
+
+For a worked service outside the interface, see [Disability Studies and Access](../disability-studies/00-OVERVIEW.md). Its community course case follows booking, transport, participation, and the return trip.
 
 ## Reader Tasks (answerable from this guide)
 

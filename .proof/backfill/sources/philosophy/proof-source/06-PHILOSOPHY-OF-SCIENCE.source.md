@@ -681,3 +681,5 @@ theory).                            efficiency, interpretability,
 | Ontology behind laws, causation, and natural kinds | [Metaphysics](03-METAPHYSICS.md) |
 | Historical development of scientific institutions | [History of Science](../history-of-science/00-OVERVIEW.md) |
 | Scientific realism in live research practice | [Philosophy of Mind](04-PHILOSOPHY-OF-MIND.md) |
+
+See also [Philosophy of Technology](14-PHILOSOPHY-OF-TECHNOLOGY.md).

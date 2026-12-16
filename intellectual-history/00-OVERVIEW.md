@@ -19,6 +19,8 @@ updated: null
 ---
 # Intellectual History — Landscape and Taxonomy
 
+Continue with [Comparative Philosophical Traditions](../philosophy/10-COMPARATIVE-PHILOSOPHICAL-TRADITIONS.md) for a worked example.
+
 ## The Big Picture
 
 Intellectual history is the study of ideas, their origins, transformations, and social

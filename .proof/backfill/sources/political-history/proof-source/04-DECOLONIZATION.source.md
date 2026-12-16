@@ -465,3 +465,5 @@ DECOLONIZATION — CHANGE MATRIX
 **NAM neutralism**: The Non-Aligned Movement was not the same as neutralism or pacifism. NAM states often accepted weapons from both superpowers, and "non-alignment" meant refusing to be permanently aligned in the Cold War binary, not refusing to take positions on specific issues.
 
 **Belgian Congo vs. British Africa timing**: Belgium decolonized the Congo faster than Britain decolonized most of its Africa — and with far less preparation. The Belgians had trained no Congolese civil servants, doctors, or officers of any seniority by 1960. British colonial education policy, for all its paternalism, produced a class of educated nationalists who could govern. The outcome gap between Congo and Ghana reflected this institutional preparation difference.
+
+See also [Haitian Revolution](../historical-geography/18-HAITIAN-REVOLUTION.md).

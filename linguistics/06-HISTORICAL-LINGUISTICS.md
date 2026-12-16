@@ -19,6 +19,8 @@ updated: null
 ---
 # Historical Linguistics — Language Change
 
+Continue with [Language Contact](11-LANGUAGE-CONTACT.md) for its worked comparison.
+
 ## The Big Picture
 
 Historical linguistics studies how languages change over time — phonologically, morphologically, syntactically — and uses systematic comparison to reconstruct ancient languages and classify languages into families.
@@ -428,14 +430,13 @@ PIDGIN:
 
 ```
 CREOLE:
-  A fully-developed language that arises when pidgin-speaking parents
-  raise children who learn it as a native language.
+  A language with a conventional grammar that developed in a
+  historically multilingual contact setting. Its vocabulary and
+  grammar may reflect different sources.
 
-  Children EXPAND the pidgin:
-  - Regular morphology
-  - Full syntactic complexity
-  - Systematic semantics/pragmatics
-  - Native speakers
+  Some origin accounts posit a prior pidgin and later first-language
+  acquisition. The development of any one creole needs evidence
+  from its own social and linguistic history.
 
   BICKERTON'S LANGUAGE BIOPROGRAM HYPOTHESIS (1981):
     Creoles across unrelated locations (Caribbean, Pacific, Indian Ocean)
@@ -451,6 +452,8 @@ CREOLE:
   Criticism: Substrate influence (African languages) may explain similarities.
   The Bioprogram hypothesis is controversial but influential.
 ```
+
+For comparative data and individual sociohistorical accounts, see APiCS. The atlas distinguishes the source of much of a language's vocabulary from its other contact influences. [@expApicsIntro] [@expHaitian]
 
 ### Sprachbund (Linguistic Area)
 
