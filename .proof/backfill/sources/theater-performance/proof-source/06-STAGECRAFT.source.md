@@ -549,3 +549,9 @@ A black box theater is a neutral space. What happens inside it can be any style 
 
 **The stage manager in theater vs. film**
 In theater, the stage manager is crucial throughout: they run rehearsals (director's right hand), maintain all records, and CALL THE SHOW in performance (saying "go" for every cue from a prompt copy). In film, the "stage manager" role splits between the 1st AD (on set) and the script supervisor (continuity). Theater stage managers have more authority and responsibility per production than their film equivalents.
+
+See also [Puppetry and Object Theater](10-PUPPETRY-OBJECT-THEATER.md).
+
+See also [Textile Arts in Performance](11-TEXTILE-ARTS-IN-PERFORMANCE.md).
+
+See also [Sound Design for Theater](14-SOUND-DESIGN-FOR-THEATER.md).

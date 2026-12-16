@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/02-INTERACTION-MODELS.md
 canonical_path: human-computer-interaction/02-INTERACTION-MODELS.md
-backsource_ids: [proof-backfill:human-computer-interaction:02-interaction-models]
+backsource_ids: [proof-backfill:human-computer-interaction:02-interaction-models, git-history:human-computer-interaction:02-interaction-models]
 concepts: [interaction-models, gulfs-of-execution-evaluation, direct-manipulation, modes, instrumental-interaction, distributed-cognition, activity-theory]
 root_concepts: [interaction-models]
 index_roles: [guide, root-concept]

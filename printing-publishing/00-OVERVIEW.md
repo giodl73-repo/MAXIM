@@ -251,3 +251,5 @@ Modern analogy:
 **"The printing press caused the Reformation."** The press amplified it dramatically (Luther's 95 Theses were reprinted across Germany within weeks) but the theological and political conditions preexisted. The press is the distribution channel, not the content.
 
 **"PDF is just a document format."** PDF is based on PostScript, a Turing-complete stack-based programming language. PDF files can contain executable code (JavaScript), embedded fonts, 3D models, and digital signatures. It is a document-as-program format, not just a static image.
+
+See also [Woodblock Printmaking](../art-history/12-WOODBLOCK-PRINTMAKING.md).

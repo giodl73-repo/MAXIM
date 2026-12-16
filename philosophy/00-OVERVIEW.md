@@ -19,6 +19,14 @@ updated: null
 ---
 # 00 — Philosophy: Landscape & Field Taxonomy
 
+For the relationship between legal validity, interpretation, and the obligation to obey, see [Philosophy of Law](07-PHILOSOPHY-OF-LAW.md).
+
+Continue with [Political Philosophy](08-POLITICAL-PHILOSOPHY.md) for its worked comparison.
+
+Continue with [Aesthetics](09-AESTHETICS.md) for a worked comparison.
+
+Continue with [Comparative Philosophical Traditions](10-COMPARATIVE-PHILOSOPHICAL-TRADITIONS.md) for a worked example.
+
 ## The Discipline That Examines the Foundations of All Inquiry
 
 ---
@@ -471,3 +479,13 @@ fairness axioms exists.         criteria simultaneously. Org
 **Bayesianism and frequentism coexist:** Most working statisticians use both depending on context. Bayesian methods excel at incorporating prior knowledge and updating incrementally. Frequentist methods excel at providing guarantees that don't depend on prior specification. Knowing both is professional hygiene.
 
 **Philosophy of mind ≠ neuroscience:** Neuroscience answers "how does the brain process X?" Philosophy of mind asks "what is the relationship between brain processes and mental states?" — a conceptual question, not empirical. Both are needed; neither substitutes for the other.
+
+See also [Philosophy of Mathematical Proof](11-PHILOSOPHY-MATHEMATICAL-PROOF.md).
+
+See also [Philosophy of Testimony](12-PHILOSOPHY-OF-TESTIMONY.md).
+
+See also [Philosophy of Causation](13-PHILOSOPHY-OF-CAUSATION.md).
+
+See also [Philosophy of Technology](14-PHILOSOPHY-OF-TECHNOLOGY.md).
+
+See also [Philosophy of Historical Explanation](15-PHILOSOPHY-OF-HISTORICAL-EXPLANATION.md).

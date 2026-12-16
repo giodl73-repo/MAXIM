@@ -19,6 +19,8 @@ updated: null
 ---
 # International Institutions
 
+Continue with [Political Philosophy](../philosophy/08-POLITICAL-PHILOSOPHY.md) for its worked comparison.
+
 ## The Big Picture
 
 International institutions are the infrastructure of international order. They reduce
@@ -373,6 +375,8 @@ The most powerful body in international law — and the most dysfunctional:
 ```
 
 ---
+
+To follow an institutional decision through an approved budget, a contract, service delivery, and audit, see the [public administration and finance case](../public-administration/00-OVERVIEW.md).
 
 ## Decision Cheat Sheet
 

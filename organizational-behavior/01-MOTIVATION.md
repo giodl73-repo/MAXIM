@@ -19,6 +19,8 @@ updated: null
 ---
 # Motivation — SDT, Herzberg, Expectancy Theory, Goal-Setting, Pay
 
+Continue with [Motivation and Emotion](../psychology/09-MOTIVATION-AND-EMOTION.md) for a worked comparison.
+
 ## The Big Picture
 
 Motivation theory in OB asks: what drives people to exert effort, persist, and perform? Three generations of theory: content theories (what motivates), process theories (how motivation works mechanically), and modern integrated frameworks (when and why different motivators work). The core tension: intrinsic motivation (doing something for its own sake) vs extrinsic motivation (doing something for external reward) — and whether one crowds out the other.

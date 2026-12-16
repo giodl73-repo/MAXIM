@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/09-SOCIOTECHNICAL-CSCW.md
 canonical_path: human-computer-interaction/09-SOCIOTECHNICAL-CSCW.md
-backsource_ids: [proof-backfill:human-computer-interaction:09-sociotechnical-cscw]
+backsource_ids: [proof-backfill:human-computer-interaction:09-sociotechnical-cscw, git-history:human-computer-interaction:09-sociotechnical-cscw]
 concepts: [cscw, groupware, awareness, coordination, common-ground, social-translucence, sociotechnical-systems]
 root_concepts: [sociotechnical-cscw]
 index_roles: [guide, root-concept]

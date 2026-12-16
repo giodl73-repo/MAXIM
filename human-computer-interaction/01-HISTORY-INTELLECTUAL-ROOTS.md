@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/01-HISTORY-INTELLECTUAL-ROOTS.md
 canonical_path: human-computer-interaction/01-HISTORY-INTELLECTUAL-ROOTS.md
-backsource_ids: [proof-backfill:human-computer-interaction:01-history-intellectual-roots]
+backsource_ids: [proof-backfill:human-computer-interaction:01-history-intellectual-roots, git-history:human-computer-interaction:01-history-intellectual-roots]
 concepts: [history, intellectual-roots, memex, augmentation, gui-lineage, direct-manipulation-history, ubiquitous-computing]
 root_concepts: [history, intellectual-roots]
 index_roles: [guide, root-concept]

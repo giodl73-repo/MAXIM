@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/11-PRACTICE-ETHICS.md
 canonical_path: human-computer-interaction/11-PRACTICE-ETHICS.md
-backsource_ids: [proof-backfill:human-computer-interaction:11-practice-ethics]
+backsource_ids: [proof-backfill:human-computer-interaction:11-practice-ethics, git-history:human-computer-interaction:11-practice-ethics]
 concepts: [professional-practice, design-critique, persuasive-design, dark-patterns, value-sensitive-design, sustainability, ethics]
 root_concepts: [practice-ethics]
 index_roles: [guide, root-concept]

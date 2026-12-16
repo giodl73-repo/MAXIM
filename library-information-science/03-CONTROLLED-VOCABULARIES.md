@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/03-CONTROLLED-VOCABULARIES.md
 canonical_path: library-information-science/03-CONTROLLED-VOCABULARIES.md
-backsource_ids: [proof-backfill:library-information-science:03-vocabularies, git-history:library-information-science:03-vocabularies]
+backsource_ids: [proof-backfill:library-information-science:03-controlled-vocabularies, git-history:library-information-science:03-controlled-vocabularies]
 concepts: [controlled vocabulary, LCSH, thesaurus, taxonomy, ontology, authority control, ISO 25964, SKOS, subject heading]
 root_concepts: [controlled vocabulary]
 index_roles: [guide]

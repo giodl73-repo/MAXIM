@@ -19,6 +19,8 @@ updated: null
 ---
 # Conservation & Authentication — Lightfastness, Forensic Pigment Analysis
 
+Continue with [Preventive Conservation](../museum-studies/01-PREVENTIVE-CONSERVATION.md) for a worked example.
+
 ## The Big Picture
 
 ```

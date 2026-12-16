@@ -439,3 +439,13 @@ The Swahili coast was culturally hybrid from the start — Bantu African populat
 
 **Mansa Musa's wealth comparisons are unverifiable**
 "Richest person in history" calculations applied to Mansa Musa are modern estimations working backward from historical records. The hajj's gold-dumping effect is historically attested (al-Umari, writing in Cairo 12 years later, still described the gold market disruption). The specific wealth numbers are modern estimates, not medieval counts.
+
+See also [Swahili Coast Ports](19-SWAHILI-COAST-PORTS.md).
+
+See also [Ethiopia and the Red Sea](21-ETHIOPIA-RED-SEA.md).
+
+See also [Hausa City-States](24-HAUSA-CITY-STATES.md).
+
+See also [Trans-Saharan Caravan Towns](26-TRANS-SAHARAN-CARAVAN-TOWNS.md).
+
+See also [Great Lakes Kingdoms](27-GREAT-LAKES-KINGDOMS.md).

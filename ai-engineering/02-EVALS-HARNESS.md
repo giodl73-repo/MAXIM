@@ -656,6 +656,38 @@ When to roll your own:
 
 ---
 
+## Worked release decision for a document assistant
+
+You changed retrieval and want to decide whether to ship. Run the current
+and candidate configurations on the same labeled questions. Record the
+corpus snapshot, evaluation set, and configuration versions. Keep a
+separate set of questions for the release decision so changes prompted by
+the development examples do not also tune the release set.
+
+For this exercise, 80 questions have an approved supporting passage and
+20 do not. Count an answerable question as passed only if the answer is
+correct and its citation supports it. Count an unanswerable question as
+passed only if the assistant abstains. Before comparing results, agree to
+hold the release if either slice passes fewer cases than the baseline.
+
+| Slice | Questions | Current passes | Candidate passes |
+| --- | ---: | ---: | ---: |
+| Answerable | 80 | 68 | 74 |
+| Unanswerable | 20 | 19 | 15 |
+| Total | 100 | 87 | 89 |
+
+**Reader task.** Does the candidate pass the release gate? Which cases
+would you inspect first, and what would you record before running it again?
+
+**Check your answer.** Hold the release. The overall result improves
+from 87 to 89 passes, while appropriate abstention falls from 19/20 to
+15/20. Inspect individual unanswerable cases that passed on the current
+version and failed on the candidate. Read the retrieved passages alongside
+the answers to see whether they contain distracting text or whether the
+assistant produced unsupported answers despite missing evidence. Record
+the affected case IDs and configuration changes before the next run.
+These sample results illustrate the gate on this set of questions.
+
 ## Eval-as-CI-Gate
 
 The end goal: evals run in CI on every PR, block deployment on regression.

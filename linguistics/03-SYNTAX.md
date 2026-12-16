@@ -19,6 +19,8 @@ updated: null
 ---
 # Syntax — Sentence Structure
 
+For a cross-language comparison of order and alignment, see [Linguistic Typology](10-LINGUISTIC-TYPOLOGY.md).
+
 ## The Big Picture
 
 Syntax is the study of how words combine into phrases, clauses, and sentences — and how grammatical structure determines interpretation.

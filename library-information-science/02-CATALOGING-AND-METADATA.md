@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/02-CATALOGING-AND-METADATA.md
 canonical_path: library-information-science/02-CATALOGING-AND-METADATA.md
-backsource_ids: [proof-backfill:library-information-science:02-cataloging, git-history:library-information-science:02-cataloging]
+backsource_ids: [proof-backfill:library-information-science:02-cataloging-and-metadata, git-history:library-information-science:02-cataloging-and-metadata]
 concepts: [cataloging, metadata, MARC 21, AACR2, RDA, FRBR, BIBFRAME, Dublin Core, bibliographic description, authority control]
 root_concepts: [bibliographic metadata]
 index_roles: [guide]

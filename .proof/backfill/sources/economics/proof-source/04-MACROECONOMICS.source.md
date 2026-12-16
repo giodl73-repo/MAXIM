@@ -469,3 +469,5 @@ TRILEMMA (Mundell-Fleming):
 **Zero lower bound vs liquidity trap**: ZLB is a hard constraint: nominal rates cannot go significantly below zero because agents can hold cash (zero nominal return). Liquidity trap (Keynes) is the related phenomenon: at low rates, money demand becomes infinitely elastic (everyone wants to hold cash, not bonds) → LM curve horizontal → monetary expansion has no effect on r or Y. Modern usage often conflates them. Japan 1990s–2000s, US/EU 2008–2015 showed both features simultaneously.
 
 **Money multiplier in practice vs theory**: Textbook: M = H × (1/reserve ratio), implying banks lend out a fixed multiple of reserves. Reality: money creation is demand-driven (banks create deposits when making loans; reserves are obtained after the fact from the central bank). The multiplier does not mechanically govern money supply. Post-2008 QE injected massive reserves but M2 grew slowly because loan demand was weak — the multiplier is endogenous, not a mechanical lever.
+
+See also [Public Debt](05-PUBLIC-DEBT.md).

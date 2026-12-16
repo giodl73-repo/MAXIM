@@ -295,6 +295,24 @@ What is lost with each language:
 
 ## Language Revitalization: Documentation is Not Enough
 
+### Compare two approaches to intergenerational transmission
+
+Te Kōhanga Reo in Aotearoa New Zealand describes a language nest where
+young children and their whānau are immersed in te reo Māori and its
+associated practices. ʻAha Pūnana Leo in Hawaiʻi likewise describes
+Hawaiian-medium early education as part of a wider effort to sustain a
+Hawaiian-speaking community and educational pathway. Each organization's
+account explains the model from the perspective of the people running it.
+[@expKohanga] [@expPunana]
+
+To compare the two cases, trace where children hear and use the language,
+who participates alongside them, and which opportunities exist after
+the early years. Enrollment measures access to a setting. To assess
+intergenerational transmission, look for sustained use with families and
+other speakers over time, using goals and evidence the community considers
+appropriate. Keep an archive's holdings, a program's enrollment, and
+language use as distinct observations.
+
 ```
 DOCUMENTATION vs. REVITALIZATION
 ==================================

@@ -257,3 +257,63 @@ The "fall of Rome" is 476 CE (traditional), 480 CE, or maybe never — the Easte
 
 **Regnal years vs calendar years**
 Medieval dating often uses regnal years ("in the 14th year of Edward III"). Converting to calendar years requires knowing when the king's reign started — and those dates are sometimes themselves disputed.
+
+See also [Andean Settlement and Exchange](20-ANDEAN-SETTLEMENT-EXCHANGE.md).
+
+See also [Swahili Coast Ports](19-SWAHILI-COAST-PORTS.md).
+
+See also [Haitian Revolution](18-HAITIAN-REVOLUTION.md).
+
+See also [Ethiopia and the Red Sea](21-ETHIOPIA-RED-SEA.md).
+
+See also [The Philippine Archipelago Before Spanish Rule](22-PHILIPPINE-ARCHIPELAGO.md).
+
+See also [Caribbean Plantation Economies](23-CARIBBEAN-PLANTATION-ECONOMIES.md).
+
+See also [Hausa City-States](24-HAUSA-CITY-STATES.md).
+
+See also [Bengal Delta Settlement History](25-BENGAL-DELTA-SETTLEMENT.md).
+
+See also [Trans-Saharan Caravan Towns](26-TRANS-SAHARAN-CARAVAN-TOWNS.md).
+
+See also [Great Lakes Kingdoms](27-GREAT-LAKES-KINGDOMS.md).
+
+See also [Maritime Southeast Asian Commercial Networks](28-MARITIME-SOUTHEAST-ASIAN-TRADE.md).
+
+See also [Historical Geography of Divided Cities](29-HISTORICAL-GEOGRAPHY-DIVIDED-CITIES.md).
+
+See also [Sahelian River Cities](30-SAHELIAN-RIVER-CITIES.md).
+
+See also [Pacific Island Settlement and Voyaging](31-PACIFIC-ISLAND-SETTLEMENT.md).
+
+See also [The Rural–Urban Fringe](32-RURAL-URBAN-FRINGE.md).
+
+See also [Caucasus Trade Corridors](33-CAUCASUS-TRADE-CORRIDORS.md).
+
+See also [Acadian Displacement and Settlement](34-ACADIAN-DISPLACEMENT-SETTLEMENT.md).
+
+See also [Border River Communities](35-BORDER-RIVER-COMMUNITIES.md).
+
+See also [Central Asian Oasis Settlements](36-CENTRAL-ASIAN-OASES.md).
+
+See also [The Great Migration in the United States](37-GREAT-MIGRATION-UNITED-STATES.md).
+
+See also [Urban Heat and Neighborhood Geography](38-URBAN-HEAT-NEIGHBORHOODS.md).
+
+See also [Madagascar and Western Indian Ocean Networks](39-MADAGASCAR-INDIAN-OCEAN.md).
+
+See also [Rivers and Borders in Mainland Southeast Asia](40-RIVERS-BORDERS-MAINLAND-SOUTHEAST-ASIA.md).
+
+See also [Rural Depopulation and Service Access](41-RURAL-DEPOPULATION-SERVICE-ACCESS.md).
+
+See also [Indigenous Australian Trade and Exchange](42-INDIGENOUS-AUSTRALIAN-TRADE.md).
+
+See also [Baltic Port Cities and Commercial Law](43-BALTIC-PORTS-COMMERCIAL-LAW.md).
+
+See also [Historic Rail Corridors and Settlement](44-HISTORIC-RAIL-CORRIDORS.md).
+
+See also [Mexican Revolution and Regional Land Reform](45-MEXICAN-REVOLUTION-LAND-REFORM.md).
+
+See also [North Atlantic Fishing Settlements](46-NORTH-ATLANTIC-FISHING-SETTLEMENTS.md).
+
+See also [Island Capitals and Centralization](47-ISLAND-CAPITALS-CENTRALIZATION.md).

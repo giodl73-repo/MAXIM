@@ -19,6 +19,16 @@ updated: null
 ---
 # Comparative Religion — Field Overview
 
+For a closer look at monastic communities, practice, and transmission across regions, see [Buddhism](08-BUDDHISM.md).
+
+Continue with [Christianity](09-CHRISTIANITY.md) for its worked comparison.
+
+Continue with [Islam](10-ISLAM.md) for a worked comparison.
+
+Continue with [Judaism](11-JUDAISM.md) for a worked comparison.
+
+Continue with [Hindu Traditions](12-HINDU-TRADITIONS.md) for a worked example.
+
 ## The Big Picture
 
 Academic religious studies is descriptive/analytical, not normative/confessional.
@@ -486,3 +496,27 @@ perspectivism is serious metaphysics).
 **"Eastern religion" as unified**: Buddhism, Hinduism, Daoism, Confucianism, Shinto
 have radically different metaphysics, anthropologies, and soteriology. "Eastern" is
 a geographic label that generates analytical confusion.
+
+See also [Sikhism](14-SIKHISM.md).
+
+See also [Jainism](13-JAINISM.md).
+
+See also [Shinto](15-SHINTO.md).
+
+See also [Zoroastrianism](16-ZOROASTRIANISM.md).
+
+See also [Tibetan Buddhist Institutions](17-TIBETAN-BUDDHIST-INSTITUTIONS.md).
+
+See also [Sufism and Devotional Orders](18-SUFISM-DEVOTIONAL-ORDERS.md).
+
+See also [Bahá’í Faith and Community Institutions](19-BAHAI-FAITH.md).
+
+See also [Religion and Pilgrimage Networks](20-RELIGION-PILGRIMAGE-NETWORKS.md).
+
+See also [Religious Calendars and Observance](21-RELIGIOUS-CALENDARS.md).
+
+See also [Quaker Traditions and Institutions](22-QUAKER-TRADITIONS.md).
+
+See also [Religious Conversion and Community Formation](23-RELIGIOUS-CONVERSION-COMMUNITY.md).
+
+See also [Study and Transmission of Religious Texts](24-RELIGIOUS-TEXTS-TRANSMISSION.md).

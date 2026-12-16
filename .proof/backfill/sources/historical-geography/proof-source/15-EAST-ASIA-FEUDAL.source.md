@@ -496,3 +496,5 @@ Song is often characterized as weak because it couldn't hold the north against J
 
 **Sakoku wasn't total isolation**
 The Tokugawa "closed country" policy allowed controlled trade with: the Dutch East India Company (at Dejima), Chinese merchants, and Koreans. Japan wasn't hermetically sealed — it was selectively engaged. Dutch books (Rangaku = "Dutch learning") kept Japan informed about European scientific developments.
+
+See also [The Philippine Archipelago Before Spanish Rule](22-PHILIPPINE-ARCHIPELAGO.md).

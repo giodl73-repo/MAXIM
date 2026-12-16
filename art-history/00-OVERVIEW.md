@@ -19,6 +19,8 @@ updated: null
 ---
 # Art History — Overview: Art as Evidence of Mind and Society
 
+Continue with [Aesthetics](../philosophy/09-AESTHETICS.md) for a worked comparison.
+
 ## The Big Picture
 
 Art history is not aesthetics. It is the study of visual objects as evidence — of belief
@@ -426,3 +428,5 @@ frequently misused to mean iconology.
 volumes and percentages by eye, brought that skill to gauging painted drapery. Visual
 competencies are historically specific. You cannot see a painting the way its original
 audience did — you can only approximate.
+
+See also [Woodblock Printmaking](12-WOODBLOCK-PRINTMAKING.md).

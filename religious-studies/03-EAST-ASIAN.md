@@ -535,3 +535,5 @@ five relationships, four of which are male-male. Women's roles are defined withi
 the household. Contemporary feminist scholarship critiques this structure heavily.
 The tradition is not static — Korean Neo-Confucian debates about women's learning
 were lively. But the baseline structure is patriarchal.
+
+See also [Shinto](15-SHINTO.md).

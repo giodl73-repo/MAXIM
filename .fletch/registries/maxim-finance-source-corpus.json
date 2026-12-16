@@ -62,6 +62,16 @@
             "guide": "finance/04-RISK-MODELS.md",
             "custody": "partial"
           }
+        },
+        {
+          "to": "maxim.finance.insurance-risk-pooling.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "finance",
+            "guide": "finance/05-INSURANCE-RISK-POOLING.md",
+            "custody": "partial"
+          }
         }
       ],
       "format": {
@@ -1189,6 +1199,227 @@
         "source_repo": "MAXIM",
         "module": "finance",
         "guide": "finance/04-RISK-MODELS.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.finance.insurance-risk-pooling.view",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdcrop/views/maxim-finance-insurance-risk-pooling.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.finance.insurance-risk-pooling.proof-source",
+          "kind": "derived-from",
+          "label": "View over canonical guide source",
+          "metadata": {
+            "module": "finance",
+            "guide": "finance/05-INSURANCE-RISK-POOLING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdcrop.view.v1",
+        "record_shape": "view-recipe",
+        "preferred_local": ".mdcrop/views/maxim-finance-insurance-risk-pooling.json"
+      },
+      "tags": [
+        "source-corpus",
+        "mdcrop",
+        "view",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "finance",
+        "guide": "finance/05-INSURANCE-RISK-POOLING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.finance.insurance-risk-pooling.mdport",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".mdport/packs/maxim-finance-insurance-risk-pooling.mdport.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.finance.insurance-risk-pooling.proof-source",
+          "kind": "derived-from",
+          "label": "Full guide PROOF publication",
+          "metadata": {
+            "module": "finance",
+            "guide": "finance/05-INSURANCE-RISK-POOLING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "mdport.v1",
+        "record_shape": "document",
+        "preferred_local": ".mdport/packs/maxim-finance-insurance-risk-pooling.mdport.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "mdport",
+        "full-guide",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "finance",
+        "guide": "finance/05-INSURANCE-RISK-POOLING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.finance.insurance-risk-pooling.proof-source",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/finance/proof-source/05-INSURANCE-RISK-POOLING.source.md"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.finance.insurance-risk-pooling.view",
+          "kind": "derived-from",
+          "label": "Literal PROOF source for guide view",
+          "metadata": {
+            "module": "finance",
+            "guide": "finance/05-INSURANCE-RISK-POOLING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "text/markdown",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.source.literal_markdown.v1",
+        "record_shape": "literal-source",
+        "preferred_local": ".proof/backfill/sources/finance/proof-source/05-INSURANCE-RISK-POOLING.source.md"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "source",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "finance",
+        "guide": "finance/05-INSURANCE-RISK-POOLING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.finance.insurance-risk-pooling.tables",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/finance/proof-source/05-INSURANCE-RISK-POOLING.tables.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.finance.insurance-risk-pooling.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF markdown table sidecar",
+          "metadata": {
+            "module": "finance",
+            "guide": "finance/05-INSURANCE-RISK-POOLING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.tables.v1",
+        "record_shape": "table-sidecar",
+        "preferred_local": ".proof/backfill/sources/finance/proof-source/05-INSURANCE-RISK-POOLING.tables.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "tables",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "finance",
+        "guide": "finance/05-INSURANCE-RISK-POOLING.md",
+        "publication_state": "partial-source-custody"
+      }
+    },
+    {
+      "id": "maxim.finance.insurance-risk-pooling.blocks",
+      "node_kind": "fletch",
+      "shafts": [
+        {
+          "kind": "file",
+          "url": ".proof/backfill/sources/finance/proof-source/05-INSURANCE-RISK-POOLING.blocks.json"
+        }
+      ],
+      "edges": [
+        {
+          "to": "maxim.finance.insurance-risk-pooling.proof-source",
+          "kind": "derived-from",
+          "label": "PROOF structured block sidecar",
+          "metadata": {
+            "module": "finance",
+            "guide": "finance/05-INSURANCE-RISK-POOLING.md",
+            "custody": "partial"
+          }
+        }
+      ],
+      "format": {
+        "media_type": "application/json",
+        "encoding": "utf-8",
+        "compression": null,
+        "container": null,
+        "schema": "proof.backfill.blocks.v1",
+        "record_shape": "structured-block-sidecar",
+        "preferred_local": ".proof/backfill/sources/finance/proof-source/05-INSURANCE-RISK-POOLING.blocks.json"
+      },
+      "tags": [
+        "source-corpus",
+        "proof",
+        "blocks",
+        "partial-custody",
+        "guide"
+      ],
+      "metadata": {
+        "source_repo": "MAXIM",
+        "module": "finance",
+        "guide": "finance/05-INSURANCE-RISK-POOLING.md",
         "publication_state": "partial-source-custody"
       }
     }

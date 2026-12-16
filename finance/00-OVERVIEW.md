@@ -19,6 +19,8 @@ updated: null
 ---
 # Quantitative Finance — Field Map & Orientation
 
+Continue with [Insurance and Risk Pooling](05-INSURANCE-RISK-POOLING.md) for a worked example.
+
 ## The Big Picture
 
 Finance is applied mathematics: stochastic calculus, optimization, statistics, and

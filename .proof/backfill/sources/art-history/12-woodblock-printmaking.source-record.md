@@ -1,0 +1,41 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: proof-backfill:art-history:12-woodblock-printmaking
+kind: source-record
+module: art-history
+section: art-history
+title: "Woodblock Printmaking" source record
+status: source-custody
+source_custody: partial
+current_path: .proof/backfill/sources/art-history/12-woodblock-printmaking.source-record.md
+canonical_path: .proof/backfill/sources/art-history/12-woodblock-printmaking.source-record.md
+backsource_ids: []
+concepts: [woodblock, printmaking]
+root_concepts: [woodblock, printmaking]
+index_roles: [source-map]
+remap_from: []
+remap_to: []
+updated: null
+---
+
+# "Woodblock Printmaking" source record
+
+| Field | Value |
+|---|---|
+| Current MAXIM file | `art-history/12-WOODBLOCK-PRINTMAKING.md` |
+| PROOF source artifact | `.proof/backfill/sources/art-history/proof-source/12-WOODBLOCK-PRINTMAKING.source.md` |
+| PROOF table sidecar | `.proof/backfill/sources/art-history/proof-source/12-WOODBLOCK-PRINTMAKING.tables.json` |
+| PROOF block sidecar | `.proof/backfill/sources/art-history/proof-source/12-WOODBLOCK-PRINTMAKING.blocks.json` |
+| Backfill report | `.proof/backfill/sources/art-history/backfill-report.json` |
+| PROOF classification | `literal_markdown` |
+| PROOF confidence | `high` |
+| Round trip | `passed` |
+| Structured extraction | `1` markdown tables, `0` visual/block candidates |
+| Git provenance | pending |
+
+## Custody note
+
+This first-pass record proves the current file can be regenerated as a PROOF
+literal source artifact and round-tripped without loss. It is still marked
+`partial` because external/authentic backsources for factual claims have not yet
+been attached.

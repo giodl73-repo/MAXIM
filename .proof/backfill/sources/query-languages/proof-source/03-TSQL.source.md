@@ -32,6 +32,8 @@ T-SQL is your home base. This file isn't a tutorial — it's a bridge from the S
 
 ---
 
+Continue with [Change Data Capture](../data-engineering/03-CHANGE-DATA-CAPTURE.md) for a worked example.
+
 ## DIALECT SNAPSHOT
 
 Use `ORDER BY` with `TOP` when the order must determine which rows are returned [@ql-tsql-top].

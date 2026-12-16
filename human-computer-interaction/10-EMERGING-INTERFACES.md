@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/10-EMERGING-INTERFACES.md
 canonical_path: human-computer-interaction/10-EMERGING-INTERFACES.md
-backsource_ids: [proof-backfill:human-computer-interaction:10-emerging-interfaces]
+backsource_ids: [proof-backfill:human-computer-interaction:10-emerging-interfaces, git-history:human-computer-interaction:10-emerging-interfaces]
 concepts: [emerging-interfaces, augmented-reality, virtual-reality, tangible-computing, ubiquitous-computing, conversational-ui, agentic-ui, brain-computer-interface, multimodal-fusion]
 root_concepts: [emerging-interfaces]
 index_roles: [guide, root-concept]

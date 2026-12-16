@@ -28,6 +28,12 @@ updated: null
 ---
 # Linguistics — Overview & Theoretical Foundations
 
+To compare word order and case alignment across languages, see [Linguistic Typology](10-LINGUISTIC-TYPOLOGY.md).
+
+Continue with [Language Contact](11-LANGUAGE-CONTACT.md) for its worked comparison.
+
+Continue with [Fingerspelling and Sign Language](../codes/06-FINGERSPELLING-SIGN.md) for a worked comparison.
+
 ## The Big Picture: What Linguistics Studies
 
 Linguistics is the scientific study of language — not prescriptive rules ("don't split infinitives"), but the systematic structure that lets humans acquire, produce, and understand language at all.

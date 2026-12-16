@@ -19,6 +19,8 @@ updated: null
 ---
 # Infrastructure Governance: Ownership, Regulation, Funding, and Policy
 
+Continue with [Public Procurement](../public-administration/01-PUBLIC-PROCUREMENT.md) for a worked example.
+
 ## The Big Picture
 
 A life-cycle approach to procurement considers costs and risks during operation and maintenance as well as during construction [@oecd-infrastructure-life-cycle-procurement].

@@ -19,6 +19,8 @@ updated: null
 ---
 # Learning Theory: Behaviorism to Constructivism
 
+Continue with [Learning Across Settings](../psychology/10-LEARNING-ACROSS-SETTINGS.md) for a worked example.
+
 ## The Big Picture
 
 Learning theory is the attempt to explain what learning is, how it occurs, and what conditions facilitate it. Three major paradigms have dominated: behaviorism (learning as behavior change), cognitive theory (learning as information processing), and constructivism (learning as active knowledge construction). Each generated genuine insights and practical applications; no single paradigm is sufficient.

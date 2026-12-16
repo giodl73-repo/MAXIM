@@ -21,6 +21,8 @@ updated: null
 
 ---
 
+Continue with [Insurance and Risk Pooling](../finance/05-INSURANCE-RISK-POOLING.md) for a worked example.
+
 ## Big Picture
 
 ```

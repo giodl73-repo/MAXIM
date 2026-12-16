@@ -319,6 +319,7 @@ Understanding this is the meta-skill: any map you encounter is the output of a l
 | 08-GIS | Geographic information systems | Vector/raster, PostGIS, spatial queries |
 | 09-GPS-DIGITAL | GPS to Google Maps | Trilateration, slippy maps, OSM |
 | 10-CARTOGRAPHIC-DESIGN | Making effective maps | Color, hierarchy, typography, propaganda |
+| [11-MAP-UNCERTAINTY](11-MAP-UNCERTAINTY.md) | Showing uncertainty on maps | Thresholds, intervals, missing values |
 
 ## Decision Cheat Sheet
 

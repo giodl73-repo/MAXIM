@@ -1,0 +1,33 @@
+{
+  "schema_version": "1",
+  "source_markdown": "data-engineering\\00-OVERVIEW.md",
+  "tables": [
+    {
+      "id": "table-1",
+      "line": 81,
+      "heading_context": "## Decision Cheat Sheet",
+      "headers": [
+        "Situation",
+        "Decision"
+      ],
+      "rows": [
+        [
+          "A known delivery repeats",
+          "Deduplicate on the stable event ID"
+        ],
+        [
+          "A late event changes an open date",
+          "Rebuild and replace the affected partition"
+        ],
+        [
+          "A date has passed its correction window",
+          "Record the exception and follow the publication policy"
+        ],
+        [
+          "Consumers disagree on which output is current",
+          "Inspect the published version, run ID, and input snapshot"
+        ]
+      ]
+    }
+  ]
+}

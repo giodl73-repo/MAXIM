@@ -379,3 +379,7 @@ Neither. JI has pure intervals but can't modulate freely. 12-TET enables modulat
 **"Key" vs "scale" vs "mode":** A key implies tonal center + functional harmony. A scale is an ordered pitch set. A mode is a rotation of a parent scale with its own tonal color. C major (key) uses the C major scale; D Dorian uses the same pitches (as C major) but centers on D.
 
 **The "relative" vs "parallel" minor confusion:** C major's *relative* minor is A minor (same notes, different center). C major's *parallel* minor is C minor (same center, different notes — 3 new flats). These are completely different relationships.
+
+See also [Early Sound Recording and Performance](10-EARLY-SOUND-RECORDING.md).
+
+See also [Chamber Music and Small Ensembles](11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md).

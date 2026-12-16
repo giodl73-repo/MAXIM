@@ -511,6 +511,8 @@ ACCESSIBLE MAP DESIGN
 
 ---
 
+If the map will guide a threshold decision, see [Showing Uncertainty on Maps](11-MAP-UNCERTAINTY.md) for a worked example that gives imprecise and missing estimates different visual treatments.
+
 ## Common Confusion Points
 
 **"A north arrow is always needed."** Only when the map is rotated from north-up. Adding a north arrow to a standard north-up map is cartographic clutter. The convention is: north-up unless there's a reason to rotate; add north arrow only if rotated.

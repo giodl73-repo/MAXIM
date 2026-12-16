@@ -487,3 +487,7 @@ William James used it in his 1890 Principles of Psychology to describe the conti
 
 **The world novel is not "literature from around the world"**
 It is a theoretical concept (associated with Moretti, Casanova, Damrosch) about how the novel as a form circulated globally and how writers in different national contexts negotiated the imported form with local traditions. It involves questions of translation, unequal cultural prestige, and what counts as "universal" in literary value.
+
+See also [Reading Don Quixote](19-READING-DON-QUIXOTE.md).
+
+See also [Serialized Fiction and Periodicals](27-SERIALIZED-FICTION-PERIODICALS.md).

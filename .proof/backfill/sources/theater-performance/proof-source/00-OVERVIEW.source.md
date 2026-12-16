@@ -284,3 +284,13 @@ Theater studies focuses on the theatrical art form. Performance studies (associa
 
 **The "fourth wall" is a specific metaphor**
 The "fourth wall" refers to the invisible wall between performers and audience in proscenium theater — the three walls of the set plus the imaginary one at the front. "Breaking the fourth wall" means acknowledging the audience. This only works as a metaphor in proscenium staging; in a thrust stage or round, the concept doesn't apply cleanly.
+
+See also [Puppetry and Object Theater](10-PUPPETRY-OBJECT-THEATER.md).
+
+See also [Textile Arts in Performance](11-TEXTILE-ARTS-IN-PERFORMANCE.md).
+
+See also [Oral Storytelling as Performance](12-ORAL-STORYTELLING-PERFORMANCE.md).
+
+See also [Dance Notation and Reconstruction](13-DANCE-NOTATION-RECONSTRUCTION.md).
+
+See also [Sound Design for Theater](14-SOUND-DESIGN-FOR-THEATER.md).

@@ -4,6 +4,13 @@
 
 Each directory has a `STATUS.md` with its full file list.
 
+The [subject expansion records](context/waves/2026-12-15-citations-navigation-coverage/100-ENTRY-SUBJECT-BACKLOG.md)
+cover 125 new encyclopedia entries across the baseline additions and the
+ten-batch plan. The local site audit verified 2,617 entries with inline
+citations. The [Dewey catalog](context/waves/2026-12-15-citations-navigation-coverage/DEWEY-ENTRIES.tsv)
+matches the guide directory and Explore routes.
+
+
 ---
 
 ## Summary Dashboard
