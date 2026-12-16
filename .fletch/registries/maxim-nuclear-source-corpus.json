@@ -4,7 +4,7 @@
   "registry_id": "maxim-nuclear-source-corpus",
   "fletches": [
     {
-      "id": "maxim.nuclear.source-corpus.pebble",
+      "id": "maxim.nuclear.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,62 @@
       ],
       "edges": [
         {
-          "to": "maxim-nuclear-source-corpus",
+          "to": "maxim.nuclear.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-nuclear-source-corpus.json",
             "module": "nuclear",
+            "guide": "nuclear/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nuclear.nuclear-physics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nuclear",
+            "guide": "nuclear/01-NUCLEAR-PHYSICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nuclear.reactor-physics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nuclear",
+            "guide": "nuclear/02-REACTOR-PHYSICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nuclear.thermal-hydraulics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nuclear",
+            "guide": "nuclear/03-THERMAL-HYDRAULICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nuclear.reactor-types.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nuclear",
+            "guide": "nuclear/04-REACTOR-TYPES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nuclear.safety-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nuclear",
+            "guide": "nuclear/05-SAFETY-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +85,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "nuclear",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +108,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.source-corpus.pebble",
+          "to": "maxim.nuclear.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nuclear",
             "guide": "nuclear/00-OVERVIEW.md",
@@ -91,7 +142,7 @@
       }
     },
     {
-      "id": "maxim.nuclear.overview.pebble",
+      "id": "maxim.nuclear.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +152,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.overview.view",
+          "to": "maxim.nuclear.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nuclear",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nuclear.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nuclear-overview.json",
-            "module": "nuclear",
+            "guide": "nuclear/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +168,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nuclear-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +329,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.source-corpus.pebble",
+          "to": "maxim.nuclear.nuclear-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nuclear",
             "guide": "nuclear/01-NUCLEAR-PHYSICS.md",
@@ -320,7 +363,7 @@
       }
     },
     {
-      "id": "maxim.nuclear.nuclear-physics.pebble",
+      "id": "maxim.nuclear.nuclear-physics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +373,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.nuclear-physics.view",
+          "to": "maxim.nuclear.nuclear-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nuclear",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nuclear.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nuclear-nuclear-physics.json",
-            "module": "nuclear",
+            "guide": "nuclear/01-NUCLEAR-PHYSICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +389,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nuclear-nuclear-physics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +550,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.source-corpus.pebble",
+          "to": "maxim.nuclear.reactor-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nuclear",
             "guide": "nuclear/02-REACTOR-PHYSICS.md",
@@ -549,7 +584,7 @@
       }
     },
     {
-      "id": "maxim.nuclear.reactor-physics.pebble",
+      "id": "maxim.nuclear.reactor-physics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +594,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.reactor-physics.view",
+          "to": "maxim.nuclear.reactor-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nuclear",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nuclear.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nuclear-reactor-physics.json",
-            "module": "nuclear",
+            "guide": "nuclear/02-REACTOR-PHYSICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +610,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nuclear-reactor-physics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +771,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.source-corpus.pebble",
+          "to": "maxim.nuclear.thermal-hydraulics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nuclear",
             "guide": "nuclear/03-THERMAL-HYDRAULICS.md",
@@ -778,7 +805,7 @@
       }
     },
     {
-      "id": "maxim.nuclear.thermal-hydraulics.pebble",
+      "id": "maxim.nuclear.thermal-hydraulics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +815,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.thermal-hydraulics.view",
+          "to": "maxim.nuclear.thermal-hydraulics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nuclear",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nuclear.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nuclear-thermal-hydraulics.json",
-            "module": "nuclear",
+            "guide": "nuclear/03-THERMAL-HYDRAULICS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +831,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nuclear-thermal-hydraulics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +992,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.source-corpus.pebble",
+          "to": "maxim.nuclear.reactor-types.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nuclear",
             "guide": "nuclear/04-REACTOR-TYPES.md",
@@ -1007,7 +1026,7 @@
       }
     },
     {
-      "id": "maxim.nuclear.reactor-types.pebble",
+      "id": "maxim.nuclear.reactor-types.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1036,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.reactor-types.view",
+          "to": "maxim.nuclear.reactor-types.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nuclear",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nuclear.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nuclear-reactor-types.json",
-            "module": "nuclear",
+            "guide": "nuclear/04-REACTOR-TYPES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1052,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nuclear-reactor-types.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1213,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.source-corpus.pebble",
+          "to": "maxim.nuclear.safety-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nuclear",
             "guide": "nuclear/05-SAFETY-SYSTEMS.md",
@@ -1236,7 +1247,7 @@
       }
     },
     {
-      "id": "maxim.nuclear.safety-systems.pebble",
+      "id": "maxim.nuclear.safety-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1257,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nuclear.safety-systems.view",
+          "to": "maxim.nuclear.safety-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nuclear",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nuclear.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nuclear-safety-systems.json",
-            "module": "nuclear",
+            "guide": "nuclear/05-SAFETY-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1273,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nuclear-safety-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

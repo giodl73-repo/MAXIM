@@ -56,6 +56,8 @@ CLEAR FINISH SELECTION MATRIX:
 
 ## Oil Varnish (Traditional)
 
+The USDA Wood Handbook classifies varnish as a transparent film-forming finish. It can be applied over suitable bare wood or a compatible stain [@usda-finishing-wood, chapter 16 Interior Wood Finishes].
+
 ```
   FORMULATION:
     Drying oil: linseed oil, tung oil

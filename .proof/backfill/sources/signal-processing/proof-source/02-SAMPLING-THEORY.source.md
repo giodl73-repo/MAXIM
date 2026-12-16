@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SAMPLING-THEORY.md or promote .proof/backfill/sources/signal-processing/proof-source/02-SAMPLING-THEORY.source.md after review"
 proof_original: "02-SAMPLING-THEORY.md"
+proof_repair_command: "proof backfill 02-SAMPLING-THEORY.md --output-source .proof/backfill/sources/signal-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Sampling Theory — A Layered Guide
 
 ## The Big Picture
+
+A bandlimited signal can be reconstructed exactly from uniform samples taken at more than twice its highest frequency [@signal-processing-source-02].
 
 Sampling converts a continuous-time signal into a discrete-time sequence.
 The Nyquist-Shannon theorem tells you exactly what you lose (and don't lose) in this conversion.

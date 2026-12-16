@@ -58,6 +58,8 @@ ADJACENT DISCIPLINES:
 
 ## From Engineering Org Experience to OB as a Discipline
 
+Organizational behavior examines interactions among individual, group, and organizational processes [@ob-openstax-model].
+
 If you run engineering organizations, you are already practicing applied OB — the academic field is the systematic formalization of what you observe empirically. The value of the formal study is not novelty but precision: it names the mechanisms, identifies which interventions have replicable effects vs. which are organizational mythology, and provides a framework for diagnosing failure modes rather than attributing them to individual character.
 
 **The org you manage is a complex adaptive system.** Individual behavior is shaped by incentive structures, social norms, information flows, and role constraints in ways that make individual-level explanations systematically misleading. When a team's velocity drops, the explanation is rarely "people stopped caring" — it is more likely a coordination overhead increase, an unclear priority signal, a loss of psychological safety after a high-profile failure, or a change in task interdependence structure. OB provides the vocabulary to reason about those system-level causes rather than defaulting to person-level attribution.

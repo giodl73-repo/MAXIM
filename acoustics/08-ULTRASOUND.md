@@ -21,6 +21,9 @@ updated: null
 
 ## The Big Picture
 
+Ultrasound denotes sound above the conventional upper frequency limit of
+human hearing, about 20 kHz [@openstaxSoundHearing, §17.6].
+
 Ultrasound (> 20 kHz) uses acoustic waves for imaging, therapy, cleaning, and sensing.
 The fundamental advantage: short wavelengths (< 1 mm) enable millimeter-scale resolution.
 

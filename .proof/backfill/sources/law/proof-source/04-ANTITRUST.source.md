@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ANTITRUST.md or promote .proof/backfill/sources/law/proof-source/04-ANTITRUST.source.md after review"
 proof_original: "04-ANTITRUST.md"
+proof_repair_command: "proof backfill 04-ANTITRUST.md --output-source .proof/backfill/sources/law/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Big Picture: Antitrust Framework
+
+The FTC identifies the Sherman Act, the Federal Trade Commission Act, and the Clayton Act as the three core federal antitrust laws in the United States [@law-ftc-antitrust].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

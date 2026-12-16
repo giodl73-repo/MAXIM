@@ -4,7 +4,7 @@
   "registry_id": "maxim-military-history-source-corpus",
   "fletches": [
     {
-      "id": "maxim.military-history.source-corpus.pebble",
+      "id": "maxim.military-history.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-military-history-source-corpus",
+          "to": "maxim.military-history.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-source-corpus.json",
             "module": "military-history",
+            "guide": "military-history/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.military-history.ancient-warfare.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "military-history",
+            "guide": "military-history/01-ANCIENT-WARFARE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.military-history.medieval-warfare.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "military-history",
+            "guide": "military-history/02-MEDIEVAL-WARFARE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.military-history.gunpowder-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "military-history",
+            "guide": "military-history/03-GUNPOWDER-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.military-history.napoleonic-era.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "military-history",
+            "guide": "military-history/04-NAPOLEONIC-ERA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.military-history.industrial-warfare.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "military-history",
+            "guide": "military-history/05-INDUSTRIAL-WARFARE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.military-history.world-war-i.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "military-history",
+            "guide": "military-history/06-WORLD-WAR-I.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.military-history.world-war-ii.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "military-history",
+            "guide": "military-history/07-WORLD-WAR-II.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.military-history.cold-war-nuclear.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "military-history",
+            "guide": "military-history/08-COLD-WAR-NUCLEAR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.military-history.modern-precision-warfare.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "military-history",
+            "guide": "military-history/09-MODERN-PRECISION-WARFARE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.military-history.cyber-information.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "military-history",
+            "guide": "military-history/10-CYBER-INFORMATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "military-history",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.military-history.overview.pebble",
+      "id": "maxim.military-history.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.overview.view",
+          "to": "maxim.military-history.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-overview.json",
-            "module": "military-history",
+            "guide": "military-history/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.ancient-warfare.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/01-ANCIENT-WARFARE.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.military-history.ancient-warfare.pebble",
+      "id": "maxim.military-history.ancient-warfare.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.ancient-warfare.view",
+          "to": "maxim.military-history.ancient-warfare.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-ancient-warfare.json",
-            "module": "military-history",
+            "guide": "military-history/01-ANCIENT-WARFARE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-ancient-warfare.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.medieval-warfare.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/02-MEDIEVAL-WARFARE.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.military-history.medieval-warfare.pebble",
+      "id": "maxim.military-history.medieval-warfare.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.medieval-warfare.view",
+          "to": "maxim.military-history.medieval-warfare.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-medieval-warfare.json",
-            "module": "military-history",
+            "guide": "military-history/02-MEDIEVAL-WARFARE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-medieval-warfare.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.gunpowder-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/03-GUNPOWDER-REVOLUTION.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.military-history.gunpowder-revolution.pebble",
+      "id": "maxim.military-history.gunpowder-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.gunpowder-revolution.view",
+          "to": "maxim.military-history.gunpowder-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-gunpowder-revolution.json",
-            "module": "military-history",
+            "guide": "military-history/03-GUNPOWDER-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-gunpowder-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.napoleonic-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/04-NAPOLEONIC-ERA.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.military-history.napoleonic-era.pebble",
+      "id": "maxim.military-history.napoleonic-era.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.napoleonic-era.view",
+          "to": "maxim.military-history.napoleonic-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-napoleonic-era.json",
-            "module": "military-history",
+            "guide": "military-history/04-NAPOLEONIC-ERA.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-napoleonic-era.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.industrial-warfare.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/05-INDUSTRIAL-WARFARE.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.military-history.industrial-warfare.pebble",
+      "id": "maxim.military-history.industrial-warfare.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.industrial-warfare.view",
+          "to": "maxim.military-history.industrial-warfare.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-industrial-warfare.json",
-            "module": "military-history",
+            "guide": "military-history/05-INDUSTRIAL-WARFARE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-industrial-warfare.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.world-war-i.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/06-WORLD-WAR-I.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.military-history.world-war-i.pebble",
+      "id": "maxim.military-history.world-war-i.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.world-war-i.view",
+          "to": "maxim.military-history.world-war-i.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-world-war-i.json",
-            "module": "military-history",
+            "guide": "military-history/06-WORLD-WAR-I.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-world-war-i.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.world-war-ii.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/07-WORLD-WAR-II.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.military-history.world-war-ii.pebble",
+      "id": "maxim.military-history.world-war-ii.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.world-war-ii.view",
+          "to": "maxim.military-history.world-war-ii.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-world-war-ii.json",
-            "module": "military-history",
+            "guide": "military-history/07-WORLD-WAR-II.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-world-war-ii.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.cold-war-nuclear.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/08-COLD-WAR-NUCLEAR.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.military-history.cold-war-nuclear.pebble",
+      "id": "maxim.military-history.cold-war-nuclear.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.cold-war-nuclear.view",
+          "to": "maxim.military-history.cold-war-nuclear.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-cold-war-nuclear.json",
-            "module": "military-history",
+            "guide": "military-history/08-COLD-WAR-NUCLEAR.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-cold-war-nuclear.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.modern-precision-warfare.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/09-MODERN-PRECISION-WARFARE.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.military-history.modern-precision-warfare.pebble",
+      "id": "maxim.military-history.modern-precision-warfare.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.modern-precision-warfare.view",
+          "to": "maxim.military-history.modern-precision-warfare.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-modern-precision-warfare.json",
-            "module": "military-history",
+            "guide": "military-history/09-MODERN-PRECISION-WARFARE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-modern-precision-warfare.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.source-corpus.pebble",
+          "to": "maxim.military-history.cyber-information.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "military-history",
             "guide": "military-history/10-CYBER-INFORMATION.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.military-history.cyber-information.pebble",
+      "id": "maxim.military-history.cyber-information.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.military-history.cyber-information.view",
+          "to": "maxim.military-history.cyber-information.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "military-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.military-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-military-history-cyber-information.json",
-            "module": "military-history",
+            "guide": "military-history/10-CYBER-INFORMATION.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-military-history-cyber-information.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

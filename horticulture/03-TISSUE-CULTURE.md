@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In ornamental micropropagation, an explant is the piece of plant tissue used to start a culture. Plantlets raised in culture then need to acclimate to nursery conditions [@uf-ornamental-micropropagation].
+
 Tissue culture allows any piece of plant tissue — a leaf disc, a shoot tip, an embryo — to regenerate into a complete plant under sterile laboratory conditions. This capability, called totipotency, is the biological foundation for a technology that produces hundreds of millions of plants annually.
 
 ```

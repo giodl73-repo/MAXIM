@@ -259,6 +259,8 @@ Used by the Imperial German Army in the final months of WWI. Combines substituti
 
 ## One-Time Pad / Vernam Cipher (1917)
 
+Shannon’s definition of perfect secrecy requires the ciphertext to leave the probability distribution over possible messages unchanged. A one-time pad achieves this under its assumptions, including a uniformly random key independent of the message and used only once [@shannon1949-secrecy, section 10].
+
 The **only provably secure cipher**. Gilbert Vernam's 1917 patent; Claude Shannon proved its perfect secrecy in 1949.
 
 ```

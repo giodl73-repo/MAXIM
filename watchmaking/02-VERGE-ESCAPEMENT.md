@@ -20,6 +20,8 @@ updated: null
 # Watchmaking — 02 The Verge Escapement
 ## The First Mechanical Clock (~1280s): Crown Wheel, Verge, and Foliot
 
+In a verge-and-foliot clock, the escapement lets a crown wheel advance in steps and the weighted foliot regulates the motion [@watchmaking-source-02].
+
 ---
 
 ## The Big Picture

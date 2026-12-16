@@ -138,6 +138,8 @@ THE 2,500 SCREEN RULE:
 
 ## Distribution Windows
 
+A release window specifies when a film can appear in a particular channel, such as theaters, video-on-demand, or television. European practice varies by territory and may be shaped by legislation, funding conditions, industry agreements, or individual contracts [@eao-release-windows].
+
 ```
 DISTRIBUTION WINDOWS: PRICE DISCRIMINATION OVER TIME
 

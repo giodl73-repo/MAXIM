@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Performance archives document productions through materials such as set designs, costumes, photographs, and records from theater and dance companies [@theater-performance-source-00].
+
 Theater is the art of live performance before an audience. It is distinct from recorded performance (cinema, television) by its liveness — the irreducible present-tense co-presence of performers and audience. Performance studies expanded this definition to include any behavior that is "performed" in a broader sense — from ritual to political speechmaking to everyday social behavior.
 
 ```

@@ -52,6 +52,8 @@ Small bodies are the leftover building blocks of planet formation — frozen rec
 
 ## Asteroid Taxonomy
 
+NASA’s introductory asteroid grouping describes C-type asteroids as carbon-rich, S-types as stony, and M-types as metallic [@planet-nasa-asteroids].
+
 ### By Orbit
 
 ```

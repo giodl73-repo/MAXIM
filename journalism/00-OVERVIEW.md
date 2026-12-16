@@ -62,6 +62,8 @@ JOURNALISM ECOSYSTEM
 
 ## The Core Functions of Journalism
 
+The Society of Professional Journalists calls for verifying information before publication and correcting it as a story develops [@journalism-spj-ethics].
+
 ```
 JOURNALISM FUNCTIONS
 ====================

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-FOURIER.md or promote .proof/backfill/sources/mathematics/proof-source/12-FOURIER.source.md after review"
 proof_original: "12-FOURIER.md"
+proof_repair_command: "proof backfill 12-FOURIER.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -282,6 +285,8 @@ the distributional framework:
 ---
 
 ## 4. Sampling Theorem (Nyquist-Shannon)
+
+Ideal uniform sampling permits exact reconstruction of a band-limited signal when the sampling rate exceeds twice the highest frequency present. Without the bandwidth condition, different continuous signals can produce the same samples [@mitSampling].
 
 ```
   f(t) is bandlimited: F(ω) = 0 for |ω| > ω_max = 2πB  (B in Hz)

@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 80,
+      "line": 82,
       "heading_context": "### The Telegraph and Morse Code",
       "confidence": "candidate",
       "text": "THE TELEGRAPH SYSTEM\n======================\n\n  ELECTROMAGNETIC PRINCIPLE:\n    Send current through a wire.\n    At the far end: current energizes an electromagnet.\n    Electromagnet attracts an iron lever → \"click.\"\n    No current: lever springs back → \"clack.\"\n    Series of clicks and pauses = coded message.\n\n  THE RELAY:\n    Problem: resistance of long wires reduces current.\n    At 300+ miles: signal too weak to operate a sounder.\n    Solution: relay stations every ~200 miles.\n    Relay: weak incoming current operates a sensitive electromagnet,\n           which closes a local battery circuit with fresh current.\n    Repeater: regenerates signal, doesn't amplify noise.\n    (Same principle as TCP/IP digital regeneration vs. analog amplification.)\n\n  MORSE CODE:\n    Short pulse = dot (dit)\n    Long pulse = dash (dah)\n    International Morse Code (1865):\n      E = .     (most common letter → shortest code)\n      T = -     (2nd most common)\n      A = .-\n      I = ..\n      S = ...\n      O = ---\n    Code length inversely proportional to letter frequency.\n    This is a variable-length prefix code — Shannon entropy-optimal coding\n    applied intuitively by Vail (who analyzed letter frequencies in a\n    printer's type case to assign short codes to common letters).\n    Vail's optimization is a precursor to Huffman coding (1952).",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 131,
+      "line": 133,
       "heading_context": "### The Telephone",
       "confidence": "candidate",
       "text": "THE TELEPHONE PRINCIPLE\n=========================\n\n  SOUND WAVE → ELECTRICAL SIGNAL → SOUND WAVE\n\n  TRANSMITTER (mouthpiece):\n    Sound wave causes diaphragm to vibrate.\n    Vibrating diaphragm varies the current through a circuit.\n    Bell's first design: vibrating membrane over an acid bath —\n    membrane movement changes resistance → changes current.\n    Later: carbon granules (Edison's improvement, 1877–78) —\n    sound compresses granules → resistance changes → current varies.\n    This became the microphone.\n\n  RECEIVER (earpiece):\n    Varying current through an electromagnet.\n    Electromagnet attracts diaphragm varying with current.\n    Diaphragm vibrations → sound waves → you hear voice.\n\n  KEY TECHNICAL CHALLENGE:\n    The signal must be ANALOG — continuously varying to represent voice.\n    Not on/off like telegraph. Continuously proportional to sound pressure.\n\n  BELL vs. ELISHA GRAY:\n    Gray filed a caveat (preliminary patent notice) for a telephone\n    on February 14, 1876 — the same day Bell filed his patent.\n    Bell's patent was filed hours before Gray's caveat.\n    Bell was awarded the patent. The most profitable patent in history.\n    Gray spent years in litigation. Bell and AT&T won every case.",

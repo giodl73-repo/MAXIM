@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PHYSICAL-CHEMISTRY-DEPTH.md or promote .proof/backfill/sources/chemistry/proof-source/09-PHYSICAL-CHEMISTRY-DEPTH.source.md after review"
 proof_original: "09-PHYSICAL-CHEMISTRY-DEPTH.md"
+proof_repair_command: "proof backfill 09-PHYSICAL-CHEMISTRY-DEPTH.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -126,6 +129,8 @@ equilibrium: the deepest bridge in physical chemistry.
 ---
 
 ## Non-Ideal Solutions and Activity
+
+Relative activity connects chemical potential to the standard chemical potential through μ = μ° + RT ln a. The activity is dimensionless and depends on the choice of standard state [@iupacRelativeActivity].
 
 Real solutions deviate from ideality; the fix is to replace concentration with
 **activity** a = γ·x in every equilibrium and in the chemical potential:

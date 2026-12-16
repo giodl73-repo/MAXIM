@@ -21,6 +21,8 @@ updated: null
 
 ## Chromosomal Abnormalities, Inheritance Patterns, Single-Gene Disorders, Birth Defects
 
+Some genetic conditions result from a new variant and can occur without a family history of that condition [@disease-source-09].
+
 ---
 
 ## The Big Picture

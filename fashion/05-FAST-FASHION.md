@@ -207,6 +207,8 @@ WHAT MAKES SHEIN DIFFERENT FROM ZARA
 
 ## Environmental Calculus
 
+The European Commission links rapid production, frequent purchases, and shorter periods of garment use to overproduction and overconsumption [@ec-circular-textiles-strategy].
+
 ```
 GARMENT LIFECYCLE EMISSIONS
   Fast fashion garment: worn 2-10 times then discarded

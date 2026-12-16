@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Urban economists explain some benefits of economic concentration through sharing facilities and inputs, matching people to jobs, and learning from one another [@urban-planning-source-06].
+
 Urban economics explains why cities exist, why they grow, why some thrive and others decline, and how economic activity distributes across space. The central puzzle: why are people and firms so much more productive when they are near each other?
 
 ```

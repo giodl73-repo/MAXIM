@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANCIENT-MEDIEVAL-TRADE.md or promote .proof/backfill/sources/economic-history/proof-source/01-ANCIENT-MEDIEVAL-TRADE.source.md after review"
 proof_original: "01-ANCIENT-MEDIEVAL-TRADE.md"
+proof_repair_command: "proof backfill 01-ANCIENT-MEDIEVAL-TRADE.md --output-source .proof/backfill/sources/economic-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ TRADE AND CREDIT TIMELINE
 ---
 
 ## Mesopotamian Credit: The World's First Financial System
+
+An Old Babylonian tablet in the Metropolitan Museum of Art records a loan of silver. The surviving object shows that written credit agreements existed in ancient Mesopotamia [@met-old-babylonian-loan].
 
 ### Temple and Palace Economy
 

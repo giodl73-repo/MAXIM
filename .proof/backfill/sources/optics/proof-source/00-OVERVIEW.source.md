@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/optics/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/optics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,10 @@ OPTICS LANDSCAPE
 ---
 
 ## The EM Spectrum — Where Optics Lives
+
+Frequency and vacuum wavelength describe the same spectral coordinate,
+related by `c = fλ`. Band labels give approximate ranges, with the visible
+range depending on how its limits are defined [@openstaxEmSpectrum, §16.5].
 
 ```
 Frequency (Hz):

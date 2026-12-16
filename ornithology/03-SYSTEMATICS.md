@@ -128,6 +128,10 @@ FAMILIES:
 
 ## Neoaves: The Major Radiation
 
+Family-level genome comparisons have clarified many Neoavian relationships.
+Some early branches still vary among analyses of different genomic regions
+and datasets [@stiller2024AvianFamilies].
+
 ### Columbimorphae
 
 ```

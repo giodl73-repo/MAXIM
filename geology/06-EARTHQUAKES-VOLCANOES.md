@@ -109,6 +109,8 @@ wave         rolling motion                   (ground motion)    (rolling feel)
 
 ## Earthquake Magnitude Scales
 
+Magnitude estimates the size of an earthquake at its source. Shaking intensity describes its effects at a location and can vary across the affected area [@usgsMagnitudeIntensity].
+
 ```
 SCALE           WHAT IT MEASURES         RANGE    NOTES
 --------------  -----------------------  -------  -------------------------
@@ -126,17 +128,11 @@ Magnitude (Mb)                                    (surface waves attenuated)
 Moment          Seismic moment:          Mw       CURRENT STANDARD
 Magnitude (Mw)  M₀ = μ × A × D          0–?      No upper limit theoretically
                 (shear modulus ×          (9.5     Correctly captures very
-                rupture area ×           max      large earthquake energy
-                average slip)            observed: logarithmic; each unit
-                                         Chile     = 32× energy increase
+                rupture area ×           max      large earthquake size
+                average slip)            observed: on a logarithmic scale
+                                         Chile
                                          1960)
 ```
-
-**Energy equivalents:**
-- Mw 5.0 ≈ 32 TJ ≈ Hiroshima bomb
-- Mw 6.0 ≈ 1 PJ ≈ small nuclear test
-- Mw 9.0 ≈ several weeks of global human energy consumption
-- Mw 9.5 (1960 Valdivia, Chile) ≈ 2.5 × 10¹⁸ J
 
 **Intensity vs Magnitude** — Magnitude is intrinsic to the earthquake source. Intensity (Modified Mercalli, MMI I–XII) describes shaking at a specific location. Same earthquake → different MMI at different distances/ground conditions.
 
@@ -275,9 +271,9 @@ tsunamis
 
 ## Common Confusion Points
 
-**Richter scale is obsolete** — Media still reports "Richter scale" but scientists use Mw (moment magnitude). For large earthquakes, Richter underestimates; only Mw correctly captures the total energy of M7+ events.
+**Local and moment magnitude.** Local magnitude is useful for suitable regional recordings. Moment magnitude uses seismic moment to compare earthquakes across a wider range of sizes [@usgsMagnitudeIntensity].
 
-**Magnitude is logarithmic in amplitude but the energy scales as 10^(1.5M)** — Each full unit of Mw = 10× larger amplitude but ~32× more energy (10^1.5 = 31.6). M9 releases ~1000× more energy than M7.
+**Magnitude and radiated energy.** A one-unit increase in magnitude corresponds to roughly 32 times the radiated energy by the usual rule of thumb. The actual energy depends on the event [@usgsMagnitudeIntensity].
 
 **Not all volcanoes are at plate boundaries** — Yellowstone, Hawaii are intraplate (hotspot). Intraplate volcanoes can produce large events: Yellowstone's last supereruption was VEI 8.
 

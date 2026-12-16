@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MCCLOUD-THEORY.md or promote .proof/backfill/sources/comics-sequential-art/proof-source/02-MCCLOUD-THEORY.source.md after review"
 proof_original: "02-MCCLOUD-THEORY.md"
+proof_repair_command: "proof backfill 02-MCCLOUD-THEORY.md --output-source .proof/backfill/sources/comics-sequential-art/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -88,6 +91,8 @@ McCLOUD'S DEFINITION CONSTRUCTION
 ---
 
 ## Closure: The Central Concept
+
+McCloud calls the reader’s inference of a whole from partial information closure. Between panels, that can mean inferring an action that the artist leaves outside the pictured sequence [@mccloud-understanding-comics, chapter 3].
 
 Closure is the most important theoretical claim in "Understanding Comics."
 

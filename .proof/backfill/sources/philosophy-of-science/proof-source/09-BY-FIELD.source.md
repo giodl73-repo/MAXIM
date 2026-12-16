@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-BY-FIELD.md or promote .proof/backfill/sources/philosophy-of-science/proof-source/09-BY-FIELD.source.md after review"
 proof_original: "09-BY-FIELD.md"
+proof_repair_command: "proof backfill 09-BY-FIELD.md --output-source .proof/backfill/sources/philosophy-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ General philosophy of science (demarcation, realism, causation) plays out differ
 ---
 
 ## Philosophy of Physics
+
+The quantum measurement problem concerns how definite measurement outcomes arise given the theory’s standard dynamics [@philsci-sep-qm].
 
 ### The Quantum Mechanics Interpretation Problem
 

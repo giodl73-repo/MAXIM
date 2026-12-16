@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-LOGIC-FOUNDATIONS.md or promote .proof/backfill/sources/mathematicians-logicians/proof-source/06-LOGIC-FOUNDATIONS.source.md after review"
 proof_original: "06-LOGIC-FOUNDATIONS.md"
+proof_repair_command: "proof backfill 06-LOGIC-FOUNDATIONS.md --output-source .proof/backfill/sources/mathematicians-logicians/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ CHURCH-TURING THESIS: These models capture "computation" itself.
 ---
 
 ## Gottlob Frege (1848–1925)
+
+Frege’s 1879 *Begriffsschrift* set out a formal system using quantification, a major development in the history of modern logic [@mathbio-frege].
 
 ### Who He Was
 

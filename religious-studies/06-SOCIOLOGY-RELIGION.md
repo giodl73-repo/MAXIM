@@ -53,6 +53,8 @@ a different social function and generated different research programs.
 
 ## Durkheim — The Elementary Forms
 
+Durkheim uses the distinction between sacred and profane to analyze how practices and beliefs unite a moral community [@rs-durkheim-forms].
+
 "Les Formes Elementaires de la Vie Religieuse" (1912) is the foundational text
 of the sociology of religion.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MOVEMENT-ANATOMY.md or promote .proof/backfill/sources/watchmaking/proof-source/09-MOVEMENT-ANATOMY.source.md after review"
 proof_original: "09-MOVEMENT-ANATOMY.md"
+proof_repair_command: "proof backfill 09-MOVEMENT-ANATOMY.md --output-source .proof/backfill/sources/watchmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -25,6 +28,8 @@ updated: null
 ---
 # Watchmaking — 09 Movement Anatomy
 ## The Complete Technical Tour: Mainspring to Balance Wheel
+
+The mainspring sits inside the barrel, whose toothed wheel transmits motion to the gear train [@watchmaking-source-09].
 
 ---
 

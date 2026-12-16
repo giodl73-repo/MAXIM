@@ -21,6 +21,8 @@ updated: null
 
 ## Haute Couture to Fast Fashion — The Economics and Ecology of Dress
 
+The European Union's textiles strategy addresses durability, repairability, and recycling across the textile product life cycle [@textiles-source-13].
+
 ## The Big Picture
 
 ```

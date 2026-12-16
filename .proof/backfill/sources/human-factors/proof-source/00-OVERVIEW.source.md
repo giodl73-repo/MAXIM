@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/human-factors/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/00-OVERVIEW.md
 canonical_path: human-factors/00-OVERVIEW.md
-backsource_ids: [proof-backfill:human-factors:00-overview]
+backsource_ids: [proof-backfill:human-factors:00-overview, git-history:human-factors:00-overview]
 concepts: [human-factors, discipline-map, fit-load-frame, workload-sa-frame, error-safety-spine, ownership-boundaries, safety-ethics-contract, hci-hf-seam]
 root_concepts: [human-factors]
 index_roles: [guide, root-concept]
@@ -98,6 +101,8 @@ it?) — are the two spines. Everything else is where those questions touch hard
 ---
 
 ## 1. The Two Organizing Frames
+
+The NRC’s review connects research on human cognition to the analysis of operator performance in safety assessments [@nrc-cognitive-basis-hra].
 
 ### 1.1 Fit / load — the operator against the demand
 

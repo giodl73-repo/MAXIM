@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-2D-DSP.md or promote .proof/backfill/sources/electronics/proof-source/07-2D-DSP.source.md after review"
 proof_original: "07-2D-DSP.md"
+proof_repair_command: "proof backfill 07-2D-DSP.md --output-source .proof/backfill/sources/electronics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -143,6 +146,8 @@ updated: null
 ---
 
 ## 3. 2D Convolution
+
+For a finite image, the boundary rule and the output size are separate choices. SciPy, for example, supports filled, circular, or symmetric boundaries and full, valid, or same-size output [@scipy-convolve2d].
 
 ### Direct Computation
 

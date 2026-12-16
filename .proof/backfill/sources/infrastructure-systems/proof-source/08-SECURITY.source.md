@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SECURITY.md or promote .proof/backfill/sources/infrastructure-systems/proof-source/08-SECURITY.source.md after review"
 proof_original: "08-SECURITY.md"
+proof_repair_command: "proof backfill 08-SECURITY.md --output-source .proof/backfill/sources/infrastructure-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ MOST DANGEROUS INFRASTRUCTURE TARGETS (by consequence):
 ---
 
 ## ICS/SCADA Architecture
+
+Operational technology security decisions must account for the performance, reliability, and safety requirements of the physical process [@nist-ot-security-guide].
 
 ### The Purdue Model
 

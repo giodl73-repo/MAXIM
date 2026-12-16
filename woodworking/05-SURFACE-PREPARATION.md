@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Wood species differ in how readily sanding produces a surface free of scratches and raised fibers [@woodworking-source-05].
+
 Surface preparation is the bridge between raw stock and finishing. The goal is a surface that is flat, smooth, and scratch-free — in that order. Getting the order wrong (sanding before flattening, or finishing before removing machine marks) produces work that looks poor under any finish. Every finish amplifies surface defects.
 
 ```

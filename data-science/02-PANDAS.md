@@ -128,6 +128,8 @@ df.sample(5)      # 5 random rows
 
 ## Indexing: `.loc`, `.iloc`, `[]`
 
+In pandas, an integer passed to `.loc` is a label, whereas an integer passed to `.iloc` is a zero-based position. Label slices can include the stop label, while positional slices follow Python’s stop-exclusive convention [@pandas-indexing].
+
 This is the most confusing part of Pandas. Three indexers with overlapping behavior:
 
 ```

@@ -115,6 +115,8 @@ where the model P is unknown (model-free learning).
 
 ## 2. Value Functions and Bellman Equations
 
+For a fixed policy, the Bellman expectation equation relates a state’s value to the expected immediate reward plus the discounted value of the next state [@sutton-barto-reinforcement, section 3.5].
+
 **State-value function**: `V^π(s) = E_π[G_t | sₜ = s]`
 
 **Action-value function**: `Q^π(s,a) = E_π[G_t | sₜ = s, aₜ = a]`

@@ -98,6 +98,8 @@ Net result: same food → ~30% more usable calories when cooked
 
 ## Hearth Archaeology
 
+At Wonderwerk Cave in South Africa, researchers identified burned bone and plant ash in sediments dated to about one million years ago. This establishes burning inside the cave and leaves the specific uses of the fire open [@berna-wonderwerk-fire].
+
 ### What Survives
 
 ```

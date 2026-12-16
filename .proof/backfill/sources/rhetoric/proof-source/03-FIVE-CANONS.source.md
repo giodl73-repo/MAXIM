@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-FIVE-CANONS.md or promote .proof/backfill/sources/rhetoric/proof-source/03-FIVE-CANONS.source.md after review"
 proof_original: "03-FIVE-CANONS.md"
+proof_repair_command: "proof backfill 03-FIVE-CANONS.md --output-source .proof/backfill/sources/rhetoric/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Five Canons of Rhetoric
 
 ## The Big Picture
+
+The five traditional canons are invention, arrangement, style, memory, and delivery [@rhetoric-source-03].
 
 The five canons are the organizational framework of the complete rhetorical task: from finding what to say (inventio) through delivering it effectively (actio). They originated in Roman rhetoric (Cicero's De Inventione, the Rhetorica ad Herennium) and remained the curriculum of rhetoric for 1,500 years. Each canon is a distinct dimension of the communication challenge.
 

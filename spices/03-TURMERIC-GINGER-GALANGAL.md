@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The part of ginger used as a spice is its rhizome, an underground stem [@spices-source-03].
+
 ```
 +------------------------------------------------------------------+
 |                    ZINGIBERACEAE FAMILY                          |

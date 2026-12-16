@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LANGUAGE-THOUGHT.md or promote .proof/backfill/sources/cognitive-science/proof-source/04-LANGUAGE-THOUGHT.source.md after review"
 proof_original: "04-LANGUAGE-THOUGHT.md"
+proof_repair_command: "proof backfill 04-LANGUAGE-THOUGHT.md --output-source .proof/backfill/sources/cognitive-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -138,6 +141,8 @@ Processing is *incremental* (commit to interpretation word-by-word) and *garden 
 ---
 
 ## Sapir-Whorf Hypothesis — What the Data Shows
+
+Russian speakers in Winawer and colleagues’ speeded matching task distinguished shades of blue faster when the shades crossed the boundary between common Russian color terms. A verbal interference task removed the observed advantage [@winawer-russian-blues].
 
 **Strong version (Whorf 1940s)**: Language determines thought. Different languages produce different *cognitive categories* — you can't think what you can't say. **Status: falsified.**
 - Speakers of languages without color terms can still *discriminate* colors they can't name

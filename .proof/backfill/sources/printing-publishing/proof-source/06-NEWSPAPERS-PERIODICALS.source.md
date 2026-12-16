@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NEWSPAPERS-PERIODICALS.md or promote .proof/backfill/sources/printing-publishing/proof-source/06-NEWSPAPERS-PERIODICALS.source.md after review"
 proof_original: "06-NEWSPAPERS-PERIODICALS.md"
+proof_repair_command: "proof backfill 06-NEWSPAPERS-PERIODICALS.md --output-source .proof/backfill/sources/printing-publishing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ disruption      | Social media      | Advertising crisis   | interest/topic
 ---
 
 ## Pre-Newspaper: Handwritten Newsletters
+
+Early modern Venetian professionals compiled handwritten *avvisi* for subscribers [@journalism-devivo-avvisi].
 
 ```
 MANUSCRIPT NEWS NETWORKS (14th-16th c.)

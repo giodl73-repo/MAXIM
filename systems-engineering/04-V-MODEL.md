@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Verification checks whether a product meets its specified requirements, while validation checks whether it serves its intended purpose under realistic conditions [@systems-engineering-source-04].
+
 The V-model visualizes the relationship between development activities (left side: decompose) and integration/verification activities (right side: integrate and verify). Each level on the left side has a corresponding level on the right — ensuring every design decision is tested at the appropriate level.
 
 ```

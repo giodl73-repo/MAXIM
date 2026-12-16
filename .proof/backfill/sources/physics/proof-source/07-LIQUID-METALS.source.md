@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-LIQUID-METALS.md or promote .proof/backfill/sources/physics/proof-source/07-LIQUID-METALS.source.md after review"
 proof_original: "07-LIQUID-METALS.md"
+proof_repair_command: "proof backfill 07-LIQUID-METALS.md --output-source .proof/backfill/sources/physics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -271,6 +274,8 @@ by an air jet.
 ---
 
 ## Liquid Metal Batteries
+
+In the published lithium–antimony–lead cell, the negative electrode, molten salt electrolyte, and positive alloy electrode form three layers by density. The adjacent phases remain separate because the salt and metal are immiscible [@wangLiquidMetalBattery, abstract].
 
 Sadoway group (MIT), commercialized by Ambri.
 

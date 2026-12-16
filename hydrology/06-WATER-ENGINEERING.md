@@ -60,6 +60,8 @@ updated: null
 
 ## Dams and Reservoirs
 
+Level-pool routing balances inflow and outflow against the change in reservoir storage. A storage–outflow curve describes the simplified case where outflow is determined by the storage state [@hecReservoirRouting].
+
 ### Dam Types
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-TISSUE-ENGINEERING.md or promote .proof/backfill/sources/biomedical-engineering/proof-source/08-TISSUE-ENGINEERING.source.md after review"
 proof_original: "08-TISSUE-ENGINEERING.md"
+proof_repair_command: "proof backfill 08-TISSUE-ENGINEERING.md --output-source .proof/backfill/sources/biomedical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ optimized simultaneously.
 ---
 
 ## Scaffolds
+
+In tissue engineering, scaffolds can provide physical support while cells and biological signals contribute to tissue formation [@nibib-tissue-engineering-fact-sheet].
 
 ### Design Principles
 

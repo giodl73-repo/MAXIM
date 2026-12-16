@@ -234,6 +234,8 @@ The brain constantly combines signals from different senses. The result is not j
 
 ## Change Blindness and Inattentional Blindness
 
+In Simons and Chabris’s experiments, observers tracking basketball passes sometimes missed an unexpected person crossing the scene. Detection varied with the difficulty of the task and how much the unexpected person resembled the objects observers were tracking [@simons-chabris-gorillas].
+
 **Change blindness** (Rensink, O'Regan, Clark 1997; Simons 2000):
 - During saccades, blinks, cuts, or flickers, large scene changes go undetected
 - "The door study": person asks for directions, is replaced by a different person mid-conversation — most people don't notice

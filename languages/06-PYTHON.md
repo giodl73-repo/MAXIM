@@ -25,6 +25,8 @@ updated: null
 
 ## Type System Snapshot
 
+Every Python object has an identity, a type, and a value [@languages-py-datamodel].
+
 | Axis | Python |
 |------|--------|
 | Binding | Late — everything is a runtime attribute lookup via `__dict__` |

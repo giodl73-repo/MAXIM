@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-METRICS-AND-ANALYTICS.md or promote .proof/backfill/sources/marketing/proof-source/09-METRICS-AND-ANALYTICS.source.md after review"
 proof_original: "09-METRICS-AND-ANALYTICS.md"
+proof_repair_command: "proof backfill 09-METRICS-AND-ANALYTICS.md --output-source .proof/backfill/sources/marketing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -71,6 +74,8 @@ cost-per-request and SLOs, applied to customers.
 ---
 
 ## CAC: Customer Acquisition Cost
+
+A basic CAC calculation divides acquisition-related sales and marketing costs by the number of new customers acquired in the same period [@mkt-shopify-cac].
 
 The denominator of the whole model.
 

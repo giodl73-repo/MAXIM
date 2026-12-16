@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A genome assembly represents a genome as a set of sequences, which can include chromosomes, unplaced sequences, and alternate loci [@genomics-source-02].
+
 ```
 GENOME ASSEMBLY AS A GRAPH PROBLEM
 ====================================

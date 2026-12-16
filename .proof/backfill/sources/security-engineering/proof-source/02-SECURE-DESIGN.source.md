@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SECURE-DESIGN.md or promote .proof/backfill/sources/security-engineering/proof-source/02-SECURE-DESIGN.source.md after review"
 proof_original: "02-SECURE-DESIGN.md"
+proof_repair_command: "proof backfill 02-SECURE-DESIGN.md --output-source .proof/backfill/sources/security-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Secure Design Principles: Least Privilege, Defense in Depth, Zero Trust
 
 ## The Big Picture
+
+Least privilege limits each user or program to the permissions needed for its work [@computing-source-25].
 
 Secure design principles are the axioms that should guide architecture and engineering decisions. They are not rules about specific technologies — they are principles that apply across all layers of a system.
 
@@ -307,6 +312,10 @@ SUPPLY CHAIN ATTACKS IN THE WILD:
 ---
 
 ## Secure Defaults vs. Opt-In Security
+
+The [data governance walkthrough](../docs/data-governance-walkthrough.md#map-what-the-report-uses)
+shows how an internal analytics system limits what it collects and assigns
+access for each copy of the data.
 
 ```
 OPT-IN SECURITY (wrong approach):

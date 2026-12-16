@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Acre was a major Crusader port before the Mamluks took it in 1291 [@historical-geography-source-12].
+
 ```
 THE LEVANT UNDER CRUSADER CONTROL (peak, c. 1140):
 

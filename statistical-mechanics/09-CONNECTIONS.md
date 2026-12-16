@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Shannon entropy averages the negative logarithm of an outcome's probability over the possible outcomes [@shannon-communication-1948].
+
 Statistical mechanics, information theory, and machine learning share a deep mathematical
 identity. Boltzmann entropy and Shannon entropy are the same object. The maximum entropy
 principle (Jaynes) shows that equilibrium statistical mechanics is Bayesian inference applied

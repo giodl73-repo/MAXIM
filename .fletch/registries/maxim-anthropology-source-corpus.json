@@ -4,7 +4,7 @@
   "registry_id": "maxim-anthropology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.anthropology.source-corpus.pebble",
+      "id": "maxim.anthropology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-anthropology-source-corpus",
+          "to": "maxim.anthropology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-source-corpus.json",
             "module": "anthropology",
+            "guide": "anthropology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.anthropology.sage-frame.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "anthropology",
+            "guide": "anthropology/00-SAGE-FRAME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.anthropology.physical-anthropology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "anthropology",
+            "guide": "anthropology/01-PHYSICAL-ANTHROPOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.anthropology.paleoanthropology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "anthropology",
+            "guide": "anthropology/02-PALEOANTHROPOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.anthropology.primatology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "anthropology",
+            "guide": "anthropology/03-PRIMATOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.anthropology.evolutionary-anthropology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "anthropology",
+            "guide": "anthropology/04-EVOLUTIONARY-ANTHROPOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.anthropology.cultural-anthropology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "anthropology",
+            "guide": "anthropology/05-CULTURAL-ANTHROPOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.anthropology.archaeology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "anthropology",
+            "guide": "anthropology/06-ARCHAEOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.anthropology.cognitive-cultural.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "anthropology",
+            "guide": "anthropology/07-COGNITIVE-CULTURAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.anthropology.applied-anthropology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "anthropology",
+            "guide": "anthropology/08-APPLIED-ANTHROPOLOGY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "anthropology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.source-corpus.pebble",
+          "to": "maxim.anthropology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "anthropology",
             "guide": "anthropology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.anthropology.overview.pebble",
+      "id": "maxim.anthropology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.overview.view",
+          "to": "maxim.anthropology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "anthropology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.anthropology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-overview.json",
-            "module": "anthropology",
+            "guide": "anthropology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-anthropology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.source-corpus.pebble",
+          "to": "maxim.anthropology.sage-frame.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "anthropology",
             "guide": "anthropology/00-SAGE-FRAME.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.anthropology.sage-frame.pebble",
+      "id": "maxim.anthropology.sage-frame.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.sage-frame.view",
+          "to": "maxim.anthropology.sage-frame.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "anthropology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.anthropology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-sage-frame.json",
-            "module": "anthropology",
+            "guide": "anthropology/00-SAGE-FRAME.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-anthropology-sage-frame.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.source-corpus.pebble",
+          "to": "maxim.anthropology.physical-anthropology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "anthropology",
             "guide": "anthropology/01-PHYSICAL-ANTHROPOLOGY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.anthropology.physical-anthropology.pebble",
+      "id": "maxim.anthropology.physical-anthropology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.physical-anthropology.view",
+          "to": "maxim.anthropology.physical-anthropology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "anthropology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.anthropology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-physical-anthropology.json",
-            "module": "anthropology",
+            "guide": "anthropology/01-PHYSICAL-ANTHROPOLOGY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-anthropology-physical-anthropology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.source-corpus.pebble",
+          "to": "maxim.anthropology.paleoanthropology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "anthropology",
             "guide": "anthropology/02-PALEOANTHROPOLOGY.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.anthropology.paleoanthropology.pebble",
+      "id": "maxim.anthropology.paleoanthropology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.paleoanthropology.view",
+          "to": "maxim.anthropology.paleoanthropology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "anthropology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.anthropology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-paleoanthropology.json",
-            "module": "anthropology",
+            "guide": "anthropology/02-PALEOANTHROPOLOGY.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-anthropology-paleoanthropology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.source-corpus.pebble",
+          "to": "maxim.anthropology.primatology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "anthropology",
             "guide": "anthropology/03-PRIMATOLOGY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.anthropology.primatology.pebble",
+      "id": "maxim.anthropology.primatology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.primatology.view",
+          "to": "maxim.anthropology.primatology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "anthropology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.anthropology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-primatology.json",
-            "module": "anthropology",
+            "guide": "anthropology/03-PRIMATOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-anthropology-primatology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.source-corpus.pebble",
+          "to": "maxim.anthropology.evolutionary-anthropology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "anthropology",
             "guide": "anthropology/04-EVOLUTIONARY-ANTHROPOLOGY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.anthropology.evolutionary-anthropology.pebble",
+      "id": "maxim.anthropology.evolutionary-anthropology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.evolutionary-anthropology.view",
+          "to": "maxim.anthropology.evolutionary-anthropology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "anthropology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.anthropology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-evolutionary-anthropology.json",
-            "module": "anthropology",
+            "guide": "anthropology/04-EVOLUTIONARY-ANTHROPOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-anthropology-evolutionary-anthropology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.source-corpus.pebble",
+          "to": "maxim.anthropology.cultural-anthropology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "anthropology",
             "guide": "anthropology/05-CULTURAL-ANTHROPOLOGY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.anthropology.cultural-anthropology.pebble",
+      "id": "maxim.anthropology.cultural-anthropology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.cultural-anthropology.view",
+          "to": "maxim.anthropology.cultural-anthropology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "anthropology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.anthropology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-cultural-anthropology.json",
-            "module": "anthropology",
+            "guide": "anthropology/05-CULTURAL-ANTHROPOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-anthropology-cultural-anthropology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.source-corpus.pebble",
+          "to": "maxim.anthropology.archaeology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "anthropology",
             "guide": "anthropology/06-ARCHAEOLOGY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.anthropology.archaeology.pebble",
+      "id": "maxim.anthropology.archaeology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.archaeology.view",
+          "to": "maxim.anthropology.archaeology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "anthropology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.anthropology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-archaeology.json",
-            "module": "anthropology",
+            "guide": "anthropology/06-ARCHAEOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-anthropology-archaeology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.source-corpus.pebble",
+          "to": "maxim.anthropology.cognitive-cultural.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "anthropology",
             "guide": "anthropology/07-COGNITIVE-CULTURAL.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.anthropology.cognitive-cultural.pebble",
+      "id": "maxim.anthropology.cognitive-cultural.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.cognitive-cultural.view",
+          "to": "maxim.anthropology.cognitive-cultural.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "anthropology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.anthropology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-cognitive-cultural.json",
-            "module": "anthropology",
+            "guide": "anthropology/07-COGNITIVE-CULTURAL.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-anthropology-cognitive-cultural.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.source-corpus.pebble",
+          "to": "maxim.anthropology.applied-anthropology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "anthropology",
             "guide": "anthropology/08-APPLIED-ANTHROPOLOGY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.anthropology.applied-anthropology.pebble",
+      "id": "maxim.anthropology.applied-anthropology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.anthropology.applied-anthropology.view",
+          "to": "maxim.anthropology.applied-anthropology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "anthropology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.anthropology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-anthropology-applied-anthropology.json",
-            "module": "anthropology",
+            "guide": "anthropology/08-APPLIED-ANTHROPOLOGY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-anthropology-applied-anthropology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

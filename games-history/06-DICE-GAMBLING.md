@@ -56,6 +56,8 @@ The mathematics existed to answer that demand.
 
 ## Section 1: Astragali — Pre-Cubic Dice
 
+A glass astragal in the Met’s collection shows that knucklebone-shaped game pieces could be made in other materials. The museum describes uses both as dice and in games of dexterity [@metGlassAstragal].
+
 ### What They Are
 
 Astragalus (plural: astragali): the ankle bone of a hoofed mammal — typically sheep, goats, deer, or cattle. Four usable sides (the other two are too rounded to land stably). Used as gaming devices across virtually every ancient Mediterranean culture from approximately 3500 BCE onward.

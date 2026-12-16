@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-BRAIDING-PLAITING.md or promote .proof/backfill/sources/rope-cordage/proof-source/03-BRAIDING-PLAITING.source.md after review"
 proof_original: "03-BRAIDING-PLAITING.md"
+proof_repair_command: "proof backfill 03-BRAIDING-PLAITING.md --output-source .proof/backfill/sources/rope-cordage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Braiding and Plaiting: Round Braid, Hollow Braid, Kernmantle
 
 ## The Big Picture
+
+Kernmantle rope has an inner core surrounded by a woven outer sheath [@rope-cordage-source-03].
 
 Braiding creates rope by interlacing strands at angles rather than twisting parallel helices around a central axis. The result is a rotationally balanced structure (no torque under load), better bending compliance, and a round cross-section without the groove channels of 3-strand rope. The trade-off: braided rope is harder to splice using traditional methods, though modern buried splices achieve equivalent efficiency.
 

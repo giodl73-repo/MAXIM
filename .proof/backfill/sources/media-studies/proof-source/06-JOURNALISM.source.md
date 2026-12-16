@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-JOURNALISM.md or promote .proof/backfill/sources/media-studies/proof-source/06-JOURNALISM.source.md after review"
 proof_original: "06-JOURNALISM.md"
+proof_repair_command: "proof backfill 06-JOURNALISM.md --output-source .proof/backfill/sources/media-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ Journalism is the practice of gathering, verifying, and distributing information
 ---
 
 ## Professional Norms: The Objectivity Ideal
+
+Schudson links the emergence of objectivity as a professional norm in U.S. journalism to institutional changes around the turn of the twentieth century [@journalism-schudson-objectivity].
 
 ### Origins of Objectivity
 

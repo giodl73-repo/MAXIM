@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-FINGERSPELLING-SIGN.md or promote .proof/backfill/sources/codes/proof-source/06-FINGERSPELLING-SIGN.source.md after review"
 proof_original: "06-FINGERSPELLING-SIGN.md"
+proof_repair_command: "proof backfill 06-FINGERSPELLING-SIGN.md --output-source .proof/backfill/sources/codes/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ Fingerspelling (using handshapes to spell words letter-by-letter) is a **subset*
 ---
 
 ## American Manual Alphabet (Fingerspelling)
+
+Fingerspelling is part of ASL vocabulary. Gallaudet linguists describe how a fingerspelled name can function as a sign name, particularly for short names [@gallaudet-name-fingerspelling].
 
 ASL fingerspelling uses 26 handshapes. Each is described below with an ASCII approximation and key description:
 

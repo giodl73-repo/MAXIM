@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 179,
+      "line": 181,
       "heading_context": "### Energy Storage — Operating Electrochemical Systems",
       "confidence": "candidate",
       "text": "LITHIUM-ION OPERATING ENVELOPE (NMC cell)\n===========================================\n\nVoltage      4.20 V ─── NEVER EXCEED (lithium plating, electrolyte decomp)\n             4.15 V ─── charge termination target\n              ...\n             3.60 V ─── nominal (50% SOC)\n              ...\n             3.00 V ─── discharge cutoff\n             2.50 V ─── NEVER BELOW (copper dissolution, irreversible)\n\nTemperature   -20 C ─── no charging (lithium plating certain)\n                0 C ─── reduced charge rate only\n               25 C ─── nominal\n               45 C ─── accelerated degradation\n               60 C ─── BMS disconnect threshold\n              130 C ─── onset of thermal runaway (NMC)\n              200 C ─── cell venting, fire\n\nCurrent       0.5 C ─── gentle charge (longevity)\n              1.0 C ─── standard charge\n              2.0 C ─── fast charge (degradation accelerates)\n              5.0 C ─── pulse discharge (brief, high heat)\n\nThe Operator's job: stay inside this box. Every second.",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 241,
+      "line": 243,
       "heading_context": "### Infrastructure Systems — Operating Networks Under Stress",
       "confidence": "candidate",
       "text": "GRID FREQUENCY AS OPERATING MARGIN\n====================================\n\n  60.05 Hz ── over-frequency: generators backing off\n  60.00 Hz ── nominal: supply = demand\n  59.95 Hz ── under-frequency: spinning reserve activating\n  59.50 Hz ── UFLS Stage 1: shed 5-10% of load automatically\n  59.00 Hz ── UFLS Stage 2: shed another 10-15%\n  58.50 Hz ── UFLS Stage 3: shed another 10%\n  < 57 Hz  ── generator protection trips → cascade → blackout\n\n  Total margin: 3 Hz from nominal to collapse.\n  At 60 Hz, that is 5%.\n  The Operator works inside a 5% band.",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 274,
+      "line": 276,
       "heading_context": "## The Operator's Bridges",
       "confidence": "candidate",
       "text": "BRIDGE: CONTROL THEORY → OPERATIONS AT EVERY SCALE\n=====================================================\n\nClassical Control (PID):\n  Nano:    piezo stage alignment servo in EUV scanner\n  Battery: thermal management loop (heater/cooler PID)\n  Grid:    turbine governor droop control\n\nState Estimation (Kalman Filter):\n  Nano:    wafer distortion model from alignment marks\n  Battery: SOC estimation from V, I, T (extended Kalman filter)\n  Grid:    state estimator from SCADA telemetry (weighted least squares)\n\nPredictive Control (MPC):\n  Nano:    etch endpoint detection, ALD cycle optimization\n  Battery: charge profile optimization (minimize degradation)\n  Grid:    day-ahead unit commitment, economic dispatch\n\nBRIDGE: SRE CONCEPTS → PHYSICAL INFRASTRUCTURE\n=================================================\n\nError budgets:\n  SRE:     99.95% uptime = 4.38 hr/yr downtime allowed\n  Grid:    SAIDI (avg outage minutes/customer/yr) = the error budget\n  Battery: capacity fade budget (< 20% loss over warranty period)\n\nSLOs / SLIs:\n  SRE:     p99 latency < 200ms\n  Grid:    frequency ∈ [59.95, 60.05] Hz, 99.97% of time\n  Battery: SOC estimation accuracy ±2%, cell balance ΔV < 20 mV\n\nIncident response:\n  SRE:     alert → page → diagnose → mitigate → postmortem\n  Grid:    alarm → operator action → contingency → restore → report\n  Nano:    excursion → lot hold → root cause → recipe adjust → qual\n\nCircuit breakers (distributed systems):\n  Software:  trip open after N failures, half-open probe, close on success\n  Grid:      literally circuit breakers — trip on overcurrent, reclose once,\n             lockout on re-trip (same pattern, different physics)\n  Battery:   BMS contactor opens on thermal/voltage excursion — exactly a\n             circuit breaker with a health-check reclose protocol\n\nGraceful degradation:\n  Software:  shed features to maintain core service under load\n  Grid:      under-frequency load shedding (shed customers to save grid)\n  Nano:      reduce throughput (slower scan speed) to maintain overlay spec",

@@ -60,6 +60,8 @@ not enforce borrowing; ecosystem tools may reuse or approximate compiler facts.
 
 ## What Borrowck Proves
 
+Rustc uses MIR for flow-sensitive checks, including borrow checking. The explicit control-flow graph lets the analysis reason about where a reference can be used [@rustcMir].
+
 The checks are whole-function static analyses over MIR. The reader already knows
 liveness and dataflow; the Rust-specific part is what facts are being made
 illegal at each program point.

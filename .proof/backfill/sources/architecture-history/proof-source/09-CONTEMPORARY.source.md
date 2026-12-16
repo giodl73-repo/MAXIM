@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONTEMPORARY.md or promote .proof/backfill/sources/architecture-history/proof-source/09-CONTEMPORARY.source.md after review"
 proof_original: "09-CONTEMPORARY.md"
+proof_repair_command: "proof backfill 09-CONTEMPORARY.md --output-source .proof/backfill/sources/architecture-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -308,6 +311,11 @@ LIVING BUILDING CHALLENGE (LBC):
 ---
 
 ## Embodied Carbon and Adaptive Reuse
+
+Reusing an existing structure can avoid some emissions from producing
+new materials. Compare reuse and replacement over the same study period
+and include both embodied and operational emissions.
+[@historicEnglandEmbodiedCarbon].
 
 ### The Carbon Accounting Problem
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-INTERTEMPORAL-CHOICE.md or promote .proof/backfill/sources/behavioral-economics/proof-source/06-INTERTEMPORAL-CHOICE.source.md after review"
 proof_original: "06-INTERTEMPORAL-CHOICE.md"
+proof_repair_command: "proof backfill 06-INTERTEMPORAL-CHOICE.md --output-source .proof/backfill/sources/behavioral-economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Intertemporal Choice
 
 ## The Discounting Problem
+
+Measured discount rates vary across tasks and studies. Frederick and
+colleagues examine how these measures can reflect more than pure time
+preference.
+[@frederickTimeDiscounting2002].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

@@ -92,6 +92,8 @@ async fn main() {
 
 ## The `Future` Trait, Poll, and Wakers
 
+A future returning `Pending` arranges for a wake when it can make progress. If it stores a waker across polls, it should retain the one from the most recent `Context` [@rustStdFuture].
+
 ```rust
 trait Future {
     type Output;

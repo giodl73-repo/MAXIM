@@ -230,6 +230,8 @@ THREE MAIN HYPOTHESES:
 
 ## The Neolithic Revolution
 
+In Anatolia, archaeological evidence of Neolithic settlement includes the early monumental structures of the Pre-Pottery Neolithic and the later settlement at Çatalhöyük. The evidence spans more than one phase of the shift toward farming [@metEarlyAnatolia].
+
 ```
 AGRICULTURAL ORIGINS (polycentric, not single event):
 

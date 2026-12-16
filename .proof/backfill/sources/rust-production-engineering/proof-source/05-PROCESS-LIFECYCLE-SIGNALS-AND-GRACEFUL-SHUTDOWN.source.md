@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PROCESS-LIFECYCLE-SIGNALS-AND-GRACEFUL-SHUTDOWN.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/05-PROCESS-LIFECYCLE-SIGNALS-AND-GRACEFUL-SHUTDOWN.source.md after review"
 proof_original: "05-PROCESS-LIFECYCLE-SIGNALS-AND-GRACEFUL-SHUTDOWN.md"
+proof_repair_command: "proof backfill 05-PROCESS-LIFECYCLE-SIGNALS-AND-GRACEFUL-SHUTDOWN.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/05-PROCESS-LIFECYCLE-SIGNALS-AND-GRACEFUL-SHUTDOWN.md
 canonical_path: rust-production-engineering/05-PROCESS-LIFECYCLE-SIGNALS-AND-GRACEFUL-SHUTDOWN.md
-backsource_ids: [proof-backfill:rust-production-engineering:05-process-lifecycle-signals-graceful-shutdown]
+backsource_ids: [proof-backfill:rust-production-engineering:05-process-lifecycle-signals-graceful-shutdown, git-history:rust-production-engineering:05-process-lifecycle-signals-graceful-shutdown]
 concepts: [process lifecycle, signals, graceful shutdown, draining, readiness, cancellation, supervision]
 root_concepts: [process lifecycle]
 index_roles: [guide]
@@ -72,6 +75,8 @@ supervisor cannot distinguish "patiently starting" from "wedged" unless startup
 state and deadlines are visible.
 
 ## Shutdown Phases
+
+Kubernetes allows a grace period for Pod termination and forcibly kills containers that are still running when it expires. Give draining and cleanup a smaller deadline than the enclosing grace period [@kubernetesPodLifecycle].
 
 ```
 T0 signal/control received

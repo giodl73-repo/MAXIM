@@ -4,7 +4,7 @@
   "registry_id": "maxim-criminology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.criminology.source-corpus.pebble",
+      "id": "maxim.criminology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-criminology-source-corpus",
+          "to": "maxim.criminology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-source-corpus.json",
             "module": "criminology",
+            "guide": "criminology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.criminology.classical-theories.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "criminology",
+            "guide": "criminology/01-CLASSICAL-THEORIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.criminology.strain-anomie.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "criminology",
+            "guide": "criminology/02-STRAIN-ANOMIE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.criminology.social-control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "criminology",
+            "guide": "criminology/03-SOCIAL-CONTROL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.criminology.white-collar.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "criminology",
+            "guide": "criminology/04-WHITE-COLLAR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.criminology.organized-crime.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "criminology",
+            "guide": "criminology/05-ORGANIZED-CRIME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.criminology.policing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "criminology",
+            "guide": "criminology/06-POLICING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.criminology.incarceration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "criminology",
+            "guide": "criminology/07-INCARCERATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.criminology.desistance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "criminology",
+            "guide": "criminology/08-DESISTANCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.criminology.comparative.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "criminology",
+            "guide": "criminology/09-COMPARATIVE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "criminology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.source-corpus.pebble",
+          "to": "maxim.criminology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "criminology",
             "guide": "criminology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.criminology.overview.pebble",
+      "id": "maxim.criminology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.overview.view",
+          "to": "maxim.criminology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "criminology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.criminology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-overview.json",
-            "module": "criminology",
+            "guide": "criminology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-criminology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.source-corpus.pebble",
+          "to": "maxim.criminology.classical-theories.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "criminology",
             "guide": "criminology/01-CLASSICAL-THEORIES.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.criminology.classical-theories.pebble",
+      "id": "maxim.criminology.classical-theories.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.classical-theories.view",
+          "to": "maxim.criminology.classical-theories.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "criminology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.criminology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-classical-theories.json",
-            "module": "criminology",
+            "guide": "criminology/01-CLASSICAL-THEORIES.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-criminology-classical-theories.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.source-corpus.pebble",
+          "to": "maxim.criminology.strain-anomie.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "criminology",
             "guide": "criminology/02-STRAIN-ANOMIE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.criminology.strain-anomie.pebble",
+      "id": "maxim.criminology.strain-anomie.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.strain-anomie.view",
+          "to": "maxim.criminology.strain-anomie.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "criminology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.criminology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-strain-anomie.json",
-            "module": "criminology",
+            "guide": "criminology/02-STRAIN-ANOMIE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-criminology-strain-anomie.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.source-corpus.pebble",
+          "to": "maxim.criminology.social-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "criminology",
             "guide": "criminology/03-SOCIAL-CONTROL.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.criminology.social-control.pebble",
+      "id": "maxim.criminology.social-control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.social-control.view",
+          "to": "maxim.criminology.social-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "criminology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.criminology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-social-control.json",
-            "module": "criminology",
+            "guide": "criminology/03-SOCIAL-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-criminology-social-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.source-corpus.pebble",
+          "to": "maxim.criminology.white-collar.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "criminology",
             "guide": "criminology/04-WHITE-COLLAR.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.criminology.white-collar.pebble",
+      "id": "maxim.criminology.white-collar.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.white-collar.view",
+          "to": "maxim.criminology.white-collar.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "criminology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.criminology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-white-collar.json",
-            "module": "criminology",
+            "guide": "criminology/04-WHITE-COLLAR.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-criminology-white-collar.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.source-corpus.pebble",
+          "to": "maxim.criminology.organized-crime.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "criminology",
             "guide": "criminology/05-ORGANIZED-CRIME.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.criminology.organized-crime.pebble",
+      "id": "maxim.criminology.organized-crime.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.organized-crime.view",
+          "to": "maxim.criminology.organized-crime.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "criminology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.criminology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-organized-crime.json",
-            "module": "criminology",
+            "guide": "criminology/05-ORGANIZED-CRIME.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-criminology-organized-crime.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.source-corpus.pebble",
+          "to": "maxim.criminology.policing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "criminology",
             "guide": "criminology/06-POLICING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.criminology.policing.pebble",
+      "id": "maxim.criminology.policing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.policing.view",
+          "to": "maxim.criminology.policing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "criminology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.criminology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-policing.json",
-            "module": "criminology",
+            "guide": "criminology/06-POLICING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-criminology-policing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.source-corpus.pebble",
+          "to": "maxim.criminology.incarceration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "criminology",
             "guide": "criminology/07-INCARCERATION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.criminology.incarceration.pebble",
+      "id": "maxim.criminology.incarceration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.incarceration.view",
+          "to": "maxim.criminology.incarceration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "criminology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.criminology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-incarceration.json",
-            "module": "criminology",
+            "guide": "criminology/07-INCARCERATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-criminology-incarceration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.source-corpus.pebble",
+          "to": "maxim.criminology.desistance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "criminology",
             "guide": "criminology/08-DESISTANCE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.criminology.desistance.pebble",
+      "id": "maxim.criminology.desistance.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.desistance.view",
+          "to": "maxim.criminology.desistance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "criminology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.criminology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-desistance.json",
-            "module": "criminology",
+            "guide": "criminology/08-DESISTANCE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-criminology-desistance.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.source-corpus.pebble",
+          "to": "maxim.criminology.comparative.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "criminology",
             "guide": "criminology/09-COMPARATIVE.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.criminology.comparative.pebble",
+      "id": "maxim.criminology.comparative.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.criminology.comparative.view",
+          "to": "maxim.criminology.comparative.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "criminology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.criminology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-criminology-comparative.json",
-            "module": "criminology",
+            "guide": "criminology/09-COMPARATIVE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-criminology-comparative.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

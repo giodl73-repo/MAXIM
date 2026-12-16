@@ -49,6 +49,8 @@ updated: null
 
 ## Paleocene (66–56 Ma) — Mammal Explosion
 
+Fossils from Corral Bluffs in Colorado document increases in mammalian body size and diversity during the first million years after the end-Cretaceous extinction [@paleo-lyson-recovery].
+
 ```
 AFTERMATH OF K-Pg:
   75% of species gone → massive ecological void

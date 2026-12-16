@@ -56,6 +56,8 @@ YANG-MILLS (1954): Generalize electromagnetism to non-abelian gauge theories.
 
 ## Paul Dirac (1902–1984)
 
+Dirac’s 1933 Nobel lecture explains his theory of electrons and positrons, including how holes in occupied negative-energy states were interpreted as positively charged particles [@diracNobelPositrons].
+
 ### Who He Was
 
 British physicist, Cambridge. Among the most mathematically creative physicists

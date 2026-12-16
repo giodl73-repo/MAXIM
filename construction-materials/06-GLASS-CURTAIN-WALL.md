@@ -255,6 +255,8 @@ THERMAL BRIDGING IN IGU: SPACER BAR SIGNIFICANCE
 
 ## Low-e Coatings: Solar Control
 
+Low-emittance coatings can lower a window’s U-factor. Spectrally selective versions can also limit solar heat gain while retaining visible light [@doe-glazing-energy].
+
 ### Hard Coat vs Soft Coat
 
 ```

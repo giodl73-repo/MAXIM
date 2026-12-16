@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-STRATIFICATION-INEQUALITY.md or promote .proof/backfill/sources/sociology/proof-source/02-STRATIFICATION-INEQUALITY.source.md after review"
 proof_original: "02-STRATIFICATION-INEQUALITY.md"
+proof_repair_command: "proof backfill 02-STRATIFICATION-INEQUALITY.md --output-source .proof/backfill/sources/sociology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Stratification and Inequality
 
 ## The Big Picture
+
+Class systems generally permit more movement between social ranks than caste systems do [@sociology-source-02].
 
 Social stratification is **the structural ranking of social groups in a hierarchy of unequal access to valued resources** — income, wealth, power, status, education, health. Unlike individual differences in resources, stratification is systematic, institutionalized, and transmitted across generations.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ATMOSPHERIC-DYNAMICS.md or promote .proof/backfill/sources/meteorology/proof-source/02-ATMOSPHERIC-DYNAMICS.source.md after review"
 proof_original: "02-ATMOSPHERIC-DYNAMICS.md"
+proof_repair_command: "proof backfill 02-ATMOSPHERIC-DYNAMICS.md --output-source .proof/backfill/sources/meteorology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -92,6 +95,8 @@ Where: Ω = Earth's rotation rate (7.27×10⁻⁵ rad/s)
 ---
 
 ## Geostrophic Balance — The Dominant Synoptic Balance
+
+When the horizontal pressure gradient and Coriolis terms balance, the geostrophic wind runs parallel to the isobars. Near the surface, friction can turn the wind across isobars [@nwsPrevailingWinds].
 
 When PGF and Coriolis exactly balance, the result is **geostrophic flow** — air moves parallel to isobars (not toward low pressure):
 

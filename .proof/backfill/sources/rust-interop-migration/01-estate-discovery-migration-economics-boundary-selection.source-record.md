@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-interop-migration/01-estate-discovery-migration-economics-boundary-selection.source-record.md
 canonical_path: .proof/backfill/sources/rust-interop-migration/01-estate-discovery-migration-economics-boundary-selection.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-interop-migration:01-estate-discovery-migration-economics-boundary-selection]
 concepts: [estate discovery, migration economics, boundary selection, dependency graph, data gravity, blast radius, reversibility]
 root_concepts: [migration boundary selection]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `6` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

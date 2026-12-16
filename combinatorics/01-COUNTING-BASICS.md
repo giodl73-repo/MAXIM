@@ -62,6 +62,8 @@ unifying frame for elementary counting.
 
 ## Layer 1 — The Two Rules
 
+The product rule applies when the number of choices at each stage is fixed across all permitted earlier choices. When branch sizes differ, partition into cases and sum their sizes [@mitCountingText, ch. 14].
+
 ```
 +---------------------------------------------------------------+
 |  RULE OF SUM (disjoint union)                                 |

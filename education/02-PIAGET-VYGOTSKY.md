@@ -170,6 +170,8 @@ Piaget's most famous contribution: cognitive development proceeds through four u
 
 ## Vygotsky: Socio-Cultural Theory
 
+Vygotsky’s zone of proximal development describes the gap between what a learner can solve independently and what they can solve with guidance or collaboration with a more capable peer [@vygotsky-mind-in-society, p. 86].
+
 ### Historical Context
 
 Vygotsky worked in the Soviet Union from 1924 until his death from tuberculosis in 1934. He wrote ~270 papers and books in 10 years. His work was suppressed in the USSR after Stalin; translated into English mainly in the 1960s-1980s. He died before completing his theoretical system, so some claims are reconstructions from incomplete texts.

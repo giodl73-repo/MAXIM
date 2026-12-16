@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-SURFACE-PREP.md or promote .proof/backfill/sources/coatings/proof-source/09-SURFACE-PREP.source.md after review"
 proof_original: "09-SURFACE-PREP.md"
+proof_repair_command: "proof backfill 09-SURFACE-PREP.md --output-source .proof/backfill/sources/coatings/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -25,19 +28,21 @@ updated: null
 ---
 # 09 — Surface Preparation
 
-## The Most Critical Step — Cleaning, Profiling, Why 80% of Failures Are Prep Failures
+## Cleaning, Profiling, and Coating Failure
 
 ---
 
 ## The Prime Directive
+
+For steel bridge overcoating, the Federal Highway Administration identifies two functions of surface preparation: removing contaminants and producing a surface profile that helps the coating adhere to the steel [@fhwa-steel-coating-20065, chapter 1].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                                                                             │
 │   "The coating is only as good as the surface it's applied to."             │
 │                                                                             │
-│   Industry data: ~80% of premature coating failures trace to surface        │
-│   preparation failures — not coating failures.                              │
+│   Residual contamination can undermine adhesion before the coating          │
+│   shows visible signs of failure.                                           │
 │                                                                             │
 │   The expensive mistake: you can't see prep failure until the coating       │
 │   fails, by which point the substrate damage has compounded.                │

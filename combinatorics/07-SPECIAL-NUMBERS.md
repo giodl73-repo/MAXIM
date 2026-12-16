@@ -53,6 +53,8 @@ a count on sight rather than re-deriving it.
 
 ## Layer 1 — Catalan Numbers
 
+The nth Catalan number counts paths of n up-steps and n down-steps that start at height zero and never drop below it [@stanleyCatalanPaths].
+
 ```
    C_n = (1/(n+1)) C(2n, n) = C(2n,n) - C(2n,n+1).
    C_0..C_8 :  1, 1, 2, 5, 14, 42, 132, 429, 1430.

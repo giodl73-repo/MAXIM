@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-FILTERS.md or promote .proof/backfill/sources/electronics/proof-source/03-FILTERS.source.md after review"
 proof_original: "03-FILTERS.md"
+proof_repair_command: "proof backfill 03-FILTERS.md --output-source .proof/backfill/sources/electronics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ FILTER LANDSCAPE
 ---
 
 ## 1. Filter Specifications
+
+Practical filters specify how much variation the passband can tolerate, how much attenuation the stopband requires, and how much frequency space is available for the transition [@adi-analog-filters].
 
 ```
   ┌─────────────────────────────────────────────────────────────────────┐

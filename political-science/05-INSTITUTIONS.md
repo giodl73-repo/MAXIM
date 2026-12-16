@@ -65,6 +65,8 @@ agreement, which is why Turkey and Hungary can block decisions unilaterally.
 
 ## Section 1: UN Security Council
 
+A permanent member’s abstention does not block a substantive Security Council resolution that otherwise has the required affirmative votes [@ps-un-voting].
+
 The most powerful body in international law — and the most dysfunctional:
 
 ```

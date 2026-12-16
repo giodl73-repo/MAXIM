@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LAKATOS.md or promote .proof/backfill/sources/philosophy-of-science/proof-source/04-LAKATOS.source.md after review"
 proof_original: "04-LAKATOS.md"
+proof_repair_command: "proof backfill 04-LAKATOS.md --output-source .proof/backfill/sources/philosophy-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ Imre Lakatos's Methodology of Scientific Research Programs (MSRP) is the most so
 ---
 
 ## The Hard Core
+
+Lakatos’s negative heuristic directs researchers to protect a programme’s hard core by revising auxiliary hypotheses when problems arise [@philsci-sep-lakatos].
 
 The hard core consists of the central theoretical commitments of the research program — the propositions that define the program's identity and that scientists within the program agree, by convention, not to revise.
 

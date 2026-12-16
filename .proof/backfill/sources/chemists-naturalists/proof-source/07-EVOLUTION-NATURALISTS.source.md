@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-EVOLUTION-NATURALISTS.md or promote .proof/backfill/sources/chemists-naturalists/proof-source/07-EVOLUTION-NATURALISTS.source.md after review"
 proof_original: "07-EVOLUTION-NATURALISTS.md"
+proof_repair_command: "proof backfill 07-EVOLUTION-NATURALISTS.md --output-source .proof/backfill/sources/chemists-naturalists/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Evolution and the Naturalists — Darwin, Wallace, Lamarck, Haeckel, Huxley
 
 ## The Question: Why Do Species Exist Where They Do, and How Did They Get There?
+
+Darwin and Wallace jointly published work on natural selection in 1858 [@nhm-natural-selection].
 
 Natural history had accumulated millions of observations by 1800. The
 classification of species (Linnaeus), the identification of biogeographic

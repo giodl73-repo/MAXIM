@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-NUTRIENT-CYCLES.md or promote .proof/backfill/sources/freshwater-biology/proof-source/05-NUTRIENT-CYCLES.source.md after review"
 proof_original: "05-NUTRIENT-CYCLES.md"
+proof_repair_command: "proof backfill 05-NUTRIENT-CYCLES.md --output-source .proof/backfill/sources/freshwater-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -49,6 +52,8 @@ FRESHWATER NUTRIENT SYSTEM
 ---
 
 ## Section 1 — Phosphorus: The Primary Limiting Nutrient in Freshwater
+
+In the Lake 227 experiment, phytoplankton biomass remained high when researchers reduced experimental nitrogen inputs while continuing to add phosphorus. This result concerns the conditions of that lake experiment [@schindler-lake-227].
 
 ### Why P Limits Most Freshwater Systems
 

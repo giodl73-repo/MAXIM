@@ -54,6 +54,8 @@ economically credible.
 
 ## Inventory the Estate, Not Just the Repository
 
+Identify which user-facing paths can move independently. A phased replacement needs a way to route migrated behavior to the new implementation while the remaining behavior stays available [@fowlerStrangler].
+
 A repository graph misses deployment and operational coupling. Build an estate
 inventory with one row per deployable or loadable artifact:
 

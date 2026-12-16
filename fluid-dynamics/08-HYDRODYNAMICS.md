@@ -53,6 +53,8 @@ FREE-SURFACE FLOWS — LANDSCAPE
 
 ## Surface Gravity Waves
 
+For linear surface gravity waves, the dispersion relation depends on water depth. Long waves in shallow water approach a phase speed set by gravity and depth alone [@hawaii-surface-gravity-waves].
+
 Small-amplitude (linear) water waves on a layer of depth h:
 
 **Dispersion relation**:

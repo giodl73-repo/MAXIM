@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CLASSICAL-RECOGNITION.md or promote .proof/backfill/sources/computer-vision/proof-source/04-CLASSICAL-RECOGNITION.source.md after review"
 proof_original: "04-CLASSICAL-RECOGNITION.md"
+proof_repair_command: "proof backfill 04-CLASSICAL-RECOGNITION.md --output-source .proof/backfill/sources/computer-vision/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ one learned function.
 ---
 
 ## Layer 1: HOG — Histogram of Oriented Gradients
+
+Dalal and Triggs summarize local gradient directions in histograms and normalize groups of neighboring cells. Their pedestrian detection experiments showed that local contrast normalization mattered to performance [@dalal2005-hog, sections 3 and 6].
 
 HOG (Dalal & Triggs, 2005) is the workhorse descriptor for *detection of structured
 objects* — most famously pedestrians. The insight: object appearance and shape are

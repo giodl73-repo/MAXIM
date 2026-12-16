@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CUMIN-CORIANDER-FENNEL.md or promote .proof/backfill/sources/spices/proof-source/07-CUMIN-CORIANDER-FENNEL.source.md after review"
 proof_original: "07-CUMIN-CORIANDER-FENNEL.md"
+proof_repair_command: "proof backfill 07-CUMIN-CORIANDER-FENNEL.md --output-source .proof/backfill/sources/spices/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cumin, Coriander & Fennel — The Apiaceae Seed Spices
 
 ## The Big Picture
+
+Coriander seeds sold as a spice are botanically dried fruits, while the fresh leaves are used as an herb [@spices-source-07].
 
 ```
 +------------------------------------------------------------------+

@@ -88,6 +88,8 @@ an opaque handle that Rust also frees.
 
 ## Implement an Opaque Handle
 
+Keep the fields of an opaque type private to the implementation. Give C callers a pointer and documented operations on that pointer, including how and when to release it [@rustNomiconFfi].
+
 ```rust
 use std::{
     panic::{catch_unwind, AssertUnwindSafe},

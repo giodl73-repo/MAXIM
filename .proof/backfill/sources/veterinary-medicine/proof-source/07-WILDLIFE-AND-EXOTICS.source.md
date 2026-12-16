@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-WILDLIFE-AND-EXOTICS.md or promote .proof/backfill/sources/veterinary-medicine/proof-source/07-WILDLIFE-AND-EXOTICS.source.md after review"
 proof_original: "07-WILDLIFE-AND-EXOTICS.md"
+proof_repair_command: "proof backfill 07-WILDLIFE-AND-EXOTICS.md --output-source .proof/backfill/sources/veterinary-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ substrate; `ecology/` for population context; file 04 for wildlife as disease re
 ---
 
 ## Exotic Pets — Many Phyla, One Clinic
+
+Captive reptiles need access to a range of temperatures so they can regulate body temperature by moving within their enclosure [@veterinary-medicine-source-07].
 
 "Exotics" lumps together animals from across the tree of life, unified only by being kept as
 pets and being non-traditional. The clinical reality is that each requires its own normal.

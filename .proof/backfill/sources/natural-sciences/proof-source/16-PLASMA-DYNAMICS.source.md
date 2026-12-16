@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 16-PLASMA-DYNAMICS.md or promote .proof/backfill/sources/natural-sciences/proof-source/16-PLASMA-DYNAMICS.source.md after review"
 proof_original: "16-PLASMA-DYNAMICS.md"
+proof_repair_command: "proof backfill 16-PLASMA-DYNAMICS.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## Landscape
+
+Mobile charges in a plasma rearrange to screen an electrostatic disturbance over a characteristic distance called the Debye length [@ns-utexas-debye].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐

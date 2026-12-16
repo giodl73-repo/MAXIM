@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Some cancer immunotherapies block immune checkpoints, allowing immune cells to respond more strongly against cancer cells [@immunology-source-07].
+
 ```
 CANCER IMMUNOTHERAPY: USING THE IMMUNE SYSTEM TO FIGHT CANCER
 ===============================================================

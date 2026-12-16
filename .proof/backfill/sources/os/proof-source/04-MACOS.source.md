@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MACOS.md or promote .proof/backfill/sources/os/proof-source/04-MACOS.source.md after review"
 proof_original: "04-MACOS.md"
+proof_repair_command: "proof backfill 04-MACOS.md --output-source .proof/backfill/sources/os/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -74,6 +77,8 @@ updated: null
 ---
 
 ## 1. XNU Architecture
+
+The XNU source tree separates Mach, BSD, and I/O Kit components [@os-apple-xnu].
 
 XNU = "X is Not Unix". Hybrid kernel combining Mach microkernel, BSD layer, and IOKit.
 

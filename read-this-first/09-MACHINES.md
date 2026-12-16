@@ -23,6 +23,8 @@
 
 ## The Six Simple Machines
 
+A simple machine can trade a longer movement for a smaller input force [@read-this-first-source-09].
+
 Everything complex is built from these six. Understand them first.
 
 ---
@@ -268,7 +270,7 @@ The axle can turn a millstone, a bellows, a loom, or a saw.
              │
          ┌───┼───┐
         /│ ← │→  │\
-       │ │   │   │ │   ← paddles/buckets on wheel
+       │ │   │   │ │
         \│   │   │/
          └───┼───┘
              │
@@ -283,10 +285,10 @@ The axle can turn a millstone, a bellows, a loom, or a saw.
          ≈≈≈≈≈≈≈≈≈≈≈  ← flowing stream
               │
           ┌───┼───┐
-          │   │   │   ← paddle blades catch the current
+          │   │   │
           └───┼───┘
               │
-              ↓ axle turns
+              ↓ axle turns as paddles catch the current
 
   WHAT THE AXLE CAN POWER:
     ○ Millstone — grinding grain into flour
@@ -470,10 +472,10 @@ can drive a generator.
               │ spins inside
               │
     ┌─────────┼─────────┐
-    │  coil of wire  ○  │  ← output: alternating current (AC)
+    │  coil of wire  ○  │
     └─────────┬─────────┘
               │
-              ↓ connects to load (lamp, motor, etc.)
+              ↓ alternating current to load (lamp, motor, etc.)
 
   MAGNETS:
   Permanent magnets (if available) work immediately.
@@ -551,8 +553,8 @@ copied by hand — extremely slow. The press made identical copies fast.
   │  each carved or cast in metal   │
   │  set into a frame (the forme)   │
   │  ─────────────────────────────  │
-  │  [H][e][l][l][o][,][ ][W]...    │ ← arranged backwards
-  │  (mirror image — prints correct)│
+  │  [H][e][l][l][o][,][ ][W]...    │
+  │  Type arranged in mirror image  │
   └─────────────────────────────────┘
               │
               ↓ ink applied to type surface

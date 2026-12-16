@@ -169,6 +169,8 @@ Computer architecture describes the interface between hardware and software. Und
 
 ## Flynn's Taxonomy (Historical Orientation)
 
+Flynn classifies machines by whether they operate on single or multiple instruction and data streams. The categories describe how computation is organized, so a multicore chip can use multiple instruction streams across cores while a vector unit inside one core uses one instruction stream across multiple data elements [@flynn1972-organizations, p. 949].
+
 ```
   Flynn (1966) classified computers by instruction × data streams:
 

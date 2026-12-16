@@ -4,7 +4,7 @@
   "registry_id": "maxim-woodworking-source-corpus",
   "fletches": [
     {
-      "id": "maxim.woodworking.source-corpus.pebble",
+      "id": "maxim.woodworking.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-woodworking-source-corpus",
+          "to": "maxim.woodworking.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-source-corpus.json",
             "module": "woodworking",
+            "guide": "woodworking/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.woodworking.wood-selection.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "woodworking",
+            "guide": "woodworking/01-WOOD-SELECTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.woodworking.hand-tools.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "woodworking",
+            "guide": "woodworking/02-HAND-TOOLS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.woodworking.power-tools.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "woodworking",
+            "guide": "woodworking/03-POWER-TOOLS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.woodworking.joinery.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "woodworking",
+            "guide": "woodworking/04-JOINERY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.woodworking.surface-preparation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "woodworking",
+            "guide": "woodworking/05-SURFACE-PREPARATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.woodworking.finishing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "woodworking",
+            "guide": "woodworking/06-FINISHING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.woodworking.furniture-construction.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "woodworking",
+            "guide": "woodworking/07-FURNITURE-CONSTRUCTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.woodworking.turning-carving.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "woodworking",
+            "guide": "woodworking/08-TURNING-CARVING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.woodworking.shop-setup.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "woodworking",
+            "guide": "woodworking/09-SHOP-SETUP.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "woodworking",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.source-corpus.pebble",
+          "to": "maxim.woodworking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "woodworking",
             "guide": "woodworking/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.woodworking.overview.pebble",
+      "id": "maxim.woodworking.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.overview.view",
+          "to": "maxim.woodworking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "woodworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.woodworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-overview.json",
-            "module": "woodworking",
+            "guide": "woodworking/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-woodworking-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.source-corpus.pebble",
+          "to": "maxim.woodworking.wood-selection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "woodworking",
             "guide": "woodworking/01-WOOD-SELECTION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.woodworking.wood-selection.pebble",
+      "id": "maxim.woodworking.wood-selection.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.wood-selection.view",
+          "to": "maxim.woodworking.wood-selection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "woodworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.woodworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-wood-selection.json",
-            "module": "woodworking",
+            "guide": "woodworking/01-WOOD-SELECTION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-woodworking-wood-selection.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.source-corpus.pebble",
+          "to": "maxim.woodworking.hand-tools.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "woodworking",
             "guide": "woodworking/02-HAND-TOOLS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.woodworking.hand-tools.pebble",
+      "id": "maxim.woodworking.hand-tools.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.hand-tools.view",
+          "to": "maxim.woodworking.hand-tools.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "woodworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.woodworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-hand-tools.json",
-            "module": "woodworking",
+            "guide": "woodworking/02-HAND-TOOLS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-woodworking-hand-tools.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.source-corpus.pebble",
+          "to": "maxim.woodworking.power-tools.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "woodworking",
             "guide": "woodworking/03-POWER-TOOLS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.woodworking.power-tools.pebble",
+      "id": "maxim.woodworking.power-tools.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.power-tools.view",
+          "to": "maxim.woodworking.power-tools.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "woodworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.woodworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-power-tools.json",
-            "module": "woodworking",
+            "guide": "woodworking/03-POWER-TOOLS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-woodworking-power-tools.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.source-corpus.pebble",
+          "to": "maxim.woodworking.joinery.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "woodworking",
             "guide": "woodworking/04-JOINERY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.woodworking.joinery.pebble",
+      "id": "maxim.woodworking.joinery.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.joinery.view",
+          "to": "maxim.woodworking.joinery.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "woodworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.woodworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-joinery.json",
-            "module": "woodworking",
+            "guide": "woodworking/04-JOINERY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-woodworking-joinery.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.source-corpus.pebble",
+          "to": "maxim.woodworking.surface-preparation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "woodworking",
             "guide": "woodworking/05-SURFACE-PREPARATION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.woodworking.surface-preparation.pebble",
+      "id": "maxim.woodworking.surface-preparation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.surface-preparation.view",
+          "to": "maxim.woodworking.surface-preparation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "woodworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.woodworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-surface-preparation.json",
-            "module": "woodworking",
+            "guide": "woodworking/05-SURFACE-PREPARATION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-woodworking-surface-preparation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.source-corpus.pebble",
+          "to": "maxim.woodworking.finishing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "woodworking",
             "guide": "woodworking/06-FINISHING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.woodworking.finishing.pebble",
+      "id": "maxim.woodworking.finishing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.finishing.view",
+          "to": "maxim.woodworking.finishing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "woodworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.woodworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-finishing.json",
-            "module": "woodworking",
+            "guide": "woodworking/06-FINISHING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-woodworking-finishing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.source-corpus.pebble",
+          "to": "maxim.woodworking.furniture-construction.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "woodworking",
             "guide": "woodworking/07-FURNITURE-CONSTRUCTION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.woodworking.furniture-construction.pebble",
+      "id": "maxim.woodworking.furniture-construction.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.furniture-construction.view",
+          "to": "maxim.woodworking.furniture-construction.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "woodworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.woodworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-furniture-construction.json",
-            "module": "woodworking",
+            "guide": "woodworking/07-FURNITURE-CONSTRUCTION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-woodworking-furniture-construction.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.source-corpus.pebble",
+          "to": "maxim.woodworking.turning-carving.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "woodworking",
             "guide": "woodworking/08-TURNING-CARVING.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.woodworking.turning-carving.pebble",
+      "id": "maxim.woodworking.turning-carving.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.turning-carving.view",
+          "to": "maxim.woodworking.turning-carving.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "woodworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.woodworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-turning-carving.json",
-            "module": "woodworking",
+            "guide": "woodworking/08-TURNING-CARVING.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-woodworking-turning-carving.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.source-corpus.pebble",
+          "to": "maxim.woodworking.shop-setup.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "woodworking",
             "guide": "woodworking/09-SHOP-SETUP.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.woodworking.shop-setup.pebble",
+      "id": "maxim.woodworking.shop-setup.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.woodworking.shop-setup.view",
+          "to": "maxim.woodworking.shop-setup.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "woodworking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.woodworking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-woodworking-shop-setup.json",
-            "module": "woodworking",
+            "guide": "woodworking/09-SHOP-SETUP.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-woodworking-shop-setup.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

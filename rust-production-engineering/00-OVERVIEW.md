@@ -71,6 +71,8 @@ boundaries.
 
 ## The Operating Loop
 
+Assign an incident commander and define responsibilities for operations and communication before an incident. The same process can scale down for a small team [@sreIncidentManagement].
+
 ```
 design contract
       |

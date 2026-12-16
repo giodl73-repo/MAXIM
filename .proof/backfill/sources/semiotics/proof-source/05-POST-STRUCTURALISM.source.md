@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-POST-STRUCTURALISM.md or promote .proof/backfill/sources/semiotics/proof-source/05-POST-STRUCTURALISM.source.md after review"
 proof_original: "05-POST-STRUCTURALISM.md"
+proof_repair_command: "proof backfill 05-POST-STRUCTURALISM.md --output-source .proof/backfill/sources/semiotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Derrida and Deconstruction
 
 ## What Post-Structuralism Is
+
+Derrida describes deconstruction as working within inherited conceptual oppositions and exposing their hierarchies [@semiotics-source-05].
 
 Post-structuralism is a French intellectual movement of the late 1960s that grew out of structuralism by radicalizing and undermining its assumptions. Structuralism had assumed: (1) structures are stable and identifiable; (2) the sign is a stable unit (signifier plus signified); (3) the observer can step outside the system to analyze it. Post-structuralism questions all three.
 

@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: Philosophy of Mind
 
+Functionalist theories identify mental states by the causal roles they play between inputs, other mental states, and behavior [@philmind-sep-functionalism].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                    PHILOSOPHY OF MIND                                    │

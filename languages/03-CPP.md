@@ -25,6 +25,8 @@ updated: null
 
 ## Type System Snapshot
 
+An object’s lifetime generally begins after suitably aligned storage is obtained and its initialization is complete [@languages-cpp-draft].
+
 | Axis | C++ |
 |------|-----|
 | Binding | Early (non-virtual) + vtable (virtual) |

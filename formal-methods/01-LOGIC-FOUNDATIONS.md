@@ -70,6 +70,8 @@ layer map:
 
 ## Propositional Logic and SAT
 
+A propositional formula is satisfiable if some assignment of truth values to its variables makes it true [@stanford-logical-satisfiability].
+
 You know propositional logic. The interesting part here is the SAT solver story — how
 NP-complete problems became routinely solvable in practice.
 

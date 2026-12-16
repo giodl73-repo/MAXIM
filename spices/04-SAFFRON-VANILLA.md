@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Saffron is made from the dried stigmas of *Crocus sativus* [@spices-source-04].
+
 ```
 +------------------------------------------------------------------+
 |           WHY THESE TWO DOMINATE PRICE RANKINGS                  |

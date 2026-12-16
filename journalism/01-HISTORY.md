@@ -58,6 +58,8 @@ JOURNALISM HISTORY TIMELINE
 
 ## Gazette Origins: Venice and the Handwritten News Sheet
 
+In early modern Venice, professional newswriters produced periodical *avvisi* for paying subscribers [@journalism-devivo-avvisi].
+
 ```
 PRE-PRINT JOURNALISM
 =====================

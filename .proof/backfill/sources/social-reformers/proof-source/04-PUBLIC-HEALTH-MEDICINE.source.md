@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-PUBLIC-HEALTH-MEDICINE.md or promote .proof/backfill/sources/social-reformers/proof-source/04-PUBLIC-HEALTH-MEDICINE.source.md after review"
 proof_original: "04-PUBLIC-HEALTH-MEDICINE.md"
+proof_repair_command: "proof backfill 04-PUBLIC-HEALTH-MEDICINE.md --output-source .proof/backfill/sources/social-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Public Health Reformers: Nightingale, Semmelweis, Snow, Salk
 
 ## The Big Picture
+
+Florence Nightingale used statistics and diagrams to show that disease killed more British soldiers in the Crimean War than battlefield injuries did [@social-reformers-source-04].
 
 ```
   PUBLIC HEALTH REFORM: DATA, INSTITUTIONS, AND RESISTANCE

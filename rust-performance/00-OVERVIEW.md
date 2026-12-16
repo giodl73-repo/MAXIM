@@ -57,6 +57,8 @@ decisions.
 
 ## Four Questions Before Any Optimization
 
+A microbenchmark can isolate the cost of one operation. Use a representative end-to-end workload to check whether that cost matters to the result you are optimizing [@perfBookBenchmark].
+
 | Question | Required answer |
 |----------|-----------------|
 | What outcome matters? | p99 latency, sustained throughput, RSS, binary size, build time, cloud cost, or another explicit metric |

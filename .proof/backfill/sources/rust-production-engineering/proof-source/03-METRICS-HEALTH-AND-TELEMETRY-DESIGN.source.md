@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-METRICS-HEALTH-AND-TELEMETRY-DESIGN.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/03-METRICS-HEALTH-AND-TELEMETRY-DESIGN.source.md after review"
 proof_original: "03-METRICS-HEALTH-AND-TELEMETRY-DESIGN.md"
+proof_repair_command: "proof backfill 03-METRICS-HEALTH-AND-TELEMETRY-DESIGN.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/03-METRICS-HEALTH-AND-TELEMETRY-DESIGN.md
 canonical_path: rust-production-engineering/03-METRICS-HEALTH-AND-TELEMETRY-DESIGN.md
-backsource_ids: [proof-backfill:rust-production-engineering:03-metrics-health-telemetry-design]
+backsource_ids: [proof-backfill:rust-production-engineering:03-metrics-health-telemetry-design, git-history:rust-production-engineering:03-metrics-health-telemetry-design]
 concepts: [metrics, health checks, telemetry, cardinality, histograms, readiness, liveness, saturation]
 root_concepts: [observability]
 index_roles: [guide]
@@ -52,6 +55,8 @@ take? Is demand approaching a hard resource limit? Instrument implementation
 details only when they help answer or explain those questions.
 
 ## Metric Types and Semantics
+
+Prometheus counters increase or reset. Use a gauge for a quantity such as current queue depth, which can rise and fall [@prometheusMetricTypes].
 
 | Type | Good use | Frequent mistake |
 |---|---|---|

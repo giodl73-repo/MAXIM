@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MODERN-CODES.md or promote .proof/backfill/sources/codes/proof-source/09-MODERN-CODES.source.md after review"
 proof_original: "09-MODERN-CODES.md"
+proof_repair_command: "proof backfill 09-MODERN-CODES.md --output-source .proof/backfill/sources/codes/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -147,6 +150,8 @@ EAN-8: short version for small products (8 digits)
 
 ## QR Code
 
+DENSO WAVE describes QR error correction in terms of codewords. Level H’s approximate recovery percentage refers to codewords across the symbol, and a particular pattern of obstruction can still prevent decoding [@denso-qr-error-correction].
+
 Invented 1994 by Masahiro Hara at Denso Wave (Toyota supplier) for tracking automotive parts. "QR" = Quick Response.
 
 ### Structure
@@ -202,10 +207,10 @@ Version = size, from 1 (21×21 modules) to 40 (177×177 modules)
 ### Error Correction Levels
 
 ```
-Level L (Low):       ~7% data modules can be lost/damaged
-Level M (Medium):   ~15% recoverable
-Level Q (Quartile): ~25% recoverable
-Level H (High):     ~30% recoverable
+Level L (Low):       ~7% of total codewords recoverable
+Level M (Medium):   ~15% of total codewords recoverable
+Level Q (Quartile): ~25% of total codewords recoverable
+Level H (High):     ~30% of total codewords recoverable
 
 Higher error correction = more redundant data = lower payload capacity
 
@@ -215,9 +220,7 @@ Reed-Solomon error correction is used (same algorithm as:
 — Spacecraft telemetry (Voyager, Cassini)
 — Blu-ray disc data recovery)
 
-This is why QR codes with logos or partial damage still scan:
-the logo replaces data modules, but Reed-Solomon rebuilds them.
-Maximum logo area ≈ 30% (at Level H) without failure.
+An obstruction can affect data and structural patterns.
 ```
 
 ### Data Encoding Modes
@@ -631,4 +634,4 @@ Hazardous material coding is regulated internationally through three parallel sy
 
 **Resistor color-code orientation**: Reading direction matters. The tolerance band (gold/silver/brown) is always on the right end. Hold the resistor with tolerance band on the right and read left-to-right. On 5-band resistors, tolerance bands are sometimes ambiguous — check the resistor's markings or measure with a multimeter when uncertain.
 
-**QR logo damage and error correction**: Adding a logo to a QR code deliberately damages data modules. This works if the error correction level (L/M/Q/H) provides enough redundancy. At Level H (30% recoverable), logos up to ~25–28% of the data area are generally safe. QR generators that add logos should automatically select Level H — verify this if creating branded QR codes.
+**QR logo damage and error correction**. A logo can obscure both encoded data and patterns used by the scanner. The Level H recovery percentage describes codewords. Actual readability depends on the logo’s placement and the conditions under which the symbol is scanned [@denso-qr-error-correction].

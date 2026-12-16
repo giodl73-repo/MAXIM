@@ -51,6 +51,8 @@ EXPLORING THE CONTINENTAL INTERIORS: 1800–1880
 
 ## Meriwether Lewis (1774–1809) and William Clark (1770–1838)
 
+Sacagawea spoke Shoshone and Hidatsa. Charbonneau could translate between Hidatsa and French, making their combined language skills valuable to the expedition [@nps-hiring-sacagawea].
+
 ### Bio Snapshot
 
 **Lewis**: Virginia. Army officer. Private secretary to President Jefferson.

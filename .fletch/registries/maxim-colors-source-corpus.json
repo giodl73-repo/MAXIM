@@ -4,7 +4,7 @@
   "registry_id": "maxim-colors-source-corpus",
   "fletches": [
     {
-      "id": "maxim.colors.source-corpus.pebble",
+      "id": "maxim.colors.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-colors-source-corpus",
+          "to": "maxim.colors.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-colors-source-corpus.json",
             "module": "colors",
+            "guide": "colors/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.colors.color-physics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "colors",
+            "guide": "colors/01-COLOR-PHYSICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.colors.vision-perception.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "colors",
+            "guide": "colors/02-VISION-PERCEPTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.colors.color-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "colors",
+            "guide": "colors/03-COLOR-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.colors.color-naming.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "colors",
+            "guide": "colors/04-COLOR-NAMING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.colors.historical-shades.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "colors",
+            "guide": "colors/05-HISTORICAL-SHADES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.colors.mixing-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "colors",
+            "guide": "colors/06-MIXING-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.colors.psychology-culture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "colors",
+            "guide": "colors/07-PSYCHOLOGY-CULTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.colors.color-in-nature.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "colors",
+            "guide": "colors/08-COLOR-IN-NATURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.colors.digital-color.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "colors",
+            "guide": "colors/09-DIGITAL-COLOR.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "colors",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.source-corpus.pebble",
+          "to": "maxim.colors.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "colors",
             "guide": "colors/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.colors.overview.pebble",
+      "id": "maxim.colors.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.overview.view",
+          "to": "maxim.colors.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "colors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.colors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-colors-overview.json",
-            "module": "colors",
+            "guide": "colors/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-colors-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.source-corpus.pebble",
+          "to": "maxim.colors.color-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "colors",
             "guide": "colors/01-COLOR-PHYSICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.colors.color-physics.pebble",
+      "id": "maxim.colors.color-physics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.color-physics.view",
+          "to": "maxim.colors.color-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "colors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.colors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-colors-color-physics.json",
-            "module": "colors",
+            "guide": "colors/01-COLOR-PHYSICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-colors-color-physics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.source-corpus.pebble",
+          "to": "maxim.colors.vision-perception.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "colors",
             "guide": "colors/02-VISION-PERCEPTION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.colors.vision-perception.pebble",
+      "id": "maxim.colors.vision-perception.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.vision-perception.view",
+          "to": "maxim.colors.vision-perception.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "colors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.colors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-colors-vision-perception.json",
-            "module": "colors",
+            "guide": "colors/02-VISION-PERCEPTION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-colors-vision-perception.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.source-corpus.pebble",
+          "to": "maxim.colors.color-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "colors",
             "guide": "colors/03-COLOR-SYSTEMS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.colors.color-systems.pebble",
+      "id": "maxim.colors.color-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.color-systems.view",
+          "to": "maxim.colors.color-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "colors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.colors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-colors-color-systems.json",
-            "module": "colors",
+            "guide": "colors/03-COLOR-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-colors-color-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.source-corpus.pebble",
+          "to": "maxim.colors.color-naming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "colors",
             "guide": "colors/04-COLOR-NAMING.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.colors.color-naming.pebble",
+      "id": "maxim.colors.color-naming.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.color-naming.view",
+          "to": "maxim.colors.color-naming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "colors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.colors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-colors-color-naming.json",
-            "module": "colors",
+            "guide": "colors/04-COLOR-NAMING.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-colors-color-naming.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.source-corpus.pebble",
+          "to": "maxim.colors.historical-shades.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "colors",
             "guide": "colors/05-HISTORICAL-SHADES.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.colors.historical-shades.pebble",
+      "id": "maxim.colors.historical-shades.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.historical-shades.view",
+          "to": "maxim.colors.historical-shades.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "colors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.colors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-colors-historical-shades.json",
-            "module": "colors",
+            "guide": "colors/05-HISTORICAL-SHADES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-colors-historical-shades.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.source-corpus.pebble",
+          "to": "maxim.colors.mixing-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "colors",
             "guide": "colors/06-MIXING-THEORY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.colors.mixing-theory.pebble",
+      "id": "maxim.colors.mixing-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.mixing-theory.view",
+          "to": "maxim.colors.mixing-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "colors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.colors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-colors-mixing-theory.json",
-            "module": "colors",
+            "guide": "colors/06-MIXING-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-colors-mixing-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.source-corpus.pebble",
+          "to": "maxim.colors.psychology-culture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "colors",
             "guide": "colors/07-PSYCHOLOGY-CULTURE.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.colors.psychology-culture.pebble",
+      "id": "maxim.colors.psychology-culture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.psychology-culture.view",
+          "to": "maxim.colors.psychology-culture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "colors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.colors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-colors-psychology-culture.json",
-            "module": "colors",
+            "guide": "colors/07-PSYCHOLOGY-CULTURE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-colors-psychology-culture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.source-corpus.pebble",
+          "to": "maxim.colors.color-in-nature.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "colors",
             "guide": "colors/08-COLOR-IN-NATURE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.colors.color-in-nature.pebble",
+      "id": "maxim.colors.color-in-nature.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.color-in-nature.view",
+          "to": "maxim.colors.color-in-nature.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "colors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.colors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-colors-color-in-nature.json",
-            "module": "colors",
+            "guide": "colors/08-COLOR-IN-NATURE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-colors-color-in-nature.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.source-corpus.pebble",
+          "to": "maxim.colors.digital-color.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "colors",
             "guide": "colors/09-DIGITAL-COLOR.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.colors.digital-color.pebble",
+      "id": "maxim.colors.digital-color.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.colors.digital-color.view",
+          "to": "maxim.colors.digital-color.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "colors",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.colors.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-colors-digital-color.json",
-            "module": "colors",
+            "guide": "colors/09-DIGITAL-COLOR.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-colors-digital-color.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

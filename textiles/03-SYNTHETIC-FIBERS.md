@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Untethering Textiles from Agriculture
 
+Polyester, nylon, and acrylic are distinct generic fiber names under U.S. textile labeling rules [@textiles-source-03].
+
 ```
 NATURAL → MANUFACTURED FIBER TIMELINE
 +------------------------------------------------------------------+

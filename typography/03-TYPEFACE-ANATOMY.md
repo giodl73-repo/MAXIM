@@ -80,6 +80,10 @@ TERMINALS AND SERIFS:
 
 ## Vertical Metrics: The Five Lines
 
+The OpenType `head` table records the number of design units per em. Treat
+1,000 units as an example, then check the actual font before converting
+its outline coordinates or vertical metrics [@openTypeHead].
+
 Every typeface is built on a coordinate system defined by five horizontal reference lines:
 
 ```
@@ -111,7 +115,7 @@ THE FIVE VERTICAL LINES
 
 PROPORTIONAL RELATIONSHIPS:
 
-  Em square: 1000 units (PostScript/OpenType convention)
+  Example em square: 1000 design units
                          ┌──────────────────────────────┐
   Cap height:   650–730  │ H                     H      │
                          │                              │
@@ -382,7 +386,7 @@ THE EM UNIT:
   In CSS, the em is NOT necessarily the width of 'M'
   (that's a typographic em; CSS em ≈ type size in px)
 
-  In OpenType: 1 em = 1000 units (coordinate system)
+  In OpenType: 1 em = unitsPerEm design units
   All glyph coordinates expressed as fractions of 1000
 
 LEADING:

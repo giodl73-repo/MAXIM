@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-THERMAL-HYDRAULICS.md or promote .proof/backfill/sources/nuclear/proof-source/03-THERMAL-HYDRAULICS.source.md after review"
 proof_original: "03-THERMAL-HYDRAULICS.md"
+proof_repair_command: "proof backfill 03-THERMAL-HYDRAULICS.md --output-source .proof/backfill/sources/nuclear/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 03 — Nuclear Thermal Hydraulics
 
 ## Heat Generation, Coolant Flow, DNB, Reactivity Feedback
+
+Heat continues to be produced after reactor shutdown as radioactive fission products decay [@nuclear-wave-03].
 
 ```
 TEMPERATURE GRADIENT: FUEL CENTER → COOLANT BULK

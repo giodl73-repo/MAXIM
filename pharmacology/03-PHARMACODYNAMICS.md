@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+For a given concentration-response curve, EC50 is the concentration associated with half the maximal effect [@pharmacology-source-03].
+
 Pharmacodynamics (PD) describes the relationship between drug concentration and the effect it produces. The dose-response curve is the central tool. It encodes potency, efficacy, and the therapeutic window in a single diagram.
 
 ```

@@ -61,6 +61,8 @@ REALISM — FAMILY TREE
 
 ## Classical Realism: Morgenthau
 
+Morgenthau defines political interest in terms of power, giving classical realism a way to interpret foreign policy across cases [@ir-sep-realism].
+
 Hans Morgenthau (*Politics Among Nations*, 1948) built the foundational American IR realist framework. Written for postwar policy audience; the most influential IR textbook of the 20th century.
 
 ### Six Principles of Political Realism

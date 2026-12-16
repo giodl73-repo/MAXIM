@@ -65,6 +65,8 @@ FINISH COAT
 
 ## Casing Leather — The Critical Step
 
+Casing introduces moisture into vegetable-tanned leather to prepare it for tooling or wet forming [@leather-tandy-casing].
+
 The moisture content of the leather during tooling determines everything. Too wet: impressions don't hold (fibers too mobile). Too dry: fibers resist displacement; won't take clean impressions.
 
 ```

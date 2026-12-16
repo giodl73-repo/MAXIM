@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SOCIOLOGY-KNOWLEDGE.md or promote .proof/backfill/sources/intellectual-history/proof-source/02-SOCIOLOGY-KNOWLEDGE.source.md after review"
 proof_original: "02-SOCIOLOGY-KNOWLEDGE.md"
+proof_repair_command: "proof backfill 02-SOCIOLOGY-KNOWLEDGE.md --output-source .proof/backfill/sources/intellectual-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ Merton's institutional sociology of science to Bloor's radical Strong Programme.
 ---
 
 ## Marx and the Base-Superstructure Model
+
+In the 1859 preface, Marx connects legal and political forms to the organization of material production and to the social relations that accompany it [@marx-1859-preface].
 
 The founding framework for externalist intellectual history:
 

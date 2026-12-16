@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-TONAL-HARMONY.md or promote .proof/backfill/sources/music-theory/proof-source/06-TONAL-HARMONY.source.md after review"
 proof_original: "06-TONAL-HARMONY.md"
+proof_repair_command: "proof backfill 06-TONAL-HARMONY.md --output-source .proof/backfill/sources/music-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ CHROMATIC EXPANSION TIMELINE:
 ---
 
 ## Modulation Types
+
+A diatonic pivot chord can be interpreted in both the departing key and the destination key [@music-omt-modulation].
 
 A modulation is a change of tonal center — the music establishes a new key as home.
 

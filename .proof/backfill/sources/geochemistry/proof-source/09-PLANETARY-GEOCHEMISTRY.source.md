@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PLANETARY-GEOCHEMISTRY.md or promote .proof/backfill/sources/geochemistry/proof-source/09-PLANETARY-GEOCHEMISTRY.source.md after review"
 proof_original: "09-PLANETARY-GEOCHEMISTRY.md"
+proof_repair_command: "proof backfill 09-PLANETARY-GEOCHEMISTRY.md --output-source .proof/backfill/sources/geochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ Cosmochemistry studies the chemical composition and evolution of the solar syste
 ---
 
 ## Meteorite Classification
+
+The broad stony, iron, and stony-iron categories distinguish meteorites by the relative amounts of silicate minerals and metal they contain [@nhm-meteorite-types].
 
 ```
 METEORITE TAXONOMY

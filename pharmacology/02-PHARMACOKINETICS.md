@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Absorption, distribution, metabolism, and excretion help determine the time course of a drug's concentration in the body [@medicine-source-00].
+
 Pharmacokinetics (PK) describes the time course of drug concentration in the body. It answers: how much drug reaches the target, when, and for how long? ADME is the four-process framework: Absorption, Distribution, Metabolism, Excretion.
 
 ```

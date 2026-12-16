@@ -21,6 +21,8 @@ updated: null
 
 ## Sentinel Context
 
+A zero-trust architecture does not grant trust solely because a user or device is on an internal network or uses an organization-owned asset [@security-engineering-source-10].
+
 This guide extends `01-THREAT-MODELING.md` (STRIDE/DREAD/PASTA) and `05-IDENTITY-ACCESS.md` (OAuth/OIDC/RBAC) by going deeper on the structural threat models that define modern security posture. Where those guides cover the *tools* (STRIDE categories, OAuth flows), this guide covers the *architectures* --- the end-to-end models for how trust is established, verified, and maintained across every layer of a system.
 
 The Sentinel principle --- *no single point of trust* --- is the zero-trust thesis stated differently. This guide makes that architectural.

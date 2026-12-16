@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A social role is the behavior expected of someone who occupies a particular social position [@sociology-source-01].
+
 Social structure is the **patterned organization of social relationships and institutions** that exists independently of particular individuals. Structures persist when individuals come and go because they are institutionalized — built into roles, norms, physical environments, and organizational routines.
 
 ```

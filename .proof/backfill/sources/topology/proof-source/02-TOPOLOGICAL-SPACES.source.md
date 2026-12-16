@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-TOPOLOGICAL-SPACES.md or promote .proof/backfill/sources/topology/proof-source/02-TOPOLOGICAL-SPACES.source.md after review"
 proof_original: "02-TOPOLOGICAL-SPACES.md"
+proof_repair_command: "proof backfill 02-TOPOLOGICAL-SPACES.md --output-source .proof/backfill/sources/topology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -101,6 +104,8 @@ PRODUCT TOPOLOGY on ∏_{α∈A} Xα:
 ---
 
 ## Bases and Sub-bases
+
+A basis determines a topology by taking arbitrary unions of basis elements, including the empty union [@leinsterGeneralTopology, §A7].
 
 ```
 BASIS for topology τ:

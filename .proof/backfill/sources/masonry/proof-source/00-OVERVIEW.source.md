@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/masonry/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/masonry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,9 +70,11 @@ MASONRY MATERIAL HIERARCHY
 
 ---
 
-## Masonry's Central Constraint: Compressive-Only Material
+## Masonry's Central Constraint: Limited Tensile Capacity
 
-Masonry units are strong in compression (brick: 3,000–20,000 psi), negligible in tension (<100 psi). Mortar joints are the weakest link in tension. This single fact drives the entire history of the discipline.
+Loadbearing masonry wall design considers axial compression and bending together. Wall dimensions, reinforcement, and load eccentricity affect the result [@mas-cmha-design].
+
+Unreinforced masonry typically resists compression much better than tension.
 
 ```
 STRESS DIAGRAM: UNREINFORCED MASONRY WALL

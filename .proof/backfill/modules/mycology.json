@@ -39,9 +39,10 @@
       "mycology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-mycology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-mycology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-mycology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-mycology-source-corpus.mdport.json",
+    "mdport_pack_sections": 135,
     "guide_packs": [
       ".mdport/packs/maxim-mycology-overview.mdport.json",
       ".mdport/packs/maxim-mycology-fungal-biology.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-mycology-animal-pathogens.mdport.json",
       ".mdport/packs/maxim-mycology-industrial-mycology.mdport.json"
     ],
+    "guide_pack_sections": {
+      "mycology/00-OVERVIEW.md": 9,
+      "mycology/01-FUNGAL-BIOLOGY.md": 11,
+      "mycology/02-PHYLOGENY-CLASSIFICATION.md": 11,
+      "mycology/03-ECOLOGY.md": 13,
+      "mycology/04-EDIBLE-FUNGI.md": 14,
+      "mycology/05-TOXIC-FUNGI.md": 15,
+      "mycology/06-PSYCHEDELIC-FUNGI.md": 13,
+      "mycology/07-PLANT-PATHOGENS.md": 16,
+      "mycology/08-ANIMAL-PATHOGENS.md": 15,
+      "mycology/09-INDUSTRIAL-MYCOLOGY.md": 18
+    },
     "fletch_registry": ".fletch/registries/maxim-mycology-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

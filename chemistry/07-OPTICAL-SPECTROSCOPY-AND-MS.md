@@ -80,6 +80,8 @@ either/or IR answers this guide is for.
 
 ## UV-Vis, Fluorescence, Photochemistry
 
+The Beer–Lambert relationship describes absorbance as proportional to path length and concentration for monochromatic radiation in a homogeneous medium. Use the molar absorption coefficient for the wavelength being measured [@iupacBeerLambert].
+
 **UV-Vis** probes electronic transitions of chromophores: π→π* (intense, ε ~10⁴) and
 n→π* (weak, ε ~10–100). Extending **conjugation raises λ_max** (bathochromic/red
 shift) and ε — the basis of dye color and of tracking conjugated-system growth in a

@@ -55,6 +55,8 @@ CELL VOLTAGE NOMINAL: ~3.6-3.7 V (NMC); 3.2 V (LFP)
 
 ## Cathode Chemistries
 
+Common cathode families include LFP, NMC, and NCA. Their different materials yield different voltage, energy density, and cycling characteristics [@doe-lithium-ion-assessment].
+
 ### LFP: Lithium Iron Phosphate (LiFePO4)
 
 ```

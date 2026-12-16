@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Tournament records distinguish the joust from the mêlée, showing that the medieval tournament encompassed several forms of competition [@sports-history-source-02].
+
 ```
 :------------------------------------------------------------------:
 |              MEDIEVAL SPORT AND PHYSICAL CULTURE                 |

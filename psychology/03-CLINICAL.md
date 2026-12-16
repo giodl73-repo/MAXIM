@@ -52,6 +52,8 @@ for most major disorders, with CBT having the broadest support.
 
 ## Section 1: Diagnostic Systems
 
+The DSM-5-TR provides diagnostic criteria and descriptive information for mental disorders [@psych-apa-dsm].
+
 ```
   DSM-5 (Diagnostic and Statistical Manual, 5th ed., 2013):
   American Psychiatric Association

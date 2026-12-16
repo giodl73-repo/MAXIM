@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-JVM-INTEROP.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/08-JVM-INTEROP.source.md after review"
 proof_original: "08-JVM-INTEROP.md"
+proof_repair_command: "proof backfill 08-JVM-INTEROP.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/08-JVM-INTEROP.md
 canonical_path: rust-interop-migration/08-JVM-INTEROP.md
-backsource_ids: [proof-backfill:rust-interop-migration:08-jvm-interop]
+backsource_ids: [proof-backfill:rust-interop-migration:08-jvm-interop, git-history:rust-interop-migration:08-jvm-interop]
 concepts: [JVM interop, Java interop, JNI, Foreign Function and Memory API, direct ByteBuffer, native library, JAR packaging]
 root_concepts: [JVM interop]
 index_roles: [guide, root-concept]
@@ -118,6 +121,8 @@ loader/factory explicitly rather than assuming `FindClass` behaves identically
 from every thread.
 
 ## FFM Shape
+
+In Java 22, an arena governs the lifetime of memory segments allocated through it. A confined arena also restricts their use to the owning thread [@java22Arena].
 
 ```
   Java Linker.downcallHandle(symbol, descriptor)

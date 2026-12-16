@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-WORLD-WAR-I.md or promote .proof/backfill/sources/military-history/proof-source/06-WORLD-WAR-I.source.md after review"
 proof_original: "06-WORLD-WAR-I.md"
+proof_repair_command: "proof backfill 06-WORLD-WAR-I.md --output-source .proof/backfill/sources/military-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # World War I: Stalemate, Attrition, and the Search for Breakthrough
 
 ## The Big Picture: Why WWI Became a Stalemate
+
+The armistice of 11 November 1918 ended fighting in Western Europe before the formal peace treaties were signed [@military-history-source-06].
 
 ```
 +------------------------------------------------------------------+

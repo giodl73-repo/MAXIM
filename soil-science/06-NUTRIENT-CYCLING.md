@@ -47,6 +47,10 @@ NUTRIENT CYCLE COMPARISON
 
 ## Section 1 — The Nitrogen Cycle in Soils
 
+Mineralization converts organic nitrogen in residues and soil organic
+matter to inorganic forms. Plants can take up nitrogen as ammonium or
+nitrate [@umnUnderstandingNitrogen, p. 2].
+
 ### N Fixation
 
 Biological nitrogen fixation (BNF) is the only natural pathway by which atmospheric N₂ (triple-bonded, chemically inert) enters the biological N cycle.

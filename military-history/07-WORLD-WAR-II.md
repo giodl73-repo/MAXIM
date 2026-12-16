@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: WWII Military Innovation Map
 
+Representatives of Japan signed the formal surrender aboard USS *Missouri* on 2 September 1945 [@military-history-source-07].
+
 ```
 +------------------------------------------------------------------+
 |                   WWII MILITARY INNOVATION MAP                   |

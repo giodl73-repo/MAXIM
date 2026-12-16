@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-REUSABLE-LIBRARY-AND-SDK.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/08-REUSABLE-LIBRARY-AND-SDK.source.md after review"
 proof_original: "08-REUSABLE-LIBRARY-AND-SDK.md"
+proof_repair_command: "proof backfill 08-REUSABLE-LIBRARY-AND-SDK.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/08-REUSABLE-LIBRARY-AND-SDK.md
 canonical_path: rust-application-blueprints/08-REUSABLE-LIBRARY-AND-SDK.md
-backsource_ids: [proof-backfill:rust-application-blueprints:08-reusable-library-and-sdk]
+backsource_ids: [proof-backfill:rust-application-blueprints:08-reusable-library-and-sdk, git-history:rust-application-blueprints:08-reusable-library-and-sdk]
 concepts: [rust library, sdk, public api, semantic versioning, cargo features, msrv, runtime neutrality]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -96,6 +99,8 @@ package values explicitly, for example with `edition.workspace = true` and
 `rust-version.workspace = true`.
 
 ## Public API and Authority
+
+Review changes to public types as compatibility changes. For example, adding a field to a public struct can break callers that construct it with a struct literal [@cargoSemver].
 
 | Surface | Compatibility pressure |
 |---------|------------------------|

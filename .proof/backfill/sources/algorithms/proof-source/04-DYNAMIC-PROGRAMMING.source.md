@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-DYNAMIC-PROGRAMMING.md or promote .proof/backfill/sources/algorithms/proof-source/04-DYNAMIC-PROGRAMMING.source.md after review"
 proof_original: "04-DYNAMIC-PROGRAMMING.md"
+proof_repair_command: "proof backfill 04-DYNAMIC-PROGRAMMING.md --output-source .proof/backfill/sources/algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,10 @@ subproblem DAG). Everything else is bookkeeping.
 ---
 
 ## Layer 1: The Two Preconditions and the DAG Framing
+
+In bottom-up dynamic programming, compute a state only after the states it
+depends on. A topological ordering of the dependency graph supplies a valid
+evaluation order [@mitIntroAlgorithms, Lectures 15 and 16].
 
 ```
    OPTIMAL SUBSTRUCTURE                     OVERLAPPING SUBPROBLEMS

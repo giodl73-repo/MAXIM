@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 26-ALGORITHMS.md or promote .proof/backfill/sources/computing-software/proof-source/26-ALGORITHMS.source.md after review"
 proof_original: "26-ALGORITHMS.md"
+proof_repair_command: "proof backfill 26-ALGORITHMS.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Algorithms & Data Structures — Engineering Reference
 
 ## The Big Picture
+
+Breadth-first search finds paths with the fewest edges from a source in an unweighted graph [@computing-source-26].
 
 You have MIT 6.006 and 6.046 under your belt. This is not a tutorial — it is a **structured recall document** bridging theory to where it surfaces in production systems, modern runtimes, and distributed infrastructure. It also covers post-2000 developments: cache-oblivious models, streaming algorithms, parameterized complexity, and where classical algorithms live in real codebases.
 

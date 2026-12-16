@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Evolutionary questions about human locomotion can draw on comparative
+anatomy. Changes in fossil hips and thigh bones give evidence about how
+earlier hominins moved [@smithsonianWalkingUpright].
+
 ```
 +------------------------------------------------------------------+
 |              EVOLUTIONARY ANTHROPOLOGY                           |

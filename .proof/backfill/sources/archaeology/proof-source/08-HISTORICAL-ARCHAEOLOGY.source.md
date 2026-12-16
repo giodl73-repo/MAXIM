@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-HISTORICAL-ARCHAEOLOGY.md or promote .proof/backfill/sources/archaeology/proof-source/08-HISTORICAL-ARCHAEOLOGY.source.md after review"
 proof_original: "08-HISTORICAL-ARCHAEOLOGY.md"
+proof_repair_command: "proof backfill 08-HISTORICAL-ARCHAEOLOGY.md --output-source .proof/backfill/sources/archaeology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -107,6 +110,8 @@ CALIFORNIA MISSIONS (21 missions, 1769–1833):
 ---
 
 ## Plantation Archaeology and the Archaeology of the Enslaved
+
+The Mulberry Row reassessment combines artifacts and features with documentary evidence to interpret a changing work and living area at Monticello [@monticelloMulberryRow].
 
 This is among the most politically significant subfields of historical archaeology — because the written record was produced by enslavers, not the enslaved.
 

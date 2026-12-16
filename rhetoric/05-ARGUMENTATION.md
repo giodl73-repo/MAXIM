@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In the Toulmin model, a warrant explains why the grounds support the claim [@rhetoric-source-05].
+
 Argumentation theory is the study of how arguments work in natural language contexts — beyond formal logic, which deals with idealized arguments in symbolic form. The central framework is Stephen Toulmin's model (1958), which describes the actual structure of arguments in professional, legal, and everyday contexts.
 
 ```

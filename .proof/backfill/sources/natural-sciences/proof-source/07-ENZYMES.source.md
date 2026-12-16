@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ENZYMES.md or promote .proof/backfill/sources/natural-sciences/proof-source/07-ENZYMES.source.md after review"
 proof_original: "07-ENZYMES.md"
+proof_repair_command: "proof backfill 07-ENZYMES.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## The Big Picture
+
+Enzymes speed reactions by lowering the activation energy [@openstaxBioEnzymes].
 
 ```
 ┌────────────────────────────────────────────────────────────────────┐

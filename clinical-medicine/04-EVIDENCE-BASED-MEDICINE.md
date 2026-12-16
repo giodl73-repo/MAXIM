@@ -51,6 +51,8 @@ dated.*
 
 ## The Big Picture: Evidence Is an Input to a Decision, Not the Decision
 
+Evidence-based medicine integrates research findings with clinical expertise and the patient's values [@clinical-medicine-source-04].
+
 The novice model is "the trial said it works, so use it." The expert model treats a study
 as **one input** — a population-average effect, of some certainty, on some outcome, in some
 population — that must be *appraised* for trustworthiness and then *transported* to a

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-HEAT-TRANSFER.md or promote .proof/backfill/sources/mechanical/proof-source/03-HEAT-TRANSFER.source.md after review"
 proof_original: "03-HEAT-TRANSFER.md"
+proof_repair_command: "proof backfill 03-HEAT-TRANSFER.md --output-source .proof/backfill/sources/mechanical/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,10 @@ All three often act simultaneously in real problems
 ---
 
 ## Conduction
+
+For steady one-dimensional conduction through a flat slab of constant
+thermal conductivity, heat transfer increases with the temperature
+difference and decreases as the slab gets thicker [@openstaxHeatTransfer, Conduction].
 
 ### Fourier's Law
 

@@ -42,6 +42,8 @@ that distinguishes chemical engineering from mechanical engineering.
 
 ## Fundamental Relations
 
+The Gibbs fundamental equation connects properties such as temperature, pressure, and chemical potential to changes in the thermodynamic state [@mit-chemical-engineering-thermo].
+
 **Gibbs free energy as master potential (at constant T, P):**
 ```
 G = H − TS

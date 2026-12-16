@@ -68,6 +68,8 @@ Numerical methods are algorithms for approximating the solutions of mathematical
 
 ## The Critical Distinction: Stability, Conditioning, Accuracy
 
+Conditioning describes the sensitivity of the mathematical problem to its data. Backward stability asks whether the computed answer solves an instance with only a small perturbation of those data [@driscollBraunNumerical, ch. 1].
+
 This is the most important distinction in numerical computing. Even mathematicians who are expert in algorithm theory conflate these.
 
 ```

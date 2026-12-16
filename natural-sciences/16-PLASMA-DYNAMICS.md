@@ -27,6 +27,8 @@ updated: null
 
 ## Landscape
 
+Mobile charges in a plasma rearrange to screen an electrostatic disturbance over a characteristic distance called the Debye length [@ns-utexas-debye].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
 │                    PLASMA DYNAMICS & CONFINEMENT                    │

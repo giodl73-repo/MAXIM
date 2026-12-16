@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: computing/01-PACKAGE.md
 canonical_path: computing/01-PACKAGE.md
-backsource_ids: [proof-backfill:computing-software:01-package, git-history:computing-software:01-package]
+backsource_ids: [proof-backfill:computing-software:01-package-management, git-history:computing-software:01-package-management]
 concepts: [package management, dependency management, system packages, language packages, registries]
 root_concepts: [package management]
 index_roles: [guide, root-concept]
@@ -20,6 +20,8 @@ updated: null
 # Package Management Systems — A Layered Guide
 
 ## The Big Picture
+
+npm records the resolved dependency tree in its lockfile so later installs can reproduce it [@computing-source-01].
 
 Package managers exist at **different layers** of the software stack. The confusion comes from the fact that they overlap, nest inside each other, and sometimes compete.
 

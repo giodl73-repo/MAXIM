@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MARINE-CHRONOMETER.md or promote .proof/backfill/sources/watchmaking/proof-source/04-MARINE-CHRONOMETER.source.md after review"
 proof_original: "04-MARINE-CHRONOMETER.md"
+proof_repair_command: "proof backfill 04-MARINE-CHRONOMETER.md --output-source .proof/backfill/sources/watchmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -25,6 +28,8 @@ updated: null
 ---
 # Watchmaking — 04 The Marine Chronometer
 ## The Longitude Problem, John Harrison's H1–H4, and the Solution That Reshaped Navigation
+
+John Harrison completed H4, his prize-winning longitude watch, in 1759 [@watchmaking-source-04].
 
 ---
 

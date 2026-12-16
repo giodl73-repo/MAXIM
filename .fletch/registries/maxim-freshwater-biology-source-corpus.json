@@ -4,7 +4,7 @@
   "registry_id": "maxim-freshwater-biology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.freshwater-biology.source-corpus.pebble",
+      "id": "maxim.freshwater-biology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-freshwater-biology-source-corpus",
+          "to": "maxim.freshwater-biology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-source-corpus.json",
             "module": "freshwater-biology",
+            "guide": "freshwater-biology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.freshwater-biology.lake-stratification.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "freshwater-biology",
+            "guide": "freshwater-biology/01-LAKE-STRATIFICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.freshwater-biology.river-ecology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "freshwater-biology",
+            "guide": "freshwater-biology/02-RIVER-ECOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.freshwater-biology.wetlands.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "freshwater-biology",
+            "guide": "freshwater-biology/03-WETLANDS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.freshwater-biology.freshwater-organisms.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "freshwater-biology",
+            "guide": "freshwater-biology/04-FRESHWATER-ORGANISMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.freshwater-biology.nutrient-cycles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "freshwater-biology",
+            "guide": "freshwater-biology/05-NUTRIENT-CYCLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.freshwater-biology.eutrophication.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "freshwater-biology",
+            "guide": "freshwater-biology/06-EUTROPHICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.freshwater-biology.aquatic-food-webs.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "freshwater-biology",
+            "guide": "freshwater-biology/07-AQUATIC-FOOD-WEBS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.freshwater-biology.conservation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "freshwater-biology",
+            "guide": "freshwater-biology/08-CONSERVATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.freshwater-biology.water-quality.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "freshwater-biology",
+            "guide": "freshwater-biology/09-WATER-QUALITY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "freshwater-biology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
+          "to": "maxim.freshwater-biology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "freshwater-biology",
             "guide": "freshwater-biology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.freshwater-biology.overview.pebble",
+      "id": "maxim.freshwater-biology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.overview.view",
+          "to": "maxim.freshwater-biology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "freshwater-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-overview.json",
-            "module": "freshwater-biology",
+            "guide": "freshwater-biology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-freshwater-biology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
+          "to": "maxim.freshwater-biology.lake-stratification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "freshwater-biology",
             "guide": "freshwater-biology/01-LAKE-STRATIFICATION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.freshwater-biology.lake-stratification.pebble",
+      "id": "maxim.freshwater-biology.lake-stratification.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.lake-stratification.view",
+          "to": "maxim.freshwater-biology.lake-stratification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "freshwater-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-lake-stratification.json",
-            "module": "freshwater-biology",
+            "guide": "freshwater-biology/01-LAKE-STRATIFICATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-freshwater-biology-lake-stratification.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
+          "to": "maxim.freshwater-biology.river-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "freshwater-biology",
             "guide": "freshwater-biology/02-RIVER-ECOLOGY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.freshwater-biology.river-ecology.pebble",
+      "id": "maxim.freshwater-biology.river-ecology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.river-ecology.view",
+          "to": "maxim.freshwater-biology.river-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "freshwater-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-river-ecology.json",
-            "module": "freshwater-biology",
+            "guide": "freshwater-biology/02-RIVER-ECOLOGY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-freshwater-biology-river-ecology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
+          "to": "maxim.freshwater-biology.wetlands.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "freshwater-biology",
             "guide": "freshwater-biology/03-WETLANDS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.freshwater-biology.wetlands.pebble",
+      "id": "maxim.freshwater-biology.wetlands.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.wetlands.view",
+          "to": "maxim.freshwater-biology.wetlands.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "freshwater-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-wetlands.json",
-            "module": "freshwater-biology",
+            "guide": "freshwater-biology/03-WETLANDS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-freshwater-biology-wetlands.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
+          "to": "maxim.freshwater-biology.freshwater-organisms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "freshwater-biology",
             "guide": "freshwater-biology/04-FRESHWATER-ORGANISMS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.freshwater-biology.freshwater-organisms.pebble",
+      "id": "maxim.freshwater-biology.freshwater-organisms.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.freshwater-organisms.view",
+          "to": "maxim.freshwater-biology.freshwater-organisms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "freshwater-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-freshwater-organisms.json",
-            "module": "freshwater-biology",
+            "guide": "freshwater-biology/04-FRESHWATER-ORGANISMS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-freshwater-biology-freshwater-organisms.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
+          "to": "maxim.freshwater-biology.nutrient-cycles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "freshwater-biology",
             "guide": "freshwater-biology/05-NUTRIENT-CYCLES.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.freshwater-biology.nutrient-cycles.pebble",
+      "id": "maxim.freshwater-biology.nutrient-cycles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.nutrient-cycles.view",
+          "to": "maxim.freshwater-biology.nutrient-cycles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "freshwater-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-nutrient-cycles.json",
-            "module": "freshwater-biology",
+            "guide": "freshwater-biology/05-NUTRIENT-CYCLES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-freshwater-biology-nutrient-cycles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
+          "to": "maxim.freshwater-biology.eutrophication.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "freshwater-biology",
             "guide": "freshwater-biology/06-EUTROPHICATION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.freshwater-biology.eutrophication.pebble",
+      "id": "maxim.freshwater-biology.eutrophication.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.eutrophication.view",
+          "to": "maxim.freshwater-biology.eutrophication.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "freshwater-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-eutrophication.json",
-            "module": "freshwater-biology",
+            "guide": "freshwater-biology/06-EUTROPHICATION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-freshwater-biology-eutrophication.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
+          "to": "maxim.freshwater-biology.aquatic-food-webs.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "freshwater-biology",
             "guide": "freshwater-biology/07-AQUATIC-FOOD-WEBS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.freshwater-biology.aquatic-food-webs.pebble",
+      "id": "maxim.freshwater-biology.aquatic-food-webs.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.aquatic-food-webs.view",
+          "to": "maxim.freshwater-biology.aquatic-food-webs.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "freshwater-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-aquatic-food-webs.json",
-            "module": "freshwater-biology",
+            "guide": "freshwater-biology/07-AQUATIC-FOOD-WEBS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-freshwater-biology-aquatic-food-webs.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
+          "to": "maxim.freshwater-biology.conservation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "freshwater-biology",
             "guide": "freshwater-biology/08-CONSERVATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.freshwater-biology.conservation.pebble",
+      "id": "maxim.freshwater-biology.conservation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.conservation.view",
+          "to": "maxim.freshwater-biology.conservation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "freshwater-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-conservation.json",
-            "module": "freshwater-biology",
+            "guide": "freshwater-biology/08-CONSERVATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-freshwater-biology-conservation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
+          "to": "maxim.freshwater-biology.water-quality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "freshwater-biology",
             "guide": "freshwater-biology/09-WATER-QUALITY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.freshwater-biology.water-quality.pebble",
+      "id": "maxim.freshwater-biology.water-quality.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.freshwater-biology.water-quality.view",
+          "to": "maxim.freshwater-biology.water-quality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "freshwater-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.freshwater-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-freshwater-biology-water-quality.json",
-            "module": "freshwater-biology",
+            "guide": "freshwater-biology/09-WATER-QUALITY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-freshwater-biology-water-quality.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

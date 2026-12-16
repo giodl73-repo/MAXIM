@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-STOCHASTIC-SIGNALS.md or promote .proof/backfill/sources/signal-processing/proof-source/06-STOCHASTIC-SIGNALS.source.md after review"
 proof_original: "06-STOCHASTIC-SIGNALS.md"
+proof_repair_command: "proof backfill 06-STOCHASTIC-SIGNALS.md --output-source .proof/backfill/sources/signal-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Stochastic Signals — A Layered Guide
 
 ## The Big Picture
+
+A wide-sense stationary process has a constant mean and an autocorrelation that depends only on the lag between samples [@signal-processing-source-06].
 
 A stochastic signal is one that can only be described statistically — no formula predicts
 each sample exactly. Noise, turbulence, financial prices, ECG variability are all stochastic.

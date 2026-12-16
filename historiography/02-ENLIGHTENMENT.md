@@ -45,6 +45,8 @@ ENLIGHTENMENT HISTORIOGRAPHY MAP
 
 ## Voltaire (1694-1778)
 
+Voltaire argued that historians should study the customs and manners of societies as well as the reigns and wars of their rulers [@cambridge-national-character].
+
 Voltaire's historical works -- Siecle de Louis XIV (1751), Essay on the Customs and the Spirit of Nations (Essai sur les moeurs, 1756) -- established the genre of cultural history as distinct from political chronicle:
 
 ```

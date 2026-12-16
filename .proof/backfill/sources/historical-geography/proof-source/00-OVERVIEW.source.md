@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/historical-geography/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Historical Geography & the Feudal World — Overview
 
 ## The Big Picture: What a Medieval Map Actually Shows
+
+Susan Reynolds argues that later legal categories can obscure how property and political obligations actually worked in medieval Europe [@historical-geography-source-00].
 
 Modern maps show **states** — sovereign territories with fixed borders, administered uniformly.
 Medieval maps show **claims** — overlapping webs of personal obligation, dynastic accident, and contested right.

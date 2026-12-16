@@ -52,6 +52,8 @@ process, and regional tradition.
 
 ## The Core Biochemistry
 
+In alcoholic fermentation, yeast converts pyruvate into ethanol and carbon dioxide and regenerates NAD⁺ so glycolysis can continue [@openstax-anaerobic-metabolism].
+
 ### Glycolysis to Fermentation (Anaerobic)
 
 The critical insight: fermentation exists to **regenerate NAD+** when oxygen is unavailable.

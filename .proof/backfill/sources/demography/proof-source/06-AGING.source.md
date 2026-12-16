@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-AGING.md or promote .proof/backfill/sources/demography/proof-source/06-AGING.source.md after review"
 proof_original: "06-AGING.md"
+proof_repair_command: "proof backfill 06-AGING.md --output-source .proof/backfill/sources/demography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Population Aging
 
 ## The Big Picture
+
+Sustained declines in fertility reduce the relative share of younger
+age groups, and better survival to older ages increases the relative
+share at older ages. Both changes contribute to population ageing
+[@unWpp2024Summary, Figure 1.8].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

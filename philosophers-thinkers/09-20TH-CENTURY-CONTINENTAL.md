@@ -21,6 +21,8 @@ updated: null
 
 ## The Landscape
 
+In *The Human Condition*, Arendt distinguishes labor, work, and action and connects action to human plurality [@philosophers-thinkers-source-09].
+
 ```
 CONTINENTAL TRADITION (20th century)
 

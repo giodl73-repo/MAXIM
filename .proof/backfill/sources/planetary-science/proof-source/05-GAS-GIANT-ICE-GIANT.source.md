@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-GAS-GIANT-ICE-GIANT.md or promote .proof/backfill/sources/planetary-science/proof-source/05-GAS-GIANT-ICE-GIANT.source.md after review"
 proof_original: "05-GAS-GIANT-ICE-GIANT.md"
+proof_repair_command: "proof backfill 05-GAS-GIANT-ICE-GIANT.md --output-source .proof/backfill/sources/planetary-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ The four outer planets dominate the solar system's mass and angular momentum. Th
 ---
 
 ## Gas Giants: Jupiter and Saturn
+
+Jupiter and Saturn are dominated by hydrogen and helium [@planet-nasa-giants].
 
 ### Jupiter: Internal Structure
 

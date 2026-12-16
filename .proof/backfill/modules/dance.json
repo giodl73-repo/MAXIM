@@ -39,9 +39,10 @@
       "dance/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-dance-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-dance-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-dance-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-dance-source-corpus.mdport.json",
+    "mdport_pack_sections": 192,
     "guide_packs": [
       ".mdport/packs/maxim-dance-overview.mdport.json",
       ".mdport/packs/maxim-dance-ballet.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-dance-cultural-history.mdport.json",
       ".mdport/packs/maxim-dance-digital-dance.mdport.json"
     ],
+    "guide_pack_sections": {
+      "dance/00-OVERVIEW.md": 15,
+      "dance/01-BALLET.md": 20,
+      "dance/02-MODERN-POSTMODERN.md": 21,
+      "dance/03-WORLD-FORMS.md": 25,
+      "dance/04-LABAN-NOTATION.md": 21,
+      "dance/05-CHOREOGRAPHIC-STRUCTURE.md": 22,
+      "dance/06-MUSIC-DANCE.md": 19,
+      "dance/07-DANCE-SCIENCE.md": 18,
+      "dance/08-CULTURAL-HISTORY.md": 15,
+      "dance/09-DIGITAL-DANCE.md": 16
+    },
     "fletch_registry": ".fletch/registries/maxim-dance-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

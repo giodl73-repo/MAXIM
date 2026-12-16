@@ -232,6 +232,9 @@ A catena is a regular sequence of soils that differ from each other in their cha
 
 ## Section 4 — USDA Soil Taxonomy: 12 Orders
 
+The USDA reference pairs descriptions of the twelve orders with profile
+photos and distribution maps [@nrcsSoilOrders].
+
 The 12-order classification system by the USDA Soil Survey Staff. Orders are defined by diagnostic horizons and other diagnostic criteria.
 
 ```

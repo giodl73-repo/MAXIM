@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-COLOR-IN-DESIGN.md or promote .proof/backfill/sources/graphic-design/proof-source/06-COLOR-IN-DESIGN.source.md after review"
 proof_original: "06-COLOR-IN-DESIGN.md"
+proof_repair_command: "proof backfill 06-COLOR-IN-DESIGN.md --output-source .proof/backfill/sources/graphic-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -300,6 +303,8 @@ Apple         Depends on era  Original rainbow: inclusivity, creativity
 ---
 
 ## Color Contrast and Accessibility
+
+WCAG 2.2 Level AA generally requires text contrast of at least 4.5:1 and permits 3:1 for large text. Its exceptions include logos and incidental text [@w3cWcag22Design, SC 1.4.3].
 
 ```
 WCAG 2.1 CONTRAST REQUIREMENTS

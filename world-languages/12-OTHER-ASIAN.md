@@ -21,6 +21,8 @@ updated: null
 
 ## Overview
 
+Vietnamese is an Austroasiatic language with lexical tones and regional differences in its tone system [@world-languages-source-12].
+
 ```
 SOUTHEAST ASIAN LANGUAGE LANDSCAPE
 =====================================

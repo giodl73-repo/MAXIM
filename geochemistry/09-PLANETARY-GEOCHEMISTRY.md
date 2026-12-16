@@ -47,6 +47,8 @@ Cosmochemistry studies the chemical composition and evolution of the solar syste
 
 ## Meteorite Classification
 
+The broad stony, iron, and stony-iron categories distinguish meteorites by the relative amounts of silicate minerals and metal they contain [@nhm-meteorite-types].
+
 ```
 METEORITE TAXONOMY
 ==================

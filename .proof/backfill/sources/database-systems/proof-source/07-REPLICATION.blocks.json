@@ -27,10 +27,10 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 99,
+      "line": 106,
       "heading_context": "## Synchronous vs Asynchronous — the durability/latency knob",
       "confidence": "candidate",
-      "text": "   ASYNCHRONOUS                              SYNCHRONOUS\n   ------------                              -----------\n   leader commits + acks the client,         leader waits for >=1 follower to confirm it has\n   THEN streams to followers (lag).          the log record, THEN acks the client.\n\n   write -> [leader durable] -> ACK          write -> [leader durable] -> wait follower ACK -> ACK\n                  \\                                              ^\n                   `--> follower (later)                         |\n                                                         follower has it too\n\n   + lowest write latency                    + no data loss if leader dies (a follower has it)\n   - DATA LOSS window: if the leader dies     - higher write latency (a network round-trip)\n     before a follower got the last commits,  - if the sync follower is down/slow, writes\n     those commits are LOST on failover.        STALL unless you fall back (semi-sync)\n   - followers serve STALE reads (lag)",
+      "text": "   ASYNCHRONOUS                              SYNCHRONOUS\n   ------------                              -----------\n   leader commits + acks the client,         leader waits for >=1 follower to confirm it has\n   THEN streams to followers (lag).          the log record, THEN acks the client.\n\n   write -> [leader durable] -> ACK          write -> [leader durable] -> wait follower ACK -> ACK\n                  \\                                              ^\n                   `--> follower (later)                         |\n                                                         follower has it too\n\n   + avoids a standby wait                   + can protect commits across primary failure\n   - DATA LOSS window: if the leader dies     - higher write latency (a network round-trip)\n     before a follower got the last commits,  - if the sync follower is down/slow, writes\n     those commits are LOST on failover.        STALL unless you fall back (semi-sync)\n   - followers serve STALE reads (lag)",
       "notes": [
         "fenced visual/source block"
       ]
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 157,
+      "line": 164,
       "heading_context": "## Failover and the split-brain hazard",
       "confidence": "candidate",
       "text": "   Leader dies -> a follower must be PROMOTED. Three hard problems:\n\n   1. DETECTION   how do you know the leader is dead vs slow? (timeout -> false positives)\n   2. PROMOTION   pick the most up-to-date follower (highest applied LSN) to minimize loss.\n   3. FENCING     ensure the OLD leader cannot keep accepting writes if it comes back ->\n                  otherwise SPLIT-BRAIN: two leaders, divergent histories, data corruption.\n\n   STONITH / fencing tokens / a consensus-based leader lease prevent split-brain. Automatic\n   failover REQUIRES a fencing mechanism; otherwise a network partition gives you two leaders.",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 181,
+      "line": 188,
       "heading_context": "## Leaderless / quorum replication (Dynamo-style)",
       "confidence": "candidate",
       "text": "   N = replicas per key,  W = write quorum,  R = read quorum\n\n   IF W + R > N  ->  every read quorum OVERLAPS every write quorum\n                     -> a read sees at least one replica with the latest write\n                     (a \"strict quorum\" — but see the caveats)\n\n   common: N=3, W=2, R=2 (W+R=4 > 3)  -> tolerate 1 node down, still consistent-ish\n\n   STALE COPIES are repaired by:\n     - READ REPAIR:    on a read, detect divergent replicas, push the newest to the stale ones\n     - ANTI-ENTROPY:   background process (e.g. Merkle-tree comparison) reconciles replicas",

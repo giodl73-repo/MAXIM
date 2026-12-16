@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-LAMBDA-CALCULUS.md or promote .proof/backfill/sources/programming-language-theory/proof-source/01-LAMBDA-CALCULUS.source.md after review"
 proof_original: "01-LAMBDA-CALCULUS.md"
+proof_repair_command: "proof backfill 01-LAMBDA-CALCULUS.md --output-source .proof/backfill/sources/programming-language-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ You know this. The question is: what aspects matter for understanding modern lan
 ---
 
 ## 1. Formal Machinery — The Parts That Matter
+
+Beta reduction applies an abstraction by substituting the argument for its bound variable in the body, while avoiding variable capture [@plt-sep-lambda].
 
 You know the Church calculus. The key formal details for PL work:
 

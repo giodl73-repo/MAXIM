@@ -87,6 +87,10 @@ phi ::= p                   (atom)
 
 ## Semantics: Truth Tables
 
+Each row of a complete truth table represents one assignment to the
+sentence letters. To test validity, look for a row with all premises
+true and the conclusion false [@forallxCalgary, chapters 11–12].
+
 A **valuation** v maps atoms to {0,1}. Truth of a formula under v is defined inductively:
 
 | phi | v(phi) |

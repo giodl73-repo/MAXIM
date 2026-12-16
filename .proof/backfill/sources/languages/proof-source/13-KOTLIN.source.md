@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-KOTLIN.md or promote .proof/backfill/sources/languages/proof-source/13-KOTLIN.source.md after review"
 proof_original: "13-KOTLIN.md"
+proof_repair_command: "proof backfill 13-KOTLIN.md --output-source .proof/backfill/sources/languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Type System Snapshot
+
+In Kotlin, the nullable form of a type is written with a trailing question mark, as in `String?` [@languages-kotlin-null].
 
 | Axis | Kotlin |
 |------|--------|

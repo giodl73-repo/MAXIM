@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-POETRY-TRADITIONS.md or promote .proof/backfill/sources/writers-poets/proof-source/07-POETRY-TRADITIONS.source.md after review"
 proof_original: "07-POETRY-TRADITIONS.md"
+proof_repair_command: "proof backfill 07-POETRY-TRADITIONS.md --output-source .proof/backfill/sources/writers-poets/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Poetry Traditions — Blake, Keats, Whitman, Dickinson, Yeats, Eliot, Rilke
 
 ## What Poetry Does That Prose Cannot
+
+Walt Whitman first published *Leaves of Grass* in 1855 and revised the collection through later editions [@writers-poets-source-07].
 
 Poetry exploits the full range of language's resources simultaneously: semantic content, sonic pattern, rhythm, line break, white space, and compression. Where prose can approximate these, poetry makes them structural.
 

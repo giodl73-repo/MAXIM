@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Fossil anatomy records aspects of movement. Pelvis and thigh bones, for
+example, give clues about upright walking in early hominins
+[@smithsonianWalkingUpright].
+
 ```
 +------------------------------------------------------------------+
 |                    HOMININ PHYLOGENY                             |

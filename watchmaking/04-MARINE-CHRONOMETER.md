@@ -20,6 +20,8 @@ updated: null
 # Watchmaking — 04 The Marine Chronometer
 ## The Longitude Problem, John Harrison's H1–H4, and the Solution That Reshaped Navigation
 
+John Harrison completed H4, his prize-winning longitude watch, in 1759 [@watchmaking-source-04].
+
 ---
 
 ## The Big Picture

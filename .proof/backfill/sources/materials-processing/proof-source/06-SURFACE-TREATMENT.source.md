@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SURFACE-TREATMENT.md or promote .proof/backfill/sources/materials-processing/proof-source/06-SURFACE-TREATMENT.source.md after review"
 proof_original: "06-SURFACE-TREATMENT.md"
+proof_repair_command: "proof backfill 06-SURFACE-TREATMENT.md --output-source .proof/backfill/sources/materials-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ SURFACE TREATMENT TAXONOMY
 ---
 
 ## PVD (Physical Vapor Deposition)
+
+Physical vapor deposition methods such as evaporation and sputtering transfer material from a source to a substrate to form a coating [@mp-twi-pvd].
 
 PVD is the same physical process used in semiconductor fabrication for metallization layers, gate electrode deposition (TiN), and interconnect barrier layers. The physics is identical — sputtering or evaporation in vacuum, vapor transport, condensation on substrate. Tools differ in scale and purity requirements, but any engineer who knows TSMC sputter-deposits tungsten or TiN already understands PVD physics. Here it is applied to hard coatings on cutting tools and wear surfaces.
 

@@ -117,6 +117,8 @@ crate metadata, extern paths, cfgs, feature cfgs, and output locations.
 
 ## Driver and Session
 
+The compiler represents much of its work as keyed queries. A query provider computes an answer and may request other queries, making their dependencies available to the compiler [@rustcQueries].
+
 The driver is the `csc.exe main` equivalent: parse arguments, establish services,
 then run compilation through callbacks. The crates normally named in this area,
 `rustc_driver` and `rustc_interface`, are `rustc_private`. Tools such as rustdoc,

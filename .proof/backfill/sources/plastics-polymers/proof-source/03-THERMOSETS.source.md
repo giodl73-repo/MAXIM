@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-THERMOSETS.md or promote .proof/backfill/sources/plastics-polymers/proof-source/03-THERMOSETS.source.md after review"
 proof_original: "03-THERMOSETS.md"
+proof_repair_command: "proof backfill 03-THERMOSETS.md --output-source .proof/backfill/sources/plastics-polymers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ by heat. "Thermoset" = set by heat (or catalyst + heat).
 ---
 
 ## Crosslink Density and Tg
+
+The glass transition temperature of a thermoset depends on its network structure and degree of cure [@plast-rsc-tg].
 
 Crosslink density = moles of crosslinks per unit volume (ν_e).
 

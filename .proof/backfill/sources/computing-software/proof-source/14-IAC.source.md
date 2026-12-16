@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-IAC.md or promote .proof/backfill/sources/computing-software/proof-source/14-IAC.source.md after review"
 proof_original: "14-IAC.md"
+proof_repair_command: "proof backfill 14-IAC.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 14 — Infrastructure as Code
 
 ## The Big Picture
+
+Terraform configuration declares the intended state of infrastructure that Terraform manages through providers [@computing-source-14].
 
 ```
 The Problem IaC Solves

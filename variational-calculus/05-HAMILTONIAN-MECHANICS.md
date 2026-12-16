@@ -51,6 +51,10 @@ symmetric structure that reveals the deep geometry of dynamics.
 
 ## The Legendre Transform
 
+If the momentum–velocity relation can be inverted locally, the
+Hamiltonian can be expressed in coordinates and momenta instead of
+coordinates and velocities [@liberzonVariationalControl, §2.4.1].
+
 The transformation from Lagrangian to Hamiltonian:
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MASONRY-UNITS.md or promote .proof/backfill/sources/masonry/proof-source/01-MASONRY-UNITS.source.md after review"
 proof_original: "01-MASONRY-UNITS.md"
+proof_repair_command: "proof backfill 01-MASONRY-UNITS.md --output-source .proof/backfill/sources/masonry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ MASONRY UNIT FAMILIES
 ---
 
 ## Brick: Sizes
+
+Nominal brick dimensions used for modular layout include the intended mortar joint allowance [@mas-bia-dimensions].
 
 Brick dimensions are expressed as **actual × nominal**. Nominal = actual + one mortar joint (typically 3/8").
 

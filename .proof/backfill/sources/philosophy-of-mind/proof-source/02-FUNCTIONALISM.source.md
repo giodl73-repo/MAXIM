@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-FUNCTIONALISM.md or promote .proof/backfill/sources/philosophy-of-mind/proof-source/02-FUNCTIONALISM.source.md after review"
 proof_original: "02-FUNCTIONALISM.md"
+proof_repair_command: "proof backfill 02-FUNCTIONALISM.md --output-source .proof/backfill/sources/philosophy-of-mind/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ Functionalism is the natural philosophy of mind for anyone with a formal CS back
 ---
 
 ## Putnam's Functionalism
+
+Putnam’s machine-state functionalism characterizes mental states by their roles in a system of inputs, internal states, and outputs [@philmind-sep-functionalism].
 
 ### Machine-State Functionalism
 

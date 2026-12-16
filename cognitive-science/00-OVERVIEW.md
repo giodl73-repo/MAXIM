@@ -53,6 +53,8 @@ Cognitive science is a deliberately multi-disciplinary field. No single parent d
 
 ## Marr's Three Levels (The Organizing Framework)
 
+Marr distinguished the goal of a computation, the representations and algorithm that accomplish it, and the physical implementation that realizes them [@marr1982-vision, chapter 1].
+
 David Marr (1982, "Vision") gave the field its methodological backbone. *Every* cognitive system can be analyzed at three levels:
 
 ```

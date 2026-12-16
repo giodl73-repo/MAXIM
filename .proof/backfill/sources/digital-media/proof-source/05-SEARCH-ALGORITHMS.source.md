@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SEARCH-ALGORITHMS.md or promote .proof/backfill/sources/digital-media/proof-source/05-SEARCH-ALGORITHMS.source.md after review"
 proof_original: "05-SEARCH-ALGORITHMS.md"
+proof_repair_command: "proof backfill 05-SEARCH-ALGORITHMS.md --output-source .proof/backfill/sources/digital-media/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ QUERY -> QUERY UNDERSTANDING -> RETRIEVAL -> RANKING -> RESULTS
 ---
 
 ## PageRank: The Original Algorithm
+
+The original PageRank report explains its link-based score through a random-surfer model. A page receives weight from incoming links, and a linking page distributes its contribution across its outgoing links [@page-pagerank-report].
 
 PageRank was the mathematical foundation of Google when it launched in 1998 (Page & Brin, Stanford 1996 paper "The Anatomy of a Large-Scale Hypertextual Web Search Engine"):
 

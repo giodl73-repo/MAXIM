@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SOCIOLINGUISTICS.md or promote .proof/backfill/sources/linguistics/proof-source/08-SOCIOLINGUISTICS.source.md after review"
 proof_original: "08-SOCIOLINGUISTICS.md"
+proof_repair_command: "proof backfill 08-SOCIOLINGUISTICS.md --output-source .proof/backfill/sources/linguistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -101,7 +104,10 @@ COVERT PRESTIGE:
 
 ## Part II: Labov and Quantitative Variationist Sociolinguistics
 
-William Labov transformed sociolinguistics into a quantitative science.
+Labov's department-store study compared postvocalic /r/ across three stores
+selected as proxies for social stratification. He also compared initial and
+repeated responses. The design supports a comparison by store and elicitation
+condition [@labovDepartmentStores].
 
 ### The New York Department Store Study (1966)
 

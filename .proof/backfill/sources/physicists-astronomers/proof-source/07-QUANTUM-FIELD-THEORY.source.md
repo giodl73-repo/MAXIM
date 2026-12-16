@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-QUANTUM-FIELD-THEORY.md or promote .proof/backfill/sources/physicists-astronomers/proof-source/07-QUANTUM-FIELD-THEORY.source.md after review"
 proof_original: "07-QUANTUM-FIELD-THEORY.md"
+proof_repair_command: "proof backfill 07-QUANTUM-FIELD-THEORY.md --output-source .proof/backfill/sources/physicists-astronomers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ YANG-MILLS (1954): Generalize electromagnetism to non-abelian gauge theories.
 ---
 
 ## Paul Dirac (1902–1984)
+
+Dirac’s 1933 Nobel lecture explains his theory of electrons and positrons, including how holes in occupied negative-energy states were interpreted as positively charged particles [@diracNobelPositrons].
 
 ### Who He Was
 

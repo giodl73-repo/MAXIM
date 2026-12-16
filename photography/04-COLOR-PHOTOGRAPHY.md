@@ -86,6 +86,10 @@ DIGITAL SENSOR AS ADDITIVE SYSTEM:
 
 ## Subtractive Color: How Color Film Works
 
+In the color-negative example documented by Kodak, the blue-sensitive layer
+forms yellow dye, the green-sensitive layer forms magenta, and the
+red-sensitive layer forms cyan [@kodakMotionPictureColor].
+
 ### Subtractive Primary Geometry
 
 ```

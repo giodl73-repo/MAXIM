@@ -56,6 +56,8 @@ TWO PILLARS: TRUST THE NUMBER, RESPECT THE HAZARD
 
 ## Measurement: Units, Significant Figures, Uncertainty
 
+Expanded uncertainty is the combined standard uncertainty multiplied by a coverage factor. Report the factor used and explain the basis of any coverage probability assigned to the interval [@nistExpandedUncertainty].
+
 **SI and IUPAC discipline** (the *Green Book*, "Quantities, Units and Symbols in
 Physical Chemistry"): every result is quantity = numerical value × unit, built on the
 seven SI base units (mol, kg, m, s, K, A, cd) and coherent derived units (J, Pa, C,

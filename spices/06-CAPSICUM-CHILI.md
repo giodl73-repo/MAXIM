@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The genus *Capsicum* originated in the Americas and spread to other regions after contact with Europe [@spices-source-06].
+
 ```
 +------------------------------------------------------------------+
 |                  THE CHILI COLUMBIAN EXCHANGE                    |

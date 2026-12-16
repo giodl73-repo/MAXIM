@@ -62,6 +62,8 @@ demultiplex an incoming packet to the right open socket.
 
 ## Ports and Sockets
 
+A TCP connection is identified by its two endpoints, each consisting of an IP address and a port [@net-rfc9293].
+
 A **port** is a 16-bit number (0–65535) identifying a process endpoint on a host.
 It is the L4 address. The kernel demultiplexes incoming segments to sockets by the
 full 5-tuple, which is why one server port (say 443) can hold thousands of

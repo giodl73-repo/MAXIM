@@ -52,6 +52,8 @@ imaginary-time version of the Schrödinger equation.
 
 ## The Fundamental Solution (Heat Kernel)
 
+On Euclidean space, the heat kernel for constant positive diffusivity is a Gaussian with total mass one [@pde-nolen-heat].
+
 The heat kernel K(x,t) is the solution starting from a point mass at the origin:
 
 ```

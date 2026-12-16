@@ -38,6 +38,8 @@ updated: null
 
 ## TypeScript Compilation Landscape
 
+TypeScript erases type annotations during compilation, so those annotations alone have no effect on runtime behavior [@languages-ts-handbook].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                     TYPESCRIPT COMPILATION PIPELINE                         │

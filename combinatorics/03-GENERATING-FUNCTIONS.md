@@ -98,6 +98,8 @@ the EGF product rule carries that binomial coefficient.
 
 ## Layer 2 — The Operations Dictionary (OGF)
 
+In a product of ordinary generating functions, the coefficient of degree n sums products of coefficients whose degrees add to n [@stanleyEnumerative].
+
 Master this table and most recurrences solve themselves. Let `A(x) = Σ a_n x^n`.
 
 ```

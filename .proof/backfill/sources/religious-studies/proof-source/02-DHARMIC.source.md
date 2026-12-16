@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-DHARMIC.md or promote .proof/backfill/sources/religious-studies/proof-source/02-DHARMIC.source.md after review"
 proof_original: "02-DHARMIC.md"
+proof_repair_command: "proof backfill 02-DHARMIC.md --output-source .proof/backfill/sources/religious-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ Hindu Atman concept; Jainism rejected the Vedic tradition entirely.
 ---
 
 ## Hinduism
+
+The Vedas are foundational sacred texts in Hindu traditions, whose communities differ in the texts and practices they emphasize [@rs-harvard-veda].
 
 ### What Is Hinduism?
 

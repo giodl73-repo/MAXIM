@@ -74,6 +74,8 @@ TIMELINE CONTEXT:
 
 ## CNC Routing and Custom Furniture
 
+A CAM simulation can help identify toolpath problems before cutting. With a machine model, Fusion can flag travel beyond the machine’s limits [@autodesk-fusion-manufacturing-simulation].
+
 ### Technology Overview
 
 ```

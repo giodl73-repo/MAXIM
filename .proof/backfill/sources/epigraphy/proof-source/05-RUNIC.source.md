@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-RUNIC.md or promote .proof/backfill/sources/epigraphy/proof-source/05-RUNIC.source.md after review"
 proof_original: "05-RUNIC.md"
+proof_repair_command: "proof backfill 05-RUNIC.md --output-source .proof/backfill/sources/epigraphy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -178,6 +181,8 @@ ELDER FUTHARK USES
 ---
 
 ## Younger Futhark: The Viking Age Script
+
+The Younger Futhark used in the Viking Age contained sixteen characters. It followed the earlier twenty-four-character futhark [@copenhagenRunology].
 
 ### The Reduction Paradox
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-FOLKLORE.md or promote .proof/backfill/sources/oral-tradition/proof-source/05-FOLKLORE.source.md after review"
 proof_original: "05-FOLKLORE.md"
+proof_repair_command: "proof backfill 05-FOLKLORE.md --output-source .proof/backfill/sources/oral-tradition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ KEY DISTINCTION (Bascom 1954):
 ---
 
 ## Vladimir Propp: Morphology of the Folktale (1928)
+
+Propp analyzes Russian wonder tales by the narrative functions served by characters’ actions [@oral-utexas-propp].
 
 ### The Project
 

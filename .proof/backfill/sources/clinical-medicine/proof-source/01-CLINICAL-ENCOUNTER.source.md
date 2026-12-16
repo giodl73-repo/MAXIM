@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CLINICAL-ENCOUNTER.md or promote .proof/backfill/sources/clinical-medicine/proof-source/01-CLINICAL-ENCOUNTER.source.md after review"
 proof_original: "01-CLINICAL-ENCOUNTER.md"
+proof_repair_command: "proof backfill 01-CLINICAL-ENCOUNTER.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/01-CLINICAL-ENCOUNTER.md
 canonical_path: clinical-medicine/01-CLINICAL-ENCOUNTER.md
-backsource_ids: [proof-backfill:clinical-medicine:01-clinical-encounter]
+backsource_ids: [proof-backfill:clinical-medicine:01-clinical-encounter, git-history:clinical-medicine:01-clinical-encounter]
 concepts: [clinical-encounter, problem-representation, semantic-qualifiers, illness-scripts, hypothesis-driven-gathering]
 root_concepts: [clinical-reasoning]
 index_roles: [guide, root-concept]
@@ -55,6 +58,8 @@ where a real study is named.*
 ---
 
 ## The Big Picture: The Encounter Is an ETL Pipeline, Not a Recording
+
+A physical examination builds on the patient's history and includes observations made during the encounter [@clinical-medicine-source-01].
 
 The novice model is "collect everything, then think." The expert model is a **filter that
 runs while it collects**: a clinician forms candidate hypotheses within the first

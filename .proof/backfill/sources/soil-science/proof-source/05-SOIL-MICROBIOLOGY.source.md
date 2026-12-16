@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SOIL-MICROBIOLOGY.md or promote .proof/backfill/sources/soil-science/proof-source/05-SOIL-MICROBIOLOGY.source.md after review"
 proof_original: "05-SOIL-MICROBIOLOGY.md"
+proof_repair_command: "proof backfill 05-SOIL-MICROBIOLOGY.md --output-source .proof/backfill/sources/soil-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -281,6 +284,10 @@ Two dominant types: ectomycorrhizal (EM) and arbuscular mycorrhizal (AM), with f
 ---
 
 ## Section 4 — Soil Food Web
+
+The soil food web describes feeding relationships among organisms in soil.
+Decomposition and nutrient cycling connect those relationships to plant
+growth [@nrcsSoilBiologyPrimer].
 
 The soil food web is the community of organisms connected through feeding relationships and decomposition.
 

@@ -105,6 +105,8 @@ boundary also needs:
 
 ## rmeta: Metadata Is the Rust Dependency Interface
 
+Rust metadata lets downstream compilation inspect the information it needs about another crate. A separate `.rmeta` output carries metadata without machine code [@rustcMetadata].
+
 | Metadata carries | Why downstream rustc needs it |
 |------------------|-------------------------------|
 | DefIds and DefPathHashes | Stable identity across sessions; see [06](06-HIR-LOWERING-AND-MIDDLE-LEVEL-IDENTITY.md) |

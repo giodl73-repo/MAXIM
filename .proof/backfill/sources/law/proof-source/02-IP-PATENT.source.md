@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-IP-PATENT.md or promote .proof/backfill/sources/law/proof-source/02-IP-PATENT.source.md after review"
 proof_original: "02-IP-PATENT.md"
+proof_repair_command: "proof backfill 02-IP-PATENT.md --output-source .proof/backfill/sources/law/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Big Picture: IP Landscape
+
+A U.S. patent gives its holder the right to exclude others from activities such as making, using, or selling the claimed invention [@law-uspto-patent].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

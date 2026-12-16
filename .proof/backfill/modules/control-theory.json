@@ -39,9 +39,10 @@
       "control-theory/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-control-theory-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-control-theory-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-control-theory-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-control-theory-source-corpus.mdport.json",
+    "mdport_pack_sections": 186,
     "guide_packs": [
       ".mdport/packs/maxim-control-theory-overview.mdport.json",
       ".mdport/packs/maxim-control-theory-pid-classical.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-control-theory-adaptive-control.mdport.json",
       ".mdport/packs/maxim-control-theory-learning-based-control.mdport.json"
     ],
+    "guide_pack_sections": {
+      "control-theory/00-OVERVIEW.md": 12,
+      "control-theory/01-PID-CLASSICAL.md": 21,
+      "control-theory/02-STATE-SPACE.md": 23,
+      "control-theory/03-OPTIMAL-CONTROL.md": 15,
+      "control-theory/04-KALMAN-FILTER.md": 16,
+      "control-theory/05-ROBUST-CONTROL.md": 19,
+      "control-theory/06-NONLINEAR-CONTROL.md": 21,
+      "control-theory/07-MPC.md": 19,
+      "control-theory/08-ADAPTIVE-CONTROL.md": 18,
+      "control-theory/09-LEARNING-BASED-CONTROL.md": 22
+    },
     "fletch_registry": ".fletch/registries/maxim-control-theory-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

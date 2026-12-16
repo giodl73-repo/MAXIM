@@ -58,6 +58,8 @@ conditions every algorithm is secretly solving.
 
 ## The Markov Decision Process
 
+In an MDP, the current state and action determine the conditional distribution of the next state and reward [@sutton-barto-reinforcement].
+
 An MDP is the tuple `(S, A, p, gamma)`:
 
 ```

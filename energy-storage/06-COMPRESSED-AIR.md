@@ -67,6 +67,8 @@ GRAVITY (WEIGHTS):
 
 ## Compressed Air Energy Storage (CAES): Thermodynamics
 
+Compression warms the air, and expansion cools it. Some designs retain compression heat to reheat the air during discharge, while others reject that heat and use an external heat source [@doe-caes-assessment].
+
 ### The Compression Heat Problem
 
 The thermodynamic challenge of CAES is fundamental: compressing air heats it. If that

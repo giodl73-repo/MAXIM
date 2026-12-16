@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Maurice Halbwachs examines how social groups shape what people remember and how they remember it [@social-history-source-08].
+
 Memory studies examines how communities remember (and forget) the past, how commemoration
 works, and the relationship between official history and lived memory. Pierre Nora's concept
 of "lieux de mémoire" (sites of memory) is the paradigmatic formulation. Public history extends

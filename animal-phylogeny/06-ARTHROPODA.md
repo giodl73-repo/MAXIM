@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Arthropods have jointed appendages and an exoskeleton. Growth involves
+molting, when the animal sheds the old exoskeleton
+[@openstaxInvertebratesSummary, §28.6].
+
 ```
 ARTHROPODA — ~1.1 million described species
 = 80–85% of all described animal species

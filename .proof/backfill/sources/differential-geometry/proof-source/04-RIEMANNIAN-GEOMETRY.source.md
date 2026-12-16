@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-RIEMANNIAN-GEOMETRY.md or promote .proof/backfill/sources/differential-geometry/proof-source/04-RIEMANNIAN-GEOMETRY.source.md after review"
 proof_original: "04-RIEMANNIAN-GEOMETRY.md"
+proof_repair_command: "proof backfill 04-RIEMANNIAN-GEOMETRY.md --output-source .proof/backfill/sources/differential-geometry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,10 @@ A Riemannian metric turns a smooth manifold into a metric space with notions of 
 ---
 
 ## The Riemannian Metric
+
+A Riemannian metric gives each tangent space a positive-definite inner
+product that varies smoothly with the base point
+[@leeRiemannianManifolds, Riemannian Metrics].
 
 A **Riemannian metric** g on M is a smooth (0,2) tensor field that is:
 - Symmetric: g(X,Y) = g(Y,X)

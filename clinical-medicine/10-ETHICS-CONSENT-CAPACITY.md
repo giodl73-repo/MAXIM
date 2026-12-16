@@ -50,6 +50,8 @@ dated; standards differ by jurisdiction and culture.*
 
 ## The Big Picture: Ethics Is Constraint Resolution, Not a Rulebook
 
+Assessing decision-making capacity involves checking whether the patient understands the information, appreciates the consequences, can reason about the options, and can communicate a choice [@clinical-medicine-source-10].
+
 The novice model is "follow the ethical rule." The expert model recognizes that the bedside is a
 **multi-constraint problem with no single objective**: four principles that routinely conflict,
 resolved case-by-case by weighing and specification, with **consent** and **capacity** as the

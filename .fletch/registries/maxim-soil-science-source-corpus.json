@@ -4,7 +4,7 @@
   "registry_id": "maxim-soil-science-source-corpus",
   "fletches": [
     {
-      "id": "maxim.soil-science.source-corpus.pebble",
+      "id": "maxim.soil-science.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-soil-science-source-corpus",
+          "to": "maxim.soil-science.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-source-corpus.json",
             "module": "soil-science",
+            "guide": "soil-science/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.soil-science.soil-formation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "soil-science",
+            "guide": "soil-science/01-SOIL-FORMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.soil-science.soil-horizons.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "soil-science",
+            "guide": "soil-science/02-SOIL-HORIZONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.soil-science.texture-structure.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "soil-science",
+            "guide": "soil-science/03-TEXTURE-STRUCTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.soil-science.soil-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "soil-science",
+            "guide": "soil-science/04-SOIL-CHEMISTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.soil-science.soil-microbiology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "soil-science",
+            "guide": "soil-science/05-SOIL-MICROBIOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.soil-science.nutrient-cycling.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "soil-science",
+            "guide": "soil-science/06-NUTRIENT-CYCLING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.soil-science.soil-water.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "soil-science",
+            "guide": "soil-science/07-SOIL-WATER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.soil-science.erosion-degradation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "soil-science",
+            "guide": "soil-science/08-EROSION-DEGRADATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.soil-science.soil-management.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "soil-science",
+            "guide": "soil-science/09-SOIL-MANAGEMENT.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "soil-science",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.source-corpus.pebble",
+          "to": "maxim.soil-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "soil-science",
             "guide": "soil-science/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.soil-science.overview.pebble",
+      "id": "maxim.soil-science.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.overview.view",
+          "to": "maxim.soil-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "soil-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.soil-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-overview.json",
-            "module": "soil-science",
+            "guide": "soil-science/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-soil-science-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.source-corpus.pebble",
+          "to": "maxim.soil-science.soil-formation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "soil-science",
             "guide": "soil-science/01-SOIL-FORMATION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.soil-science.soil-formation.pebble",
+      "id": "maxim.soil-science.soil-formation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.soil-formation.view",
+          "to": "maxim.soil-science.soil-formation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "soil-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.soil-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-soil-formation.json",
-            "module": "soil-science",
+            "guide": "soil-science/01-SOIL-FORMATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-soil-science-soil-formation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.source-corpus.pebble",
+          "to": "maxim.soil-science.soil-horizons.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "soil-science",
             "guide": "soil-science/02-SOIL-HORIZONS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.soil-science.soil-horizons.pebble",
+      "id": "maxim.soil-science.soil-horizons.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.soil-horizons.view",
+          "to": "maxim.soil-science.soil-horizons.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "soil-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.soil-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-soil-horizons.json",
-            "module": "soil-science",
+            "guide": "soil-science/02-SOIL-HORIZONS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-soil-science-soil-horizons.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.source-corpus.pebble",
+          "to": "maxim.soil-science.texture-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "soil-science",
             "guide": "soil-science/03-TEXTURE-STRUCTURE.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.soil-science.texture-structure.pebble",
+      "id": "maxim.soil-science.texture-structure.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.texture-structure.view",
+          "to": "maxim.soil-science.texture-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "soil-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.soil-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-texture-structure.json",
-            "module": "soil-science",
+            "guide": "soil-science/03-TEXTURE-STRUCTURE.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-soil-science-texture-structure.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.source-corpus.pebble",
+          "to": "maxim.soil-science.soil-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "soil-science",
             "guide": "soil-science/04-SOIL-CHEMISTRY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.soil-science.soil-chemistry.pebble",
+      "id": "maxim.soil-science.soil-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.soil-chemistry.view",
+          "to": "maxim.soil-science.soil-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "soil-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.soil-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-soil-chemistry.json",
-            "module": "soil-science",
+            "guide": "soil-science/04-SOIL-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-soil-science-soil-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.source-corpus.pebble",
+          "to": "maxim.soil-science.soil-microbiology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "soil-science",
             "guide": "soil-science/05-SOIL-MICROBIOLOGY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.soil-science.soil-microbiology.pebble",
+      "id": "maxim.soil-science.soil-microbiology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.soil-microbiology.view",
+          "to": "maxim.soil-science.soil-microbiology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "soil-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.soil-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-soil-microbiology.json",
-            "module": "soil-science",
+            "guide": "soil-science/05-SOIL-MICROBIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-soil-science-soil-microbiology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.source-corpus.pebble",
+          "to": "maxim.soil-science.nutrient-cycling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "soil-science",
             "guide": "soil-science/06-NUTRIENT-CYCLING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.soil-science.nutrient-cycling.pebble",
+      "id": "maxim.soil-science.nutrient-cycling.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.nutrient-cycling.view",
+          "to": "maxim.soil-science.nutrient-cycling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "soil-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.soil-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-nutrient-cycling.json",
-            "module": "soil-science",
+            "guide": "soil-science/06-NUTRIENT-CYCLING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-soil-science-nutrient-cycling.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.source-corpus.pebble",
+          "to": "maxim.soil-science.soil-water.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "soil-science",
             "guide": "soil-science/07-SOIL-WATER.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.soil-science.soil-water.pebble",
+      "id": "maxim.soil-science.soil-water.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.soil-water.view",
+          "to": "maxim.soil-science.soil-water.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "soil-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.soil-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-soil-water.json",
-            "module": "soil-science",
+            "guide": "soil-science/07-SOIL-WATER.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-soil-science-soil-water.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.source-corpus.pebble",
+          "to": "maxim.soil-science.erosion-degradation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "soil-science",
             "guide": "soil-science/08-EROSION-DEGRADATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.soil-science.erosion-degradation.pebble",
+      "id": "maxim.soil-science.erosion-degradation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.erosion-degradation.view",
+          "to": "maxim.soil-science.erosion-degradation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "soil-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.soil-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-erosion-degradation.json",
-            "module": "soil-science",
+            "guide": "soil-science/08-EROSION-DEGRADATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-soil-science-erosion-degradation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.source-corpus.pebble",
+          "to": "maxim.soil-science.soil-management.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "soil-science",
             "guide": "soil-science/09-SOIL-MANAGEMENT.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.soil-science.soil-management.pebble",
+      "id": "maxim.soil-science.soil-management.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.soil-science.soil-management.view",
+          "to": "maxim.soil-science.soil-management.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "soil-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.soil-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-soil-science-soil-management.json",
-            "module": "soil-science",
+            "guide": "soil-science/09-SOIL-MANAGEMENT.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-soil-science-soil-management.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

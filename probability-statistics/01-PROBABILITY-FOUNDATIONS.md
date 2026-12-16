@@ -101,7 +101,9 @@ A sigma-algebra (sigma-field) F on Omega is a collection of subsets satisfying:
 
 ## The Kolmogorov Axioms
 
-A probability measure P: F -> [0,1] satisfies:
+A probability measure on a sigma-algebra satisfies the following axioms.
+The additivity condition applies to any countable family of pairwise
+disjoint events [@hajekProbability, §1].
 
 ```
   K1.  P(A) >= 0                for all A in F          (non-negativity)

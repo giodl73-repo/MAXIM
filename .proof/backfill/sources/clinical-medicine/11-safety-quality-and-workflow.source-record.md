@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/clinical-medicine/11-safety-quality-and-workflow.source-record.md
 canonical_path: .proof/backfill/sources/clinical-medicine/11-safety-quality-and-workflow.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:clinical-medicine:11-safety-quality-and-workflow]
 concepts: [patient-safety, swiss-cheese-model, just-culture, donabedian, pdsa, diagnostic-safety]
 root_concepts: [systems-based-practice]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `8` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

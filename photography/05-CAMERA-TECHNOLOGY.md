@@ -45,6 +45,10 @@ CAMERA TECHNOLOGY EVOLUTION:
 
 ## Single-Lens Reflex (SLR) Mechanism
 
+In a traditional SLR, the reflex mirror sends light from the taking lens to
+the optical finder before exposure. The Nikon F is a documented example
+with an eye-level pentaprism and a quick-return mirror [@nikonFChronicle].
+
 The SLR was the dominant serious camera format from ~1960 to ~2015.
 
 ```

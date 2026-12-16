@@ -198,6 +198,11 @@ FINFET SCALING LIMITS:
 
 ## GAA Nanosheet Transistors
 
+In a gate-all-around nanosheet transistor, the gate surrounds each
+channel sheet. This gives the gate more electrostatic control over
+short channels than a fin geometry, where the gate covers three sides
+[@imecNanosheetScaling].
+
 ```
 GAA (GATE-ALL-AROUND) NANOSHEET TRANSISTORS
 

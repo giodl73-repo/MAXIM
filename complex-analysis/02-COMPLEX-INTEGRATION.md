@@ -196,6 +196,8 @@ Differentiating the Cauchy integral formula n times under the integral sign (jus
 
 ## Cauchy Inequality and Liouville's Theorem
 
+For an entire function bounded everywhere by M, Cauchy’s derivative estimate at any center gives a bound M/R for its first derivative. Letting the radius R grow forces the derivative to vanish [@dlmfComplexVariables].
+
 From the derivative formula, C = {|z − z₀| = r}:
 
     |f^(n)(z₀)| ≤ (n! / rⁿ) · max_{|z−z₀|=r} |f(z)|     (Cauchy's inequality)

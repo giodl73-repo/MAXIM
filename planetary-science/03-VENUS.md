@@ -47,6 +47,8 @@ Venus is Earth's twin by mass and size but has diverged into a hellscape: 737 K 
 
 ## The Atmosphere: Structure
 
+Venus has a dense atmosphere dominated by carbon dioxide and clouds that contain sulfuric acid droplets [@planet-nasa-venus].
+
 ```
 VENUS ATMOSPHERIC STRUCTURE
 ============================

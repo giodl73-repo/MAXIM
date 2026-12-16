@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 100,
+      "line": 105,
       "heading_context": "## The Three Paradigms on One Axis",
       "confidence": "candidate",
       "text": "                     \"How do subproblems relate, and how do I assemble the answer?\"\n\n  DISJOINT subproblems          OVERLAPPING subproblems          NO subproblems —\n  solved INDEPENDENTLY          REUSED across the tree           one GREEDY choice\n  then COMBINED                 (memoize / tabulate)             commits the rest\n        |                              |                                |\n        v                              v                                v\n  +--------------+              +--------------+                 +--------------+\n  | DIVIDE &     |              | DYNAMIC      |                 | GREEDY       |\n  | CONQUER (03) |              | PROGRAMMING  |                 | (05)         |\n  |              |              | (04)         |                 |              |\n  | mergesort    |              | edit distance|                 | Huffman      |\n  | quicksort    |              | knapsack     |                 | activity sel.|\n  |FFT, Karatsuba|              | matrix chain |                 | Kruskal/Prim*|\n  | Strassen     |              | LCS, LIS     |                 | Dijkstra*    |\n  +--------------+              +--------------+                 +--------------+\n        |                              |                                |\n  recursion tree                DAG of subproblems              proven by exchange\n  has DISTINCT nodes            has SHARED nodes                argument or matroid\n  => recurrence T(n)            => #states x work/state         => greedy-stays-ahead\n\n  * Kruskal/Prim/Dijkstra are greedy algorithms that live in graph-algorithms/\n    — listed here only to place them on the axis.",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 245,
+      "line": 250,
       "heading_context": "## How To Read This Directory",
       "confidence": "candidate",
       "text": "  Start ->  00 OVERVIEW (this file)        the map and the two axes\n            |\n            v\n  Tools ->  01 ANALYSIS                     the language of every bound\n            |\n            v\n  Case   -> 02 SORTING & SEARCHING          the canonical worked domain + lower bound\n            |\n            +--> 03 DIVIDE & CONQUER  ---+\n            +--> 04 DYNAMIC PROGRAMMING  +--  the three paradigms (read together)\n            +--> 05 GREEDY            ---+\n            |\n            v\n  Engines-> 06 DATA STRUCTURES             make the bounds achievable\n            07 UNION-FIND & AMORTIZED      the alpha(n) masterpiece + potential method\n            |\n            v\n  Domain -> 08 STRINGS                      one rich combinatorial specialty\n            |\n            v\n  Limit  -> 09 COMPLEXITY & NP              what is and isn't reachable",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "chart_like",
-      "line": 304,
+      "line": 309,
       "heading_context": "### \"Quicksort is O(n log n)\" — incomplete",
       "confidence": "candidate",
       "text": "### \"Hash tables are O(1)\" — only amortized expected",

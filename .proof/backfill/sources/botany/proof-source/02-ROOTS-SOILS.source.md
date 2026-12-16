@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ROOTS-SOILS.md or promote .proof/backfill/sources/botany/proof-source/02-ROOTS-SOILS.source.md after review"
 proof_original: "02-ROOTS-SOILS.md"
+proof_repair_command: "proof backfill 02-ROOTS-SOILS.md --output-source .proof/backfill/sources/botany/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -126,6 +129,8 @@ Maturation Zone
 ---
 
 ## Root Hairs
+
+Root hairs are extensions of epidermal cells that increase the surface area available to absorb water and minerals [@openstaxPlantRoots].
 
 Root hairs are the primary interface between plant and soil solution. They are single-cell extensions of epidermal cells — not separate cells.
 

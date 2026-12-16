@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-MULTI-SERVICE-DISTRIBUTED-APPLICATION.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/13-MULTI-SERVICE-DISTRIBUTED-APPLICATION.source.md after review"
 proof_original: "13-MULTI-SERVICE-DISTRIBUTED-APPLICATION.md"
+proof_repair_command: "proof backfill 13-MULTI-SERVICE-DISTRIBUTED-APPLICATION.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/13-MULTI-SERVICE-DISTRIBUTED-APPLICATION.md
 canonical_path: rust-application-blueprints/13-MULTI-SERVICE-DISTRIBUTED-APPLICATION.md
-backsource_ids: [proof-backfill:rust-application-blueprints:13-multi-service-distributed-application]
+backsource_ids: [proof-backfill:rust-application-blueprints:13-multi-service-distributed-application, git-history:rust-application-blueprints:13-multi-service-distributed-application]
 concepts: [distributed application, service boundary, data ownership, consistency, resilience, contract testing, independent deployment]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -108,6 +111,8 @@ same records, the architectural owner is unresolved. Read replicas or analytical
 copies are acceptable only with explicit lag and mutation restrictions.
 
 ## Failure, Consistency, and Coordination
+
+Retries at several layers can multiply requests to an overloaded dependency. Assign responsibility for retries at a specific boundary and check it against the request's end-to-end deadline [@brooker2019retries].
 
 | Mechanism | Use | Constraint |
 |-----------|-----|------------|

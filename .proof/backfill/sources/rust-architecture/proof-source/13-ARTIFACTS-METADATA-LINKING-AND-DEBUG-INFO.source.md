@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-ARTIFACTS-METADATA-LINKING-AND-DEBUG-INFO.md or promote .proof/backfill/sources/rust-architecture/proof-source/13-ARTIFACTS-METADATA-LINKING-AND-DEBUG-INFO.source.md after review"
 proof_original: "13-ARTIFACTS-METADATA-LINKING-AND-DEBUG-INFO.md"
+proof_repair_command: "proof backfill 13-ARTIFACTS-METADATA-LINKING-AND-DEBUG-INFO.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/13-ARTIFACTS-METADATA-LINKING-AND-DEBUG-INFO.md
 canonical_path: rust-architecture/13-ARTIFACTS-METADATA-LINKING-AND-DEBUG-INFO.md
-backsource_ids: [proof-backfill:rust-architecture:13-artifacts-metadata-linking]
+backsource_ids: [proof-backfill:rust-architecture:13-artifacts-metadata-linking, git-history:rust-architecture:13-artifacts-metadata-linking]
 concepts: [crate types, rlib, rmeta, dylib, staticlib, cdylib, linking, debug info]
 root_concepts: [rust artifacts]
 index_roles: [guide, root-concept]
@@ -110,6 +113,8 @@ boundary also needs:
 ---
 
 ## rmeta: Metadata Is the Rust Dependency Interface
+
+Rust metadata lets downstream compilation inspect the information it needs about another crate. A separate `.rmeta` output carries metadata without machine code [@rustcMetadata].
 
 | Metadata carries | Why downstream rustc needs it |
 |------------------|-------------------------------|

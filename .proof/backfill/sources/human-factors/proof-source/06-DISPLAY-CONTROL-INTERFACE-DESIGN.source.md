@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-DISPLAY-CONTROL-INTERFACE-DESIGN.md or promote .proof/backfill/sources/human-factors/proof-source/06-DISPLAY-CONTROL-INTERFACE-DESIGN.source.md after review"
 proof_original: "06-DISPLAY-CONTROL-INTERFACE-DESIGN.md"
+proof_repair_command: "proof backfill 06-DISPLAY-CONTROL-INTERFACE-DESIGN.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/06-DISPLAY-CONTROL-INTERFACE-DESIGN.md
 canonical_path: human-factors/06-DISPLAY-CONTROL-INTERFACE-DESIGN.md
-backsource_ids: [proof-backfill:human-factors:06-display-control-interface-design]
+backsource_ids: [proof-backfill:human-factors:06-display-control-interface-design, git-history:human-factors:06-display-control-interface-design]
 concepts: [display-control-compatibility, population-stereotypes, coding-redundancy, alarm-philosophy, ecological-interface-design, control-room-layout, mode-visibility]
 root_concepts: [display-control-interface-design]
 index_roles: [guide, root-concept]
@@ -108,6 +111,8 @@ EID → layout → the HCI seam, then a worked case and the reader aids.
 ---
 
 ## 1. Compatibility — Making the Right Action Obvious
+
+FAA guidance treats controls, displays, system behavior, and integration as related parts of flightcrew interface design and evaluation [@faa-flightcrew-installed-systems].
 
 **Compatibility** is the degree to which the relationship between a display (or a control)
 and its effect matches the operator's expectation. High compatibility means faster, more

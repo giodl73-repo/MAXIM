@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-20TH-CENTURY-WORLD.md or promote .proof/backfill/sources/writers-poets/proof-source/08-20TH-CENTURY-WORLD.source.md after review"
 proof_original: "08-20TH-CENTURY-WORLD.md"
+proof_repair_command: "proof backfill 08-20TH-CENTURY-WORLD.md --output-source .proof/backfill/sources/writers-poets/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 20th-Century World Literature — Borges, García Márquez, Camus, Beckett, Nabokov, Sartre
 
 ## The Global Novel
+
+Gabriel García Márquez published *One Hundred Years of Solitude* in 1967 [@writers-poets-source-08].
 
 By the mid-20th century, the modernist experiment had been absorbed and was being used, challenged, and reinvented by writers working outside the Western European mainstream. The center of literary gravity shifted:
 

@@ -252,6 +252,10 @@ tRNA: ~80 nt, cloverleaf secondary structure, L-shaped tertiary
 
 ## Protein Structure
 
+Many proteins act as enzymes. An enzyme can accelerate a reaction by
+lowering the activation energy needed to reach the transition state
+[@openstaxBioEnzymes].
+
 ### Four Levels
 
 ```

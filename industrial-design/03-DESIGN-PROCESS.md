@@ -57,6 +57,8 @@ BRIDGE TO AGILE:
 
 ## Phase 1: Discover -- Understand Before Solving
 
+In the Double Diamond, Discover widens inquiry to learn about people affected by the problem. Define uses those findings to frame the challenge [@design-council-double-diamond].
+
 ### The Fundamental Rule
 
 The design process begins with the explicit assumption that you do not know what the problem is. The brief you receive is a hypothesis, not a specification.

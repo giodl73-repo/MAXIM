@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-20TH-CENTURY-PURE.md or promote .proof/backfill/sources/mathematicians-logicians/proof-source/07-20TH-CENTURY-PURE.source.md after review"
 proof_original: "07-20TH-CENTURY-PURE.md"
+proof_repair_command: "proof backfill 07-20TH-CENTURY-PURE.md --output-source .proof/backfill/sources/mathematicians-logicians/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ KEY THEME: "Pure" math that physics needed
 ---
 
 ## G.H. Hardy (1877–1947)
+
+Hardy’s long collaboration with J. E. Littlewood included work in analytic number theory [@mathbio-hardy].
 
 ### Who He Was
 

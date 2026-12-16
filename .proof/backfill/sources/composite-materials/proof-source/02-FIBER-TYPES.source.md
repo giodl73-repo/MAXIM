@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-FIBER-TYPES.md or promote .proof/backfill/sources/composite-materials/proof-source/02-FIBER-TYPES.source.md after review"
 proof_original: "02-FIBER-TYPES.md"
+proof_repair_command: "proof backfill 02-FIBER-TYPES.md --output-source .proof/backfill/sources/composite-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -353,6 +356,8 @@ The compression failure mechanism:
 ---
 
 ## Fiber Property Comparison
+
+Several reinforcement families are used in aircraft composites. The FAA’s manufacturing quality guidance explicitly identifies carbon, boron, aramid, and glass fibers in reinforced polymer structures [@faa-composite-quality].
 
 | Property | CF (IM) | E-glass | S-glass | Kevlar 49 | Flax |
 |----------|---------|---------|---------|-----------|------|

@@ -4,7 +4,7 @@
   "registry_id": "maxim-nutrition-source-corpus",
   "fletches": [
     {
-      "id": "maxim.nutrition.source-corpus.pebble",
+      "id": "maxim.nutrition.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-nutrition-source-corpus",
+          "to": "maxim.nutrition.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-source-corpus.json",
             "module": "nutrition",
+            "guide": "nutrition/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nutrition.carbohydrates.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nutrition",
+            "guide": "nutrition/01-CARBOHYDRATES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nutrition.proteins.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nutrition",
+            "guide": "nutrition/02-PROTEINS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nutrition.fats.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nutrition",
+            "guide": "nutrition/03-FATS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nutrition.vitamins.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nutrition",
+            "guide": "nutrition/04-VITAMINS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nutrition.minerals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nutrition",
+            "guide": "nutrition/05-MINERALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nutrition.metabolism-energy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nutrition",
+            "guide": "nutrition/06-METABOLISM-ENERGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nutrition.gut-microbiome.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nutrition",
+            "guide": "nutrition/07-GUT-MICROBIOME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nutrition.dietary-patterns.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nutrition",
+            "guide": "nutrition/08-DIETARY-PATTERNS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nutrition.public-health-nutrition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nutrition",
+            "guide": "nutrition/09-PUBLIC-HEALTH-NUTRITION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "nutrition",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.source-corpus.pebble",
+          "to": "maxim.nutrition.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nutrition",
             "guide": "nutrition/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.nutrition.overview.pebble",
+      "id": "maxim.nutrition.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.overview.view",
+          "to": "maxim.nutrition.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nutrition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nutrition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-overview.json",
-            "module": "nutrition",
+            "guide": "nutrition/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nutrition-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.source-corpus.pebble",
+          "to": "maxim.nutrition.carbohydrates.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nutrition",
             "guide": "nutrition/01-CARBOHYDRATES.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.nutrition.carbohydrates.pebble",
+      "id": "maxim.nutrition.carbohydrates.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.carbohydrates.view",
+          "to": "maxim.nutrition.carbohydrates.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nutrition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nutrition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-carbohydrates.json",
-            "module": "nutrition",
+            "guide": "nutrition/01-CARBOHYDRATES.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nutrition-carbohydrates.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.source-corpus.pebble",
+          "to": "maxim.nutrition.proteins.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nutrition",
             "guide": "nutrition/02-PROTEINS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.nutrition.proteins.pebble",
+      "id": "maxim.nutrition.proteins.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.proteins.view",
+          "to": "maxim.nutrition.proteins.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nutrition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nutrition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-proteins.json",
-            "module": "nutrition",
+            "guide": "nutrition/02-PROTEINS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nutrition-proteins.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.source-corpus.pebble",
+          "to": "maxim.nutrition.fats.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nutrition",
             "guide": "nutrition/03-FATS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.nutrition.fats.pebble",
+      "id": "maxim.nutrition.fats.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.fats.view",
+          "to": "maxim.nutrition.fats.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nutrition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nutrition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-fats.json",
-            "module": "nutrition",
+            "guide": "nutrition/03-FATS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nutrition-fats.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.source-corpus.pebble",
+          "to": "maxim.nutrition.vitamins.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nutrition",
             "guide": "nutrition/04-VITAMINS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.nutrition.vitamins.pebble",
+      "id": "maxim.nutrition.vitamins.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.vitamins.view",
+          "to": "maxim.nutrition.vitamins.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nutrition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nutrition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-vitamins.json",
-            "module": "nutrition",
+            "guide": "nutrition/04-VITAMINS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nutrition-vitamins.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.source-corpus.pebble",
+          "to": "maxim.nutrition.minerals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nutrition",
             "guide": "nutrition/05-MINERALS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.nutrition.minerals.pebble",
+      "id": "maxim.nutrition.minerals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.minerals.view",
+          "to": "maxim.nutrition.minerals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nutrition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nutrition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-minerals.json",
-            "module": "nutrition",
+            "guide": "nutrition/05-MINERALS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nutrition-minerals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.source-corpus.pebble",
+          "to": "maxim.nutrition.metabolism-energy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nutrition",
             "guide": "nutrition/06-METABOLISM-ENERGY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.nutrition.metabolism-energy.pebble",
+      "id": "maxim.nutrition.metabolism-energy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.metabolism-energy.view",
+          "to": "maxim.nutrition.metabolism-energy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nutrition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nutrition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-metabolism-energy.json",
-            "module": "nutrition",
+            "guide": "nutrition/06-METABOLISM-ENERGY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nutrition-metabolism-energy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.source-corpus.pebble",
+          "to": "maxim.nutrition.gut-microbiome.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nutrition",
             "guide": "nutrition/07-GUT-MICROBIOME.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.nutrition.gut-microbiome.pebble",
+      "id": "maxim.nutrition.gut-microbiome.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.gut-microbiome.view",
+          "to": "maxim.nutrition.gut-microbiome.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nutrition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nutrition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-gut-microbiome.json",
-            "module": "nutrition",
+            "guide": "nutrition/07-GUT-MICROBIOME.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nutrition-gut-microbiome.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.source-corpus.pebble",
+          "to": "maxim.nutrition.dietary-patterns.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nutrition",
             "guide": "nutrition/08-DIETARY-PATTERNS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.nutrition.dietary-patterns.pebble",
+      "id": "maxim.nutrition.dietary-patterns.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.dietary-patterns.view",
+          "to": "maxim.nutrition.dietary-patterns.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nutrition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nutrition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-dietary-patterns.json",
-            "module": "nutrition",
+            "guide": "nutrition/08-DIETARY-PATTERNS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nutrition-dietary-patterns.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.source-corpus.pebble",
+          "to": "maxim.nutrition.public-health-nutrition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nutrition",
             "guide": "nutrition/09-PUBLIC-HEALTH-NUTRITION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.nutrition.public-health-nutrition.pebble",
+      "id": "maxim.nutrition.public-health-nutrition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nutrition.public-health-nutrition.view",
+          "to": "maxim.nutrition.public-health-nutrition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nutrition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nutrition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nutrition-public-health-nutrition.json",
-            "module": "nutrition",
+            "guide": "nutrition/09-PUBLIC-HEALTH-NUTRITION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nutrition-public-health-nutrition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

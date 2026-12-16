@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-BIOMOLECULES.md or promote .proof/backfill/sources/biochemistry/proof-source/01-BIOMOLECULES.source.md after review"
 proof_original: "01-BIOMOLECULES.md"
+proof_repair_command: "proof backfill 01-BIOMOLECULES.md --output-source .proof/backfill/sources/biochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ breaks). That single bidirectional rule covers digestion, synthesis, and turnove
 ---
 
 ## Water and pH — The Substrate Layer
+
+Buffers limit changes in pH by taking up or releasing hydrogen ions as conditions change [@openstax-bio2e-2-2-water].
 
 Water is not a passive background; it is an active component of every reaction. A
 software analogy: water is the **runtime environment** — its properties determine

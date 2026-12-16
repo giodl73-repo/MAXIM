@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SUPPLY-SYSTEMS.md or promote .proof/backfill/sources/plumbing/proof-source/04-SUPPLY-SYSTEMS.source.md after review"
 proof_original: "04-SUPPLY-SYSTEMS.md"
+proof_repair_command: "proof backfill 04-SUPPLY-SYSTEMS.md --output-source .proof/backfill/sources/plumbing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Supply Systems
 
 ## Pressure, Water Heaters, Hammer, Recirculation, Anti-Scald
+
+Backflow protection at cross-connections helps keep water from nonpotable systems out of the potable supply [@plumbing-source-04].
 
 ## The Big Picture
 

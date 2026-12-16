@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+James Naismith invented basketball in 1891 while teaching at the institution now known as Springfield College [@sports-history-source-05].
+
 ```
 +------------------------------------------------------------------+
 |                  MAJOR TEAM SPORT HISTORIES                      |

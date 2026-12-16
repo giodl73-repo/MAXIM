@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 152,
+      "line": 154,
       "heading_context": "## Existence, Uniqueness, and the Flow",
       "confidence": "candidate",
       "text": "   CONSEQUENCE 1: trajectories cannot cross.\n     Two distinct trajectories never intersect in phase space.\n     (If they did, the crossing point would have two futures -> non-unique.)\n     => phase portraits are foliations; this is WHY 2D rules out chaos.\n\n   CONSEQUENCE 2: the flow phi_t is a one-parameter group.\n     phi_t(x_0) = state at time t starting from x_0\n     phi_0 = identity,   phi_{t+s} = phi_t o phi_s,   phi_{-t} = (phi_t)^{-1}\n     A smooth, invertible, time-shiftable family of maps.",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 172,
+      "line": 174,
       "heading_context": "## The Dimension Hierarchy (the single most useful fact)",
       "confidence": "candidate",
       "text": "   FLOW DIMENSION   WHAT CAN HAPPEN                 WHY\n   --------------   ---------------                 ---\n   n = 1            monotone -> fixed point         x' = f(x) on a line;\n                    NO oscillation, NO overshoot    x can only move one way\n                                                    between zeros of f\n\n   n = 2            fixed points + LIMIT CYCLES     trajectories can't cross\n                    NO chaos                        (Poincare-Bendixson, Ch. 04)\n                                                    -> trapped orbits must be\n                                                    periodic\n\n   n >= 3           CHAOS possible                  enough room for trajectories\n                    strange attractors             to stretch + fold without\n                    (Lorenz needs exactly 3)       self-intersecting\n\n   DISCRETE MAPS    chaos at ANY dimension          F need not be invertible;\n                    1D logistic map is chaotic      no \"can't cross\" constraint",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 193,
+      "line": 195,
       "heading_context": "## The Dimension Hierarchy (the single most useful fact)",
       "confidence": "candidate",
       "text": "reason (Jordan curve theorem + no-crossing); only 3D+ flows and maps of any dimension can be",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 202,
+      "line": 204,
       "heading_context": "## Conservative vs Dissipative",
       "confidence": "candidate",
       "text": "   Take a blob of initial conditions. Track its volume V(t) under the flow.\n   Divergence theorem:  dV/dt = integral of (div f) over the blob.\n\n   div f = 0   everywhere   ->  CONSERVATIVE (volume-preserving)\n                                Hamiltonian systems, frictionless mechanics\n                                NO attractors; centers, tori, KAM\n                                Liouville's theorem (stat-mech!)\n\n   div f < 0   on average   ->  DISSIPATIVE (volume-contracting)\n                                friction, resistance, real engineering\n                                attractors EXIST; volume -> 0 onto them\n                                strange attractors live here (Lorenz: div f = -(sigma+1+b))",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 226,
+      "line": 228,
       "heading_context": "## How the Chapters Fit Together",
       "confidence": "candidate",
       "text": "   01 FLOWS & FIXED POINTS  -- the objects: vector fields, fixed pts, 1D lines\n        |\n        v\n   02 STABILITY             -- linearize: Jacobian eigenvalues, 2D zoo, Lyapunov\n        |\n        +--> 03 BIFURCATIONS -- how stability CHANGES with a parameter (normal forms)\n        |\n        v\n   04 LIMIT CYCLES          -- genuine nonlinear oscillation; Poincare-Bendixson caps 2D\n        |\n        v   (cross the dimension-3 threshold)\n   05 CHAOS                 -- logistic map, Feigenbaum, Lyapunov exponents, SDIC\n        |\n        +--> 06 STRANGE ATTRACTORS -- Lorenz, Rossler; the geometry of chaos\n        |         |\n        |         v\n        +--> 07 FRACTALS    -- the geometry itself: dimension, Mandelbrot, IFS\n        |\n        v\n   08 DISCRETE MAPS         -- the map theory in full: symbolic dynamics, Henon\n        |\n        v\n   09 APPLICATIONS          -- synchronization, networks, gradient flows (ML), chaos control",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "chart_like",
-      "line": 297,
+      "line": 299,
       "heading_context": "### \"Chaos = randomness?\"",
       "confidence": "candidate",
       "text": "### \"Can a 2D system be chaotic?\"",

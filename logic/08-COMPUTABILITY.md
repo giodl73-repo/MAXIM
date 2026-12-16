@@ -75,6 +75,11 @@ The foundational identification:
 
 ## The Halting Problem
 
+The problem asks for a single algorithm that takes a machine and its
+input and always decides whether that machine will eventually stop.
+The undecidability result concerns this general decision problem
+[@sepComputabilityComplexity].
+
 ```
   HALTING PROBLEM:
   Given a Turing machine M and input w, does M halt on w?

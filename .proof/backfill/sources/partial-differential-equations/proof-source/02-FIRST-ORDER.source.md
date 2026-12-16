@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-FIRST-ORDER.md or promote .proof/backfill/sources/partial-differential-equations/proof-source/02-FIRST-ORDER.source.md after review"
 proof_original: "02-FIRST-ORDER.md"
+proof_repair_command: "proof backfill 02-FIRST-ORDER.md --output-source .proof/backfill/sources/partial-differential-equations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ to a solved one.
 ---
 
 ## Linear First-Order PDEs: Transport Equation
+
+For constant speed c, the transport equation carries the initial profile along the lines x − ct = constant without changing its shape [@pde-ivrii-transport].
 
 The simplest first-order PDE:
 

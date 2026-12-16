@@ -40,9 +40,10 @@
       "human-biology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-human-biology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-human-biology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-human-biology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-human-biology-source-corpus.mdport.json",
+    "mdport_pack_sections": 241,
     "guide_packs": [
       ".mdport/packs/maxim-human-biology-overview.mdport.json",
       ".mdport/packs/maxim-human-biology-musculoskeletal.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-human-biology-reproductive.mdport.json",
       ".mdport/packs/maxim-human-biology-integumentary.mdport.json"
     ],
+    "guide_pack_sections": {
+      "human-biology/00-OVERVIEW.md": 16,
+      "human-biology/01-MUSCULOSKELETAL.md": 21,
+      "human-biology/02-CARDIOVASCULAR.md": 21,
+      "human-biology/03-RESPIRATORY.md": 22,
+      "human-biology/04-NERVOUS-SYSTEM.md": 21,
+      "human-biology/05-ENDOCRINE.md": 25,
+      "human-biology/06-IMMUNE.md": 25,
+      "human-biology/07-DIGESTIVE.md": 25,
+      "human-biology/08-RENAL.md": 24,
+      "human-biology/09-REPRODUCTIVE.md": 19,
+      "human-biology/10-INTEGUMENTARY.md": 22
+    },
     "fletch_registry": ".fletch/registries/maxim-human-biology-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

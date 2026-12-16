@@ -52,6 +52,8 @@ updated: null
 
 ## The Form: What Makes Comics Comics
 
+Will Eisner uses sequential art as a framework for studying how artists arrange images and words. His guide discusses how frames, timing, and the relationship between image and text shape graphic storytelling [@eisner-sequential-art].
+
 The question "what is a comic?" has more substance than it appears.
 
 ```

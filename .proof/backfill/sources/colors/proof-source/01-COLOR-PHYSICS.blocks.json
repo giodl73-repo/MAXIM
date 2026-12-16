@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 221,
+      "line": 223,
       "heading_context": "## Mechanism 3: Blackbody Radiation and Emission",
       "confidence": "candidate",
       "text": "PLANCK'S LAW:\n  B(λ, T) = (2hc²/λ⁵) × 1/(exp(hc/λkT) − 1)\n  Spectral radiance as function of wavelength and temperature\n\n  → Every object above 0 K emits thermal radiation\n  → Peak wavelength: Wien's Law: λ_max = 2898 μm·K / T\n\nTEMPERATURE AND COLOR:\n+----------+------------------+-------------------------------+\n| TEMP (K) | PEAK λ           | APPEARANCE                    |\n+----------+------------------+-------------------------------+\n| 800 K    | ~3600 nm (IR)    | Dull red glow (barely visible)|\n| 1000 K   | ~2900 nm         | Red (dim)                     |\n| 2700 K   | ~1070 nm         | Warm white (tungsten bulb)    |\n| 3500 K   | ~830 nm          | Warm white (halogen)          |\n| 5500 K   | ~530 nm          | Daylight (noon)               |\n| 6500 K   | ~445 nm          | Cool/overcast daylight        |\n| 10,000 K | ~290 nm (UV)     | Blue-white (hot star)         |\n| 30,000 K | ~97 nm (far UV)  | Blue supergiant star          |\n+----------+------------------+-------------------------------+\n\n\"COLOR TEMPERATURE\" — COUNTERINTUITIVE NAMING:\n  Higher Kelvin = bluer/cooler looking to humans\n  Lower Kelvin = redder/warmer looking to humans\n  The PHYSICAL temperature is higher for blue;\n  the AESTHETIC association of warm colors (fire) is opposite.\n  → Always specify which \"warm/cool\" you mean: temperature or aesthetics\n\nCORRELATED COLOR TEMPERATURE (CCT):\n  Non-blackbody sources (LEDs, fluorescent) assigned \"equivalent blackbody T\"\n  CCT 2700K = \"warm white LED\" (same hue as tungsten)\n  CCT 6500K = \"daylight LED\" (same hue as overcast sky)\n  CCT doesn't describe full spectrum — Color Rendering Index (CRI) does\n\nFLUORESCENCE:\n  Absorb high-energy photon (UV or short visible)\n  Re-emit lower-energy photon (longer wavelength, visible)\n  Stokes shift = energy difference (lost to heat/vibration)\n  → Optical brighteners in laundry detergent: absorb UV → emit blue\n    → Shirt appears \"whiter than white\" under UV-containing daylight\n  → Fluorescent minerals, highlighter inks, fluorescent pigments\n  → GFP (green fluorescent protein): 395 nm excitation → 509 nm emission",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 270,
+      "line": 272,
       "heading_context": "## Mechanism 4: Scattering",
       "confidence": "candidate",
       "text": "RAYLEIGH SCATTERING:\n  Particles much smaller than λ (molecules, nanoscale particles)\n  Scattering cross-section ∝ λ⁻⁴\n  → Blue light scattered ~5.5× more than red (λ_blue ≈ 0.45/λ_red ≈ 0.65)\n\nWHY THE SKY IS BLUE:\n  Sunlight enters atmosphere → N₂/O₂ molecules (~0.3 nm) = Rayleigh scatters\n  Blue wavelengths scatter in all directions → diffuse illumination of whole sky\n  → Look anywhere in sky away from sun → scattered blue → sky appears blue\n\nWHY SUNSETS ARE RED:\n  At sunrise/sunset, sunlight path through atmosphere is ~38× longer\n  Blue and green wavelengths scattered away entirely\n  → Only red/orange remain to reach observer directly\n\nWHY CLOUDS ARE WHITE:\n  Water droplets ~10-100 μm (much larger than λ) → Mie scattering\n  Mie scattering is approximately wavelength-independent → scatters all equally\n  → White cloud (all colors scattered equally)\n  Dark storm clouds: droplets so dense total light scattered before exit\n\nTYNDALL EFFECT:\n  Visible scattering from colloidal particles (larger than Rayleigh, smaller than Mie)\n  → Blue color of some iris eyes (melanin particles in stroma scatter blue)\n  → Blue color of some bird feathers (not pigment, not photonic crystal)\n  → Milk (casein micelles scatter all wavelengths equally → white)\n  → Blue smoke from burning wood (submicron carbon particles)\n\nNOTE: Rayleigh vs Tyndall vs Mie = same physics, different particle size regime",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 306,
+      "line": 308,
       "heading_context": "## Spectral Power Distribution and Perceived Color",
       "confidence": "candidate",
       "text": "FULL CHAIN:\n  Light source SPD [W/nm]\n      ×\n  Surface reflectance [0-1 at each nm]\n      ×\n  Observer cone sensitivity functions [L(λ), M(λ), S(λ)]\n      ↓\n  Tristimulus values (LMS → XYZ)\n      ↓\n  Brain processes → Perceived color\n\nSPD EXAMPLES:\n  Incandescent bulb: smooth, near-blackbody (2700K peak)\n  Fluorescent tube: spiky (mercury emission lines + phosphor fill)\n  LED: narrow peaks at LED wavelengths + phosphor conversion\n  Daylight D65: standard defined by CIE (reference for sRGB)\n\nSAME SURFACE UNDER DIFFERENT ILLUMINANTS:\n  Incandescent (2700K): warm light → all colors shifted warm\n  Cool LED (5000K): neutral to slightly cool\n  Sodium vapor lamp (589 nm): near monochromatic → most colors gray\n  → Metameric pairs can match under one but differ under another\n  → This is the industrial metamerism problem",

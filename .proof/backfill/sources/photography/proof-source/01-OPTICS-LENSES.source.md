@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-OPTICS-LENSES.md or promote .proof/backfill/sources/photography/proof-source/01-OPTICS-LENSES.source.md after review"
 proof_original: "01-OPTICS-LENSES.md"
+proof_repair_command: "proof backfill 01-OPTICS-LENSES.md --output-source .proof/backfill/sources/photography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -87,14 +90,18 @@ Same focal length, different sensors:
 
 ## f-Number and Light Collection
 
+The nominal f-number uses the entrance pupil diameter. At finite focus,
+especially in close-up work, use the working f-number to account for
+magnification when estimating image-plane illumination [@edmundWorkingFNumber].
+
 ```
 f/N = focal length / entrance pupil diameter
 
-N = f/D  where D = aperture diameter
+N = f/D  where D = entrance pupil diameter
 
 Why it's defined as ratio:
-  At f/2.8 regardless of focal length, the same IRRADIANCE (W/m²) hits
-  the image plane — because longer lenses have larger pupils in exact proportion
+  At the same nominal f-number, comparable image-plane irradiance assumes
+  equal transmission, negligible vignetting, and focus near infinity.
 
 f-number sequence (geometric, each stop = ×√2 ≈ 1.41 diameter = ×2 area):
   f/1   f/1.4  f/2  f/2.8  f/4  f/5.6  f/8  f/11  f/16  f/22  f/32
@@ -106,7 +113,7 @@ Each full stop change:
 T-stop (transmission stop):
   f-stops are geometrical; actual transmission depends on glass absorption + reflections
   Cinema lenses use T-stops (calibrated for actual transmittance)
-  T2.8 lens at f/2.8 may actually transmit only T3.2 of light
+  A lens at f/2.8 might have a measured transmission rating of T3.2.
 ```
 
 ---

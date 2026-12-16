@@ -51,6 +51,8 @@ TURBULENCE — CONCEPTUAL MAP
 
 ## Reynolds Decomposition and RANS
 
+RANS models provide different ways to close the averaged equations. The Turbulence Modeling Resource documents model equations and supplies cases for implementation verification and validation [@tmbwg-rans-models].
+
 The most common approach to turbulence: decompose velocity into mean + fluctuation.
 
 **Reynolds decomposition**: u = ⟨u⟩ + u'

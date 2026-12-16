@@ -49,6 +49,8 @@ BOUNDARY LAYER STRUCTURE
 
 ## Prandtl's Boundary Layer Equations
 
+Near a stationary wall, the fluid speed goes from zero at the surface toward the external flow speed. Viscosity is important across this thin region [@nasa-boundary-layer].
+
 **Physical argument for simplification**:
 
 At high Re, two regions:

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-RATIONAL-CHOICE-CRITIQUE.md or promote .proof/backfill/sources/behavioral-economics/proof-source/01-RATIONAL-CHOICE-CRITIQUE.source.md after review"
 proof_original: "01-RATIONAL-CHOICE-CRITIQUE.md"
+proof_repair_command: "proof backfill 01-RATIONAL-CHOICE-CRITIQUE.md --output-source .proof/backfill/sources/behavioral-economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Rational Choice — Critique and Alternatives
 
 ## The Big Picture
+
+Expected utility supplies a benchmark for choices under risk. The
+certainty effect in Kahneman and Tversky's experiments showed how
+responses changed when a probable outcome became certain.
+[@kahnemanTverskyProspect1979].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

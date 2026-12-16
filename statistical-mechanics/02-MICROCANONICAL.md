@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The microcanonical ensemble assigns equal probability to accessible microstates within the specified energy shell [@statistical-mechanics-source-00].
+
 The microcanonical ensemble is the foundational ensemble: an isolated system with fixed energy
 E, volume V, and particle number N. No energy or particles are exchanged with any reservoir.
 The fundamental postulate says all accessible microstates are equally probable. Entropy S = k ln Ω

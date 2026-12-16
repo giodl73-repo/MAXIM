@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-OCEAN-CHEMISTRY.md or promote .proof/backfill/sources/oceanography/proof-source/07-OCEAN-CHEMISTRY.source.md after review"
 proof_original: "07-OCEAN-CHEMISTRY.md"
+proof_repair_command: "proof backfill 07-OCEAN-CHEMISTRY.md --output-source .proof/backfill/sources/oceanography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -83,6 +86,8 @@ MAJOR ION RESIDENCE TIMES:
 ---
 
 ## The Carbonate System — Seawater Buffer Chemistry
+
+When seawater absorbs more carbon dioxide, hydrogen ion concentration increases and carbonate ion availability decreases. This changes the conditions for forming calcium carbonate [@noaaCarbonateAcidification].
 
 The carbonate system is Henderson-Hasselbalch applied to a bicarbonate buffer at pH 8.1. The four state variables (DIC, TA, pH, pCO₂) are over-constrained — measure any two and the system is determined. The Revelle factor is a gain parameter: the ratio of relative pCO₂ change to relative DIC change (R ≈ 9–15), analogous to an amplifier gain telling you how much the output (atmospheric CO₂) shifts per unit change in input (oceanic DIC). R > 1 means the ocean is a less efficient CO₂ buffer than a naive calculation suggests — and as acidification proceeds and CO₃²⁻ is depleted, R increases, meaning future ocean uptake efficiency is self-limited. The Redfield ratio (C:N:P = 106:16:1) is a stoichiometric constraint — the same balanced-reaction stoichiometry as chemical engineering mass balances, but derived empirically from marine phytoplankton composition and confirmed to hold in deep-water nutrient ratios globally.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-LIE-ALGEBRAS.md or promote .proof/backfill/sources/lie-groups/proof-source/02-LIE-ALGEBRAS.source.md after review"
 proof_original: "02-LIE-ALGEBRAS.md"
+proof_repair_command: "proof backfill 02-LIE-ALGEBRAS.md --output-source .proof/backfill/sources/lie-groups/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ the two levels.
 ---
 
 ## Definition: Lie Algebra
+
+The commutator of matrices defines a Lie bracket because it is bilinear and alternating and satisfies the Jacobi identity [@lie-etingof].
 
 A **Lie algebra** over a field k is a k-vector space g equipped with a bilinear operation
 [.,.]: g x g -> g (the Lie bracket) satisfying:

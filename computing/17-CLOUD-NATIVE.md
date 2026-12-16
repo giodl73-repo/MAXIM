@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+CNCF's definition describes cloud-native systems as loosely coupled and lists containers, serverless, and declarative APIs among common approaches [@computing-source-17].
+
 ```
 Cloud-Native: What It Actually Means
 ======================================

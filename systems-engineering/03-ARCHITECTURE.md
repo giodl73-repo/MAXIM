@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A trade study compares feasible design alternatives against explicit selection criteria, such as effectiveness and cost [@systems-engineering-source-03].
+
 System architecture is the high-level structural decomposition of a system — what the major elements are, how they are connected, and which design principles govern the whole. Architecture decisions are the most consequential and most expensive to change. Getting them right early is the leverage point of SE.
 
 ```

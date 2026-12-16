@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-AI-BRIDGE.md or promote .proof/backfill/sources/neuroscience/proof-source/04-AI-BRIDGE.source.md after review"
 proof_original: "04-AI-BRIDGE.md"
+proof_repair_command: "proof backfill 04-AI-BRIDGE.md --output-source .proof/backfill/sources/neuroscience/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ updated: null
 ---
 
 ## 1. Neuron: Hodgkin-Huxley vs Artificial (ReLU) Neuron
+
+The Hodgkin–Huxley model represents membrane voltage alongside time-dependent sodium and potassium conductances to explain the squid giant axon’s action potential [@neuro-hodgkin-huxley-1952].
 
 ```
     BIOLOGICAL H-H NEURON:

@@ -60,6 +60,8 @@ EARLY RADIO DEVELOPMENT: INVENTION SEQUENCE
 
 ## Maxwell's Equations and the Prediction of Radio
 
+Maxwell’s equations predicted electromagnetic waves traveling at the speed of light. Hertz later generated and detected radio waves experimentally [@rtv-os-maxwell].
+
 ```
 MAXWELL'S EQUATIONS (1864)
 

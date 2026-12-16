@@ -58,6 +58,8 @@ This file connects `03-INFECTIOUS-DISEASE.md` (the agents), `disease/` and `publ
 
 ## The Quantitative Backbone
 
+One Health recognizes the connections among the health of people, animals, and their shared environment [@veterinary-medicine-source-04].
+
 Two figures anchor the field:
 
 ```

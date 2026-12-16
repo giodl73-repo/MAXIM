@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Genomics studies the genome as a whole, including genes, other functional elements, and their interactions [@genomics-source-00].
+
 ```
 GENOMICS LANDSCAPE
 ==================

@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+For a house, a continuous load path includes the connections that carry
+forces from the upper structure to the foundation. Separate components
+can only transfer loads where the connections support that transfer.
+[@femaContinuousLoadPath].
+
 Every load applied to a building must travel from the point of application through the structure to the ground. This is the load path. The architect does not calculate the load path — the structural engineer does — but the architect must understand it well enough to generate geometry that makes structural sense, avoid designs that require heroic engineering to achieve, and collaborate productively with the SE.
 
 ```

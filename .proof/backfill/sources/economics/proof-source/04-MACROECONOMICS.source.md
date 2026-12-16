@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MACROECONOMICS.md or promote .proof/backfill/sources/economics/proof-source/04-MACROECONOMICS.source.md after review"
 proof_original: "04-MACROECONOMICS.md"
+proof_repair_command: "proof backfill 04-MACROECONOMICS.md --output-source .proof/backfill/sources/economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -78,6 +81,8 @@ KEY LEVELS:
 ---
 
 ## National Income Accounting
+
+The U.S. Bureau of Economic Analysis adds personal consumption, gross private domestic investment, government consumption and gross investment, and exports, then subtracts imports to measure GDP by expenditure [@bea-gdp-expenditures].
 
 ### GDP and Its Components
 

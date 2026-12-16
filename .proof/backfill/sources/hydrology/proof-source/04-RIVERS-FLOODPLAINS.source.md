@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-RIVERS-FLOODPLAINS.md or promote .proof/backfill/sources/hydrology/proof-source/04-RIVERS-FLOODPLAINS.source.md after review"
 proof_original: "04-RIVERS-FLOODPLAINS.md"
+proof_repair_command: "proof backfill 04-RIVERS-FLOODPLAINS.md --output-source .proof/backfill/sources/hydrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -88,6 +91,8 @@ BANKFULL DISCHARGE:
 ---
 
 ## Manning Equation
+
+For uniform open-channel flow, the Manning equation relates velocity to hydraulic radius, energy slope, and roughness. The energy slope equals the bed slope under uniform flow [@usbrNormalFlow].
 
 ```
 MANNING'S EQUATION (1889) — steady uniform flow:

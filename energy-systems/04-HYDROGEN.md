@@ -100,6 +100,8 @@ and misused in policy discussions. Know the carbon intensity per unit.
 
 ## Production — Electrolysis Technologies
 
+The electrolyte distinguishes several electrolyzer families. Proton exchange membranes carry protons, alkaline systems carry hydroxide ions, and solid oxide systems carry oxide ions [@doe-hydrogen-electrolysis].
+
 The electrolyzer converts electrical energy to chemical energy (H₂ bond energy).
 Three main technologies with different maturity, cost, and operational characteristics.
 

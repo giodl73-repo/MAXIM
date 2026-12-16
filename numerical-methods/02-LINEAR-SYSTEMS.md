@@ -325,6 +325,8 @@ Preconditioning transforms the system to improve convergence:
 
 ## Condition Number and Backward Stability
 
+For Ax = b with A fixed and nonsingular, the relative error of an approximate solution is bounded by the relative residual multiplied by the condition number in a consistent norm [@driscollBraunNumerical, ch. 2].
+
 ```
   CONDITION NUMBER OF A:
   kappa(A) = ||A|| * ||A^{-1}|| = sigma_max / sigma_min  (2-norm condition number)

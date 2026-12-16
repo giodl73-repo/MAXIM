@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A strategic-form game specifies each player’s strategies and preferences over strategy profiles. An extensive-form description also records the order of moves and what players know when they act [@osborneRubinsteinGameTheory].
+
 Game theory is the mathematical study of decision-making when outcomes depend on the choices of multiple agents. It sits at the intersection of mathematics, economics, computer science, and biology.
 
 ```

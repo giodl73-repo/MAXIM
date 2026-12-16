@@ -42,12 +42,11 @@ augmenting-path algorithms and their exact bounds.
    AUGMENTING-PATH FAMILY (Ford-Fulkerson):   +-------------------------------------+
      repeatedly find an s->t path with spare              |
      capacity in the RESIDUAL graph, push flow.           | dual / certificate
-     +-------------------+-------------------+             v
-     | Edmonds-Karp:     | Dinic:            |     a CUT (S, T) with s in S, t in T
-     | BFS aug paths     | BFS levels +      |     whose crossing capacity == flow
-     | O(V * E^2)        | blocking flow     |     PROVES the flow is optimal.
-     |                   | O(V^2 * E)        |
-     +-------------------+-------------------+
+     Edmonds-Karp: BFS augmenting paths, O(V * E^2).
+     Dinic: BFS levels and blocking flow, O(V^2 * E).
+
+     A cut (S, T) with s in S and t in T whose crossing
+     capacity equals the flow value proves optimality.
 
    REDUCES TO MAX-FLOW: bipartite matching, vertex/edge-disjoint paths,
                         project selection, min-cut image segmentation.
@@ -60,6 +59,8 @@ optimality.
 ---
 
 ## The Setup, the Residual Graph, and the Theorem
+
+If no source-to-sink path remains in the residual graph, the vertices reachable from the source define a cut whose capacity equals the current flow value [@ericksonAlgorithms, Maximum Flows].
 
 > **Preconditions:** a directed graph with a source s, sink t, and a non-negative
 > **capacity** on each edge. A *flow* assigns f(e) to each edge with

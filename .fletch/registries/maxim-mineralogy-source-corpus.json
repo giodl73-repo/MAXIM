@@ -4,7 +4,7 @@
   "registry_id": "maxim-mineralogy-source-corpus",
   "fletches": [
     {
-      "id": "maxim.mineralogy.source-corpus.pebble",
+      "id": "maxim.mineralogy.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-mineralogy-source-corpus",
+          "to": "maxim.mineralogy.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-source-corpus.json",
             "module": "mineralogy",
+            "guide": "mineralogy/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mineralogy.mineral-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mineralogy",
+            "guide": "mineralogy/01-MINERAL-CHEMISTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mineralogy.crystal-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mineralogy",
+            "guide": "mineralogy/02-CRYSTAL-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mineralogy.silicates.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mineralogy",
+            "guide": "mineralogy/03-SILICATES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mineralogy.oxides-sulfides.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mineralogy",
+            "guide": "mineralogy/04-OXIDES-SULFIDES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mineralogy.carbonates-phosphates.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mineralogy",
+            "guide": "mineralogy/05-CARBONATES-PHOSPHATES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mineralogy.physical-properties.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mineralogy",
+            "guide": "mineralogy/06-PHYSICAL-PROPERTIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mineralogy.gemology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mineralogy",
+            "guide": "mineralogy/07-GEMOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mineralogy.economic-geology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mineralogy",
+            "guide": "mineralogy/08-ECONOMIC-GEOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mineralogy.mineral-identification.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mineralogy",
+            "guide": "mineralogy/09-MINERAL-IDENTIFICATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "mineralogy",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.source-corpus.pebble",
+          "to": "maxim.mineralogy.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mineralogy",
             "guide": "mineralogy/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.mineralogy.overview.pebble",
+      "id": "maxim.mineralogy.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.overview.view",
+          "to": "maxim.mineralogy.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mineralogy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mineralogy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-overview.json",
-            "module": "mineralogy",
+            "guide": "mineralogy/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mineralogy-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.source-corpus.pebble",
+          "to": "maxim.mineralogy.mineral-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mineralogy",
             "guide": "mineralogy/01-MINERAL-CHEMISTRY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.mineralogy.mineral-chemistry.pebble",
+      "id": "maxim.mineralogy.mineral-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.mineral-chemistry.view",
+          "to": "maxim.mineralogy.mineral-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mineralogy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mineralogy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-mineral-chemistry.json",
-            "module": "mineralogy",
+            "guide": "mineralogy/01-MINERAL-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mineralogy-mineral-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.source-corpus.pebble",
+          "to": "maxim.mineralogy.crystal-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mineralogy",
             "guide": "mineralogy/02-CRYSTAL-SYSTEMS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.mineralogy.crystal-systems.pebble",
+      "id": "maxim.mineralogy.crystal-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.crystal-systems.view",
+          "to": "maxim.mineralogy.crystal-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mineralogy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mineralogy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-crystal-systems.json",
-            "module": "mineralogy",
+            "guide": "mineralogy/02-CRYSTAL-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mineralogy-crystal-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.source-corpus.pebble",
+          "to": "maxim.mineralogy.silicates.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mineralogy",
             "guide": "mineralogy/03-SILICATES.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.mineralogy.silicates.pebble",
+      "id": "maxim.mineralogy.silicates.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.silicates.view",
+          "to": "maxim.mineralogy.silicates.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mineralogy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mineralogy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-silicates.json",
-            "module": "mineralogy",
+            "guide": "mineralogy/03-SILICATES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mineralogy-silicates.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.source-corpus.pebble",
+          "to": "maxim.mineralogy.oxides-sulfides.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mineralogy",
             "guide": "mineralogy/04-OXIDES-SULFIDES.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.mineralogy.oxides-sulfides.pebble",
+      "id": "maxim.mineralogy.oxides-sulfides.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.oxides-sulfides.view",
+          "to": "maxim.mineralogy.oxides-sulfides.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mineralogy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mineralogy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-oxides-sulfides.json",
-            "module": "mineralogy",
+            "guide": "mineralogy/04-OXIDES-SULFIDES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mineralogy-oxides-sulfides.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.source-corpus.pebble",
+          "to": "maxim.mineralogy.carbonates-phosphates.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mineralogy",
             "guide": "mineralogy/05-CARBONATES-PHOSPHATES.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.mineralogy.carbonates-phosphates.pebble",
+      "id": "maxim.mineralogy.carbonates-phosphates.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.carbonates-phosphates.view",
+          "to": "maxim.mineralogy.carbonates-phosphates.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mineralogy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mineralogy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-carbonates-phosphates.json",
-            "module": "mineralogy",
+            "guide": "mineralogy/05-CARBONATES-PHOSPHATES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mineralogy-carbonates-phosphates.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.source-corpus.pebble",
+          "to": "maxim.mineralogy.physical-properties.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mineralogy",
             "guide": "mineralogy/06-PHYSICAL-PROPERTIES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.mineralogy.physical-properties.pebble",
+      "id": "maxim.mineralogy.physical-properties.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.physical-properties.view",
+          "to": "maxim.mineralogy.physical-properties.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mineralogy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mineralogy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-physical-properties.json",
-            "module": "mineralogy",
+            "guide": "mineralogy/06-PHYSICAL-PROPERTIES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mineralogy-physical-properties.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.source-corpus.pebble",
+          "to": "maxim.mineralogy.gemology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mineralogy",
             "guide": "mineralogy/07-GEMOLOGY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.mineralogy.gemology.pebble",
+      "id": "maxim.mineralogy.gemology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.gemology.view",
+          "to": "maxim.mineralogy.gemology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mineralogy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mineralogy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-gemology.json",
-            "module": "mineralogy",
+            "guide": "mineralogy/07-GEMOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mineralogy-gemology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.source-corpus.pebble",
+          "to": "maxim.mineralogy.economic-geology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mineralogy",
             "guide": "mineralogy/08-ECONOMIC-GEOLOGY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.mineralogy.economic-geology.pebble",
+      "id": "maxim.mineralogy.economic-geology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.economic-geology.view",
+          "to": "maxim.mineralogy.economic-geology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mineralogy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mineralogy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-economic-geology.json",
-            "module": "mineralogy",
+            "guide": "mineralogy/08-ECONOMIC-GEOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mineralogy-economic-geology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.source-corpus.pebble",
+          "to": "maxim.mineralogy.mineral-identification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mineralogy",
             "guide": "mineralogy/09-MINERAL-IDENTIFICATION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.mineralogy.mineral-identification.pebble",
+      "id": "maxim.mineralogy.mineral-identification.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mineralogy.mineral-identification.view",
+          "to": "maxim.mineralogy.mineral-identification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mineralogy",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mineralogy.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mineralogy-mineral-identification.json",
-            "module": "mineralogy",
+            "guide": "mineralogy/09-MINERAL-IDENTIFICATION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mineralogy-mineral-identification.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

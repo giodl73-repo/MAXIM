@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/sociology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/sociology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Sociology — Overview
 
 ## The Big Picture
+
+Sociologists study interactions among people as well as the patterns and institutions that organize societies [@sociology-source-00].
 
 Sociology is the systematic study of **social structure and collective behavior** — patterns, institutions, and forces that shape human action at the group level. The fundamental claim: individual behavior cannot be fully explained without the social context that produces it.
 

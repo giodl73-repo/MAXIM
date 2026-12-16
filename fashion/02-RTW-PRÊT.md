@@ -50,6 +50,8 @@ updated: null
 
 ## Historical Development of Ready-to-Wear
 
+Yves Saint Laurent opened the Rive Gauche ready-to-wear boutique in 1966, bringing a couture designer’s line to a retail boutique [@ysl-rive-gauche].
+
 ### Pre-History: Standardized Clothing
 
 Before designer RTW, standardized clothing had two origins:

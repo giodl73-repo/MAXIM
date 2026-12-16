@@ -191,6 +191,8 @@ WROUGHT IRON PUDDLING PROCESS
 
 ## Bessemer Converter: Mass Production of Structural Steel
 
+The Bessemer process blew air through molten iron, allowing oxygen to react with carbon and lower the melt’s carbon content. The Science Museum Group’s pilot converter was used at the Barrow Haematite Ironworks to refine the process [@smg-bessemer-converter].
+
 ```
 BESSEMER CONVERTER PROCESS (1856)
 ┌──────────────────────────────────────────────────────────────────────────────┐

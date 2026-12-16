@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-FUTURE-MISSIONS.md or promote .proof/backfill/sources/astrobiology/proof-source/09-FUTURE-MISSIONS.source.md after review"
 proof_original: "09-FUTURE-MISSIONS.md"
+proof_repair_command: "proof backfill 09-FUTURE-MISSIONS.md --output-source .proof/backfill/sources/astrobiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Future Missions: Europa, Enceladus, and Beyond
 
 ## The Big Picture
+
+Europa Clipper’s mission objectives focus on the ice shell and ocean,
+composition, and geology. Its measurements are designed to inform a
+habitability assessment.
+[@nasaEuropaClipperScience].
 
 ```
 +-----------------------------------------------------------------------+

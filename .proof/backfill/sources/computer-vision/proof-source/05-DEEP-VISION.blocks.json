@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 234,
+      "line": 236,
       "heading_context": "## Layer 6: Vision Transformers — Attention Instead of Convolution",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------------------+\n|                    VISION TRANSFORMER (ViT) PIPELINE                         |\n|                                                                              |\n|  image -> split into 16x16 PATCHES -> linear-embed each -> add POSITIONAL    |\n|           encoding -> prepend [CLS] token -> TRANSFORMER ENCODER (self-      |\n|           attention + MLP, repeated) -> [CLS] output -> classify             |\n|                                                                              |\n|   +--+--+--+      patch1 patch2 ... patchN                                   |\n|   |  |  |  |  ->  [emb] [emb] ... [emb]  --self-attention--> every patch     |\n|   +--+--+--+      + pos  + pos      + pos    attends to EVERY other patch    |\n|   |  |  |  |                                                                 |\n|   +--+--+--+      GLOBAL receptive field immediately (no locality prior)     |\n+------------------------------------------------------------------------------+",

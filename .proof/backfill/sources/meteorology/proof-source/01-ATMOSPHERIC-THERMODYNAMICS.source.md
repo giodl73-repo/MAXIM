@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ATMOSPHERIC-THERMODYNAMICS.md or promote .proof/backfill/sources/meteorology/proof-source/01-ATMOSPHERIC-THERMODYNAMICS.source.md after review"
 proof_original: "01-ATMOSPHERIC-THERMODYNAMICS.md"
+proof_repair_command: "proof backfill 01-ATMOSPHERIC-THERMODYNAMICS.md --output-source .proof/backfill/sources/meteorology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -128,6 +131,8 @@ HEIGHT
 ---
 
 ## CAPE and CIN — The Energy Budget
+
+CAPE measures the positive buoyant energy available to a lifted parcel under the assumptions of parcel theory. It depends on the parcel chosen and does not establish that the parcel will reach free convection [@nwsCape].
 
 **CAPE (Convective Available Potential Energy)** = integrated positive buoyancy from LFC to EL. Units: J/kg.
 

@@ -105,6 +105,8 @@ Hand kerning pairs             Visually perfect
 
 ## Type Classification Overview
 
+The categories below are a historical vocabulary for comparing letterforms. ATypI withdrew its endorsement of Vox–ATypI in 2021 and identified the need for approaches that account for writing systems beyond Latin [@atypiVoxWithdrawal].
+
 ```
 TYPE CLASSIFICATION TREE
 ────────────────────────────────────────────────────────────────────────────

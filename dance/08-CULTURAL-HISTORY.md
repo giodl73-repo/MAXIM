@@ -205,6 +205,8 @@ EXAMPLE: BREAKDANCING / B-BOY
 
 ## Ballroom Culture and Voguing
 
+The Smithsonian’s National Museum of African American History and Culture traces voguing to Black and Latino LGBTQ ballroom communities in Harlem. Houses provided both competitive affiliation and chosen family [@nmaahc-voguing-history].
+
 ```
 BALLROOM CULTURE (1960s-present)
 

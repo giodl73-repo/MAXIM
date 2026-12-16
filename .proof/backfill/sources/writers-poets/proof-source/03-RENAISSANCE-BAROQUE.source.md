@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RENAISSANCE-BAROQUE.md or promote .proof/backfill/sources/writers-poets/proof-source/03-RENAISSANCE-BAROQUE.source.md after review"
 proof_original: "03-RENAISSANCE-BAROQUE.md"
+proof_repair_command: "proof backfill 03-RENAISSANCE-BAROQUE.md --output-source .proof/backfill/sources/writers-poets/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Renaissance and Baroque Literature — Shakespeare, Cervantes, Milton, Montaigne
 
 ## The Context: Print, Humanism, and the Vernacular
+
+Published in 1623, Shakespeare's First Folio collected 36 plays [@writers-poets-source-03].
 
 ```
 THE CONDITIONS FOR RENAISSANCE LITERATURE:

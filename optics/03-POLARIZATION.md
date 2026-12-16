@@ -82,7 +82,10 @@ The electric field of a monochromatic wave propagating in the z direction:
 
 ## Malus's Law
 
-Fundamental result for linear polarizers:
+Malus's law below assumes linearly polarized light incident on an ideal linear
+analyzer. For an unpolarized beam, an ideal first polarizer transmits half the
+incident intensity on average. Apply Malus's law to that polarized output if
+it then passes through a second analyzer [@openstaxOptics, §1.7].
 
 ```
   I_transmitted = I_incident * cos^2(theta)

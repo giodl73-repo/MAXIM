@@ -195,6 +195,8 @@ CONTRAST WITHIN HIERARCHY:
 
 ## Typographic Spacing
 
+OpenType pair positioning allows a font to specify an adjustment for particular glyph pairs or classes. This is the mechanism behind many font-provided kerning adjustments [@openTypeGlyphPosition, PairPos].
+
 ### Tracking and Kerning
 
 ```

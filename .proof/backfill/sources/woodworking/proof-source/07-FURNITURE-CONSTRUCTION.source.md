@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-FURNITURE-CONSTRUCTION.md or promote .proof/backfill/sources/woodworking/proof-source/07-FURNITURE-CONSTRUCTION.source.md after review"
 proof_original: "07-FURNITURE-CONSTRUCTION.md"
+proof_repair_command: "proof backfill 07-FURNITURE-CONSTRUCTION.md --output-source .proof/backfill/sources/woodworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Furniture Construction: Casework, Frame-and-Panel, Chairs, Tables
 
 ## The Big Picture
+
+A solid-wood tabletop needs an attachment that secures it while allowing seasonal expansion and contraction [@woodworking-source-07].
 
 Furniture construction is applied structural engineering with wood movement as the governing constraint. Every construction method is fundamentally a strategy for accommodating wood movement: either by making the structure rigid enough to resist it (which eventually fails) or by designing for it explicitly (which lasts).
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SYMBIOSIS.md or promote .proof/backfill/sources/coral-reefs/proof-source/03-SYMBIOSIS.source.md after review"
 proof_original: "03-SYMBIOSIS.md"
+proof_repair_command: "proof backfill 03-SYMBIOSIS.md --output-source .proof/backfill/sources/coral-reefs/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Symbiosis: Zooxanthellae, Photosynthesis, and the Bleaching Trigger
 
 ## The Big Picture
+
+In light-dependent reef corals, symbiotic algae provide products of photosynthesis, while the host provides shelter and access to nutrients [@noaa-coral-symbiosis].
 
 The coral-zooxanthellae partnership is one of the most consequential symbioses on Earth. It is a nutritional mutualism: the photosynthetic algae supply up to 90% of the coral's energy, and the coral provides a protected cell interior with CO₂ and dissolved inorganic nitrogen. The relationship is also catastrophically fragile — a few degrees of excess heat for a few weeks triggers its breakdown, which is the mechanism behind coral bleaching.
 

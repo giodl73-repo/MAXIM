@@ -4,7 +4,7 @@
   "registry_id": "maxim-electronics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.electronics.source-corpus.pebble",
+      "id": "maxim.electronics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-electronics-source-corpus",
+          "to": "maxim.electronics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-source-corpus.json",
             "module": "electronics",
+            "guide": "electronics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electronics.circuits.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electronics",
+            "guide": "electronics/01-CIRCUITS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electronics.reactive.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electronics",
+            "guide": "electronics/02-REACTIVE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electronics.filters.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electronics",
+            "guide": "electronics/03-FILTERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electronics.amplifiers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electronics",
+            "guide": "electronics/04-AMPLIFIERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electronics.signals-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electronics",
+            "guide": "electronics/05-SIGNALS-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electronics.dsp.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electronics",
+            "guide": "electronics/06-DSP.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electronics.2d-dsp.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electronics",
+            "guide": "electronics/07-2D-DSP.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electronics.digital-logic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electronics",
+            "guide": "electronics/08-DIGITAL-LOGIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electronics.embedded-vlsi.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electronics",
+            "guide": "electronics/09-EMBEDDED-VLSI.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "electronics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.source-corpus.pebble",
+          "to": "maxim.electronics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electronics",
             "guide": "electronics/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.electronics.overview.pebble",
+      "id": "maxim.electronics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.overview.view",
+          "to": "maxim.electronics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electronics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electronics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-overview.json",
-            "module": "electronics",
+            "guide": "electronics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electronics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.source-corpus.pebble",
+          "to": "maxim.electronics.circuits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electronics",
             "guide": "electronics/01-CIRCUITS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.electronics.circuits.pebble",
+      "id": "maxim.electronics.circuits.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.circuits.view",
+          "to": "maxim.electronics.circuits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electronics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electronics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-circuits.json",
-            "module": "electronics",
+            "guide": "electronics/01-CIRCUITS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electronics-circuits.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.source-corpus.pebble",
+          "to": "maxim.electronics.reactive.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electronics",
             "guide": "electronics/02-REACTIVE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.electronics.reactive.pebble",
+      "id": "maxim.electronics.reactive.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.reactive.view",
+          "to": "maxim.electronics.reactive.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electronics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electronics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-reactive.json",
-            "module": "electronics",
+            "guide": "electronics/02-REACTIVE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electronics-reactive.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.source-corpus.pebble",
+          "to": "maxim.electronics.filters.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electronics",
             "guide": "electronics/03-FILTERS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.electronics.filters.pebble",
+      "id": "maxim.electronics.filters.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.filters.view",
+          "to": "maxim.electronics.filters.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electronics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electronics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-filters.json",
-            "module": "electronics",
+            "guide": "electronics/03-FILTERS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electronics-filters.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.source-corpus.pebble",
+          "to": "maxim.electronics.amplifiers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electronics",
             "guide": "electronics/04-AMPLIFIERS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.electronics.amplifiers.pebble",
+      "id": "maxim.electronics.amplifiers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.amplifiers.view",
+          "to": "maxim.electronics.amplifiers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electronics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electronics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-amplifiers.json",
-            "module": "electronics",
+            "guide": "electronics/04-AMPLIFIERS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electronics-amplifiers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.source-corpus.pebble",
+          "to": "maxim.electronics.signals-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electronics",
             "guide": "electronics/05-SIGNALS-SYSTEMS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.electronics.signals-systems.pebble",
+      "id": "maxim.electronics.signals-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.signals-systems.view",
+          "to": "maxim.electronics.signals-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electronics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electronics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-signals-systems.json",
-            "module": "electronics",
+            "guide": "electronics/05-SIGNALS-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electronics-signals-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.source-corpus.pebble",
+          "to": "maxim.electronics.dsp.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electronics",
             "guide": "electronics/06-DSP.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.electronics.dsp.pebble",
+      "id": "maxim.electronics.dsp.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.dsp.view",
+          "to": "maxim.electronics.dsp.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electronics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electronics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-dsp.json",
-            "module": "electronics",
+            "guide": "electronics/06-DSP.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electronics-dsp.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.source-corpus.pebble",
+          "to": "maxim.electronics.2d-dsp.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electronics",
             "guide": "electronics/07-2D-DSP.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.electronics.2d-dsp.pebble",
+      "id": "maxim.electronics.2d-dsp.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.2d-dsp.view",
+          "to": "maxim.electronics.2d-dsp.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electronics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electronics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-2d-dsp.json",
-            "module": "electronics",
+            "guide": "electronics/07-2D-DSP.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electronics-2d-dsp.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.source-corpus.pebble",
+          "to": "maxim.electronics.digital-logic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electronics",
             "guide": "electronics/08-DIGITAL-LOGIC.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.electronics.digital-logic.pebble",
+      "id": "maxim.electronics.digital-logic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.digital-logic.view",
+          "to": "maxim.electronics.digital-logic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electronics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electronics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-digital-logic.json",
-            "module": "electronics",
+            "guide": "electronics/08-DIGITAL-LOGIC.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electronics-digital-logic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.source-corpus.pebble",
+          "to": "maxim.electronics.embedded-vlsi.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electronics",
             "guide": "electronics/09-EMBEDDED-VLSI.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.electronics.embedded-vlsi.pebble",
+      "id": "maxim.electronics.embedded-vlsi.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electronics.embedded-vlsi.view",
+          "to": "maxim.electronics.embedded-vlsi.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electronics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electronics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electronics-embedded-vlsi.json",
-            "module": "electronics",
+            "guide": "electronics/09-EMBEDDED-VLSI.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electronics-embedded-vlsi.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

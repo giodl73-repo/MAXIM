@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ARCHAEOLOGY.md or promote .proof/backfill/sources/anthropology/proof-source/06-ARCHAEOLOGY.source.md after review"
 proof_original: "06-ARCHAEOLOGY.md"
+proof_repair_command: "proof backfill 06-ARCHAEOLOGY.md --output-source .proof/backfill/sources/anthropology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Archaeology
 
 ## The Big Picture
+
+The context of a find includes its position, its layer, and its association
+with other finds and features. Those relationships help archaeologists
+interpret what happened at a site
+[@aiaArchaeologyContext, Archaeological Context].
 
 ```
 +------------------------------------------------------------------+

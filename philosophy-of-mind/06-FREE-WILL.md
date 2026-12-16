@@ -53,6 +53,8 @@ MAJORITY POSITION in professional philosophy: COMPATIBILISM (~60%)
 
 ## The Positions in Detail
 
+Compatibilists hold that free will can coexist with causal determinism [@philmind-sep-freewill].
+
 ### Hard Determinism
 
 ```

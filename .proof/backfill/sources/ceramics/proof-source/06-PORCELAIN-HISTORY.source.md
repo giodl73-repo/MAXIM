@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PORCELAIN-HISTORY.md or promote .proof/backfill/sources/ceramics/proof-source/06-PORCELAIN-HISTORY.source.md after review"
 proof_original: "06-PORCELAIN-HISTORY.md"
+proof_repair_command: "proof backfill 06-PORCELAIN-HISTORY.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -90,6 +93,8 @@ FORMULA: ~50% kaolin + ~50% petuntse (traditional)
 ---
 
 ## Jingdezhen: The Porcelain Capital
+
+The British Museum’s Chinese ceramics guide traces the influence of blue-and-white porcelain made at Jingdezhen, including production for overseas markets [@bmChineseCeramics].
 
 ```
 JINGDEZHEN (景德鎮)

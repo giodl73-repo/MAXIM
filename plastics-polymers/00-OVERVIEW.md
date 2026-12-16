@@ -49,6 +49,8 @@ to jet engine housings to DNA is some version of this architecture.
 
 ## The Three-Way Split
 
+A thermosetting polymer cures irreversibly into an infusible, insoluble polymer network [@plast-iupac-thermosetting].
+
 ```
 +---------------------+---------------------+---------------------+
 |   THERMOPLASTICS    |     THERMOSETS      |     ELASTOMERS      |

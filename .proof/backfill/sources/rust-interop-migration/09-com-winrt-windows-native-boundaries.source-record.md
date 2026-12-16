@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-interop-migration/09-com-winrt-windows-native-boundaries.source-record.md
 canonical_path: .proof/backfill/sources/rust-interop-migration/09-com-winrt-windows-native-boundaries.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-interop-migration:09-com-winrt-windows-native-boundaries]
 concepts: [COM, WinRT, Windows API, windows crate, HRESULT, IUnknown, apartment threading, HSTRING, Windows packaging]
 root_concepts: [Windows-native interop]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `3` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

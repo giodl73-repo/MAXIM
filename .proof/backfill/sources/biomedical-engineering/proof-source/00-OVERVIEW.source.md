@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/biomedical-engineering/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/biomedical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ international equivalents.
 ---
 
 ## FDA Device Classification — Risk-Stratified Regulation
+
+FDA device classes correspond to increasing levels of regulatory control, from the general controls applied to Class I devices to the more stringent controls applied to Class III devices [@fda-regulatory-controls].
 
 The FDA classifies medical devices by risk. Same technology, different risk profile = different
 class and different regulatory pathway.

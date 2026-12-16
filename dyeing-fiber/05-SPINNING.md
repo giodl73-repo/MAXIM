@@ -85,6 +85,8 @@ YARN GEOMETRY:
 
 ## Drop Spindle: Gravity-Driven Spinning
 
+A spindle whorl helps keep the spindle rotating as twist enters the drawn fibers and turns them into yarn [@ashmolean-spinning].
+
 The oldest spinning tool. A shaft with a whorl (flywheel) that stores rotational momentum. Available worldwide from Neolithic period forward:
 
 ```

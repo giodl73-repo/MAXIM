@@ -4,7 +4,7 @@
   "registry_id": "maxim-physicists-astronomers-source-corpus",
   "fletches": [
     {
-      "id": "maxim.physicists-astronomers.source-corpus.pebble",
+      "id": "maxim.physicists-astronomers.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-physicists-astronomers-source-corpus",
+          "to": "maxim.physicists-astronomers.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-source-corpus.json",
             "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physicists-astronomers.astronomical-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/01-ASTRONOMICAL-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physicists-astronomers.classical-mechanics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/02-CLASSICAL-MECHANICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physicists-astronomers.thermodynamics-stat-mech.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/03-THERMODYNAMICS-STAT-MECH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physicists-astronomers.electromagnetism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/04-ELECTROMAGNETISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physicists-astronomers.relativity.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/05-RELATIVITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physicists-astronomers.quantum-pioneers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/06-QUANTUM-PIONEERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physicists-astronomers.quantum-field-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/07-QUANTUM-FIELD-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physicists-astronomers.nuclear-particle.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/08-NUCLEAR-PARTICLE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.physicists-astronomers.modern-cosmology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/09-MODERN-COSMOLOGY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "physicists-astronomers",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
+          "to": "maxim.physicists-astronomers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physicists-astronomers",
             "guide": "physicists-astronomers/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.physicists-astronomers.overview.pebble",
+      "id": "maxim.physicists-astronomers.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.overview.view",
+          "to": "maxim.physicists-astronomers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physicists-astronomers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-overview.json",
-            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physicists-astronomers-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
+          "to": "maxim.physicists-astronomers.astronomical-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physicists-astronomers",
             "guide": "physicists-astronomers/01-ASTRONOMICAL-REVOLUTION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.physicists-astronomers.astronomical-revolution.pebble",
+      "id": "maxim.physicists-astronomers.astronomical-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.astronomical-revolution.view",
+          "to": "maxim.physicists-astronomers.astronomical-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physicists-astronomers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-astronomical-revolution.json",
-            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/01-ASTRONOMICAL-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physicists-astronomers-astronomical-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
+          "to": "maxim.physicists-astronomers.classical-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physicists-astronomers",
             "guide": "physicists-astronomers/02-CLASSICAL-MECHANICS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.physicists-astronomers.classical-mechanics.pebble",
+      "id": "maxim.physicists-astronomers.classical-mechanics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.classical-mechanics.view",
+          "to": "maxim.physicists-astronomers.classical-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physicists-astronomers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-classical-mechanics.json",
-            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/02-CLASSICAL-MECHANICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physicists-astronomers-classical-mechanics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
+          "to": "maxim.physicists-astronomers.thermodynamics-stat-mech.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physicists-astronomers",
             "guide": "physicists-astronomers/03-THERMODYNAMICS-STAT-MECH.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.physicists-astronomers.thermodynamics-stat-mech.pebble",
+      "id": "maxim.physicists-astronomers.thermodynamics-stat-mech.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.thermodynamics-stat-mech.view",
+          "to": "maxim.physicists-astronomers.thermodynamics-stat-mech.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physicists-astronomers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-thermodynamics-stat-mech.json",
-            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/03-THERMODYNAMICS-STAT-MECH.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physicists-astronomers-thermodynamics-stat-mech.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
+          "to": "maxim.physicists-astronomers.electromagnetism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physicists-astronomers",
             "guide": "physicists-astronomers/04-ELECTROMAGNETISM.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.physicists-astronomers.electromagnetism.pebble",
+      "id": "maxim.physicists-astronomers.electromagnetism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.electromagnetism.view",
+          "to": "maxim.physicists-astronomers.electromagnetism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physicists-astronomers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-electromagnetism.json",
-            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/04-ELECTROMAGNETISM.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physicists-astronomers-electromagnetism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
+          "to": "maxim.physicists-astronomers.relativity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physicists-astronomers",
             "guide": "physicists-astronomers/05-RELATIVITY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.physicists-astronomers.relativity.pebble",
+      "id": "maxim.physicists-astronomers.relativity.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.relativity.view",
+          "to": "maxim.physicists-astronomers.relativity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physicists-astronomers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-relativity.json",
-            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/05-RELATIVITY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physicists-astronomers-relativity.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
+          "to": "maxim.physicists-astronomers.quantum-pioneers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physicists-astronomers",
             "guide": "physicists-astronomers/06-QUANTUM-PIONEERS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.physicists-astronomers.quantum-pioneers.pebble",
+      "id": "maxim.physicists-astronomers.quantum-pioneers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.quantum-pioneers.view",
+          "to": "maxim.physicists-astronomers.quantum-pioneers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physicists-astronomers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-quantum-pioneers.json",
-            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/06-QUANTUM-PIONEERS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physicists-astronomers-quantum-pioneers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
+          "to": "maxim.physicists-astronomers.quantum-field-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physicists-astronomers",
             "guide": "physicists-astronomers/07-QUANTUM-FIELD-THEORY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.physicists-astronomers.quantum-field-theory.pebble",
+      "id": "maxim.physicists-astronomers.quantum-field-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.quantum-field-theory.view",
+          "to": "maxim.physicists-astronomers.quantum-field-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physicists-astronomers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-quantum-field-theory.json",
-            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/07-QUANTUM-FIELD-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physicists-astronomers-quantum-field-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
+          "to": "maxim.physicists-astronomers.nuclear-particle.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physicists-astronomers",
             "guide": "physicists-astronomers/08-NUCLEAR-PARTICLE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.physicists-astronomers.nuclear-particle.pebble",
+      "id": "maxim.physicists-astronomers.nuclear-particle.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.nuclear-particle.view",
+          "to": "maxim.physicists-astronomers.nuclear-particle.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physicists-astronomers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-nuclear-particle.json",
-            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/08-NUCLEAR-PARTICLE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physicists-astronomers-nuclear-particle.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
+          "to": "maxim.physicists-astronomers.modern-cosmology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "physicists-astronomers",
             "guide": "physicists-astronomers/09-MODERN-COSMOLOGY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.physicists-astronomers.modern-cosmology.pebble",
+      "id": "maxim.physicists-astronomers.modern-cosmology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.physicists-astronomers.modern-cosmology.view",
+          "to": "maxim.physicists-astronomers.modern-cosmology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "physicists-astronomers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.physicists-astronomers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-physicists-astronomers-modern-cosmology.json",
-            "module": "physicists-astronomers",
+            "guide": "physicists-astronomers/09-MODERN-COSMOLOGY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-physicists-astronomers-modern-cosmology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

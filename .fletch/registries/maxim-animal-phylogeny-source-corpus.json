@@ -4,7 +4,7 @@
   "registry_id": "maxim-animal-phylogeny-source-corpus",
   "fletches": [
     {
-      "id": "maxim.animal-phylogeny.source-corpus.pebble",
+      "id": "maxim.animal-phylogeny.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,132 @@
       ],
       "edges": [
         {
-          "to": "maxim-animal-phylogeny-source-corpus",
+          "to": "maxim.animal-phylogeny.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-source-corpus.json",
             "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.single-cell-origins.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/01-SINGLE-CELL-ORIGINS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.early-animals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/02-EARLY-ANIMALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.lophotrochozoa-worms.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/03-LOPHOTROCHOZOA-WORMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.nematoda-ecdysozoa.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/04-NEMATODA-ECDYSOZOA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.mollusca.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/05-MOLLUSCA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.arthropoda.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/06-ARTHROPODA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.deuterostomes-echinoderms.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/07-DEUTEROSTOMES-ECHINODERMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.chordata-origins.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/08-CHORDATA-ORIGINS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.fish.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/09-FISH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.amphibia.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/10-AMPHIBIA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.reptilia-birds.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/11-REPTILIA-BIRDS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.animal-phylogeny.mammalia.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/12-MAMMALIA.md",
             "custody": "partial"
           }
         }
@@ -35,14 +155,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "animal-phylogeny",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +178,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/00-OVERVIEW.md",
@@ -91,7 +212,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.overview.pebble",
+      "id": "maxim.animal-phylogeny.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +222,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.overview.view",
+          "to": "maxim.animal-phylogeny.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-overview.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +238,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +399,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.single-cell-origins.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/01-SINGLE-CELL-ORIGINS.md",
@@ -320,7 +433,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.single-cell-origins.pebble",
+      "id": "maxim.animal-phylogeny.single-cell-origins.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +443,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.single-cell-origins.view",
+          "to": "maxim.animal-phylogeny.single-cell-origins.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-single-cell-origins.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/01-SINGLE-CELL-ORIGINS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +459,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-single-cell-origins.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +620,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.early-animals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/02-EARLY-ANIMALS.md",
@@ -549,7 +654,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.early-animals.pebble",
+      "id": "maxim.animal-phylogeny.early-animals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +664,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.early-animals.view",
+          "to": "maxim.animal-phylogeny.early-animals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-early-animals.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/02-EARLY-ANIMALS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +680,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-early-animals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +841,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.lophotrochozoa-worms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/03-LOPHOTROCHOZOA-WORMS.md",
@@ -778,7 +875,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.lophotrochozoa-worms.pebble",
+      "id": "maxim.animal-phylogeny.lophotrochozoa-worms.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +885,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.lophotrochozoa-worms.view",
+          "to": "maxim.animal-phylogeny.lophotrochozoa-worms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-lophotrochozoa-worms.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/03-LOPHOTROCHOZOA-WORMS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +901,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-lophotrochozoa-worms.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1062,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.nematoda-ecdysozoa.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/04-NEMATODA-ECDYSOZOA.md",
@@ -1007,7 +1096,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.nematoda-ecdysozoa.pebble",
+      "id": "maxim.animal-phylogeny.nematoda-ecdysozoa.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1106,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.nematoda-ecdysozoa.view",
+          "to": "maxim.animal-phylogeny.nematoda-ecdysozoa.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-nematoda-ecdysozoa.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/04-NEMATODA-ECDYSOZOA.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1122,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-nematoda-ecdysozoa.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1283,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.mollusca.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/05-MOLLUSCA.md",
@@ -1236,7 +1317,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.mollusca.pebble",
+      "id": "maxim.animal-phylogeny.mollusca.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1327,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.mollusca.view",
+          "to": "maxim.animal-phylogeny.mollusca.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-mollusca.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/05-MOLLUSCA.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1343,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-mollusca.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1504,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.arthropoda.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/06-ARTHROPODA.md",
@@ -1465,7 +1538,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.arthropoda.pebble",
+      "id": "maxim.animal-phylogeny.arthropoda.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1548,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.arthropoda.view",
+          "to": "maxim.animal-phylogeny.arthropoda.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-arthropoda.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/06-ARTHROPODA.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1564,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-arthropoda.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1725,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.deuterostomes-echinoderms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/07-DEUTEROSTOMES-ECHINODERMS.md",
@@ -1694,7 +1759,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.deuterostomes-echinoderms.pebble",
+      "id": "maxim.animal-phylogeny.deuterostomes-echinoderms.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1769,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.deuterostomes-echinoderms.view",
+          "to": "maxim.animal-phylogeny.deuterostomes-echinoderms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-deuterostomes-echinoderms.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/07-DEUTEROSTOMES-ECHINODERMS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1785,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-deuterostomes-echinoderms.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1946,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.chordata-origins.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/08-CHORDATA-ORIGINS.md",
@@ -1923,7 +1980,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.chordata-origins.pebble",
+      "id": "maxim.animal-phylogeny.chordata-origins.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1990,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.chordata-origins.view",
+          "to": "maxim.animal-phylogeny.chordata-origins.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-chordata-origins.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/08-CHORDATA-ORIGINS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +2006,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-chordata-origins.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2167,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.fish.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/09-FISH.md",
@@ -2152,7 +2201,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.fish.pebble",
+      "id": "maxim.animal-phylogeny.fish.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2211,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.fish.view",
+          "to": "maxim.animal-phylogeny.fish.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-fish.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/09-FISH.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2227,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-fish.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2388,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.amphibia.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/10-AMPHIBIA.md",
@@ -2381,7 +2422,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.amphibia.pebble",
+      "id": "maxim.animal-phylogeny.amphibia.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2432,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.amphibia.view",
+          "to": "maxim.animal-phylogeny.amphibia.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-amphibia.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/10-AMPHIBIA.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2448,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-amphibia.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2576,9 +2609,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.reptilia-birds.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/11-REPTILIA-BIRDS.md",
@@ -2610,7 +2643,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.reptilia-birds.pebble",
+      "id": "maxim.animal-phylogeny.reptilia-birds.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2620,21 +2653,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.reptilia-birds.view",
+          "to": "maxim.animal-phylogeny.reptilia-birds.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-reptilia-birds.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/11-REPTILIA-BIRDS.md",
             "custody": "partial"
           }
         }
@@ -2645,13 +2669,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-reptilia-birds.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2805,9 +2830,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
+          "to": "maxim.animal-phylogeny.mammalia.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "animal-phylogeny",
             "guide": "animal-phylogeny/12-MAMMALIA.md",
@@ -2839,7 +2864,7 @@
       }
     },
     {
-      "id": "maxim.animal-phylogeny.mammalia.pebble",
+      "id": "maxim.animal-phylogeny.mammalia.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2849,21 +2874,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.animal-phylogeny.mammalia.view",
+          "to": "maxim.animal-phylogeny.mammalia.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "animal-phylogeny",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.animal-phylogeny.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-animal-phylogeny-mammalia.json",
-            "module": "animal-phylogeny",
+            "guide": "animal-phylogeny/12-MAMMALIA.md",
             "custody": "partial"
           }
         }
@@ -2874,13 +2890,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-animal-phylogeny-mammalia.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

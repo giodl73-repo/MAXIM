@@ -63,6 +63,8 @@ produce Hobbesian enemies or Kantian friends depending on the culture that inter
 
 ## Section 1: Realism
 
+Classical realism emphasizes power and interest in international politics. Morgenthau’s formulation defines political interest in terms of power [@ir-sep-realism].
+
 ### Classical Realism — Morgenthau
 
 ```

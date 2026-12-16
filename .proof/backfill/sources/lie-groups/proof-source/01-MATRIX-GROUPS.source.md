@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MATRIX-GROUPS.md or promote .proof/backfill/sources/lie-groups/proof-source/01-MATRIX-GROUPS.source.md after review"
 proof_original: "01-MATRIX-GROUPS.md"
+proof_repair_command: "proof backfill 01-MATRIX-GROUPS.md --output-source .proof/backfill/sources/lie-groups/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ Every classical Lie group appears here.
 ---
 
 ## General Linear Group GL(n,R)
+
+The determinant is continuous, so its nonzero locus is open in the space of real matrices. This gives the general linear group its manifold structure [@lie-etingof].
 
 **Definition:** GL(n,R) = { A in M_n(R) : det(A) != 0 }
 

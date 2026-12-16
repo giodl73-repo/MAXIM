@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CATALOGING-AND-METADATA.md or promote .proof/backfill/sources/library-information-science/proof-source/02-CATALOGING-AND-METADATA.source.md after review"
 proof_original: "02-CATALOGING-AND-METADATA.md"
+proof_repair_command: "proof backfill 02-CATALOGING-AND-METADATA.md --output-source .proof/backfill/sources/library-information-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/02-CATALOGING-AND-METADATA.md
 canonical_path: library-information-science/02-CATALOGING-AND-METADATA.md
-backsource_ids: [proof-backfill:library-information-science:02-cataloging, git-history:library-information-science:02-cataloging]
+backsource_ids: [proof-backfill:library-information-science:02-cataloging-and-metadata, git-history:library-information-science:02-cataloging-and-metadata]
 concepts: [cataloging, metadata, MARC 21, AACR2, RDA, FRBR, BIBFRAME, Dublin Core, bibliographic description, authority control]
 root_concepts: [bibliographic metadata]
 index_roles: [guide]
@@ -65,6 +68,8 @@ orthogonal in software.
 ---
 
 ## MARC 21 — The Record Format (1968)
+
+MARC 21 defines record structures for exchanging data between systems, with separate formats for bibliographic, authority, and holdings records [@lis-loc-marc].
 
 MARC (MAchine-Readable Cataloging), developed at the Library of Congress under
 Henrietta Avram, was the first standard for putting catalog records into a

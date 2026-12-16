@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Ecologists study questions at organismal, population, community, and ecosystem levels. An ecosystem question includes exchanges with the nonliving environment [@openstaxEcologyScope].
+
 Ecology is the study of interactions between organisms and their environment. It operates at nested levels of organization and intersects every other biological and earth science. The fundamental insight: species don't exist in isolation — they exist in webs of relationships, constrained by physical environment and shaped by evolution.
 
 ```

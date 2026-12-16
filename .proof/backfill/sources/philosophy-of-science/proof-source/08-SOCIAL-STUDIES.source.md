@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SOCIAL-STUDIES.md or promote .proof/backfill/sources/philosophy-of-science/proof-source/08-SOCIAL-STUDIES.source.md after review"
 proof_original: "08-SOCIAL-STUDIES.md"
+proof_repair_command: "proof backfill 08-SOCIAL-STUDIES.md --output-source .proof/backfill/sources/philosophy-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ From the 1970s onward, a new approach to studying science emerged: instead of as
 ---
 
 ## The Strong Programme (Edinburgh School)
+
+Bloor’s symmetry principle calls for explaining beliefs judged true and beliefs judged false using the same kinds of causes [@philsci-bloor-programme].
 
 ### Bloor's Tenets
 

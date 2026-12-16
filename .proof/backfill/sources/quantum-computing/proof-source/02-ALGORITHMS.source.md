@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ALGORITHMS.md or promote .proof/backfill/sources/quantum-computing/proof-source/02-ALGORITHMS.source.md after review"
 proof_original: "02-ALGORITHMS.md"
+proof_repair_command: "proof backfill 02-ALGORITHMS.md --output-source .proof/backfill/sources/quantum-computing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Quantum Algorithms — From Deutsch to Shor to QAOA
 
 ## The Big Picture
+
+Grover's algorithm finds a marked item in an unstructured space of N candidates using on the order of the square root of N oracle queries [@quantum-computing-source-02].
 
 ```
 +------------------------------------------------------------------+

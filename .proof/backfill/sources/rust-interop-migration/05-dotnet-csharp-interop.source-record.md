@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-interop-migration/05-dotnet-csharp-interop.source-record.md
 canonical_path: .proof/backfill/sources/rust-interop-migration/05-dotnet-csharp-interop.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-interop-migration:05-dotnet-csharp-interop]
 concepts: [.NET interop, C# interop, P/Invoke, LibraryImport, SafeHandle, reverse P/Invoke, NuGet RID, native library]
 root_concepts: [.NET interop]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

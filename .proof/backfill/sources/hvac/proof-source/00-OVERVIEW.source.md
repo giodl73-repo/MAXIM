@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/hvac/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/hvac/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # HVAC Systems — Overview
 
 ## The Big Picture
+
+Some systems deliver heated or cooled air directly to occupied zones. Others circulate water from central equipment and transfer heat closer to each zone [@doe-hvac-modeling].
 
 HVAC is one integrated control problem: move heat where you want it, dilute contaminants
 to acceptable concentration, and maintain moisture in the human comfort band — all while

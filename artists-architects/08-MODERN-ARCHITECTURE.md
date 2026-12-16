@@ -21,6 +21,11 @@ updated: null
 
 ## The Break with Classicism
 
+The Bauhaus links modern architecture to a school and a teaching
+practice. Its buildings at Dessau provide a documented case for
+comparing that pedagogy with built work.
+[@unescoBauhausArchitecture].
+
 Modern architecture emerged from a specific historical problem: industrialization produced new building types (factories, railway stations, office towers, apartment blocks) and new materials (cast iron, steel, reinforced concrete, plate glass) that had no classical precedent.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-OPTIMIZATION.md or promote .proof/backfill/sources/compilers/proof-source/06-OPTIMIZATION.source.md after review"
 proof_original: "06-OPTIMIZATION.md"
+proof_repair_command: "proof backfill 06-OPTIMIZATION.md --output-source .proof/backfill/sources/compilers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ global analyses and vice versa.
 ---
 
 ## Local Optimizations
+
+LLVM’s `instcombine` rewrites instruction patterns into simpler forms while preserving the control-flow graph. The documented `aggressive-instcombine` pass can also modify the graph [@llvm-passes, instcombine and aggressive-instcombine].
 
 Within a single basic block, control flow is trivial (straight line), so these need
 no dataflow — just a forward scan.

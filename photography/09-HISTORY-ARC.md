@@ -58,16 +58,19 @@ PHOTOGRAPHY HISTORY — TIMELINE:
 
 ## The Inventors: 1826–1851
 
+The Harry Ransom Center dates Niépce's surviving *View from the Window at
+Le Gras* to 1826 or 1827. The date range reflects how the institution describes
+the object [@hrcNiepceFirstPhotograph].
+
 ### Niépce and the First Photograph
 
 ```
 JOSEPH NICÉPHORE NIÉPCE (1765–1833):
 
-THE VIEW FROM THE WINDOW AT LE GRAS (c.1826):
+THE VIEW FROM THE WINDOW AT LE GRAS (1826 OR 1827):
   Process: bitumen of Judea (light-sensitive asphalt) on pewter plate
   Camera obscura: focused image of window view at Niépce's estate
-  Exposure time: approximately 8 hours (sun appears to illuminate both sides of
-    courtyard in the image — moved from east to west during exposure)
+  Exposure time: long and uncertain
   Development: polished with lavender oil + white petroleum → removes unexposed areas
 
   IMAGE: very dim; barely visible without enhancement

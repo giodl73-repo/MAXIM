@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-INFERENCE-DEPLOYMENT.md or promote .proof/backfill/sources/ai-engineering/proof-source/08-INFERENCE-DEPLOYMENT.source.md after review"
 proof_original: "08-INFERENCE-DEPLOYMENT.md"
+proof_repair_command: "proof backfill 08-INFERENCE-DEPLOYMENT.md --output-source .proof/backfill/sources/ai-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -140,6 +143,8 @@ updated: null
 ## Attention Optimizations
 
 ### FlashAttention
+
+FlashAttention tiles the attention calculation to reduce transfers between GPU high-bandwidth memory and on-chip SRAM. It computes exact attention in the algorithmic sense while retaining the quadratic arithmetic cost of dense attention [@dao2022flashattention, §3].
 
 ```
   Standard attention: the memory bottleneck

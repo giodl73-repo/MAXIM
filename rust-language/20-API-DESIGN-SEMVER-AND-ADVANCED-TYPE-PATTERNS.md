@@ -51,6 +51,8 @@ library authors reach for.
 
 ## Cargo SemVer: What Breaks
 
+Adding a variant to a public enum can break exhaustive downstream matches. Marking the enum `#[non_exhaustive]` before publishing it requires downstream code to handle future variants [@cargoSemver].
+
 Cargo uses SemVer-compatible ranges during dependency resolution; it cannot
 verify that a published release actually preserves compatibility. Use these
 categories as API review guidance:

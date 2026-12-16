@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ROOT-SYSTEMS.md or promote .proof/backfill/sources/lie-groups/proof-source/05-ROOT-SYSTEMS.source.md after review"
 proof_original: "05-ROOT-SYSTEMS.md"
+proof_repair_command: "proof backfill 05-ROOT-SYSTEMS.md --output-source .proof/backfill/sources/lie-groups/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,10 +65,12 @@ classification of root systems is equivalent to the classification of semisimple
 
 ## The Cartan Decomposition
 
+For a complex semisimple Lie algebra, the nonzero weights of the Cartan subalgebra acting by the adjoint representation are the roots [@lie-etingof].
+
 Let g be a complex semisimple Lie algebra. A **Cartan subalgebra** h is a maximal abelian
 subalgebra consisting of semisimple (diagonalizable) elements.
 
-For matrix algebras: h is the diagonal matrices.
+For sl(n, C), one choice of h is the trace-zero diagonal matrices.
 
 **Root space decomposition:**
 Since h is abelian and acts on g by the adjoint representation ad: h -> End(g), the

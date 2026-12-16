@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: computing/05-FRONTEND.md
 canonical_path: computing/05-FRONTEND.md
-backsource_ids: [proof-backfill:computing-software:05-frontend, git-history:computing-software:05-frontend]
+backsource_ids: [proof-backfill:computing-software:05-frontend-frameworks, git-history:computing-software:05-frontend-frameworks]
 concepts: [frontend frameworks, react, vue, angular, svelte, declarative ui, components, virtual dom]
 root_concepts: [frontend frameworks, react]
 index_roles: [guide, root-concept]
@@ -20,6 +20,8 @@ updated: null
 # Frontend Frameworks — A Layered Guide
 
 ## The Big Picture
+
+React calls components to determine what to display and applies changes to the DOM during the commit phase [@computing-source-05].
 
 Frontend frameworks solve one problem: **keeping the UI in sync with data**. Without them, you write imperative DOM manipulation. With them, you declare what the UI *should look like* and the framework figures out how to get there.
 

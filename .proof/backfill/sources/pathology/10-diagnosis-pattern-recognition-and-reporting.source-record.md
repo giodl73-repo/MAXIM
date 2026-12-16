@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/pathology/10-diagnosis-pattern-recognition-and-reporting.source-record.md
 canonical_path: .proof/backfill/sources/pathology/10-diagnosis-pattern-recognition-and-reporting.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:pathology:10-diagnosis-pattern-recognition-and-reporting]
 concepts: [pattern-recognition, differential-pattern-classes, ancillary-testing, diagnostic-certainty, grading-staging-margins, synoptic-reporting]
 root_concepts: [diagnostic-pathology]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `9` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

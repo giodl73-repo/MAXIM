@@ -131,6 +131,8 @@ reduction is the design.
 
 ## The Big Picture
 
+On the web, layout can arrange content in rows and columns independently of its source order. Keep the document order meaningful for readers who navigate it sequentially [@w3cGridLayout, §1].
+
 ```
 +--------------------------------------------------------------------+
 |                    GRAPHIC DESIGN FIELD MAP                        |

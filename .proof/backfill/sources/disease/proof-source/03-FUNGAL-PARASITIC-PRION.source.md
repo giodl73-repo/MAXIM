@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-FUNGAL-PARASITIC-PRION.md or promote .proof/backfill/sources/disease/proof-source/03-FUNGAL-PARASITIC-PRION.source.md after review"
 proof_original: "03-FUNGAL-PARASITIC-PRION.md"
+proof_repair_command: "proof backfill 03-FUNGAL-PARASITIC-PRION.md --output-source .proof/backfill/sources/disease/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Fungal, Parasitic, and Prion Disease
 
 ## The Big Picture
+
+Ringworm is a fungal infection that can affect the skin, scalp, or nails [@disease-source-03].
 
 ```
 THREE PATHOGEN CLASSES THAT DON'T FIT BACTERIAL/VIRAL:

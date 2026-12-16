@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-LIVESTOCK-HEALTH.md or promote .proof/backfill/sources/veterinary-medicine/proof-source/06-LIVESTOCK-HEALTH.source.md after review"
 proof_original: "06-LIVESTOCK-HEALTH.md"
+proof_repair_command: "proof backfill 06-LIVESTOCK-HEALTH.md --output-source .proof/backfill/sources/veterinary-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ Cross-references: `agriculture/` for the production context, `public-health/` an
 ---
 
 ## The Production Species and Their Output
+
+In dairy herds, nutrition and management around calving can help reduce the risk of milk fever [@veterinary-medicine-source-06].
 
 ```
 +------------------------------------------------------------------------------+

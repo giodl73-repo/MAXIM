@@ -60,7 +60,7 @@ DISTRIBUTED TRANSACTION PROBLEM SPACE
 
 ## Two-Phase Commit (2PC)
 
-The classic protocol for distributed atomic commit. Used inside databases; explicit in distributed middleware (DTC — Microsoft Distributed Transaction Coordinator, which you would know from ADO.NET `System.Transactions`).
+Two-phase commit coordinates an atomic commit decision. A prepared participant can be left waiting if the coordinator fails before it learns the outcome [@gray2006commit, §2.2].
 
 ### Protocol
 
@@ -277,7 +277,7 @@ SEQUENCE (for ordered lists / text)
 
 ## Google Spanner and TrueTime
 
-Spanner (2012) achieves external consistency (strict serializability) globally without sacrificing availability by using hardware clocks with known uncertainty bounds.
+Spanner uses TrueTime’s clock uncertainty bounds and commit wait to provide external consistency. Transactions that need a replicated group to make progress can still be blocked if that group loses its quorum [@corbett2012spanner, §§2.1, 4.1.2].
 
 ### TrueTime API
 

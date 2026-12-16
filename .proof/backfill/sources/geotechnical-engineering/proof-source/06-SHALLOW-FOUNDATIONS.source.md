@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SHALLOW-FOUNDATIONS.md or promote .proof/backfill/sources/geotechnical-engineering/proof-source/06-SHALLOW-FOUNDATIONS.source.md after review"
 proof_original: "06-SHALLOW-FOUNDATIONS.md"
+proof_repair_command: "proof backfill 06-SHALLOW-FOUNDATIONS.md --output-source .proof/backfill/sources/geotechnical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Shallow Foundations: Bearing Capacity, Settlement, Mats
 
 ## The Big Picture
+
+Shallow foundation checks address both bearing capacity and settlement. A footing can have enough bearing resistance and still settle more than the structure can tolerate [@fhwa-shallow-foundations-manual].
 
 Shallow foundations transfer structural loads to near-surface soils — typically within 3 meters of the ground surface. The two governing criteria are: (1) the soil must not fail in shear (bearing capacity), and (2) settlements must be within acceptable limits. In practice, settlement almost always governs in soft soils; bearing capacity governs in weak fills or very soft clays.
 

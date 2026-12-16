@@ -52,6 +52,8 @@ BOTH:
 
 ## The Columbia University Oral History Project
 
+Columbia’s oral history collection traces its institutional beginnings to Allan Nevins’s program founded in 1948 [@oral-columbia-history].
+
 The oldest institutional oral history program in the world:
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MODERN-PRECISION-WARFARE.md or promote .proof/backfill/sources/military-history/proof-source/09-MODERN-PRECISION-WARFARE.source.md after review"
 proof_original: "09-MODERN-PRECISION-WARFARE.md"
+proof_repair_command: "proof backfill 09-MODERN-PRECISION-WARFARE.md --output-source .proof/backfill/sources/military-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Modern Precision Warfare: Gulf War RMA, Network-Centric Operations, COIN, Drones, A2/AD
 
 ## The Big Picture: The Modern Precision Warfare Landscape
+
+Iraq's 1990 invasion of Kuwait prompted United Nations sanctions and a U.S.-led coalition war in 1991 [@military-history-source-09].
 
 ```
 +------------------------------------------------------------------+

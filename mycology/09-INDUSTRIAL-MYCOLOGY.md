@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Yeast fermentation produces carbon dioxide that expands in dough and helps bread rise [@mycology-source-09].
+
 ```
 +------------------------------------------------------------------+
 |              FUNGI AS INDUSTRIAL WORKHORSES                      |

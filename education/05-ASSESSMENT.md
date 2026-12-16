@@ -57,6 +57,8 @@ Assessment is the process of gathering evidence about student learning. The type
 
 ## The Formative/Summative Distinction
 
+Black and Wiliam define assessment as formative when teachers, peers, or learners use evidence of achievement to make better decisions about the next steps in instruction [@black-wiliam-formative, p. 9].
+
 ### Formative Assessment
 
 ```

@@ -56,6 +56,8 @@ Media studies analyzes how media forms, industries, and texts shape culture, pow
 
 ## Theoretical Genealogy
 
+Stuart Hall distinguishes the production of a television message from its interpretation and allows that viewers can interpret a message differently from the meaning preferred by its producers [@media-hall-encoding].
+
 ```
   1920s   CHICAGO SCHOOL COMMUNICATION
           Dewey, Park -- communication as democracy's foundation

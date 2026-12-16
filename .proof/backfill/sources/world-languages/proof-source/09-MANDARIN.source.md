@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MANDARIN.md or promote .proof/backfill/sources/world-languages/proof-source/09-MANDARIN.source.md after review"
 proof_original: "09-MANDARIN.md"
+proof_repair_command: "proof backfill 09-MANDARIN.md --output-source .proof/backfill/sources/world-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Mandarin Chinese — Language Reference (Deep Dive)
 
 ## Profile at a Glance
+
+Standard Mandarin distinguishes four main tones and also has a neutral tone [@world-languages-source-09].
 
 ```
 +--------------------------------------------------------------------+

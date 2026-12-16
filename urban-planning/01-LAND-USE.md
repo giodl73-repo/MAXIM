@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+New York City's zoning rules regulate permitted uses, building size and placement, and parking [@urban-planning-source-01].
+
 Zoning is the primary legal mechanism through which cities control what gets built where. It is the API contract of the built environment — defining permitted uses, dimensional limits, and procedural requirements for every parcel of land.
 
 ```

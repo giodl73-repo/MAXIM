@@ -58,6 +58,8 @@ anholonomy in physics).
 
 ## Lie Groups as Manifolds: Left-Invariant Structures
 
+Left translation extends each tangent vector at the identity uniquely to a left-invariant vector field [@lie-kemp-invariant].
+
 Every Lie group G is a smooth manifold. The group structure gives canonical geometric objects.
 
 **Left translation:** L_g: G -> G, L_g(h) = gh. This is a diffeomorphism (smooth with smooth
@@ -165,7 +167,7 @@ The **curvature** of a connection A is the Lie-algebra-valued 2-form:
 ```
 F = dA + (1/2)[A, A] in Omega^2(P, g)
 ```
-where [A,A] means: for vector fields X,Y, [A,A](X,Y) = [A(X), A(Y)] (Lie bracket in g).
+where [A,A] means: for vector fields X,Y, `[A,A](X,Y) = [A(X), A(Y)]` (Lie bracket in g).
 
 **Local expression:** In a local gauge (choice of section), with A_mu = A_local:
 ```

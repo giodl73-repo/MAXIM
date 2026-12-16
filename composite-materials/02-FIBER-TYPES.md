@@ -348,6 +348,8 @@ The compression failure mechanism:
 
 ## Fiber Property Comparison
 
+Several reinforcement families are used in aircraft composites. The FAA’s manufacturing quality guidance explicitly identifies carbon, boron, aramid, and glass fibers in reinforced polymer structures [@faa-composite-quality].
+
 | Property | CF (IM) | E-glass | S-glass | Kevlar 49 | Flax |
 |----------|---------|---------|---------|-----------|------|
 | Density (g/cm³) | 1.78 | 2.57 | 2.49 | 1.44 | 1.45 |

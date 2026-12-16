@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The immune system combines innate defenses that act early with adaptive responses that recognize specific antigens [@immunology-source-00].
+
 ```
 THE IMMUNE SYSTEM AS A DISTRIBUTED COMPUTING SYSTEM
 =====================================================

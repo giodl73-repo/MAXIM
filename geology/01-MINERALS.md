@@ -71,6 +71,8 @@ The crystal system determines cleavage directions, optical properties, and habit
 
 ## Silicate Structure — The Fundamental Framework
 
+The silicon–oxygen tetrahedron is the structural unit for the silicates discussed here. Olivine has isolated tetrahedra, while minerals such as pyroxenes and micas link tetrahedra into chains or sheets [@earleSilicateMinerals].
+
 The silicate tetrahedron [SiO₄]⁴⁻ is the basic structural unit. How tetrahedra link together determines mineral class:
 
 ```

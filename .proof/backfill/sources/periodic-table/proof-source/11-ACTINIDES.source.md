@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-ACTINIDES.md or promote .proof/backfill/sources/periodic-table/proof-source/11-ACTINIDES.source.md after review"
 proof_original: "11-ACTINIDES.md"
+proof_repair_command: "proof backfill 11-ACTINIDES.md --output-source .proof/backfill/sources/periodic-table/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Actinides — Ac through Lr (Z=89–103)
 
 ## The Big Picture
+
+The actinide series runs from actinium through lawrencium, atomic numbers 89 to 103 [@pt-iupac-table].
 
 The 5f series: all radioactive, the elements that defined the 20th century through nuclear weapons
 and power, and the heaviest atoms synthesized by human hands.

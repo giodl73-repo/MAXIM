@@ -83,6 +83,8 @@ SATURATION VAPOR PRESSURE:
 
 ## Collision-Coalescence — Warm Cloud Process
 
+In warm clouds, droplets falling at different speeds can collide and merge. Repeated collisions can grow some droplets large enough to fall as rain [@nwsCloudDevelopment].
+
 In tropical clouds where cloud tops stay above 0°C (all-liquid clouds):
 
 ```

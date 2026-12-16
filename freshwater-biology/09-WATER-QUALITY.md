@@ -48,6 +48,8 @@ WATER QUALITY MONITORING FRAMEWORK
 
 ## Section 1 — Physical Parameters
 
+Cold water can hold more dissolved oxygen than warm water. Oxygen measurements also reflect local processes such as photosynthesis and respiration [@usgs-dissolved-oxygen-water].
+
 ### Temperature
 
 ```

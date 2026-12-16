@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-EFFICIENCY-CODES.md or promote .proof/backfill/sources/hvac/proof-source/09-EFFICIENCY-CODES.source.md after review"
 proof_original: "09-EFFICIENCY-CODES.md"
+proof_repair_command: "proof backfill 09-EFFICIENCY-CODES.md --output-source .proof/backfill/sources/hvac/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # HVAC Efficiency & Codes
 
 ## The Big Picture
+
+SEER2 summarizes seasonal cooling performance, while HSPF2 summarizes seasonal heating performance under the specified test procedures [@energystar-heat-pump-criteria].
 
 HVAC efficiency regulation operates at three levels: federal minimum standards (floor),
 voluntary programs (Energy Star, etc.), and building codes (IECC climate zones).

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-TIME-SERIES.md or promote .proof/backfill/sources/data-science/proof-source/14-TIME-SERIES.source.md after review"
 proof_original: "14-TIME-SERIES.md"
+proof_repair_command: "proof backfill 14-TIME-SERIES.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -49,6 +52,8 @@ TIME SERIES TAXONOMY
 ---
 
 ## 1. Stationarity
+
+Differencing can remove some changes in the level of a time series. For a seasonal pattern, seasonal differencing compares each observation with the one a full season earlier [@hyndman-arima, section 9.1].
 
 **Strict stationarity**: the joint distribution of (x_t, ..., x_{t+k}) is the same for all t and k.
 

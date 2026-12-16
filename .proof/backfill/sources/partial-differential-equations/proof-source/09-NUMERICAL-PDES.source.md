@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-NUMERICAL-PDES.md or promote .proof/backfill/sources/partial-differential-equations/proof-source/09-NUMERICAL-PDES.source.md after review"
 proof_original: "09-NUMERICAL-PDES.md"
+proof_repair_command: "proof backfill 09-NUMERICAL-PDES.md --output-source .proof/backfill/sources/partial-differential-equations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ Each has a distinct philosophy and ideal domain of application.
 ---
 
 ## Finite Difference Approximations
+
+On a uniform grid, the centered three-point approximation to the second derivative has second-order truncation error for sufficiently smooth functions [@pde-mit-finite-diff].
 
 ### Deriving Difference Formulas
 

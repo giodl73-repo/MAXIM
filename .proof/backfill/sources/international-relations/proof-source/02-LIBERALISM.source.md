@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-LIBERALISM.md or promote .proof/backfill/sources/international-relations/proof-source/02-LIBERALISM.source.md after review"
 proof_original: "02-LIBERALISM.md"
+proof_repair_command: "proof backfill 02-LIBERALISM.md --output-source .proof/backfill/sources/international-relations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ LIBERALISM IN IR — FAMILY TREE
 ---
 
 ## Kant's Perpetual Peace (1795)
+
+Kant's second definitive article calls for a federation of free states [@ir-kant-peace].
 
 Kant's essay is the ur-text of liberal IR. Written during the French Revolutionary Wars, it proposed conditions for permanent peace:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MODEL-CHECKING.md or promote .proof/backfill/sources/formal-methods/proof-source/02-MODEL-CHECKING.source.md after review"
 proof_original: "02-MODEL-CHECKING.md"
+proof_repair_command: "proof backfill 02-MODEL-CHECKING.md --output-source .proof/backfill/sources/formal-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ The key word is automatically — no human-written proofs, just state space expl
 ---
 
 ## Kripke Structures: The Semantic Foundation
+
+A Kripke structure identifies possible starting states and transitions between states. Its labeling function records which atomic propositions hold at each state [@comjnl-kripke-structures].
 
 A Kripke structure M = (S, S0, R, L) where:
 

@@ -93,6 +93,8 @@ a transport (low-latency small messages vs high-throughput bulk), except the cli
 
 ## 1. Pointing and Fitts' Law — Applied, Bounded, Dated
 
+Fitts’ law models the time needed for a rapid aimed movement using the distance to the target and the target’s width [@mackenzie-fitts-1992].
+
 The best-established applied law in interface design. **Fitts' Law** (Paul Fitts, **1954**) models
 the **movement time to acquire a target** as a function of distance and target size. HCI uses the
 **Shannon formulation** (MacKenzie, "Fitts' law as a research and design tool in human–computer

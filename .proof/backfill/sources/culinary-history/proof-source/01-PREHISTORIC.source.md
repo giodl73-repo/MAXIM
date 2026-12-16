@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PREHISTORIC.md or promote .proof/backfill/sources/culinary-history/proof-source/01-PREHISTORIC.source.md after review"
 proof_original: "01-PREHISTORIC.md"
+proof_repair_command: "proof backfill 01-PREHISTORIC.md --output-source .proof/backfill/sources/culinary-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -103,6 +106,8 @@ Net result: same food → ~30% more usable calories when cooked
 ---
 
 ## Hearth Archaeology
+
+At Wonderwerk Cave in South Africa, researchers identified burned bone and plant ash in sediments dated to about one million years ago. This establishes burning inside the cave and leaves the specific uses of the fire open [@berna-wonderwerk-fire].
 
 ### What Survives
 

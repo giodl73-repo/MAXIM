@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/philosophy-of-mind/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/philosophy-of-mind/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Philosophy of mind is not just abstract metaphysics — it is now urgently pract
 ---
 
 ## The Major Positions on the Mind-Body Problem
+
+Substance dualism and property dualism make different claims: the former posits a distinct mental substance, while the latter posits irreducibly mental properties [@philmind-sep-dualism].
 
 ```
 MIND-BODY POSITIONS MAP

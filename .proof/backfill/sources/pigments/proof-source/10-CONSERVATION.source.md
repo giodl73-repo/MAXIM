@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-CONSERVATION.md or promote .proof/backfill/sources/pigments/proof-source/10-CONSERVATION.source.md after review"
 proof_original: "10-CONSERVATION.md"
+proof_repair_command: "proof backfill 10-CONSERVATION.md --output-source .proof/backfill/sources/pigments/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ updated: null
 ---
 
 ## Why Pigments Degrade
+
+Visible light can fade sensitive colorants, and the damage accumulates with exposure [@pig-cci-light].
 
 ### Photodegradation (Organic Pigments)
 

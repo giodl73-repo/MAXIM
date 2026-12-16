@@ -88,6 +88,10 @@ CIRCANNUAL RHYTHM:
 
 ## The Navigation Toolkit
 
+In planetarium experiments, Stephen Emlen found that indigo buntings can
+orient using stellar cues. This evidence concerns a compass direction in
+the tested species and conditions [@emlenStellarCompass].
+
 Birds use a multi-layered navigation system. Different cues dominate at different scales and developmental stages.
 
 ```
@@ -246,6 +250,10 @@ TRANSOCEANIC ROUTES:
 ---
 
 ## Stopover Ecology
+
+Migratory birds may spend months in breeding or nonbreeding areas and
+visit stopovers briefly to rest and refuel. A threat at one stage of the
+journey can undermine conservation at another [@birdlifeGlobalFlyways].
 
 ```
 STOPOVER BIOLOGY

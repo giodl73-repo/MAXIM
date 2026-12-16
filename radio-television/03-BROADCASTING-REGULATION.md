@@ -63,6 +63,8 @@ KEY PRINCIPLE: Spectrum is owned by the public
 
 ## Radio Act of 1912
 
+The Radio Act of 1912 established a federal licensing system for radio transmission in the United States [@rtv-usreports-radio].
+
 ```
 RADIO ACT OF 1912
 

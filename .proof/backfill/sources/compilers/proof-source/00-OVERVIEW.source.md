@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/compilers/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/compilers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -108,6 +111,8 @@ executes inside.
 ---
 
 ## The Three-Phase Split — Why It Exists
+
+Clang’s driver makes some stage boundaries visible through its stop options. For instance, `-fsyntax-only` runs preprocessing, parsing, and semantic analysis without generating code [@clang-driver-stages].
 
 The frontend/middle/backend partition is the load-bearing architecture of every
 production compiler. Each phase has a different *reason to change*.

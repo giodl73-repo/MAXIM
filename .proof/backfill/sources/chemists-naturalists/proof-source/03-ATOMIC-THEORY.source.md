@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ATOMIC-THEORY.md or promote .proof/backfill/sources/chemists-naturalists/proof-source/03-ATOMIC-THEORY.source.md after review"
 proof_original: "03-ATOMIC-THEORY.md"
+proof_repair_command: "proof backfill 03-ATOMIC-THEORY.md --output-source .proof/backfill/sources/chemists-naturalists/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Atomic Theory — Dalton, Avogadro, Gay-Lussac, Berzelius
 
 ## The Question: What Are Elements Made Of?
+
+Dalton used the proportions in which elements combine to develop his atomic theory and estimate relative atomic weights [@shi-dalton].
 
 Lavoisier had defined elements operationally (can't be decomposed). But what ARE
 they? Dalton's atomic theory answered: elements consist of atoms — indivisible

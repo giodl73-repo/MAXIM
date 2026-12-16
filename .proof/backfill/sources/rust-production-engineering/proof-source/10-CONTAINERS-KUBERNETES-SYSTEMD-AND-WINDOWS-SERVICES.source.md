@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-CONTAINERS-KUBERNETES-SYSTEMD-AND-WINDOWS-SERVICES.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/10-CONTAINERS-KUBERNETES-SYSTEMD-AND-WINDOWS-SERVICES.source.md after review"
 proof_original: "10-CONTAINERS-KUBERNETES-SYSTEMD-AND-WINDOWS-SERVICES.md"
+proof_repair_command: "proof backfill 10-CONTAINERS-KUBERNETES-SYSTEMD-AND-WINDOWS-SERVICES.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/10-CONTAINERS-KUBERNETES-SYSTEMD-AND-WINDOWS-SERVICES.md
 canonical_path: rust-production-engineering/10-CONTAINERS-KUBERNETES-SYSTEMD-AND-WINDOWS-SERVICES.md
-backsource_ids: [proof-backfill:rust-production-engineering:10-containers-kubernetes-systemd-windows-services]
+backsource_ids: [proof-backfill:rust-production-engineering:10-containers-kubernetes-systemd-windows-services, git-history:rust-production-engineering:10-containers-kubernetes-systemd-windows-services]
 concepts: [containers, kubernetes, systemd, windows services, process supervision, resource limits, deployment platforms]
 root_concepts: [deployment platforms]
 index_roles: [guide]
@@ -104,6 +107,8 @@ processes, it must reap them or use a suitable init. Ensure the Rust process
 receives the stop signal directly; shell-form entrypoints can interfere.
 
 ## Kubernetes Is a Control-Plane Choice
+
+Kubernetes treats Pods as disposable. A controller can create a replacement after failure, but that replacement has a new identity. Keep durable state outside the individual Pod lifecycle [@kubernetesPodLifecycle].
 
 ```yaml
 apiVersion: apps/v1

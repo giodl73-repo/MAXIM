@@ -21,6 +21,8 @@ updated: null
 
 ## What Structuralism Is
 
+Trubetzkoy and Jakobson helped develop the Prague School account of phonemic oppositions and distinctive features [@semiotics-source-03].
+
 Structuralism is the application of Saussure's linguistic methodology — the study of signs as relational systems of differences — to domains beyond language: myth, kinship, unconscious, literature, culture. Its core claim is that beneath the surface of phenomena lies an underlying structure (a system of oppositions and rules) that generates the surface forms.
 
 The Prague School (Prague Linguistic Circle, 1926–1948) was the first major institutional application of Saussurean ideas. It made fundamental contributions to phonology, the theory of functions of language, and the poetics of language.

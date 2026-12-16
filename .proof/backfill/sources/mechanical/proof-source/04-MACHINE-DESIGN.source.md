@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MACHINE-DESIGN.md or promote .proof/backfill/sources/mechanical/proof-source/04-MACHINE-DESIGN.source.md after review"
 proof_original: "04-MACHINE-DESIGN.md"
+proof_repair_command: "proof backfill 04-MACHINE-DESIGN.md --output-source .proof/backfill/sources/mechanical/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -166,6 +169,10 @@ Ductile materials redistribute stress at notch (q < 1). Brittle materials: q ≈
 ---
 
 ## Fatigue
+
+Repeated loading can cause fatigue failure. An S–N curve relates
+stress amplitude to cycles to failure under the stated test conditions
+[@mitOcwFatigue, Fatigue Failure].
 
 ### S-N (Wöhler) Curve
 

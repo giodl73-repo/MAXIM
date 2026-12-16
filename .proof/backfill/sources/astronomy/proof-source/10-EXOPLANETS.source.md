@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-EXOPLANETS.md or promote .proof/backfill/sources/astronomy/proof-source/10-EXOPLANETS.source.md after review"
 proof_original: "10-EXOPLANETS.md"
+proof_repair_command: "proof backfill 10-EXOPLANETS.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ updated: null
 ---
 
 ## 1. Detection Methods
+
+Transit depth constrains the planet’s size relative to its star. Estimating the planet’s absolute radius from that measurement also requires an estimate of the stellar radius [@nasaExoplanetTransit].
 
 ### Transit Method (Kepler/TESS)
 

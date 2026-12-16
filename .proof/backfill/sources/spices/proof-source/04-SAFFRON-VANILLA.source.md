@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SAFFRON-VANILLA.md or promote .proof/backfill/sources/spices/proof-source/04-SAFFRON-VANILLA.source.md after review"
 proof_original: "04-SAFFRON-VANILLA.md"
+proof_repair_command: "proof backfill 04-SAFFRON-VANILLA.md --output-source .proof/backfill/sources/spices/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Saffron & Vanilla — The World's Most Expensive Spices
 
 ## The Big Picture
+
+Saffron is made from the dried stigmas of *Crocus sativus* [@spices-source-04].
 
 ```
 +------------------------------------------------------------------+

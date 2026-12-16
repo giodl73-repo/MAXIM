@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-POSTMODERN-CHALLENGE.md or promote .proof/backfill/sources/historiography/proof-source/06-POSTMODERN-CHALLENGE.source.md after review"
 proof_original: "06-POSTMODERN-CHALLENGE.md"
+proof_repair_command: "proof backfill 06-POSTMODERN-CHALLENGE.md --output-source .proof/backfill/sources/historiography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ THE POSTMODERN CHALLENGE MAP
 ---
 
 ## Hayden White: Metahistory and Verbal Fiction
+
+White’s 1973 study examines the literary forms through which nineteenth-century historians and philosophers organized accounts of the past [@jhu-white-metahistory].
 
 Hayden White's Metahistory (1973) is the most influential work of post-war American historical theory, and the most controversial:
 

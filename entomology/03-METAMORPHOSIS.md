@@ -58,6 +58,8 @@ METAMORPHOSIS STRATEGIES IN INSECTS
 
 ## Hemimetabolous Development
 
+In hemimetabolous development, nymphs acquire adult features across successive molts without a pupal stage [@ncsu-insect-morphogenesis].
+
 ### The Nymph Series
 
 In hemimetabola, the immature stages (nymphs) resemble adults but lack functional wings and reproductive organs. Each instar adds wing pads that grow progressively. The terminal molt produces a functional adult.

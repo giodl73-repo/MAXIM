@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PLATE-TECTONICS.md or promote .proof/backfill/sources/geology/proof-source/05-PLATE-TECTONICS.source.md after review"
 proof_original: "05-PLATE-TECTONICS.md"
+proof_repair_command: "proof backfill 05-PLATE-TECTONICS.md --output-source .proof/backfill/sources/geology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -25,7 +28,11 @@ updated: null
 ---
 # Plate Tectonics — Seafloor Spreading, Wilson Cycle, Mantle Plumes
 
-**Bridge — plate tectonics as the grand unified theory of geology:** Before the 1960s, geology was a collection of disconnected empirical observations: mountain ranges appeared for unclear reasons, earthquakes and volcanoes had unexplained distributions, identical fossils appeared on separate continents, and the ocean floor had mysterious linear magnetic striping. Plate tectonics unified these the way Maxwell's equations unified electricity, magnetism, and light — all disparate phenomena became instances of one mechanism. The parallel to software: it is the architectural refactoring that revealed every legacy module (earthquake seismology, stratigraphy, paleontology, volcanology) was implementing the same underlying abstraction. Once the framework clicked, each formerly ad-hoc observation became a predictable consequence. Continental drift without a mechanism (Wegener, 1912) was a correct observation without a theory — like identifying a performance regression without understanding the cause. Seafloor spreading (Hess, 1960) + magnetic striping (Vine & Matthews, 1963) provided the mechanism; GPS today measures it directly to millimeter precision.
+**What plate tectonics explains.** Plate motion connects earthquake and volcano
+belts with processes at plate boundaries. The ages and magnetic patterns of
+ocean-floor rocks support seafloor spreading. Geodetic measurements provide
+a separate way to estimate how the surface moves today.
+[@usgsTectonicsDeveloping] [@usgsSanAndreas]
 
 ## The Big Picture
 
@@ -71,7 +78,11 @@ DRIVERS: slab pull + ridge push + mantle coupling by regime
 
 ## Seafloor Spreading — The Key Evidence (1960s)
 
-Harry Hess (1960): ocean ridges are spreading centers where new ocean crust is continuously generated. Vine & Matthews (1963): magnetic stripes flanking ridges confirmed this.
+Hess published his seafloor-spreading account in 1962. In 1963, Frederick Vine
+and Drummond Matthews, and independently Lawrence Morley, proposed that new
+oceanic crust preserved reversals in Earth's magnetic field as it moved away
+from ridges. Matching patterns on opposite flanks gave researchers a test of
+seafloor spreading. [@usgsHess] [@usgsMagneticStripes]
 
 ```
 MAGNETIC REVERSAL RECORD:
@@ -164,7 +175,10 @@ Ridge 1          Ridge 2
      segment
 ```
 
-**San Andreas Fault** — Pacific Plate sliding NW past North American Plate at ~5 cm/yr. Not a subduction zone (no trench). Produces large (M7–8) but not megathrust earthquakes. The Big Bend is a compressional restraining bend → Transverse Ranges.
+**San Andreas Fault.** The Pacific and North American plates move past each
+other in California at about 50 mm/yr. Movement is distributed across faults
+in the boundary zone. The slip rate on the San Andreas itself varies by
+segment. [@usgsSanAndreas] [@usgsSanAndreasStrands]
 
 **Oceanic transform faults** (fracture zones) — offset ridge segments. The fracture zone beyond the active transform is a fossil scar, seismically quiet. Transforms connect segments of offset ridges; they connect two constructive margins, not destructive.
 

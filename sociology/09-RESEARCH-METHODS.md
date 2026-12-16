@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Sociologists can collect original data through surveys or observation, or analyze data already collected by others [@sociology-source-09].
+
 Sociological methods are a toolkit for generating systematic knowledge about social life. The fundamental choice is between **quantitative** approaches (measure, correlate, generalize) and **qualitative** approaches (interpret meaning, understand context, generate theory). Each answers different kinds of questions and has different validity concerns. Most sophisticated sociology uses both — not to "triangulate" but because different methods access genuinely different aspects of social reality.
 
 ```

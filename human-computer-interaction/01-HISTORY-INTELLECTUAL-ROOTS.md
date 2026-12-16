@@ -84,6 +84,8 @@ resolves to *"because of what shipped first and what people already learned."*
 
 ## 1. The Memex — Association as the Organizing Idea (Bush, 1945)
 
+Bush imagined that a reader could link items into an associative trail, return to the sequence, and share it with another reader [@bush-as-we-may-think].
+
 Vannevar Bush's essay **"As We May Think"** (*The Atlantic*, **July 1945**) described the
 **memex**: a desk-sized device storing a person's books and records on microfilm, navigable by
 **associative "trails"** the user builds by linking documents. No memex was ever built, and the

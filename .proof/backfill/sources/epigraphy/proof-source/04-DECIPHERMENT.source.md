@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-DECIPHERMENT.md or promote .proof/backfill/sources/epigraphy/proof-source/04-DECIPHERMENT.source.md after review"
 proof_original: "04-DECIPHERMENT.md"
+proof_repair_command: "proof backfill 04-DECIPHERMENT.md --output-source .proof/backfill/sources/epigraphy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -265,6 +268,8 @@ FAVORABLE CONDITIONS FOR LINEAR B
 ---
 
 ## Maya Decipherment: A Case Study in Resistance
+
+Maya writing combines signs for words with signs for syllables. Recognizing syllabic readings made it possible to test how whole words were spelled in different inscriptions [@bmMayaGlyphs].
 
 Maya decipherment took ~140 years because Western scholars systematically resisted key insights:
 

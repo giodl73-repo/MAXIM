@@ -54,6 +54,8 @@ Rule: each semitone = multiply by ¹²√2 = 1.05946...
 
 ## 12-TET Mathematics
 
+In twelve-tone equal temperament, each semitone multiplies the frequency by the twelfth root of two [@music-mit-temperament].
+
 ### The Fundamental Formula
 
 ```

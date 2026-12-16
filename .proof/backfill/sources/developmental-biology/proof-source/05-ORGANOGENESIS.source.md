@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ORGANOGENESIS.md or promote .proof/backfill/sources/developmental-biology/proof-source/05-ORGANOGENESIS.source.md after review"
 proof_original: "05-ORGANOGENESIS.md"
+proof_repair_command: "proof backfill 05-ORGANOGENESIS.md --output-source .proof/backfill/sources/developmental-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Organogenesis: How Organs Form
 
 ## The Big Picture
+
+During organogenesis, cells derived from the germ layers differentiate and organize into the tissues of developing organs [@openstax-development-organogenesis].
 
 Organogenesis (Weeks 4-8 in humans) is when specific organ structures form from the three germ layers. Each organ involves: specification of a progenitor field, inductive interactions between tissue layers, branching morphogenesis, and refinement by apoptosis and mechanical forces.
 

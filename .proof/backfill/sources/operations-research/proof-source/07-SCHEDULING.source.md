@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SCHEDULING.md or promote .proof/backfill/sources/operations-research/proof-source/07-SCHEDULING.source.md after review"
 proof_original: "07-SCHEDULING.md"
+proof_repair_command: "proof backfill 07-SCHEDULING.md --output-source .proof/backfill/sources/operations-research/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Scheduling — Job-Shop, Critical Path, List Scheduling, and Approximation Bounds
 
 ## The Big Picture
+
+Scheduling models distinguish the machine environment, job or resource constraints, and the objective [@or-elements-schedule].
 
 Scheduling assigns **jobs to machines over time** to optimize an objective (finish fast, hit deadlines, balance load). The field splits sharply: a handful of problems have elegant **polynomial optimal rules** (single-machine sequencing, critical path), while most multi-machine problems are **NP-hard** and we settle for **approximation algorithms with provable ratio bounds**. The deliverable is often not the optimal schedule but a *guarantee* — "this greedy list schedule is within a factor 2 of optimal."
 
@@ -216,7 +221,7 @@ where $C_{max}^*$ is the optimal makespan. So list scheduling is a **$(2 - 1/m)$
 $$\left(\frac{4}{3} - \frac{1}{3m}\right) \cdot C_{max}^*.$$
 Sorting longest-first leaves only small jobs to balance at the end — a $4/3$-approximation, far better than the generic $2$.
 
-| Algorithm | Approximation ratio for $P\,||\,C_{max}$ |
+| Algorithm | Makespan approximation ratio on identical machines |
 |-----------|------------------------------------------|
 | Arbitrary list scheduling | $2 - 1/m$ (tight) |
 | LPT (longest first) | $4/3 - 1/(3m)$ |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-LABORATORY-MEDICINE.md or promote .proof/backfill/sources/pathology/proof-source/08-LABORATORY-MEDICINE.source.md after review"
 proof_original: "08-LABORATORY-MEDICINE.md"
+proof_repair_command: "proof backfill 08-LABORATORY-MEDICINE.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/08-LABORATORY-MEDICINE.md
 canonical_path: pathology/08-LABORATORY-MEDICINE.md
-backsource_ids: [proof-backfill:pathology:08-laboratory-medicine]
+backsource_ids: [proof-backfill:pathology:08-laboratory-medicine, git-history:pathology:08-laboratory-medicine]
 concepts: [total-testing-process, analytical-performance, measurement-uncertainty, interference, method-comparison, result-validation]
 root_concepts: [laboratory-medicine]
 index_roles: [guide, root-concept]
@@ -88,6 +91,8 @@ they name a real standard, attributed and dated.*
 ---
 
 ## The Big Picture: A Result Is a Manufactured Product With a Tolerance
+
+Laboratory testing spans specimen collection and handling, measurement, and result authorization and reporting [@pathology-source-08].
 
 The novice mental model is "blood goes in a machine → a true number comes out." The
 expert model is a **manufacturing pipeline with an error budget**: a result is a

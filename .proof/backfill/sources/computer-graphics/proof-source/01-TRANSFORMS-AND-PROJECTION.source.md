@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-TRANSFORMS-AND-PROJECTION.md or promote .proof/backfill/sources/computer-graphics/proof-source/01-TRANSFORMS-AND-PROJECTION.source.md after review"
 proof_original: "01-TRANSFORMS-AND-PROJECTION.md"
+proof_repair_command: "proof backfill 01-TRANSFORMS-AND-PROJECTION.md --output-source .proof/backfill/sources/computer-graphics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: computer-graphics/01-TRANSFORMS-AND-PROJECTION.md
 canonical_path: computer-graphics/01-TRANSFORMS-AND-PROJECTION.md
-backsource_ids: [proof-backfill:computer-graphics:01-transforms, git-history:computer-graphics:01-transforms]
+backsource_ids: [proof-backfill:computer-graphics:01-transforms-and-projection, git-history:computer-graphics:01-transforms-and-projection]
 concepts: [homogeneous coordinates, model matrix, view matrix, projection matrix, clip space, perspective divide]
 root_concepts: [coordinate transforms]
 index_roles: [guide]
@@ -89,10 +92,10 @@ The deeper truth: points and directions differ by their `w`.
   DIRECTION  w = 0   ->  IMMUNE to translation (0 · tx = 0)  [normals, ray dirs]
 ```
 
-This is why you transform a *position* with the full matrix but a *direction* (or normal)
-with `w = 0` — a surface normal must not pick up the object's translation. (Normals have
-an extra subtlety: under non-uniform scale they transform by the **inverse transpose** of
-the upper-left 3×3, to stay perpendicular to the surface.)
+A position receives translation. A direction uses the linear part of the
+transform. Under a non-uniform scale, use the inverse transpose of that
+linear part for a surface normal so it stays perpendicular to the
+transformed surface [@pbrtApplyingTransforms, Normals].
 
 ---
 

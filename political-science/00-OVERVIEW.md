@@ -61,6 +61,8 @@ actors pursue interests under constraints, often in the presence of conflict.
 
 ## Section 1: Levels of Analysis
 
+Individual, state, and international-system explanations can address different aspects of the same conflict [@ps-os-levels].
+
 Kenneth Waltz's three images framework — the most useful organizing device in IR:
 
 ```

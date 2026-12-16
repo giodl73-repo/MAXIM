@@ -56,6 +56,8 @@ CUT
 
 ## Seam Allowance in Leather vs. Fabric
 
+In leather shoe uppers, the cut edge generally does not require turning under to prevent fraying, though a design may call for a folded edge [@leather-algeos-uppers].
+
 ```
 SEAM ALLOWANCE COMPARISON
 ===========================

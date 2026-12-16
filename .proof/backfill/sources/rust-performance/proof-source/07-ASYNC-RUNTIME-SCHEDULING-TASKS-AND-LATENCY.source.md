@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ASYNC-RUNTIME-SCHEDULING-TASKS-AND-LATENCY.md or promote .proof/backfill/sources/rust-performance/proof-source/07-ASYNC-RUNTIME-SCHEDULING-TASKS-AND-LATENCY.source.md after review"
 proof_original: "07-ASYNC-RUNTIME-SCHEDULING-TASKS-AND-LATENCY.md"
+proof_repair_command: "proof backfill 07-ASYNC-RUNTIME-SCHEDULING-TASKS-AND-LATENCY.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/07-ASYNC-RUNTIME-SCHEDULING-TASKS-AND-LATENCY.md
 canonical_path: rust-performance/07-ASYNC-RUNTIME-SCHEDULING-TASKS-AND-LATENCY.md
-backsource_ids: [proof-backfill:rust-performance:07-async-runtime-scheduling-tasks-and-latency]
+backsource_ids: [proof-backfill:rust-performance:07-async-runtime-scheduling-tasks-and-latency, git-history:rust-performance:07-async-runtime-scheduling-tasks-and-latency]
 concepts: [async rust, runtime scheduling, tasks, latency, executors, blocking, backpressure]
 root_concepts: [async performance]
 index_roles: [guide, root-concept]
@@ -60,6 +63,8 @@ hold many in-flight operations. It does not make CPU work cheaper.
 | Strict low-latency with small fixed concurrency | Threads or async may win; measure |
 
 ## Polling and Cooperative Scheduling
+
+Tokio's fairness guarantee assumes a bounded number of tasks and a bounded time for each poll to return. Long work within a single poll can invalidate that assumption [@tokioScheduling].
 
 A future makes progress when polled. It must return `Pending` when blocked and
 arrange a wakeup. Executor workers rely on tasks returning control.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-SURFICIAL-GEOLOGY.md or promote .proof/backfill/sources/geology/proof-source/09-SURFICIAL-GEOLOGY.source.md after review"
 proof_original: "09-SURFICIAL-GEOLOGY.md"
+proof_repair_command: "proof backfill 09-SURFICIAL-GEOLOGY.md --output-source .proof/backfill/sources/geology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ Surficial geology covers processes that shape Earth's surface by moving material
 ---
 
 ## Glacial Geology
+
+Glaciers can erode broad U-shaped valleys. A hanging valley can remain where a smaller tributary glacier joined a main glacier that cut its valley deeper [@npsGlacialLandforms].
 
 ### Glacial Types
 
@@ -230,7 +235,7 @@ Yardangs        Wind abrasion sculpts soft rock      Sahara, Lut Desert
                 to prevailing wind; hard rock
                 protrudes as fins
 
-Ventifacts      Mdports/cobbles faceted and          Desert pavements
+Ventifacts      Pebbles/cobbles faceted and          Desert pavements
                 polished by saltating sand;          worldwide
                 multiple faces = wind direction
                 changes

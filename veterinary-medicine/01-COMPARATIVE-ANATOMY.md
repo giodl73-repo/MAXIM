@@ -59,6 +59,8 @@ human anatomy as the baseline, see `human-biology/`.
 
 ## The Digestive Tract — The Single Biggest Divergence
 
+Birds have lungs connected to air sacs that help ventilate the respiratory system [@veterinary-medicine-source-01].
+
 Nothing separates the species more clinically than how they extract energy from food. The
 core split is **where** microbial fermentation happens: nowhere much (monogastric carnivore),
 in a foregut before the acid stomach (ruminant), or in a hindgut after it (horse, rabbit).

@@ -82,6 +82,8 @@ indexing still adds value over full-text search.
 
 ## The Two Knobs: Exhaustivity and Specificity
 
+UNBIS indexing guidance distinguishes the breadth and depth of concept coverage from the precision of the terms used to describe those concepts [@lis-un-indexing].
+
 Every indexing policy is a setting of two independent dials. They are the indexing-
 language tuning parameters, and they trade off precisely against retrieval metrics.
 

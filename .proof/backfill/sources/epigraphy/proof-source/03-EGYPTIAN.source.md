@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-EGYPTIAN.md or promote .proof/backfill/sources/epigraphy/proof-source/03-EGYPTIAN.source.md after review"
 proof_original: "03-EGYPTIAN.md"
+proof_repair_command: "proof backfill 03-EGYPTIAN.md --output-source .proof/backfill/sources/epigraphy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -203,6 +206,8 @@ Current use: Coptic Orthodox Church liturgy
 ---
 
 ## The Rosetta Stone: Champollion's Decipherment
+
+The stone preserves versions of the same decree in Egyptian hieroglyphic, Egyptian Demotic, and Greek writing. These are three scripts representing two languages [@arceRosettaStone].
 
 ### The Object
 

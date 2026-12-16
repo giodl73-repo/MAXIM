@@ -21,6 +21,8 @@ updated: null
 
 ## Systems Architecture
 
+Psychology includes distinct research traditions that study neural processes, cognition, development, and social behavior [@psych-os-contemporary].
+
 ```
 PSYCHOLOGY AS A MEASUREMENT PROBLEM — FOUR ANALYSIS LEVELS
 ============================================================

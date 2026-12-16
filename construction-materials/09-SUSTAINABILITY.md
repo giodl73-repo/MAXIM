@@ -101,6 +101,8 @@ PASSIVHAUS ENERGY BALANCE PRINCIPLE
 
 ## Embodied Carbon: Life Cycle Assessment
 
+In the RICS framework, A1–A3 cover the product stage and A4–A5 cover transport to site and construction. The assessment also reports relevant in-use and end-of-life emissions and identifies operating energy under B6 [@rics-whole-life-carbon, section 2].
+
 ### LCA Framework
 
 ```

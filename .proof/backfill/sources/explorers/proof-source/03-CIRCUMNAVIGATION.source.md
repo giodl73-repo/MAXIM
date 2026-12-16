@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CIRCUMNAVIGATION.md or promote .proof/backfill/sources/explorers/proof-source/03-CIRCUMNAVIGATION.source.md after review"
 proof_original: "03-CIRCUMNAVIGATION.md"
+proof_repair_command: "proof backfill 03-CIRCUMNAVIGATION.md --output-source .proof/backfill/sources/explorers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ PROVING THE GLOBE: 1519–1770
 ---
 
 ## Ferdinand Magellan (1480–1521) and Juan Sebastián Elcano (c. 1487–1526)
+
+Magellan led the expedition at its departure in 1519. Elcano commanded the Victoria when it returned to Spain in 1522, completing the circumnavigation [@museo-ejercito-circumnavigation].
 
 ### Bio Snapshot
 

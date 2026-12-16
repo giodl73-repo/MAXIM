@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-REUSABILITY.md or promote .proof/backfill/sources/space-exploration/proof-source/04-REUSABILITY.source.md after review"
 proof_original: "04-REUSABILITY.md"
+proof_repair_command: "proof backfill 04-REUSABILITY.md --output-source .proof/backfill/sources/space-exploration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Reusability Revolution: SpaceX and Beyond
 
 ## The Big Picture
+
+The Space Shuttle returned its orbiter for reuse while discarding the external tank on each flight [@space-exploration-source-04].
 
 Reusable rockets represent the same paradigm shift in space access that reusable aircraft represented for commercial aviation. The key insight: propellant costs are tiny compared to hardware costs; if you can recover and reuse hardware, launch costs collapse. SpaceX demonstrated this definitively with Falcon 9.
 

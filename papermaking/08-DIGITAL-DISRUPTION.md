@@ -49,16 +49,10 @@ Packaging: ~56% | Printing/Writing: ~26% | Tissue: ~9% | Specialty: ~9%
 
 ### Historical Peak and Decline
 
-```
-   OFFICE PAPER DEMAND (US, million short tons):
-   ──────────────────────────────────────────────
-   1990:   ~5 Mt/yr   (pre-internet, photocopiers everywhere)
-   2000:   ~8 Mt/yr   (peak U.S. office paper — internet coexisting)
-   2007:   ~7.5 Mt/yr (global peak for P&W)
-   2019:   ~5 Mt/yr   (pre-COVID)
-   2022:   ~3.5 Mt/yr (accelerated by remote work)
-   2023:   ~3.2 Mt/yr (continuing decline ~6%/yr)
-```
+FAO's forest-product statistics distinguish newsprint, printing and writing
+paper, and other paper and paperboard. Keep the product group, geography,
+and measure consistent when comparing values over time. Global production
+and domestic office-paper demand are different measures [@faoForest2024].
 
 The "paperless office" predicted in 1975 didn't happen until ~2010–2020 as
 digital workflow matured. Three enabling technology waves:
@@ -250,7 +244,7 @@ Paper industry has undertaken significant sustainability messaging:
    PAPER INDUSTRY SUSTAINABILITY ARGUMENTS:
    ──────────────────────────────────────────
    1. Renewable feedstock (forests managed for sustained yield)
-   2. High recycling rates (EU: 72%, US: 68%)
+   2. Recovery and reuse of fiber, with rates varying by grade and market
    3. Biogenic carbon (trees absorb CO2, paper stores it during life)
    4. Biodegradable (cellulose degrades in environment)
    5. Low plastic packaging alternative

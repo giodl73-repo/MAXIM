@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-INDUSTRIAL-CERAMICS.md or promote .proof/backfill/sources/ceramics/proof-source/08-INDUSTRIAL-CERAMICS.source.md after review"
 proof_original: "08-INDUSTRIAL-CERAMICS.md"
+proof_repair_command: "proof backfill 08-INDUSTRIAL-CERAMICS.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ TRADITIONAL CERAMICS (by volume)
 ---
 
 ## Alumina (Al₂O₃) — The Workhorse
+
+Alumina is used for electrical insulation and wear-resistant components. The relevant properties depend on the grade, so a material specification should identify the composition in use [@kyoceraCeramicAlumina].
 
 The most widely used technical ceramic. Combines high hardness, thermal stability, chemical inertness, and electrical insulation.
 

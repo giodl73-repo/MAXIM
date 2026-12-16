@@ -360,8 +360,10 @@ high-risk use cases.
 
 ## Red-Teaming
 
-Red-teaming is systematic adversarial testing — structured attempts to find safety
-failures before deployment.
+Pair adversarial testing with evaluations of the specific intended use and records of observed failures. NIST's Generative AI Profile is a voluntary companion to the AI Risk Management Framework and gives organizations a starting point for assessing risks across the system lifecycle [@autio2024genai].
+
+Red-teaming uses structured adversarial tests to find safety failures. Repeat
+the tests when deployment conditions change or new failure modes emerge.
 
 ### Red-Team Process
 

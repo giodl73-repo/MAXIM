@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-METHODS-AND-MEASUREMENT.md or promote .proof/backfill/sources/human-factors/proof-source/10-METHODS-AND-MEASUREMENT.source.md after review"
 proof_original: "10-METHODS-AND-MEASUREMENT.md"
+proof_repair_command: "proof backfill 10-METHODS-AND-MEASUREMENT.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/10-METHODS-AND-MEASUREMENT.md
 canonical_path: human-factors/10-METHODS-AND-MEASUREMENT.md
-backsource_ids: [proof-backfill:human-factors:10-methods-and-measurement]
+backsource_ids: [proof-backfill:human-factors:10-methods-and-measurement, git-history:human-factors:10-methods-and-measurement]
 concepts: [task-analysis, hierarchical-task-analysis, cognitive-task-analysis, observation-methods, simulation-fidelity, physiological-instrumentation, coverage-sampling, usability-for-safety]
 root_concepts: [methods-and-measurement]
 index_roles: [guide, root-concept]
@@ -118,6 +121,8 @@ HTA vs CTA  (decompose the OBSERVABLE vs elicit the HIDDEN)
 ---
 
 ## 2. Observation and Self-Report
+
+NASA-TLX captures perceived workload through self-ratings on dimensions including mental demand, time pressure, effort, and frustration [@nasa-tlx].
 
 - **Direct observation and field study** capture work-as-done in context; **ethnographic** methods
   capture the culture (`11`). **Link analysis** counts movements/transitions between displays,

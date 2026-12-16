@@ -21,6 +21,8 @@ updated: null
 
 ## Profile at a Glance
 
+King Sejong promulgated Hangeul in 1446 after its creation in 1443 [@world-languages-source-11].
+
 ```
 +--------------------------------------------------------------------+
 | KOREAN (한국어 Hangugeo / 조선어 Joseoneo)                         |

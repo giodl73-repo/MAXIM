@@ -97,6 +97,8 @@ HARROD INSTABILITY:
 
 ## 2. The Solow Model (1956)
 
+Solow’s 1956 model allows the capital-to-labor ratio to vary, relaxing the fixed-proportions assumption in the model he critiques [@solow-growth-1956].
+
 Robert Solow's model (*A Contribution to the Theory of Economic Growth*, QJE 1956) introduced two crucial changes from Harrod-Domar:
 1. **Diminishing returns** to capital: v is not constant, it rises as capital accumulates
 2. **Factor substitutability**: the economy can use more labor relative to capital

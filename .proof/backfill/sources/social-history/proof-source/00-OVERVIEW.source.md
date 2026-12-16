@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/social-history/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/social-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Social History — Landscape and Taxonomy
 
 ## The Big Picture
+
+Social historians study how groups such as workers form shared institutions, cultures, and political identities [@social-history-source-03].
 
 Social history is the study of how ordinary people lived — their work, families, communities,
 daily practices, and collective experiences. It emerged in the mid-20th century as a reaction

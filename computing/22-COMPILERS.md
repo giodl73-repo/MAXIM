@@ -21,6 +21,8 @@ updated: null
 
 ## The Frame
 
+A compiler parser can turn a sequence of tokens into an abstract syntax tree that represents the program's structure [@computing-source-22].
+
 Lexing and parsing are covered in 21-AUTOMATA. This guide picks up after the AST exists and focuses on what modern compilers do with it: IR design, SSA form, optimization passes, code generation, and the JIT/AOT spectrum. Then it maps these concepts to the specific compilers you interact with daily — TypeScript, V8, LLVM, esbuild, the Rust compiler.
 
 ```

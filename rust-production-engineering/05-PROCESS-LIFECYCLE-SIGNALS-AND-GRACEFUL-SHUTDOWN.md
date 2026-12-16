@@ -67,6 +67,8 @@ state and deadlines are visible.
 
 ## Shutdown Phases
 
+Kubernetes allows a grace period for Pod termination and forcibly kills containers that are still running when it expires. Give draining and cleanup a smaller deadline than the enclosing grace period [@kubernetesPodLifecycle].
+
 ```
 T0 signal/control received
  |

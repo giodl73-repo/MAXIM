@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-factors/06-display-control-interface-design.source-record.md
 canonical_path: .proof/backfill/sources/human-factors/06-display-control-interface-design.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-factors:06-display-control-interface-design]
 concepts: [display-control-compatibility, population-stereotypes, coding-redundancy, alarm-philosophy, ecological-interface-design, control-room-layout, mode-visibility]
 root_concepts: [display-control-interface-design]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `12` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

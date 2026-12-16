@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LABAN-NOTATION.md or promote .proof/backfill/sources/dance/proof-source/04-LABAN-NOTATION.source.md after review"
 proof_original: "04-LABAN-NOTATION.md"
+proof_repair_command: "proof backfill 04-LABAN-NOTATION.md --output-source .proof/backfill/sources/dance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Rudolf Laban (1879-1958) created two distinct but related systems: Labanotation 
 ---
 
 ## Labanotation: The Score System
+
+In Labanotation, a direction symbol’s shape indicates where a movement goes, shading indicates its level, and vertical length represents its duration [@dnb-labanotation-fundamentals].
 
 Labanotation is a staff-based notation system. Unlike musical notation (horizontal time axis), Labanotation uses a **vertical time axis** -- you read from bottom to top, as the body moves upward through time.
 

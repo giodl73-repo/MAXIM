@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PUBLIC-HEALTH-ROLE.md or promote .proof/backfill/sources/veterinary-medicine/proof-source/09-PUBLIC-HEALTH-ROLE.source.md after review"
 proof_original: "09-PUBLIC-HEALTH-ROLE.md"
+proof_repair_command: "proof backfill 09-PUBLIC-HEALTH-ROLE.md --output-source .proof/backfill/sources/veterinary-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ untreatable infection.
 ---
 
 ## Food Safety — The Largest Quiet Mandate
+
+In U.S. meat inspection, public health veterinarians examine livestock carcasses retained after inspectors find abnormalities [@veterinary-medicine-source-09].
 
 A huge share of veterinary public-health work is keeping the animal-source food supply safe.
 The hazards split into pathogens, residues, and the structural defenses against them.

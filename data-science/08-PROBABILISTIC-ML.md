@@ -247,6 +247,8 @@ HMC dramatically reduces autocorrelation compared to random-walk MH. The gold st
 
 ## 6. Variational Inference
 
+Variational inference turns posterior approximation into an optimization problem by choosing a tractable distribution family and searching it for a distribution close to the target posterior [@blei-variational-inference].
+
 Rather than sampling from the posterior, approximate it with a tractable distribution.
 
 **Setup**:

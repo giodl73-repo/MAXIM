@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BINOMIAL-AND-IDENTITIES.md or promote .proof/backfill/sources/combinatorics/proof-source/02-BINOMIAL-AND-IDENTITIES.source.md after review"
 proof_original: "02-BINOMIAL-AND-IDENTITIES.md"
+proof_repair_command: "proof backfill 02-BINOMIAL-AND-IDENTITIES.md --output-source .proof/backfill/sources/combinatorics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -87,6 +90,8 @@ source of `(1-x)^{-1} = Σ x^k`, `(1-4x)^{-1/2}` (Catalan), and friends.
 ---
 
 ## Layer 2 — The Binomial Theorem
+
+The coefficient of the term using k copies of the second summand counts the ways to choose the k factors from which those copies come [@mitCountingText, ch. 14].
 
 ```
               n

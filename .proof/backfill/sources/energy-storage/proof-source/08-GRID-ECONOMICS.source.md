@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-GRID-ECONOMICS.md or promote .proof/backfill/sources/energy-storage/proof-source/08-GRID-ECONOMICS.source.md after review"
 proof_original: "08-GRID-ECONOMICS.md"
+proof_repair_command: "proof backfill 08-GRID-ECONOMICS.md --output-source .proof/backfill/sources/energy-storage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ This is the battery equivalent of LCOE (levelized cost of electricity) for gener
 ---
 
 ## Levelized Cost of Storage (LCOS)
+
+PNNL expresses LCOS per unit of electricity discharged and adjusts the charging cost for round-trip losses. Its calculation also accounts for capital spending and fixed operation and maintenance costs [@pnnl-lcos-methodology].
 
 ### Formula Deep Dive
 

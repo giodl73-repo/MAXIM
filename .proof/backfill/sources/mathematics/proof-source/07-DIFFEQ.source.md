@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DIFFEQ.md or promote .proof/backfill/sources/mathematics/proof-source/07-DIFFEQ.source.md after review"
 proof_original: "07-DIFFEQ.md"
+proof_repair_command: "proof backfill 07-DIFFEQ.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ THE LANDSCAPE
 ---
 
 ## 1. First-Order ODEs
+
+For an initial-value problem y′ = f(x,y), continuity of f and its partial derivative with respect to y near the initial point is a sufficient condition for local existence and uniqueness. This local theorem leaves the maximal interval of the solution to be determined [@leblDiffyQs, §1.2.2].
 
 An ODE is **first-order** if only y and y' appear (no y'', etc.).
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 24-NETWORKING.md or promote .proof/backfill/sources/computing-software/proof-source/24-NETWORKING.source.md after review"
 proof_original: "24-NETWORKING.md"
+proof_repair_command: "proof backfill 24-NETWORKING.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,9 +29,11 @@ updated: null
 # Networking — The Modern Stack
 
 > **Audience note**: This guide assumes TCP/IP, DNS, and HTTP/1.1 fundamentals at the level of someone who built them. Sections 1–3 (IP/TCP/DNS) are reference — skim or skip. The high-value sections are 4+ (HTTP/2–3, QUIC, gRPC, modern TLS, WebSockets).
-> Jump to: [HTTP version evolution](#4-http11--http2--http3) · [TLS 1.3](#5-tls-13-deep-dive) · [QUIC/HTTP3](#http3--quic) · [gRPC](#7-grpc) · [WebSockets](#6-websockets) · [Network Security / Zero Trust](#11-network-security)
+> Jump to: [HTTP version evolution](#4-http11-http2-http3) · [TLS 1.3](#5-tls-13-deep-dive) · [QUIC/HTTP3](#http3-quic) · [gRPC](#7-grpc) · [WebSockets](#6-websockets) · [Network Security / Zero Trust](#11-network-security)
 
 ## The Big Picture
+
+TCP provides applications with a reliable byte stream whose data arrives in order [@net-rfc9293].
 
 ```
 +--------------------------------------------------------------------------------+

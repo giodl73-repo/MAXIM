@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Each journal entry affects at least two accounts. Its total debits equal its
+total credits, even when one side of the entry is split across several
+accounts [@openstaxAccrualAccounting, Double-Entry Accounting].
+
 Double-entry is a 500-year-old (Pacioli, 1494) error-detecting code for a ledger. The whole
 system is built to keep one equation true after every recorded event:
 
@@ -37,7 +41,7 @@ system is built to keep one equation true after every recorded event:
 |   total DEBITS posted  ==  total CREDITS posted   (always, forever)     |
 +-------------------------------------------------------------------------+
                                   |
-          +-----------------------+------------------------+
+          <-----------------------+------------------------>
           |                       |                        |
           v                       v                        v
    +-------------+        +---------------+        +----------------+

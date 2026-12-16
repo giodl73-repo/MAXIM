@@ -29,28 +29,9 @@ request to one of many real servers behind it, ideally the best one. This guide 
 where the lower layers (routing, transport, TLS) get composed into the scaling
 patterns you actually deploy.
 
-```
-        THE SCALING STACK: from one client to many servers, near and far
-   CLIENT
-     |
-     |  (1) DNS / ANYCAST steers you to the nearest EDGE (05, 02)
-     v
-   +-------------------+   EDGE / CDN POP (close to the user)
-   |  CDN edge cache   |   - serves cached static content directly
-   |  + TLS terminate  |   - or forwards a cache MISS toward origin
-   +---------+---------+
-             |  (2) cache miss -> go to origin region
-             v
-   +-------------------+   LOAD BALANCER in front of the fleet
-   |  L4 or L7 LB / VIP|   - L4: fast, by 5-tuple
-   |                   |   - L7: smart, by URL / header / cookie
-   +----+----+----+----+
-        |    |    |
-        v    v    v
-     +----++----++----+   BACKEND POOL (the actual servers)
-     | s1 || s2 || s3 |   - health-checked, added/removed dynamically
-     +----++----++----+
-```
+1. DNS or anycast directs the client to a CDN edge.
+2. The edge serves a cache hit or forwards a miss toward the origin.
+3. The origin load balancer selects a healthy backend. A transport balancer uses connection information, while an application balancer can also use the URL, headers, or cookies.
 
 Two axes organize the whole field. **Where** the steering happens: globally (DNS
 and anycast pick a *region/edge*) vs. locally (a load balancer picks a *server*
@@ -66,6 +47,8 @@ L7 (smart, by application content). Everything below is those two axes.
 ---
 
 ## L4 vs. L7 Load Balancing
+
+An application-layer load balancer can route on HTTP attributes such as host or path, while a transport-layer load balancer routes using connection information [@net-aws-balancers].
 
 The single most important distinction. An **L4** load balancer steers by the
 transport **5-tuple** (03) — it doesn't read the payload, it just forwards

@@ -39,9 +39,10 @@
       "graphic-design/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-graphic-design-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-graphic-design-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-graphic-design-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-graphic-design-source-corpus.mdport.json",
+    "mdport_pack_sections": 163,
     "guide_packs": [
       ".mdport/packs/maxim-graphic-design-overview.mdport.json",
       ".mdport/packs/maxim-graphic-design-bauhaus.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-graphic-design-digital-transition.mdport.json",
       ".mdport/packs/maxim-graphic-design-contemporary.mdport.json"
     ],
+    "guide_pack_sections": {
+      "graphic-design/00-OVERVIEW.md": 16,
+      "graphic-design/01-BAUHAUS.md": 15,
+      "graphic-design/02-SWISS-STYLE.md": 18,
+      "graphic-design/03-AMERICAN-MODERNISM.md": 19,
+      "graphic-design/04-GRID-SYSTEMS.md": 15,
+      "graphic-design/05-TYPOGRAPHY-DESIGN.md": 15,
+      "graphic-design/06-COLOR-IN-DESIGN.md": 20,
+      "graphic-design/07-BRAND-IDENTITY.md": 15,
+      "graphic-design/08-DIGITAL-TRANSITION.md": 16,
+      "graphic-design/09-CONTEMPORARY.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-graphic-design-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

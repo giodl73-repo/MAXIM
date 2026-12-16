@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Energy transfer between trophic levels is inefficient, which helps limit the length of food chains [@openstaxEcoEnergy].
+
 Ecological niche theory is the framework for understanding how species partition resources and coexist (or fail to). Hutchinson's hypervolume niche formalization, Lotka-Volterra competition models, and food web theory together describe how energy flows through ecosystems and why particular species combinations are stable. Zoology contributes the animal components — primary and secondary consumers, apex predators, scavengers — to these frameworks.
 
 ```

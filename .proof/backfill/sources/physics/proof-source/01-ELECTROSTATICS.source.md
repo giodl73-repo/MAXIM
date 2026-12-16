@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ELECTROSTATICS.md or promote .proof/backfill/sources/physics/proof-source/01-ELECTROSTATICS.source.md after review"
 proof_original: "01-ELECTROSTATICS.md"
+proof_repair_command: "proof backfill 01-ELECTROSTATICS.md --output-source .proof/backfill/sources/physics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -178,6 +181,8 @@ For continuous distributions, the sum becomes an integral:
 ---
 
 ## Gauss's Law — The Shortcut for Symmetric Problems
+
+Gauss’s law fixes the net electric flux through any closed surface. To extract the local field directly from that flux, choose a surface whose geometry lets the symmetry determine the field’s direction and where its magnitude is constant [@openstaxGaussLaw].
 
 Applying the divergence theorem (from vector calculus — see `mathematics/01-VECTOR-CALC.md`) to ∇·E = ρ/ε₀ gives:
 

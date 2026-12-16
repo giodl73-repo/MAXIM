@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RUSTC-DRIVER-SESSION-AND-QUERY-SYSTEM.md or promote .proof/backfill/sources/rust-architecture/proof-source/03-RUSTC-DRIVER-SESSION-AND-QUERY-SYSTEM.source.md after review"
 proof_original: "03-RUSTC-DRIVER-SESSION-AND-QUERY-SYSTEM.md"
+proof_repair_command: "proof backfill 03-RUSTC-DRIVER-SESSION-AND-QUERY-SYSTEM.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/03-RUSTC-DRIVER-SESSION-AND-QUERY-SYSTEM.md
 canonical_path: rust-architecture/03-RUSTC-DRIVER-SESSION-AND-QUERY-SYSTEM.md
-backsource_ids: [proof-backfill:rust-architecture:03-rustc-driver-query-system]
+backsource_ids: [proof-backfill:rust-architecture:03-rustc-driver-query-system, git-history:rust-architecture:03-rustc-driver-query-system]
 concepts: [rustc driver, compiler session, tyctxt, query system, providers, dependency graph]
 root_concepts: [rustc driver]
 index_roles: [guide, root-concept]
@@ -122,6 +125,8 @@ crate metadata, extern paths, cfgs, feature cfgs, and output locations.
 ---
 
 ## Driver and Session
+
+The compiler represents much of its work as keyed queries. A query provider computes an answer and may request other queries, making their dependencies available to the compiler [@rustcQueries].
 
 The driver is the `csc.exe main` equivalent: parse arguments, establish services,
 then run compilation through callbacks. The crates normally named in this area,

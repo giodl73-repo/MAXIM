@@ -73,6 +73,8 @@ HISTORICAL ARC:
 
 ## Returns and Risk Basics
 
+Portfolio variance depends on the weights and variances of the individual assets and on how their returns move together, as measured by covariance [@markowitz-nobel-portfolio-theory].
+
 ```
 RETURN DEFINITIONS:
   Simple return:    Rt = (Pt - Pt-1 + Dt) / Pt-1

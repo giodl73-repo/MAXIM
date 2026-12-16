@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-NEWS-GATHERING.md or promote .proof/backfill/sources/journalism/proof-source/02-NEWS-GATHERING.source.md after review"
 proof_original: "02-NEWS-GATHERING.md"
+proof_repair_command: "proof backfill 02-NEWS-GATHERING.md --output-source .proof/backfill/sources/journalism/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ NEWS GATHERING WORKFLOW
 ---
 
 ## The Beat System
+
+A beat gives a reporter an ongoing area of coverage, with recurring sources of news such as meetings and published reports [@journalism-potter-handbook].
 
 A beat is a geographic area or topic area assigned to a reporter as their primary coverage responsibility. The beat creates systematic knowledge but also systematic risks.
 

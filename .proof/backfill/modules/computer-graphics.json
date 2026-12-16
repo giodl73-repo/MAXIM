@@ -39,9 +39,10 @@
       "computer-graphics/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-computer-graphics-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-computer-graphics-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-computer-graphics-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-computer-graphics-source-corpus.mdport.json",
+    "mdport_pack_sections": 191,
     "guide_packs": [
       ".mdport/packs/maxim-computer-graphics-overview.mdport.json",
       ".mdport/packs/maxim-computer-graphics-transforms-and-projection.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-computer-graphics-color-and-perception.mdport.json",
       ".mdport/packs/maxim-computer-graphics-real-time-pipelines.mdport.json"
     ],
+    "guide_pack_sections": {
+      "computer-graphics/00-OVERVIEW.md": 18,
+      "computer-graphics/01-TRANSFORMS-AND-PROJECTION.md": 18,
+      "computer-graphics/02-RASTERIZATION.md": 20,
+      "computer-graphics/03-RAY-TRACING.md": 21,
+      "computer-graphics/04-SHADING-AND-LIGHTING.md": 18,
+      "computer-graphics/05-TEXTURING-AND-SAMPLING.md": 18,
+      "computer-graphics/06-GPU-AND-SHADERS.md": 20,
+      "computer-graphics/07-GEOMETRY-AND-MESHES.md": 21,
+      "computer-graphics/08-COLOR-AND-PERCEPTION.md": 19,
+      "computer-graphics/09-REAL-TIME-PIPELINES.md": 18
+    },
     "fletch_registry": ".fletch/registries/maxim-computer-graphics-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

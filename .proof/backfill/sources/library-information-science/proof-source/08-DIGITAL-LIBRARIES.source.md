@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-DIGITAL-LIBRARIES.md or promote .proof/backfill/sources/library-information-science/proof-source/08-DIGITAL-LIBRARIES.source.md after review"
 proof_original: "08-DIGITAL-LIBRARIES.md"
+proof_repair_command: "proof backfill 08-DIGITAL-LIBRARIES.md --output-source .proof/backfill/sources/library-information-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/08-DIGITAL-LIBRARIES.md
 canonical_path: library-information-science/08-DIGITAL-LIBRARIES.md
-backsource_ids: [proof-backfill:library-information-science:08-digital, git-history:library-information-science:08-digital]
+backsource_ids: [proof-backfill:library-information-science:08-digital-libraries, git-history:library-information-science:08-digital-libraries]
 concepts: [digital libraries, institutional repository, linked data, RDF, SPARQL, persistent identifiers, DOI, ARK, ORCID, OAI-PMH]
 root_concepts: [digital library]
 index_roles: [guide]
@@ -86,6 +89,8 @@ instead of consuming a vendor's.
 ---
 
 ## Persistent Identifiers — Why a URL Is Not a Key
+
+A DOI stays associated with its referent while the URL it resolves to can be updated when the resource moves [@lis-doi-handbook].
 
 The web's native identifier, the URL, is a *location*. Locations move and die; the
 average URL rots within years ("link rot"). A scholarly or cultural record needs an

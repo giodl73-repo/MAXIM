@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-WORLD-WAR-II.md or promote .proof/backfill/sources/military-history/proof-source/07-WORLD-WAR-II.source.md after review"
 proof_original: "07-WORLD-WAR-II.md"
+proof_repair_command: "proof backfill 07-WORLD-WAR-II.md --output-source .proof/backfill/sources/military-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # World War II: Blitzkrieg, Carrier War, Strategic Bombing, and Nuclear Ending
 
 ## The Big Picture: WWII Military Innovation Map
+
+Representatives of Japan signed the formal surrender aboard USS *Missouri* on 2 September 1945 [@military-history-source-07].
 
 ```
 +------------------------------------------------------------------+

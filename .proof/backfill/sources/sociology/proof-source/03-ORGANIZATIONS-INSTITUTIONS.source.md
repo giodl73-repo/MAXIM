@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ORGANIZATIONS-INSTITUTIONS.md or promote .proof/backfill/sources/sociology/proof-source/03-ORGANIZATIONS-INSTITUTIONS.source.md after review"
 proof_original: "03-ORGANIZATIONS-INSTITUTIONS.md"
+proof_repair_command: "proof backfill 03-ORGANIZATIONS-INSTITUTIONS.md --output-source .proof/backfill/sources/sociology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Organizations and Institutions
 
 ## The Big Picture
+
+Amitai Etzioni distinguished voluntary, coercive, and utilitarian organizations by the basis of participation [@sociology-source-03].
 
 Organizations are **goal-directed social systems** with formal structures, boundaries, and members. Institutions are **persistent, taken-for-granted rules, norms, and cognitive frameworks** that constrain and enable organizational behavior. Understanding their relationship is central to explaining why organizations behave as they do — which is often not primarily about efficiency.
 

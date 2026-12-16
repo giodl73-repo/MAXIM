@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PANDEMIC-BIOLOGY.md or promote .proof/backfill/sources/virology/proof-source/08-PANDEMIC-BIOLOGY.source.md after review"
 proof_original: "08-PANDEMIC-BIOLOGY.md"
+proof_repair_command: "proof backfill 08-PANDEMIC-BIOLOGY.md --output-source .proof/backfill/sources/virology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Pandemic Biology: Emergence and Spread
 
 ## The Big Picture
+
+During a public health emergency, timely information in languages and channels people trust helps them make informed decisions [@public-health-source-09].
 
 Pandemics emerge when a virus from an animal reservoir acquires the ability to
 spread efficiently in a naive human population. The mathematical epidemiology

@@ -4,7 +4,7 @@
   "registry_id": "maxim-sociology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.sociology.source-corpus.pebble",
+      "id": "maxim.sociology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-sociology-source-corpus",
+          "to": "maxim.sociology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-source-corpus.json",
             "module": "sociology",
+            "guide": "sociology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sociology.social-structure.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sociology",
+            "guide": "sociology/01-SOCIAL-STRUCTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sociology.stratification-inequality.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sociology",
+            "guide": "sociology/02-STRATIFICATION-INEQUALITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sociology.organizations-institutions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sociology",
+            "guide": "sociology/03-ORGANIZATIONS-INSTITUTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sociology.collective-behavior-movements.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sociology",
+            "guide": "sociology/04-COLLECTIVE-BEHAVIOR-MOVEMENTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sociology.deviance-social-control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sociology",
+            "guide": "sociology/05-DEVIANCE-SOCIAL-CONTROL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sociology.family-demographic-change.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sociology",
+            "guide": "sociology/06-FAMILY-DEMOGRAPHIC-CHANGE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sociology.religion-secularization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sociology",
+            "guide": "sociology/07-RELIGION-SECULARIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sociology.globalization-digital.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sociology",
+            "guide": "sociology/08-GLOBALIZATION-DIGITAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.sociology.research-methods.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "sociology",
+            "guide": "sociology/09-RESEARCH-METHODS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "sociology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.source-corpus.pebble",
+          "to": "maxim.sociology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sociology",
             "guide": "sociology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.sociology.overview.pebble",
+      "id": "maxim.sociology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.overview.view",
+          "to": "maxim.sociology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sociology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sociology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-overview.json",
-            "module": "sociology",
+            "guide": "sociology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sociology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.source-corpus.pebble",
+          "to": "maxim.sociology.social-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sociology",
             "guide": "sociology/01-SOCIAL-STRUCTURE.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.sociology.social-structure.pebble",
+      "id": "maxim.sociology.social-structure.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.social-structure.view",
+          "to": "maxim.sociology.social-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sociology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sociology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-social-structure.json",
-            "module": "sociology",
+            "guide": "sociology/01-SOCIAL-STRUCTURE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sociology-social-structure.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.source-corpus.pebble",
+          "to": "maxim.sociology.stratification-inequality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sociology",
             "guide": "sociology/02-STRATIFICATION-INEQUALITY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.sociology.stratification-inequality.pebble",
+      "id": "maxim.sociology.stratification-inequality.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.stratification-inequality.view",
+          "to": "maxim.sociology.stratification-inequality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sociology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sociology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-stratification-inequality.json",
-            "module": "sociology",
+            "guide": "sociology/02-STRATIFICATION-INEQUALITY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sociology-stratification-inequality.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.source-corpus.pebble",
+          "to": "maxim.sociology.organizations-institutions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sociology",
             "guide": "sociology/03-ORGANIZATIONS-INSTITUTIONS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.sociology.organizations-institutions.pebble",
+      "id": "maxim.sociology.organizations-institutions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.organizations-institutions.view",
+          "to": "maxim.sociology.organizations-institutions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sociology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sociology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-organizations-institutions.json",
-            "module": "sociology",
+            "guide": "sociology/03-ORGANIZATIONS-INSTITUTIONS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sociology-organizations-institutions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.source-corpus.pebble",
+          "to": "maxim.sociology.collective-behavior-movements.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sociology",
             "guide": "sociology/04-COLLECTIVE-BEHAVIOR-MOVEMENTS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.sociology.collective-behavior-movements.pebble",
+      "id": "maxim.sociology.collective-behavior-movements.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.collective-behavior-movements.view",
+          "to": "maxim.sociology.collective-behavior-movements.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sociology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sociology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-collective-behavior-movements.json",
-            "module": "sociology",
+            "guide": "sociology/04-COLLECTIVE-BEHAVIOR-MOVEMENTS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sociology-collective-behavior-movements.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.source-corpus.pebble",
+          "to": "maxim.sociology.deviance-social-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sociology",
             "guide": "sociology/05-DEVIANCE-SOCIAL-CONTROL.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.sociology.deviance-social-control.pebble",
+      "id": "maxim.sociology.deviance-social-control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.deviance-social-control.view",
+          "to": "maxim.sociology.deviance-social-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sociology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sociology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-deviance-social-control.json",
-            "module": "sociology",
+            "guide": "sociology/05-DEVIANCE-SOCIAL-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sociology-deviance-social-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.source-corpus.pebble",
+          "to": "maxim.sociology.family-demographic-change.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sociology",
             "guide": "sociology/06-FAMILY-DEMOGRAPHIC-CHANGE.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.sociology.family-demographic-change.pebble",
+      "id": "maxim.sociology.family-demographic-change.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.family-demographic-change.view",
+          "to": "maxim.sociology.family-demographic-change.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sociology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sociology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-family-demographic-change.json",
-            "module": "sociology",
+            "guide": "sociology/06-FAMILY-DEMOGRAPHIC-CHANGE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sociology-family-demographic-change.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.source-corpus.pebble",
+          "to": "maxim.sociology.religion-secularization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sociology",
             "guide": "sociology/07-RELIGION-SECULARIZATION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.sociology.religion-secularization.pebble",
+      "id": "maxim.sociology.religion-secularization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.religion-secularization.view",
+          "to": "maxim.sociology.religion-secularization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sociology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sociology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-religion-secularization.json",
-            "module": "sociology",
+            "guide": "sociology/07-RELIGION-SECULARIZATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sociology-religion-secularization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.source-corpus.pebble",
+          "to": "maxim.sociology.globalization-digital.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sociology",
             "guide": "sociology/08-GLOBALIZATION-DIGITAL.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.sociology.globalization-digital.pebble",
+      "id": "maxim.sociology.globalization-digital.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.globalization-digital.view",
+          "to": "maxim.sociology.globalization-digital.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sociology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sociology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-globalization-digital.json",
-            "module": "sociology",
+            "guide": "sociology/08-GLOBALIZATION-DIGITAL.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sociology-globalization-digital.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.source-corpus.pebble",
+          "to": "maxim.sociology.research-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "sociology",
             "guide": "sociology/09-RESEARCH-METHODS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.sociology.research-methods.pebble",
+      "id": "maxim.sociology.research-methods.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.sociology.research-methods.view",
+          "to": "maxim.sociology.research-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "sociology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.sociology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-sociology-research-methods.json",
-            "module": "sociology",
+            "guide": "sociology/09-RESEARCH-METHODS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-sociology-research-methods.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

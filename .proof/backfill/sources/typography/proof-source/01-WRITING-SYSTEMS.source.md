@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-WRITING-SYSTEMS.md or promote .proof/backfill/sources/typography/proof-source/01-WRITING-SYSTEMS.source.md after review"
 proof_original: "01-WRITING-SYSTEMS.md"
+proof_repair_command: "proof backfill 01-WRITING-SYSTEMS.md --output-source .proof/backfill/sources/typography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -77,6 +80,8 @@ WRITING SYSTEM GENEALOGY
 ---
 
 ## Cuneiform: The Original Database Entry
+
+The Met dates an administrative tablet recording malt and barley groats to about 3100–2900 BCE. It gives a specific example of early writing used for recordkeeping [@metCuneiformBarley].
 
 Cuneiform (~3200 BCE, Sumer — modern southern Iraq) is the oldest confirmed writing system. Its origin is unromantic: **it was an accounting tool**.
 

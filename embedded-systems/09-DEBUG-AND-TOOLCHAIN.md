@@ -57,6 +57,8 @@ host-side gdb halt and inspect a chip with no console of its own.
 
 ## Cross-Compilation — Building for a Machine You're Not On
 
+GCC distinguishes the build machine that builds the compiler, the host machine that runs it, and the target for which it produces code [@gcc-configure-terms].
+
 You compile on x86-64 (or ARM Mac) and produce ARM Cortex-M machine code. The
 toolchain is a *cross*-toolchain: it runs on the host but targets a different
 ISA. The canonical one is GNU Arm Embedded (`arm-none-eabi-*`).

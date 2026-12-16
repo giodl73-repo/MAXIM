@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-BIOGEOGRAPHY.md or promote .proof/backfill/sources/ornithology/proof-source/08-BIOGEOGRAPHY.source.md after review"
 proof_original: "08-BIOGEOGRAPHY.md"
+proof_repair_command: "proof backfill 08-BIOGEOGRAPHY.md --output-source .proof/backfill/sources/ornithology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -80,6 +83,7 @@ PATTERNS vs PROCESSES:
   across continents              into same ecological niches)
 ```
 
+```
 BIOGEOGRAPHIC PATTERNS AND PROCESSES
 ========================================
 
@@ -134,6 +138,11 @@ LATITUDINAL GRADIENT:
 ---
 
 ## Island Biogeography Theory
+
+MacArthur and Wilson modeled equilibrium richness as the point where
+immigration of species new to an island balances local extinction.
+Species can continue to turn over even if expected richness is stable
+[@macarthurWilson1963Islands].
 
 ### The MacArthur-Wilson Model
 
@@ -389,7 +398,9 @@ WALLACE'S LINE (SE Asia):
 
 ### Engineering Bridges
 
-The MacArthur-Wilson island biogeography equilibrium is a steady-state queueing model. Two rates govern system state: immigration rate I(S) (decreases as island fills, because arriving species are more likely to already be present) and extinction rate E(S) (increases with species count, because more species means more at risk). Equilibrium species richness S* is where I(S) = E(S) — exactly the arrival-rate equals departure-rate condition in an M/M/1 queue at steady state. At equilibrium, turnover is continuous: species are going locally extinct and being replaced by immigrants at equal rates. The equilibrium is a dynamic steady state, not a static endpoint — species composition changes even when species count doesn't. This is precisely how a load-balanced server pool works: individual instances fail and are replaced while pool capacity holds steady.
+In the island model, both rates depend on species richness. At their
+intersection, gains and losses balance in expectation while species
+composition can change [@macarthurWilson1963Islands].
 
 The species-area relationship S = cA^z (z ≈ 0.25 for true islands, z ≈ 0.15 for habitat patches) is a power law. Power laws appear wherever multiplicative processes compound over large dynamic ranges: Zipf's law in word frequency, Pareto distributions in wealth, request size distributions in web traffic. The z exponent encodes how rapidly isolation cuts species count — a 10× reduction in area corresponds to a 10^0.25 ≈ 1.78× reduction in species count. This calibrated relationship lets conservation biologists predict species loss from habitat fragmentation the same way capacity engineers predict throughput degradation from service instance reduction.
 

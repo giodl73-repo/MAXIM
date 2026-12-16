@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-REEF-ECOLOGY.md or promote .proof/backfill/sources/coral-reefs/proof-source/04-REEF-ECOLOGY.source.md after review"
 proof_original: "04-REEF-ECOLOGY.md"
+proof_repair_command: "proof backfill 04-REEF-ECOLOGY.md --output-source .proof/backfill/sources/coral-reefs/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Reef Ecology: Zones, Food Webs, Herbivory, Cryptic Fauna
 
 ## The Big Picture
+
+Grazing by herbivorous fish limits algal overgrowth that can compete with corals for space [@hawaii-reef-herbivores].
 
 A reef is not one ecosystem — it is a mosaic of overlapping communities shaped by water energy, depth, light, and substrate. Understanding reef ecology requires layering three frameworks: spatial zonation (where), trophic structure (who eats whom), and temporal dynamics (day vs. night, season, recruitment pulses).
 

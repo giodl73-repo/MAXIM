@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Linear and undulating periodization vary training variables over different time scales [@sports-science-source-05].
+
 Periodization is the systematic organization of training over time to optimize performance at specific target events while minimizing injury and overtraining. It is fundamentally a load management problem with biological system dynamics.
 
 ```

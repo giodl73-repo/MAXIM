@@ -56,6 +56,8 @@ famously scarce.
 
 ## Layer 1 — The Pigeonhole Principle
 
+If N objects are assigned to k nonempty or empty boxes with k positive, some box has at least the ceiling of N/k objects [@mitCountingText, ch. 14].
+
 ```
    BASIC      If n+1 objects go into n boxes, some box has >= 2.
 

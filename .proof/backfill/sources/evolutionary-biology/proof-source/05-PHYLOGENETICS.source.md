@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PHYLOGENETICS.md or promote .proof/backfill/sources/evolutionary-biology/proof-source/05-PHYLOGENETICS.source.md after review"
 proof_original: "05-PHYLOGENETICS.md"
+proof_repair_command: "proof backfill 05-PHYLOGENETICS.md --output-source .proof/backfill/sources/evolutionary-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ tree of relationships (phylogeny) from molecular or morphological data.
 ---
 
 ## Reading a Phylogenetic Tree
+
+On a rooted phylogenetic tree, shared ancestry is read from branching order. Rotating the branches around a node preserves those relationships [@openstaxPhylogeneticTrees].
 
 ```
   Internal nodes = common ancestors

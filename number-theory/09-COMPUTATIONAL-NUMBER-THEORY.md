@@ -56,6 +56,8 @@ updated: null
 
 ## Primality Testing
 
+For an odd candidate greater than three, a Miller–Rabin witness proves compositeness. A passing round leaves open the possibility of a composite for which the chosen base passes [@steinElementaryNumberTheory].
+
 ### Fermat Pseudoprimes — Why Fermat Fails
 
 ```

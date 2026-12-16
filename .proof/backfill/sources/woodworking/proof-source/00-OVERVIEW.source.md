@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/woodworking/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/woodworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Woodworking: Wood, Tools, Joinery, and Finishing — Landscape
 
 ## The Big Picture
+
+As wood gains or loses moisture below the fiber saturation point, its dimensions change, and the change varies by grain direction [@woodworking-source-00].
 
 Woodworking is the craft of shaping wood into objects through a combination of stock preparation, joinery, and surface treatment. The fundamental constraint that distinguishes it from metalworking: wood is anisotropic and hygroscopic — it moves with changes in humidity, and it moves differently along its three axes. Every design decision, every joint, every finishing choice must account for this movement.
 

@@ -21,7 +21,11 @@ updated: null
 
 ## The Big Picture
 
-The printing press was not a single invention — it was a system of five interlocking innovations that together created a manufacturing process for text. Gutenberg did not invent moveable type; he invented the first production-quality, economically viable system for mass-producing accurate type at the speed required to make printing commercially feasible.
+Gutenberg's contribution was a production system that combined cast metal
+type, ink, and a press for large-format book printing in fifteenth-century
+Europe. Movable type already had a history in East Asia, where the surviving
+1377 *Jikji* documents printing with cast metal type. [@locGutenbergBible]
+[@bnfJikji]
 
 ```
 THE PRINTING SYSTEM TIMELINE
@@ -32,7 +36,7 @@ THE PRINTING SYSTEM TIMELINE
 ~1298 CE  Wang Zhen (China)        Wooden type, ~60,000 blocks
                                     More practical; government use
 13th C    Goryeo Korea             Bronze moveable type
-                                    Government publications; never widespread
+1377      Jikji (Cheongju, Korea)  Surviving book printed with cast metal type
 
 1455 CE   GUTENBERG SYSTEM ────────────────────────────────────────────────
           Five simultaneous innovations:
@@ -59,19 +63,20 @@ THE PRINTING SYSTEM TIMELINE
 
 ---
 
-## Asian Moveable Type: Earlier But Structurally Limited
+## Early Movable Type in East Asia
 
 ### Bi Sheng's Ceramic Type (China, ~1040 CE)
 
-Bi Sheng, a commoner artisan, created moveable type from baked clay during the Northern Song dynasty. The process: carve character on clay, fire hard, set in iron frame with pine resin binder, heat to soften resin, press flat, let cool. The approach worked technically but faced structural limitations:
+Bi Sheng worked with baked-clay movable type during the Northern Song dynasty.
+Movable type and woodblock printing coexisted in East Asia, with adoption
+varying by region and publishing context [@oxfordEastAsianPrinting].
 
 ```
 BI SHENG'S CERAMIC TYPE — THE SCALABILITY PROBLEM
 ──────────────────────────────────────────────────────────────────────
 
-Latin alphabet:    26 uppercase + 26 lowercase + punctuation ≈ 100 sorts
-Chinese logography: ~50,000 characters needed for full text coverage
-                    ~3,500 for basic literacy
+Latin alphabet:     Letters, punctuation, and additional sorts as needed
+Chinese characters: Repertoire depends on the texts to be printed
 
 A Latin type case:
   ┌──────────────────────────────────┐
@@ -86,26 +91,28 @@ A Latin type case:
 A Chinese type case:
   ┌──────────────────────────────────────────────────────────────────┐
   │ 的 一 是 在 不 了 有 和 人 这 中 大 为 上 个 国 我 以 要 他 ...  │
-  │ [50,000 MORE rows]                                               │
-  │ ≈ 50,000 physical sorts for complete coverage                    │
-  │ ≈ 3,500 minimum for any useful text                              │
+  │ Additional characters sorted for retrieval and reuse             │
+  │ Frequently used characters need multiple copies                   │
   └──────────────────────────────────────────────────────────────────┘
 
 PRACTICAL RESULT:
   Chinese compositors needed rooms full of type cases
-  Typesetting was slower than manuscript copying for most documents
-  Moveable type economical only for very large print runs
-  → Never achieved the transformative economics it had in Europe
+  Type inventories, labor, and reuse affected the choice of process
+  Woodblocks could be retained for later impressions of the same text
 ──────────────────────────────────────────────────────────────────────
 ```
 
-### Wang Zhen's Wooden Type (1298 CE)
+### Wang Zhen's Wooden Type
 
-Wang Zhen, a government official, developed a more practical system with ~60,000 wooden type blocks arranged in rotating circular tables. He published a treatise on the method. Still used primarily for government documents — the economics never favored commercial printing for short runs.
+Wang Zhen documented wooden type and the use of rotating tables to organize
+its inventory [@oxfordBookChina].
 
 ### Korean Bronze Type (Goryeo Dynasty, 13th Century)
 
-The Goryeo court commissioned bronze moveable type around 1230 CE for government publication, including the Jikji (1377 CE) — often cited as the oldest surviving book printed with metal moveable type (predating Gutenberg). The system was used for royal/governmental publications but did not lead to a printing industry, for the same structural reason: the character-set scale problem.
+The *Jikji* colophon records printing with cast metal type at Heungdeok-sa
+Temple in Cheongju in 1377. The Bibliothèque nationale de France holds the
+surviving second volume and identifies it as the oldest known surviving book
+printed with movable metal type. [@bnfJikji]
 
 ---
 
@@ -388,7 +395,7 @@ PRINTER-PUBLISHER
 
 | Question | Answer |
 |----------|--------|
-| Who invented moveable type? | Bi Sheng (China, ~1040 CE), ceramic — but Gutenberg's metal system was the viable production system |
+| What does each milestone establish? | Bi Sheng is an early example of movable ceramic type. The surviving *Jikji* documents cast metal type in Korea in 1377. Gutenberg's Bible demonstrates large-format typographic printing in Europe around 1455. [@bnfJikji] [@locGutenbergBible] |
 | What made Gutenberg different from Asian predecessors? | The complete system: metal alloy + adjustable mold + punch/matrix pipeline + oil ink + screw press |
 | Why did Chinese moveable type not transform publishing? | 50,000-character logographic system made type composition labor-intensive vs. 26-letter alphabet |
 | What is the critical metal alloy property? | Antimony expands slightly on solidification, filling the matrix precisely; gives sharp type face |
@@ -402,7 +409,9 @@ PRINTER-PUBLISHER
 ## Common Confusion Points
 
 **Gutenberg did not invent printing or moveable type**
-He invented the first commercially viable, production-scale system for printing. Woodblock printing existed in China from ~700 CE. Moveable type existed from 1040 CE. Gutenberg's contribution was the system that made printing economically transformative.
+His Bible is an early landmark of large-format typographic printing in
+Europe. The *Jikji* documents a different production tradition that used
+cast metal type decades earlier in Korea. [@locGutenbergBible] [@bnfJikji]
 
 **The Gutenberg Bible is not in Gothic because Gothic was the "old" script**
 It is in Gothic (Textura) because that was what manuscript books looked like in 1450 and what buyers expected. Gutenberg made a market-acceptance decision, not an aesthetic one. Roman type came later, through Italian Renaissance humanist influence, because those buyers expected humanist manuscripts.

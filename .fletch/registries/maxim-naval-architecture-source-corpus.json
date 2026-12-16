@@ -4,7 +4,7 @@
   "registry_id": "maxim-naval-architecture-source-corpus",
   "fletches": [
     {
-      "id": "maxim.naval-architecture.source-corpus.pebble",
+      "id": "maxim.naval-architecture.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-naval-architecture-source-corpus",
+          "to": "maxim.naval-architecture.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-source-corpus.json",
             "module": "naval-architecture",
+            "guide": "naval-architecture/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.naval-architecture.hydrostatics-and-stability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "naval-architecture",
+            "guide": "naval-architecture/01-HYDROSTATICS-AND-STABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.naval-architecture.hull-form-and-resistance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "naval-architecture",
+            "guide": "naval-architecture/02-HULL-FORM-AND-RESISTANCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.naval-architecture.propulsion.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "naval-architecture",
+            "guide": "naval-architecture/03-PROPULSION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.naval-architecture.ship-structures.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "naval-architecture",
+            "guide": "naval-architecture/04-SHIP-STRUCTURES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.naval-architecture.seakeeping.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "naval-architecture",
+            "guide": "naval-architecture/05-SEAKEEPING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.naval-architecture.marine-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "naval-architecture",
+            "guide": "naval-architecture/06-MARINE-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.naval-architecture.shipbuilding.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "naval-architecture",
+            "guide": "naval-architecture/07-SHIPBUILDING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.naval-architecture.ship-types.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "naval-architecture",
+            "guide": "naval-architecture/08-SHIP-TYPES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.naval-architecture.offshore-and-marine-engineering.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "naval-architecture",
+            "guide": "naval-architecture/09-OFFSHORE-AND-MARINE-ENGINEERING.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "naval-architecture",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
+          "to": "maxim.naval-architecture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "naval-architecture",
             "guide": "naval-architecture/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.naval-architecture.overview.pebble",
+      "id": "maxim.naval-architecture.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.overview.view",
+          "to": "maxim.naval-architecture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "naval-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-overview.json",
-            "module": "naval-architecture",
+            "guide": "naval-architecture/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-naval-architecture-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
+          "to": "maxim.naval-architecture.hydrostatics-and-stability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "naval-architecture",
             "guide": "naval-architecture/01-HYDROSTATICS-AND-STABILITY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.naval-architecture.hydrostatics-and-stability.pebble",
+      "id": "maxim.naval-architecture.hydrostatics-and-stability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.hydrostatics-and-stability.view",
+          "to": "maxim.naval-architecture.hydrostatics-and-stability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "naval-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-hydrostatics-and-stability.json",
-            "module": "naval-architecture",
+            "guide": "naval-architecture/01-HYDROSTATICS-AND-STABILITY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-naval-architecture-hydrostatics-and-stability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
+          "to": "maxim.naval-architecture.hull-form-and-resistance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "naval-architecture",
             "guide": "naval-architecture/02-HULL-FORM-AND-RESISTANCE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.naval-architecture.hull-form-and-resistance.pebble",
+      "id": "maxim.naval-architecture.hull-form-and-resistance.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.hull-form-and-resistance.view",
+          "to": "maxim.naval-architecture.hull-form-and-resistance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "naval-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-hull-form-and-resistance.json",
-            "module": "naval-architecture",
+            "guide": "naval-architecture/02-HULL-FORM-AND-RESISTANCE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-naval-architecture-hull-form-and-resistance.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
+          "to": "maxim.naval-architecture.propulsion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "naval-architecture",
             "guide": "naval-architecture/03-PROPULSION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.naval-architecture.propulsion.pebble",
+      "id": "maxim.naval-architecture.propulsion.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.propulsion.view",
+          "to": "maxim.naval-architecture.propulsion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "naval-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-propulsion.json",
-            "module": "naval-architecture",
+            "guide": "naval-architecture/03-PROPULSION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-naval-architecture-propulsion.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
+          "to": "maxim.naval-architecture.ship-structures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "naval-architecture",
             "guide": "naval-architecture/04-SHIP-STRUCTURES.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.naval-architecture.ship-structures.pebble",
+      "id": "maxim.naval-architecture.ship-structures.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.ship-structures.view",
+          "to": "maxim.naval-architecture.ship-structures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "naval-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-ship-structures.json",
-            "module": "naval-architecture",
+            "guide": "naval-architecture/04-SHIP-STRUCTURES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-naval-architecture-ship-structures.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
+          "to": "maxim.naval-architecture.seakeeping.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "naval-architecture",
             "guide": "naval-architecture/05-SEAKEEPING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.naval-architecture.seakeeping.pebble",
+      "id": "maxim.naval-architecture.seakeeping.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.seakeeping.view",
+          "to": "maxim.naval-architecture.seakeeping.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "naval-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-seakeeping.json",
-            "module": "naval-architecture",
+            "guide": "naval-architecture/05-SEAKEEPING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-naval-architecture-seakeeping.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
+          "to": "maxim.naval-architecture.marine-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "naval-architecture",
             "guide": "naval-architecture/06-MARINE-SYSTEMS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.naval-architecture.marine-systems.pebble",
+      "id": "maxim.naval-architecture.marine-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.marine-systems.view",
+          "to": "maxim.naval-architecture.marine-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "naval-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-marine-systems.json",
-            "module": "naval-architecture",
+            "guide": "naval-architecture/06-MARINE-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-naval-architecture-marine-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
+          "to": "maxim.naval-architecture.shipbuilding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "naval-architecture",
             "guide": "naval-architecture/07-SHIPBUILDING.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.naval-architecture.shipbuilding.pebble",
+      "id": "maxim.naval-architecture.shipbuilding.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.shipbuilding.view",
+          "to": "maxim.naval-architecture.shipbuilding.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "naval-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-shipbuilding.json",
-            "module": "naval-architecture",
+            "guide": "naval-architecture/07-SHIPBUILDING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-naval-architecture-shipbuilding.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
+          "to": "maxim.naval-architecture.ship-types.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "naval-architecture",
             "guide": "naval-architecture/08-SHIP-TYPES.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.naval-architecture.ship-types.pebble",
+      "id": "maxim.naval-architecture.ship-types.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.ship-types.view",
+          "to": "maxim.naval-architecture.ship-types.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "naval-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-ship-types.json",
-            "module": "naval-architecture",
+            "guide": "naval-architecture/08-SHIP-TYPES.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-naval-architecture-ship-types.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
+          "to": "maxim.naval-architecture.offshore-and-marine-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "naval-architecture",
             "guide": "naval-architecture/09-OFFSHORE-AND-MARINE-ENGINEERING.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.naval-architecture.offshore-and-marine-engineering.pebble",
+      "id": "maxim.naval-architecture.offshore-and-marine-engineering.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.naval-architecture.offshore-and-marine-engineering.view",
+          "to": "maxim.naval-architecture.offshore-and-marine-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "naval-architecture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.naval-architecture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-naval-architecture-offshore-and-marine-engineering.json",
-            "module": "naval-architecture",
+            "guide": "naval-architecture/09-OFFSHORE-AND-MARINE-ENGINEERING.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-naval-architecture-offshore-and-marine-engineering.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

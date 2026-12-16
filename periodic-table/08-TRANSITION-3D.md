@@ -53,6 +53,8 @@ TRANSITION METAL DEFINITION:
 
 ## Why d Orbitals Change Everything
 
+IUPAC classifies an element as a transition element if its atom has an incomplete d subshell or it can form cations with an incomplete d subshell [@pt-iupac-transition].
+
 ```
 d-ORBITAL SET IN AN OCTAHEDRAL FIELD (Crystal Field Theory):
 

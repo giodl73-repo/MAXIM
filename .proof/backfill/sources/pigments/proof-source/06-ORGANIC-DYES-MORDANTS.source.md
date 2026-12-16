@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ORGANIC-DYES-MORDANTS.md or promote .proof/backfill/sources/pigments/proof-source/06-ORGANIC-DYES-MORDANTS.source.md after review"
 proof_original: "06-ORGANIC-DYES-MORDANTS.md"
+proof_repair_command: "proof backfill 06-ORGANIC-DYES-MORDANTS.md --output-source .proof/backfill/sources/pigments/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ updated: null
 ---
 
 ## Indigo — The Blue That Ran the World
+
+Indigotin is the main blue colorant in natural indigo [@mfa-indigo].
 
 ### The Indigo Molecule
 

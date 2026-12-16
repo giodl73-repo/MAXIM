@@ -55,6 +55,8 @@ diseases are named only to illustrate a mechanism; the catalog is `disease/`/`ph
 
 ## The Big Picture: Tissue Is the Interface With a Hostile Environment, and Dose Makes the Poison
 
+Young children are particularly vulnerable to the effects of lead on nervous system development [@pathology-source-07].
+
 The novice mental model is "toxins are poisonous; deficiencies cause weakness." The expert model
 is a **dose-at-target problem**: an external agent must be *delivered* to a tissue, reach an
 effective *dose at its molecular target*, and act by a *mechanism*, before any lesion appears —

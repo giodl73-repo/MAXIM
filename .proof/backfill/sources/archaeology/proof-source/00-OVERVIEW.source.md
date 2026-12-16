@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/archaeology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/archaeology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Archaeology — Landscape Overview
 
 ## The Big Picture
+
+Archaeologists interpret artifacts through their location, deposits, and relationships to nearby objects and features. Removing a find without recording its context loses part of that evidence [@npsArchContext].
 
 ```
 +------------------------------------------------------------------+

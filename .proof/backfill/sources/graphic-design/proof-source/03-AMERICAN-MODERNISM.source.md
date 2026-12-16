@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-AMERICAN-MODERNISM.md or promote .proof/backfill/sources/graphic-design/proof-source/03-AMERICAN-MODERNISM.source.md after review"
 proof_original: "03-AMERICAN-MODERNISM.md"
+proof_repair_command: "proof backfill 03-AMERICAN-MODERNISM.md --output-source .proof/backfill/sources/graphic-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -77,6 +80,8 @@ THE OPENING
 ---
 
 ## Paul Rand (1914-1996)
+
+IBM credits Paul Rand with its striped lettermark. The eight-bar design belongs to a sequence of IBM marks that also included an earlier solid-letter design [@ibmLogoHistory].
 
 The theorist-practitioner who defined American corporate modernism.
 

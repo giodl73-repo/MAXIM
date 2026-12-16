@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CHEMICAL-REVOLUTION.md or promote .proof/backfill/sources/chemists-naturalists/proof-source/02-CHEMICAL-REVOLUTION.source.md after review"
 proof_original: "02-CHEMICAL-REVOLUTION.md"
+proof_repair_command: "proof backfill 02-CHEMICAL-REVOLUTION.md --output-source .proof/backfill/sources/chemists-naturalists/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Chemical Revolution — Lavoisier, Priestley, Scheele, Cavendish
 
 ## The Revolution: Overthrowing Phlogiston
+
+Lavoisier explained combustion in terms of combination with oxygen and helped introduce a chemical nomenclature that reflected the new account [@shi-lavoisier].
 
 Chemistry before 1770 was organized around **phlogiston** — a hypothetical substance
 released during combustion. When something burned, it "lost" phlogiston. This explained

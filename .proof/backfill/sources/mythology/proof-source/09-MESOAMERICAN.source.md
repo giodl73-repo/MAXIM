@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MESOAMERICAN.md or promote .proof/backfill/sources/mythology/proof-source/09-MESOAMERICAN.source.md after review"
 proof_original: "09-MESOAMERICAN.md"
+proof_repair_command: "proof backfill 09-MESOAMERICAN.md --output-source .proof/backfill/sources/mythology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ Mesoamerica — the culture zone running from central Mexico through Guatemala a
 ---
 
 ## Aztec Mythology: The Five Suns
+
+The Aztec Sun Stone depicts signs associated with four previous world eras around the sign of the present sun [@myth-nga-aztec].
 
 The central Aztec cosmological myth explains the current world as the fifth and final attempt at creation — and the reason why human sacrifice was not optional:
 

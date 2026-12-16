@@ -4,7 +4,7 @@
   "registry_id": "maxim-reinforcement-learning-source-corpus",
   "fletches": [
     {
-      "id": "maxim.reinforcement-learning.source-corpus.pebble",
+      "id": "maxim.reinforcement-learning.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-reinforcement-learning-source-corpus",
+          "to": "maxim.reinforcement-learning.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-source-corpus.json",
             "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.reinforcement-learning.mdp-foundations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/01-MDP-FOUNDATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.reinforcement-learning.dynamic-programming.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/02-DYNAMIC-PROGRAMMING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.reinforcement-learning.monte-carlo-and-td.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/03-MONTE-CARLO-AND-TD.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.reinforcement-learning.model-free-control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/04-MODEL-FREE-CONTROL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.reinforcement-learning.function-approximation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/05-FUNCTION-APPROXIMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.reinforcement-learning.policy-gradients.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/06-POLICY-GRADIENTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.reinforcement-learning.deep-rl.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/07-DEEP-RL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.reinforcement-learning.model-based-and-planning.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/08-MODEL-BASED-AND-PLANNING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.reinforcement-learning.frontiers-and-applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/09-FRONTIERS-AND-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "reinforcement-learning",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
+          "to": "maxim.reinforcement-learning.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "reinforcement-learning",
             "guide": "reinforcement-learning/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.reinforcement-learning.overview.pebble",
+      "id": "maxim.reinforcement-learning.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.overview.view",
+          "to": "maxim.reinforcement-learning.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "reinforcement-learning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-overview.json",
-            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-reinforcement-learning-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
+          "to": "maxim.reinforcement-learning.mdp-foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "reinforcement-learning",
             "guide": "reinforcement-learning/01-MDP-FOUNDATIONS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.reinforcement-learning.mdp-foundations.pebble",
+      "id": "maxim.reinforcement-learning.mdp-foundations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.mdp-foundations.view",
+          "to": "maxim.reinforcement-learning.mdp-foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "reinforcement-learning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-mdp-foundations.json",
-            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/01-MDP-FOUNDATIONS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-reinforcement-learning-mdp-foundations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
+          "to": "maxim.reinforcement-learning.dynamic-programming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "reinforcement-learning",
             "guide": "reinforcement-learning/02-DYNAMIC-PROGRAMMING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.reinforcement-learning.dynamic-programming.pebble",
+      "id": "maxim.reinforcement-learning.dynamic-programming.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.dynamic-programming.view",
+          "to": "maxim.reinforcement-learning.dynamic-programming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "reinforcement-learning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-dynamic-programming.json",
-            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/02-DYNAMIC-PROGRAMMING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-reinforcement-learning-dynamic-programming.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
+          "to": "maxim.reinforcement-learning.monte-carlo-and-td.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "reinforcement-learning",
             "guide": "reinforcement-learning/03-MONTE-CARLO-AND-TD.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.reinforcement-learning.monte-carlo-and-td.pebble",
+      "id": "maxim.reinforcement-learning.monte-carlo-and-td.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.monte-carlo-and-td.view",
+          "to": "maxim.reinforcement-learning.monte-carlo-and-td.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "reinforcement-learning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-monte-carlo-and-td.json",
-            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/03-MONTE-CARLO-AND-TD.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-reinforcement-learning-monte-carlo-and-td.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
+          "to": "maxim.reinforcement-learning.model-free-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "reinforcement-learning",
             "guide": "reinforcement-learning/04-MODEL-FREE-CONTROL.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.reinforcement-learning.model-free-control.pebble",
+      "id": "maxim.reinforcement-learning.model-free-control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.model-free-control.view",
+          "to": "maxim.reinforcement-learning.model-free-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "reinforcement-learning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-model-free-control.json",
-            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/04-MODEL-FREE-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-reinforcement-learning-model-free-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
+          "to": "maxim.reinforcement-learning.function-approximation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "reinforcement-learning",
             "guide": "reinforcement-learning/05-FUNCTION-APPROXIMATION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.reinforcement-learning.function-approximation.pebble",
+      "id": "maxim.reinforcement-learning.function-approximation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.function-approximation.view",
+          "to": "maxim.reinforcement-learning.function-approximation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "reinforcement-learning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-function-approximation.json",
-            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/05-FUNCTION-APPROXIMATION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-reinforcement-learning-function-approximation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
+          "to": "maxim.reinforcement-learning.policy-gradients.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "reinforcement-learning",
             "guide": "reinforcement-learning/06-POLICY-GRADIENTS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.reinforcement-learning.policy-gradients.pebble",
+      "id": "maxim.reinforcement-learning.policy-gradients.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.policy-gradients.view",
+          "to": "maxim.reinforcement-learning.policy-gradients.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "reinforcement-learning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-policy-gradients.json",
-            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/06-POLICY-GRADIENTS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-reinforcement-learning-policy-gradients.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
+          "to": "maxim.reinforcement-learning.deep-rl.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "reinforcement-learning",
             "guide": "reinforcement-learning/07-DEEP-RL.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.reinforcement-learning.deep-rl.pebble",
+      "id": "maxim.reinforcement-learning.deep-rl.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.deep-rl.view",
+          "to": "maxim.reinforcement-learning.deep-rl.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "reinforcement-learning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-deep-rl.json",
-            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/07-DEEP-RL.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-reinforcement-learning-deep-rl.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
+          "to": "maxim.reinforcement-learning.model-based-and-planning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "reinforcement-learning",
             "guide": "reinforcement-learning/08-MODEL-BASED-AND-PLANNING.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.reinforcement-learning.model-based-and-planning.pebble",
+      "id": "maxim.reinforcement-learning.model-based-and-planning.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.model-based-and-planning.view",
+          "to": "maxim.reinforcement-learning.model-based-and-planning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "reinforcement-learning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-model-based-and-planning.json",
-            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/08-MODEL-BASED-AND-PLANNING.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-reinforcement-learning-model-based-and-planning.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
+          "to": "maxim.reinforcement-learning.frontiers-and-applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "reinforcement-learning",
             "guide": "reinforcement-learning/09-FRONTIERS-AND-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.reinforcement-learning.frontiers-and-applications.pebble",
+      "id": "maxim.reinforcement-learning.frontiers-and-applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.reinforcement-learning.frontiers-and-applications.view",
+          "to": "maxim.reinforcement-learning.frontiers-and-applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "reinforcement-learning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.reinforcement-learning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-reinforcement-learning-frontiers-and-applications.json",
-            "module": "reinforcement-learning",
+            "guide": "reinforcement-learning/09-FRONTIERS-AND-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-reinforcement-learning-frontiers-and-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

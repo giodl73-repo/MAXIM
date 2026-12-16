@@ -121,6 +121,8 @@ Maturation Zone
 
 ## Root Hairs
 
+Root hairs are extensions of epidermal cells that increase the surface area available to absorb water and minerals [@openstaxPlantRoots].
+
 Root hairs are the primary interface between plant and soil solution. They are single-cell extensions of epidermal cells — not separate cells.
 
 ```

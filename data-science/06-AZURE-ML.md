@@ -199,6 +199,8 @@ automatically if you enable it. Good for long training runs where restartability
 
 ## Data: Datastores and Data Assets
 
+An Azure Machine Learning data asset can give a storage URI a workspace name and version so jobs can refer to a specific asset version [@azure-ml-data-assets].
+
 ```
 ┌──────────────────────────────────────────────────────────────┐
 │  DATA LAYER                                                  │

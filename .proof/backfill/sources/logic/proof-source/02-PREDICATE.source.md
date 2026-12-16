@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PREDICATE.md or promote .proof/backfill/sources/logic/proof-source/02-PREDICATE.source.md after review"
 proof_original: "02-PREDICATE.md"
+proof_repair_command: "proof backfill 02-PREDICATE.md --output-source .proof/backfill/sources/logic/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -176,6 +179,11 @@ Key: in FOL, validity means true in every possible domain and every interpretati
 ---
 
 ## Quantifier Rules and Laws
+
+Quantifier order can change a sentence's meaning. A statement that
+everyone has some neighbor allows a different neighbor for each person.
+The reversed quantifier order requires one person to be everyone's
+neighbor [@forallxCalgary, chapter 25].
 
 ### Quantifier Equivalences
 

@@ -4,7 +4,7 @@
   "registry_id": "maxim-mechanical-source-corpus",
   "fletches": [
     {
-      "id": "maxim.mechanical.source-corpus.pebble",
+      "id": "maxim.mechanical.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,62 @@
       ],
       "edges": [
         {
-          "to": "maxim-mechanical-source-corpus",
+          "to": "maxim.mechanical.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-mechanical-source-corpus.json",
             "module": "mechanical",
+            "guide": "mechanical/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mechanical.thermodynamics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mechanical",
+            "guide": "mechanical/01-THERMODYNAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mechanical.fluid-mechanics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mechanical",
+            "guide": "mechanical/02-FLUID-MECHANICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mechanical.heat-transfer.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mechanical",
+            "guide": "mechanical/03-HEAT-TRANSFER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mechanical.machine-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mechanical",
+            "guide": "mechanical/04-MACHINE-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.mechanical.manufacturing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "mechanical",
+            "guide": "mechanical/05-MANUFACTURING.md",
             "custody": "partial"
           }
         }
@@ -35,14 +85,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "mechanical",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +108,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.source-corpus.pebble",
+          "to": "maxim.mechanical.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mechanical",
             "guide": "mechanical/00-OVERVIEW.md",
@@ -91,7 +142,7 @@
       }
     },
     {
-      "id": "maxim.mechanical.overview.pebble",
+      "id": "maxim.mechanical.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +152,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.overview.view",
+          "to": "maxim.mechanical.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mechanical",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mechanical.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mechanical-overview.json",
-            "module": "mechanical",
+            "guide": "mechanical/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +168,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mechanical-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +329,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.source-corpus.pebble",
+          "to": "maxim.mechanical.thermodynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mechanical",
             "guide": "mechanical/01-THERMODYNAMICS.md",
@@ -320,7 +363,7 @@
       }
     },
     {
-      "id": "maxim.mechanical.thermodynamics.pebble",
+      "id": "maxim.mechanical.thermodynamics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +373,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.thermodynamics.view",
+          "to": "maxim.mechanical.thermodynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mechanical",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mechanical.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mechanical-thermodynamics.json",
-            "module": "mechanical",
+            "guide": "mechanical/01-THERMODYNAMICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +389,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mechanical-thermodynamics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +550,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.source-corpus.pebble",
+          "to": "maxim.mechanical.fluid-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mechanical",
             "guide": "mechanical/02-FLUID-MECHANICS.md",
@@ -549,7 +584,7 @@
       }
     },
     {
-      "id": "maxim.mechanical.fluid-mechanics.pebble",
+      "id": "maxim.mechanical.fluid-mechanics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +594,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.fluid-mechanics.view",
+          "to": "maxim.mechanical.fluid-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mechanical",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mechanical.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mechanical-fluid-mechanics.json",
-            "module": "mechanical",
+            "guide": "mechanical/02-FLUID-MECHANICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +610,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mechanical-fluid-mechanics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +771,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.source-corpus.pebble",
+          "to": "maxim.mechanical.heat-transfer.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mechanical",
             "guide": "mechanical/03-HEAT-TRANSFER.md",
@@ -778,7 +805,7 @@
       }
     },
     {
-      "id": "maxim.mechanical.heat-transfer.pebble",
+      "id": "maxim.mechanical.heat-transfer.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +815,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.heat-transfer.view",
+          "to": "maxim.mechanical.heat-transfer.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mechanical",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mechanical.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mechanical-heat-transfer.json",
-            "module": "mechanical",
+            "guide": "mechanical/03-HEAT-TRANSFER.md",
             "custody": "partial"
           }
         }
@@ -813,13 +831,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mechanical-heat-transfer.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +992,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.source-corpus.pebble",
+          "to": "maxim.mechanical.machine-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mechanical",
             "guide": "mechanical/04-MACHINE-DESIGN.md",
@@ -1007,7 +1026,7 @@
       }
     },
     {
-      "id": "maxim.mechanical.machine-design.pebble",
+      "id": "maxim.mechanical.machine-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1036,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.machine-design.view",
+          "to": "maxim.mechanical.machine-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mechanical",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mechanical.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mechanical-machine-design.json",
-            "module": "mechanical",
+            "guide": "mechanical/04-MACHINE-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1052,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mechanical-machine-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1213,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.source-corpus.pebble",
+          "to": "maxim.mechanical.manufacturing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "mechanical",
             "guide": "mechanical/05-MANUFACTURING.md",
@@ -1236,7 +1247,7 @@
       }
     },
     {
-      "id": "maxim.mechanical.manufacturing.pebble",
+      "id": "maxim.mechanical.manufacturing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1257,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.mechanical.manufacturing.view",
+          "to": "maxim.mechanical.manufacturing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "mechanical",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.mechanical.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-mechanical-manufacturing.json",
-            "module": "mechanical",
+            "guide": "mechanical/05-MANUFACTURING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1273,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-mechanical-manufacturing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

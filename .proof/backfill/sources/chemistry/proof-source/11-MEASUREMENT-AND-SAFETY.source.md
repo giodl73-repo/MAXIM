@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-MEASUREMENT-AND-SAFETY.md or promote .proof/backfill/sources/chemistry/proof-source/11-MEASUREMENT-AND-SAFETY.source.md after review"
 proof_original: "11-MEASUREMENT-AND-SAFETY.md"
+proof_repair_command: "proof backfill 11-MEASUREMENT-AND-SAFETY.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ TWO PILLARS: TRUST THE NUMBER, RESPECT THE HAZARD
 ---
 
 ## Measurement: Units, Significant Figures, Uncertainty
+
+Expanded uncertainty is the combined standard uncertainty multiplied by a coverage factor. Report the factor used and explain the basis of any coverage probability assigned to the interval [@nistExpandedUncertainty].
 
 **SI and IUPAC discipline** (the *Green Book*, "Quantities, Units and Symbols in
 Physical Chemistry"): every result is quantity = numerical value × unit, built on the

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/partial-differential-equations/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/partial-differential-equations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ how information propagates through the domain, and which numerical methods work.
 ---
 
 ## Classification Axes
+
+For a scalar linear second-order PDE, the highest-order terms determine the elliptic, parabolic, or hyperbolic classification [@pde-unige-classification].
 
 ### Order and Linearity
 

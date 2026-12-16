@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/statistics-applied/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/statistics-applied/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -34,22 +37,23 @@ updated: null
 |  THE FUNDAMENTAL QUESTION HIERARCHY (Pearl's Ladder):            |
 |  Rung 1 — ASSOCIATION: P(Y | X)                                  |
 |    "What do I see?" — observational data, correlations           |
-|    Available from any dataset                                    |
+|    Requires observations of the relevant variables               |
 |                                                                  |
 |  Rung 2 — INTERVENTION: P(Y | do(X))                             |
-|    "What happens if I act?" — requires randomization or strong   |
-|    identifying assumption + structural model                     |
-|    RCTs directly reach this rung                                 |
+|    "What happens if I act?" — identify via study design or       |
+|    causal assumptions appropriate to the intervention            |
 |                                                                  |
 |  Rung 3 — COUNTERFACTUAL: P(Y_x=1 | X=0)                         |
 |    "What would have happened?" — individual-level causal effects |
 |    Requires structural causal model (SCM), not just distribution |
 |                                                                  |
 |  OBSERVATIONAL DATA LIVES ON RUNG 1.                             |
-|  Most "data science" conclusions claim rung 2 from rung 1 data.  |
 |  Getting rung 2 from rung 1 requires an identification strategy. |
 +------------------------------------------------------------------+
 ```
+
+Pearl's hierarchy distinguishes information from observation, interventions,
+and counterfactual questions. [@pearl2019causal, §2]
 
 ---
 
@@ -72,20 +76,18 @@ CONFIDENCE INTERVAL (misunderstood):
   → The procedure has 95% coverage; any single CI is not "95% probable"
 
 P-VALUE (misunderstood):
-  p = P(observed test statistic or more extreme | H₀ is true)
+  p = P(test statistic at least as extreme as observed | null model)
   IT IS NOT:
   • P(H₀ is true given data) — that would be Bayesian
   • P(effect is real)
   • Probability the result is "due to chance"
-  → p is the probability of data, not of hypotheses
+  → p measures tail probability under the specified null model
 
 NEYMAN-PEARSON vs FISHER:
   Fisher: p-value as measure of evidence against H₀ (continuous measure)
   Neyman-Pearson: binary decision rule (accept/reject H₀) with fixed α, β
-  The modern practice muddles both: declare "significance" (Neyman-Pearson language)
-  using a p-value threshold (Fisher language) that was never intended as decision boundary
-  → ASA Statement on p-values (2016): "Do not base conclusions solely on p<0.05"
-  → "Moving to a World Beyond p<0.05" (2019 supplement): "retire statistical significance"
+  A prespecified threshold can define a testing procedure. A decision about
+  scientific or practical importance also requires context and uncertainty.
 
 +------------------+---------------------------------------------+
 | FREQUENTIST WINS | Regulatory/confirmatory settings (FDA, ICH) |
@@ -123,6 +125,11 @@ CREDIBLE INTERVAL:
 ---
 
 ## Estimands (ICH E9(R1))
+
+ICH E9(R1) defines a clinical trial estimand through five attributes: the
+treatment conditions, target population, outcome variable, handling of
+intercurrent events, and population-level summary. The strategies below
+address the intercurrent-event attribute. [@ich2021estimands, Appendix A.3.2–A.3.3]
 
 ```
 THE ESTIMAND FRAMEWORK:
@@ -190,8 +197,8 @@ IDENTIFICATION:
 
   Identification strategies: RCT, IV, RDD, DiD, Synthetic Control
   Each relies on a different set of assumptions
-  These assumptions are UNTESTABLE (by definition — if testable, you'd need another assumption)
-  But some are MORE PLAUSIBLE than others given context
+  Assess assumptions with study design, domain knowledge, and diagnostics
+  where applicable. Diagnostics may reveal failures without proving identification.
 
 ESTIMATION:
   Given identified causal effect, how to estimate it efficiently?
@@ -212,6 +219,12 @@ THE ORDER MATTERS:
 
 ## Common Errors in Empirical Work
 
+The effect of undisclosed analysis flexibility depends on the choices and
+the design. In one simulation, combining four specific kinds of flexibility
+raised the false-positive rate to 60.7%. [@simmons2011flexibility, table 1]
+Low-powered designs can also exaggerate effect magnitudes among results
+selected for statistical significance. [@gelman2014power]
+
 ```
 HARKing (Hypothesizing After Results are Known):
   Run analysis → find what's significant → write paper claiming that was the hypothesis
@@ -224,17 +237,15 @@ P-HACKING / RESEARCHER DEGREES OF FREEDOM:
   Multiple endpoints: test 10 outcomes, report only the significant one
   Flexible covariates: add/remove controls until p<0.05
   Subsetting: analyze all subgroups until one is significant
-  → Each flexibility doubles the false positive rate
-  → A study with 20 researcher degrees of freedom and p<0.05 threshold:
-    expected false positive rate can exceed 60%
+  → Searching across analyses and reporting one significant result
+    can raise the false-positive rate above the nominal threshold
   Fix: pre-registration, multiple comparison correction, sequential testing methods
 
 UNDERPOWERED STUDIES:
-  Powered at 20-50% for realistic effect sizes (very common in psychology, medicine)
-  → Most published effects are exaggerated (winner's curse)
-  → Small samples produce noisy estimates; only large (exaggerated) effects clear the threshold
-  → Even "replicated" findings from underpowered studies are unreliable
-  Fix: a priori power analysis; target 80-90% power at realistic (not optimistic) MDE
+  Small samples can yield noisy estimates
+  → Selecting only statistically significant results can favor estimates
+    with exaggerated magnitude
+  Fix: plan sample size using a plausible effect and a practically useful precision
 
 SIMPSON'S PARADOX:
   Trend in each subgroup reverses when groups are combined
@@ -293,14 +304,14 @@ COMPLEMENTS:
 | Randomization (breaks confounding) | Independent random source breaks coupling: T ⊥⊥ (Y(0), Y(1)) isolates treatment from all confounders — analogous to breaking component coupling by introducing a statistically independent control variable |
 | Potential outcomes Y(1), Y(0) | Counterfactual semantics: two "runs" of the same world under different inputs, never simultaneously observable — mirrors counterfactual reasoning in formal program verification and causal model checking |
 | Pearl's ladder (association → intervention → counterfactual) | Three levels of query expressiveness: observational (SELECT), interventional (do-calculus = mutilated model), counterfactual (structural equations + noise). Each requires strictly more model information than the previous |
-| P-value misinterpretation | Logical inversion: p = P(data \| H0), not P(H0 \| data) — the same base-rate neglect error as confusing a classifier's precision with its recall; Bayes' theorem is needed to get from one to the other |
+| P-value misinterpretation | A p-value is a tail area under a specified null model. A posterior probability for the null requires a model and prior that assign probability to it. [@asa2016pvalues, principles 1–2] |
 
 ## Common Confusion Points
 
-**Statistical significance ≠ practical significance:** p=0.001 on a tiny effect in a huge sample means nothing practically. p=0.08 on a large effect in a small sample may be practically important. Effect size (Cohen's d, OR, NNT) is always more informative than the p-value for practical decisions.
+**Statistical significance ≠ practical significance:** A small p-value can accompany a small effect, and a large estimated effect can come with substantial uncertainty. For a practical decision, examine the estimated effect, its uncertainty, and the size of effect that matters in context. [@asa2016pvalues, principle 5]
 
-**Replication crisis implications:** Psychology (~50% replication), medicine, economics — all have substantial published literatures that don't replicate. The cause: underpowered studies + p-hacking + publication bias. Use these bodies of literature with appropriate skepticism; effect sizes are likely inflated.
+**Replication depends on the sample and criterion:** In the Open Science Collaboration's 2015 project, 36% of replications were statistically significant and 47% of the original effect estimates fell within the corresponding replication's 95% confidence interval. The project examined 100 studies from three psychology journals. These percentages describe different criteria applied to that sample. [@osc2015reproducibility, abstract]
 
-**Causal inference is not magic:** All methods for getting rung 2 from rung 1 data require ASSUMPTIONS. RDD requires continuity at threshold. IV requires exclusion restriction. DiD requires parallel trends. These are untestable. The methods don't "solve" confounding; they reframe which assumption you're betting on.
+**Identification assumptions need different checks:** With adjustment for measured covariates, the observed data can reveal lack of treatment overlap. Conditional exchangeability also requires a causal argument about unmeasured confounding. An overlap diagnostic cannot establish that argument. [@hernan2020whatif, ch. 3]
 
 **Pre-registration doesn't prevent learning from data:** Pre-registration specifies the primary analysis. Post-hoc exploratory analyses are still valid — just labeled "exploratory." The distinction is between confirmatory (pre-registered, strict type I error) and exploratory (hypothesis-generating, not inferentially valid alone).

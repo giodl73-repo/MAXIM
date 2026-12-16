@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-LINUX.md or promote .proof/backfill/sources/os/proof-source/03-LINUX.source.md after review"
 proof_original: "03-LINUX.md"
+proof_repair_command: "proof backfill 03-LINUX.md --output-source .proof/backfill/sources/os/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 03 — Linux OS: Developer Reference
 
 ## The Big Picture — Linux System Architecture
+
+Control groups organize Linux processes hierarchically and let controllers account for or distribute resources [@os-linux-cgroup2].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

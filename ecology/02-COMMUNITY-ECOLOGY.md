@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Species can compete when they share a limiting resource. Resource partitioning can reduce overlap by changing where, when, or how they use it [@openstaxEcoCommunity].
+
 A community is the set of species coexisting in a place, connected by interactions. The interactions range from predation (one benefits, one harmed) through competition (both harmed) to mutualism (both benefit). Understanding how these interactions shape community structure — who's present, at what abundance — is the core question of community ecology.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/ceramics/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -48,6 +51,8 @@ Sintering: powder metallurgy      Sintering: the primary densification
 This irreversibility is load-bearing for everything that follows: why ceramics survive as archaeological evidence for millennia (you cannot "un-fire" a pot), why glaze defects cannot be repaired by remelting, and why the kiln schedule is the most consequential decision in the production process.
 
 ## The Big Picture
+
+The ceramic body and its surface finish describe different features of an object. For example, earthenware can remain porous beneath a glazed surface [@vamCeramicsGlossary].
 
 Ceramics is the oldest synthetic material. The transformation is irreversible: clay minerals + heat → ceramic. Unlike metals, you cannot remelt and recast. This permanence makes ceramic the primary evidence of human civilization for the last 20,000 years.
 

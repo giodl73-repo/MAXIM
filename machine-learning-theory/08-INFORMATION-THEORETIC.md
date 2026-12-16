@@ -53,6 +53,8 @@ Information-theoretic approaches to generalization bounds use mutual information
 
 ## Bridge: Classical Information Theory → Generalization Bounds
 
+Under the paper's sub-Gaussian loss assumption, Xu and Raginsky bound the expected generalization gap using mutual information between the training sample and the learned hypothesis [@mlt-xu-raginsky].
+
 The information-theoretic generalization framework is Shannon's toolbox applied to learning. The translations are direct:
 
 ```

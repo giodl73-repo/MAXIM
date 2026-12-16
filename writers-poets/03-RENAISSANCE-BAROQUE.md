@@ -21,6 +21,8 @@ updated: null
 
 ## The Context: Print, Humanism, and the Vernacular
 
+Published in 1623, Shakespeare's First Folio collected 36 plays [@writers-poets-source-03].
+
 ```
 THE CONDITIONS FOR RENAISSANCE LITERATURE:
 

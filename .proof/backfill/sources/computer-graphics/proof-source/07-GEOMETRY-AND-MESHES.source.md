@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-GEOMETRY-AND-MESHES.md or promote .proof/backfill/sources/computer-graphics/proof-source/07-GEOMETRY-AND-MESHES.source.md after review"
 proof_original: "07-GEOMETRY-AND-MESHES.md"
+proof_repair_command: "proof backfill 07-GEOMETRY-AND-MESHES.md --output-source .proof/backfill/sources/computer-graphics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: computer-graphics/07-GEOMETRY-AND-MESHES.md
 canonical_path: computer-graphics/07-GEOMETRY-AND-MESHES.md
-backsource_ids: [proof-backfill:computer-graphics:07-geometry, git-history:computer-graphics:07-geometry]
+backsource_ids: [proof-backfill:computer-graphics:07-geometry-and-meshes, git-history:computer-graphics:07-geometry-and-meshes]
 concepts: [triangle mesh, bezier curve, nurbs, subdivision surface, level of detail, mesh data structures]
 root_concepts: [geometry, meshes]
 index_roles: [guide]
@@ -59,9 +62,10 @@ tracer.
 
 ## Layer 1: The Triangle Mesh
 
-A mesh is vertices plus connectivity. The minimal modern form is an **indexed mesh**: a
-vertex array (positions + attributes) and an index array (triangles as vertex-index
-triples).
+An indexed triangle mesh stores positions and attributes in a vertex
+array. Each triangle uses three indices into that array, so adjacent
+triangles can share vertices where their attributes agree
+[@pbrtTriangleMeshes, Triangle Mesh Storage].
 
 ```
    VERTEX BUFFER                 INDEX BUFFER

@@ -21,6 +21,8 @@ updated: null
 
 ## What Modernism Was
 
+James Joyce's *Ulysses*, published in 1922, takes place on a single day in Dublin, 16 June 1904 [@writers-poets-source-06].
+
 Literary modernism is not a style — it is a response to a crisis of representation. The realist novel had worked by assuming: there is a stable external world; it can be described accurately; language is adequate to that description; and a narrating consciousness can observe it reliably.
 
 Modernism attacks each of these assumptions:

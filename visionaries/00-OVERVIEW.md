@@ -21,6 +21,8 @@ updated: null
 
 ## What a Visionary Is
 
+Thomas More's *Utopia* gave later writers a name for imagined societies when it was published in 1516 [@visionaries-source-00].
+
 A visionary is not simply someone who was ahead of their time. They are someone who *identified a possibility space* — described what could exist before it existed — in a way that structured subsequent development. The best of them did this through specific, rigorous work: Turing's mathematical description of universal computation; Shannon's theorems about channel capacity; Wiener's cybernetics papers. The worst of them mistook speculation for prediction and produced frameworks that were intellectually stimulating but empirically wrong (Teilhard de Chardin's Omega Point; Kurzweil's singularity timeline).
 
 ```

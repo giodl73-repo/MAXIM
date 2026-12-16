@@ -224,6 +224,8 @@ This is the exact reaction methanogenic Archaea use on Earth. The thermodynamic 
 
 ## 4. Biosignatures — Atmospheric and Surface
 
+Candidate biosignatures include gases, surface reflectance features, and changes over time. Their interpretation depends on whether biological sources, abiotic sources, and processes that remove the signal can account for the observation [@schwietermanBiosignatureOverview].
+
 ### Atmospheric Disequilibrium
 
 Key point (Lovelock 1965): a planet in thermodynamic equilibrium has no biology. Life maintains disequilibrium. The strongest biosignature is a *combination* of gases that would rapidly react without continuous biological production.

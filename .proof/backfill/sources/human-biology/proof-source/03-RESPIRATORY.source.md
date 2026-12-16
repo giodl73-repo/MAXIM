@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RESPIRATORY.md or promote .proof/backfill/sources/human-biology/proof-source/03-RESPIRATORY.source.md after review"
 proof_original: "03-RESPIRATORY.md"
+proof_repair_command: "proof backfill 03-RESPIRATORY.md --output-source .proof/backfill/sources/human-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Respiratory System
 
 ## The Big Picture
+
+Oxygen and carbon dioxide diffuse across the respiratory membrane according to their partial-pressure gradients [@openstax-ap-22-4-gas-exchange].
 
 ```
 RESPIRATORY SYSTEM: Two Jobs

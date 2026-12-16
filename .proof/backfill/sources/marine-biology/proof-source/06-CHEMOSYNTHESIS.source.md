@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CHEMOSYNTHESIS.md or promote .proof/backfill/sources/marine-biology/proof-source/06-CHEMOSYNTHESIS.source.md after review"
 proof_original: "06-CHEMOSYNTHESIS.md"
+proof_repair_command: "proof backfill 06-CHEMOSYNTHESIS.md --output-source .proof/backfill/sources/marine-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ CHEMOSYNTHETIC REACTIONS (examples):
 ---
 
 ## Discovery: Galapagos Rift 1977
+
+The 1977 Galápagos Rift expedition documented hydrothermal vents and unexpectedly dense communities of animals around them [@marbio-whoi-vents].
 
 ```
 HYDROTHERMAL VENT DISCOVERY TIMELINE

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CAP-THEOREM.md or promote .proof/backfill/sources/distributed-systems/proof-source/01-CAP-THEOREM.source.md after review"
 proof_original: "01-CAP-THEOREM.md"
+proof_repair_command: "proof backfill 01-CAP-THEOREM.md --output-source .proof/backfill/sources/distributed-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ updated: null
 ---
 
 ## Formal Definitions
+
+Gilbert and Lynch formalize CAP for a read/write object. Their availability condition requires every request received by a non-failing node to eventually receive a response. The theorem specifies no latency bound [@gilbertLynch2002, §§2–3].
 
 ### Consistency (the C in CAP)
 

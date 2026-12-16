@@ -4,86 +4,67 @@
   "tables": [
     {
       "id": "table-1",
-      "line": 135,
+      "line": 119,
       "heading_context": "## Provider Landscape",
       "headers": [
-        "Dimension",
-        "OpenAI",
-        "Anthropic",
-        "Google",
-        "Azure OpenAI",
-        "Open weights"
+        "Deployment",
+        "What to verify before choosing"
       ],
       "rows": [
         [
-          "**Top capability**",
-          "GPT-4o, o1/o3",
-          "Claude 3.5 Sonnet",
-          "Gemini 1.5 Pro",
-          "Same as OpenAI",
-          "Llama 3.1 405B"
+          "Developer API",
+          "Verify the exact model version, features, quotas, and data controls for each endpoint. OpenAI's API defaults to excluding API data from training unless you opt in. Abuse-monitoring logs and application state have separate rules [@openaiApiDataControls]."
         ],
         [
-          "**Context window**",
-          "128k",
-          "200k",
-          "1M",
-          "Same as OpenAI",
-          "128k"
+          "Managed cloud API",
+          "Verify availability in the target region and the processing and storage terms for the deployment. Microsoft documents these conditions for models sold by Azure in Foundry, including Azure OpenAI models [@azureFoundryDataPrivacy]."
         ],
         [
-          "**Cost**",
-          "Mid",
-          "Mid",
-          "Mid-low",
-          "Same + Azure markup",
-          "Infra cost only"
-        ],
-        [
-          "**Data privacy**",
-          "Data used in training (opt out)",
-          "Stronger privacy stance",
-          "Data policy varies",
-          "Azure compliance boundary",
-          "Full control"
-        ],
-        [
-          "**Fine-tuning**",
-          "GPT-4o-mini, GPT-3.5",
-          "Not public API",
-          "Gemini fine-tune",
-          "Azure fine-tune",
-          "Full — any method"
-        ],
-        [
-          "**Enterprise compliance**",
-          "SOC 2",
-          "SOC 2",
-          "SOC 2",
-          "FedRAMP, HIPAA, GDPR",
-          "Depends on deployment"
-        ],
-        [
-          "**Agentic / tool use**",
-          "Strong",
-          "Strong",
-          "Good",
-          "Same as OpenAI",
-          "Model-dependent"
-        ],
-        [
-          "**Multimodal**",
-          "Vision, audio",
-          "Vision (Claude 3+)",
-          "Vision, audio, video",
-          "Same as OpenAI",
-          "LLaVA, Whisper"
+          "Self-hosted model",
+          "Verify the weights' license, intended use, limitations, serving memory, and operating cost. Start with the model card and confirm its claims against your own workload [@huggingFaceModelCards]."
         ]
       ]
     },
     {
       "id": "table-2",
-      "line": 219,
+      "line": 159,
+      "heading_context": "## Provider Landscape",
+      "headers": [
+        "Run",
+        "Retrieved passage",
+        "Assistant output"
+      ],
+      "rows": [
+        [
+          "A",
+          "Training policy §3",
+          "“I don't have an approved passage that answers that.”"
+        ],
+        [
+          "B",
+          "Access policy §2",
+          "“Temporary access expires after 30 days.”"
+        ],
+        [
+          "C",
+          "Access policy §2",
+          "“Temporary access expires after 14 days [Access policy §2].”"
+        ],
+        [
+          "D",
+          "Access policy §2 and Training policy §3",
+          "“Temporary access expires after 14 days [Training policy §3].”"
+        ],
+        [
+          "E",
+          "Training policy §3",
+          "“I don't have an approved passage that answers that.”"
+        ]
+      ]
+    },
+    {
+      "id": "table-3",
+      "line": 242,
       "heading_context": "## Build vs. Buy vs. Fine-Tune vs. RAG — Architecture Decision Tree",
       "headers": [
         "Scenario",
@@ -103,8 +84,8 @@
         ],
         [
           "High volume, cost dominates",
-          "Fine-tune smaller model OR self-host",
-          "GPT-4o-mini fine-tuned beats Sonnet at 1/20th the cost for narrow tasks"
+          "Evaluate a smaller model or self-hosting",
+          "Compare cost per successful task at the required quality and latency"
         ],
         [
           "Air-gapped / no internet / government",
@@ -129,8 +110,8 @@
       ]
     },
     {
-      "id": "table-3",
-      "line": 305,
+      "id": "table-4",
+      "line": 328,
       "heading_context": "## Decision Cheat Sheet",
       "headers": [
         "If you need to diagnose...",

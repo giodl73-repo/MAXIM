@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MEDIEVAL-TIMBER.md or promote .proof/backfill/sources/construction-materials/proof-source/03-MEDIEVAL-TIMBER.source.md after review"
 proof_original: "03-MEDIEVAL-TIMBER.md"
+proof_repair_command: "proof backfill 03-MEDIEVAL-TIMBER.md --output-source .proof/backfill/sources/construction-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -417,6 +420,8 @@ FLYING BUTTRESS FORCE TRANSFER
 ---
 
 ## Timber Roof Trusses: Structural Types
+
+Medieval timber roof forms included centrally braced crown-post roofs and, from the fourteenth century, hammerbeam roofs used over wider spaces [@looking-at-buildings-timber-roofs].
 
 ### King Post Truss
 

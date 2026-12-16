@@ -53,6 +53,8 @@ custom `#[derive]` macros used by `serde`, `clap`, and friends).
 
 ## Declarative Macros: `macro_rules!`
 
+`macro_rules!` tries its rules in declaration order and transcribes the first successful match. If transcription fails, it does not try subsequent rules [@rustRefMacroRules].
+
 A declarative macro matches input token patterns and expands to a template. It is
 "macro by example": you write the shape of the call and the shape of the output.
 

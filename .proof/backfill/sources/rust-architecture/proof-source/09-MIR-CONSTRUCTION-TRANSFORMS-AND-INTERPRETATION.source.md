@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MIR-CONSTRUCTION-TRANSFORMS-AND-INTERPRETATION.md or promote .proof/backfill/sources/rust-architecture/proof-source/09-MIR-CONSTRUCTION-TRANSFORMS-AND-INTERPRETATION.source.md after review"
 proof_original: "09-MIR-CONSTRUCTION-TRANSFORMS-AND-INTERPRETATION.md"
+proof_repair_command: "proof backfill 09-MIR-CONSTRUCTION-TRANSFORMS-AND-INTERPRETATION.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/09-MIR-CONSTRUCTION-TRANSFORMS-AND-INTERPRETATION.md
 canonical_path: rust-architecture/09-MIR-CONSTRUCTION-TRANSFORMS-AND-INTERPRETATION.md
-backsource_ids: [proof-backfill:rust-architecture:09-mir-construction-transforms]
+backsource_ids: [proof-backfill:rust-architecture:09-mir-construction-transforms, git-history:rust-architecture:09-mir-construction-transforms]
 concepts: [mir, control flow graph, drop elaboration, mir optimization, const evaluation, ctfe]
 root_concepts: [mir]
 index_roles: [guide, root-concept]
@@ -65,6 +68,8 @@ same internal ideas without making them stable contracts.
 ---
 
 ## What MIR Is
+
+A MIR body represents control flow as basic blocks. Each block contains statements and ends in a terminator, such as a branch or a return [@rustcMir].
 
 MIR is a function body as basic blocks. Each block has zero or more statements
 and exactly one terminator. That is the point: almost everything complex in Rust

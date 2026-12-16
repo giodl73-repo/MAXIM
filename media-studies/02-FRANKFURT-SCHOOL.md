@@ -53,6 +53,8 @@ The Frankfurt School (Institut fur Sozialforschung, founded 1923) developed Crit
 
 ## The Culture Industry Thesis (Adorno and Horkheimer, 1944)
 
+Adorno and Horkheimer used the culture industry concept to analyze standardized cultural production under commercial conditions [@media-sep-adorno].
+
 *Dialectic of Enlightenment*, Chapter 4: "The Culture Industry: Enlightenment as Mass Deception." Written in Los Angeles while watching the Hollywood machinery at work.
 
 ### Core Argument

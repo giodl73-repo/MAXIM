@@ -174,6 +174,8 @@ AArch64 is the 64-bit ARM ISA introduced with ARMv8 (2013). It is a clean break 
 
 ## RISC-V Architecture
 
+In the RV32I base instruction set, loads and stores access memory, while arithmetic uses register operands or immediates. Optional extensions build on this base [@riscv-rv32i, Load and Store Instructions].
+
 RISC-V is an open ISA developed at UC Berkeley starting 2010. "Open" means anyone can implement it royalty-free. This is a structural difference from ARM (which you license from Arm Holdings).
 
 ### ISA Modularity

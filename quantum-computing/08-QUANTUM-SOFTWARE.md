@@ -21,6 +21,8 @@ updated: null
 
 ## Big Picture: The Full Stack
 
+A quantum transpiler maps a circuit to the gates and qubit connections supported by the target processor [@quantum-computing-source-08].
+
 ```
 
                      QUANTUM SOFTWARE STACK

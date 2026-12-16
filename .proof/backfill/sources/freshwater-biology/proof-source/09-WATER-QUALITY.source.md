@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-WATER-QUALITY.md or promote .proof/backfill/sources/freshwater-biology/proof-source/09-WATER-QUALITY.source.md after review"
 proof_original: "09-WATER-QUALITY.md"
+proof_repair_command: "proof backfill 09-WATER-QUALITY.md --output-source .proof/backfill/sources/freshwater-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ WATER QUALITY MONITORING FRAMEWORK
 ---
 
 ## Section 1 — Physical Parameters
+
+Cold water can hold more dissolved oxygen than warm water. Oxygen measurements also reflect local processes such as photosynthesis and respiration [@usgs-dissolved-oxygen-water].
 
 ### Temperature
 

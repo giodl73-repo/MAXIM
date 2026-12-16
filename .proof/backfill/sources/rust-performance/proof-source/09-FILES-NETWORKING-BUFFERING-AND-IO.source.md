@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-FILES-NETWORKING-BUFFERING-AND-IO.md or promote .proof/backfill/sources/rust-performance/proof-source/09-FILES-NETWORKING-BUFFERING-AND-IO.source.md after review"
 proof_original: "09-FILES-NETWORKING-BUFFERING-AND-IO.md"
+proof_repair_command: "proof backfill 09-FILES-NETWORKING-BUFFERING-AND-IO.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/09-FILES-NETWORKING-BUFFERING-AND-IO.md
 canonical_path: rust-performance/09-FILES-NETWORKING-BUFFERING-AND-IO.md
-backsource_ids: [proof-backfill:rust-performance:09-files-networking-buffering-and-io]
+backsource_ids: [proof-backfill:rust-performance:09-files-networking-buffering-and-io, git-history:rust-performance:09-files-networking-buffering-and-io]
 concepts: [file io, networking, buffering, syscalls, vectored io, asynchronous io, memory mapping]
 root_concepts: [io performance]
 index_roles: [guide, root-concept]
@@ -81,6 +84,8 @@ Buffer size is workload-specific. Larger buffers reduce call frequency until
 cache pressure, latency, or memory per connection dominates.
 
 ## Correct Read/Write Loops
+
+`Write::write` may report that it consumed only a prefix. `write_all` keeps writing until the whole buffer is accepted or an error occurs [@rustStdWrite].
 
 I/O APIs can complete partially. Use helpers such as `read_exact` and `write_all`
 when their semantics match:

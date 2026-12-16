@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The Unified Soil Classification System uses particle-size distribution and the plasticity of fines to distinguish soil groups [@fhwa-soils-foundations-vol1].
+
 Classifying soil is the first step in predicting its engineering behavior. Two systems dominate: the **Unified Soil Classification System (USCS)**, used for most geotechnical work, and the **AASHTO** system, used for road subgrade design. Classification tells you: how strong is this material likely to be? How much will it settle? Will it shrink and swell? Is it susceptible to frost heave?
 
 ```

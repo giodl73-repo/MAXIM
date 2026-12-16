@@ -4,7 +4,7 @@
   "registry_id": "maxim-signal-processing-source-corpus",
   "fletches": [
     {
-      "id": "maxim.signal-processing.source-corpus.pebble",
+      "id": "maxim.signal-processing.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-signal-processing-source-corpus",
+          "to": "maxim.signal-processing.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-source-corpus.json",
             "module": "signal-processing",
+            "guide": "signal-processing/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.signal-processing.fourier-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "signal-processing",
+            "guide": "signal-processing/01-FOURIER-ANALYSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.signal-processing.sampling-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "signal-processing",
+            "guide": "signal-processing/02-SAMPLING-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.signal-processing.filters.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "signal-processing",
+            "guide": "signal-processing/03-FILTERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.signal-processing.convolution-correlation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "signal-processing",
+            "guide": "signal-processing/04-CONVOLUTION-CORRELATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.signal-processing.z-transform.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "signal-processing",
+            "guide": "signal-processing/05-Z-TRANSFORM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.signal-processing.stochastic-signals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "signal-processing",
+            "guide": "signal-processing/06-STOCHASTIC-SIGNALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.signal-processing.spectral-estimation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "signal-processing",
+            "guide": "signal-processing/07-SPECTRAL-ESTIMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.signal-processing.wavelets.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "signal-processing",
+            "guide": "signal-processing/08-WAVELETS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.signal-processing.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "signal-processing",
+            "guide": "signal-processing/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "signal-processing",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.source-corpus.pebble",
+          "to": "maxim.signal-processing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "signal-processing",
             "guide": "signal-processing/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.signal-processing.overview.pebble",
+      "id": "maxim.signal-processing.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.overview.view",
+          "to": "maxim.signal-processing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "signal-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.signal-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-overview.json",
-            "module": "signal-processing",
+            "guide": "signal-processing/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-signal-processing-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.source-corpus.pebble",
+          "to": "maxim.signal-processing.fourier-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "signal-processing",
             "guide": "signal-processing/01-FOURIER-ANALYSIS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.signal-processing.fourier-analysis.pebble",
+      "id": "maxim.signal-processing.fourier-analysis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.fourier-analysis.view",
+          "to": "maxim.signal-processing.fourier-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "signal-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.signal-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-fourier-analysis.json",
-            "module": "signal-processing",
+            "guide": "signal-processing/01-FOURIER-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-signal-processing-fourier-analysis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.source-corpus.pebble",
+          "to": "maxim.signal-processing.sampling-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "signal-processing",
             "guide": "signal-processing/02-SAMPLING-THEORY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.signal-processing.sampling-theory.pebble",
+      "id": "maxim.signal-processing.sampling-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.sampling-theory.view",
+          "to": "maxim.signal-processing.sampling-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "signal-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.signal-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-sampling-theory.json",
-            "module": "signal-processing",
+            "guide": "signal-processing/02-SAMPLING-THEORY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-signal-processing-sampling-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.source-corpus.pebble",
+          "to": "maxim.signal-processing.filters.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "signal-processing",
             "guide": "signal-processing/03-FILTERS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.signal-processing.filters.pebble",
+      "id": "maxim.signal-processing.filters.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.filters.view",
+          "to": "maxim.signal-processing.filters.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "signal-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.signal-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-filters.json",
-            "module": "signal-processing",
+            "guide": "signal-processing/03-FILTERS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-signal-processing-filters.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.source-corpus.pebble",
+          "to": "maxim.signal-processing.convolution-correlation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "signal-processing",
             "guide": "signal-processing/04-CONVOLUTION-CORRELATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.signal-processing.convolution-correlation.pebble",
+      "id": "maxim.signal-processing.convolution-correlation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.convolution-correlation.view",
+          "to": "maxim.signal-processing.convolution-correlation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "signal-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.signal-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-convolution-correlation.json",
-            "module": "signal-processing",
+            "guide": "signal-processing/04-CONVOLUTION-CORRELATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-signal-processing-convolution-correlation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.source-corpus.pebble",
+          "to": "maxim.signal-processing.z-transform.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "signal-processing",
             "guide": "signal-processing/05-Z-TRANSFORM.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.signal-processing.z-transform.pebble",
+      "id": "maxim.signal-processing.z-transform.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.z-transform.view",
+          "to": "maxim.signal-processing.z-transform.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "signal-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.signal-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-z-transform.json",
-            "module": "signal-processing",
+            "guide": "signal-processing/05-Z-TRANSFORM.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-signal-processing-z-transform.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.source-corpus.pebble",
+          "to": "maxim.signal-processing.stochastic-signals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "signal-processing",
             "guide": "signal-processing/06-STOCHASTIC-SIGNALS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.signal-processing.stochastic-signals.pebble",
+      "id": "maxim.signal-processing.stochastic-signals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.stochastic-signals.view",
+          "to": "maxim.signal-processing.stochastic-signals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "signal-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.signal-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-stochastic-signals.json",
-            "module": "signal-processing",
+            "guide": "signal-processing/06-STOCHASTIC-SIGNALS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-signal-processing-stochastic-signals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.source-corpus.pebble",
+          "to": "maxim.signal-processing.spectral-estimation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "signal-processing",
             "guide": "signal-processing/07-SPECTRAL-ESTIMATION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.signal-processing.spectral-estimation.pebble",
+      "id": "maxim.signal-processing.spectral-estimation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.spectral-estimation.view",
+          "to": "maxim.signal-processing.spectral-estimation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "signal-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.signal-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-spectral-estimation.json",
-            "module": "signal-processing",
+            "guide": "signal-processing/07-SPECTRAL-ESTIMATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-signal-processing-spectral-estimation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.source-corpus.pebble",
+          "to": "maxim.signal-processing.wavelets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "signal-processing",
             "guide": "signal-processing/08-WAVELETS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.signal-processing.wavelets.pebble",
+      "id": "maxim.signal-processing.wavelets.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.wavelets.view",
+          "to": "maxim.signal-processing.wavelets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "signal-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.signal-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-wavelets.json",
-            "module": "signal-processing",
+            "guide": "signal-processing/08-WAVELETS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-signal-processing-wavelets.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.source-corpus.pebble",
+          "to": "maxim.signal-processing.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "signal-processing",
             "guide": "signal-processing/09-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.signal-processing.applications.pebble",
+      "id": "maxim.signal-processing.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.signal-processing.applications.view",
+          "to": "maxim.signal-processing.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "signal-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.signal-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-signal-processing-applications.json",
-            "module": "signal-processing",
+            "guide": "signal-processing/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-signal-processing-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

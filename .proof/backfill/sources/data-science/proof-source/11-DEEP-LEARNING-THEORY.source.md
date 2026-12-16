@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-DEEP-LEARNING-THEORY.md or promote .proof/backfill/sources/data-science/proof-source/11-DEEP-LEARNING-THEORY.source.md after review"
 proof_original: "11-DEEP-LEARNING-THEORY.md"
+proof_repair_command: "proof backfill 11-DEEP-LEARNING-THEORY.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -45,6 +48,8 @@ THE DEEP LEARNING THEORY MAP
 ---
 
 ## 1. Universal Approximation
+
+Cybenko’s result establishes uniform approximation of continuous functions on a compact cube by finite sums of a continuous sigmoidal activation applied to affine inputs. It is an existence result [@cybenko1989-approximation].
 
 **Theorem (Cybenko 1989, Hornik 1991)**: A single hidden layer neural net with any continuous non-polynomial activation σ can approximate any continuous function on a compact domain to any ε accuracy — given enough hidden units.
 

@@ -62,6 +62,8 @@ Digital era      | POD + digital | Amazon as new     | Amazon, ebook     | Fragm
 
 ## The Stationers' Company and Pre-Publication Censorship
 
+The Stationers’ Company received its royal charter in 1557, giving it a formal role in regulating the London print trade [@print-stationers-history].
+
 ```
 STATIONERS' COMPANY (London, chartered 1557)
 

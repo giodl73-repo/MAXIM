@@ -110,6 +110,8 @@ runtime is secondary to who owns each peripheral and when preemption can occur.
 
 ## Memory, Time, Power, and Faults
 
+A bare-metal `no_std` build uses `core` without linking `std`. If the application uses heap allocation, establish how the target supplies an allocator and where its memory comes from [@embeddedNoStd].
+
 | Resource | Contract |
 |----------|----------|
 | Stack | bounded worst-case depth; no accidental large locals |

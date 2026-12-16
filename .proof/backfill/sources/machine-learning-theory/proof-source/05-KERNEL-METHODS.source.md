@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-KERNEL-METHODS.md or promote .proof/backfill/sources/machine-learning-theory/proof-source/05-KERNEL-METHODS.source.md after review"
 proof_original: "05-KERNEL-METHODS.md"
+proof_repair_command: "proof backfill 05-KERNEL-METHODS.md --output-source .proof/backfill/sources/machine-learning-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ Kernel methods provide a rigorous framework for learning in infinite-dimensional
 ---
 
 ## Positive Definite Kernels
+
+A positive definite kernel has a positive semidefinite Gram matrix on every finite set of inputs [@mlt-scholkopf-kernels].
 
 **Definition**: A function k: X × X → ℝ is a positive definite (PD) kernel if:
 1. Symmetric: k(x, x') = k(x', x)

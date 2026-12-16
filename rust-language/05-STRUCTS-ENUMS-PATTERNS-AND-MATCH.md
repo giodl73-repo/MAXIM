@@ -102,7 +102,7 @@ disconnected — the type forbids it.
 
 ## Match: Exhaustive by Construction
 
-`match` requires that the arms cover *every* possible value; omit a case and the
+`match` requires that the arms cover *every* possible value [@rustBookMatch, §6.2]. Omit a case and the
 program does not compile. This is the feature that turns "did I handle the new
 enum variant?" from a runtime surprise into a compile error — invaluable when a
 shared enum grows a variant.

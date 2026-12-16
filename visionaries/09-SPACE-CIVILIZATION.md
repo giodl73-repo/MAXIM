@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Carl Sagan chaired the committee that selected the sounds and images for the Voyager Golden Records [@visionaries-source-09].
+
 ```
   SPACE CIVILIZATION VISIONARIES: THE SPECTRUM
   ===============================================

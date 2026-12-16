@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-GLOBAL-MEDIA.md or promote .proof/backfill/sources/media-studies/proof-source/09-GLOBAL-MEDIA.source.md after review"
 proof_original: "09-GLOBAL-MEDIA.md"
+proof_repair_command: "proof backfill 09-GLOBAL-MEDIA.md --output-source .proof/backfill/sources/media-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ Global media studies examines how media products, formats, and industries cross 
 ---
 
 ## The Cultural Imperialism Thesis
+
+The cultural imperialism tradition examines how unequal economic and political power shapes cross-border communication [@media-oup-imperialism].
 
 Herbert Schiller, *Mass Communications and American Empire* (1969):
 

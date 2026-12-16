@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NONLINEAR-CONTROL.md or promote .proof/backfill/sources/control-theory/proof-source/06-NONLINEAR-CONTROL.source.md after review"
 proof_original: "06-NONLINEAR-CONTROL.md"
+proof_repair_command: "proof backfill 06-NONLINEAR-CONTROL.md --output-source .proof/backfill/sources/control-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -123,6 +126,8 @@ NOTE: All of this is specific to 2D. In 3D+: chaos is possible (Lorenz).
 ---
 
 ## Lyapunov Stability Theory
+
+A positive-definite Lyapunov function with a nonpositive derivative along trajectories can establish stability near an equilibrium. A strictly negative derivative away from that equilibrium yields asymptotic stability locally under the usual smoothness assumptions [@tedrake-lyapunov].
 
 ### Stability Definitions
 

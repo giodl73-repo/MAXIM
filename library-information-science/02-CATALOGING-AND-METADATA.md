@@ -60,6 +60,8 @@ orthogonal in software.
 
 ## MARC 21 — The Record Format (1968)
 
+MARC 21 defines record structures for exchanging data between systems, with separate formats for bibliographic, authority, and holdings records [@lis-loc-marc].
+
 MARC (MAchine-Readable Cataloging), developed at the Library of Congress under
 Henrietta Avram, was the first standard for putting catalog records into a
 computer. MARC 21 is the harmonized US/Canadian version. Structurally it is a

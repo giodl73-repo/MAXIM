@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Cytotoxic CD8 T cells can kill target cells, while different CD4 helper T-cell subsets support other immune cells [@immunology-source-04].
+
 ```
 T CELLS: CELLULAR IMMUNITY COORDINATORS AND KILLERS
 =====================================================

@@ -39,9 +39,10 @@
       "food-plants/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-food-plants-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-food-plants-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-food-plants-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-food-plants-source-corpus.mdport.json",
+    "mdport_pack_sections": 174,
     "guide_packs": [
       ".mdport/packs/maxim-food-plants-overview.mdport.json",
       ".mdport/packs/maxim-food-plants-grains.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-food-plants-stimulant-crops.mdport.json",
       ".mdport/packs/maxim-food-plants-modern-breeding.mdport.json"
     ],
+    "guide_pack_sections": {
+      "food-plants/00-OVERVIEW.md": 13,
+      "food-plants/01-GRAINS.md": 18,
+      "food-plants/02-LEGUMES.md": 22,
+      "food-plants/03-ROOT-TUBERS.md": 20,
+      "food-plants/04-FRUITS.md": 16,
+      "food-plants/05-VEGETABLES.md": 14,
+      "food-plants/06-TREE-CROPS.md": 16,
+      "food-plants/07-SUGAR-CROPS.md": 17,
+      "food-plants/08-STIMULANT-CROPS.md": 18,
+      "food-plants/09-MODERN-BREEDING.md": 20
+    },
     "fletch_registry": ".fletch/registries/maxim-food-plants-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

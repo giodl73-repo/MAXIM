@@ -4,7 +4,7 @@
   "registry_id": "maxim-evolutionary-biology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.evolutionary-biology.source-corpus.pebble",
+      "id": "maxim.evolutionary-biology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-evolutionary-biology-source-corpus",
+          "to": "maxim.evolutionary-biology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-source-corpus.json",
             "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.evolutionary-biology.natural-selection.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/01-NATURAL-SELECTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.evolutionary-biology.population-genetics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/02-POPULATION-GENETICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.evolutionary-biology.molecular-evolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/03-MOLECULAR-EVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.evolutionary-biology.speciation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/04-SPECIATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.evolutionary-biology.phylogenetics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/05-PHYLOGENETICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.evolutionary-biology.evo-devo.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/06-EVO-DEVO.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.evolutionary-biology.sexual-selection.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/07-SEXUAL-SELECTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.evolutionary-biology.coevolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/08-COEVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.evolutionary-biology.macroevolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/09-MACROEVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "evolutionary-biology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
+          "to": "maxim.evolutionary-biology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "evolutionary-biology",
             "guide": "evolutionary-biology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.evolutionary-biology.overview.pebble",
+      "id": "maxim.evolutionary-biology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.overview.view",
+          "to": "maxim.evolutionary-biology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "evolutionary-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-overview.json",
-            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-evolutionary-biology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
+          "to": "maxim.evolutionary-biology.natural-selection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "evolutionary-biology",
             "guide": "evolutionary-biology/01-NATURAL-SELECTION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.evolutionary-biology.natural-selection.pebble",
+      "id": "maxim.evolutionary-biology.natural-selection.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.natural-selection.view",
+          "to": "maxim.evolutionary-biology.natural-selection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "evolutionary-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-natural-selection.json",
-            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/01-NATURAL-SELECTION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-evolutionary-biology-natural-selection.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
+          "to": "maxim.evolutionary-biology.population-genetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "evolutionary-biology",
             "guide": "evolutionary-biology/02-POPULATION-GENETICS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.evolutionary-biology.population-genetics.pebble",
+      "id": "maxim.evolutionary-biology.population-genetics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.population-genetics.view",
+          "to": "maxim.evolutionary-biology.population-genetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "evolutionary-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-population-genetics.json",
-            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/02-POPULATION-GENETICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-evolutionary-biology-population-genetics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
+          "to": "maxim.evolutionary-biology.molecular-evolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "evolutionary-biology",
             "guide": "evolutionary-biology/03-MOLECULAR-EVOLUTION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.evolutionary-biology.molecular-evolution.pebble",
+      "id": "maxim.evolutionary-biology.molecular-evolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.molecular-evolution.view",
+          "to": "maxim.evolutionary-biology.molecular-evolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "evolutionary-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-molecular-evolution.json",
-            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/03-MOLECULAR-EVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-evolutionary-biology-molecular-evolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
+          "to": "maxim.evolutionary-biology.speciation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "evolutionary-biology",
             "guide": "evolutionary-biology/04-SPECIATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.evolutionary-biology.speciation.pebble",
+      "id": "maxim.evolutionary-biology.speciation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.speciation.view",
+          "to": "maxim.evolutionary-biology.speciation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "evolutionary-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-speciation.json",
-            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/04-SPECIATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-evolutionary-biology-speciation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
+          "to": "maxim.evolutionary-biology.phylogenetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "evolutionary-biology",
             "guide": "evolutionary-biology/05-PHYLOGENETICS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.evolutionary-biology.phylogenetics.pebble",
+      "id": "maxim.evolutionary-biology.phylogenetics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.phylogenetics.view",
+          "to": "maxim.evolutionary-biology.phylogenetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "evolutionary-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-phylogenetics.json",
-            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/05-PHYLOGENETICS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-evolutionary-biology-phylogenetics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
+          "to": "maxim.evolutionary-biology.evo-devo.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "evolutionary-biology",
             "guide": "evolutionary-biology/06-EVO-DEVO.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.evolutionary-biology.evo-devo.pebble",
+      "id": "maxim.evolutionary-biology.evo-devo.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.evo-devo.view",
+          "to": "maxim.evolutionary-biology.evo-devo.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "evolutionary-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-evo-devo.json",
-            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/06-EVO-DEVO.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-evolutionary-biology-evo-devo.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
+          "to": "maxim.evolutionary-biology.sexual-selection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "evolutionary-biology",
             "guide": "evolutionary-biology/07-SEXUAL-SELECTION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.evolutionary-biology.sexual-selection.pebble",
+      "id": "maxim.evolutionary-biology.sexual-selection.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.sexual-selection.view",
+          "to": "maxim.evolutionary-biology.sexual-selection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "evolutionary-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-sexual-selection.json",
-            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/07-SEXUAL-SELECTION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-evolutionary-biology-sexual-selection.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
+          "to": "maxim.evolutionary-biology.coevolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "evolutionary-biology",
             "guide": "evolutionary-biology/08-COEVOLUTION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.evolutionary-biology.coevolution.pebble",
+      "id": "maxim.evolutionary-biology.coevolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.coevolution.view",
+          "to": "maxim.evolutionary-biology.coevolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "evolutionary-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-coevolution.json",
-            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/08-COEVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-evolutionary-biology-coevolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
+          "to": "maxim.evolutionary-biology.macroevolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "evolutionary-biology",
             "guide": "evolutionary-biology/09-MACROEVOLUTION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.evolutionary-biology.macroevolution.pebble",
+      "id": "maxim.evolutionary-biology.macroevolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.evolutionary-biology.macroevolution.view",
+          "to": "maxim.evolutionary-biology.macroevolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "evolutionary-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.evolutionary-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-evolutionary-biology-macroevolution.json",
-            "module": "evolutionary-biology",
+            "guide": "evolutionary-biology/09-MACROEVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-evolutionary-biology-macroevolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

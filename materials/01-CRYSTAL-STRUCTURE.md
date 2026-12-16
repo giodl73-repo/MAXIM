@@ -54,6 +54,8 @@ updated: null
 
 ## The 14 Bravais Lattices
 
+The International Union of Crystallography distinguishes 14 Bravais-lattice types in three dimensions [@mat-iucr-bravais].
+
 ```
     Crystal System    Lattice Types              a,b,c   α,β,γ
     ─────────────────────────────────────────────────────────────

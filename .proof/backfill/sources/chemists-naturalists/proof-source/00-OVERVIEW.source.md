@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/chemists-naturalists/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/chemists-naturalists/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Chemists and Naturalists — Landscape and Roster
 
 ## The Landscape
+
+The periodic table developed through several attempts to organize elements. Mendeleev’s decision to leave gaps made the arrangement a way to predict properties of elements still unknown [@rsc-periodic-table-development].
 
 Chemistry and natural history share a family resemblance: both are about
 cataloging and understanding the diversity of matter and life. The figures here

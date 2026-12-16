@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CLIMATE-ADAPTATION.md or promote .proof/backfill/sources/infrastructure-systems/proof-source/07-CLIMATE-ADAPTATION.source.md after review"
 proof_original: "07-CLIMATE-ADAPTATION.md"
+proof_repair_command: "proof backfill 07-CLIMATE-ADAPTATION.md --output-source .proof/backfill/sources/infrastructure-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -78,6 +81,8 @@ NOTE: Infrastructure planning horizon (50-100 years for bridges, dams, water mai
 ---
 
 ## Sea Level Rise
+
+Local sea-level scenarios account for vertical land motion because changes in land elevation affect water levels relative to infrastructure [@us-sea-level-2022-report].
 
 ```
 SEA LEVEL RISE: MECHANISMS AND PROJECTIONS

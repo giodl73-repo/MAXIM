@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-UNDERDETERMINATION.md or promote .proof/backfill/sources/philosophy-of-science/proof-source/05-UNDERDETERMINATION.source.md after review"
 proof_original: "05-UNDERDETERMINATION.md"
+proof_repair_command: "proof backfill 05-UNDERDETERMINATION.md --output-source .proof/backfill/sources/philosophy-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Underdetermination is the thesis that evidence never uniquely determines which t
 ---
 
 ## Duhem's Problem (1906)
+
+Duhem argues that a failed prediction can show that some part of a tested set of assumptions is wrong without identifying which assumption failed [@philsci-sep-duhem].
 
 Pierre Duhem, in *The Aim and Structure of Physical Theory* (1906), made the observation that has shaped all subsequent epistemology of science:
 

@@ -164,6 +164,8 @@ A **topology** on X is a collection τ of subsets of X (the "open sets") satisfy
 
 ## 3. Homeomorphisms — Topological Equivalence
 
+A homeomorphism is a continuous bijection whose inverse is continuous. For a continuous bijection from a compact space to a Hausdorff space, continuity of the inverse follows from those hypotheses [@leinsterGeneralTopology, Lemma B6.7].
+
 ### 3.1 Definition
 
 ```

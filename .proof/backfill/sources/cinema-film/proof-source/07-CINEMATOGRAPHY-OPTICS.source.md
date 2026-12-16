@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CINEMATOGRAPHY-OPTICS.md or promote .proof/backfill/sources/cinema-film/proof-source/07-CINEMATOGRAPHY-OPTICS.source.md after review"
 proof_original: "07-CINEMATOGRAPHY-OPTICS.md"
+proof_repair_command: "proof backfill 07-CINEMATOGRAPHY-OPTICS.md --output-source .proof/backfill/sources/cinema-film/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -119,6 +122,8 @@ SPECIFIC LENS USE:
 ---
 
 ## Aperture and Depth of Field
+
+Depth of field is the range of distances that appear acceptably sharp. The plane of focus can stay fixed while this range changes, which lets the cinematographer control how much of a scene stays readable around the subject [@yale-film-cinematography, section 1].
 
 Aperture controls two things simultaneously: light level and depth of field. These cannot be separated.
 

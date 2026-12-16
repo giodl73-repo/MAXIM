@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-FINANCIAL-CAPITALISM.md or promote .proof/backfill/sources/economic-history/proof-source/05-FINANCIAL-CAPITALISM.source.md after review"
 proof_original: "05-FINANCIAL-CAPITALISM.md"
+proof_repair_command: "proof backfill 05-FINANCIAL-CAPITALISM.md --output-source .proof/backfill/sources/economic-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -489,6 +492,8 @@ STRUCTURAL PARALLEL — RAILROAD REBATES → IE BUNDLING:
 ---
 
 ## The Federal Reserve: Creation
+
+The Panic of 1907 helped motivate U.S. banking reform. Congress passed the Federal Reserve Act and President Woodrow Wilson signed it on December 23, 1913 [@senate-federal-reserve-act].
 
 ### Why the US Had No Central Bank in 1907
 

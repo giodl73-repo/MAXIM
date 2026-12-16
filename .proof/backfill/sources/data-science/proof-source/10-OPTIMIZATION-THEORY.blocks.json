@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 101,
+      "line": 103,
       "heading_context": "## 1. Convex Analysis — The Foundations",
       "confidence": "candidate",
       "text": "f(λx + (1-λ)y) ≤ λf(x) + (1-λ)f(y)   ∀ x,y, λ ∈ [0,1]\n\nEquivalently (first-order):  f(y) ≥ f(x) + ∇f(x)ᵀ(y-x)\n  ← tangent plane is a global lower bound\n\nEquivalently (second-order): ∇²f(x) ≽ 0  (PSD Hessian)",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 111,
+      "line": 113,
       "heading_context": "## 1. Convex Analysis — The Foundations",
       "confidence": "candidate",
       "text": "‖∇f(x) - ∇f(y)‖ ≤ L‖x-y‖   ∀ x,y\n\nEquivalently: f(y) ≤ f(x) + ∇f(x)ᵀ(y-x) + (L/2)‖y-x‖²\n← gradient is the upper bound, L is the curvature cap",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 119,
+      "line": 121,
       "heading_context": "## 1. Convex Analysis — The Foundations",
       "confidence": "candidate",
       "text": "f(y) ≥ f(x) + ∇f(x)ᵀ(y-x) + (μ/2)‖y-x‖²   μ > 0\n\n← tangent plane + quadratic lower bound\n← unique global minimum\n← eigenvalues of Hessian ≥ μ everywhere",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 154,
+      "line": 156,
       "heading_context": "### μ-strongly convex + L-smooth",
       "confidence": "candidate",
       "text": "  κ = 1   (perfectly conditioned): converge in 1 step\n  κ = 10:  ~10 steps\n  κ = 1000: ~1000 steps  ← typical in poorly scaled ML problems\n\n  Preconditioning: transform problem so effective κ ≈ 1",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 223,
+      "line": 225,
       "heading_context": "### Nesterov Accelerated Gradient (NAG)",
       "confidence": "candidate",
       "text": "  y_{t+1} = x_t + β(x_t - x_{t-1})           ← lookahead step\n  x_{t+1} = y_{t+1} - α ∇f(y_{t+1})          ← gradient at lookahead\n\n  Rate: O(1/T²) for convex, O((1-1/√κ)^T) for strongly convex\n  Optimal for first-order methods — matches lower bound (Nesterov 1983)",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 240,
+      "line": 242,
       "heading_context": "### AdaGrad",
       "confidence": "candidate",
       "text": "  G_t = Σ_{s=1}^t g_s g_sᵀ   (sum of outer products, diagonal approximation: G_t = Σ g_s²)\n  x_{t+1} = x_t - α · g_t / √(G_t + ε)\n\n  Effective LR per parameter: α / √(accumulated squared gradients)\n  Sparse features: rarely updated → small G → large effective LR → catches up\n  Problem: G_t grows monotonically → LR → 0, training stops",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "ascii_table_candidate",
-      "line": 250,
+      "line": 252,
       "heading_context": "### RMSProp",
       "confidence": "candidate",
       "text": "  v_t = ρ v_{t-1} + (1-ρ) g_t²    ← exponential moving average of squared grad\n  x_{t+1} = x_t - α · g_t / √(v_t + ε)\n\n  Fixes AdaGrad's dying LR by using EMA instead of sum",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "chart_like",
-      "line": 257,
+      "line": 259,
       "heading_context": "### RMSProp",
       "confidence": "candidate",
       "text": "### Adam (Kingma & Ba, 2014)",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "ascii_table_candidate",
-      "line": 258,
+      "line": 260,
       "heading_context": "### Adam (Kingma & Ba, 2014)",
       "confidence": "candidate",
       "text": "  m_t = β₁ m_{t-1} + (1-β₁) g_t          ← 1st moment (momentum)\n  v_t = β₂ v_{t-1} + (1-β₂) g_t²         ← 2nd moment (uncentered variance)\n\n  Bias correction (crucial at start when m₀=v₀=0):\n    m̂_t = m_t / (1 - β₁ᵗ)\n    v̂_t = v_t / (1 - β₂ᵗ)\n\n  x_{t+1} = x_t - α · m̂_t / (√v̂_t + ε)\n\n  Default hyperparameters: β₁=0.9, β₂=0.999, ε=1e-8, α=1e-3",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "ascii_table_candidate",
-      "line": 290,
+      "line": 292,
       "heading_context": "## 6. Second-Order Methods",
       "confidence": "candidate",
       "text": "  Approximate H^{-1} using curvature from recent (s_k, y_k) pairs:\n    s_k = x_{k+1} - x_k,  y_k = ∇f(x_{k+1}) - ∇f(x_k)\n\n  Limited memory: keep last m=10-20 pairs → O(md) memory\n  Used for: small-scale ML, fine-tuning, scientific computing\n  Not used for: stochastic settings (gradient noise breaks curvature estimates)",
@@ -137,7 +137,7 @@
     {
       "id": "block-13",
       "kind": "ascii_table_candidate",
-      "line": 305,
+      "line": 307,
       "heading_context": "## 7. Learning Rate Schedules",
       "confidence": "candidate",
       "text": "  Constant LR:         α_t = α                    ← simple, needs tuning\n  Step decay:          α_t = α · γ^{floor(t/T)}   ← discrete drops\n  Cosine annealing:    α_t = α_min + ½(α_max-α_min)(1 + cos(πt/T))\n  Cosine with warmup:  linear warmup for W steps, then cosine\n  1-cycle:             warmup + decay in 1 cycle (Smith, superconvergence)\n  Warmup (transformers): α_t = d_model^{-0.5} · min(t^{-0.5}, t · warmup^{-1.5})",
@@ -148,7 +148,7 @@
     {
       "id": "block-14",
       "kind": "diagram_like",
-      "line": 321,
+      "line": 323,
       "heading_context": "### Saddle Points vs Local Minima",
       "confidence": "candidate",
       "text": "  Classical fear: gradient descent gets stuck in local minima\n  Modern understanding: in high dimensions, local minima are rare\n\n  At a critical point ∇f(x*) = 0:\n    If Hessian has all positive eigenvalues → local minimum\n    If Hessian has all negative eigenvalues → local maximum\n    If Hessian has mixed signs → saddle point\n\n  Random matrix theory: for large networks, saddle points dominate.\n  Probability of all eigenvalues positive → 0 exponentially in depth/width.\n\n  GD escapes saddle points in poly time (perturbed GD, Jin et al. 2017)",
@@ -159,7 +159,7 @@
     {
       "id": "block-15",
       "kind": "ascii_table_candidate",
-      "line": 337,
+      "line": 339,
       "heading_context": "### Sharp vs Flat Minima",
       "confidence": "candidate",
       "text": "  Sharp minimum:  high curvature (large Hessian eigenvalues)\n                  small basin → small perturbation → large loss increase\n                  generalizes poorly\n\n  Flat minimum:   low curvature (small Hessian eigenvalues)\n                  large basin → robust to perturbation → good generalization\n                  SGD noise preferentially finds flat basins\n\n  Sharpness-Aware Minimization (SAM):\n    x_t+1 = x_t - α ∇f(x_t + ε ∇f(x_t) / ‖∇f(x_t)‖)\n    Explicitly seeks flat minima by maximizing sharpness before gradient step",
@@ -170,7 +170,7 @@
     {
       "id": "block-16",
       "kind": "diagram_like",
-      "line": 352,
+      "line": 354,
       "heading_context": "### The Role of Overparameterization",
       "confidence": "candidate",
       "text": "  Classical (convex): more parameters → more capacity → potentially worse\n  Modern (neural nets): overparameterization makes optimization easier\n\n  Loss landscape of overparameterized nets:\n    - Many equivalent global minima (symmetry, permutation)\n    - Connected manifold of global minima (mode connectivity)\n    - SGD finds and stays near global minimum manifold\n    - Implicit bias of GD: min-norm solution",

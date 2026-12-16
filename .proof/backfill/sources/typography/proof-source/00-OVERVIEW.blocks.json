@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 108,
+      "line": 110,
       "heading_context": "## Type Classification Overview",
       "confidence": "candidate",
       "text": "TYPE CLASSIFICATION TREE\n────────────────────────────────────────────────────────────────────────────\n\n  ALL TYPEFACES split into three trunks:\n\n  SERIF:\n    Humanist (Venetian; Garamond)\n    Transitional (Baskerville; Times New Roman)\n    Didone (Bodoni; Didot)\n\n  SANS SERIF:\n    Grotesque (Akzidenz-Grotesk, Helvetica)\n    Humanist (Gill Sans, Frutiger, Calibri)\n    Geometric (Futura, Avant Garde)\n\n  OTHER:\n    Slab serif\n    Script / cursive\n    Display\n    Monospace\n\n────────────────────────────────────────────────────────────────────────────",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 155,
+      "line": 157,
       "heading_context": "## Why Typography Matters for Software Engineers",
       "confidence": "candidate",
       "text": "SOFTWARE ENGINEERING TYPOGRAPHY TOUCHPOINTS\n────────────────────────────────────────────────────────────────────────────\n\n  FONT RENDERING PIPELINE\n  ┌─────────────────────────────────────────────────────────────────┐\n  │  Font file (.ttf/.otf/.woff2)                                   │\n  │       │                                                          │\n  │       ▼                                                          │\n  │  Outline parsing (Bézier/B-spline curves → glyph outlines)      │\n  │       │                                                          │\n  │       ▼                                                          │\n  │  Hinting (bytecode interpreter adjusts outlines to pixel grid)  │\n  │       │                                                          │\n  │       ▼                                                          │\n  │  Rasterization (scan conversion of outlines to pixels)          │\n  │       │                                                          │\n  │       ▼                                                          │\n  │  Anti-aliasing (grayscale or subpixel)                          │\n  │       │                                                          │\n  │       ▼                                                          │\n  │  Compositor (blends into framebuffer)                           │\n  └─────────────────────────────────────────────────────────────────┘\n\n  UNICODE / GLYPH MAPPING\n  Unicode code point (U+0041 = 'A')\n       │\n       ▼\n  cmap table lookup in font file\n       │\n       ▼\n  Glyph ID → outline data\n       │\n       ▼ (for complex scripts: Arabic, Devanagari, etc.)\n  Shaping engine (HarfBuzz, Uniscribe, CoreText)\n  — applies GSUB (glyph substitution) + GPOS (positioning) rules\n\n  WEB FONT PERFORMANCE\n  HTML/CSS requests font → HTTP fetch → WOFF2 decompression\n  → font-face loading stages: blocking / swap / fallback / optional\n  → cumulative layout shift (CLS) on swap\n  → solution: unicode-range subsetting + font-display strategy\n\n  VARIABLE FONTS AS CSS API\n  font-variation-settings: 'wght' 650, 'wdth' 80, 'opsz' 14;\n  — a font as a parameterized function of design axes\n  — one file replaces 4–8 static font files\n  — weight/width interpolated at sub-integer precision\n\n────────────────────────────────────────────────────────────────────────────",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 211,
+      "line": 213,
       "heading_context": "## Module Map",
       "confidence": "candidate",
       "text": "typography/\n├── 00-OVERVIEW.md           ← You are here\n├── 01-WRITING-SYSTEMS.md    Cuneiform → Phoenician → Greek → Latin → Unicode\n├── 02-GUTENBERG-MOVEABLE-TYPE.md  The 1450 information revolution\n├── 03-TYPEFACE-ANATOMY.md   Vocabulary of letterforms — the engineering spec\n├── 04-TYPE-CLASSIFICATION.md  Vox-ATypI genealogy of styles\n├── 05-HOT-METAL.md          Linotype + Monotype (1884–1970s)\n├── 06-PHOTOTYPESETTING.md   Film era (1950s–1980s), ITC licensing model\n├── 07-DIGITAL-FONTS.md      PostScript, TrueType, OpenType, rendering pipeline\n├── 08-LAYOUT-READABILITY.md  Measure, leading, kerning, HiDPI\n├── 09-VARIABLE-FONTS.md     Design spaces, axes, CSS API, performance\n└── 10-TYPE-INDUSTRY.md      Foundries, licensing, Google Fonts, commissioning",

@@ -38,9 +38,10 @@
       "sports-history/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-sports-history-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-sports-history-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-sports-history-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-sports-history-source-corpus.mdport.json",
+    "mdport_pack_sections": 172,
     "guide_packs": [
       ".mdport/packs/maxim-sports-history-overview.mdport.json",
       ".mdport/packs/maxim-sports-history-ancient-athletics.mdport.json",
@@ -52,6 +53,17 @@
       ".mdport/packs/maxim-sports-history-motorsport-technology.mdport.json",
       ".mdport/packs/maxim-sports-history-professionalism-media.mdport.json"
     ],
+    "guide_pack_sections": {
+      "sports-history/00-OVERVIEW.md": 19,
+      "sports-history/01-ANCIENT-ATHLETICS.md": 17,
+      "sports-history/02-MEDIEVAL-TOURNAMENTS.md": 12,
+      "sports-history/03-CODIFICATION-ERA.md": 16,
+      "sports-history/04-MODERN-OLYMPICS.md": 17,
+      "sports-history/05-TEAM-SPORTS.md": 11,
+      "sports-history/06-COMBAT-SPORTS.md": 14,
+      "sports-history/07-MOTORSPORT-TECHNOLOGY.md": 12,
+      "sports-history/08-PROFESSIONALISM-MEDIA.md": 54
+    },
     "fletch_registry": ".fletch/registries/maxim-sports-history-source-corpus.json"
   },
   "source_custody": {
@@ -60,7 +72,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 9 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 9 guides; Git provenance is recorded for 9 guides and pending for 0.",
+      "All 9 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -161,7 +174,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

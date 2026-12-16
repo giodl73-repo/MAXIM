@@ -47,6 +47,8 @@ Formula = metrically useful phrase in a fixed syntactic slot.
 
 ## Why This Field Exists
 
+UNESCO treats oral traditions as living practices transmitted through performance, with variation from one telling to another [@oral-unesco-expression].
+
 Literate cultures assume text is the primary form of communication — documents are produced, preserved, copied, and read. Oral cultures existed for 300,000 years of Homo sapiens before writing, and most human languages have never been written. The study of oral tradition reconstructs:
 
 - How knowledge is stored without external inscription

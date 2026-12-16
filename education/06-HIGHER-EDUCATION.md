@@ -266,6 +266,8 @@ Higher education in the United States is an extraordinarily fragmented, decentra
 
 ## Completion Crisis
 
+The NCES six-year graduation measure for bachelor’s students follows first-time, full-time students and counts graduation from their original institution. Comparisons using that measure depend on both the entry cohort and the institution at which completion is counted [@nces-undergraduate-graduation, fig. 2].
+
 ```
   COMPLETION RATES
   =================

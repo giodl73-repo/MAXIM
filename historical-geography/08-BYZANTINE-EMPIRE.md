@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture — Geographic Extent and Contraction
 
+Constantinople remained the center of the Byzantine Empire until the Ottomans captured the city in 1453 [@historical-geography-source-08].
+
 ```
 BYZANTINE EMPIRE: SPATIAL CONTRACTION ACROSS TIME
 

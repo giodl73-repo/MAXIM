@@ -48,6 +48,8 @@ updated: null
 
 ## Lead White — The Master White
 
+Traditional lead white is a basic lead carbonate pigment [@pig-mfa-lead-white].
+
 ### Chemical Identity
 
 ```

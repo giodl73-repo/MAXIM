@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Prebiotic chemistry studies reactions that could have preceded life. The
+RNA-world hypothesis is one proposed account of that history, and the
+sequence of events on early Earth remains uncertain.
+[@nasaOriginsPrebiotic].
+
 ```
 +-----------------------------------------------------------------------+
 |                    ORIGIN OF LIFE LANDSCAPE                           |

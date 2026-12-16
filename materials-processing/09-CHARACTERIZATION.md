@@ -64,6 +64,8 @@ NON-DESTRUCTIVE EVALUATION (NDT):
 
 ## Optical Microscopy
 
+Metallographic specimen preparation commonly includes sectioning, mounting, grinding, polishing, and etching before microscopic examination [@mp-asm-metallography].
+
 ```
 OPTICAL MICROSCOPY IN METALLURGY
 ──────────────────────────────────────────────────────────────────

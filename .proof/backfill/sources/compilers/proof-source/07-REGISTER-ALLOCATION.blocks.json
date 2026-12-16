@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 181,
+      "line": 183,
       "heading_context": "## Linear Scan — The JIT Allocator",
       "confidence": "candidate",
       "text": "  Approximate each value's live range as ONE INTERVAL [start, end] over a\n  linearized instruction numbering (lose the holes -> slight imprecision).\n\n  Sort intervals by START point. Sweep left to right, keeping an ACTIVE set\n  of intervals currently holding a register:\n\n    for each interval I in start order:\n       EXPIRE from active any interval that ended before I.start\n                 -> free its register\n       if a free register exists:  assign it to I; add I to active\n       else:  SPILL the active interval with the FARTHEST end point\n              (it ties up a register longest) -- or spill I itself if I\n              ends even later.",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 197,
+      "line": 199,
       "heading_context": "## Linear Scan — The JIT Allocator",
       "confidence": "candidate",
       "text": "  Picture:\n    v1 [==========]\n    v2    [====]\n    v3       [==========]\n    v4              [====]\n       time -------------->\n    With 2 registers: v1->R0, v2->R1; v2 expires -> R1 free -> v3->R1;\n    v1 still live when v4 starts and both regs busy -> spill the one ending\n    latest (v3) ... greedy, O(n) after the sort.",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 230,
+      "line": 232,
       "heading_context": "## SSA-Based Register Allocation",
       "confidence": "candidate",
       "text": "  Insight (Hack/Brisk ~2005):\n     SSA interference graphs are chordal -> optimal coloring is POLYNOMIAL.\n     The hard part moves into SSA DESTRUCTION (phi -> copies) and spilling,\n     not the coloring itself.\n\n  Pipeline:\n     spill to satisfy register pressure (MAXLIVE <= K via a tree scan)\n     -> color the chordal SSA interference graph in poly time\n     -> destruct SSA, coalescing the phi copies",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 252,
+      "line": 254,
       "heading_context": "## Calling Conventions Constrain the Allocator",
       "confidence": "candidate",
       "text": "  CALLER-SAVED (volatile): a call may clobber them. If a value is live\n     ACROSS a call, the allocator must either put it in a callee-saved reg\n     or spill it around the call.\n  CALLEE-SAVED (non-volatile): the callee must preserve them -> using one\n     costs a save/restore in the prologue/epilogue.\n  FIXED registers: stack pointer, frame pointer, the ABI's argument and\n     return registers (e.g. RDI/RSI.. then RAX on SysV x86-64; RCX/RDX..\n     then RAX on Windows x64) are pre-committed at call sites.\n\n  -> a value live across a call interferes with all caller-saved registers.\n     This is encoded by adding interference edges, so the graph naturally\n     pushes long-lived values into callee-saved regs or onto the stack.",

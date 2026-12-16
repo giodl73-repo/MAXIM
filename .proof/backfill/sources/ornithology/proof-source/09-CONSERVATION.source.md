@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONSERVATION.md or promote .proof/backfill/sources/ornithology/proof-source/09-CONSERVATION.source.md after review"
 proof_original: "09-CONSERVATION.md"
+proof_repair_command: "proof backfill 09-CONSERVATION.md --output-source .proof/backfill/sources/ornithology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,12 @@ EUROPE:
 ---
 
 ## Extinction Drivers
+
+Rosenberg and colleagues estimated a net loss of nearly three billion
+individual birds in the United States and Canada from 1970 to 2017. The
+estimate measures change in abundance across the assemblage, allowing
+increases in some species to offset losses in others
+[@rosenberg2019Avifauna].
 
 ```
 HIERARCHY OF AVIAN EXTINCTION THREATS
@@ -335,7 +344,9 @@ Synergistic threat multiplication is the conservation equivalent of cascading fa
 
 **Raptors recovered after DDT ban = DDT ban sufficient**: Peregrine falcon + bald eagle + osprey recovered because the primary cause (DDT) was removed. Birds not constrained by the same single cause (habitat loss, multiple pesticides) have not recovered similarly. DDT ban is not a template for all avian recovery.
 
-**"3 billion birds lost" is not 3 billion extinctions**: Rosenberg et al. (2019) quantified ABUNDANCE decline (total individuals), not extinction events. Very different numbers: ~160 extinctions since 1500 vs 3 billion individuals lost from common species. Both are alarming but in different ways.
+**Reading the decline estimate.** The study sums population changes across
+species to estimate net change in individual birds. Species extinction
+counts answer a different question [@rosenberg2019Avifauna].
 
 **eBird data is not unbiased**: eBird has massive observer bias toward accessible, birder-frequented areas. Tropical forests, remote areas, and nocturnal species are underrepresented. Statistical abundance models (STEM, BirdDistributionModels) attempt to correct for detection probability but the underlying data bias persists.
 

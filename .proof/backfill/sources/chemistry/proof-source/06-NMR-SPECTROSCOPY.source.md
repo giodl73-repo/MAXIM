@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NMR-SPECTROSCOPY.md or promote .proof/backfill/sources/chemistry/proof-source/06-NMR-SPECTROSCOPY.source.md after review"
 proof_original: "06-NMR-SPECTROSCOPY.md"
+proof_repair_command: "proof backfill 06-NMR-SPECTROSCOPY.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ sensitivity, but the *interpretation* is field-invariant.
 ---
 
 ## ¹H NMR: Shift, Integration, Coupling
+
+In a proton spectrum acquired for reliable integration, the areas of resolved signals give relative proton counts. Compare entire signal areas, including all lines of a multiplet [@openstaxNmrIntegration].
 
 **Chemical shift** places a proton by its electronic environment; electron-
 withdrawing neighbors and π ring currents *deshield* (move δ downfield/higher):

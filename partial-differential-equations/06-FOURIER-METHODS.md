@@ -58,6 +58,8 @@ frequency space.
 
 ## Sturm-Liouville Theory: The Universal Framework
 
+For a regular self-adjoint Sturm–Liouville problem, eigenfunctions associated with distinct eigenvalues are orthogonal in the inner product defined by the weight function [@pde-osu-sturm].
+
 Separation of variables always leads to a Sturm-Liouville eigenvalue problem:
 
 ```

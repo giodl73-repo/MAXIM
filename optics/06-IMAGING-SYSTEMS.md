@@ -110,6 +110,11 @@ The key mental model: **every imaging system is a low-pass filter**. Objects wit
 
 ## Resolution Limits
 
+The Rayleigh estimate applies to the lateral separation of two point images
+with diffraction-limited Airy patterns. The 0.61 factor refers to the
+first dark ring. Aberrations, contrast, and sampling can worsen practical
+resolution [@nikonMicroscopyResolution].
+
 ```
   CRITERION          FORMULA           INTERPRETATION
   ---------          -------           --------------

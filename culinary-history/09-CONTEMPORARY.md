@@ -143,6 +143,8 @@ New garum-style applications (Noma, etc.):
 
 ## Food System Critique
 
+USDA’s Food Dollar series separates the share attributable to farm commodity sales from the share attributable to marketing costs. The measure tracks how domestic food spending is distributed through the supply chain [@usda-food-dollar].
+
 ### Michael Pollan's Framework
 
 Michael Pollan (*The Omnivore's Dilemma*, 2006; *In Defense of Food*, 2008) provided the intellectual framework for contemporary food system critique.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CARGO-PROFILES-RUSTC-OPTIONS-DEBUG-AND-RELEASE-BEHAVIOR.md or promote .proof/backfill/sources/rust-performance/proof-source/02-CARGO-PROFILES-RUSTC-OPTIONS-DEBUG-AND-RELEASE-BEHAVIOR.source.md after review"
 proof_original: "02-CARGO-PROFILES-RUSTC-OPTIONS-DEBUG-AND-RELEASE-BEHAVIOR.md"
+proof_repair_command: "proof backfill 02-CARGO-PROFILES-RUSTC-OPTIONS-DEBUG-AND-RELEASE-BEHAVIOR.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/02-CARGO-PROFILES-RUSTC-OPTIONS-DEBUG-AND-RELEASE-BEHAVIOR.md
 canonical_path: rust-performance/02-CARGO-PROFILES-RUSTC-OPTIONS-DEBUG-AND-RELEASE-BEHAVIOR.md
-backsource_ids: [proof-backfill:rust-performance:02-cargo-profiles-rustc-options-debug-and-release-behavior]
+backsource_ids: [proof-backfill:rust-performance:02-cargo-profiles-rustc-options-debug-and-release-behavior, git-history:rust-performance:02-cargo-profiles-rustc-options-debug-and-release-behavior]
 concepts: [cargo profiles, rustc options, release builds, debug builds, optimization levels, codegen units]
 root_concepts: [cargo profiles]
 index_roles: [guide, root-concept]
@@ -49,6 +52,8 @@ The profile name is not itself a performance guarantee.
 ```
 
 ## Dev and Release Are Policy Bundles
+
+Cargo's built-in release profile enables optimization and disables overflow checks by default. Override the relevant setting explicitly when the shipped binary needs different behavior [@cargoProfiles].
 
 Cargo's built-in profiles choose different trade-offs. Exact defaults are
 documented by Cargo and can evolve, so inspect effective policy rather than

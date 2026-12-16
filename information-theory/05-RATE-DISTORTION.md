@@ -48,6 +48,8 @@ Source X ──[Encoder]──> codeword (R bits/symbol) ──[Decoder]──> 
 
 ## 1. Formal Definition
 
+A rate–distortion function gives the minimum rate needed to describe a source subject to an average distortion constraint [@mit-information-theory-2016].
+
 **Distortion measure**: d(x, x̂) ≥ 0 with d(x,x) = 0. Common choices:
 
 | Measure | Formula | Domain |

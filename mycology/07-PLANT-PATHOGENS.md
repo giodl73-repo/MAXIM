@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Rust diseases are named for the rust-colored spore masses that some species produce on affected plants [@mycology-source-07].
+
 ```
 +------------------------------------------------------------------+
 |           FUNGAL AND OOMYCETE PLANT PATHOGENS: SCOPE             |

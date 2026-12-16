@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-AQUACULTURE.md or promote .proof/backfill/sources/agriculture/proof-source/08-AQUACULTURE.source.md after review"
 proof_original: "08-AQUACULTURE.md"
+proof_repair_command: "proof backfill 08-AQUACULTURE.md --output-source .proof/backfill/sources/agriculture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Aquaculture — Farmed Seafood Production, Systems, Species, Sustainability
 
 ## The Big Picture
+
+FAO defines aquaculture as farming aquatic organisms. The statistical
+definition includes intervention in rearing and ownership of the cultivated
+stock [@faoAquacultureDefinition].
 
 Aquaculture surpassed wild-catch fishing as the primary source of fish for human consumption around 2014. It now provides ~57% of seafood consumed globally and is the fastest-growing food production sector. But aquaculture systems span an enormous range — from low-intensity oyster beds that actively filter and clean water, to high-density salmon net pens that concentrate waste and require continuous antibiotic management, to recirculating aquaculture systems (RAS) that are essentially liquid factories. Understanding which system produces what, at what cost, is the framework.
 

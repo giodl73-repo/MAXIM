@@ -57,6 +57,8 @@ THE SYNTHESIS LOOP: TARGET -> PLAN -> BUILD -> VERIFY
 
 ## Retrosynthetic Analysis (Corey's formalism)
 
+Corey’s retrosynthetic analysis starts from a target and works backward through candidate precursors. Each proposed disconnection must correspond to a plausible transformation in the forward direction [@coreyRetrosyntheticLecture, p. 688].
+
 Draw the **open arrow** (⇒, "is made from") and cut bonds that maximize
 simplification. A disconnection yields **synthons** — idealized charged fragments —
 which you map to real **synthetic equivalents**.

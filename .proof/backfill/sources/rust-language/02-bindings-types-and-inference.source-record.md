@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/02-bindings-types-and-inference.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/02-bindings-types-and-inference.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:02-bindings-types-and-inference]
 concepts: [bindings, mutability, shadowing, scalar types, tuples, arrays, type inference, coercions, casts, never type, unit type]
 root_concepts: [type system]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `4` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

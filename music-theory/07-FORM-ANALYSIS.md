@@ -48,6 +48,8 @@ The parallel is structural, not metaphorical. Sonata form is a state machine wit
 
 ## The Big Picture: Music as Architecture
 
+Formal analysis distinguishes a section's musical content from its function within the larger piece [@music-omt-form].
+
 ```
 FORM = the large-scale structure — how sections relate and how the piece unfolds
 

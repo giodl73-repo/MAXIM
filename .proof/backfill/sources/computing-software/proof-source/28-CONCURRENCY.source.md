@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 28-CONCURRENCY.md or promote .proof/backfill/sources/computing-software/proof-source/28-CONCURRENCY.source.md after review"
 proof_original: "28-CONCURRENCY.md"
+proof_repair_command: "proof backfill 28-CONCURRENCY.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Concurrency — Engineering Reference
 
 ## The Big Picture
+
+The Go memory model uses happens-before to describe ordering constraints on memory operations across goroutines [@computing-source-28].
 
 Concurrency correctness is hard because the interleaving of operations from multiple threads creates an exponential space of possible executions. This guide covers the formal foundations (Herlihy-Shavit territory), hardware memory models, practical synchronization primitives, and the modern concurrency abstractions used in production — from lock-free data structures to async/await.
 

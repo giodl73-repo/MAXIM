@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-TEXTURE-STRUCTURE.md or promote .proof/backfill/sources/soil-science/proof-source/03-TEXTURE-STRUCTURE.source.md after review"
 proof_original: "03-TEXTURE-STRUCTURE.md"
+proof_repair_command: "proof backfill 03-TEXTURE-STRUCTURE.md --output-source .proof/backfill/sources/soil-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -47,6 +50,10 @@ TEXTURE vs. STRUCTURE — THE ESSENTIAL DISTINCTION
 ---
 
 ## Section 1 — Soil Particle Size Classification
+
+Texture describes the relative amounts of sand, silt, and clay. It helps
+explain why a fine-textured soil generally retains more water than a
+coarse-textured one [@nrcsAgronomyManualSoils, Soil texture].
 
 ### USDA Particle Size Classes
 

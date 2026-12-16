@@ -95,6 +95,8 @@ PDEs govern heat, fluid flow, waves, structural mechanics, electrostatics, and q
 
 ## Stability: CFL Condition
 
+The CFL condition requires the numerical domain of dependence to contain the exact domain of dependence in the limit. Satisfying this condition alone leaves stability to be established for the chosen scheme [@driscollBraunNumerical, Upwinding and stability].
+
 For time-dependent PDEs, the spatial discretization is not enough — the TIME STEP must also be chosen carefully for explicit methods.
 
 **Advection equation** u_t + c u_x = 0 with upwind differencing:

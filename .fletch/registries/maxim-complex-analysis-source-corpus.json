@@ -4,7 +4,7 @@
   "registry_id": "maxim-complex-analysis-source-corpus",
   "fletches": [
     {
-      "id": "maxim.complex-analysis.source-corpus.pebble",
+      "id": "maxim.complex-analysis.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-complex-analysis-source-corpus",
+          "to": "maxim.complex-analysis.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-source-corpus.json",
             "module": "complex-analysis",
+            "guide": "complex-analysis/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.complex-analysis.analytic-functions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "complex-analysis",
+            "guide": "complex-analysis/01-ANALYTIC-FUNCTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.complex-analysis.complex-integration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "complex-analysis",
+            "guide": "complex-analysis/02-COMPLEX-INTEGRATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.complex-analysis.residues-poles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "complex-analysis",
+            "guide": "complex-analysis/03-RESIDUES-POLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.complex-analysis.conformal-maps.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "complex-analysis",
+            "guide": "complex-analysis/04-CONFORMAL-MAPS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.complex-analysis.riemann-surfaces.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "complex-analysis",
+            "guide": "complex-analysis/05-RIEMANN-SURFACES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.complex-analysis.entire-meromorphic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "complex-analysis",
+            "guide": "complex-analysis/06-ENTIRE-MEROMORPHIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.complex-analysis.analytic-continuation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "complex-analysis",
+            "guide": "complex-analysis/07-ANALYTIC-CONTINUATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.complex-analysis.harmonic-functions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "complex-analysis",
+            "guide": "complex-analysis/08-HARMONIC-FUNCTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.complex-analysis.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "complex-analysis",
+            "guide": "complex-analysis/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "complex-analysis",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
+          "to": "maxim.complex-analysis.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "complex-analysis",
             "guide": "complex-analysis/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.complex-analysis.overview.pebble",
+      "id": "maxim.complex-analysis.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.overview.view",
+          "to": "maxim.complex-analysis.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "complex-analysis",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-overview.json",
-            "module": "complex-analysis",
+            "guide": "complex-analysis/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-complex-analysis-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
+          "to": "maxim.complex-analysis.analytic-functions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "complex-analysis",
             "guide": "complex-analysis/01-ANALYTIC-FUNCTIONS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.complex-analysis.analytic-functions.pebble",
+      "id": "maxim.complex-analysis.analytic-functions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.analytic-functions.view",
+          "to": "maxim.complex-analysis.analytic-functions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "complex-analysis",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-analytic-functions.json",
-            "module": "complex-analysis",
+            "guide": "complex-analysis/01-ANALYTIC-FUNCTIONS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-complex-analysis-analytic-functions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
+          "to": "maxim.complex-analysis.complex-integration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "complex-analysis",
             "guide": "complex-analysis/02-COMPLEX-INTEGRATION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.complex-analysis.complex-integration.pebble",
+      "id": "maxim.complex-analysis.complex-integration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.complex-integration.view",
+          "to": "maxim.complex-analysis.complex-integration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "complex-analysis",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-complex-integration.json",
-            "module": "complex-analysis",
+            "guide": "complex-analysis/02-COMPLEX-INTEGRATION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-complex-analysis-complex-integration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
+          "to": "maxim.complex-analysis.residues-poles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "complex-analysis",
             "guide": "complex-analysis/03-RESIDUES-POLES.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.complex-analysis.residues-poles.pebble",
+      "id": "maxim.complex-analysis.residues-poles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.residues-poles.view",
+          "to": "maxim.complex-analysis.residues-poles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "complex-analysis",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-residues-poles.json",
-            "module": "complex-analysis",
+            "guide": "complex-analysis/03-RESIDUES-POLES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-complex-analysis-residues-poles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
+          "to": "maxim.complex-analysis.conformal-maps.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "complex-analysis",
             "guide": "complex-analysis/04-CONFORMAL-MAPS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.complex-analysis.conformal-maps.pebble",
+      "id": "maxim.complex-analysis.conformal-maps.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.conformal-maps.view",
+          "to": "maxim.complex-analysis.conformal-maps.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "complex-analysis",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-conformal-maps.json",
-            "module": "complex-analysis",
+            "guide": "complex-analysis/04-CONFORMAL-MAPS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-complex-analysis-conformal-maps.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
+          "to": "maxim.complex-analysis.riemann-surfaces.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "complex-analysis",
             "guide": "complex-analysis/05-RIEMANN-SURFACES.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.complex-analysis.riemann-surfaces.pebble",
+      "id": "maxim.complex-analysis.riemann-surfaces.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.riemann-surfaces.view",
+          "to": "maxim.complex-analysis.riemann-surfaces.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "complex-analysis",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-riemann-surfaces.json",
-            "module": "complex-analysis",
+            "guide": "complex-analysis/05-RIEMANN-SURFACES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-complex-analysis-riemann-surfaces.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
+          "to": "maxim.complex-analysis.entire-meromorphic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "complex-analysis",
             "guide": "complex-analysis/06-ENTIRE-MEROMORPHIC.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.complex-analysis.entire-meromorphic.pebble",
+      "id": "maxim.complex-analysis.entire-meromorphic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.entire-meromorphic.view",
+          "to": "maxim.complex-analysis.entire-meromorphic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "complex-analysis",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-entire-meromorphic.json",
-            "module": "complex-analysis",
+            "guide": "complex-analysis/06-ENTIRE-MEROMORPHIC.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-complex-analysis-entire-meromorphic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
+          "to": "maxim.complex-analysis.analytic-continuation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "complex-analysis",
             "guide": "complex-analysis/07-ANALYTIC-CONTINUATION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.complex-analysis.analytic-continuation.pebble",
+      "id": "maxim.complex-analysis.analytic-continuation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.analytic-continuation.view",
+          "to": "maxim.complex-analysis.analytic-continuation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "complex-analysis",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-analytic-continuation.json",
-            "module": "complex-analysis",
+            "guide": "complex-analysis/07-ANALYTIC-CONTINUATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-complex-analysis-analytic-continuation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
+          "to": "maxim.complex-analysis.harmonic-functions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "complex-analysis",
             "guide": "complex-analysis/08-HARMONIC-FUNCTIONS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.complex-analysis.harmonic-functions.pebble",
+      "id": "maxim.complex-analysis.harmonic-functions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.harmonic-functions.view",
+          "to": "maxim.complex-analysis.harmonic-functions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "complex-analysis",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-harmonic-functions.json",
-            "module": "complex-analysis",
+            "guide": "complex-analysis/08-HARMONIC-FUNCTIONS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-complex-analysis-harmonic-functions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
+          "to": "maxim.complex-analysis.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "complex-analysis",
             "guide": "complex-analysis/09-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.complex-analysis.applications.pebble",
+      "id": "maxim.complex-analysis.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.complex-analysis.applications.view",
+          "to": "maxim.complex-analysis.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "complex-analysis",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.complex-analysis.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-complex-analysis-applications.json",
-            "module": "complex-analysis",
+            "guide": "complex-analysis/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-complex-analysis-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Temperature and precipitation help explain broad vegetation patterns. Similar climates can support the same biome on different continents [@openstaxTerrestrialBiomes].
+
 A biome is a major ecological community defined primarily by climate. The same climate conditions anywhere on Earth produce the same suite of adaptations — convergent evolution drives plants toward similar solutions under similar selective pressures.
 
 ```

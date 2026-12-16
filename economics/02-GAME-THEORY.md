@@ -68,6 +68,8 @@ APPLICATIONS IN TECH:
 
 ## Normal Form Games
 
+At a Nash equilibrium, each player’s strategy is a best response to the others’ strategies. Nash’s existence result for finite games allows players to randomize over their pure strategies [@nash1950-equilibrium].
+
 A game specified by:
 - N players
 - Action sets A₁, ..., Aₙ (each player chooses aᵢ ∈ Aᵢ)

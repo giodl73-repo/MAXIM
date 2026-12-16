@@ -63,6 +63,8 @@ Philosophy of language asks: how do words, sentences, and utterances connect to 
 
 ## The Core Questions
 
+One central distinction is between what an expression conventionally means and what a speaker communicates by using it in a particular context [@phillang-sep-pragmatics].
+
 Every position in philosophy of language is an answer to some combination of these:
 
 ```

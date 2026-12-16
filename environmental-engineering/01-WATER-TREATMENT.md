@@ -94,6 +94,8 @@ including filtration and CT disinfection.
 
 ## Coagulation
 
+In conventional treatment, coagulants help fine particles come together. Gentle mixing during flocculation builds larger particles that can settle or be filtered [@cdc-drinking-water-treatment].
+
 Colloidal particles in water are stabilized by electrostatic repulsion (negative surface charge).
 Coagulation destabilizes them so they can aggregate.
 

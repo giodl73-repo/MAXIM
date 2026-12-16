@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-BIOMOLECULES.md or promote .proof/backfill/sources/natural-sciences/proof-source/06-BIOMOLECULES.source.md after review"
 proof_original: "06-BIOMOLECULES.md"
+proof_repair_command: "proof backfill 06-BIOMOLECULES.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## The Big Picture
+
+Carbohydrates, lipids, proteins, and nucleic acids are four major classes of biological molecules [@ns-os-biomolecules].
 
 ```
 BIOMOLECULE     MONOMER           POLYMER              PRIMARY FUNCTION

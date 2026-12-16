@@ -46,6 +46,8 @@ than visible to the naked eye. Physical methods reveal it.
 
 ## Reflectance Transformation Imaging (RTI)
 
+RTI combines images acquired under different lighting directions so the viewer can relight the surface interactively. It helps inspect shallow marks and differs from reconstructing a full three-dimensional mesh [@ngaReflectanceImaging].
+
 RTI is currently the most important single technique in field epigraphy:
 
 ```

@@ -80,7 +80,9 @@ COOPERATIVE PRINCIPLE:
 
 ## Part II: Implicature
 
-**Conversational implicature**: meaning that arises because the hearer assumes the speaker is being cooperative.
+In Grice's account, a conversational implicature is inferred from what was
+said, the context, and expectations about the exchange. Context can cancel
+an inference that the utterance would normally invite [@sepImplicature].
 
 ```
 MECHANISM:

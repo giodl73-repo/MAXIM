@@ -57,6 +57,8 @@ AI is expanding the tools available for teaching and learning -- intelligent tut
 
 ## Bloom's 2 Sigma Problem (1984)
 
+Bloom reported that the average student in the tutoring condition scored about two standard deviations above the conventional-class mean in the studies he summarized. The comparison used the control class’s standard deviation and reflected the particular tutoring and mastery-learning arrangements studied [@bloom-two-sigma, p. 4].
+
 Benjamin Bloom's research is the theoretical foundation for the AI tutoring promise:
 
 ```

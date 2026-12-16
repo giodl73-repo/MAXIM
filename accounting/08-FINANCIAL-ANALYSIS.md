@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Use the numerator and denominator that match the question. Inventory
+turnover, for example, divides the period's cost of sales by average
+inventory for that period [@secFinancialStatementGuide, Financial Statement Ratios].
+
 Ratio analysis turns the three statements into **comparable, dimensionless metrics** that
 let you judge a firm against its own history, its peers, and benchmarks. Raw numbers are
 unitful and scale-dependent (a $10M profit means nothing without context); ratios normalize

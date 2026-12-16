@@ -65,6 +65,8 @@ none should leave its relevant failure model implicit.
 
 ## Mandatory Evidence Set
 
+Run the build with the same target and profile used for the release. `--locked` checks dependency resolution against the lockfile, while the release record identifies which artifact passed the gates [@cargoBuildCommand].
+
 ```
 artifact:
   digest, revision, toolchain, lockfile, SBOM/provenance, symbols

@@ -106,6 +106,8 @@ TYRIAN PURPLE CHEMISTRY
 
 ## Batik: Wax Resist Dyeing (Java)
 
+In Indonesian batik, hot wax shields selected areas of cloth from dye. Repeating the waxing and dyeing process allows several colors in the same design [@unesco-indonesian-batik].
+
 Batik is a resist-dyeing technique using wax applied to cloth to prevent dye from reaching masked areas. Javanese court batik is considered among the most sophisticated textile arts in the world:
 
 ```

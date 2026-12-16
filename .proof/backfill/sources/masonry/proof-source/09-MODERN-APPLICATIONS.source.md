@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MODERN-APPLICATIONS.md or promote .proof/backfill/sources/masonry/proof-source/09-MODERN-APPLICATIONS.source.md after review"
 proof_original: "09-MODERN-APPLICATIONS.md"
+proof_repair_command: "proof backfill 09-MODERN-APPLICATIONS.md --output-source .proof/backfill/sources/masonry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ MODERN MASONRY WALL SYSTEMS
 ---
 
 ## Cavity Wall Construction
+
+Flashing collects water inside the wall assembly, and weep openings allow it to drain to the exterior [@mas-cmha-flashing].
 
 The cavity wall is the modern solution to moisture management in masonry enclosures. The air gap (cavity) is intentionally designed to capture water infiltration, then drain it out at flashing locations.
 

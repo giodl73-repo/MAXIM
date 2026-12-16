@@ -4,7 +4,7 @@
   "registry_id": "maxim-horticulture-source-corpus",
   "fletches": [
     {
-      "id": "maxim.horticulture.source-corpus.pebble",
+      "id": "maxim.horticulture.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-horticulture-source-corpus",
+          "to": "maxim.horticulture.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-source-corpus.json",
             "module": "horticulture",
+            "guide": "horticulture/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.horticulture.plant-propagation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "horticulture",
+            "guide": "horticulture/01-PLANT-PROPAGATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.horticulture.grafting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "horticulture",
+            "guide": "horticulture/02-GRAFTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.horticulture.tissue-culture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "horticulture",
+            "guide": "horticulture/03-TISSUE-CULTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.horticulture.soil-science.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "horticulture",
+            "guide": "horticulture/04-SOIL-SCIENCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.horticulture.nutrition-irrigation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "horticulture",
+            "guide": "horticulture/05-NUTRITION-IRRIGATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.horticulture.ipm.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "horticulture",
+            "guide": "horticulture/06-IPM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.horticulture.pruning-training.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "horticulture",
+            "guide": "horticulture/07-PRUNING-TRAINING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.horticulture.controlled-environment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "horticulture",
+            "guide": "horticulture/08-CONTROLLED-ENVIRONMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.horticulture.landscape-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "horticulture",
+            "guide": "horticulture/09-LANDSCAPE-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "horticulture",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.source-corpus.pebble",
+          "to": "maxim.horticulture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "horticulture",
             "guide": "horticulture/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.horticulture.overview.pebble",
+      "id": "maxim.horticulture.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.overview.view",
+          "to": "maxim.horticulture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "horticulture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.horticulture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-overview.json",
-            "module": "horticulture",
+            "guide": "horticulture/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-horticulture-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.source-corpus.pebble",
+          "to": "maxim.horticulture.plant-propagation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "horticulture",
             "guide": "horticulture/01-PLANT-PROPAGATION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.horticulture.plant-propagation.pebble",
+      "id": "maxim.horticulture.plant-propagation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.plant-propagation.view",
+          "to": "maxim.horticulture.plant-propagation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "horticulture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.horticulture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-plant-propagation.json",
-            "module": "horticulture",
+            "guide": "horticulture/01-PLANT-PROPAGATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-horticulture-plant-propagation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.source-corpus.pebble",
+          "to": "maxim.horticulture.grafting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "horticulture",
             "guide": "horticulture/02-GRAFTING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.horticulture.grafting.pebble",
+      "id": "maxim.horticulture.grafting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.grafting.view",
+          "to": "maxim.horticulture.grafting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "horticulture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.horticulture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-grafting.json",
-            "module": "horticulture",
+            "guide": "horticulture/02-GRAFTING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-horticulture-grafting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.source-corpus.pebble",
+          "to": "maxim.horticulture.tissue-culture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "horticulture",
             "guide": "horticulture/03-TISSUE-CULTURE.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.horticulture.tissue-culture.pebble",
+      "id": "maxim.horticulture.tissue-culture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.tissue-culture.view",
+          "to": "maxim.horticulture.tissue-culture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "horticulture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.horticulture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-tissue-culture.json",
-            "module": "horticulture",
+            "guide": "horticulture/03-TISSUE-CULTURE.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-horticulture-tissue-culture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.source-corpus.pebble",
+          "to": "maxim.horticulture.soil-science.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "horticulture",
             "guide": "horticulture/04-SOIL-SCIENCE.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.horticulture.soil-science.pebble",
+      "id": "maxim.horticulture.soil-science.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.soil-science.view",
+          "to": "maxim.horticulture.soil-science.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "horticulture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.horticulture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-soil-science.json",
-            "module": "horticulture",
+            "guide": "horticulture/04-SOIL-SCIENCE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-horticulture-soil-science.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.source-corpus.pebble",
+          "to": "maxim.horticulture.nutrition-irrigation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "horticulture",
             "guide": "horticulture/05-NUTRITION-IRRIGATION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.horticulture.nutrition-irrigation.pebble",
+      "id": "maxim.horticulture.nutrition-irrigation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.nutrition-irrigation.view",
+          "to": "maxim.horticulture.nutrition-irrigation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "horticulture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.horticulture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-nutrition-irrigation.json",
-            "module": "horticulture",
+            "guide": "horticulture/05-NUTRITION-IRRIGATION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-horticulture-nutrition-irrigation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.source-corpus.pebble",
+          "to": "maxim.horticulture.ipm.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "horticulture",
             "guide": "horticulture/06-IPM.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.horticulture.ipm.pebble",
+      "id": "maxim.horticulture.ipm.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.ipm.view",
+          "to": "maxim.horticulture.ipm.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "horticulture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.horticulture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-ipm.json",
-            "module": "horticulture",
+            "guide": "horticulture/06-IPM.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-horticulture-ipm.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.source-corpus.pebble",
+          "to": "maxim.horticulture.pruning-training.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "horticulture",
             "guide": "horticulture/07-PRUNING-TRAINING.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.horticulture.pruning-training.pebble",
+      "id": "maxim.horticulture.pruning-training.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.pruning-training.view",
+          "to": "maxim.horticulture.pruning-training.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "horticulture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.horticulture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-pruning-training.json",
-            "module": "horticulture",
+            "guide": "horticulture/07-PRUNING-TRAINING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-horticulture-pruning-training.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.source-corpus.pebble",
+          "to": "maxim.horticulture.controlled-environment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "horticulture",
             "guide": "horticulture/08-CONTROLLED-ENVIRONMENT.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.horticulture.controlled-environment.pebble",
+      "id": "maxim.horticulture.controlled-environment.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.controlled-environment.view",
+          "to": "maxim.horticulture.controlled-environment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "horticulture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.horticulture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-controlled-environment.json",
-            "module": "horticulture",
+            "guide": "horticulture/08-CONTROLLED-ENVIRONMENT.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-horticulture-controlled-environment.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.source-corpus.pebble",
+          "to": "maxim.horticulture.landscape-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "horticulture",
             "guide": "horticulture/09-LANDSCAPE-DESIGN.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.horticulture.landscape-design.pebble",
+      "id": "maxim.horticulture.landscape-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.horticulture.landscape-design.view",
+          "to": "maxim.horticulture.landscape-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "horticulture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.horticulture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-horticulture-landscape-design.json",
-            "module": "horticulture",
+            "guide": "horticulture/09-LANDSCAPE-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-horticulture-landscape-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

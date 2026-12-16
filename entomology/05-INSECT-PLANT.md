@@ -58,6 +58,8 @@ SCALE:
 
 ## The Coevolutionary Framework
 
+Ehrlich and Raven compared butterfly host-plant associations to examine how insect feeding and plant defenses might shape each other over evolutionary time [@ehrlich-raven-coevolution].
+
 ### Ehrlich and Raven (1964): The Foundational Model
 
 ```

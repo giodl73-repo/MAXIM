@@ -263,6 +263,8 @@ CHARGEBACK vs. SHOWBACK:
 
 ## Azure Cost Management + Budgets
 
+Azure Cost Management budgets can alert on actual or forecast spending. Resources keep running and consumption continues after an alert unless a separate action changes them [@azure-cost-budgets].
+
 ```
 AZURE COST MANAGEMENT FEATURES:
 

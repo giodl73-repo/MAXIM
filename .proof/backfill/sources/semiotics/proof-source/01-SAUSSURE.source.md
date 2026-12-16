@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SAUSSURE.md or promote .proof/backfill/sources/semiotics/proof-source/01-SAUSSURE.source.md after review"
 proof_original: "01-SAUSSURE.md"
+proof_repair_command: "proof backfill 01-SAUSSURE.md --output-source .proof/backfill/sources/semiotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Saussure: Sign, Signifier, Signified
 
 ## Who Was Saussure
+
+Saussure treats the linguistic sign as the association of a concept with a sound-image [@semiotics-source-01].
 
 Ferdinand de Saussure (1857–1913) is the founding figure of modern linguistics and, through his influence on structuralism, of semiotics broadly. His Cours de linguistique générale (Course in General Linguistics, 1916) was published posthumously from student notes — he never published it himself. Despite this, it became one of the most influential texts of the 20th century, launching structuralism in linguistics, anthropology, literary theory, and philosophy.
 

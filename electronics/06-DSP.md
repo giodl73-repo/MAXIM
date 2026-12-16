@@ -48,6 +48,8 @@ DSP LANDSCAPE
 
 ## 1. FIR Filters
 
+An FIR filter has a finite-duration impulse response. Choosing symmetric coefficients is one way to obtain linear phase [@mathworks-fir-design].
+
 ### Definition
 
 ```

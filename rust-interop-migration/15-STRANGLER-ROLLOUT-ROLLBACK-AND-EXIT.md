@@ -48,6 +48,8 @@ not an exit criterion.
 
 ## Phase Gates
 
+Use staged routing to move one part of the system at a time. Define which traffic is eligible and keep the old route available until the new path meets the exit criteria [@fowlerStrangler].
+
 | Phase | Rust authority | Required gate |
 |-------|----------------|---------------|
 | Baseline | None | Existing SLOs, defect signatures, corpus, and cost known |

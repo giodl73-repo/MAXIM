@@ -58,6 +58,8 @@ THE JOINERY PROBLEM HIERARCHY
 
 ## Wood Anatomy
 
+As wood dries, it generally shrinks more tangentially, along the growth rings, than radially, across the rings. The difference helps explain why boards cut at different angles move differently [@fpl-wood-moisture-faq].
+
 Understanding joinery requires understanding what wood actually is.
 
 ### Cell Structure

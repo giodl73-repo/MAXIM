@@ -135,6 +135,8 @@ CONCRETE PROBLEMS THAT REQUIRED ABSTRACTION:
 
 ## The Isomorphism Theorems — The Structural Core
 
+For any group homomorphism, the quotient of the domain by its kernel is isomorphic to its image. Identifying that quotient with the whole codomain requires surjectivity [@judsonAbstractAlgebra, §11.2].
+
 Every category of algebraic structures has isomorphism theorems. For groups:
 
 ```

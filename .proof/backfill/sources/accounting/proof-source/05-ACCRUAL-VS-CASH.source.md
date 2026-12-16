@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ACCRUAL-VS-CASH.md or promote .proof/backfill/sources/accounting/proof-source/05-ACCRUAL-VS-CASH.source.md after review"
 proof_original: "05-ACCRUAL-VS-CASH.md"
+proof_repair_command: "proof backfill 05-ACCRUAL-VS-CASH.md --output-source .proof/backfill/sources/accounting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Accrual vs Cash — Event-Time vs Settlement-Time
 
 ## The Big Picture
+
+In a simple credit sale, accrual accounting can recognize earned revenue
+before cash is collected. The later collection reduces the receivable and
+increases cash [@openstaxAccrualAccounting, Revenue Recognition].
 
 There are two clocks an accounting system can run on. **Cash basis** records a transaction
 when money moves. **Accrual basis** records it when the economic *event* occurs — the sale is

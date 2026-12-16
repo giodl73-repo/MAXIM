@@ -46,6 +46,8 @@ RAW MATERIAL ──────────────────────�
 
 ## The Four Primary Process Families
 
+Additive manufacturing builds a part in layers, whereas cutting processes remove material from a workpiece [@mfg-nist-additive-faq].
+
 ### Family 1 — Subtractive Manufacturing
 
 Material starts oversized; cutting tools remove everything that is not the part.

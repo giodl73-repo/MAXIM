@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-NABOKOV.md or promote .proof/backfill/sources/translation/proof-source/05-NABOKOV.source.md after review"
 proof_original: "05-NABOKOV.md"
+proof_repair_command: "proof backfill 05-NABOKOV.md --output-source .proof/backfill/sources/translation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Nabokov's Radical Literalism
 
 ## The Big Picture
+
+In his English *Eugene Onegin*, Nabokov prioritized the contextual meaning of the Russian text and provided extensive commentary [@translation-source-05].
 
 ```
 NABOKOV'S TRANSLATION PARADOX

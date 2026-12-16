@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 130,
+      "line": 132,
       "heading_context": "## Dependency and Ownership Rules",
       "confidence": "candidate",
       "text": "apps ------> application crates ------> domain crates\n  |                  |\n  +--> adapters -----+\n\nforbidden:\ndomain-a ---> app-b\nservice-a private model ---> service-b\ngeneric \"common\" ---> every layer",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 161,
+      "line": 163,
       "heading_context": "## CI, Affected Testing, and Release",
       "confidence": "candidate",
       "text": "changed paths\n   |\n   v\nmap to packages/contracts/ops\n   |\n   v\nreverse dependency closure\n   |\n   +--> fast affected checks\n   `--> required global/integration gates",

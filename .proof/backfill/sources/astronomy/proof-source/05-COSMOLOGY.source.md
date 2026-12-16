@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-COSMOLOGY.md or promote .proof/backfill/sources/astronomy/proof-source/05-COSMOLOGY.source.md after review"
 proof_original: "05-COSMOLOGY.md"
+proof_repair_command: "proof backfill 05-COSMOLOGY.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -559,6 +562,8 @@ How we measure cosmic distances — each rung calibrates the next:
 ---
 
 ## 10. The Hubble Tension — Current Crisis
+
+The quoted Planck Hubble constant is an inference from cosmic microwave background observations under the six-parameter spatially flat ΛCDM model. The result and its uncertainty are conditional on that model [@planckCosmologicalParameters, abstract].
 
 ```
   THE 5σ DISCREPANCY:

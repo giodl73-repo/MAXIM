@@ -58,6 +58,8 @@ STEEL HEAT TREATMENT SEQUENCE:
 
 ## Iron-Carbon Phase Diagram
 
+In the iron–cementite system, the eutectoid transformation converts austenite into ferrite and cementite [@metal-doitpoms-fec].
+
 ```
 Fe-C PHASE DIAGRAM (simplified, 0–2.1% C, 0–1000 °C):
 

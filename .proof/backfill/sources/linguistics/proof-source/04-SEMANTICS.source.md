@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SEMANTICS.md or promote .proof/backfill/sources/linguistics/proof-source/04-SEMANTICS.source.md after review"
 proof_original: "04-SEMANTICS.md"
+proof_repair_command: "proof backfill 04-SEMANTICS.md --output-source .proof/backfill/sources/linguistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -100,7 +103,10 @@ Simple and profound: meaning is given by truth conditions, not by use. This grou
 ## Part II: Compositionality — Frege's Principle
 
 **Principle of Compositionality:**
-The meaning of a complex expression is a function of the meanings of its parts and how they are syntactically combined.
+The meaning of a complex expression is determined by the meanings of its parts and
+the way they are combined. Linguists and philosophers distinguish versions of
+this principle according to what counts as structure, meaning, and context
+[@sepCompositionality].
 
 ```
 COMPOSITIONALITY IN ACTION:

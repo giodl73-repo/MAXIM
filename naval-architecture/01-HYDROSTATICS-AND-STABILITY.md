@@ -59,6 +59,8 @@ Q1 is Archimedes. Q2 is the metacenter. Get these two right and you have underst
 
 ## Layer 1: Archimedes and Vertical Equilibrium
 
+A vessel floating at rest displaces a weight of water equal to its own weight [@nav-os-buoyancy].
+
 Archimedes' principle, stated as the engineering identity that begins every design:
 
 ```

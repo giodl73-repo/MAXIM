@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/transportation/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/transportation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Transportation Systems — Landscape Overview
 
 ## The Big Picture
+
+Transportation systems move people and freight by multiple modes, including road, rail, air, and water [@transportation-source-00].
 
 Five modes move all people and freight on Earth. Each has distinct physics, economics, and geography. They compete on some corridors and complement on others.
 

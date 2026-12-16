@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-EMERGING-INTERFACES.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/10-EMERGING-INTERFACES.source.md after review"
 proof_original: "10-EMERGING-INTERFACES.md"
+proof_repair_command: "proof backfill 10-EMERGING-INTERFACES.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/10-EMERGING-INTERFACES.md
 canonical_path: human-computer-interaction/10-EMERGING-INTERFACES.md
-backsource_ids: [proof-backfill:human-computer-interaction:10-emerging-interfaces]
+backsource_ids: [proof-backfill:human-computer-interaction:10-emerging-interfaces, git-history:human-computer-interaction:10-emerging-interfaces]
 concepts: [emerging-interfaces, augmented-reality, virtual-reality, tangible-computing, ubiquitous-computing, conversational-ui, agentic-ui, brain-computer-interface, multimodal-fusion]
 root_concepts: [emerging-interfaces]
 index_roles: [guide, root-concept]
@@ -147,6 +150,8 @@ annoying — again a formative-evaluation posture (§1).
 ---
 
 ## 4. Conversational and Agentic UI — Interaction in Language
+
+The human–AI interaction guidelines recommend giving users a straightforward way to edit, refine, or recover from an incorrect system result [@amershi-human-ai-guidelines].
 
 Interaction in natural language, and delegation to software **agents**. As an *interaction paradigm*
 (the model internals — LLMs, ASR, dialogue — are `ai-engineering/`'s):

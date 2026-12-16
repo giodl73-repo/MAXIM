@@ -46,6 +46,8 @@ updated: null
 
 ## The Sequence of Events
 
+The ILO chronology dates the Rana Plaza collapse to 24 April 2013 and records the subsequent expansion of Bangladesh’s fire and structural safety efforts [@ilo-rana-plaza-chronology].
+
 ### The Day Before
 
 ```

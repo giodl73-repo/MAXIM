@@ -143,6 +143,8 @@ The Le Chatelier principle you know from equilibrium chemistry has a climate-sca
 
 ## Ocean Acidification
 
+When seawater takes up atmospheric CO₂, its pH, carbonate ion concentration, and calcium carbonate saturation state decrease [@noaa-ocean-acidification].
+
 ```
   pH CHANGE SINCE PRE-INDUSTRIAL:
   Pre-industrial ocean surface pH: ~8.18

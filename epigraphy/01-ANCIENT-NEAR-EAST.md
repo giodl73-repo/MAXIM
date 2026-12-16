@@ -205,6 +205,8 @@ SUMEROGRAMS IN AKKADIAN TEXT:
 
 ## The Behistun Inscription and Akkadian Decipherment
 
+The Bisotun inscription presents the account of Darius I in Old Persian, Elamite, and Babylonian. The parallel texts made comparison possible across the three languages [@unescoBisotun].
+
 ```
 BEHISTUN INSCRIPTION
 =====================

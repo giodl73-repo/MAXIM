@@ -4,7 +4,7 @@
   "registry_id": "maxim-aeronautics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.aeronautics.source-corpus.pebble",
+      "id": "maxim.aeronautics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,62 @@
       ],
       "edges": [
         {
-          "to": "maxim-aeronautics-source-corpus",
+          "to": "maxim.aeronautics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-aeronautics-source-corpus.json",
             "module": "aeronautics",
+            "guide": "aeronautics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.aeronautics.aerodynamics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "aeronautics",
+            "guide": "aeronautics/01-AERODYNAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.aeronautics.propulsion.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "aeronautics",
+            "guide": "aeronautics/02-PROPULSION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.aeronautics.flight-mechanics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "aeronautics",
+            "guide": "aeronautics/03-FLIGHT-MECHANICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.aeronautics.avionics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "aeronautics",
+            "guide": "aeronautics/04-AVIONICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.aeronautics.structures.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "aeronautics",
+            "guide": "aeronautics/05-STRUCTURES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +85,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "aeronautics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +108,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.source-corpus.pebble",
+          "to": "maxim.aeronautics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "aeronautics",
             "guide": "aeronautics/00-OVERVIEW.md",
@@ -91,7 +142,7 @@
       }
     },
     {
-      "id": "maxim.aeronautics.overview.pebble",
+      "id": "maxim.aeronautics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +152,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.overview.view",
+          "to": "maxim.aeronautics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "aeronautics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.aeronautics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-aeronautics-overview.json",
-            "module": "aeronautics",
+            "guide": "aeronautics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +168,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-aeronautics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +329,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.source-corpus.pebble",
+          "to": "maxim.aeronautics.aerodynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "aeronautics",
             "guide": "aeronautics/01-AERODYNAMICS.md",
@@ -320,7 +363,7 @@
       }
     },
     {
-      "id": "maxim.aeronautics.aerodynamics.pebble",
+      "id": "maxim.aeronautics.aerodynamics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +373,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.aerodynamics.view",
+          "to": "maxim.aeronautics.aerodynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "aeronautics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.aeronautics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-aeronautics-aerodynamics.json",
-            "module": "aeronautics",
+            "guide": "aeronautics/01-AERODYNAMICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +389,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-aeronautics-aerodynamics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +550,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.source-corpus.pebble",
+          "to": "maxim.aeronautics.propulsion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "aeronautics",
             "guide": "aeronautics/02-PROPULSION.md",
@@ -549,7 +584,7 @@
       }
     },
     {
-      "id": "maxim.aeronautics.propulsion.pebble",
+      "id": "maxim.aeronautics.propulsion.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +594,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.propulsion.view",
+          "to": "maxim.aeronautics.propulsion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "aeronautics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.aeronautics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-aeronautics-propulsion.json",
-            "module": "aeronautics",
+            "guide": "aeronautics/02-PROPULSION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +610,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-aeronautics-propulsion.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +771,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.source-corpus.pebble",
+          "to": "maxim.aeronautics.flight-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "aeronautics",
             "guide": "aeronautics/03-FLIGHT-MECHANICS.md",
@@ -778,7 +805,7 @@
       }
     },
     {
-      "id": "maxim.aeronautics.flight-mechanics.pebble",
+      "id": "maxim.aeronautics.flight-mechanics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +815,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.flight-mechanics.view",
+          "to": "maxim.aeronautics.flight-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "aeronautics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.aeronautics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-aeronautics-flight-mechanics.json",
-            "module": "aeronautics",
+            "guide": "aeronautics/03-FLIGHT-MECHANICS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +831,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-aeronautics-flight-mechanics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +992,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.source-corpus.pebble",
+          "to": "maxim.aeronautics.avionics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "aeronautics",
             "guide": "aeronautics/04-AVIONICS.md",
@@ -1007,7 +1026,7 @@
       }
     },
     {
-      "id": "maxim.aeronautics.avionics.pebble",
+      "id": "maxim.aeronautics.avionics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1036,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.avionics.view",
+          "to": "maxim.aeronautics.avionics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "aeronautics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.aeronautics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-aeronautics-avionics.json",
-            "module": "aeronautics",
+            "guide": "aeronautics/04-AVIONICS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1052,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-aeronautics-avionics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1213,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.source-corpus.pebble",
+          "to": "maxim.aeronautics.structures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "aeronautics",
             "guide": "aeronautics/05-STRUCTURES.md",
@@ -1236,7 +1247,7 @@
       }
     },
     {
-      "id": "maxim.aeronautics.structures.pebble",
+      "id": "maxim.aeronautics.structures.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1257,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.aeronautics.structures.view",
+          "to": "maxim.aeronautics.structures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "aeronautics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.aeronautics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-aeronautics-structures.json",
-            "module": "aeronautics",
+            "guide": "aeronautics/05-STRUCTURES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1273,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-aeronautics-structures.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

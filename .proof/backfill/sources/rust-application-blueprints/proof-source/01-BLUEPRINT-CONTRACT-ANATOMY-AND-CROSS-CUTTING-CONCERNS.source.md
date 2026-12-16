@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-BLUEPRINT-CONTRACT-ANATOMY-AND-CROSS-CUTTING-CONCERNS.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/01-BLUEPRINT-CONTRACT-ANATOMY-AND-CROSS-CUTTING-CONCERNS.source.md after review"
 proof_original: "01-BLUEPRINT-CONTRACT-ANATOMY-AND-CROSS-CUTTING-CONCERNS.md"
+proof_repair_command: "proof backfill 01-BLUEPRINT-CONTRACT-ANATOMY-AND-CROSS-CUTTING-CONCERNS.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/01-BLUEPRINT-CONTRACT-ANATOMY-AND-CROSS-CUTTING-CONCERNS.md
 canonical_path: rust-application-blueprints/01-BLUEPRINT-CONTRACT-ANATOMY-AND-CROSS-CUTTING-CONCERNS.md
-backsource_ids: [proof-backfill:rust-application-blueprints:01-blueprint-contract-anatomy]
+backsource_ids: [proof-backfill:rust-application-blueprints:01-blueprint-contract-anatomy, git-history:rust-application-blueprints:01-blueprint-contract-anatomy]
 concepts: [application contract, ports and adapters, operational semantics, configuration, observability, shutdown, rollback]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -130,6 +133,8 @@ trait defined by the application or uses explicit generic parameters is a local
 choice; the ownership direction is not.
 
 ## Cross-Cutting Concerns as Explicit Policy
+
+Use Cargo features for build-time capabilities that compose additively. Make mutually exclusive operational policies explicit in runtime configuration where the same binary must support several deployments [@cargoFeatures].
 
 | Concern | Contract question | Failure if implicit |
 |---------|-------------------|---------------------|

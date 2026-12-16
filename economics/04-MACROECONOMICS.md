@@ -73,6 +73,8 @@ KEY LEVELS:
 
 ## National Income Accounting
 
+The U.S. Bureau of Economic Analysis adds personal consumption, gross private domestic investment, government consumption and gross investment, and exports, then subtracts imports to measure GDP by expenditure [@bea-gdp-expenditures].
+
 ### GDP and Its Components
 
 ```

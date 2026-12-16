@@ -58,6 +58,8 @@ combinatorial bridge.
 
 ## The Killing Form and Semisimplicity
 
+Cartan’s criterion applies to finite-dimensional Lie algebras over fields of characteristic zero [@lie-etingof].
+
 **Definition:** The Killing form on a Lie algebra g is:
 ```
 B(X,Y) = tr(ad_X . ad_Y)

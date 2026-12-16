@@ -21,6 +21,8 @@ updated: null
 
 ## Interactive Proofs, Schnorr, SNARKs/STARKs, Garbled Circuits, Secret Sharing
 
+Zero-knowledge proofs and secure multiparty computation are among the techniques studied under privacy-enhancing cryptography [@cryptography-source-04].
+
 ---
 
 ## Big Picture: ZK and MPC Landscape

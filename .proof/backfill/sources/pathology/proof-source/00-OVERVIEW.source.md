@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/pathology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/00-OVERVIEW.md
 canonical_path: pathology/00-OVERVIEW.md
-backsource_ids: [proof-backfill:pathology:00-overview]
+backsource_ids: [proof-backfill:pathology:00-overview, git-history:pathology:00-overview]
 concepts: [discipline-map, mechanism-result-diagnosis-spine, ownership-boundaries, non-advice-contract, reading-order]
 root_concepts: [pathology]
 index_roles: [guide, root-concept]
@@ -70,6 +73,8 @@ illustrate a mechanism; the catalog is `disease/`.*
 ---
 
 ## The Big Picture: A Causal Chain From Injury to Signed Diagnosis
+
+Pathology studies disease using evidence from cells, tissues, blood, and other specimens [@pathology-source-00].
 
 Pathology is the study of **disease as a departure from normal structure and function**, and
 of **how that departure is made observable, measured, and named**. The novice mental model

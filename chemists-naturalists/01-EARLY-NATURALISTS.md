@@ -21,6 +21,8 @@ updated: null
 
 ## The Program: Ordering the Living World
 
+Linnaeus helped establish the use of two-part species names, combining the genus name with a specific epithet [@linnean-naming-nature].
+
 Natural history is the systematic observation, description, and classification of
 living things and their environments. Before the 18th century, it was encyclopedic
 but unsystematic. The figures here imposed order on the chaos of biological diversity.

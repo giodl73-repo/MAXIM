@@ -93,6 +93,8 @@ render; vision inverts it. The homogeneous-coordinate trick (below) is the same.
 
 ## Layer 2: Intrinsics — The Calibration Matrix K
 
+Zhang’s calibration method estimates camera parameters using images of a planar target viewed at several orientations. The procedure uses an initial closed-form solution followed by nonlinear refinement [@zhang-planar-calibration].
+
 `K` converts the projected point (in metric units on the image plane) into **pixel
 coordinates**. It packages five parameters that describe the camera's internal optics
 and sensor geometry.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-GLASS-CURTAIN-WALL.md or promote .proof/backfill/sources/construction-materials/proof-source/06-GLASS-CURTAIN-WALL.source.md after review"
 proof_original: "06-GLASS-CURTAIN-WALL.md"
+proof_repair_command: "proof backfill 06-GLASS-CURTAIN-WALL.md --output-source .proof/backfill/sources/construction-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -260,6 +263,8 @@ THERMAL BRIDGING IN IGU: SPACER BAR SIGNIFICANCE
 ---
 
 ## Low-e Coatings: Solar Control
+
+Low-emittance coatings can lower a window’s U-factor. Spectrally selective versions can also limit solar heat gain while retaining visible light [@doe-glazing-energy].
 
 ### Hard Coat vs Soft Coat
 

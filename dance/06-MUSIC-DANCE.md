@@ -133,6 +133,8 @@ EXAMPLE: "Frontier" (1935)
 
 ## Model 3: The Cunningham-Cage Independence Experiment
 
+Cunningham and Cage developed ways to create dance and music independently and bring them together in performance. The works could share time and space while retaining their own internal structures [@cunningham-trust-biography].
+
 The most radical separation in concert dance history -- and the most philosophically rigorous.
 
 ### The Principle

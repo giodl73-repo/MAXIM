@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SAKE-RICE-SPIRITS.md or promote .proof/backfill/sources/fermentation-spirits/proof-source/08-SAKE-RICE-SPIRITS.source.md after review"
 proof_original: "08-SAKE-RICE-SPIRITS.md"
+proof_repair_command: "proof backfill 08-SAKE-RICE-SPIRITS.md --output-source .proof/backfill/sources/fermentation-spirits/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ updated: null
 ---
 
 ## Sake: Parallel Fermentation
+
+In multiple parallel fermentation, kōji enzymes release sugars from rice starch in the mash while yeast ferments those sugars [@jss-how-sake-made].
 
 ### The Core Innovation
 

@@ -20,6 +20,8 @@ updated: null
 # Watchmaking — 03 The Pendulum Revolution
 ## Isochronism, Huygens' Clock, Temperature Compensation, and the Anchor Escapement
 
+Christiaan Huygens made a successful pendulum clock in 1656 and authorized Salomon Coster to make the clocks the following year [@watchmaking-source-03].
+
 ---
 
 ## The Big Picture

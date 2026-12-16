@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Ceylon cinnamon quills are made by drying the inner bark of *Cinnamomum verum* [@spices-source-02].
+
 ```
 +------------------------------------------------------------------+
 |              THE CINNAMON IDENTITY PROBLEM                       |

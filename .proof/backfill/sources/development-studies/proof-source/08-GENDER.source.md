@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-GENDER.md or promote .proof/backfill/sources/development-studies/proof-source/08-GENDER.source.md after review"
 proof_original: "08-GENDER.md"
+proof_repair_command: "proof backfill 08-GENDER.md --output-source .proof/backfill/sources/development-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ Gender was invisible in development theory and policy for its first four decades
 ---
 
 ## 1. Ester Boserup: The Founding Text
+
+Boserup examined how economic and social change affected women’s work, including patterns of agricultural labor across developing regions [@routledge-boserup-womans-role].
 
 *Woman's Role in Economic Development* (Ester Boserup, 1970) is the foundational text of gender and development. Written at 57, a Danish agricultural economist who had spent her career in India, she documented what no development economist had previously noticed:
 

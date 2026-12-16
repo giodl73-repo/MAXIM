@@ -112,6 +112,8 @@ Example: f(z) = e^{1/z} near z=0:
 
 ## The Residue
 
+At an isolated singularity, the residue is the coefficient of the inverse first power in the Laurent series. Integrating on a small positively oriented circle extracts that coefficient multiplied by 2πi [@dlmfComplexVariables].
+
 **Definition**: Res(f, a) = c_{-1} = the coefficient of (z−a)^{-1} in the Laurent series of f at a.
 
 **Why it matters**: The integral of (z−a)^n around a small circle is 0 for n ≠ −1 and 2πi for n = −1. So only the c_{-1} term contributes to the contour integral:

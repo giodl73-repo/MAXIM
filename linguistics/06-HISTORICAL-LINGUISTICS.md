@@ -104,7 +104,10 @@ NEOGRAMMARIAN HYPOTHESIS:
 
 ## Part III: Grimm's Law — The Germanic Consonant Shift
 
-Jacob Grimm (1822) — the most famous sound law in historical linguistics.
+Use Grimm's Law as an example of regular sound correspondence. The comparative
+method looks for repeated correspondences across proposed cognates, then
+checks whether the changes explain their distribution
+[@mitHistoricalLinguistics, pp. 32, 43].
 
 ```
 PROTO-INDO-EUROPEAN (PIE) → PROTO-GERMANIC CONSONANT SHIFT

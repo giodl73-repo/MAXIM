@@ -144,6 +144,11 @@ PRACTICAL:
 
 ## Making a Test Strip and Print
 
+Test strips compare several exposure times while keeping enlarger and paper
+settings fixed. Judge the processed strip under viewing light and use the
+step that gives the desired tone as the starting point for the full print
+[@ilfordFirstPrint].
+
 ```
 PRINT WORKFLOW:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-INTERPOLATION.md or promote .proof/backfill/sources/numerical-methods/proof-source/04-INTERPOLATION.source.md after review"
 proof_original: "04-INTERPOLATION.md"
+proof_repair_command: "proof backfill 04-INTERPOLATION.md --output-source .proof/backfill/sources/numerical-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -103,6 +106,8 @@ Interpolation constructs a function passing through given data points. Approxima
 ---
 
 ## Runge's Phenomenon — Why High-Degree Polynomials Fail
+
+Increasing polynomial degree on equally spaced nodes can make endpoint errors worse even for a smooth function. Clustering nodes near the endpoints, as Chebyshev nodes do, addresses this interpolation instability [@driscollBraunNumerical, ch. 9].
 
 A critical warning: high-degree polynomial interpolation on equally-spaced nodes can oscillate wildly near the endpoints.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DIGITAL-PRESERVATION.md or promote .proof/backfill/sources/oral-tradition/proof-source/09-DIGITAL-PRESERVATION.source.md after review"
 proof_original: "09-DIGITAL-PRESERVATION.md"
+proof_repair_command: "proof backfill 09-DIGITAL-PRESERVATION.md --output-source .proof/backfill/sources/oral-tradition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ DIGITAL PRESERVATION LANDSCAPE FOR ORAL TRADITION
 ---
 
 ## Recording Standards
+
+IASA recommends recording archival field audio as linear PCM, with at least a 48 kHz sampling rate and 24-bit resolution [@oral-iasa-recording].
 
 ```
 ARCHIVAL AUDIO STANDARDS

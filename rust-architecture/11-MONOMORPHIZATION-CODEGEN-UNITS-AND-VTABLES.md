@@ -103,6 +103,8 @@ instances that survive collection and partitioning.
 
 ## Mono Item Collection
 
+The collector identifies concrete items that need machine code. The compiler partitions the collected items into codegen units [@rustcMonomorphization].
+
 After MIR exists, rustc collects the concrete work items that require code or
 metadata. A central unit is an `Instance`: roughly a `DefId` plus concrete
 substitutions, after trait selection and normalization have made the callable

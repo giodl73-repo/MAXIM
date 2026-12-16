@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The establishment of the International Olympic Committee in 1894 and the Athens Games in 1896 helped create an enduring international structure for athletic competition [@sports-history-source-00].
+
 ```
 :------------------------------------------------------------------:
 |                    SPORT AS HUMAN ACTIVITY                        |

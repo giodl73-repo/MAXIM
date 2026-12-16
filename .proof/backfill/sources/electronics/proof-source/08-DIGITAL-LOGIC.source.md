@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-DIGITAL-LOGIC.md or promote .proof/backfill/sources/electronics/proof-source/08-DIGITAL-LOGIC.source.md after review"
 proof_original: "08-DIGITAL-LOGIC.md"
+proof_repair_command: "proof backfill 08-DIGITAL-LOGIC.md --output-source .proof/backfill/sources/electronics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -98,6 +101,8 @@ Every valid equation in Boolean algebra remains valid when AND ↔ OR and 0 ↔ 
 ---
 
 ## 2. Logic Gate Implementations
+
+A CMOS inverter uses complementary pull-up and pull-down transistors to drive the output toward opposite supply rails as the input changes [@mit-circuits-lecture-notes].
 
 ### Gate Symbol Summary
 

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Financial statements answer related questions. The balance sheet shows a
+position at a date, while the income and cash flow statements describe
+activity over a period [@secFinancialStatementGuide].
+
 Accounting is a **formal system for recording economic events and producing a periodic,
 auditable summary of them**. Strip away the vocabulary and it is a ledger with one
 invariant — `Assets = Liabilities + Equity` — that must hold after *every* mutation. Every
@@ -69,7 +73,7 @@ The single biggest orientation point: accounting splits by *who reads the output
 ```
                           ACCOUNTING
                               |
-            +-----------------+------------------+
+            <-----------------+------------------>
             |                                    |
             v                                    v
    +------------------+                +------------------+

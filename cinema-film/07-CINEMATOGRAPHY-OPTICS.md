@@ -114,6 +114,8 @@ SPECIFIC LENS USE:
 
 ## Aperture and Depth of Field
 
+Depth of field is the range of distances that appear acceptably sharp. The plane of focus can stay fixed while this range changes, which lets the cinematographer control how much of a scene stays readable around the subject [@yale-film-cinematography, section 1].
+
 Aperture controls two things simultaneously: light level and depth of field. These cannot be separated.
 
 ```

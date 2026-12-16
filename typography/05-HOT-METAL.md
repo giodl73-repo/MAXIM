@@ -111,6 +111,8 @@ ECONOMICS:
 
 ## Linotype: The Line-Casting Revolution
 
+The Linotype assembled and justified a row of matrices, then cast their impressions as a single metal line called a slug [@asmeLinotype].
+
 Ottmar Mergenthaler (1854–1899), a German-American watchmaker and mechanic, developed the Linotype through a decade of iteration. The first commercial installation was at the New York Tribune on July 3, 1886.
 
 ```

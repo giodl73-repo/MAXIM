@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-FFI-NATIVE-LIBRARIES-KERNELS-AND-SANDBOX-BOUNDARIES.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/09-FFI-NATIVE-LIBRARIES-KERNELS-AND-SANDBOX-BOUNDARIES.source.md after review"
 proof_original: "09-FFI-NATIVE-LIBRARIES-KERNELS-AND-SANDBOX-BOUNDARIES.md"
+proof_repair_command: "proof backfill 09-FFI-NATIVE-LIBRARIES-KERNELS-AND-SANDBOX-BOUNDARIES.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/09-FFI-NATIVE-LIBRARIES-KERNELS-AND-SANDBOX-BOUNDARIES.md
 canonical_path: rust-security-assurance/09-FFI-NATIVE-LIBRARIES-KERNELS-AND-SANDBOX-BOUNDARIES.md
-backsource_ids: [proof-backfill:rust-security-assurance:09-ffi-native-libraries-kernels-and-sandbox-boundaries]
+backsource_ids: [proof-backfill:rust-security-assurance:09-ffi-native-libraries-kernels-and-sandbox-boundaries, git-history:rust-security-assurance:09-ffi-native-libraries-kernels-and-sandbox-boundaries]
 concepts: [ffi, native libraries, kernels, sandboxing, abi, containment]
 root_concepts: [ffi security]
 index_roles: [guide, root-concept]
@@ -53,6 +56,8 @@ Containment reduces consequence; it does not retroactively make an invalid FFI
 contract sound.
 
 ## Specify the ABI Contract
+
+Document ownership, destruction, and unwinding rules alongside the native types and calling convention. For calls that may unwind across the boundary, choose the ABI according to the language contract [@rustNomiconFfi].
 
 | Contract | Questions |
 |----------|-----------|

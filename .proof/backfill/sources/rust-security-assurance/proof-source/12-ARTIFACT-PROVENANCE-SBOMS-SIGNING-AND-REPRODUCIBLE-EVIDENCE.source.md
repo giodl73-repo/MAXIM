@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-ARTIFACT-PROVENANCE-SBOMS-SIGNING-AND-REPRODUCIBLE-EVIDENCE.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/12-ARTIFACT-PROVENANCE-SBOMS-SIGNING-AND-REPRODUCIBLE-EVIDENCE.source.md after review"
 proof_original: "12-ARTIFACT-PROVENANCE-SBOMS-SIGNING-AND-REPRODUCIBLE-EVIDENCE.md"
+proof_repair_command: "proof backfill 12-ARTIFACT-PROVENANCE-SBOMS-SIGNING-AND-REPRODUCIBLE-EVIDENCE.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/12-ARTIFACT-PROVENANCE-SBOMS-SIGNING-AND-REPRODUCIBLE-EVIDENCE.md
 canonical_path: rust-security-assurance/12-ARTIFACT-PROVENANCE-SBOMS-SIGNING-AND-REPRODUCIBLE-EVIDENCE.md
-backsource_ids: [proof-backfill:rust-security-assurance:12-artifact-provenance-sboms-signing-and-reproducible-evidence]
+backsource_ids: [proof-backfill:rust-security-assurance:12-artifact-provenance-sboms-signing-and-reproducible-evidence, git-history:rust-security-assurance:12-artifact-provenance-sboms-signing-and-reproducible-evidence]
 concepts: [provenance, SBOM, signing, reproducible builds, artifact evidence]
 root_concepts: [artifact provenance]
 index_roles: [guide, root-concept]
@@ -54,6 +57,8 @@ Signing unknown or weakly described bytes only makes their origin easier to
 attribute.
 
 ## Distinguish the Evidence Types
+
+SLSA build provenance describes how an artifact was produced and identifies it in the statement's subject. Verify that subject against the artifact being reviewed before relying on its build details [@slsaProvenance11].
 
 | Artifact | Answers | Does not answer |
 |----------|---------|-----------------|

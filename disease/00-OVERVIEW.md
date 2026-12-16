@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Disease Classification
 
+Infectious disease is one broad category of illness and includes infections caused by bacteria, viruses, fungi, and parasites [@disease-source-00].
+
 ```
 DISEASE
 ┌───────────────────────────────────────────────────────────────────┐

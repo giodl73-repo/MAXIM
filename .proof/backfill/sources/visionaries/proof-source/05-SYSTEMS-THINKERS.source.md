@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SYSTEMS-THINKERS.md or promote .proof/backfill/sources/visionaries/proof-source/05-SYSTEMS-THINKERS.source.md after review"
 proof_original: "05-SYSTEMS-THINKERS.md"
+proof_repair_command: "proof backfill 05-SYSTEMS-THINKERS.md --output-source .proof/backfill/sources/visionaries/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Systems Thinkers: Wiener, Von Bertalanffy, Forrester, Beer
 
 ## The Big Picture — Why This File Matters to You
+
+Jay Forrester developed system dynamics to model industrial processes over time, and the approach later spread to urban, environmental, and social questions [@visionaries-source-05].
 
 ```
   SYSTEMS THINKING AND SOFTWARE ENGINEERING LEADERSHIP

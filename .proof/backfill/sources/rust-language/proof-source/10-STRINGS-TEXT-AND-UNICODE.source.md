@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-STRINGS-TEXT-AND-UNICODE.md or promote .proof/backfill/sources/rust-language/proof-source/10-STRINGS-TEXT-AND-UNICODE.source.md after review"
 proof_original: "10-STRINGS-TEXT-AND-UNICODE.md"
+proof_repair_command: "proof backfill 10-STRINGS-TEXT-AND-UNICODE.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/10-STRINGS-TEXT-AND-UNICODE.md
 canonical_path: rust-language/10-STRINGS-TEXT-AND-UNICODE.md
-backsource_ids: [proof-backfill:rust-language:10-strings-text-and-unicode]
+backsource_ids: [proof-backfill:rust-language:10-strings-text-and-unicode, git-history:rust-language:10-strings-text-and-unicode]
 concepts: [String, str, UTF-8, char, grapheme, formatting, OsString, Path, bytes, encoding]
 root_concepts: [strings]
 index_roles: [guide]
@@ -84,6 +87,8 @@ is the tool when a function *usually* returns a borrowed slice but *sometimes*
 must allocate a modified copy.
 
 ## Why You Cannot Index a String
+
+A byte range used to slice a `str` must start and end at UTF-8 code point boundaries. Use `get` when the offsets may be invalid and you want an `Option` [@rustStdStr].
 
 `s[3]` does not compile. Two reasons: (1) UTF-8 is variable-width, so byte offset
 3 might land in the middle of a multi-byte character, and (2) integer indexing

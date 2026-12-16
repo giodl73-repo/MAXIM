@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CASE-STUDIES.md or promote .proof/backfill/sources/systems-engineering/proof-source/09-CASE-STUDIES.source.md after review"
 proof_original: "09-CASE-STUDIES.md"
+proof_repair_command: "proof backfill 09-CASE-STUDIES.md --output-source .proof/backfill/sources/systems-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Case Studies: Aerospace, Defense, and Software
 
 ## The Big Picture
+
+In the Mars Climate Orbiter mishap, ground software supplied values in pound-force seconds where the interface specification called for newton-seconds [@systems-engineering-source-09].
 
 SE failures and successes teach the discipline's most durable lessons. These cases span aerospace failures, software disasters, and successful complex system deliveries. Each illustrates specific SE principles with real consequences.
 

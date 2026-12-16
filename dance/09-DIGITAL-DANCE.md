@@ -44,6 +44,8 @@ Digital technology has transformed dance in three separate ways: documentation (
 
 ## Motion Capture: The Technical System
 
+In Cunningham’s *BIPED*, collaborators used captured dance movement to make digital animations that were projected onto a scrim in front of the live performers [@cunningham-trust-biped].
+
 Motion capture (MoCap) converts physical movement into digital 3D coordinate data. Understanding its mechanics is necessary for understanding what it can and cannot tell you about dance.
 
 ### Optical MoCap Systems

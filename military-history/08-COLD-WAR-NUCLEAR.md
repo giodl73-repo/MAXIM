@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Cold War Military Architecture
 
+In October 1962, President Kennedy publicly addressed the Soviet arms buildup in Cuba during the Cuban Missile Crisis [@military-history-source-08].
+
 ```
 +------------------------------------------------------------------+
 |               COLD WAR MILITARY ARCHITECTURE                     |

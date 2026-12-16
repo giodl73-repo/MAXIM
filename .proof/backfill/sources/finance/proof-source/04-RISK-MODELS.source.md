@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-RISK-MODELS.md or promote .proof/backfill/sources/finance/proof-source/04-RISK-MODELS.source.md after review"
 proof_original: "04-RISK-MODELS.md"
+proof_repair_command: "proof backfill 04-RISK-MODELS.md --output-source .proof/backfill/sources/finance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ financial crisis exposed massive failures in every layer of this framework.
 ---
 
 ## Value at Risk (VaR)
+
+Value at Risk specifies a loss threshold for a chosen time horizon and confidence level. Expected shortfall summarizes the average size of losses in the tail [@bis-market-risk-tail-measures].
 
 The most widely used single risk metric (and widely criticized):
 

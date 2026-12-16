@@ -106,6 +106,8 @@ method from measurement to analysis.
 
 ## WCET — Worst-Case Execution Time
 
+The Linux deadline scheduling documentation treats worst-case execution time, relative deadline, and period or minimum interarrival time as separate task parameters [@linux-deadline-scheduling].
+
 WCET is the longest time a piece of code can *ever* take to run, over all
 inputs and all hardware states. It is the C_i that fed the rate-monotonic math
 in `04`. Crucially, WCET is **not** the measured maximum — measurement can miss

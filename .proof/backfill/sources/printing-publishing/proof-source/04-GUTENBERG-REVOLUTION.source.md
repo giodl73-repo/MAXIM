@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-GUTENBERG-REVOLUTION.md or promote .proof/backfill/sources/printing-publishing/proof-source/04-GUTENBERG-REVOLUTION.source.md after review"
 proof_original: "04-GUTENBERG-REVOLUTION.md"
+proof_repair_command: "proof backfill 04-GUTENBERG-REVOLUTION.md --output-source .proof/backfill/sources/printing-publishing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Gutenberg Revolution: Press Mechanics, Oil-Based Ink, Type Metal Alloy, the 42-Line Bible
 
 ## The Big Picture
+
+The Gutenberg Bible was completed in Mainz in the mid-1450s using movable metal type [@print-loc-gutenberg].
 
 Johannes Gutenberg (c. 1400-1468) didn't invent a single thing. He assembled a system from existing technologies and created the first viable mechanical printing platform. The genius was systems integration, not invention — the same reason the iPhone wasn't technically novel but was transformative.
 

@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 99,
+      "line": 101,
       "heading_context": "## The Measure-Theoretic Foundation",
       "confidence": "candidate",
       "text": "  MEASURE THEORY                    PROBABILITY THEORY\n  (from analysis)                   (Kolmogorov)\n  +-----------------------+         +-----------------------+\n  | Measurable space      |  maps   | Probability space     |\n  | (Omega, F)            | ------> | (Omega, F, P)         |\n  |                       |   to    |                       |\n  | Measure mu: F->[0,inf)|         | Measure P: F -> [0,1] |\n  | (total mass arbitrary)|         | (total mass = 1)      |\n  +-----------------------+         +-----------------------+\n           |                                  |\n           v                                  v\n  Measurable function               Random variable\n  f: Omega -> R                     X: Omega -> R  (same thing)\n           |                                  |\n           v                                  v\n  Integral f dmu (Lebesgue)         E[X] = Integral X dP",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 167,
+      "line": 169,
       "heading_context": "## Key Connections to Other Library Directories",
       "confidence": "candidate",
       "text": "  information-theory/\n    Entropy H(X) = -E[log P(X)]         (probability + logarithm)\n    KL divergence D_KL(P||Q)            (covered deeply in 09)\n    Mutual information I(X;Y)           (bridge between the two)\n\n  mathematics/\n    Measure theory                      (foundation for 01)\n    Real analysis                       (needed for LLN proofs)\n    Linear algebra                      (regression in 07)\n    Topology                            (needed for 09's manifold)\n\n  data-science/\n    Distributions appear in ML          (Gaussian, categorical)\n    MLE is how most ML models train     (01 -> 05 -> data-science)\n    Bayesian networks, variational AE   (06 -> data-science)\n    SGD convergence relies on LLN/CLT   (03 -> data-science)\n\n  physics/\n    Statistical mechanics               (entropy, partition functions)\n    Quantum probability                 (density matrices)\n    Stochastic ODEs / Langevin          (04 -> physics)",

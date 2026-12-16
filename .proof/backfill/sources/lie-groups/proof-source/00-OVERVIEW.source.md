@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/lie-groups/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/lie-groups/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Lie Groups — Landscape and Directory Map
 
 ## The Big Picture
+
+A Lie group is a smooth manifold with smooth multiplication and inversion [@lie-etingof].
 
 A Lie group is a group that is also a smooth manifold — algebraic structure and geometric structure
 fused into one object. The multiplication and inversion maps are smooth. This fusion is the entire

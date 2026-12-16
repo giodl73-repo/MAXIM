@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/cognitive-science/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/cognitive-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ Cognitive science is a deliberately multi-disciplinary field. No single parent d
 ---
 
 ## Marr's Three Levels (The Organizing Framework)
+
+Marr distinguished the goal of a computation, the representations and algorithm that accomplish it, and the physical implementation that realizes them [@marr1982-vision, chapter 1].
 
 David Marr (1982, "Vision") gave the field its methodological backbone. *Every* cognitive system can be analyzed at three levels:
 

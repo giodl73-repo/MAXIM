@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/evolutionary-biology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/evolutionary-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Evolutionary Biology — Landscape and Taxonomy
 
 ## The Big Picture
+
+Populations evolve over generations when inherited traits change in frequency. Individuals can develop or acclimate during their lifetimes [@openstaxEvolutionMechanisms].
 
 Evolution is the unifying theory of all biology. Every module in this directory maps to
 one axis of the full framework:

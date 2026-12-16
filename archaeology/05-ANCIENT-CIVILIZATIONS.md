@@ -83,6 +83,8 @@ MODELS OF STATE FORMATION:
 
 ## Mesopotamia: City-States to Empire
 
+A surviving cuneiform tablet recording quantities of malt and barley groats gives a concrete example of writing used in Mesopotamian administration [@metCuneiformBarley].
+
 ```
 TIMELINE:
   5500–3500 BC:  Ubaid period; temple mounds; emerging hierarchy

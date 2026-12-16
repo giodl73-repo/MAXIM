@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-INFORMATION-THEORETIC.md or promote .proof/backfill/sources/machine-learning-theory/proof-source/08-INFORMATION-THEORETIC.source.md after review"
 proof_original: "08-INFORMATION-THEORETIC.md"
+proof_repair_command: "proof backfill 08-INFORMATION-THEORETIC.md --output-source .proof/backfill/sources/machine-learning-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ Information-theoretic approaches to generalization bounds use mutual information
 ---
 
 ## Bridge: Classical Information Theory → Generalization Bounds
+
+Under the paper's sub-Gaussian loss assumption, Xu and Raginsky bound the expected generalization gap using mutual information between the training sample and the learned hypothesis [@mlt-xu-raginsky].
 
 The information-theoretic generalization framework is Shannon's toolbox applied to learning. The translations are direct:
 

@@ -61,6 +61,8 @@ social outcome, what rules should we impose so that rational agents produce that
 
 ## The Revelation Principle
 
+For dominant-strategy implementation, a direct mechanism can take reported types and simulate the corresponding dominant strategies in the original mechanism. Truthful reporting then reproduces the original outcome in dominant strategies [@roughgardenMechanismDesign, lecture 4].
+
 This is the foundational simplification theorem of mechanism design.
 
 **Direct revelation mechanism**: Mᵢ = Θᵢ (agents report their types directly) with

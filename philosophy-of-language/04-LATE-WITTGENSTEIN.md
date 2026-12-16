@@ -57,6 +57,8 @@ The core reversal: where the Tractatus sought the hidden logical structure benea
 
 ## Language Games (Sprachspiele)
 
+The later Wittgenstein uses language games to illustrate how speaking is interwoven with activities and forms of life [@phillang-sep-wittgenstein].
+
 The central concept of the Investigations.
 
 ### What a Language Game Is

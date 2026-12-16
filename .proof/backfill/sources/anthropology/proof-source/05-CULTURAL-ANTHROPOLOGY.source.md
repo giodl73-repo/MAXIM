@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CULTURAL-ANTHROPOLOGY.md or promote .proof/backfill/sources/anthropology/proof-source/05-CULTURAL-ANTHROPOLOGY.source.md after review"
 proof_original: "05-CULTURAL-ANTHROPOLOGY.md"
+proof_repair_command: "proof backfill 05-CULTURAL-ANTHROPOLOGY.md --output-source .proof/backfill/sources/anthropology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Cultural Anthropology
 
 ## The Big Picture
+
+Participant observation involves taking part in activities while observing
+them. Interviews offer another way to learn how participants explain what
+they do [@openstaxParticipantObservation, §2.4].
 
 ```
 +------------------------------------------------------------------+

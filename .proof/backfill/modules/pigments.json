@@ -40,9 +40,10 @@
       "pigments/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-pigments-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-pigments-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-pigments-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-pigments-source-corpus.mdport.json",
+    "mdport_pack_sections": 169,
     "guide_packs": [
       ".mdport/packs/maxim-pigments-overview.mdport.json",
       ".mdport/packs/maxim-pigments-prehistoric-earth.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-pigments-modern-synthetic.mdport.json",
       ".mdport/packs/maxim-pigments-conservation.mdport.json"
     ],
+    "guide_pack_sections": {
+      "pigments/00-OVERVIEW.md": 13,
+      "pigments/01-PREHISTORIC-EARTH.md": 15,
+      "pigments/02-ANCIENT-SYNTHETIC.md": 11,
+      "pigments/03-PURPLE-RED-LUXURY.md": 17,
+      "pigments/04-BLUE-RARITY.md": 14,
+      "pigments/05-LEAD-PIGMENTS.md": 16,
+      "pigments/06-ORGANIC-DYES-MORDANTS.md": 15,
+      "pigments/07-PRUSSIAN-BLUE-ERA.md": 14,
+      "pigments/08-IMPRESSIONIST-REVOLUTION.md": 14,
+      "pigments/09-MODERN-SYNTHETIC.md": 20,
+      "pigments/10-CONSERVATION.md": 20
+    },
     "fletch_registry": ".fletch/registries/maxim-pigments-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

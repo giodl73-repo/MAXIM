@@ -44,6 +44,8 @@ Mars is the most studied planet besides Earth, yet also the most surprising: ove
 
 ## Geological Timescale
 
+The USGS global geologic map of Mars distinguishes Noachian, Hesperian, and Amazonian units to organize the planet’s geologic history [@planet-usgs-mars].
+
 Mars has no confirmed rock record with absolute ages (no sample return yet). Ages are estimated from crater densities tied to the lunar calibration curve.
 
 ```

@@ -39,9 +39,10 @@
       "radio-television/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-radio-television-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-radio-television-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-radio-television-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-radio-television-source-corpus.mdport.json",
+    "mdport_pack_sections": 95,
     "guide_packs": [
       ".mdport/packs/maxim-radio-television-overview.mdport.json",
       ".mdport/packs/maxim-radio-television-radio-physics.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-radio-television-spectrum-management.mdport.json",
       ".mdport/packs/maxim-radio-television-streaming-transition.mdport.json"
     ],
+    "guide_pack_sections": {
+      "radio-television/00-OVERVIEW.md": 7,
+      "radio-television/01-RADIO-PHYSICS.md": 9,
+      "radio-television/02-EARLY-RADIO.md": 11,
+      "radio-television/03-BROADCASTING-REGULATION.md": 10,
+      "radio-television/04-RADIO-GOLDEN-AGE.md": 10,
+      "radio-television/05-TELEVISION-TECHNOLOGY.md": 11,
+      "radio-television/06-NETWORK-ERA.md": 9,
+      "radio-television/07-CABLE-SATELLITE.md": 9,
+      "radio-television/08-SPECTRUM-MANAGEMENT.md": 9,
+      "radio-television/09-STREAMING-TRANSITION.md": 10
+    },
     "fletch_registry": ".fletch/registries/maxim-radio-television-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

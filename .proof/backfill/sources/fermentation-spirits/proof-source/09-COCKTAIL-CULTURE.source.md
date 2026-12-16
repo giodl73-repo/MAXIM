@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-COCKTAIL-CULTURE.md or promote .proof/backfill/sources/fermentation-spirits/proof-source/09-COCKTAIL-CULTURE.source.md after review"
 proof_original: "09-COCKTAIL-CULTURE.md"
+proof_repair_command: "proof backfill 09-COCKTAIL-CULTURE.md --output-source .proof/backfill/sources/fermentation-spirits/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -49,6 +52,8 @@ updated: null
 ---
 
 ## Pre-Cocktail Era: Punch Culture
+
+Surviving punch bowls and serving vessels document the communal role of punch in eighteenth-century American drinking culture [@met-american-punch-vessels].
 
 ### The 17th-18th Century Punch Bowl
 

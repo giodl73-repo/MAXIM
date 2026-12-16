@@ -80,6 +80,8 @@ Elements of order 6 (= p-1): {3, 5} — these are the primitive roots.
 
 ## Primitive Roots
 
+A primitive root generates the entire multiplicative group of units. When this group is cyclic, its generators are precisely the powers of any fixed generator with exponents coprime to the group order [@steinElementaryNumberTheory].
+
 ```
 DEFINITION: g is a primitive root mod p if ord_p(g) = p-1.
   Equivalently: the powers g⁰, g¹, ..., g^{p-2} are a permutation of {1,...,p-1}.

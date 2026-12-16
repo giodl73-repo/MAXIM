@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 105,
+      "line": 107,
       "heading_context": "## Approximation — How Close Can Polynomial Time Get?",
       "confidence": "candidate",
       "text": "  THE 2-APPROXIMATION FOR VERTEX COVER (clean, and worth knowing):\n    find a MAXIMAL matching M (greedily). Output BOTH endpoints of every M-edge.\n      - it's a cover: any uncovered edge could extend M, contradicting maximality\n      - it's <= 2*OPT: OPT must include >= 1 endpoint of each matched edge,\n        and the matched edges are disjoint, so OPT >= |M|; we output 2|M|.\n\n  CHRISTOFIDES FOR METRIC TSP (1.5-approx; requires triangle inequality):\n    1. build an MST (04)              2. min-weight matching on ODD-degree MST vertices\n    3. Eulerian circuit on MST+matching   4. shortcut repeats (triangle ineq. ensures\n                                             shortcutting never increases cost)\n    => tour <= 1.5 * OPT",

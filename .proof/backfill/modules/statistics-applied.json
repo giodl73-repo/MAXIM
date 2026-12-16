@@ -35,9 +35,10 @@
       "statistics-applied/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-statistics-applied-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-statistics-applied-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-statistics-applied-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-statistics-applied-source-corpus.mdport.json",
+    "mdport_pack_sections": 83,
     "guide_packs": [
       ".mdport/packs/maxim-statistics-applied-overview.mdport.json",
       ".mdport/packs/maxim-statistics-applied-experimental-design.mdport.json",
@@ -46,6 +47,14 @@
       ".mdport/packs/maxim-statistics-applied-bayesian-practice.mdport.json",
       ".mdport/packs/maxim-statistics-applied-reliability-spc.mdport.json"
     ],
+    "guide_pack_sections": {
+      "statistics-applied/00-OVERVIEW.md": 10,
+      "statistics-applied/01-EXPERIMENTAL-DESIGN.md": 14,
+      "statistics-applied/02-AB-TESTING.md": 16,
+      "statistics-applied/03-QUASI-EXPERIMENTAL.md": 12,
+      "statistics-applied/04-BAYESIAN-PRACTICE.md": 16,
+      "statistics-applied/05-RELIABILITY-SPC.md": 15
+    },
     "fletch_registry": ".fletch/registries/maxim-statistics-applied-source-corpus.json"
   },
   "source_custody": {
@@ -54,7 +63,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 6 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 6 guides; Git provenance is recorded for 6 guides and pending for 0.",
+      "All 6 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -125,7 +135,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

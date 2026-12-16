@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RHYTHM-METER.md or promote .proof/backfill/sources/music-theory/proof-source/03-RHYTHM-METER.source.md after review"
 proof_original: "03-RHYTHM-METER.md"
+proof_repair_command: "proof backfill 03-RHYTHM-METER.md --output-source .proof/backfill/sources/music-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ TEMPO (BPM)
 ---
 
 ## Simple vs Compound Meter
+
+In compound meter, each beat divides into three equal parts. In simple meter, each beat divides into two [@music-omt-compound].
 
 ### Reading Time Signatures
 

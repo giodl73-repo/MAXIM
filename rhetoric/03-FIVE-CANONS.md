@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The five traditional canons are invention, arrangement, style, memory, and delivery [@rhetoric-source-03].
+
 The five canons are the organizational framework of the complete rhetorical task: from finding what to say (inventio) through delivering it effectively (actio). They originated in Roman rhetoric (Cicero's De Inventione, the Rhetorica ad Herennium) and remained the curriculum of rhetoric for 1,500 years. Each canon is a distinct dimension of the communication challenge.
 
 ```

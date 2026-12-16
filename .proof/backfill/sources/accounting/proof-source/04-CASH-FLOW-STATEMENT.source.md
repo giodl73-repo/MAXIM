@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CASH-FLOW-STATEMENT.md or promote .proof/backfill/sources/accounting/proof-source/04-CASH-FLOW-STATEMENT.source.md after review"
 proof_original: "04-CASH-FLOW-STATEMENT.md"
+proof_repair_command: "proof backfill 04-CASH-FLOW-STATEMENT.md --output-source .proof/backfill/sources/accounting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # The Cash Flow Statement — Following the Money
 
 ## The Big Picture
+
+The statement groups cash receipts and payments into operating, investing,
+and financing activities. Those categories explain how the cash balance
+changed over the reporting period [@secFinancialStatementGuide, Cash Flow Statements].
 
 The income statement is computed on accruals (file 05), so net income is *not* cash. The cash
 flow statement (CFS) exists to **reconcile accrual profit to the actual movement of cash**
@@ -69,7 +76,7 @@ the spend on the future; financing is dealings with lenders and owners.
 ```
                         ALL CASH MOVEMENTS
                                |
-        +----------------------+----------------------+
+        <----------------------+---------------------->
         |                      |                      |
         v                      v                      v
    +-----------+         +-----------+         +-----------+

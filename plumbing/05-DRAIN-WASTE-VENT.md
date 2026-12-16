@@ -21,6 +21,8 @@ updated: null
 
 ## Gravity, Traps, P-Traps, Vent Stacks, AAVs
 
+Venting allows air to enter or leave the drainage system, limiting pressure differences that could disrupt a fixture trap's water seal [@plumbing-source-05].
+
 ## The Big Picture
 
 ```

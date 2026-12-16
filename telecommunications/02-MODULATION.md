@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In amplitude modulation, the message changes the amplitude of a carrier wave [@telecommunications-source-02].
+
 Modulation encodes information onto a carrier wave. Choose modulation based on
 the channel's SNR, available bandwidth, and required robustness.
 

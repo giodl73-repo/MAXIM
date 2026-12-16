@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+NASA's Commercial Orbital Transportation Services program helped private firms develop transportation services for low Earth orbit [@space-exploration-source-08].
+
 The space economy has undergone a structural transition since ~2010. Prior paradigm: government agencies as primary operators, contractors building cost-plus hardware at government direction. New paradigm: commercial operators as primary customers and operators, government as anchor tenant and regulator. The driver is cost reduction through competition and reusability — launch costs dropped roughly 10× in 15 years.
 
 ```

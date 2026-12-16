@@ -64,6 +64,8 @@ EXECUTION ≠ STRATEGY:
 
 ## Porter's Five Forces
 
+Porter’s framework considers rivalry, entry, substitutes, and the bargaining power of buyers and suppliers when analyzing industry profitability [@ob-porter-forces].
+
 ```
 PORTER'S FIVE FORCES (Michael Porter, 1979/1980)
 ==================================================

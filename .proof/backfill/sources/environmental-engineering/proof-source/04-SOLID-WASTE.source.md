@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SOLID-WASTE.md or promote .proof/backfill/sources/environmental-engineering/proof-source/04-SOLID-WASTE.source.md after review"
 proof_original: "04-SOLID-WASTE.md"
+proof_repair_command: "proof backfill 04-SOLID-WASTE.md --output-source .proof/backfill/sources/environmental-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Solid Waste Management
 
 ## The Big Picture
+
+EPA ranks source reduction and reuse above recycling and composting, energy recovery, and treatment and disposal in its hierarchy for nonhazardous materials [@epa-waste-management-hierarchy].
 
 Solid waste management is a hierarchy: prevention first, disposal last. The engineering
 challenge is designing systems that divert material from landfills while remaining

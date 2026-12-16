@@ -57,6 +57,8 @@ Fingerspelling (using handshapes to spell words letter-by-letter) is a **subset*
 
 ## American Manual Alphabet (Fingerspelling)
 
+Fingerspelling is part of ASL vocabulary. Gallaudet linguists describe how a fingerspelled name can function as a sign name, particularly for short names [@gallaudet-name-fingerspelling].
+
 ASL fingerspelling uses 26 handshapes. Each is described below with an ASCII approximation and key description:
 
 ### Position Key for ASCII Diagrams

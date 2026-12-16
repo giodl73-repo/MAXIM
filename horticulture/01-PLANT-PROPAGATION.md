@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Cuttings begin as detached plant material. In layering, the shoot develops roots while it is still attached to the parent [@ncsu-plant-propagation].
+
 Plant propagation is the process of creating new plants from existing ones. Every method involves a fundamental trade-off between genetic diversity and clonal fidelity:
 
 ```

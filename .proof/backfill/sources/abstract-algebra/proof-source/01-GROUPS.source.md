@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-GROUPS.md or promote .proof/backfill/sources/abstract-algebra/proof-source/01-GROUPS.source.md after review"
 proof_original: "01-GROUPS.md"
+proof_repair_command: "proof backfill 01-GROUPS.md --output-source .proof/backfill/sources/abstract-algebra/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -221,6 +224,8 @@ SUBGROUPS OF S_n:
 ---
 
 ## Lagrange's Theorem and Cosets
+
+In a finite group, every left coset of a subgroup has the same size as the subgroup. Since the cosets partition the group, the subgroup order divides the group order [@judsonAbstractAlgebra, ch. 6].
 
 ```
 LEFT COSET of H in G: aH = {ah : h ∈ H}.

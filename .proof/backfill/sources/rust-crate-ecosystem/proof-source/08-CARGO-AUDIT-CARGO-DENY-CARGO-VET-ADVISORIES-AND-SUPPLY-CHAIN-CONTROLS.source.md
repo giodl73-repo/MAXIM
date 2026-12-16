@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CARGO-AUDIT-CARGO-DENY-CARGO-VET-ADVISORIES-AND-SUPPLY-CHAIN-CONTROLS.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/08-CARGO-AUDIT-CARGO-DENY-CARGO-VET-ADVISORIES-AND-SUPPLY-CHAIN-CONTROLS.source.md after review"
 proof_original: "08-CARGO-AUDIT-CARGO-DENY-CARGO-VET-ADVISORIES-AND-SUPPLY-CHAIN-CONTROLS.md"
+proof_repair_command: "proof backfill 08-CARGO-AUDIT-CARGO-DENY-CARGO-VET-ADVISORIES-AND-SUPPLY-CHAIN-CONTROLS.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/08-CARGO-AUDIT-CARGO-DENY-CARGO-VET-ADVISORIES-AND-SUPPLY-CHAIN-CONTROLS.md
 canonical_path: rust-crate-ecosystem/08-CARGO-AUDIT-CARGO-DENY-CARGO-VET-ADVISORIES-AND-SUPPLY-CHAIN-CONTROLS.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:08-supply-chain-controls]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:08-supply-chain-controls, git-history:rust-crate-ecosystem:08-supply-chain-controls]
 concepts: [cargo audit, cargo deny, cargo vet, RustSec, software supply chain]
 root_concepts: [rust supply chain]
 index_roles: [guide, root-concept]
@@ -49,6 +52,8 @@ Use scans to enforce explicit policy and route exceptions. Do not translate
 "tool passed" into "dependency is secure."
 
 ## `cargo-audit`: Known Advisory Matching
+
+`cargo-audit` checks the project's lockfile against the RustSec Advisory Database. Record the database update date when retaining the result as review evidence [@rustsecAdvisories].
 
 `cargo-audit` examines the resolved dependency graph, normally from
 `Cargo.lock`, against the RustSec Advisory Database.

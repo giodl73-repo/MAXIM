@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-THE-NOVEL.md or promote .proof/backfill/sources/literature/proof-source/04-THE-NOVEL.source.md after review"
 proof_original: "04-THE-NOVEL.md"
+proof_repair_command: "proof backfill 04-THE-NOVEL.md --output-source .proof/backfill/sources/literature/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ The novel is the dominant literary form of modernity. It emerged in the 18th cen
 ---
 
 ## Layer 1: What Is a Novel?
+
+The novel typically takes the form of extended prose fiction, with exceptions that include verse novels [@lit-baldick-terms].
 
 The question sounds trivial but has generated serious disagreement:
 

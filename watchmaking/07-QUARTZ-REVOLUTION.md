@@ -20,6 +20,8 @@ updated: null
 # Watchmaking — 07 The Quartz Revolution
 ## Piezoelectric Oscillation, 32,768 Hz, the Swiss Crisis, and the Swatch Response
 
+Seiko brought the Quartz Astron 35 SQ, the first commercially available quartz wristwatch, to market in 1969 [@watchmaking-source-07].
+
 ---
 
 ## The Big Picture

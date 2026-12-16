@@ -48,6 +48,8 @@ THE POSTMODERN CHALLENGE MAP
 
 ## Hayden White: Metahistory and Verbal Fiction
 
+White’s 1973 study examines the literary forms through which nineteenth-century historians and philosophers organized accounts of the past [@jhu-white-metahistory].
+
 Hayden White's Metahistory (1973) is the most influential work of post-war American historical theory, and the most controversial:
 
 ```

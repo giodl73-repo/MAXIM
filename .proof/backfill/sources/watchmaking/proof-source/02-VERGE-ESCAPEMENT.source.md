@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-VERGE-ESCAPEMENT.md or promote .proof/backfill/sources/watchmaking/proof-source/02-VERGE-ESCAPEMENT.source.md after review"
 proof_original: "02-VERGE-ESCAPEMENT.md"
+proof_repair_command: "proof backfill 02-VERGE-ESCAPEMENT.md --output-source .proof/backfill/sources/watchmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -25,6 +28,8 @@ updated: null
 ---
 # Watchmaking — 02 The Verge Escapement
 ## The First Mechanical Clock (~1280s): Crown Wheel, Verge, and Foliot
+
+In a verge-and-foliot clock, the escapement lets a crown wheel advance in steps and the weighted foliot regulates the motion [@watchmaking-source-02].
 
 ---
 

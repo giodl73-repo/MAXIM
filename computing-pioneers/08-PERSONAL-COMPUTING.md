@@ -61,6 +61,10 @@ COMPUTING FOR INDIVIDUALS: 1945–1984
 
 ## Douglas Engelbart (1925–2013)
 
+Engelbart's team demonstrated NLS in December 1968. The demonstration brought
+together mouse input, hypertext, and shared document work in one working
+system [@chmEngelbartDemo].
+
 ### Bio Snapshot
 
 American engineer and inventor. Oregon State, Berkeley. Stanford Research Institute (SRI) from 1957. Founded the Augmentation Research Center. Turing Award 1997 — given 30 years after his most important work. Spent his career watching others profit from his ideas while his research center lost funding.
@@ -109,7 +113,8 @@ WHAT THE DEMO SHOWED (1968)
     Still preferred by some power users for command shortcuts.
 ```
 
-**Why it mattered**: Every interface element in the modern desktop — mouse, windows, hypertext links, collaborative editing — was demonstrated by Engelbart in 1968. He did not patent most of it, did not commercialize it effectively, and received comparatively little credit for decades.
+The demonstration showed several ideas later familiar from personal
+computing in a single system for collaborative work.
 
 **The gap between concept and product**: Engelbart's work was funded by ARPA and NASA for augmenting human intellect. It was not designed as a product. Xerox PARC (founded 1970) recruited many of Engelbart's former researchers and turned these concepts into the Alto (1973). Apple then commercialized PARC's work as the Macintosh (1984).
 
@@ -371,7 +376,9 @@ MACINTOSH INNOVATIONS
 ## Common Confusion Points
 
 **"Apple invented the GUI."**
-Xerox PARC built the first commercial GUI computer (Alto, 1973). Engelbart demonstrated the conceptual components (1968). Apple commercialized it at mass-market scale (1984). Microsoft copied the approach (Windows, 1985). The GUI is a case study in invention vs. commercialization.
+Xerox PARC's Alto was a research computer and was never sold as a product.
+Distinguish research demonstrations and prototypes from later commercial
+systems when tracing the history of graphical interfaces [@chmAltoSource].
 
 **"OOP means classes and inheritance."**
 Kay's definition: objects are computing nodes that communicate by messages. Hidden state. Late binding. C++ added classes and inheritance to C, calling it OOP — but Kay explicitly said this is not what he meant. Java and C# are closer to Kay's design, but still not Smalltalk's full dynamism. Go deliberately avoids classes and inheritance; Python and Ruby are closer to Smalltalk's spirit.

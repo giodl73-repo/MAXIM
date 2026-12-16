@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SATELLITE-ORBITS.md or promote .proof/backfill/sources/remote-sensing/proof-source/05-SATELLITE-ORBITS.source.md after review"
 proof_original: "05-SATELLITE-ORBITS.md"
+proof_repair_command: "proof backfill 05-SATELLITE-ORBITS.md --output-source .proof/backfill/sources/remote-sensing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Satellite Orbits: Mechanics, Sun-Synchronous, Revisit Trade-offs
 
 ## The Big Picture
+
+A sun-synchronous orbit crosses a given latitude at approximately the same local solar time on each pass in the same direction [@remote-sensing-05].
 
 The orbit a satellite occupies determines what it can see, when, and how often. Remote sensing missions are mostly in Low Earth Orbit (LEO), with a subset in Geosynchronous (GEO). The dominant LEO design for Earth observation is the **Sun-Synchronous Orbit (SSO)**: a near-polar orbit whose precession exactly compensates for Earth's revolution around the Sun, ensuring the satellite always crosses the equator at the same local solar time.
 

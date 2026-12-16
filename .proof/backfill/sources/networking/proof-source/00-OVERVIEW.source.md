@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/networking/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -36,29 +39,15 @@ above. The genius of the design is that each layer talks *logically* to its peer
 on the far machine, while *physically* the data travels straight down the stack,
 across the wire, and back up.
 
-```
-   HOST A                          THE PATH                       HOST B
-+-----------+                                                  +-----------+
-| APP DATA  |  <===== logical peer conversation (HTTP) =====>  | APP DATA  |  L7  Application
-+-----------+                                                  +-----------+
-| TLS/QUIC  |  <===== logical peer (encryption/session) ====>  | TLS/QUIC  |  L5-6 Session/Presentation
-+-----------+                                                  +-----------+
-| TCP / UDP |  <===== logical peer (ports, reliability) ====>  | TCP / UDP |  L4  Transport
-+-----------+                                                  +-----------+
-|    IP     |  <===== logical peer (global addressing) =====>  |    IP     |  L3  Network
-+-----------+        |              |              |           +-----------+
-| ETHERNET  |        |              |              |           | ETHERNET  |  L2  Link
-+-----------+        v              v              v           +-----------+
-|   PHY     |   +--------+     +--------+     +--------+        |   PHY     |  L1  Physical
-+-----+-----+   | SWITCH |     | ROUTER |     | ROUTER |        +-----+-----+
-      |         | (L2)   |     | (L3)   |     | (L3)   |              |
-      +========>+========+====>+========+====>+========+=============>+
-       copper/    forwards      forwards by    forwards by     fiber/
-       fiber      by MAC        IP prefix      IP prefix       copper
+| Layer | What peers exchange |
+| --- | --- |
+| Application | HTTP messages |
+| Transport and security | TCP segments, UDP datagrams, or QUIC packets |
+| Network | IP packets |
+| Link | Local frames |
+| Physical | Signals |
 
-   DATA GOES DOWN A's STACK -> ACROSS DEVICES -> UP B's STACK
-   Each box on the path only reads UP TO the layer it operates on.
-```
+Data moves down the sender's stack, across links through switches and routers, and up the receiver's stack.
 
 **Read this top-down for intent, bottom-up for mechanism.** The application
 *thinks* it is talking HTTP directly to the peer. In reality every layer wraps
@@ -70,6 +59,8 @@ point.
 ---
 
 ## Two Models: OSI vs. TCP/IP
+
+RFC 1122 presents the Internet protocol suite as application, transport, Internet, and link layers [@net-rfc1122].
 
 Theory uses the 7-layer **OSI model** (ISO/IEC 7498-1). Practice uses the
 4-layer **TCP/IP model** (the Internet architecture, described in RFC 1122).
@@ -256,25 +247,11 @@ packet, and builds a *brand new* frame for the next link.
 
 ## Where This Directory Sits in the Library
 
-```
-            telecommunications/   <-- L1: spectrum, modulation, the wire itself
-                    |
-                    v
-   +-------------------------------------+
-   |          networking/                |   L2-L7: this directory
-   |   wire -> frames -> packets ->       |
-   |   segments -> sessions -> trust     |
-   +-------------------------------------+
-         |              |            |
-         v              v            v
-  distributed-      cloud-       cryptography/
-  systems/          architecture/  (TLS internals,
-  (what rides       (LB, CDN,       cert math)
-   on top)           overlays)
-                    |
-                    v
-                  os/  (sockets, the kernel network stack)
-```
+- **Telecommunications** covers signals and modulation below networking.
+- **Distributed systems** uses networking to coordinate separate processes.
+- **Cloud architecture** builds on load balancing, CDNs, and overlays.
+- **Cryptography** explains the primitives used in TLS.
+- **Operating systems** covers sockets and kernel network stacks.
 
 | Neighbor | Relationship |
 |----------|--------------|

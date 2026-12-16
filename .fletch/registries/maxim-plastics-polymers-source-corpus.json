@@ -4,7 +4,7 @@
   "registry_id": "maxim-plastics-polymers-source-corpus",
   "fletches": [
     {
-      "id": "maxim.plastics-polymers.source-corpus.pebble",
+      "id": "maxim.plastics-polymers.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-plastics-polymers-source-corpus",
+          "to": "maxim.plastics-polymers.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-source-corpus.json",
             "module": "plastics-polymers",
+            "guide": "plastics-polymers/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plastics-polymers.polymer-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plastics-polymers",
+            "guide": "plastics-polymers/01-POLYMER-CHEMISTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plastics-polymers.thermoplastics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plastics-polymers",
+            "guide": "plastics-polymers/02-THERMOPLASTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plastics-polymers.thermosets.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plastics-polymers",
+            "guide": "plastics-polymers/03-THERMOSETS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plastics-polymers.elastomers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plastics-polymers",
+            "guide": "plastics-polymers/04-ELASTOMERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plastics-polymers.processing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plastics-polymers",
+            "guide": "plastics-polymers/05-PROCESSING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plastics-polymers.additives.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plastics-polymers",
+            "guide": "plastics-polymers/06-ADDITIVES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plastics-polymers.environmental.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plastics-polymers",
+            "guide": "plastics-polymers/07-ENVIRONMENTAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plastics-polymers.bioplastics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plastics-polymers",
+            "guide": "plastics-polymers/08-BIOPLASTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.plastics-polymers.advanced-polymers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "plastics-polymers",
+            "guide": "plastics-polymers/09-ADVANCED-POLYMERS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "plastics-polymers",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
+          "to": "maxim.plastics-polymers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plastics-polymers",
             "guide": "plastics-polymers/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.plastics-polymers.overview.pebble",
+      "id": "maxim.plastics-polymers.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.overview.view",
+          "to": "maxim.plastics-polymers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plastics-polymers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-overview.json",
-            "module": "plastics-polymers",
+            "guide": "plastics-polymers/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plastics-polymers-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
+          "to": "maxim.plastics-polymers.polymer-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plastics-polymers",
             "guide": "plastics-polymers/01-POLYMER-CHEMISTRY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.plastics-polymers.polymer-chemistry.pebble",
+      "id": "maxim.plastics-polymers.polymer-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.polymer-chemistry.view",
+          "to": "maxim.plastics-polymers.polymer-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plastics-polymers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-polymer-chemistry.json",
-            "module": "plastics-polymers",
+            "guide": "plastics-polymers/01-POLYMER-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plastics-polymers-polymer-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
+          "to": "maxim.plastics-polymers.thermoplastics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plastics-polymers",
             "guide": "plastics-polymers/02-THERMOPLASTICS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.plastics-polymers.thermoplastics.pebble",
+      "id": "maxim.plastics-polymers.thermoplastics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.thermoplastics.view",
+          "to": "maxim.plastics-polymers.thermoplastics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plastics-polymers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-thermoplastics.json",
-            "module": "plastics-polymers",
+            "guide": "plastics-polymers/02-THERMOPLASTICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plastics-polymers-thermoplastics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
+          "to": "maxim.plastics-polymers.thermosets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plastics-polymers",
             "guide": "plastics-polymers/03-THERMOSETS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.plastics-polymers.thermosets.pebble",
+      "id": "maxim.plastics-polymers.thermosets.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.thermosets.view",
+          "to": "maxim.plastics-polymers.thermosets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plastics-polymers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-thermosets.json",
-            "module": "plastics-polymers",
+            "guide": "plastics-polymers/03-THERMOSETS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plastics-polymers-thermosets.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
+          "to": "maxim.plastics-polymers.elastomers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plastics-polymers",
             "guide": "plastics-polymers/04-ELASTOMERS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.plastics-polymers.elastomers.pebble",
+      "id": "maxim.plastics-polymers.elastomers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.elastomers.view",
+          "to": "maxim.plastics-polymers.elastomers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plastics-polymers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-elastomers.json",
-            "module": "plastics-polymers",
+            "guide": "plastics-polymers/04-ELASTOMERS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plastics-polymers-elastomers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
+          "to": "maxim.plastics-polymers.processing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plastics-polymers",
             "guide": "plastics-polymers/05-PROCESSING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.plastics-polymers.processing.pebble",
+      "id": "maxim.plastics-polymers.processing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.processing.view",
+          "to": "maxim.plastics-polymers.processing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plastics-polymers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-processing.json",
-            "module": "plastics-polymers",
+            "guide": "plastics-polymers/05-PROCESSING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plastics-polymers-processing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
+          "to": "maxim.plastics-polymers.additives.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plastics-polymers",
             "guide": "plastics-polymers/06-ADDITIVES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.plastics-polymers.additives.pebble",
+      "id": "maxim.plastics-polymers.additives.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.additives.view",
+          "to": "maxim.plastics-polymers.additives.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plastics-polymers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-additives.json",
-            "module": "plastics-polymers",
+            "guide": "plastics-polymers/06-ADDITIVES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plastics-polymers-additives.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
+          "to": "maxim.plastics-polymers.environmental.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plastics-polymers",
             "guide": "plastics-polymers/07-ENVIRONMENTAL.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.plastics-polymers.environmental.pebble",
+      "id": "maxim.plastics-polymers.environmental.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.environmental.view",
+          "to": "maxim.plastics-polymers.environmental.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plastics-polymers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-environmental.json",
-            "module": "plastics-polymers",
+            "guide": "plastics-polymers/07-ENVIRONMENTAL.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plastics-polymers-environmental.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
+          "to": "maxim.plastics-polymers.bioplastics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plastics-polymers",
             "guide": "plastics-polymers/08-BIOPLASTICS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.plastics-polymers.bioplastics.pebble",
+      "id": "maxim.plastics-polymers.bioplastics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.bioplastics.view",
+          "to": "maxim.plastics-polymers.bioplastics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plastics-polymers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-bioplastics.json",
-            "module": "plastics-polymers",
+            "guide": "plastics-polymers/08-BIOPLASTICS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plastics-polymers-bioplastics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
+          "to": "maxim.plastics-polymers.advanced-polymers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "plastics-polymers",
             "guide": "plastics-polymers/09-ADVANCED-POLYMERS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.plastics-polymers.advanced-polymers.pebble",
+      "id": "maxim.plastics-polymers.advanced-polymers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.plastics-polymers.advanced-polymers.view",
+          "to": "maxim.plastics-polymers.advanced-polymers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "plastics-polymers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.plastics-polymers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-plastics-polymers-advanced-polymers.json",
-            "module": "plastics-polymers",
+            "guide": "plastics-polymers/09-ADVANCED-POLYMERS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-plastics-polymers-advanced-polymers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

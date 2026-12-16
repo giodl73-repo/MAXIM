@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Model-based systems engineering uses models to support requirements, design, analysis, verification, and validation across the system life cycle [@systems-engineering-source-08].
+
 MBSE replaces document-centric SE with a central authoritative model. Instead of a pile of documents (SRS, ICD, architecture description) that go out of sync with each other, the model IS the design. Documents are generated views of the model.
 
 ```

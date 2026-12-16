@@ -4,7 +4,7 @@
   "registry_id": "maxim-urban-planning-source-corpus",
   "fletches": [
     {
-      "id": "maxim.urban-planning.source-corpus.pebble",
+      "id": "maxim.urban-planning.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,72 @@
       ],
       "edges": [
         {
-          "to": "maxim-urban-planning-source-corpus",
+          "to": "maxim.urban-planning.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-urban-planning-source-corpus.json",
             "module": "urban-planning",
+            "guide": "urban-planning/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.urban-planning.land-use.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "urban-planning",
+            "guide": "urban-planning/01-LAND-USE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.urban-planning.urban-form.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "urban-planning",
+            "guide": "urban-planning/02-URBAN-FORM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.urban-planning.housing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "urban-planning",
+            "guide": "urban-planning/03-HOUSING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.urban-planning.infrastructure.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "urban-planning",
+            "guide": "urban-planning/04-INFRASTRUCTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.urban-planning.smart-cities.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "urban-planning",
+            "guide": "urban-planning/05-SMART-CITIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.urban-planning.urban-economics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "urban-planning",
+            "guide": "urban-planning/06-URBAN-ECONOMICS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +95,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "urban-planning",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +118,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.source-corpus.pebble",
+          "to": "maxim.urban-planning.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "urban-planning",
             "guide": "urban-planning/00-OVERVIEW.md",
@@ -91,7 +152,7 @@
       }
     },
     {
-      "id": "maxim.urban-planning.overview.pebble",
+      "id": "maxim.urban-planning.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +162,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.overview.view",
+          "to": "maxim.urban-planning.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "urban-planning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.urban-planning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-urban-planning-overview.json",
-            "module": "urban-planning",
+            "guide": "urban-planning/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +178,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-urban-planning-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +339,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.source-corpus.pebble",
+          "to": "maxim.urban-planning.land-use.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "urban-planning",
             "guide": "urban-planning/01-LAND-USE.md",
@@ -320,7 +373,7 @@
       }
     },
     {
-      "id": "maxim.urban-planning.land-use.pebble",
+      "id": "maxim.urban-planning.land-use.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +383,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.land-use.view",
+          "to": "maxim.urban-planning.land-use.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "urban-planning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.urban-planning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-urban-planning-land-use.json",
-            "module": "urban-planning",
+            "guide": "urban-planning/01-LAND-USE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +399,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-urban-planning-land-use.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +560,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.source-corpus.pebble",
+          "to": "maxim.urban-planning.urban-form.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "urban-planning",
             "guide": "urban-planning/02-URBAN-FORM.md",
@@ -549,7 +594,7 @@
       }
     },
     {
-      "id": "maxim.urban-planning.urban-form.pebble",
+      "id": "maxim.urban-planning.urban-form.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +604,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.urban-form.view",
+          "to": "maxim.urban-planning.urban-form.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "urban-planning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.urban-planning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-urban-planning-urban-form.json",
-            "module": "urban-planning",
+            "guide": "urban-planning/02-URBAN-FORM.md",
             "custody": "partial"
           }
         }
@@ -584,13 +620,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-urban-planning-urban-form.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +781,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.source-corpus.pebble",
+          "to": "maxim.urban-planning.housing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "urban-planning",
             "guide": "urban-planning/03-HOUSING.md",
@@ -778,7 +815,7 @@
       }
     },
     {
-      "id": "maxim.urban-planning.housing.pebble",
+      "id": "maxim.urban-planning.housing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +825,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.housing.view",
+          "to": "maxim.urban-planning.housing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "urban-planning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.urban-planning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-urban-planning-housing.json",
-            "module": "urban-planning",
+            "guide": "urban-planning/03-HOUSING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +841,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-urban-planning-housing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1002,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.source-corpus.pebble",
+          "to": "maxim.urban-planning.infrastructure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "urban-planning",
             "guide": "urban-planning/04-INFRASTRUCTURE.md",
@@ -1007,7 +1036,7 @@
       }
     },
     {
-      "id": "maxim.urban-planning.infrastructure.pebble",
+      "id": "maxim.urban-planning.infrastructure.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1046,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.infrastructure.view",
+          "to": "maxim.urban-planning.infrastructure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "urban-planning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.urban-planning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-urban-planning-infrastructure.json",
-            "module": "urban-planning",
+            "guide": "urban-planning/04-INFRASTRUCTURE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1062,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-urban-planning-infrastructure.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1223,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.source-corpus.pebble",
+          "to": "maxim.urban-planning.smart-cities.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "urban-planning",
             "guide": "urban-planning/05-SMART-CITIES.md",
@@ -1236,7 +1257,7 @@
       }
     },
     {
-      "id": "maxim.urban-planning.smart-cities.pebble",
+      "id": "maxim.urban-planning.smart-cities.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1267,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.smart-cities.view",
+          "to": "maxim.urban-planning.smart-cities.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "urban-planning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.urban-planning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-urban-planning-smart-cities.json",
-            "module": "urban-planning",
+            "guide": "urban-planning/05-SMART-CITIES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1283,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-urban-planning-smart-cities.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1444,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.source-corpus.pebble",
+          "to": "maxim.urban-planning.urban-economics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "urban-planning",
             "guide": "urban-planning/06-URBAN-ECONOMICS.md",
@@ -1465,7 +1478,7 @@
       }
     },
     {
-      "id": "maxim.urban-planning.urban-economics.pebble",
+      "id": "maxim.urban-planning.urban-economics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1488,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.urban-planning.urban-economics.view",
+          "to": "maxim.urban-planning.urban-economics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "urban-planning",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.urban-planning.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-urban-planning-urban-economics.json",
-            "module": "urban-planning",
+            "guide": "urban-planning/06-URBAN-ECONOMICS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1504,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-urban-planning-urban-economics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

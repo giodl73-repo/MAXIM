@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MODULES-LINEAR-ALGEBRA.md or promote .proof/backfill/sources/abstract-algebra/proof-source/08-MODULES-LINEAR-ALGEBRA.source.md after review"
 proof_original: "08-MODULES-LINEAR-ALGEBRA.md"
+proof_repair_command: "proof backfill 08-MODULES-LINEAR-ALGEBRA.md --output-source .proof/backfill/sources/abstract-algebra/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -173,6 +176,8 @@ WHY THIS MATTERS (derived categories, homological algebra):
 ---
 
 ## Structure Theorem for Finitely Generated Modules over PIDs
+
+A finitely generated module over a principal ideal domain splits as a finite-rank free module and a finite direct sum of cyclic torsion modules. In particular, a finitely generated torsion-free module over a PID is free [@sharifiAlgebraRings, Theorem 8.9.7].
 
 ```
 THEOREM: Let R be a PID, M a finitely generated R-module.

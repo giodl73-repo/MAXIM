@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 132,
+      "line": 134,
       "heading_context": "## Load, Backpressure, and Shutdown",
       "confidence": "candidate",
       "text": "shutdown requested\n      |\n      +--> stop new admission\n      +--> mark unready at routing boundary\n      +--> drain in-flight work until deadline\n      +--> cancel work that preserves invariants\n      `--> close adapters and exit observably",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 148,
+      "line": 150,
       "heading_context": "## Data Evolution, Testing, and Rollback",
       "confidence": "candidate",
       "text": "contract tests -> handler tests -> real-store integration\n       -> packaged server smoke -> rollout/drain exercise",

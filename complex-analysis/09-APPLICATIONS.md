@@ -120,6 +120,8 @@ Result: L = ρU∞Γ, independent of the airfoil shape. Only the circulation Γ 
 
 ## Laplace Transform and Complex Analysis
 
+In Laplace inversion, the vertical contour is taken in a right half-plane of analyticity of the transform, with the inversion formula subject to its regularity assumptions [@dlmfContourIntegrals, §2.4(ii)].
+
 The **Laplace transform** is a contour integral in the complex s-plane:
 
     F(s) = ∫_0^∞ f(t) e^{-st} dt    (converges for Re(s) > σ₀)

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-KANT-GERMAN-IDEALISM.md or promote .proof/backfill/sources/philosophers-thinkers/proof-source/06-KANT-GERMAN-IDEALISM.source.md after review"
 proof_original: "06-KANT-GERMAN-IDEALISM.md"
+proof_repair_command: "proof backfill 06-KANT-GERMAN-IDEALISM.md --output-source .proof/backfill/sources/philosophers-thinkers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Kant and German Idealism — Kant, Fichte, Schelling, Hegel
 
 ## The Big Picture
+
+In Kant's transcendental idealism, space and time are forms of sensible intuition that structure how things appear to us [@philosophers-thinkers-source-06].
 
 Kant is the pivot of modern philosophy. He synthesizes rationalism and empiricism, and every major movement after him — Idealism, Romanticism, Marxism, phenomenology, analytic philosophy — defines itself in relation to him.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-LAKE-STRATIFICATION.md or promote .proof/backfill/sources/freshwater-biology/proof-source/01-LAKE-STRATIFICATION.source.md after review"
 proof_original: "01-LAKE-STRATIFICATION.md"
+proof_repair_command: "proof backfill 01-LAKE-STRATIFICATION.md --output-source .proof/backfill/sources/freshwater-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ LAKE VERTICAL STRUCTURE — SUMMER STRATIFICATION
 ---
 
 ## Section 1 — Water Density Physics
+
+Temperature differences can create density gradients that limit vertical mixing. In a stratified lake, surface and bottom measurements can therefore represent different conditions [@usgs-lake-stratification].
 
 The nonlinear density-temperature relationship of freshwater is the physical foundation of everything that follows.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Prescription antivirals can shorten influenza illness and may reduce some complications [@virology-source-07].
+
 Antiviral drug development faces a core challenge: viruses use host machinery for
 most steps of replication. Selectively targeting the virus without harming the host
 requires identifying virus-specific targets. The major classes of antivirals map

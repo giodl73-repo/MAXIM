@@ -39,9 +39,10 @@
       "developmental-biology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-developmental-biology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-developmental-biology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-developmental-biology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-developmental-biology-source-corpus.mdport.json",
+    "mdport_pack_sections": 133,
     "guide_packs": [
       ".mdport/packs/maxim-developmental-biology-overview.mdport.json",
       ".mdport/packs/maxim-developmental-biology-fertilization-cleavage.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-developmental-biology-ipscs.mdport.json",
       ".mdport/packs/maxim-developmental-biology-regeneration.mdport.json"
     ],
+    "guide_pack_sections": {
+      "developmental-biology/00-OVERVIEW.md": 12,
+      "developmental-biology/01-FERTILIZATION-CLEAVAGE.md": 13,
+      "developmental-biology/02-GASTRULATION.md": 15,
+      "developmental-biology/03-SIGNALING-PATHWAYS.md": 14,
+      "developmental-biology/04-HOX-GENES.md": 13,
+      "developmental-biology/05-ORGANOGENESIS.md": 13,
+      "developmental-biology/06-NEURAL-DEVELOPMENT.md": 14,
+      "developmental-biology/07-STEM-CELLS.md": 13,
+      "developmental-biology/08-IPSCS.md": 13,
+      "developmental-biology/09-REGENERATION.md": 13
+    },
     "fletch_registry": ".fletch/registries/maxim-developmental-biology-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

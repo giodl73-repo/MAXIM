@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Biophysics uses physical and quantitative methods to explain processes at scales from individual molecules to organ systems [@biophysical-society-intro].
+
 Biophysics applies the tools of physics — thermodynamics, statistical mechanics,
 electrostatics, mechanics, optics — to biological systems. It operates at scales
 ranging from individual atoms (protein folding, ion channels) to cells (membrane

@@ -4,7 +4,7 @@
   "registry_id": "maxim-acoustics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.acoustics.source-corpus.pebble",
+      "id": "maxim.acoustics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-acoustics-source-corpus",
+          "to": "maxim.acoustics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-source-corpus.json",
             "module": "acoustics",
+            "guide": "acoustics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.acoustics.wave-physics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "acoustics",
+            "guide": "acoustics/01-WAVE-PHYSICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.acoustics.psychoacoustics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "acoustics",
+            "guide": "acoustics/02-PSYCHOACOUSTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.acoustics.room-acoustics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "acoustics",
+            "guide": "acoustics/03-ROOM-ACOUSTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.acoustics.architectural-acoustics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "acoustics",
+            "guide": "acoustics/04-ARCHITECTURAL-ACOUSTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.acoustics.musical-acoustics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "acoustics",
+            "guide": "acoustics/05-MUSICAL-ACOUSTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.acoustics.electroacoustics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "acoustics",
+            "guide": "acoustics/06-ELECTROACOUSTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.acoustics.underwater-acoustics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "acoustics",
+            "guide": "acoustics/07-UNDERWATER-ACOUSTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.acoustics.ultrasound.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "acoustics",
+            "guide": "acoustics/08-ULTRASOUND.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.acoustics.noise-vibration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "acoustics",
+            "guide": "acoustics/09-NOISE-VIBRATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "acoustics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.source-corpus.pebble",
+          "to": "maxim.acoustics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "acoustics",
             "guide": "acoustics/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.acoustics.overview.pebble",
+      "id": "maxim.acoustics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.overview.view",
+          "to": "maxim.acoustics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "acoustics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.acoustics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-overview.json",
-            "module": "acoustics",
+            "guide": "acoustics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-acoustics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.source-corpus.pebble",
+          "to": "maxim.acoustics.wave-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "acoustics",
             "guide": "acoustics/01-WAVE-PHYSICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.acoustics.wave-physics.pebble",
+      "id": "maxim.acoustics.wave-physics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.wave-physics.view",
+          "to": "maxim.acoustics.wave-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "acoustics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.acoustics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-wave-physics.json",
-            "module": "acoustics",
+            "guide": "acoustics/01-WAVE-PHYSICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-acoustics-wave-physics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.source-corpus.pebble",
+          "to": "maxim.acoustics.psychoacoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "acoustics",
             "guide": "acoustics/02-PSYCHOACOUSTICS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.acoustics.psychoacoustics.pebble",
+      "id": "maxim.acoustics.psychoacoustics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.psychoacoustics.view",
+          "to": "maxim.acoustics.psychoacoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "acoustics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.acoustics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-psychoacoustics.json",
-            "module": "acoustics",
+            "guide": "acoustics/02-PSYCHOACOUSTICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-acoustics-psychoacoustics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.source-corpus.pebble",
+          "to": "maxim.acoustics.room-acoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "acoustics",
             "guide": "acoustics/03-ROOM-ACOUSTICS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.acoustics.room-acoustics.pebble",
+      "id": "maxim.acoustics.room-acoustics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.room-acoustics.view",
+          "to": "maxim.acoustics.room-acoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "acoustics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.acoustics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-room-acoustics.json",
-            "module": "acoustics",
+            "guide": "acoustics/03-ROOM-ACOUSTICS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-acoustics-room-acoustics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.source-corpus.pebble",
+          "to": "maxim.acoustics.architectural-acoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "acoustics",
             "guide": "acoustics/04-ARCHITECTURAL-ACOUSTICS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.acoustics.architectural-acoustics.pebble",
+      "id": "maxim.acoustics.architectural-acoustics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.architectural-acoustics.view",
+          "to": "maxim.acoustics.architectural-acoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "acoustics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.acoustics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-architectural-acoustics.json",
-            "module": "acoustics",
+            "guide": "acoustics/04-ARCHITECTURAL-ACOUSTICS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-acoustics-architectural-acoustics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.source-corpus.pebble",
+          "to": "maxim.acoustics.musical-acoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "acoustics",
             "guide": "acoustics/05-MUSICAL-ACOUSTICS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.acoustics.musical-acoustics.pebble",
+      "id": "maxim.acoustics.musical-acoustics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.musical-acoustics.view",
+          "to": "maxim.acoustics.musical-acoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "acoustics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.acoustics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-musical-acoustics.json",
-            "module": "acoustics",
+            "guide": "acoustics/05-MUSICAL-ACOUSTICS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-acoustics-musical-acoustics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.source-corpus.pebble",
+          "to": "maxim.acoustics.electroacoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "acoustics",
             "guide": "acoustics/06-ELECTROACOUSTICS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.acoustics.electroacoustics.pebble",
+      "id": "maxim.acoustics.electroacoustics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.electroacoustics.view",
+          "to": "maxim.acoustics.electroacoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "acoustics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.acoustics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-electroacoustics.json",
-            "module": "acoustics",
+            "guide": "acoustics/06-ELECTROACOUSTICS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-acoustics-electroacoustics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.source-corpus.pebble",
+          "to": "maxim.acoustics.underwater-acoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "acoustics",
             "guide": "acoustics/07-UNDERWATER-ACOUSTICS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.acoustics.underwater-acoustics.pebble",
+      "id": "maxim.acoustics.underwater-acoustics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.underwater-acoustics.view",
+          "to": "maxim.acoustics.underwater-acoustics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "acoustics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.acoustics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-underwater-acoustics.json",
-            "module": "acoustics",
+            "guide": "acoustics/07-UNDERWATER-ACOUSTICS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-acoustics-underwater-acoustics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.source-corpus.pebble",
+          "to": "maxim.acoustics.ultrasound.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "acoustics",
             "guide": "acoustics/08-ULTRASOUND.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.acoustics.ultrasound.pebble",
+      "id": "maxim.acoustics.ultrasound.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.ultrasound.view",
+          "to": "maxim.acoustics.ultrasound.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "acoustics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.acoustics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-ultrasound.json",
-            "module": "acoustics",
+            "guide": "acoustics/08-ULTRASOUND.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-acoustics-ultrasound.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.source-corpus.pebble",
+          "to": "maxim.acoustics.noise-vibration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "acoustics",
             "guide": "acoustics/09-NOISE-VIBRATION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.acoustics.noise-vibration.pebble",
+      "id": "maxim.acoustics.noise-vibration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.acoustics.noise-vibration.view",
+          "to": "maxim.acoustics.noise-vibration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "acoustics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.acoustics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-acoustics-noise-vibration.json",
-            "module": "acoustics",
+            "guide": "acoustics/09-NOISE-VIBRATION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-acoustics-noise-vibration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

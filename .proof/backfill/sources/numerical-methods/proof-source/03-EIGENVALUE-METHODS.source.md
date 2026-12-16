@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-EIGENVALUE-METHODS.md or promote .proof/backfill/sources/numerical-methods/proof-source/03-EIGENVALUE-METHODS.source.md after review"
 proof_original: "03-EIGENVALUE-METHODS.md"
+proof_repair_command: "proof backfill 03-EIGENVALUE-METHODS.md --output-source .proof/backfill/sources/numerical-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ Computing eigenvalues and singular values is central to data analysis, stability
 ---
 
 ## Power Iteration
+
+For a diagonalizable matrix with a unique eigenvalue of largest magnitude, power iteration selects its eigendirection when the starting vector has a nonzero component in that direction in an eigenvector basis [@driscollBraunNumerical, Power iteration].
 
 **The simplest eigenvalue algorithm**: repeated matrix-vector products.
 

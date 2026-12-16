@@ -80,6 +80,8 @@ updated: null
 
 ## Magna Carta and the Barons (1215)
 
+The 1215 charter was annulled shortly after it was issued, and a revised charter was issued in 1225 [@reform-uk-magna].
+
 ### What Happened
 
 King John of England (reigned 1199–1216) was a uniquely bad king in specific ways that matter: he lost Normandy (1204), exhausted the treasury, levied arbitrary taxes, imprisoned barons without trial, and defied the Pope (provoking an interdict that closed all churches in England). By 1215, the barons were in open revolt. They took London. John had no choice.

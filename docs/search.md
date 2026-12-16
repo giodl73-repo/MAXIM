@@ -4,6 +4,8 @@
 engine runs in a browser worker through `wasm-bindgen`; GitHub Pages serves its
 WASM, adapter, and precomputed index. No server or API key is required. The
 interface lives at `/MAXIM/explore/`, linked from the MkDocs navigation.
+The **Guides** tab lists published numbered guides by module. Each numbered
+guide links back to its module's complete list.
 
 ## Reproduce
 

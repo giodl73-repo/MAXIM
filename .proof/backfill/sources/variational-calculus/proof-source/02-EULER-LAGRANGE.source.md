@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-EULER-LAGRANGE.md or promote .proof/backfill/sources/variational-calculus/proof-source/02-EULER-LAGRANGE.source.md after review"
 proof_original: "02-EULER-LAGRANGE.md"
+proof_repair_command: "proof backfill 02-EULER-LAGRANGE.md --output-source .proof/backfill/sources/variational-calculus/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -28,6 +31,11 @@ updated: null
 **Reader note**: The E-L derivation and classical examples below serve as reference. The key value for this learner is the connection between E-L and the fundamental PDEs of physics (Laplace, wave, Schrodinger as E-L equations of their action functionals), Noether's theorem, and the field-theory generalization — these sections follow the classical material.
 
 ## The Big Picture
+
+For the smooth fixed-endpoint problem, admissible variations vanish
+at both endpoints. Integration by parts then gives the Euler–Lagrange
+equation as a necessary condition for an extremum
+[@liberzonVariationalControl, §2.3.1].
 
 ## The Central Result
 

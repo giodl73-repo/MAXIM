@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-THERMAL-CYCLES.md or promote .proof/backfill/sources/energy-systems/proof-source/08-THERMAL-CYCLES.source.md after review"
 proof_original: "08-THERMAL-CYCLES.md"
+proof_repair_command: "proof backfill 08-THERMAL-CYCLES.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -174,6 +177,8 @@ CARNOT CYCLE ON T-s DIAGRAM:
 ---
 
 ## The Rankine Cycle — Workhorse of Thermal Power
+
+In a simple steam Rankine cycle, the feed pump raises the liquid pressure, the boiler adds heat, the turbine extracts work, and the condenser returns the working fluid to liquid [@netl-rankine-cycle].
 
 The Rankine cycle is the dominant cycle for coal, nuclear, biomass, geothermal, and
 concentrated solar power. It uses water/steam as the working fluid, exploiting the

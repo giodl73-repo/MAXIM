@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-THEOREM-PROVING.md or promote .proof/backfill/sources/formal-methods/proof-source/03-THEOREM-PROVING.source.md after review"
 proof_original: "03-THEOREM-PROVING.md"
+proof_repair_command: "proof backfill 03-THEOREM-PROVING.md --output-source .proof/backfill/sources/formal-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ checks its type. A proof is a term whose type is the proposition being proved.
 ---
 
 ## The LCF Architecture: Trust Through Minimalism
+
+An LCF-style prover uses an abstract theorem type. Proof tactics produce theorems by invoking the kernel’s inference operations [@paulson-nipkow-wenzel-lcf].
 
 Edinburgh LCF (1979, Milner et al.) established the architecture still used today.
 

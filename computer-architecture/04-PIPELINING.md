@@ -147,6 +147,8 @@ The three types of hazard that break ideal 1-CPI throughput.
 
 ## Forwarding (Data Bypassing)
 
+In the classic five-stage pipeline, forwarding can supply an arithmetic result before register writeback. A directly dependent instruction still needs a bubble after a load when its operand is needed in the execute stage before memory has returned it [@berkeley-cs61c-hazards, Load Data Hazard].
+
 The key optimization that eliminates most pipeline stalls for data hazards.
 
 ```

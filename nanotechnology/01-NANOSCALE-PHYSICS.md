@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Quantum confinement can change the allowed electron energies in a semiconductor particle as its size decreases [@nanotechnology-source-02].
+
 Below ~100 nm, three physical regimes shift simultaneously. Classical mechanics yields to
 quantum mechanics for electrons. Bulk thermodynamics yields to surface thermodynamics for
 atoms. Gravity and viscous drag yield to van der Waals forces for particles.

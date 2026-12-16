@@ -39,9 +39,10 @@
       "construction-materials/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-construction-materials-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-construction-materials-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-construction-materials-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-construction-materials-source-corpus.mdport.json",
+    "mdport_pack_sections": 217,
     "guide_packs": [
       ".mdport/packs/maxim-construction-materials-overview.mdport.json",
       ".mdport/packs/maxim-construction-materials-prehistoric-vernacular.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-construction-materials-modern-composites.mdport.json",
       ".mdport/packs/maxim-construction-materials-sustainability.mdport.json"
     ],
+    "guide_pack_sections": {
+      "construction-materials/00-OVERVIEW.md": 17,
+      "construction-materials/01-PREHISTORIC-VERNACULAR.md": 27,
+      "construction-materials/02-ANCIENT-MASONRY.md": 24,
+      "construction-materials/03-MEDIEVAL-TIMBER.md": 26,
+      "construction-materials/04-INDUSTRIAL-METALS.md": 21,
+      "construction-materials/05-PORTLAND-CEMENT.md": 24,
+      "construction-materials/06-GLASS-CURTAIN-WALL.md": 24,
+      "construction-materials/07-ENGINEERED-WOOD.md": 15,
+      "construction-materials/08-MODERN-COMPOSITES.md": 19,
+      "construction-materials/09-SUSTAINABILITY.md": 20
+    },
     "fletch_registry": ".fletch/registries/maxim-construction-materials-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

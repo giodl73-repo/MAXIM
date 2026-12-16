@@ -89,6 +89,8 @@ once through the pipeline rather than cloning across layer boundaries.
 
 ## Collection Capacity and Reuse
 
+`Vec::clear` drops the elements and preserves the allocated capacity for reuse. A drop in logical length therefore does not imply a matching drop in allocated capacity [@rustStdVec].
+
 ```rust
 fn encode_rows(rows: &[Row], out: &mut Vec<u8>) {
     out.clear();                       // retains capacity

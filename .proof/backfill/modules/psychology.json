@@ -36,9 +36,10 @@
       "psychology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-psychology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-psychology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-psychology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-psychology-source-corpus.mdport.json",
+    "mdport_pack_sections": 100,
     "guide_packs": [
       ".mdport/packs/maxim-psychology-overview.mdport.json",
       ".mdport/packs/maxim-psychology-social-psychology.mdport.json",
@@ -48,6 +49,15 @@
       ".mdport/packs/maxim-psychology-persuasion-influence.mdport.json",
       ".mdport/packs/maxim-psychology-health-stress.mdport.json"
     ],
+    "guide_pack_sections": {
+      "psychology/00-OVERVIEW.md": 14,
+      "psychology/01-SOCIAL-PSYCHOLOGY.md": 17,
+      "psychology/02-PERSONALITY.md": 12,
+      "psychology/03-CLINICAL.md": 16,
+      "psychology/04-ORGANIZATIONAL.md": 15,
+      "psychology/05-PERSUASION-INFLUENCE.md": 13,
+      "psychology/06-HEALTH-STRESS.md": 13
+    },
     "fletch_registry": ".fletch/registries/maxim-psychology-source-corpus.json"
   },
   "source_custody": {
@@ -56,7 +66,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 7 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 7 guides; Git provenance is recorded for 7 guides and pending for 0.",
+      "All 7 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -137,7 +148,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

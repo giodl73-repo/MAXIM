@@ -61,6 +61,8 @@ CONFORMAL MAPS — LANDSCAPE
 
 ## Conformal Maps — Definition and Basic Properties
 
+Where a holomorphic function has nonzero derivative, its first-order action is multiplication by a nonzero complex number. This scales lengths locally and preserves oriented angles [@mitComplexLectureNotes, lecture 6].
+
 A holomorphic map f: Ω → ℂ is **conformal at z₀** if f'(z₀) ≠ 0. It is conformal (on Ω) if conformal at every point.
 
 **Why angles are preserved**: f'(z₀) = |f'(z₀)| e^{iα}. This is a local linear approximation: f rotates tangent vectors by α and scales by |f'(z₀)|. Since the *same* rotation α applies to all directions, the angle between any two curves through z₀ is preserved.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MICROCONTROLLERS.md or promote .proof/backfill/sources/embedded-systems/proof-source/01-MICROCONTROLLERS.source.md after review"
 proof_original: "01-MICROCONTROLLERS.md"
+proof_repair_command: "proof backfill 01-MICROCONTROLLERS.md --output-source .proof/backfill/sources/embedded-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -104,6 +107,8 @@ most dangerous fact about MCU programming.
 ---
 
 ## The ARM Cortex-M Family
+
+The Cortex-M core integrates support for exceptions such as SysTick alongside the interrupts raised by peripherals [@arm-cortex-m-latency].
 
 ARM dominates 32-bit MCUs. The Cortex-M line is the embedded profile (the "M"
 profile of the ARM architecture), distinct from the Cortex-A application

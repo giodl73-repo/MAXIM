@@ -39,9 +39,10 @@
       "engineers-inventors/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-engineers-inventors-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-engineers-inventors-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-engineers-inventors-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-engineers-inventors-source-corpus.mdport.json",
+    "mdport_pack_sections": 178,
     "guide_packs": [
       ".mdport/packs/maxim-engineers-inventors-overview.mdport.json",
       ".mdport/packs/maxim-engineers-inventors-ancient-renaissance.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-engineers-inventors-aerospace.mdport.json",
       ".mdport/packs/maxim-engineers-inventors-modern-innovators.mdport.json"
     ],
+    "guide_pack_sections": {
+      "engineers-inventors/00-OVERVIEW.md": 6,
+      "engineers-inventors/01-ANCIENT-RENAISSANCE.md": 18,
+      "engineers-inventors/02-INDUSTRIAL-REVOLUTION.md": 22,
+      "engineers-inventors/03-ELECTRICAL-PIONEERS.md": 22,
+      "engineers-inventors/04-TRANSPORTATION.md": 20,
+      "engineers-inventors/05-STRUCTURES-MATERIALS.md": 18,
+      "engineers-inventors/06-COMPUTING-HARDWARE.md": 14,
+      "engineers-inventors/07-COMMUNICATIONS.md": 19,
+      "engineers-inventors/08-AEROSPACE.md": 22,
+      "engineers-inventors/09-MODERN-INNOVATORS.md": 17
+    },
     "fletch_registry": ".fletch/registries/maxim-engineers-inventors-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

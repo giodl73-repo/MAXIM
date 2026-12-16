@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ELEMENT-DISTRIBUTION.md or promote .proof/backfill/sources/geochemistry/proof-source/01-ELEMENT-DISTRIBUTION.source.md after review"
 proof_original: "01-ELEMENT-DISTRIBUTION.md"
+proof_repair_command: "proof backfill 01-ELEMENT-DISTRIBUTION.md --output-source .proof/backfill/sources/geochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ ELEMENT DISTRIBUTION: HIERARCHY + FEEDBACKS
 ---
 
 ## Cosmic Abundances
+
+The composition of the solar photosphere provides an astronomical reference for comparing elemental abundances in other objects [@asplund-solar-composition].
 
 ### The Solar System Pattern
 

@@ -59,6 +59,8 @@ Ergonomics (human factors engineering) is the scientific discipline of designing
 
 ## Anthropometrics: The Body's Dimensions
 
+Anthropometric data help designers accommodate differences in body dimensions across an intended user population [@nasa-human-integration-design].
+
 Anthropometrics is the systematic measurement of the human body for design purposes. The fundamental challenge: humans vary enormously, but designed objects must work for a range of users.
 
 ### The 5th-50th-95th Percentile Framework

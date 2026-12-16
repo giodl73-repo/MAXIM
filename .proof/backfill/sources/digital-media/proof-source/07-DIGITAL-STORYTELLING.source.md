@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DIGITAL-STORYTELLING.md or promote .proof/backfill/sources/digital-media/proof-source/07-DIGITAL-STORYTELLING.source.md after review"
 proof_original: "07-DIGITAL-STORYTELLING.md"
+proof_repair_command: "proof backfill 07-DIGITAL-STORYTELLING.md --output-source .proof/backfill/sources/digital-media/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -133,6 +136,8 @@ TOOLS (2025):
 ---
 
 ## Data Visualization Storytelling
+
+Segel and Heer describe narrative visualizations by how they balance the sequence imposed by the author with the discoveries readers can make through interaction [@segel-heer-narrative-visualization].
 
 ### Narrative vs. Exploratory Visualization
 

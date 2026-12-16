@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MECHANICS-OF-MATERIALS.md or promote .proof/backfill/sources/structural/proof-source/02-MECHANICS-OF-MATERIALS.source.md after review"
 proof_original: "02-MECHANICS-OF-MATERIALS.md"
+proof_repair_command: "proof backfill 02-MECHANICS-OF-MATERIALS.md --output-source .proof/backfill/sources/structural/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 02 — Mechanics of Materials
 
 ## Stress, Strain, Bending, Shear, Torsion, Deflection
+
+Young's modulus is the ratio of stress to strain in the linear portion of a uniaxial elastic response [@structural-source-02].
 
 ```
 STRESS ─► STRAIN ─► DEFORMATION

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-WAVE-EQUATION.md or promote .proof/backfill/sources/partial-differential-equations/proof-source/03-WAVE-EQUATION.source.md after review"
 proof_original: "03-WAVE-EQUATION.md"
+proof_repair_command: "proof backfill 03-WAVE-EQUATION.md --output-source .proof/backfill/sources/partial-differential-equations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ field theories. Understanding it deeply gives you the template for all hyperboli
 ---
 
 ## 1D Wave Equation: Complete Solution
+
+On the whole line, d’Alembert’s formula uses initial displacement at the two characteristic endpoints and integrates initial velocity between them [@pde-jhu-dalembert].
 
 ```
   u_tt = c²u_xx,    u(x,0) = u₀(x),    u_t(x,0) = v₀(x)

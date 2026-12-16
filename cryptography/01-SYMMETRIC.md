@@ -21,6 +21,8 @@ updated: null
 
 ## AES Internals, Modes of Operation, Authenticated Encryption, Hash Functions, KDFs
 
+AES operates on 128-bit blocks and supports keys of 128, 192, or 256 bits [@cryptography-source-01].
+
 ---
 
 ## The Big Picture: Symmetric Primitive Stack

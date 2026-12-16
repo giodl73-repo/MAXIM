@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-POLICING.md or promote .proof/backfill/sources/criminology/proof-source/06-POLICING.source.md after review"
 proof_original: "06-POLICING.md"
+proof_repair_command: "proof backfill 06-POLICING.md --output-source .proof/backfill/sources/criminology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -95,6 +98,8 @@ Policing is the front end of the criminal justice system -- the primary point of
 ---
 
 ## Policing Strategies
+
+The National Academies review found evidence of short-term crime reductions from hot spots policing. The studies it reviewed seldom measured long-term crime prevention [@nas-proactive-policing].
 
 ### Traditional Patrol (Random)
 

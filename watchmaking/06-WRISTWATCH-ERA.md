@@ -20,6 +20,8 @@ updated: null
 # Watchmaking — 06 The Wristwatch Era
 ## From Pocket to Wrist: Industry, Complications, and the Luxury Economy of Mechanical Time
 
+During the First World War, soldiers experimented with wearing pocket watches on their sleeves or legs [@watchmaking-source-06].
+
 ---
 
 ## The Big Picture

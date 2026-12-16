@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/medicine/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 00 — Medicine & Pharmacology Overview
 
 ## PK/PD, Drug Development, Regulatory, Special Populations
+
+Pharmacokinetics describes how drug concentrations change as the body absorbs, distributes, metabolizes, and eliminates a drug [@medicine-source-00].
 
 ---
 

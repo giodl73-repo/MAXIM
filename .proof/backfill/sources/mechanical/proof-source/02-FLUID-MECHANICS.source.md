@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-FLUID-MECHANICS.md or promote .proof/backfill/sources/mechanical/proof-source/02-FLUID-MECHANICS.source.md after review"
 proof_original: "02-FLUID-MECHANICS.md"
+proof_repair_command: "proof backfill 02-FLUID-MECHANICS.md --output-source .proof/backfill/sources/mechanical/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -145,6 +148,10 @@ All else: approximations (boundary layer theory, potential flow) or CFD.
 ---
 
 ## Bernoulli Equation
+
+The standard form applies along a streamline for steady, incompressible
+flow when viscous effects are negligible. For a pipe with significant
+friction, include the head loss in the energy balance [@openstaxBernoulli, §14.6].
 
 Derived from Euler equations along a streamline (inviscid, steady, incompressible):
 ```

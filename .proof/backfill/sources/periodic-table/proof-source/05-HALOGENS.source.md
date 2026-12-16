@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-HALOGENS.md or promote .proof/backfill/sources/periodic-table/proof-source/05-HALOGENS.source.md after review"
 proof_original: "05-HALOGENS.md"
+proof_repair_command: "proof backfill 05-HALOGENS.md --output-source .proof/backfill/sources/periodic-table/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ F's small size → electron-electron repulsion in compact 2p shell overrides exp
 ---
 
 ## Oxidizing Power vs Electronegativity
+
+Electronegativity describes how strongly an atom attracts shared electrons in a bond. Fluorine ranks highest on the Pauling scale [@pt-os-covalent].
 
 These are related but distinct:
 

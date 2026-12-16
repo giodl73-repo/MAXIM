@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A wide-sense stationary process has a constant mean and an autocorrelation that depends only on the lag between samples [@signal-processing-source-06].
+
 A stochastic signal is one that can only be described statistically — no formula predicts
 each sample exactly. Noise, turbulence, financial prices, ECG variability are all stochastic.
 The power spectral density (PSD) is the frequency-domain description of a random process.

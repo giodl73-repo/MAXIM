@@ -39,9 +39,10 @@
       "signal-processing/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-signal-processing-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-signal-processing-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-signal-processing-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-signal-processing-source-corpus.mdport.json",
+    "mdport_pack_sections": 126,
     "guide_packs": [
       ".mdport/packs/maxim-signal-processing-overview.mdport.json",
       ".mdport/packs/maxim-signal-processing-fourier-analysis.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-signal-processing-wavelets.mdport.json",
       ".mdport/packs/maxim-signal-processing-applications.mdport.json"
     ],
+    "guide_pack_sections": {
+      "signal-processing/00-OVERVIEW.md": 11,
+      "signal-processing/01-FOURIER-ANALYSIS.md": 11,
+      "signal-processing/02-SAMPLING-THEORY.md": 11,
+      "signal-processing/03-FILTERS.md": 12,
+      "signal-processing/04-CONVOLUTION-CORRELATION.md": 12,
+      "signal-processing/05-Z-TRANSFORM.md": 12,
+      "signal-processing/06-STOCHASTIC-SIGNALS.md": 13,
+      "signal-processing/07-SPECTRAL-ESTIMATION.md": 10,
+      "signal-processing/08-WAVELETS.md": 12,
+      "signal-processing/09-APPLICATIONS.md": 22
+    },
     "fletch_registry": ".fletch/registries/maxim-signal-processing-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

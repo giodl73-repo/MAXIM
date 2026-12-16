@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/19-testing-documentation-fuzzing-and-benchmarking.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/19-testing-documentation-fuzzing-and-benchmarking.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:19-testing-documentation-fuzzing-and-benchmarking]
 concepts: [unit tests, integration tests, doc tests, examples, compile-fail tests, property testing, fuzzing, criterion, Miri, sanitizers]
 root_concepts: [testing]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

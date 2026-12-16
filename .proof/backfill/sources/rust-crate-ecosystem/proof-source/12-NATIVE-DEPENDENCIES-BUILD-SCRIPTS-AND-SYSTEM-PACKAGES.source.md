@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-NATIVE-DEPENDENCIES-BUILD-SCRIPTS-AND-SYSTEM-PACKAGES.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/12-NATIVE-DEPENDENCIES-BUILD-SCRIPTS-AND-SYSTEM-PACKAGES.source.md after review"
 proof_original: "12-NATIVE-DEPENDENCIES-BUILD-SCRIPTS-AND-SYSTEM-PACKAGES.md"
+proof_repair_command: "proof backfill 12-NATIVE-DEPENDENCIES-BUILD-SCRIPTS-AND-SYSTEM-PACKAGES.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/12-NATIVE-DEPENDENCIES-BUILD-SCRIPTS-AND-SYSTEM-PACKAGES.md
 canonical_path: rust-crate-ecosystem/12-NATIVE-DEPENDENCIES-BUILD-SCRIPTS-AND-SYSTEM-PACKAGES.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:12-native-dependencies-build-scripts-system-packages]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:12-native-dependencies-build-scripts-system-packages, git-history:rust-crate-ecosystem:12-native-dependencies-build-scripts-system-packages]
 concepts: [native dependencies, build.rs, system packages, sys crates, cross compilation]
 root_concepts: [native dependency integration]
 index_roles: [guide, root-concept]
@@ -53,6 +56,8 @@ The dependency review must include the native library, its package source,
 headers, compiler/linker, ABI, license, advisories, and deployment model.
 
 ## `build.rs` as Executed Code
+
+Cargo compiles and runs a build script before building its package. Cross-compiling code in the script should consult target environment variables because `cfg!` in the script describes the host build [@cargoBuildScripts].
 
 A build script is compiled for the host and runs before the package's target
 units. It communicates with Cargo through stdout directives.

@@ -72,6 +72,8 @@ jobs:
           python tools/test_site_custody.py
           python tools/test_rust_build.py
           python tools/test_portable_routes.py
+          python tools/test_citations.py
+          python tools/test_guide_directory.py
       - name: Package and verify the complete original source archive
         run: |
           source_head=$(git rev-parse HEAD)
@@ -88,6 +90,19 @@ jobs:
             ${{ runner.temp }}/maxim-source-received.json
       - name: Build library and WASM search
         run: python tools/build-site.py --site site/MAXIM
+      - name: Audit the rendered guides and citations
+        run: |
+          python tools/audit-guide-citations.py --site site/MAXIM --verify-directory --verify-explore --require-citations \
+            --baseline context/waves/2026-12-15-citations-navigation-coverage/CORPUS-BASELINE.tsv \
+            --output "$RUNNER_TEMP/maxim-guide-coverage.json" \
+            --source-queue "$RUNNER_TEMP/maxim-source-queue.tsv" > /dev/null
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: guide-coverage
+          path: |
+            ${{ runner.temp }}/maxim-guide-coverage.json
+            ${{ runner.temp }}/maxim-source-queue.tsv
       - name: Compare original native and WASM search on the complete built index
         run: |
           cargo build --locked --example search-control
@@ -175,3 +190,45 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+      - name: Check public guide navigation and citations
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -euo pipefail
+          base="${PAGES_URL%/}"
+          fetch() {
+            curl --fail --silent --show-error --location \
+              --retry 5 --retry-all-errors --retry-delay 3 --max-time 20 \
+              "$base/$1" --output "$RUNNER_TEMP/$2"
+          }
+          fetch "" maxim-home.html
+          fetch "guides/" maxim-guides.html
+          fetch "guides/ai-engineering/" maxim-ai-guide-list.html
+          fetch "ai-engineering/04-AGENTS/" maxim-agents.html
+          fetch "search/search_index.json" maxim-public-search.json
+          python - <<'PY'
+          import json
+          import os
+          import re
+          from pathlib import Path
+
+          output = Path(os.environ["RUNNER_TEMP"])
+          checks = {
+              "maxim-home.html": 'href="guides/"',
+              "maxim-guides.html": 'href="ai-engineering/"',
+              "maxim-ai-guide-list.html": 'href="../../ai-engineering/04-AGENTS/"',
+              "maxim-agents.html": 'href="../../guides/ai-engineering/"',
+          }
+          for filename, link in checks.items():
+              if link not in (output / filename).read_text(encoding="utf-8"):
+                  raise SystemExit(f"Missing expected navigation link in {filename}: {link}")
+          agents = (output / "maxim-agents.html").read_text(encoding="utf-8")
+          for prefix in ("cite-ref-", "cite-call-"):
+              targets = set(re.findall(rf'href="#({prefix}[^"]+)"', agents))
+              anchors = set(re.findall(rf'id="({prefix}[^"]+)"', agents))
+              if not targets or targets != anchors:
+                  raise SystemExit(f"Missing or unresolved {prefix} links on the public Agents guide")
+          index = json.loads((output / "maxim-public-search.json").read_text(encoding="utf-8"))
+          if not any(doc["location"] == "ai-engineering/04-AGENTS/" for doc in index["docs"]):
+              raise SystemExit("The public search index is missing the Agents guide")
+          PY

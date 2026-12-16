@@ -4,7 +4,7 @@
   "registry_id": "maxim-rope-cordage-source-corpus",
   "fletches": [
     {
-      "id": "maxim.rope-cordage.source-corpus.pebble",
+      "id": "maxim.rope-cordage.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-rope-cordage-source-corpus",
+          "to": "maxim.rope-cordage.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-source-corpus.json",
             "module": "rope-cordage",
+            "guide": "rope-cordage/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.rope-cordage.fiber-materials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "rope-cordage",
+            "guide": "rope-cordage/01-FIBER-MATERIALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.rope-cordage.spinning-twisting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "rope-cordage",
+            "guide": "rope-cordage/02-SPINNING-TWISTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.rope-cordage.braiding-plaiting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "rope-cordage",
+            "guide": "rope-cordage/03-BRAIDING-PLAITING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.rope-cordage.rope-properties.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "rope-cordage",
+            "guide": "rope-cordage/04-ROPE-PROPERTIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.rope-cordage.knots-splices.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "rope-cordage",
+            "guide": "rope-cordage/05-KNOTS-SPLICES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.rope-cordage.historical-cordage.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "rope-cordage",
+            "guide": "rope-cordage/06-HISTORICAL-CORDAGE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.rope-cordage.marine-applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "rope-cordage",
+            "guide": "rope-cordage/07-MARINE-APPLICATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.rope-cordage.industrial-use.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "rope-cordage",
+            "guide": "rope-cordage/08-INDUSTRIAL-USE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.rope-cordage.modern-synthetics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "rope-cordage",
+            "guide": "rope-cordage/09-MODERN-SYNTHETICS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "rope-cordage",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
+          "to": "maxim.rope-cordage.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "rope-cordage",
             "guide": "rope-cordage/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.rope-cordage.overview.pebble",
+      "id": "maxim.rope-cordage.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.overview.view",
+          "to": "maxim.rope-cordage.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "rope-cordage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-overview.json",
-            "module": "rope-cordage",
+            "guide": "rope-cordage/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-rope-cordage-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
+          "to": "maxim.rope-cordage.fiber-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "rope-cordage",
             "guide": "rope-cordage/01-FIBER-MATERIALS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.rope-cordage.fiber-materials.pebble",
+      "id": "maxim.rope-cordage.fiber-materials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.fiber-materials.view",
+          "to": "maxim.rope-cordage.fiber-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "rope-cordage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-fiber-materials.json",
-            "module": "rope-cordage",
+            "guide": "rope-cordage/01-FIBER-MATERIALS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-rope-cordage-fiber-materials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
+          "to": "maxim.rope-cordage.spinning-twisting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "rope-cordage",
             "guide": "rope-cordage/02-SPINNING-TWISTING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.rope-cordage.spinning-twisting.pebble",
+      "id": "maxim.rope-cordage.spinning-twisting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.spinning-twisting.view",
+          "to": "maxim.rope-cordage.spinning-twisting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "rope-cordage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-spinning-twisting.json",
-            "module": "rope-cordage",
+            "guide": "rope-cordage/02-SPINNING-TWISTING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-rope-cordage-spinning-twisting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
+          "to": "maxim.rope-cordage.braiding-plaiting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "rope-cordage",
             "guide": "rope-cordage/03-BRAIDING-PLAITING.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.rope-cordage.braiding-plaiting.pebble",
+      "id": "maxim.rope-cordage.braiding-plaiting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.braiding-plaiting.view",
+          "to": "maxim.rope-cordage.braiding-plaiting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "rope-cordage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-braiding-plaiting.json",
-            "module": "rope-cordage",
+            "guide": "rope-cordage/03-BRAIDING-PLAITING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-rope-cordage-braiding-plaiting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
+          "to": "maxim.rope-cordage.rope-properties.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "rope-cordage",
             "guide": "rope-cordage/04-ROPE-PROPERTIES.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.rope-cordage.rope-properties.pebble",
+      "id": "maxim.rope-cordage.rope-properties.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.rope-properties.view",
+          "to": "maxim.rope-cordage.rope-properties.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "rope-cordage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-rope-properties.json",
-            "module": "rope-cordage",
+            "guide": "rope-cordage/04-ROPE-PROPERTIES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-rope-cordage-rope-properties.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
+          "to": "maxim.rope-cordage.knots-splices.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "rope-cordage",
             "guide": "rope-cordage/05-KNOTS-SPLICES.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.rope-cordage.knots-splices.pebble",
+      "id": "maxim.rope-cordage.knots-splices.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.knots-splices.view",
+          "to": "maxim.rope-cordage.knots-splices.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "rope-cordage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-knots-splices.json",
-            "module": "rope-cordage",
+            "guide": "rope-cordage/05-KNOTS-SPLICES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-rope-cordage-knots-splices.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
+          "to": "maxim.rope-cordage.historical-cordage.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "rope-cordage",
             "guide": "rope-cordage/06-HISTORICAL-CORDAGE.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.rope-cordage.historical-cordage.pebble",
+      "id": "maxim.rope-cordage.historical-cordage.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.historical-cordage.view",
+          "to": "maxim.rope-cordage.historical-cordage.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "rope-cordage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-historical-cordage.json",
-            "module": "rope-cordage",
+            "guide": "rope-cordage/06-HISTORICAL-CORDAGE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-rope-cordage-historical-cordage.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
+          "to": "maxim.rope-cordage.marine-applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "rope-cordage",
             "guide": "rope-cordage/07-MARINE-APPLICATIONS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.rope-cordage.marine-applications.pebble",
+      "id": "maxim.rope-cordage.marine-applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.marine-applications.view",
+          "to": "maxim.rope-cordage.marine-applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "rope-cordage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-marine-applications.json",
-            "module": "rope-cordage",
+            "guide": "rope-cordage/07-MARINE-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-rope-cordage-marine-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
+          "to": "maxim.rope-cordage.industrial-use.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "rope-cordage",
             "guide": "rope-cordage/08-INDUSTRIAL-USE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.rope-cordage.industrial-use.pebble",
+      "id": "maxim.rope-cordage.industrial-use.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.industrial-use.view",
+          "to": "maxim.rope-cordage.industrial-use.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "rope-cordage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-industrial-use.json",
-            "module": "rope-cordage",
+            "guide": "rope-cordage/08-INDUSTRIAL-USE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-rope-cordage-industrial-use.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
+          "to": "maxim.rope-cordage.modern-synthetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "rope-cordage",
             "guide": "rope-cordage/09-MODERN-SYNTHETICS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.rope-cordage.modern-synthetics.pebble",
+      "id": "maxim.rope-cordage.modern-synthetics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.rope-cordage.modern-synthetics.view",
+          "to": "maxim.rope-cordage.modern-synthetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "rope-cordage",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.rope-cordage.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-rope-cordage-modern-synthetics.json",
-            "module": "rope-cordage",
+            "guide": "rope-cordage/09-MODERN-SYNTHETICS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-rope-cordage-modern-synthetics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

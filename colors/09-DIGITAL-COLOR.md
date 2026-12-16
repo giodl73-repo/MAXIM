@@ -106,6 +106,8 @@ BANDING ARTIFACT:
 
 ## Gamma Encoding
 
+The sRGB transfer function is piecewise. It uses a linear segment near black and a power-law segment across the rest of its standard range [@w3c-css-color-4, section 10.2].
+
 ```
 THE PROBLEM (perceptual quantization):
 

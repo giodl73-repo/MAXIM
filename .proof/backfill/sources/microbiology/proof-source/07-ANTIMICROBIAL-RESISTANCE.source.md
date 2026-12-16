@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ANTIMICROBIAL-RESISTANCE.md or promote .proof/backfill/sources/microbiology/proof-source/07-ANTIMICROBIAL-RESISTANCE.source.md after review"
 proof_original: "07-ANTIMICROBIAL-RESISTANCE.md"
+proof_repair_command: "proof backfill 07-ANTIMICROBIAL-RESISTANCE.md --output-source .proof/backfill/sources/microbiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Antimicrobial Resistance
 
 ## The Big Picture
+
+Antimicrobial resistance occurs when microorganisms become less susceptible to medicines used to treat them [@microbiology-source-07].
 
 ```
 ANTIMICROBIAL RESISTANCE: THE EVOLUTION CRISIS

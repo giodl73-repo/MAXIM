@@ -54,6 +54,8 @@ What they built in response:
 
 ## Augustin-Louis Cauchy (1789–1857)
 
+Cauchy published the *Cours d’analyse* in 1821, giving limits and convergence a central place in his treatment of analysis [@mathbio-cauchy].
+
 ### Who He Was
 
 French mathematician. Prolific — published ~800 papers (second most ever, after Euler).

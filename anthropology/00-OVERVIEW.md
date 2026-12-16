@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+The four-field approach brings together biological anthropology,
+archaeology, cultural anthropology, and linguistic anthropology. The fields
+ask related questions using different kinds of evidence
+[@openstaxAnthroFourFields, §1.2].
+
 ```
 +------------------------------------------------------------------+
 |                     ANTHROPOLOGY                                 |

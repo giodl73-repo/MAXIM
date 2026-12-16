@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A rotating updraft defines a supercell. Other visible storm features can vary, so their absence by itself does not rule out a supercell [@nwsSupercellUpdraft].
+
 Severe weather requires three ingredients: instability (CAPE), moisture, and wind shear. The wind shear component — both speed shear and directional shear — is what separates ordinary thunderstorms from organized, long-lived severe weather systems.
 
 ```

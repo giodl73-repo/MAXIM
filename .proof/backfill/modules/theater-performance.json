@@ -39,9 +39,10 @@
       "theater-performance/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-theater-performance-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-theater-performance-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-theater-performance-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-theater-performance-source-corpus.mdport.json",
+    "mdport_pack_sections": 150,
     "guide_packs": [
       ".mdport/packs/maxim-theater-performance-overview.mdport.json",
       ".mdport/packs/maxim-theater-performance-greek-origins.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-theater-performance-dance.mdport.json",
       ".mdport/packs/maxim-theater-performance-performance-studies.mdport.json"
     ],
+    "guide_pack_sections": {
+      "theater-performance/00-OVERVIEW.md": 10,
+      "theater-performance/01-GREEK-ORIGINS.md": 19,
+      "theater-performance/02-ROMAN-MEDIEVAL.md": 15,
+      "theater-performance/03-RENAISSANCE-BAROQUE.md": 13,
+      "theater-performance/04-MODERN-DRAMA.md": 14,
+      "theater-performance/05-ACTING-THEORY.md": 14,
+      "theater-performance/06-STAGECRAFT.md": 15,
+      "theater-performance/07-OPERA.md": 16,
+      "theater-performance/08-DANCE.md": 19,
+      "theater-performance/09-PERFORMANCE-STUDIES.md": 15
+    },
     "fletch_registry": ".fletch/registries/maxim-theater-performance-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

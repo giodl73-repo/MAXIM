@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SUCCESSION-STABILITY.md or promote .proof/backfill/sources/ecology/proof-source/05-SUCCESSION-STABILITY.source.md after review"
 proof_original: "05-SUCCESSION-STABILITY.md"
+proof_repair_command: "proof backfill 05-SUCCESSION-STABILITY.md --output-source .proof/backfill/sources/ecology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -89,6 +92,8 @@ EXAMPLE: Glacial retreat (Glacier Bay, Alaska — studied since 1800s)
 ---
 
 ## Secondary Succession — Rebuilding from Disruption
+
+Secondary succession can begin where a disturbance leaves soil in place. That starting condition differs from primary succession on a newly exposed substrate without developed soil [@openstaxEcoCommunity].
 
 When soil remains but vegetation is removed (fire, farming, logging, flood):
 

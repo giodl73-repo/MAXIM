@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-COMPLEX-INTEGRATION.md or promote .proof/backfill/sources/complex-analysis/proof-source/02-COMPLEX-INTEGRATION.source.md after review"
 proof_original: "02-COMPLEX-INTEGRATION.md"
+proof_repair_command: "proof backfill 02-COMPLEX-INTEGRATION.md --output-source .proof/backfill/sources/complex-analysis/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -201,6 +204,8 @@ Differentiating the Cauchy integral formula n times under the integral sign (jus
 ---
 
 ## Cauchy Inequality and Liouville's Theorem
+
+For an entire function bounded everywhere by M, Cauchy’s derivative estimate at any center gives a bound M/R for its first derivative. Letting the radius R grow forces the derivative to vanish [@dlmfComplexVariables].
 
 From the derivative formula, C = {|z − z₀| = r}:
 

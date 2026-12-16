@@ -4,7 +4,7 @@
   "registry_id": "maxim-embedded-systems-source-corpus",
   "fletches": [
     {
-      "id": "maxim.embedded-systems.source-corpus.pebble",
+      "id": "maxim.embedded-systems.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-embedded-systems-source-corpus",
+          "to": "maxim.embedded-systems.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-source-corpus.json",
             "module": "embedded-systems",
+            "guide": "embedded-systems/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.embedded-systems.microcontrollers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "embedded-systems",
+            "guide": "embedded-systems/01-MICROCONTROLLERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.embedded-systems.bare-metal.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "embedded-systems",
+            "guide": "embedded-systems/02-BARE-METAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.embedded-systems.interrupts-and-timers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "embedded-systems",
+            "guide": "embedded-systems/03-INTERRUPTS-AND-TIMERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.embedded-systems.rtos.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "embedded-systems",
+            "guide": "embedded-systems/04-RTOS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.embedded-systems.memory-and-dma.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "embedded-systems",
+            "guide": "embedded-systems/05-MEMORY-AND-DMA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.embedded-systems.peripherals-and-buses.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "embedded-systems",
+            "guide": "embedded-systems/06-PERIPHERALS-AND-BUSES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.embedded-systems.real-time-constraints.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "embedded-systems",
+            "guide": "embedded-systems/07-REAL-TIME-CONSTRAINTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.embedded-systems.power-management.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "embedded-systems",
+            "guide": "embedded-systems/08-POWER-MANAGEMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.embedded-systems.debug-and-toolchain.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "embedded-systems",
+            "guide": "embedded-systems/09-DEBUG-AND-TOOLCHAIN.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "embedded-systems",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
+          "to": "maxim.embedded-systems.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "embedded-systems",
             "guide": "embedded-systems/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.embedded-systems.overview.pebble",
+      "id": "maxim.embedded-systems.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.overview.view",
+          "to": "maxim.embedded-systems.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "embedded-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-overview.json",
-            "module": "embedded-systems",
+            "guide": "embedded-systems/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-embedded-systems-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
+          "to": "maxim.embedded-systems.microcontrollers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "embedded-systems",
             "guide": "embedded-systems/01-MICROCONTROLLERS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.embedded-systems.microcontrollers.pebble",
+      "id": "maxim.embedded-systems.microcontrollers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.microcontrollers.view",
+          "to": "maxim.embedded-systems.microcontrollers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "embedded-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-microcontrollers.json",
-            "module": "embedded-systems",
+            "guide": "embedded-systems/01-MICROCONTROLLERS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-embedded-systems-microcontrollers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
+          "to": "maxim.embedded-systems.bare-metal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "embedded-systems",
             "guide": "embedded-systems/02-BARE-METAL.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.embedded-systems.bare-metal.pebble",
+      "id": "maxim.embedded-systems.bare-metal.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.bare-metal.view",
+          "to": "maxim.embedded-systems.bare-metal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "embedded-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-bare-metal.json",
-            "module": "embedded-systems",
+            "guide": "embedded-systems/02-BARE-METAL.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-embedded-systems-bare-metal.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
+          "to": "maxim.embedded-systems.interrupts-and-timers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "embedded-systems",
             "guide": "embedded-systems/03-INTERRUPTS-AND-TIMERS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.embedded-systems.interrupts-and-timers.pebble",
+      "id": "maxim.embedded-systems.interrupts-and-timers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.interrupts-and-timers.view",
+          "to": "maxim.embedded-systems.interrupts-and-timers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "embedded-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-interrupts-and-timers.json",
-            "module": "embedded-systems",
+            "guide": "embedded-systems/03-INTERRUPTS-AND-TIMERS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-embedded-systems-interrupts-and-timers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
+          "to": "maxim.embedded-systems.rtos.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "embedded-systems",
             "guide": "embedded-systems/04-RTOS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.embedded-systems.rtos.pebble",
+      "id": "maxim.embedded-systems.rtos.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.rtos.view",
+          "to": "maxim.embedded-systems.rtos.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "embedded-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-rtos.json",
-            "module": "embedded-systems",
+            "guide": "embedded-systems/04-RTOS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-embedded-systems-rtos.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
+          "to": "maxim.embedded-systems.memory-and-dma.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "embedded-systems",
             "guide": "embedded-systems/05-MEMORY-AND-DMA.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.embedded-systems.memory-and-dma.pebble",
+      "id": "maxim.embedded-systems.memory-and-dma.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.memory-and-dma.view",
+          "to": "maxim.embedded-systems.memory-and-dma.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "embedded-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-memory-and-dma.json",
-            "module": "embedded-systems",
+            "guide": "embedded-systems/05-MEMORY-AND-DMA.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-embedded-systems-memory-and-dma.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
+          "to": "maxim.embedded-systems.peripherals-and-buses.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "embedded-systems",
             "guide": "embedded-systems/06-PERIPHERALS-AND-BUSES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.embedded-systems.peripherals-and-buses.pebble",
+      "id": "maxim.embedded-systems.peripherals-and-buses.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.peripherals-and-buses.view",
+          "to": "maxim.embedded-systems.peripherals-and-buses.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "embedded-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-peripherals-and-buses.json",
-            "module": "embedded-systems",
+            "guide": "embedded-systems/06-PERIPHERALS-AND-BUSES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-embedded-systems-peripherals-and-buses.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
+          "to": "maxim.embedded-systems.real-time-constraints.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "embedded-systems",
             "guide": "embedded-systems/07-REAL-TIME-CONSTRAINTS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.embedded-systems.real-time-constraints.pebble",
+      "id": "maxim.embedded-systems.real-time-constraints.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.real-time-constraints.view",
+          "to": "maxim.embedded-systems.real-time-constraints.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "embedded-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-real-time-constraints.json",
-            "module": "embedded-systems",
+            "guide": "embedded-systems/07-REAL-TIME-CONSTRAINTS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-embedded-systems-real-time-constraints.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
+          "to": "maxim.embedded-systems.power-management.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "embedded-systems",
             "guide": "embedded-systems/08-POWER-MANAGEMENT.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.embedded-systems.power-management.pebble",
+      "id": "maxim.embedded-systems.power-management.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.power-management.view",
+          "to": "maxim.embedded-systems.power-management.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "embedded-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-power-management.json",
-            "module": "embedded-systems",
+            "guide": "embedded-systems/08-POWER-MANAGEMENT.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-embedded-systems-power-management.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
+          "to": "maxim.embedded-systems.debug-and-toolchain.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "embedded-systems",
             "guide": "embedded-systems/09-DEBUG-AND-TOOLCHAIN.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.embedded-systems.debug-and-toolchain.pebble",
+      "id": "maxim.embedded-systems.debug-and-toolchain.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.embedded-systems.debug-and-toolchain.view",
+          "to": "maxim.embedded-systems.debug-and-toolchain.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "embedded-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.embedded-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-embedded-systems-debug-and-toolchain.json",
-            "module": "embedded-systems",
+            "guide": "embedded-systems/09-DEBUG-AND-TOOLCHAIN.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-embedded-systems-debug-and-toolchain.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

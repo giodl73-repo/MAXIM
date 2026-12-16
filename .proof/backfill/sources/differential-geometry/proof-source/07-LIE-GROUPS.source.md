@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-LIE-GROUPS.md or promote .proof/backfill/sources/differential-geometry/proof-source/07-LIE-GROUPS.source.md after review"
 proof_original: "07-LIE-GROUPS.md"
+proof_repair_command: "proof backfill 07-LIE-GROUPS.md --output-source .proof/backfill/sources/differential-geometry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,9 @@ updated: null
 # Lie Groups and Lie Algebras
 
 ## The Big Picture
+
+A Lie group is a smooth manifold with a group structure for which
+multiplication and inversion are smooth [@leeSmoothManifolds, Lie Groups].
 
 A Lie group is simultaneously a smooth manifold and a group, with the two structures compatible. Lie algebras are their linearizations at the identity. Lie groups are the mathematical home of continuous symmetry.
 

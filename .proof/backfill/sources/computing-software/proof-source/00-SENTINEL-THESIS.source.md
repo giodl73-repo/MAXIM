@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-SENTINEL-THESIS.md or promote .proof/backfill/sources/computing-software/proof-source/00-SENTINEL-THESIS.source.md after review"
 proof_original: "00-SENTINEL-THESIS.md"
+proof_repair_command: "proof backfill 00-SENTINEL-THESIS.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## The Landscape: Three Domains, One Principle
+
+The FLP result shows that deterministic consensus can fail to terminate in a fully asynchronous system that permits even one process to crash [@fischer1985flp].
 
 ```
 THE SENTINEL'S DOMAIN

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CONTROLLED-VOCABULARIES.md or promote .proof/backfill/sources/library-information-science/proof-source/03-CONTROLLED-VOCABULARIES.source.md after review"
 proof_original: "03-CONTROLLED-VOCABULARIES.md"
+proof_repair_command: "proof backfill 03-CONTROLLED-VOCABULARIES.md --output-source .proof/backfill/sources/library-information-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: library-information-science/03-CONTROLLED-VOCABULARIES.md
 canonical_path: library-information-science/03-CONTROLLED-VOCABULARIES.md
-backsource_ids: [proof-backfill:library-information-science:03-vocabularies, git-history:library-information-science:03-vocabularies]
+backsource_ids: [proof-backfill:library-information-science:03-controlled-vocabularies, git-history:library-information-science:03-controlled-vocabularies]
 concepts: [controlled vocabulary, LCSH, thesaurus, taxonomy, ontology, authority control, ISO 25964, SKOS, subject heading]
 root_concepts: [controlled vocabulary]
 index_roles: [guide]
@@ -100,6 +103,8 @@ authority records for the same person — entity resolution across organizations
 ---
 
 ## LCSH — Library of Congress Subject Headings
+
+The Library of Congress publishes LCSH as a controlled vocabulary for describing the subjects of materials [@lis-loc-lcsh].
 
 LCSH is the dominant subject vocabulary in the English-speaking world: a controlled
 list of subject headings maintained by the Library of Congress, attached to catalog

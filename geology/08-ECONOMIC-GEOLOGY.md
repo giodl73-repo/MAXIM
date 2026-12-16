@@ -45,6 +45,8 @@ Economic geology connects geologic processes to resource extraction. The core co
 
 ## Ore Deposit Classification
 
+The USGS porphyry copper model describes features such as host intrusions, alteration, and mineralization for resource assessment. Use these characteristics together when comparing an occurrence with the model [@usgsPorphyryCopper].
+
 ### Magmatic Deposits — Crystallization from Magma
 
 ```

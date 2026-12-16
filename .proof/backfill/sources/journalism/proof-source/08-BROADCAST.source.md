@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-BROADCAST.md or promote .proof/backfill/sources/journalism/proof-source/08-BROADCAST.source.md after review"
 proof_original: "08-BROADCAST.md"
+proof_repair_command: "proof backfill 08-BROADCAST.md --output-source .proof/backfill/sources/journalism/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ BROADCAST JOURNALISM ECOSYSTEM
 ---
 
 ## Television News Structure
+
+Broadcast copy is written for listeners. Reading a script aloud helps catch sentences that are hard to follow on first hearing [@journalism-uf-broadcast].
 
 ```
 TV NEWS PACKAGE ANATOMY

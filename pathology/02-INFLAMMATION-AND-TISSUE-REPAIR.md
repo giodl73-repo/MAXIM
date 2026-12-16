@@ -55,6 +55,8 @@ advice. Disease entities are named only to illustrate a mechanism; the catalog i
 
 ## The Big Picture: Inflammation Is a Defense Program With a Repair Back-End
 
+Hemostasis, inflammation, proliferation, and remodeling overlap during wound healing [@pathology-source-02].
+
 The novice mental model is "inflammation = swelling, and swelling is bad." The expert model is
 a **protective response program** with a defined lifecycle: **detect** an injurious agent or
 dead tissue, **recruit** plasma proteins and leukocytes to the site, **destroy or contain**

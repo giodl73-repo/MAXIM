@@ -129,6 +129,8 @@ On PowerShell, run `cargo generate-lockfile`, then
 
 ## Context Propagation
 
+W3C Trace Context specifies the HTTP headers `traceparent` and `tracestate` for passing trace context among services. Keep the propagation contract consistent across boundaries [@w3c2021tracecontext].
+
 ```
 same function stack     span guard / instrumentation
 async task              instrument the future; preserve task context

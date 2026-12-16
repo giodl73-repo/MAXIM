@@ -51,6 +51,8 @@ GRID STABILITY TAXONOMY:
 
 ## Frequency: The Grid's Universal Consensus Variable
 
+Primary frequency response adjusts a resource’s power output when it senses a frequency deviation, helping counter the imbalance that caused it [@nerc-frequency-control].
+
 Every synchronized generator in the Eastern Interconnection operates around the same electrical frequency and phase relationship. This is not a protocol choice -- it is physics. If machines drift too far apart, synchronizing torque and protection systems determine whether they remain stable or trip.
 
 **The consensus emerges from electromagnetic coupling:** When generator A speeds up slightly, it generates a slightly higher voltage at that instant → pushes current into the system → exerts a retarding torque on A and an accelerating torque on every other synchronized generator. The whole system naturally resists divergence. This is synchronizing torque — the electrical spring that holds all generators together.

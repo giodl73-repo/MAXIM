@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-WASTEWATER.md or promote .proof/backfill/sources/environmental-engineering/proof-source/02-WASTEWATER.source.md after review"
 proof_original: "02-WASTEWATER.md"
+proof_repair_command: "proof backfill 02-WASTEWATER.md --output-source .proof/backfill/sources/environmental-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ treatment train must be designed to meet them.
 ---
 
 ## Wastewater Characterization
+
+The federal secondary treatment regulation uses five-day biochemical oxygen demand, suspended solids, and pH to describe minimum effluent quality under 40 CFR 133.102 [@cfr-secondary-treatment].
 
 Before sizing any unit process, quantify what you are treating.
 

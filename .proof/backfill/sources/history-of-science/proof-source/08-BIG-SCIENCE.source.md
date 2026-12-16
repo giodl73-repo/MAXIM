@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-BIG-SCIENCE.md or promote .proof/backfill/sources/history-of-science/proof-source/08-BIG-SCIENCE.source.md after review"
 proof_original: "08-BIG-SCIENCE.md"
+proof_repair_command: "proof backfill 08-BIG-SCIENCE.md --output-source .proof/backfill/sources/history-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -170,6 +173,8 @@ Scientists entering policy advocacy -- new role.
 
 ## Layer 2: Post-WWII Physics Funding
 
+The CERN Convention, signed by 12 founding states in 1953, entered into force on 29 September 1954. It provides a dated example of how states organized long-term support for a shared research institution [@cernFoundingConvention].
+
 ### The New Infrastructure
 
 The Second World War demonstrated that science could determine military outcomes (radar, proximity fuse, nuclear weapons, operations research). The US government institutionalized science funding at unprecedented scale.
@@ -288,7 +293,7 @@ CERN (Conseil Europeen pour la Recherche Nucleaire, 1954):
 ORIGINS:
 Post-war European science: US dominated.
 Bohr, de Broglie, Auger: proposal for European physics lab.
-12 founding nations (1954); now 23 member states.
+12 founding member states (1954).
 
 GOVERNANCE:
 Member states pay according to GDP.

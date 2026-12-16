@@ -25,6 +25,10 @@ updated: null
 
 ## Big Picture: Avionics Architecture
 
+In a conventional pitot-static system, the airspeed indicator uses
+pitot and static pressure. The altimeter and vertical speed indicator
+use static pressure [@faaPilotHandbook25c, Chapter 8].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │                          AVIONICS SYSTEM STACK                               │

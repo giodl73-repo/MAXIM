@@ -48,6 +48,8 @@ ADDITIVE PROCESS LANDSCAPE
 
 ## FDM / FFF (Fused Deposition Modeling / Fused Filament Fabrication)
 
+Material extrusion selectively dispenses material through a nozzle. A filament-fed printer deposits softened thermoplastic along programmed paths [@mfg-nist-extrusion].
+
 ### Process Physics
 
 ```

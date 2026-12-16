@@ -21,6 +21,8 @@ updated: null
 
 ## The Landscape
 
+Invention often proceeds through a sequence of contributions. At Bell Labs, John Bardeen and Walter Brattain demonstrated a point-contact device in 1947, and William Shockley proposed the junction transistor the following year [@chm-early-transistors].
+
 Engineering and invention span human civilization — from Archimedes applying mathematics to mechanisms to Elon Musk vertically integrating rocket manufacturing. The through-line: applying systematic knowledge (mathematical, empirical, or intuitive) to build things that work.
 
 ```

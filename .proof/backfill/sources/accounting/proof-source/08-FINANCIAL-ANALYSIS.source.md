@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-FINANCIAL-ANALYSIS.md or promote .proof/backfill/sources/accounting/proof-source/08-FINANCIAL-ANALYSIS.source.md after review"
 proof_original: "08-FINANCIAL-ANALYSIS.md"
+proof_repair_command: "proof backfill 08-FINANCIAL-ANALYSIS.md --output-source .proof/backfill/sources/accounting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Financial Statement Analysis — Ratios and DuPont
 
 ## The Big Picture
+
+Use the numerator and denominator that match the question. Inventory
+turnover, for example, divides the period's cost of sales by average
+inventory for that period [@secFinancialStatementGuide, Financial Statement Ratios].
 
 Ratio analysis turns the three statements into **comparable, dimensionless metrics** that
 let you judge a firm against its own history, its peers, and benchmarks. Raw numbers are

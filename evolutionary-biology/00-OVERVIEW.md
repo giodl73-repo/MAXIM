@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Populations evolve over generations when inherited traits change in frequency. Individuals can develop or acclimate during their lifetimes [@openstaxEvolutionMechanisms].
+
 Evolution is the unifying theory of all biology. Every module in this directory maps to
 one axis of the full framework:
 

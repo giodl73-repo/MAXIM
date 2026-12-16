@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PROCESSING.md or promote .proof/backfill/sources/plastics-polymers/proof-source/05-PROCESSING.source.md after review"
 proof_original: "05-PROCESSING.md"
+proof_repair_command: "proof backfill 05-PROCESSING.md --output-source .proof/backfill/sources/plastics-polymers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ The difference is how the shaping step is done.
 ---
 
 ## Melt Rheology — The Foundation
+
+Many polymer melts shear-thin, so their apparent viscosity decreases as shear rate increases [@mp-annual-polymer-rheology].
 
 Processing forces depend on how polymer melts flow. Polymer melts are
 non-Newtonian (shear-thinning) — viscosity decreases with shear rate.

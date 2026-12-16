@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Vehicle revenue miles measure the distance transit vehicles travel while providing service to passengers [@transportation-source-06].
+
 Urban transit is fundamentally a network problem. Its value grows non-linearly with coverage — a transit system that gets you to 90% of destinations is far more than 2× as useful as one covering 45%. This is Metcalfe's law applied to physical mobility. The challenge is that building a high-coverage network costs proportionally to coverage, while the utility benefit grows faster — which creates the political economy of transit: underinvestment is the stable equilibrium unless cities intervene.
 
 ```

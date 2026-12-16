@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The epidermis forms the outer epithelial layer. The underlying dermis contains connective tissue, blood vessels, hair follicles, and sweat glands [@openstax-ap-5-1-layers-of-the-skin].
+
 ```
 INTEGUMENTARY SYSTEM: skin + hair + nails + glands
 Largest organ: ~2 m², 3–5 kg (~7% body weight)

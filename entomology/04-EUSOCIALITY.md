@@ -57,6 +57,8 @@ EUSOCIAL INSECTS:
 
 ## Hamilton's Kin Selection: The Evolutionary Engine
 
+Hamilton’s inclusive fitness framework accounts for an individual’s effects on relatives’ reproduction, weighted by relatedness [@hamilton-social-behaviour].
+
 ```
 HAMILTON'S RULE
 ================

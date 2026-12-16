@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PROTEIN-STRUCTURE.md or promote .proof/backfill/sources/biochemistry/proof-source/02-PROTEIN-STRUCTURE.source.md after review"
 proof_original: "02-PROTEIN-STRUCTURE.md"
+proof_repair_command: "proof backfill 02-PROTEIN-STRUCTURE.md --output-source .proof/backfill/sources/biochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -78,6 +81,8 @@ fold is the deterministic output of running it.**
 ---
 
 ## Level 1: Primary Structure — The Sequence
+
+Primary structure is the order of amino acids in a polypeptide. Secondary structure refers to local patterns such as alpha helices and beta sheets [@openstax-bio2e-3-4-proteins].
 
 The primary structure is the linear order of amino acids, written N-terminus to
 C-terminus (the free amino end to the free carboxyl end). It is held by **peptide

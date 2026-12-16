@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-FORM-ANALYSIS.md or promote .proof/backfill/sources/music-theory/proof-source/07-FORM-ANALYSIS.source.md after review"
 proof_original: "07-FORM-ANALYSIS.md"
+proof_repair_command: "proof backfill 07-FORM-ANALYSIS.md --output-source .proof/backfill/sources/music-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ Schenkerian analysis              Parse tree / AST hierarchy
 The parallel is structural, not metaphorical. Sonata form is a state machine with tonal states and thematic triggers; Schenkerian reduction is hierarchical decomposition from concrete surface to abstract structure — the same operation a parser performs on source code.
 
 ## The Big Picture: Music as Architecture
+
+Formal analysis distinguishes a section's musical content from its function within the larger piece [@music-omt-form].
 
 ```
 FORM = the large-scale structure — how sections relate and how the piece unfolds

@@ -82,6 +82,8 @@ KEY CROPS:
 
 ## Nitrogen Fixation: The Chemistry
 
+Most legumes form a symbiosis with rhizobia. The bacteria live in root nodules, where they convert atmospheric nitrogen into a form the plants can use [@ahdb-rhizobia-fixation].
+
 This is the most important biochemical pathway in agriculture. Most crop plants cannot access atmospheric N₂ directly. Legumes have a bacterial partner that does.
 
 ### The Chemistry

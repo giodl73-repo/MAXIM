@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ANCIENT-CIVILIZATIONS.md or promote .proof/backfill/sources/culinary-history/proof-source/02-ANCIENT-CIVILIZATIONS.source.md after review"
 proof_original: "02-ANCIENT-CIVILIZATIONS.md"
+proof_repair_command: "proof backfill 02-ANCIENT-CIVILIZATIONS.md --output-source .proof/backfill/sources/culinary-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Egyptian hieroglyphs: among earliest uses = temple offering records
 ---
 
 ## Mesopotamia: The Beer and Bread Civilization
+
+The Old Babylonian tablet YBC 4644 preserves written cooking recipes. It is one of three Old Babylonian culinary manuscripts identified in Yale’s collection by the Cuneiform Digital Library Initiative [@cdli-babylonian-cookbook].
 
 ### Beer as Nutritional Infrastructure
 

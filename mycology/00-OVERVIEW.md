@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Fungi are a distinct kingdom of eukaryotes that includes yeasts, molds, and mushroom-forming species [@mycology-source-00].
+
 ```
 +------------------------------------------------------------------+
 |                    KINGDOM FUNGI: THE LANDSCAPE                  |

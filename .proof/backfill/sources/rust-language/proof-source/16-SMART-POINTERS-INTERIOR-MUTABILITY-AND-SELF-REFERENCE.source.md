@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 16-SMART-POINTERS-INTERIOR-MUTABILITY-AND-SELF-REFERENCE.md or promote .proof/backfill/sources/rust-language/proof-source/16-SMART-POINTERS-INTERIOR-MUTABILITY-AND-SELF-REFERENCE.source.md after review"
 proof_original: "16-SMART-POINTERS-INTERIOR-MUTABILITY-AND-SELF-REFERENCE.md"
+proof_repair_command: "proof backfill 16-SMART-POINTERS-INTERIOR-MUTABILITY-AND-SELF-REFERENCE.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/16-SMART-POINTERS-INTERIOR-MUTABILITY-AND-SELF-REFERENCE.md
 canonical_path: rust-language/16-SMART-POINTERS-INTERIOR-MUTABILITY-AND-SELF-REFERENCE.md
-backsource_ids: [proof-backfill:rust-language:16-smart-pointers-interior-mutability-and-self-reference]
+backsource_ids: [proof-backfill:rust-language:16-smart-pointers-interior-mutability-and-self-reference, git-history:rust-language:16-smart-pointers-interior-mutability-and-self-reference]
 concepts: [Box, Rc, Arc, Weak, Cell, RefCell, UnsafeCell, Cow, interior mutability, self-reference]
 root_concepts: [smart pointers, interior mutability]
 index_roles: [guide, root-concept]
@@ -102,6 +105,8 @@ struct Node { parent: RefCell<Weak<Node>>, children: RefCell<Vec<Rc<Node>>> }
 ```
 
 ## Interior Mutability: Mutate Through `&T`
+
+`RefCell` checks borrowing at runtime. A conflicting `borrow_mut` panics, while `try_borrow_mut` reports the conflict as an error [@rustStdRefCell].
 
 The borrow checker forbids mutating through a shared `&T`. Interior-mutability
 types provide a **safe** hole in that rule by moving the aliasing check to

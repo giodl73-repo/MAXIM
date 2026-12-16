@@ -4,7 +4,7 @@
   "registry_id": "maxim-neuroscience-source-corpus",
   "fletches": [
     {
-      "id": "maxim.neuroscience.source-corpus.pebble",
+      "id": "maxim.neuroscience.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,52 @@
       ],
       "edges": [
         {
-          "to": "maxim-neuroscience-source-corpus",
+          "to": "maxim.neuroscience.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-neuroscience-source-corpus.json",
             "module": "neuroscience",
+            "guide": "neuroscience/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.neuroscience.neurons-signals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "neuroscience",
+            "guide": "neuroscience/01-NEURONS-SIGNALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.neuroscience.systems-circuits.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "neuroscience",
+            "guide": "neuroscience/02-SYSTEMS-CIRCUITS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.neuroscience.cognition-computation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "neuroscience",
+            "guide": "neuroscience/03-COGNITION-COMPUTATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.neuroscience.ai-bridge.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "neuroscience",
+            "guide": "neuroscience/04-AI-BRIDGE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +75,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "neuroscience",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +98,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.neuroscience.source-corpus.pebble",
+          "to": "maxim.neuroscience.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "neuroscience",
             "guide": "neuroscience/00-OVERVIEW.md",
@@ -91,7 +132,7 @@
       }
     },
     {
-      "id": "maxim.neuroscience.overview.pebble",
+      "id": "maxim.neuroscience.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +142,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.neuroscience.overview.view",
+          "to": "maxim.neuroscience.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "neuroscience",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.neuroscience.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-neuroscience-overview.json",
-            "module": "neuroscience",
+            "guide": "neuroscience/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +158,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-neuroscience-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +319,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.neuroscience.source-corpus.pebble",
+          "to": "maxim.neuroscience.neurons-signals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "neuroscience",
             "guide": "neuroscience/01-NEURONS-SIGNALS.md",
@@ -320,7 +353,7 @@
       }
     },
     {
-      "id": "maxim.neuroscience.neurons-signals.pebble",
+      "id": "maxim.neuroscience.neurons-signals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +363,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.neuroscience.neurons-signals.view",
+          "to": "maxim.neuroscience.neurons-signals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "neuroscience",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.neuroscience.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-neuroscience-neurons-signals.json",
-            "module": "neuroscience",
+            "guide": "neuroscience/01-NEURONS-SIGNALS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +379,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-neuroscience-neurons-signals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +540,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.neuroscience.source-corpus.pebble",
+          "to": "maxim.neuroscience.systems-circuits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "neuroscience",
             "guide": "neuroscience/02-SYSTEMS-CIRCUITS.md",
@@ -549,7 +574,7 @@
       }
     },
     {
-      "id": "maxim.neuroscience.systems-circuits.pebble",
+      "id": "maxim.neuroscience.systems-circuits.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +584,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.neuroscience.systems-circuits.view",
+          "to": "maxim.neuroscience.systems-circuits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "neuroscience",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.neuroscience.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-neuroscience-systems-circuits.json",
-            "module": "neuroscience",
+            "guide": "neuroscience/02-SYSTEMS-CIRCUITS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +600,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-neuroscience-systems-circuits.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +761,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.neuroscience.source-corpus.pebble",
+          "to": "maxim.neuroscience.cognition-computation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "neuroscience",
             "guide": "neuroscience/03-COGNITION-COMPUTATION.md",
@@ -778,7 +795,7 @@
       }
     },
     {
-      "id": "maxim.neuroscience.cognition-computation.pebble",
+      "id": "maxim.neuroscience.cognition-computation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +805,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.neuroscience.cognition-computation.view",
+          "to": "maxim.neuroscience.cognition-computation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "neuroscience",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.neuroscience.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-neuroscience-cognition-computation.json",
-            "module": "neuroscience",
+            "guide": "neuroscience/03-COGNITION-COMPUTATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +821,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-neuroscience-cognition-computation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +982,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.neuroscience.source-corpus.pebble",
+          "to": "maxim.neuroscience.ai-bridge.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "neuroscience",
             "guide": "neuroscience/04-AI-BRIDGE.md",
@@ -1007,7 +1016,7 @@
       }
     },
     {
-      "id": "maxim.neuroscience.ai-bridge.pebble",
+      "id": "maxim.neuroscience.ai-bridge.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1026,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.neuroscience.ai-bridge.view",
+          "to": "maxim.neuroscience.ai-bridge.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "neuroscience",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.neuroscience.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-neuroscience-ai-bridge.json",
-            "module": "neuroscience",
+            "guide": "neuroscience/04-AI-BRIDGE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1042,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-neuroscience-ai-bridge.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

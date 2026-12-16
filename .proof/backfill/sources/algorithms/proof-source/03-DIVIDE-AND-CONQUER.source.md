@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-DIVIDE-AND-CONQUER.md or promote .proof/backfill/sources/algorithms/proof-source/03-DIVIDE-AND-CONQUER.source.md after review"
 proof_original: "03-DIVIDE-AND-CONQUER.md"
+proof_repair_command: "proof backfill 03-DIVIDE-AND-CONQUER.md --output-source .proof/backfill/sources/algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -75,6 +78,10 @@ by being clever in the combine step.
 ---
 
 ## Layer 1: The Template and the Two Canonical Sorts
+
+Merge sort recursively sorts two halves, then merges them in linear time.
+Balanced splitting gives logarithmic depth, so the total work is O(n log n)
+[@mitIntroAlgorithms, Lecture 3].
 
 ```
   divide_and_conquer(P):

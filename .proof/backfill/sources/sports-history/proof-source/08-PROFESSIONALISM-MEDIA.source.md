@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PROFESSIONALISM-MEDIA.md or promote .proof/backfill/sources/sports-history/proof-source/08-PROFESSIONALISM-MEDIA.source.md after review"
 proof_original: "08-PROFESSIONALISM-MEDIA.md"
+proof_repair_command: "proof backfill 08-PROFESSIONALISM-MEDIA.md --output-source .proof/backfill/sources/sports-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 08 — Professionalism and Media
 
 ## The Big Picture
+
+The 1936 Berlin Olympics were the first Olympic Games televised live, with viewing in public television rooms in Germany [@sports-history-source-08].
 
 ```
 SPORT'S ECONOMIC TRANSFORMATION: 1850 → 2024

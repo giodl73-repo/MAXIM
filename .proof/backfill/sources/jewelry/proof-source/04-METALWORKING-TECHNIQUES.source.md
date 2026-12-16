@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-METALWORKING-TECHNIQUES.md or promote .proof/backfill/sources/jewelry/proof-source/04-METALWORKING-TECHNIQUES.source.md after review"
 proof_original: "04-METALWORKING-TECHNIQUES.md"
+proof_repair_command: "proof backfill 04-METALWORKING-TECHNIQUES.md --output-source .proof/backfill/sources/jewelry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ casting
 ---
 
 ## Lost Wax Casting (Cire Perdue)
+
+The Met's Zenú ear ornaments illustrate lost-wax casting, in which an investment mold forms around a wax model that is removed before casting [@jewelry-met-zenu].
 
 5,000+ years of continuous use. The Harappan "Dancing Girl" (~2500 BCE) is the oldest identified example. Pre-Columbian Americas (Mixtec, Inca) arrived at the same process independently.
 

@@ -48,6 +48,8 @@ Kernel methods provide a rigorous framework for learning in infinite-dimensional
 
 ## Positive Definite Kernels
 
+A positive definite kernel has a positive semidefinite Gram matrix on every finite set of inputs [@mlt-scholkopf-kernels].
+
 **Definition**: A function k: X × X → ℝ is a positive definite (PD) kernel if:
 1. Symmetric: k(x, x') = k(x', x)
 2. Positive semidefinite: for any finite set {x₁,...,xₘ}, the Gram matrix K with Kᵢⱼ = k(xᵢ, xⱼ) is PSD

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A heading cut removes the end of a shoot, which can stimulate growth below the cut. A thinning cut removes a branch at its point of origin [@ucanr-pruning-fruit-trees].
+
 Pruning and training are the management of plant architecture to achieve specific goals: light distribution, fruit quality, structural safety, space limitation, or aesthetic form. The physiology is predictable once you understand the mechanisms.
 
 ```

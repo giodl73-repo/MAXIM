@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-FUTURE.md or promote .proof/backfill/sources/energy-storage/proof-source/09-FUTURE.source.md after review"
 proof_original: "09-FUTURE.md"
+proof_repair_command: "proof backfill 09-FUTURE.md --output-source .proof/backfill/sources/energy-storage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ GAP: 2-6x cost reduction needed
 ---
 
 ## ARPA-E DAYS Program (Duration Addition to Electricity Storage)
+
+DAYS targeted technologies capable of discharging at rated power for 10 to approximately 100 hours [@arpa-e-days-overview].
 
 ```
 ARPA-E DAYS PROGRAM

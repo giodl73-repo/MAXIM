@@ -52,6 +52,8 @@ Audience studies examines what people actually do with media -- not what it does
 
 ## Early Effects Research
 
+The two-step flow model emphasizes how opinion leaders can mediate the influence of mass media through interpersonal relationships [@media-katz-lazarsfeld].
+
 ### The Hypodermic Needle / Magic Bullet
 
 ```

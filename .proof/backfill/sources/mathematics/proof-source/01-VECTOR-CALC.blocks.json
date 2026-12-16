@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 155,
+      "line": 157,
       "heading_context": "## Gradient: ∇f",
       "confidence": "candidate",
       "text": "           ∂f         ∂f         ∂f\n  ∇f  =   ─── x̂  +  ─── ŷ  +  ─── ẑ\n           ∂x         ∂y         ∂z",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 166,
+      "line": 168,
       "heading_context": "## Gradient: ∇f",
       "confidence": "candidate",
       "text": "  TOPOGRAPHIC MAP (top view — contour lines of equal elevation f)\n\n        f=50 ─────────────────────\n        f=40 ─────────────────────\n        f=30 ─────────────────────       ∇f arrows point\n        f=20 ─────────────────────  →→→  perpendicular to\n        f=10 ─────────────────────       contour lines,\n        f=0  ─────────────────────       uphill",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 200,
+      "line": 202,
       "heading_context": "## Divergence: ∇·F",
       "confidence": "candidate",
       "text": "  F = Fx x̂ + Fy ŷ + Fz ẑ\n\n         ∂Fx   ∂Fy   ∂Fz\n  ∇·F =  ─── + ─── + ───\n          ∂x    ∂y    ∂z",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "diagram_like",
-      "line": 213,
+      "line": 215,
       "heading_context": "## Divergence: ∇·F",
       "confidence": "candidate",
       "text": "  ∇·F > 0  at a point:   SOURCE — field arrows radiate outward\n  ∇·F < 0  at a point:   SINK   — field arrows converge inward\n  ∇·F = 0  at a point:   field passes through without accumulating\n\n\n  SOURCE (∇·F > 0)       SINK (∇·F < 0)       UNIFORM (∇·F = 0)\n      ↑↗ →                  → ↘ ↓                  → → →\n     ↑  ·  →               ↑  ·  ↓                 → · →\n      ↖↙ ←                  ← ↗ ↑                  → → →",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "ascii_table_candidate",
-      "line": 244,
+      "line": 246,
       "heading_context": "## Curl: ∇×F",
       "confidence": "candidate",
       "text": "  ∇×F = det | x̂      ŷ      ẑ   |\n             | ∂/∂x  ∂/∂y  ∂/∂z |\n             | Fx     Fy     Fz   |\n\n       = (∂Fz/∂y - ∂Fy/∂z) x̂\n       + (∂Fx/∂z - ∂Fz/∂x) ŷ\n       + (∂Fy/∂x - ∂Fx/∂y) ẑ",
@@ -126,7 +126,7 @@
     {
       "id": "block-12",
       "kind": "diagram_like",
-      "line": 264,
+      "line": 266,
       "heading_context": "## Curl: ∇×F",
       "confidence": "candidate",
       "text": "  CURL = 0                    CURL ≠ 0\n  (no local rotation)         (local rotation present)\n\n    → → →                       ↑ ← ←\n    → → →                       ↑  ·  ←   ∇×F points out of page\n    → → →                       ↑ → →",
@@ -137,7 +137,7 @@
     {
       "id": "block-13",
       "kind": "ascii_table_candidate",
-      "line": 325,
+      "line": 327,
       "heading_context": "## Laplacian: ∇²f",
       "confidence": "candidate",
       "text": "  ∂²f/∂x² = 2,   ∂²f/∂y² = 2,   ∂²f/∂z² = -4\n\n  ∇²f = 2 + 2 + (-4) = 0    ← harmonic function",
@@ -148,7 +148,7 @@
     {
       "id": "block-14",
       "kind": "ascii_table_candidate",
-      "line": 335,
+      "line": 337,
       "heading_context": "## The Operators Together",
       "confidence": "candidate",
       "text": "+-------------------------------------------------------------------+\n|                                                                   |\n|   SCALAR FIELD f                         VECTOR FIELD F           |\n|                                                                   |\n|        │ ∇ (gradient)          ∇· (divergence) │                  |\n|        ▼                                        ▼                 |\n|   VECTOR FIELD ∇f              SCALAR FIELD ∇·F                   |\n|        │                                                          |\n|        │ ∇· (divergence of gradient)                              |\n|        ▼                                                          |\n|   SCALAR FIELD ∇²f = ∇·(∇f)   ← Laplacian                         |\n|                                                                   |\n|   VECTOR FIELD F                                                  |\n|        │ ∇× (curl)                                                |\n|        ▼                                                          |\n|   VECTOR FIELD ∇×F                                                |\n|                                                                   |\n+-------------------------------------------------------------------+",
@@ -159,7 +159,7 @@
     {
       "id": "block-15",
       "kind": "diagram_like",
-      "line": 396,
+      "line": 398,
       "heading_context": "## Preview: Maxwell Decoded",
       "confidence": "candidate",
       "text": "  ∇·E = ρ/ε₀\n  ─────────────────────────────────────────────────────────────────\n  \"The divergence of the electric field at a point equals the charge\n   density there (divided by ε₀). Electric field lines start on\n   positive charges and end on negative charges.\"\n\n\n  ∇·B = 0\n  ─────────────────────────────────────────────────────────────────\n  \"The magnetic field has zero divergence everywhere. There are no\n   magnetic monopoles. Every B field line that enters a region must\n   exit it.\"\n\n\n  ∇×E = -∂B/∂t\n  ─────────────────────────────────────────────────────────────────\n  \"The curl of the electric field equals the negative rate of change\n   of the magnetic field. A changing B field induces a curling E field.\n   This is how generators work.\"\n\n\n  ∇×B = μ₀J + μ₀ε₀ ∂E/∂t\n  ─────────────────────────────────────────────────────────────────\n  \"The curl of the magnetic field is caused by electric current J\n   and by a changing electric field. The second term (Maxwell's\n   addition) is what allows electromagnetic waves to propagate\n   through empty space.\"",
@@ -170,7 +170,7 @@
     {
       "id": "block-16",
       "kind": "ascii_table_candidate",
-      "line": 466,
+      "line": 468,
       "heading_context": "## Curvilinear Coordinates",
       "confidence": "candidate",
       "text": "the metric is ds² = dr² + r²dθ² + r²sin²θ dφ² — the r-dependent scale factors",
@@ -181,7 +181,7 @@
     {
       "id": "block-17",
       "kind": "ascii_table_candidate",
-      "line": 546,
+      "line": 548,
       "heading_context": "## Connections to Adjacent Mathematics",
       "confidence": "candidate",
       "text": "  (∂f/∂x)ᵢ ≈ (f(x+h) − f(x−h)) / 2h        (centered finite difference)\n  (∇·F)ᵢ   ≈ (Fₓ(x+h) − Fₓ(x−h))/2h + ...  (component sum)\n  (∇²f)ᵢ   ≈ (f(i+1) + f(i-1) − 2f(i)) / h²  (1D Laplacian stencil)",

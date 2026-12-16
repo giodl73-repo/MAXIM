@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-LINEAR-PROGRAMMING.md or promote .proof/backfill/sources/operations-research/proof-source/01-LINEAR-PROGRAMMING.source.md after review"
 proof_original: "01-LINEAR-PROGRAMMING.md"
+proof_repair_command: "proof backfill 01-LINEAR-PROGRAMMING.md --output-source .proof/backfill/sources/operations-research/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Linear Programming — Geometry and the Simplex Method
 
 ## The Big Picture
+
+A linear program optimizes a linear objective over a region described by linear constraints [@or-mit-lp].
 
 A linear program optimizes a **linear objective** over a **polyhedron** defined by linear inequalities. The entire theory rests on one geometric fact: the optimum, if it exists, is achieved at a **vertex** of the feasible polyhedron. The simplex method is a disciplined walk from vertex to vertex along edges, each step improving the objective, until no improving edge remains.
 
@@ -124,22 +129,7 @@ A **polyhedron** is $P = \{x : Ax \le b\}$, an intersection of finitely many hal
 
 *Hypotheses worth stating*: the "attained at a vertex" guarantee requires $P$ to have a vertex (equivalently, $P$ contains no line; standard form with $x \ge 0$ always satisfies this). If the optimum is attained on a higher-dimensional face, that face still contains a vertex which is also optimal.
 
-```
-   WHY THE OPTIMUM IS AT A VERTEX (intuition):
-
-   The objective c'x is linear. Its level sets {x : c'x = k} are parallel
-   hyperplanes. Push the hyperplane in direction c as far as P allows.
-   The LAST point(s) of contact form a face of P. A bounded face always
-   contains a vertex. So a vertex is always among the optima.
-
-        level sets of c'x
-        \    \    \    \
-         \    \    \    \   <-- push this way (increasing c'x)
-          \    \    \    \
-   +-------\----\----\----+
-   |  P     \    \    \   |* last contact = optimal vertex
-   +---------\----\----\--+
-```
+For a bounded LP polytope, imagine sliding a level set of the objective in the direction of improvement. The last level set that touches the feasible region contains at least one optimal vertex.
 
 ### Vertices ⟷ Basic Feasible Solutions (the bridge to algebra)
 

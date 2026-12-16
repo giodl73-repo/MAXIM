@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-EDITING-THEORY.md or promote .proof/backfill/sources/cinema-film/proof-source/08-EDITING-THEORY.source.md after review"
 proof_original: "08-EDITING-THEORY.md"
+proof_repair_command: "proof backfill 08-EDITING-THEORY.md --output-source .proof/backfill/sources/cinema-film/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -123,6 +126,8 @@ MODERN EXAMPLES:
 ---
 
 ## Invisible Editing
+
+An eyeline match uses the direction of a character’s glance to help the viewer place the object in the next shot. Keeping the shot arrangement consistent with the axis of action helps preserve that spatial relationship [@yale-film-editing, sections 1–2].
 
 ```
 INVISIBLE EDITING: THE GRAMMAR OF SEAMLESSNESS

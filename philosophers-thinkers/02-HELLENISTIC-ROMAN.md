@@ -21,6 +21,8 @@ updated: null
 
 ## The Shift After Alexander
 
+Epicurus describes the goal of life in terms of freedom from bodily pain and mental disturbance [@philosophers-thinkers-source-02].
+
 Alexander the Great's conquests (336–323 BCE) dissolved the Greek city-state as the natural political unit. The question that had animated Aristotle — how to flourish as a citizen of a polis — became less pressing. The new question: how do I live well as an individual in a vast cosmopolitan empire?
 
 ```

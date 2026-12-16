@@ -158,6 +158,8 @@ INTUITION: The boundary of a boundary is empty.
 
 ## Homology Groups
 
+The boundary of a boundary is zero, so boundaries form a subgroup of cycles. Taking the quotient identifies cycles whose difference bounds a chain [@hatcherAlgebraicTopology, §2.1].
+
 ### Cycles, Boundaries, Homology
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PYTHON-INTEROP.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/06-PYTHON-INTEROP.source.md after review"
 proof_original: "06-PYTHON-INTEROP.md"
+proof_repair_command: "proof backfill 06-PYTHON-INTEROP.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/06-PYTHON-INTEROP.md
 canonical_path: rust-interop-migration/06-PYTHON-INTEROP.md
-backsource_ids: [proof-backfill:rust-interop-migration:06-python-interop]
+backsource_ids: [proof-backfill:rust-interop-migration:06-python-interop, git-history:rust-interop-migration:06-python-interop]
 concepts: [Python interop, PyO3, maturin, CPython extension, abi3, GIL, Python wheel, buffer protocol]
 root_concepts: [Python interop]
 index_roles: [guide, root-concept]
@@ -95,6 +98,8 @@ If Python is one of several hosts, do not let `PyObject` become the canonical
 domain model. Use a Rust core plus adapters or a C/message-shaped core contract.
 
 ## GIL, Threads, and Reentrancy
+
+PyO3 can detach a thread from the Python interpreter for Rust-only work. Keep Python object access within the attached portion, including when a callback returns to Python [@pyo3Parallelism].
 
 Python object access requires the interpreter attachment/lock rules of the
 supported Python build. Long CPU or blocking work should not monopolize that

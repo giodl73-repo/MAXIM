@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-EXTRACTION-SMELTING.md or promote .proof/backfill/sources/metalworking/proof-source/01-EXTRACTION-SMELTING.source.md after review"
 proof_original: "01-EXTRACTION-SMELTING.md"
+proof_repair_command: "proof backfill 01-EXTRACTION-SMELTING.md --output-source .proof/backfill/sources/metalworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -45,6 +48,8 @@ Copper:
 ---
 
 ## Iron Ore and the Blast Furnace
+
+In the blast furnace route, coke supplies heat and helps reduce iron ore to produce molten iron [@metal-worldsteel-raw].
 
 ### Iron Ore Types
 

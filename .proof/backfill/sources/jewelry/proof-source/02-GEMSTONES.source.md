@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-GEMSTONES.md or promote .proof/backfill/sources/jewelry/proof-source/02-GEMSTONES.source.md after review"
 proof_original: "02-GEMSTONES.md"
+proof_repair_command: "proof backfill 02-GEMSTONES.md --output-source .proof/backfill/sources/jewelry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ ALL GEMSTONES
 ---
 
 ## The Seven Crystal Systems
+
+In three dimensions, the International Union of Crystallography distinguishes seven crystal systems, including separate trigonal and hexagonal systems [@jewelry-iucr-crystal].
 
 Crystal system determines: cleavage planes, optical class, and how light behaves inside the stone.
 

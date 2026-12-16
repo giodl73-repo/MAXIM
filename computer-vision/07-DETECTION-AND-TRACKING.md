@@ -99,6 +99,8 @@ tuning knob: too low merges distinct nearby objects; too high leaves duplicates.
 
 ## Layer 3: mAP — The Detection Scoreboard
 
+The COCO reference evaluator averages its headline detection AP over ten intersection-over-union thresholds from 0.50 to 0.95. AP at 0.50 is a separate statistic [@coco-evaluator, Params.setDetParams and COCOeval.summarize].
+
 **Mean Average Precision** is the headline detection metric. Build it up:
 precision-recall → average precision (area under the PR curve) per class → mean over
 classes.

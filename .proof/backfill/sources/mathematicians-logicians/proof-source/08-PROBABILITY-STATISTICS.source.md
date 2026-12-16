@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PROBABILITY-STATISTICS.md or promote .proof/backfill/sources/mathematicians-logicians/proof-source/08-PROBABILITY-STATISTICS.source.md after review"
 proof_original: "08-PROBABILITY-STATISTICS.md"
+proof_repair_command: "proof backfill 08-PROBABILITY-STATISTICS.md --output-source .proof/backfill/sources/mathematicians-logicians/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ ERA 5 — DECISION THEORY (1940–1970)
 ---
 
 ## Thomas Bayes (~1702–1761)
+
+Richard Price communicated Bayes’s essay on inverse probability to the Royal Society after Bayes’s death [@mathbio-bayes].
 
 ### Who He Was
 

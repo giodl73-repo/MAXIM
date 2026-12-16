@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-NORSE.md or promote .proof/backfill/sources/mythology/proof-source/02-NORSE.source.md after review"
 proof_original: "02-NORSE.md"
+proof_repair_command: "proof backfill 02-NORSE.md --output-source .proof/backfill/sources/mythology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ Norse mythology is the pre-Christian religion of the Germanic peoples of Scandin
 ---
 
 ## Creation — Ginnungagap to Midgard
+
+In the *Gylfaginning*, the sons of Borr make the world from Ymir’s body [@myth-snorri-edda].
 
 ```
 IN THE BEGINNING:

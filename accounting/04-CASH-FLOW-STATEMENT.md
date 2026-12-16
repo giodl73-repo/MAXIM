@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+The statement groups cash receipts and payments into operating, investing,
+and financing activities. Those categories explain how the cash balance
+changed over the reporting period [@secFinancialStatementGuide, Cash Flow Statements].
+
 The income statement is computed on accruals (file 05), so net income is *not* cash. The cash
 flow statement (CFS) exists to **reconcile accrual profit to the actual movement of cash**
 and to bucket that movement into three activities. Its bottom line is the change in the cash
@@ -63,7 +67,7 @@ the spend on the future; financing is dealings with lenders and owners.
 ```
                         ALL CASH MOVEMENTS
                                |
-        +----------------------+----------------------+
+        <----------------------+---------------------->
         |                      |                      |
         v                      v                      v
    +-----------+         +-----------+         +-----------+

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Researchers study nanoparticle probes as contrast agents for imaging tumors [@nanotechnology-source-09].
+
 Bionanotechnology applies nanoscale structures to biological and medical problems.
 The field's central insight: nanoscale particles (10-200 nm) interact with biology at
 the length scale of proteins, viruses, and cell organelles -- enabling unprecedented

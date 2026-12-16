@@ -76,7 +76,7 @@ DIETARY PATTERNS — EVIDENCE HIERARCHY:
   STRONGEST EVIDENCE:
     Mediterranean diet:
       PREDIMED RCT (2013, retracted + re-published 2018):
-      → Primary cardiovascular event prevention; ~30% relative risk reduction
+      → Primary cardiovascular event prevention; about 30% lower estimated hazard
       → Specific: EVOO arm and nuts arm vs control; strong effect
       → One of few large RCTs in dietary pattern research
 
@@ -111,6 +111,8 @@ MACRO-FRAMEWORK: WHAT ALL EVIDENCE-BASED PATTERNS SHARE:
 
 ## Mediterranean Diet
 
+The revised PREDIMED analysis found lower rates of major cardiovascular events in both Mediterranean diet groups than in the control group among adults at high cardiovascular risk [@nut-predimed-2018].
+
 ### PREDIMED Trial
 
 ```
@@ -128,7 +130,7 @@ PREDIMED (Prevención con Dieta Mediterránea):
     = MI + stroke + cardiovascular death
 
   RESULTS (2013 NEJM → 2018 re-analysis after methodological critique):
-    EVOO arm: 30% relative risk reduction in MACE vs control (HR=0.69, 95% CI 0.53-0.91)
+    EVOO arm: 31% lower estimated hazard of MACE vs control (HR=0.69, 95% CI 0.53-0.91)
     Nuts arm: 28% relative risk reduction (HR=0.72, 95% CI 0.54-0.96)
 
   RETRACTION AND RE-PUBLICATION (2018):

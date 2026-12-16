@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-HEAT-TREATMENT.md or promote .proof/backfill/sources/metalworking/proof-source/07-HEAT-TREATMENT.source.md after review"
 proof_original: "07-HEAT-TREATMENT.md"
+proof_repair_command: "proof backfill 07-HEAT-TREATMENT.md --output-source .proof/backfill/sources/metalworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ STEEL HEAT TREATMENT SEQUENCE:
 ---
 
 ## Iron-Carbon Phase Diagram
+
+In the iron–cementite system, the eutectoid transformation converts austenite into ferrite and cementite [@metal-doitpoms-fec].
 
 ```
 Fe-C PHASE DIAGRAM (simplified, 0–2.1% C, 0–1000 °C):

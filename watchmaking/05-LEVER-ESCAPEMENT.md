@@ -20,6 +20,8 @@ updated: null
 # Watchmaking — 05 The Lever Escapement
 ## Thomas Mudge's 1759 Invention — The Escapement That Conquered the Wristwatch
 
+Thomas Mudge developed the lever escapement in the eighteenth century, and a watch associated with Queen Charlotte was an early example [@watchmaking-source-05].
+
 ---
 
 ## The Big Picture

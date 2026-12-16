@@ -4,7 +4,7 @@
   "registry_id": "maxim-radio-television-source-corpus",
   "fletches": [
     {
-      "id": "maxim.radio-television.source-corpus.pebble",
+      "id": "maxim.radio-television.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-radio-television-source-corpus",
+          "to": "maxim.radio-television.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-source-corpus.json",
             "module": "radio-television",
+            "guide": "radio-television/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.radio-television.radio-physics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "radio-television",
+            "guide": "radio-television/01-RADIO-PHYSICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.radio-television.early-radio.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "radio-television",
+            "guide": "radio-television/02-EARLY-RADIO.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.radio-television.broadcasting-regulation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "radio-television",
+            "guide": "radio-television/03-BROADCASTING-REGULATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.radio-television.radio-golden-age.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "radio-television",
+            "guide": "radio-television/04-RADIO-GOLDEN-AGE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.radio-television.television-technology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "radio-television",
+            "guide": "radio-television/05-TELEVISION-TECHNOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.radio-television.network-era.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "radio-television",
+            "guide": "radio-television/06-NETWORK-ERA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.radio-television.cable-satellite.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "radio-television",
+            "guide": "radio-television/07-CABLE-SATELLITE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.radio-television.spectrum-management.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "radio-television",
+            "guide": "radio-television/08-SPECTRUM-MANAGEMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.radio-television.streaming-transition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "radio-television",
+            "guide": "radio-television/09-STREAMING-TRANSITION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "radio-television",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.source-corpus.pebble",
+          "to": "maxim.radio-television.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "radio-television",
             "guide": "radio-television/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.radio-television.overview.pebble",
+      "id": "maxim.radio-television.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.overview.view",
+          "to": "maxim.radio-television.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "radio-television",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.radio-television.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-overview.json",
-            "module": "radio-television",
+            "guide": "radio-television/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-radio-television-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.source-corpus.pebble",
+          "to": "maxim.radio-television.radio-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "radio-television",
             "guide": "radio-television/01-RADIO-PHYSICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.radio-television.radio-physics.pebble",
+      "id": "maxim.radio-television.radio-physics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.radio-physics.view",
+          "to": "maxim.radio-television.radio-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "radio-television",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.radio-television.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-radio-physics.json",
-            "module": "radio-television",
+            "guide": "radio-television/01-RADIO-PHYSICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-radio-television-radio-physics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.source-corpus.pebble",
+          "to": "maxim.radio-television.early-radio.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "radio-television",
             "guide": "radio-television/02-EARLY-RADIO.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.radio-television.early-radio.pebble",
+      "id": "maxim.radio-television.early-radio.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.early-radio.view",
+          "to": "maxim.radio-television.early-radio.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "radio-television",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.radio-television.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-early-radio.json",
-            "module": "radio-television",
+            "guide": "radio-television/02-EARLY-RADIO.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-radio-television-early-radio.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.source-corpus.pebble",
+          "to": "maxim.radio-television.broadcasting-regulation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "radio-television",
             "guide": "radio-television/03-BROADCASTING-REGULATION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.radio-television.broadcasting-regulation.pebble",
+      "id": "maxim.radio-television.broadcasting-regulation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.broadcasting-regulation.view",
+          "to": "maxim.radio-television.broadcasting-regulation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "radio-television",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.radio-television.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-broadcasting-regulation.json",
-            "module": "radio-television",
+            "guide": "radio-television/03-BROADCASTING-REGULATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-radio-television-broadcasting-regulation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.source-corpus.pebble",
+          "to": "maxim.radio-television.radio-golden-age.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "radio-television",
             "guide": "radio-television/04-RADIO-GOLDEN-AGE.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.radio-television.radio-golden-age.pebble",
+      "id": "maxim.radio-television.radio-golden-age.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.radio-golden-age.view",
+          "to": "maxim.radio-television.radio-golden-age.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "radio-television",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.radio-television.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-radio-golden-age.json",
-            "module": "radio-television",
+            "guide": "radio-television/04-RADIO-GOLDEN-AGE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-radio-television-radio-golden-age.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.source-corpus.pebble",
+          "to": "maxim.radio-television.television-technology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "radio-television",
             "guide": "radio-television/05-TELEVISION-TECHNOLOGY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.radio-television.television-technology.pebble",
+      "id": "maxim.radio-television.television-technology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.television-technology.view",
+          "to": "maxim.radio-television.television-technology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "radio-television",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.radio-television.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-television-technology.json",
-            "module": "radio-television",
+            "guide": "radio-television/05-TELEVISION-TECHNOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-radio-television-television-technology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.source-corpus.pebble",
+          "to": "maxim.radio-television.network-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "radio-television",
             "guide": "radio-television/06-NETWORK-ERA.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.radio-television.network-era.pebble",
+      "id": "maxim.radio-television.network-era.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.network-era.view",
+          "to": "maxim.radio-television.network-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "radio-television",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.radio-television.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-network-era.json",
-            "module": "radio-television",
+            "guide": "radio-television/06-NETWORK-ERA.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-radio-television-network-era.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.source-corpus.pebble",
+          "to": "maxim.radio-television.cable-satellite.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "radio-television",
             "guide": "radio-television/07-CABLE-SATELLITE.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.radio-television.cable-satellite.pebble",
+      "id": "maxim.radio-television.cable-satellite.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.cable-satellite.view",
+          "to": "maxim.radio-television.cable-satellite.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "radio-television",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.radio-television.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-cable-satellite.json",
-            "module": "radio-television",
+            "guide": "radio-television/07-CABLE-SATELLITE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-radio-television-cable-satellite.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.source-corpus.pebble",
+          "to": "maxim.radio-television.spectrum-management.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "radio-television",
             "guide": "radio-television/08-SPECTRUM-MANAGEMENT.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.radio-television.spectrum-management.pebble",
+      "id": "maxim.radio-television.spectrum-management.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.spectrum-management.view",
+          "to": "maxim.radio-television.spectrum-management.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "radio-television",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.radio-television.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-spectrum-management.json",
-            "module": "radio-television",
+            "guide": "radio-television/08-SPECTRUM-MANAGEMENT.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-radio-television-spectrum-management.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.source-corpus.pebble",
+          "to": "maxim.radio-television.streaming-transition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "radio-television",
             "guide": "radio-television/09-STREAMING-TRANSITION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.radio-television.streaming-transition.pebble",
+      "id": "maxim.radio-television.streaming-transition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.radio-television.streaming-transition.view",
+          "to": "maxim.radio-television.streaming-transition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "radio-television",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.radio-television.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-radio-television-streaming-transition.json",
-            "module": "radio-television",
+            "guide": "radio-television/09-STREAMING-TRANSITION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-radio-television-streaming-transition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

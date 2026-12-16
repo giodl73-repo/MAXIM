@@ -79,6 +79,8 @@ domain and application crates.
 
 ## Request Lifecycle and Authority
 
+HTTP calls a method idempotent when repeated identical requests have the same intended effect as one request. The server may still log each request or return different responses [@rfc9110, §9.2.2].
+
 ```
 accept connection/request
         |

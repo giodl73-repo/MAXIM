@@ -57,6 +57,8 @@ interaction with cheap simulated interaction — provided the model is good enou
 
 ## Dyna: Integrating Learning and Planning
 
+Dyna updates value estimates using both real transitions and simulated transitions from a learned model [@sutton-barto-reinforcement].
+
 Dyna (Sutton) is the simplest fusion. Learn a model from real transitions; then
 use it to generate *simulated* transitions that feed the *same* model-free update.
 

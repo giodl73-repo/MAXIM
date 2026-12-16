@@ -20,9 +20,11 @@ updated: null
 # Security & Cryptography — A Layered Reference
 
 > **Audience note**: This guide assumes AES, RSA, PKI, Kerberos, and TLS 1.2 fundamentals at the level of someone who built secure Microsoft systems. Sections on AES modes, RSA key generation math, DH derivation, and hash function formal definitions are reference — skim or skip if you know them.
-> **High-value sections**: [AES-GCM vs ChaCha20 decision](#aesgcm-vs-chacha20-poly1305-decision) · [Post-Quantum Cryptography](#15-post-quantum-cryptography) · [RSA padding attacks](#asymmetric-cryptography-rsa) · [Modern injection vectors](#a03-injection) · [Zero Trust architecture](#6-zero-trust-architecture) · [Supply chain security](#7-supply-chain-security)
+> **High-value sections**: [AES-GCM vs ChaCha20 decision](#aes-gcm-vs-chacha20-poly1305-decision) · [Post-Quantum Cryptography](#15-post-quantum-cryptography) · [RSA padding attacks](#asymmetric-cryptography-rsa) · [Modern injection vectors](#a03-injection) · [Zero Trust architecture](#6-zero-trust-architecture) · [Supply chain security](#7-supply-chain-security)
 
 ## The Big Picture
+
+Least privilege limits users and programs to the permissions they need for their tasks [@computing-source-25].
 
 Security is not a feature you bolt on. It is a property that must be designed in at every layer of the stack.
 

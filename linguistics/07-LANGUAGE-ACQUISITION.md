@@ -116,13 +116,17 @@ RULE OVERGENERALIZATION:
 
 ## Part II: Key Acquisition Milestones — Summary Table
 
+Developmental milestone ages are approximate. Children vary in when they
+reach them [@nidcdLanguageMilestones]. Laboratory results are listed by the
+ages tested. For example, Saffran and colleagues studied eight-month-olds
+learning patterns in a controlled speech stream [@saffran1996StatisticalLearning].
+
 | Age | Milestone |
 |-----|-----------|
 | Birth | Preference for mother's voice (heard in utero) |
-| 1 month | Discriminates all phoneme contrasts cross-linguistically |
 | 4–7 months | Canonical babbling begins |
 | 6 months | Perceptual attunement to native language begins |
-| 8 months | Statistical word segmentation (transition probabilities in Saffran et al.) |
+| 8 months | Laboratory evidence of statistical segmentation in an artificial speech stream |
 | 12 months | First words; native-language phoneme contrasts sharpened |
 | 18 months | Vocabulary spurt; fast-mapping; ~50 words |
 | 24 months | Two-word combinations; telegraphic speech |

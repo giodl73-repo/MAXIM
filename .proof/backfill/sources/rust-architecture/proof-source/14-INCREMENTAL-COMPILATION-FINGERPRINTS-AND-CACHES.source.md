@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-INCREMENTAL-COMPILATION-FINGERPRINTS-AND-CACHES.md or promote .proof/backfill/sources/rust-architecture/proof-source/14-INCREMENTAL-COMPILATION-FINGERPRINTS-AND-CACHES.source.md after review"
 proof_original: "14-INCREMENTAL-COMPILATION-FINGERPRINTS-AND-CACHES.md"
+proof_repair_command: "proof backfill 14-INCREMENTAL-COMPILATION-FINGERPRINTS-AND-CACHES.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/14-INCREMENTAL-COMPILATION-FINGERPRINTS-AND-CACHES.md
 canonical_path: rust-architecture/14-INCREMENTAL-COMPILATION-FINGERPRINTS-AND-CACHES.md
-backsource_ids: [proof-backfill:rust-architecture:14-incremental-compilation-caches]
+backsource_ids: [proof-backfill:rust-architecture:14-incremental-compilation-caches, git-history:rust-architecture:14-incremental-compilation-caches]
 concepts: [incremental compilation, dependency graph, red green, fingerprints, query cache, work products]
 root_concepts: [incremental compilation]
 index_roles: [guide, root-concept]
@@ -87,6 +90,8 @@ This layering explains apparently contradictory observations: deleting `target/d
 ---
 
 ## The Red-Green Algorithm
+
+When a dependency changes, a query can rerun and still be marked green if its output fingerprint matches the prior result [@rustcIncremental].
 
 ```
 Previous build saved:

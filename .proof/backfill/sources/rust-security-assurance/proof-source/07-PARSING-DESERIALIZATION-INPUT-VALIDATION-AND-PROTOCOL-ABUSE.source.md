@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-PARSING-DESERIALIZATION-INPUT-VALIDATION-AND-PROTOCOL-ABUSE.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/07-PARSING-DESERIALIZATION-INPUT-VALIDATION-AND-PROTOCOL-ABUSE.source.md after review"
 proof_original: "07-PARSING-DESERIALIZATION-INPUT-VALIDATION-AND-PROTOCOL-ABUSE.md"
+proof_repair_command: "proof backfill 07-PARSING-DESERIALIZATION-INPUT-VALIDATION-AND-PROTOCOL-ABUSE.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/07-PARSING-DESERIALIZATION-INPUT-VALIDATION-AND-PROTOCOL-ABUSE.md
 canonical_path: rust-security-assurance/07-PARSING-DESERIALIZATION-INPUT-VALIDATION-AND-PROTOCOL-ABUSE.md
-backsource_ids: [proof-backfill:rust-security-assurance:07-parsing-deserialization-input-validation-and-protocol-abuse]
+backsource_ids: [proof-backfill:rust-security-assurance:07-parsing-deserialization-input-validation-and-protocol-abuse, git-history:rust-security-assurance:07-parsing-deserialization-input-validation-and-protocol-abuse]
 concepts: [parsing, deserialization, input validation, serde, protocol security]
 root_concepts: [input validation]
 index_roles: [guide, root-concept]
@@ -105,6 +108,8 @@ authorization context out of attacker-controlled payloads; a `tenant_id` field
 is a request, not authority.
 
 ## Serde-Specific Review
+
+Serde documents that self-describing formats such as JSON ordinarily ignore unknown fields. Use `deny_unknown_fields` for closed schemas and make the compatibility choice explicit [@serdeContainerAttrs].
 
 Serde is a serialization framework, not an input-security policy.
 

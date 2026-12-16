@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-WAVE-PHYSICS.md or promote .proof/backfill/sources/acoustics/proof-source/01-WAVE-PHYSICS.source.md after review"
 proof_original: "01-WAVE-PHYSICS.md"
+proof_repair_command: "proof backfill 01-WAVE-PHYSICS.md --output-source .proof/backfill/sources/acoustics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Acoustic Wave Physics — A Layered Guide
 
 ## The Big Picture
+
+A longitudinal sound wave in air travels as alternating compressions and
+rarefactions. The particle motion is along the direction of propagation
+[@openstaxSoundWaves, §17.1].
 
 All acoustic phenomena derive from the wave equation. The solutions predict how sound propagates,
 reflects, diffracts, and forms standing wave patterns.

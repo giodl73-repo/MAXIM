@@ -21,6 +21,8 @@ updated: null
 
 ## The Landscape
 
+The *Elements* illustrates an enduring method in the history of mathematics: organizing results into a sequence of proofs from stated starting points [@mathbio-euclid].
+
 Mathematics is not a single river but a delta: dozens of streams, some ancient, some modern,
 all feeding each other. The figures here are not merely "smart people who liked numbers" —
 they are the architects of the conceptual infrastructure that every engineer, physicist,

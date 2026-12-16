@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-WINE.md or promote .proof/backfill/sources/fermentation-spirits/proof-source/02-WINE.source.md after review"
 proof_original: "02-WINE.md"
+proof_repair_command: "proof backfill 02-WINE.md --output-source .proof/backfill/sources/fermentation-spirits/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ CRITICAL BRANCH POINT: White vs Red vs Rosé
 ---
 
 ## Viticulture
+
+The OIV definition of viticultural terroir connects the physical and biological environment with the practices people apply in a particular place [@oiv-wine-terroir].
 
 ### Vitis vinifera: The Wine Grape Species
 

@@ -21,6 +21,8 @@ updated: null
 
 ## Profile at a Glance
 
+Written Japanese uses kanji alongside two kana scripts, hiragana and katakana [@world-languages-source-10].
+
 ```
 +--------------------------------------------------------------------+
 | JAPANESE (日本語 Nihongo)                                          |

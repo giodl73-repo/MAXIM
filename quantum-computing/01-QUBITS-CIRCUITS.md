@@ -21,6 +21,8 @@ updated: null
 
 ## The Landscape
 
+Measuring a qubit in the computational basis gives outcomes with probabilities equal to the squared magnitudes of the corresponding amplitudes [@quantum-computing-source-01].
+
 ```
 
               CIRCUIT MODEL — BUILDING BLOCKS

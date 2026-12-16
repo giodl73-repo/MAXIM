@@ -21,6 +21,8 @@ updated: null
 
 ## What Post-Structuralism Is
 
+Derrida describes deconstruction as working within inherited conceptual oppositions and exposing their hierarchies [@semiotics-source-05].
+
 Post-structuralism is a French intellectual movement of the late 1960s that grew out of structuralism by radicalizing and undermining its assumptions. Structuralism had assumed: (1) structures are stable and identifiable; (2) the sign is a stable unit (signifier plus signified); (3) the observer can step outside the system to analyze it. Post-structuralism questions all three.
 
 Jacques Derrida (1930–2004) is the central figure. His project: close reading of philosophical and literary texts to show how they destabilize their own stated positions, particularly through their dependence on binary oppositions that they cannot sustain.

@@ -48,6 +48,8 @@ Von Neumann entropy: S(ρ) = -Tr(ρ log ρ)
 
 ## 1. Von Neumann Entropy
 
+Von Neumann entropy is computed from the eigenvalues of the density operator, using the same functional form as Shannon entropy [@ibm-quantum-info-entropy].
+
 ```
 S(ρ) = -Tr(ρ log ρ) = H({λᵢ})   [Shannon entropy of eigenvalues]
 

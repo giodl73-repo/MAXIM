@@ -40,6 +40,8 @@ THE DEEP LEARNING THEORY MAP
 
 ## 1. Universal Approximation
 
+Cybenko’s result establishes uniform approximation of continuous functions on a compact cube by finite sums of a continuous sigmoidal activation applied to affine inputs. It is an existence result [@cybenko1989-approximation].
+
 **Theorem (Cybenko 1989, Hornik 1991)**: A single hidden layer neural net with any continuous non-polynomial activation σ can approximate any continuous function on a compact domain to any ε accuracy — given enough hidden units.
 
 ```

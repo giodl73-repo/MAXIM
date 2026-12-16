@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LAMINATE-THEORY.md or promote .proof/backfill/sources/composite-materials/proof-source/04-LAMINATE-THEORY.source.md after review"
 proof_original: "04-LAMINATE-THEORY.md"
+proof_repair_command: "proof backfill 04-LAMINATE-THEORY.md --output-source .proof/backfill/sources/composite-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -110,6 +113,8 @@ When a ply is oriented at angle θ to the laminate x-axis:
 ---
 
 ## The ABD Matrix
+
+In classical laminate theory, the A matrix represents extensional stiffness, D represents bending stiffness, and B describes the coupling between extension and bending. For a laminate symmetric about its midplane, B is zero [@nettles1994-laminates, sections IV–V].
 
 The core of CLT. Relates in-plane loads {N} and moments {M} to
 midplane strains {ε⁰} and curvatures {κ}:

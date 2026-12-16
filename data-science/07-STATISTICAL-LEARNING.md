@@ -60,6 +60,8 @@ Minimize what you can measure. The central algorithm of supervised learning.
 
 ## 2. Bias-Variance Decomposition
 
+For squared prediction loss in the usual additive-noise model, expected test error at a point decomposes into squared bias, estimator variance, and irreducible noise variance [@isl-bias-variance, section 2.2.2].
+
 Under squared loss, for a fixed test point x:
 
 ```

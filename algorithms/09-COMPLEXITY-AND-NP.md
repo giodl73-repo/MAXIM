@@ -71,6 +71,10 @@ you *engineer around* an NP-hard problem you actually have to ship.
 
 ## Layer 1: The Classes, Precisely
 
+A decision problem is NP-complete if it belongs to NP and every problem in NP
+reduces to it in polynomial time. A hardness proof commonly reduces a known
+NP-complete problem to the target [@ericksonAlgorithms, Chapter 12].
+
 ```
    P        a DETERMINISTIC poly-time algorithm decides it.
             e.g. sorting, shortest path, MST, linear programming (Khachiyan), primality (AKS).

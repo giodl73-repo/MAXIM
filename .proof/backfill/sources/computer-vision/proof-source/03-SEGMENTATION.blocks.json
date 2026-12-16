@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 237,
+      "line": 239,
       "heading_context": "## Layer 6: Deep Segmentation — Learning the Labels",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------------------+\n|              DEEP SEGMENTATION ARCHITECTURES  (encoder-decoder)              |\n|                                                                              |\n|   ENCODER (downsample, learn what)        DECODER (upsample, restore where)  |\n|   image -> conv -> conv -> ... -> small -> upconv -> ... -> per-pixel labels |\n|              |        |                       ^         ^                    |\n|              +--------+-----skip connections--+---------+                    |\n|                       (U-Net: copy fine detail across to recover boundaries) |\n|                                                                              |\n|   FCN     : first dense per-pixel net                                        |\n|   U-Net   : symmetric encoder-decoder + skips (medical imaging standard)     |\n|   DeepLab : atrous/dilated convolution + CRF for sharp boundaries            |\n|   Mask R-CNN : detection + a mask head -> INSTANCE segmentation              |\n|   SAM     : promptable, foundation-model segmentation (2023)                 |\n+------------------------------------------------------------------------------+",

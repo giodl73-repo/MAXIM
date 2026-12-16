@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A geostationary satellite matches Earth's rotation in an equatorial orbit, allowing a ground antenna to point in a fixed direction [@telecommunications-source-05].
+
 Satellites provide coverage where terrestrial networks can't reach, and global connectivity
 at scale. The orbit determines the fundamental trade-offs.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BALANCE-SHEET.md or promote .proof/backfill/sources/accounting/proof-source/02-BALANCE-SHEET.source.md after review"
 proof_original: "02-BALANCE-SHEET.md"
+proof_repair_command: "proof backfill 02-BALANCE-SHEET.md --output-source .proof/backfill/sources/accounting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # The Balance Sheet — State Snapshot
 
 ## The Big Picture
+
+The balance sheet reports assets, liabilities, and equity at a particular
+date. Equity is the residual after subtracting liabilities from assets
+[@secFinancialStatementGuide, Balance Sheets].
 
 The balance sheet is a **snapshot of the firm's state at one instant** — "as of Dec 31."
 It is the accounting equation made literal: everything the firm controls (assets) equals the

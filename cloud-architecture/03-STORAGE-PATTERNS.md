@@ -51,6 +51,8 @@ STORAGE TYPE TAXONOMY
 
 ## Azure Blob Storage
 
+Azure’s hot, cool, and cold blob tiers provide online access. Reading or downloading an archived blob requires rehydrating it into an online tier first [@azure-blob-access-tiers].
+
 Blob Storage is Azure's object store — the equivalent of Amazon S3. It is the foundation for data lakes, backups, content delivery, and analytical workloads.
 
 ### Access Tiers

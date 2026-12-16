@@ -50,6 +50,8 @@ updated: null
 
 ## Precise Statement
 
+The negative even integers are the trivial zeros. The hypothesis asserts that every other zero has real part one-half [@clayRiemannHypothesis].
+
 ```
 ζ(s) — the Riemann zeta function — is defined by:
   ζ(s) = Σ_{n=1}^∞ n^{-s}  for Re(s) > 1

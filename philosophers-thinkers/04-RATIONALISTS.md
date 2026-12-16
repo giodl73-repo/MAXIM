@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Descartes uses methodological doubt to test which beliefs can withstand skeptical scrutiny [@philosophers-thinkers-source-04].
+
 The Rationalists share a conviction: **reason, not experience, is the primary source of genuine knowledge**. Clear and distinct ideas, grasped by the intellect alone, provide certainty that sense experience never can. They build their systems top-down — from first principles.
 
 ```

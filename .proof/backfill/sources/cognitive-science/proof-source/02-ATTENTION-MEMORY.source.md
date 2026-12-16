@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ATTENTION-MEMORY.md or promote .proof/backfill/sources/cognitive-science/proof-source/02-ATTENTION-MEMORY.source.md after review"
 proof_original: "02-ATTENTION-MEMORY.md"
+proof_repair_command: "proof backfill 02-ATTENTION-MEMORY.md --output-source .proof/backfill/sources/cognitive-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -98,6 +101,8 @@ Response                  Response
 ---
 
 ## Feature Integration Theory (Treisman & Gelade 1980)
+
+Feature integration theory proposed that the visual system initially registers features in parallel and uses focused attention to combine them into representations of objects [@treisman-gelade-feature-integration].
 
 How do you find a red vertical bar among red horizontal bars and blue vertical bars? You need to *bind* features (color + orientation) — they don't come pre-bound.
 

@@ -21,6 +21,11 @@ updated: null
 
 ## The Political Context
 
+Neoclassical artists drew on ancient Greek and Roman art. Excavations at
+Herculaneum and Pompeii helped renew European interest in classical
+forms.
+[@metNeoclassicism].
+
 Art in this period is inseparable from the convulsive political history:
 
 ```

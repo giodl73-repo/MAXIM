@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CERAMICS-COMPOSITES.md or promote .proof/backfill/sources/materials/proof-source/07-CERAMICS-COMPOSITES.source.md after review"
 proof_original: "07-CERAMICS-COMPOSITES.md"
+proof_repair_command: "proof backfill 07-CERAMICS-COMPOSITES.md --output-source .proof/backfill/sources/materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ CERAMICS & COMPOSITES LANDSCAPE
 ---
 
 ## Part 1: Ceramics
+
+Fractography uses markings on a broken ceramic or glass surface to trace crack propagation and locate where failure began [@mat-nist-fractography].
 
 ### Bonding and Why Ceramics Are Brittle
 

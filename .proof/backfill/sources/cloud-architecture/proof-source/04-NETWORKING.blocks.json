@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 132,
+      "line": 134,
       "heading_context": "## Hub-Spoke Network Topology",
       "confidence": "candidate",
       "text": "HUB-SPOKE TOPOLOGY\n\n                    +--------------------+\n                    |   HUB VNet         |\n                    |   10.0.0.0/16      |\n                    |                    |\n                    |  Azure Firewall    |\n                    |  VPN/ER Gateway    |\n                    |  Bastion           |\n                    |  Shared Services   |\n                    +--------------------+\n                    /         |          \\\n                   /          |           \\\n  Three spoke VNets connected to the hub:\n    Spoke VNet Dev   (10.1.x.x)\n    Spoke VNet Prod  (10.2.x.x)\n    Spoke VNet Stage (10.3.x.x)\n\nALL TRAFFIC FLOWS THROUGH HUB:\n  East-west: Spoke A → Hub Firewall → Spoke B\n    (inspect, log, control all inter-spoke traffic)\n  North-south: Spoke → Hub Firewall → Internet\n    (single egress point, URL filtering, threat intelligence)\n  Hybrid: On-premises → Hub VPN/ER Gateway → Spokes\n    (single on-premises-to-cloud connection point)\n\nAZURE VIRTUAL WAN (managed hub-spoke at scale):\n  Microsoft manages hub infrastructure\n  Automated routing tables, branch connectivity, security\n  Use: many spoke VNets, global connectivity, simplified ops",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "chart_like",
-      "line": 169,
+      "line": 171,
       "heading_context": "## Load Balancers",
       "confidence": "candidate",
       "text": "### Azure Load Balancer (L4)",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "chart_like",
-      "line": 190,
+      "line": 192,
       "heading_context": "### Azure Load Balancer (L4)",
       "confidence": "candidate",
       "text": "### Application Gateway (L7)",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 192,
+      "line": 194,
       "heading_context": "### Application Gateway (L7)",
       "confidence": "candidate",
       "text": "APPLICATION GATEWAY:\n  Layer 7: HTTP/HTTPS application delivery controller\n  Features:\n    SSL offload: terminate TLS at gateway, HTTP to backends\n    URL-based routing: /api/* → api-pool, /static/* → static-pool\n    Multi-site hosting: host multiple domains on single gateway\n    WAF (Web Application Firewall): OWASP Core Rule Set\n    Autoscaling: v2 SKU scales based on traffic\n    Cookie-based session affinity\n    Health probes: HTTP(S) endpoint probing\n  Use: single-region HTTPS ingress with WAF\n\nWAF MODES:\n  Detection: logs threats but allows traffic (test/audit)\n  Prevention: blocks malicious requests (production)\n  OWASP CRS (Core Rule Set) 3.x protects against:\n    SQL injection, XSS, command injection, path traversal,\n    CSRF, protocol violations",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "chart_like",
-      "line": 213,
+      "line": 215,
       "heading_context": "### Application Gateway (L7)",
       "confidence": "candidate",
       "text": "### Azure Front Door (Global L7 + CDN)",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 215,
+      "line": 217,
       "heading_context": "### Azure Front Door (Global L7 + CDN)",
       "confidence": "candidate",
       "text": "AZURE FRONT DOOR:\n  Global, multi-region HTTP/S load balancer + WAF + CDN\n  Anycast: traffic routed to nearest Front Door PoP (150+ globally)\n  Health probes: actively probe backends; failover in <1min\n\n  FEATURES:\n    Global load balancing: route to closest healthy backend\n    WAF at the edge (closer to users, before traffic hits region)\n    TLS offload at edge\n    URL rewrite and redirect\n    CDN caching (Azure CDN is being merged into Front Door)\n    Private link origin: connect to backends without public IP\n\n  USE: Multi-region active-active, global latency optimization,\n       globally consistent WAF policy\n\n  vs. Application Gateway:\n    App Gateway: regional, inside VNet, standard enterprise L7 LB\n    Front Door: global, edge-based, CDN + WAF + global routing",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 241,
+      "line": 243,
       "heading_context": "## DNS Architecture",
       "confidence": "candidate",
       "text": "AZURE DNS (authoritative):\n  Host your public DNS zones in Azure\n  Integrated with Azure RBAC\n  Anycast: queries resolved at nearest Azure nameserver\n  Use: host public DNS for your domains (contoso.com)\n\nPRIVATE DNS ZONES:\n  Internal DNS resolution within VNets\n  Auto-registration: Azure services automatically register\n    e.g., Private endpoint for SQL: sqlserver.privatelink.database.windows.net\n         resolves to 10.0.4.10 inside VNet (public IP outside)\n  VNet link: must link Private DNS Zone to each VNet that needs to resolve it\n  Naming: typically *.privatelink.<service>.azure.com\n\nDNS FORWARDING FOR HYBRID:\n  On-premises DNS → Azure DNS Resolver (inbound endpoint)\n    → Resolves Azure Private DNS zones from on-premises\n  Azure DNS Resolver (outbound endpoint) → On-premises DNS\n    → Resolves on-premises hostnames from Azure\n  Conditional forwarders: define which zones go to which resolvers\n  Azure DNS Private Resolver (GA 2022): managed service for this pattern",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "diagram_like",
-      "line": 271,
+      "line": 273,
       "heading_context": "### Azure CDN / Front Door CDN",
       "confidence": "candidate",
       "text": "CDN BENEFIT:\n  Cache static content at edge PoPs (~150 globally)\n  User hits nearest PoP → cache hit → <10ms response\n  Without CDN → request to origin region → 50-200ms\n  Cache rules: by URL pattern, headers, query string\n\nCONTENT TO CACHE:\n  Static: images, CSS, JS, fonts → high cache-hit ratio\n  Dynamic: personalized HTML, API responses → usually don't cache\n    (or cache with very short TTL for partial acceleration)\n\nAZURE CDN OPTIONS:\n  Azure CDN from Akamai/Verizon (legacy, being deprecated)\n  Azure Front Door (Standard/Premium): recommended modern CDN\n    + WAF, global LB, private link all in one service",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "diagram_like",
-      "line": 291,
+      "line": 293,
       "heading_context": "### Private Endpoints vs. Service Endpoints",
       "confidence": "candidate",
       "text": "SERVICE ENDPOINT:\n  Extends VNet identity to Azure service (Storage, SQL, etc.)\n  Service sees traffic as coming from VNet\n  But: the traffic may still traverse public IP (route to Azure backbone)\n  Access control: allow traffic only from specific VNet/subnet\n  Simpler: no private IP needed\n\nPRIVATE ENDPOINT:\n  Creates a network interface in your VNet with a private IP\n  DNS resolution: private endpoint IP returned for service FQDN\n  Traffic NEVER leaves the Azure network (no public internet)\n  More secure than service endpoint\n  Required for: zero-trust, no public access scenarios\n  DNS: auto-updates Private DNS Zone (or manual configuration)\n\nEXAMPLE:\n  Storage account: storageaccount.blob.core.windows.net\n  Without private endpoint: resolves to public IP (52.x.x.x)\n  With private endpoint in VNet: resolves to 10.0.4.10 (private IP)\n  → From VNet, all traffic stays on Azure network\n\n  NSG on private endpoint subnet: traffic to private endpoint\n    is only from authorized subnets/service tags",

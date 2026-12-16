@@ -43,6 +43,8 @@ MAPPING THE PACIFIC: 1642–1795
 
 ## James Cook (1728–1779)
 
+One objective of the Endeavour voyage was to observe the 1769 transit of Venus from Tahiti [@rmg-cook-timeline].
+
 ### Bio Snapshot
 
 English navigator. Yorkshire farm laborer's son. Merchant marine apprentice. Royal Navy enlisted (not commissioned — unusual). Self-taught in mathematics and navigation. His ability with celestial navigation was exceptional. Made all three Pacific voyages as commissioned officer; achieved Captain's rank. Killed by Hawaiians at Kealakekua Bay, February 14, 1779, in a dispute over a stolen boat.

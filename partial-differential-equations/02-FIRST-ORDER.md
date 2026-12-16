@@ -55,6 +55,8 @@ to a solved one.
 
 ## Linear First-Order PDEs: Transport Equation
 
+For constant speed c, the transport equation carries the initial profile along the lines x − ct = constant without changing its shape [@pde-ivrii-transport].
+
 The simplest first-order PDE:
 
 ```

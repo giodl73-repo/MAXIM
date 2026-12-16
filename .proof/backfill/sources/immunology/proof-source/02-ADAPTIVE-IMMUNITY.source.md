@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ADAPTIVE-IMMUNITY.md or promote .proof/backfill/sources/immunology/proof-source/02-ADAPTIVE-IMMUNITY.source.md after review"
 proof_original: "02-ADAPTIVE-IMMUNITY.md"
+proof_repair_command: "proof backfill 02-ADAPTIVE-IMMUNITY.md --output-source .proof/backfill/sources/immunology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Adaptive Immunity
 
 ## The Big Picture
+
+Adaptive immune memory allows a faster response to a previously encountered antigen [@immunology-source-02].
 
 ```
 ADAPTIVE IMMUNITY: LEARNED, SPECIFIC, REMEMBERED

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-GREEK-LATIN.md or promote .proof/backfill/sources/epigraphy/proof-source/02-GREEK-LATIN.source.md after review"
 proof_original: "02-GREEK-LATIN.md"
+proof_repair_command: "proof backfill 02-GREEK-LATIN.md --output-source .proof/backfill/sources/epigraphy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -175,6 +178,8 @@ The Metroon (state archive):
 ---
 
 ## Latin Epigraphy: CIL and Scope
+
+The Corpus Inscriptionum Latinarum publishes Latin inscriptions from across the Roman world. Its volume and inscription numbers let readers identify entries across editions and catalogs [@bbawLatinInscriptions].
 
 ### Corpus Inscriptionum Latinarum (CIL)
 

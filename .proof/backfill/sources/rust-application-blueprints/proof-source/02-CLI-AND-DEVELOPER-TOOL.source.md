@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CLI-AND-DEVELOPER-TOOL.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/02-CLI-AND-DEVELOPER-TOOL.source.md after review"
 proof_original: "02-CLI-AND-DEVELOPER-TOOL.md"
+proof_repair_command: "proof backfill 02-CLI-AND-DEVELOPER-TOOL.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/02-CLI-AND-DEVELOPER-TOOL.md
 canonical_path: rust-application-blueprints/02-CLI-AND-DEVELOPER-TOOL.md
-backsource_ids: [proof-backfill:rust-application-blueprints:02-cli-and-developer-tool]
+backsource_ids: [proof-backfill:rust-application-blueprints:02-cli-and-developer-tool, git-history:rust-application-blueprints:02-cli-and-developer-tool]
 concepts: [command line interface, developer tool, exit code, stdout, stderr, shell automation, cargo workspace]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -96,6 +99,8 @@ render its result, and map it to an exit status. Parsing libraries are useful,
 but their types should not leak into the application layer.
 
 ## Command and Stream Contracts
+
+Rust can derive the process exit status from the `Termination` implementation of the return type of `main`. When exit codes are part of the CLI contract, specify how each failure class maps to a status [@rustStdTermination].
 
 | Surface | Stable policy |
 |---------|---------------|

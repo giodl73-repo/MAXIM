@@ -51,6 +51,8 @@ The carbon cycle operates on multiple timescales simultaneously. The short cycle
 
 ## Carbon Reservoirs and δ¹³C
 
+Carbon moves among the atmosphere, ocean, living organisms, and rocks. The fast and slow carbon cycles describe exchanges over different timescales [@nasa-carbon-cycle].
+
 ```
 CARBON RESERVOIR δ¹³C VALUES
 ==============================

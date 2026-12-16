@@ -150,6 +150,8 @@ which of the four tools you get.
 
 ## Gradient: ∇f
 
+For a differentiable scalar field, the directional derivative is the dot product of the gradient with a unit direction. The gradient gives a unique direction of steepest increase where it is nonzero [@openstaxGradient].
+
 **Apply ∇ to a scalar field** — ordinary multiplication (each component acts on f):
 
 ```

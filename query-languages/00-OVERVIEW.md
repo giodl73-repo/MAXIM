@@ -29,6 +29,8 @@ out explicitly throughout; KQL (which you use daily in ADX) appears as its own p
 
 ## 1. The Full Landscape
 
+A relational SQL query uses table expressions, filters, and a select list to describe a result [@languages-postgres-query].
+
 ```
 ╔══════════════════════════════════════════════════════════════════════════════════╗
 ║                     QUERY LANGUAGE LANDSCAPE (2024)                            ║

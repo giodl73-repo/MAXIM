@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-STRUCTURES-MATERIALS.md or promote .proof/backfill/sources/engineers-inventors/proof-source/05-STRUCTURES-MATERIALS.source.md after review"
 proof_original: "05-STRUCTURES-MATERIALS.md"
+proof_repair_command: "proof backfill 05-STRUCTURES-MATERIALS.md --output-source .proof/backfill/sources/engineers-inventors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ MATERIALS REVOLUTION AND GREAT STRUCTURES: 1840–1900
 ---
 
 ## Charles Goodyear (1800–1860)
+
+The Smithsonian identifies U.S. patent 3633, issued in 1844, as the patent for Goodyear’s rubber vulcanization process [@smithsonian-charles-goodyear].
 
 ### Bio Snapshot
 

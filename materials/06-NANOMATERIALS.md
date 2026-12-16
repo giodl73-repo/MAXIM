@@ -47,6 +47,8 @@ updated: null
 
 ## Quantum Confinement Physics
 
+In semiconductor quantum dots of the same composition, stronger confinement in smaller dots can increase the effective energy gap and shift optical transitions [@mat-nobel-qd].
+
 ### When Does Quantum Confinement Matter?
 
 Confinement becomes significant when the size L is comparable to the

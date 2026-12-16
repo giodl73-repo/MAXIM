@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+An error-correcting code adds redundancy so a receiver can recover from some errors introduced by the channel [@telecommunications-source-09].
+
 Channel coding adds redundancy to information to detect and correct errors introduced by
 a noisy channel. Shannon's theorem proves a capacity limit exists; modern codes approach it.
 

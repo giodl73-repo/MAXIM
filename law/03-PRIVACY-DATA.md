@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: Privacy Law Landscape
 
+Article 5 of the GDPR requires specified purposes for collecting personal data and limits collection to data necessary for those purposes [@law-eu-gdpr].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                     PRIVACY REGULATORY MAP                               │
@@ -359,6 +361,10 @@ GRAMM-LEACH-BLILEY Act (GLBA):
 ---
 
 ## Decision Cheat Sheet
+
+The [data governance walkthrough](../docs/data-governance-walkthrough.md)
+shows how a fictional reporting team implements an approved retention and
+deletion policy across raw data, derived records, and restored backups.
 
 | Regulation | Applies to | Key Consumer Rights | Penalties |
 |-----------|-----------|--------------------|-----------|

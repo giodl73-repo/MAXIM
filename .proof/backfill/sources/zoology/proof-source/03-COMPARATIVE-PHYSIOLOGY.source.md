@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-COMPARATIVE-PHYSIOLOGY.md or promote .proof/backfill/sources/zoology/proof-source/03-COMPARATIVE-PHYSIOLOGY.source.md after review"
 proof_original: "03-COMPARATIVE-PHYSIOLOGY.md"
+proof_repair_command: "proof backfill 03-COMPARATIVE-PHYSIOLOGY.md --output-source .proof/backfill/sources/zoology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Comparative Physiology
 
 ## The Big Picture
+
+Endotherms rely heavily on metabolic heat, while ectotherms depend more on heat from their surroundings [@zoology-source-03].
 
 Comparative physiology uses the diversity of animal designs to understand the physics and chemistry of biological function. Every major organ system has been solved differently by different phyla — sometimes convergently (independent origins of the eye, closed circulatory system), sometimes divergently (different solutions to the same problem: gas exchange across gill, lung, trachea, skin). The comparative approach reveals what is physically necessary vs what is historically contingent.
 

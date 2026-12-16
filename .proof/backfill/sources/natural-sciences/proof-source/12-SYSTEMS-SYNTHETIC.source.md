@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-SYSTEMS-SYNTHETIC.md or promote .proof/backfill/sources/natural-sciences/proof-source/12-SYSTEMS-SYNTHETIC.source.md after review"
 proof_original: "12-SYSTEMS-SYNTHETIC.md"
+proof_repair_command: "proof backfill 12-SYSTEMS-SYNTHETIC.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## The Big Picture
+
+Systems biology studies how interactions among components give rise to the behavior of a biological system [@ns-nih-systems].
 
 ```
 REDUCTIONIST VIEW:           SYSTEMS VIEW:

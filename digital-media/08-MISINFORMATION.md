@@ -52,6 +52,8 @@ WHY THE TAXONOMY MATTERS FOR INTERVENTION:
 
 ## Viral Spread Mechanics
 
+Vosoughi and colleagues found that false stories in their fact-checked Twitter dataset from 2006 to 2017 traveled farther and faster than true stories. The comparison describes the stories and platform covered by the study [@vosoughi-true-false-news].
+
 ### MIT Twitter Study: False News Spreads Faster
 
 ```

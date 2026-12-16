@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-INTERACTION-DESIGN.md or promote .proof/backfill/sources/industrial-design/proof-source/06-INTERACTION-DESIGN.source.md after review"
 proof_original: "06-INTERACTION-DESIGN.md"
+proof_repair_command: "proof backfill 06-INTERACTION-DESIGN.md --output-source .proof/backfill/sources/industrial-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -72,6 +75,8 @@ KEY CONTRIBUTORS:
 > exclusively owns the boundary.
 
 ## Norman's Framework: The Foundation
+
+Users need to see which actions are available and interpret what happens after they act. The execution and evaluation gulfs describe these two parts of the interaction [@nng-two-ux-gulfs].
 
 Don Norman's conceptual framework, introduced in "The Design of Everyday Things," is the vocabulary for all subsequent interaction design work.
 

@@ -87,6 +87,8 @@ available on every `alloc` target.
 
 ## Target-Specific Dependencies
 
+Cargo supports dependency tables keyed by a target triple or a target condition such as `cfg(windows)`. Test the package on each supported target because the dependency graph can change with that choice [@cargoSpecifyingDeps].
+
 ```toml
 [target.'cfg(unix)'.dependencies]
 nix = { version = "0.29", default-features = false }

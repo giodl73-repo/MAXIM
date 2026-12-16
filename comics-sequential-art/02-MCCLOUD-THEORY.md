@@ -83,6 +83,8 @@ McCLOUD'S DEFINITION CONSTRUCTION
 
 ## Closure: The Central Concept
 
+McCloud calls the reader’s inference of a whole from partial information closure. Between panels, that can mean inferring an action that the artist leaves outside the pictured sequence [@mccloud-understanding-comics, chapter 3].
+
 Closure is the most important theoretical claim in "Understanding Comics."
 
 ```

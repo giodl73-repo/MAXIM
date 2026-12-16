@@ -39,9 +39,10 @@
       "international-relations/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-international-relations-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-international-relations-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-international-relations-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-international-relations-source-corpus.mdport.json",
+    "mdport_pack_sections": 134,
     "guide_packs": [
       ".mdport/packs/maxim-international-relations-overview.mdport.json",
       ".mdport/packs/maxim-international-relations-realism.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-international-relations-foreign-policy.mdport.json",
       ".mdport/packs/maxim-international-relations-contemporary-ir.mdport.json"
     ],
+    "guide_pack_sections": {
+      "international-relations/00-OVERVIEW.md": 9,
+      "international-relations/01-REALISM.md": 16,
+      "international-relations/02-LIBERALISM.md": 13,
+      "international-relations/03-CONSTRUCTIVISM.md": 13,
+      "international-relations/04-NUCLEAR-DETERRENCE.md": 12,
+      "international-relations/05-POWER-TRANSITION.md": 13,
+      "international-relations/06-INTERNATIONAL-INSTITUTIONS.md": 16,
+      "international-relations/07-GLOBAL-GOVERNANCE.md": 11,
+      "international-relations/08-FOREIGN-POLICY.md": 14,
+      "international-relations/09-CONTEMPORARY-IR.md": 17
+    },
     "fletch_registry": ".fletch/registries/maxim-international-relations-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -101,6 +101,8 @@ POSITIVE CTA IN ALERTS:
 
 ## Error Message Architecture
 
+When a form automatically detects an input error, WCAG 3.3.1 calls for identifying the affected item and describing the error in text. A visual highlight alone leaves the explanation unavailable to some readers [@w3c-error-identification].
+
 Error messages are the most important microcopy — they appear when the system and the user are misaligned.
 
 ```

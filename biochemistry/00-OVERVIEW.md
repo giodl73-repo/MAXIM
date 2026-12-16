@@ -63,6 +63,8 @@ is the scheduler.
 
 ## The Four Questions Biochemistry Answers
 
+Cells build biological macromolecules from smaller organic molecules. The identity and arrangement of those building blocks influence what the resulting molecule can do [@openstax-bio2e-3-introduction].
+
 ```
 +------------------------------------------------------------------------+
 |  1. WHAT are cells made of?      -> Biomolecules (01)                  |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MORTALITY-LIFE-EXPECTANCY.md or promote .proof/backfill/sources/demography/proof-source/03-MORTALITY-LIFE-EXPECTANCY.source.md after review"
 proof_original: "03-MORTALITY-LIFE-EXPECTANCY.md"
+proof_repair_command: "proof backfill 03-MORTALITY-LIFE-EXPECTANCY.md --output-source .proof/backfill/sources/demography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -48,6 +51,12 @@ updated: null
 ```
 
 ## The Life Table — Full Specification
+
+Period life expectancy applies the age-specific mortality rates of one
+period throughout a hypothetical lifetime. Cohort life expectancy
+applies rates for the successive years as a birth cohort ages and can
+include projected rates for future ages
+[@onsPeriodCohortLifeExpectancy].
 
 ```
 LIFE TABLE COLUMNS:

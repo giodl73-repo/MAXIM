@@ -21,6 +21,8 @@ updated: null
 
 ## Stress, Strain, Bending, Shear, Torsion, Deflection
 
+Young's modulus is the ratio of stress to strain in the linear portion of a uniaxial elastic response [@structural-source-02].
+
 ```
 STRESS ─► STRAIN ─► DEFORMATION
 

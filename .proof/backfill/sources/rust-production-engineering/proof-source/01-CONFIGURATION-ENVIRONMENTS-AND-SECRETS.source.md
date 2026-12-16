@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CONFIGURATION-ENVIRONMENTS-AND-SECRETS.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/01-CONFIGURATION-ENVIRONMENTS-AND-SECRETS.source.md after review"
 proof_original: "01-CONFIGURATION-ENVIRONMENTS-AND-SECRETS.md"
+proof_repair_command: "proof backfill 01-CONFIGURATION-ENVIRONMENTS-AND-SECRETS.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/01-CONFIGURATION-ENVIRONMENTS-AND-SECRETS.md
 canonical_path: rust-production-engineering/01-CONFIGURATION-ENVIRONMENTS-AND-SECRETS.md
-backsource_ids: [proof-backfill:rust-production-engineering:01-configuration-environments-secrets]
+backsource_ids: [proof-backfill:rust-production-engineering:01-configuration-environments-secrets, git-history:rust-production-engineering:01-configuration-environments-secrets]
 concepts: [configuration, environments, secrets, validation, precedence, identity, secret rotation]
 root_concepts: [configuration]
 index_roles: [guide]
@@ -61,6 +64,8 @@ increases ambiguity, test surface, and the chance that an emergency override
 becomes permanent.
 
 ## Classify Before Choosing a Mechanism
+
+A Kubernetes Secret is a separate resource for sensitive data. Kubernetes documents that Secrets are stored unencrypted in etcd by default, so check cluster encryption and access separately [@kubernetesSecrets].
 
 | Input class | Examples | Preferred ownership |
 |---|---|---|

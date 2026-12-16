@@ -101,6 +101,8 @@ replaceable adapters.
 
 ## A Baseline Workspace Shape
 
+Treat the workspace as a build and coordination boundary. It shares a lockfile and normally a target directory, while its member packages can define distinct executables and libraries [@cargoWorkspaces].
+
 Start with one package when it has one owner, one policy surface, and one
 deployment unit. When domain policy, application orchestration, adapters, and
 entrypoints need independently testable boundaries, this workspace is a useful

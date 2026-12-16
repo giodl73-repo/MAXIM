@@ -46,7 +46,9 @@ updated: null
 
 ---
 
-## Blombos Cave — The First Paint Workshop
+## Blombos Cave — Evidence of Ochre Processing
+
+At Blombos Cave, researchers found evidence of ochre processing about 100,000 years ago, including residues in abalone shells. The intended use of the mixture is uncertain [@pig-henshilwood-blombos].
 
 ```
 LOCATION: Blombos Cave, Western Cape, South Africa

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-FIXED-INCOME.md or promote .proof/backfill/sources/finance/proof-source/03-FIXED-INCOME.source.md after review"
 proof_original: "03-FIXED-INCOME.md"
+proof_repair_command: "proof backfill 03-FIXED-INCOME.md --output-source .proof/backfill/sources/finance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ is the central object: the market's consensus on discount rates across maturitie
 ---
 
 ## Bond Mechanics
+
+When market yields rise, a comparable outstanding fixed-rate bond typically trades at a lower price because its coupon payments stay fixed [@sec-fixed-rate-bond-prices].
 
 ### Cash Flow Structure
 

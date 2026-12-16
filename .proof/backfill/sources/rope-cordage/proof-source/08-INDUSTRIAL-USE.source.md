@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-INDUSTRIAL-USE.md or promote .proof/backfill/sources/rope-cordage/proof-source/08-INDUSTRIAL-USE.source.md after review"
 proof_original: "08-INDUSTRIAL-USE.md"
+proof_repair_command: "proof backfill 08-INDUSTRIAL-USE.md --output-source .proof/backfill/sources/rope-cordage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Industrial Rope Use: Crane Slings, Arborist, Rescue, Mining
 
 ## The Industrial Landscape
+
+OSHA requires covered fiber-rope slings to carry legible markings showing rated capacity for the hitch and angle, fiber type, and number of legs when applicable [@rope-cordage-source-08].
 
 Industrial rope use spans lifting, tree work, rescue, and mining. Each has a governing standard and specific capacity requirements. The unifying principle: conservative safety factors because the consequences of failure (dropped loads, fallen workers) are irreversible.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/construction-materials/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/construction-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -419,6 +422,8 @@ MATERIALS EVOLUTION ARC
 ---
 
 ## Why Embodied Carbon Now Matters
+
+The RICS framework separates emissions from making and transporting products, constructing the building, using it, and dealing with it at end of life. This makes it possible to see when a material choice changes emissions [@rics-whole-life-carbon, section 2].
 
 ```
 CARBON BUDGET SHIFT: OPERATIONAL vs EMBODIED

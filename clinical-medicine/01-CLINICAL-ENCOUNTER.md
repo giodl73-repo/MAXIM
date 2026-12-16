@@ -50,6 +50,8 @@ where a real study is named.*
 
 ## The Big Picture: The Encounter Is an ETL Pipeline, Not a Recording
 
+A physical examination builds on the patient's history and includes observations made during the encounter [@clinical-medicine-source-01].
+
 The novice model is "collect everything, then think." The expert model is a **filter that
 runs while it collects**: a clinician forms candidate hypotheses within the first
 sentences and gathers data *to discriminate among them*, compressing a messy narrative

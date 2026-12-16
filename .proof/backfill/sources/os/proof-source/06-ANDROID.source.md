@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ANDROID.md or promote .proof/backfill/sources/os/proof-source/06-ANDROID.source.md after review"
 proof_original: "06-ANDROID.md"
+proof_repair_command: "proof backfill 06-ANDROID.md --output-source .proof/backfill/sources/os/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ updated: null
 ---
 
 ## Android Runtime (ART) — How Apps Actually Execute
+
+Android Runtime executes the DEX format used by Android applications [@os-aosp-art].
 
 ```
   Source: .java / .kt

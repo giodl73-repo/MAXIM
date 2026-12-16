@@ -4,7 +4,7 @@
   "registry_id": "maxim-clinical-medicine-source-corpus",
   "fletches": [
     {
-      "id": "maxim.clinical-medicine.source-corpus.pebble",
+      "id": "maxim.clinical-medicine.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,122 @@
       ],
       "edges": [
         {
-          "to": "maxim-clinical-medicine-source-corpus",
+          "to": "maxim.clinical-medicine.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-source-corpus.json",
             "module": "clinical-medicine",
+            "guide": "clinical-medicine/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.clinical-encounter.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/01-CLINICAL-ENCOUNTER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.differential-diagnosis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/02-DIFFERENTIAL-DIAGNOSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.diagnostic-test-interpretation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/03-DIAGNOSTIC-TEST-INTERPRETATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.evidence-based-medicine.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/04-EVIDENCE-BASED-MEDICINE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.acute-and-chronic-care.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/05-ACUTE-AND-CHRONIC-CARE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.multimorbidity-and-geriatrics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/06-MULTIMORBIDITY-AND-GERIATRICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.care-transitions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/07-CARE-TRANSITIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.specialty-interfaces.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/08-SPECIALTY-INTERFACES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.prevention-and-screening.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/09-PREVENTION-AND-SCREENING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.ethics-consent-capacity.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/10-ETHICS-CONSENT-CAPACITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.clinical-medicine.safety-quality-and-workflow.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "clinical-medicine",
+            "guide": "clinical-medicine/11-SAFETY-QUALITY-AND-WORKFLOW.md",
             "custody": "partial"
           }
         }
@@ -35,14 +145,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "clinical-medicine",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +168,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/00-OVERVIEW.md",
@@ -91,7 +202,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.overview.pebble",
+      "id": "maxim.clinical-medicine.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +212,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.overview.view",
+          "to": "maxim.clinical-medicine.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-overview.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +228,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +389,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.clinical-encounter.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/01-CLINICAL-ENCOUNTER.md",
@@ -320,7 +423,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.clinical-encounter.pebble",
+      "id": "maxim.clinical-medicine.clinical-encounter.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +433,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.clinical-encounter.view",
+          "to": "maxim.clinical-medicine.clinical-encounter.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-clinical-encounter.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/01-CLINICAL-ENCOUNTER.md",
             "custody": "partial"
           }
         }
@@ -355,13 +449,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-clinical-encounter.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +610,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.differential-diagnosis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/02-DIFFERENTIAL-DIAGNOSIS.md",
@@ -549,7 +644,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.differential-diagnosis.pebble",
+      "id": "maxim.clinical-medicine.differential-diagnosis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +654,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.differential-diagnosis.view",
+          "to": "maxim.clinical-medicine.differential-diagnosis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-differential-diagnosis.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/02-DIFFERENTIAL-DIAGNOSIS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +670,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-differential-diagnosis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +831,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.diagnostic-test-interpretation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/03-DIAGNOSTIC-TEST-INTERPRETATION.md",
@@ -778,7 +865,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.diagnostic-test-interpretation.pebble",
+      "id": "maxim.clinical-medicine.diagnostic-test-interpretation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +875,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.diagnostic-test-interpretation.view",
+          "to": "maxim.clinical-medicine.diagnostic-test-interpretation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-diagnostic-test-interpretation.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/03-DIAGNOSTIC-TEST-INTERPRETATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +891,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-diagnostic-test-interpretation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1052,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.evidence-based-medicine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/04-EVIDENCE-BASED-MEDICINE.md",
@@ -1007,7 +1086,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.evidence-based-medicine.pebble",
+      "id": "maxim.clinical-medicine.evidence-based-medicine.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1096,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.evidence-based-medicine.view",
+          "to": "maxim.clinical-medicine.evidence-based-medicine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-evidence-based-medicine.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/04-EVIDENCE-BASED-MEDICINE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1112,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-evidence-based-medicine.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1273,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.acute-and-chronic-care.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/05-ACUTE-AND-CHRONIC-CARE.md",
@@ -1236,7 +1307,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.acute-and-chronic-care.pebble",
+      "id": "maxim.clinical-medicine.acute-and-chronic-care.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1317,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.acute-and-chronic-care.view",
+          "to": "maxim.clinical-medicine.acute-and-chronic-care.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-acute-and-chronic-care.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/05-ACUTE-AND-CHRONIC-CARE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1333,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-acute-and-chronic-care.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1494,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.multimorbidity-and-geriatrics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/06-MULTIMORBIDITY-AND-GERIATRICS.md",
@@ -1465,7 +1528,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.multimorbidity-and-geriatrics.pebble",
+      "id": "maxim.clinical-medicine.multimorbidity-and-geriatrics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1538,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.multimorbidity-and-geriatrics.view",
+          "to": "maxim.clinical-medicine.multimorbidity-and-geriatrics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-multimorbidity-and-geriatrics.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/06-MULTIMORBIDITY-AND-GERIATRICS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1554,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-multimorbidity-and-geriatrics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1715,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.care-transitions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/07-CARE-TRANSITIONS.md",
@@ -1694,7 +1749,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.care-transitions.pebble",
+      "id": "maxim.clinical-medicine.care-transitions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1759,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.care-transitions.view",
+          "to": "maxim.clinical-medicine.care-transitions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-care-transitions.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/07-CARE-TRANSITIONS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1775,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-care-transitions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1936,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.specialty-interfaces.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/08-SPECIALTY-INTERFACES.md",
@@ -1923,7 +1970,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.specialty-interfaces.pebble",
+      "id": "maxim.clinical-medicine.specialty-interfaces.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1980,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.specialty-interfaces.view",
+          "to": "maxim.clinical-medicine.specialty-interfaces.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-specialty-interfaces.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/08-SPECIALTY-INTERFACES.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1996,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-specialty-interfaces.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2157,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.prevention-and-screening.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/09-PREVENTION-AND-SCREENING.md",
@@ -2152,7 +2191,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.prevention-and-screening.pebble",
+      "id": "maxim.clinical-medicine.prevention-and-screening.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2201,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.prevention-and-screening.view",
+          "to": "maxim.clinical-medicine.prevention-and-screening.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-prevention-and-screening.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/09-PREVENTION-AND-SCREENING.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2217,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-prevention-and-screening.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2378,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.ethics-consent-capacity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/10-ETHICS-CONSENT-CAPACITY.md",
@@ -2381,7 +2412,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.ethics-consent-capacity.pebble",
+      "id": "maxim.clinical-medicine.ethics-consent-capacity.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2422,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.ethics-consent-capacity.view",
+          "to": "maxim.clinical-medicine.ethics-consent-capacity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-ethics-consent-capacity.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/10-ETHICS-CONSENT-CAPACITY.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2438,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-ethics-consent-capacity.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2576,9 +2599,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
+          "to": "maxim.clinical-medicine.safety-quality-and-workflow.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "clinical-medicine",
             "guide": "clinical-medicine/11-SAFETY-QUALITY-AND-WORKFLOW.md",
@@ -2610,7 +2633,7 @@
       }
     },
     {
-      "id": "maxim.clinical-medicine.safety-quality-and-workflow.pebble",
+      "id": "maxim.clinical-medicine.safety-quality-and-workflow.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2620,21 +2643,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.clinical-medicine.safety-quality-and-workflow.view",
+          "to": "maxim.clinical-medicine.safety-quality-and-workflow.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "clinical-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.clinical-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-clinical-medicine-safety-quality-and-workflow.json",
-            "module": "clinical-medicine",
+            "guide": "clinical-medicine/11-SAFETY-QUALITY-AND-WORKFLOW.md",
             "custody": "partial"
           }
         }
@@ -2645,13 +2659,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-clinical-medicine-safety-quality-and-workflow.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

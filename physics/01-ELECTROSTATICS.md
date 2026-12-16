@@ -173,6 +173,8 @@ For continuous distributions, the sum becomes an integral:
 
 ## Gauss's Law — The Shortcut for Symmetric Problems
 
+Gauss’s law fixes the net electric flux through any closed surface. To extract the local field directly from that flux, choose a surface whose geometry lets the symmetry determine the field’s direction and where its magnitude is constant [@openstaxGaussLaw].
+
 Applying the divergence theorem (from vector calculus — see `mathematics/01-VECTOR-CALC.md`) to ∇·E = ρ/ε₀ gives:
 
 ```

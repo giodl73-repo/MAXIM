@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-BIOGEOGRAPHY.md or promote .proof/backfill/sources/ecology/proof-source/06-BIOGEOGRAPHY.source.md after review"
 proof_original: "06-BIOGEOGRAPHY.md"
+proof_repair_command: "proof backfill 06-BIOGEOGRAPHY.md --output-source .proof/backfill/sources/ecology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -49,6 +52,8 @@ Biogeography asks: why are species where they are? The answer involves both ecol
 ---
 
 ## Island Biogeography Theory — MacArthur and Wilson (1967)
+
+The equilibrium model links island area and isolation to the balance between immigration and extinction. Species can continue to turn over even when their total number is near equilibrium [@macArthurWilsonIslands].
 
 The classic theory explains species richness on islands as an equilibrium between colonization and extinction:
 

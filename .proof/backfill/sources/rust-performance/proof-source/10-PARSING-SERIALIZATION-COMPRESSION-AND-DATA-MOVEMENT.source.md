@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-PARSING-SERIALIZATION-COMPRESSION-AND-DATA-MOVEMENT.md or promote .proof/backfill/sources/rust-performance/proof-source/10-PARSING-SERIALIZATION-COMPRESSION-AND-DATA-MOVEMENT.source.md after review"
 proof_original: "10-PARSING-SERIALIZATION-COMPRESSION-AND-DATA-MOVEMENT.md"
+proof_repair_command: "proof backfill 10-PARSING-SERIALIZATION-COMPRESSION-AND-DATA-MOVEMENT.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/10-PARSING-SERIALIZATION-COMPRESSION-AND-DATA-MOVEMENT.md
 canonical_path: rust-performance/10-PARSING-SERIALIZATION-COMPRESSION-AND-DATA-MOVEMENT.md
-backsource_ids: [proof-backfill:rust-performance:10-parsing-serialization-compression-and-data-movement]
+backsource_ids: [proof-backfill:rust-performance:10-parsing-serialization-compression-and-data-movement, git-history:rust-performance:10-parsing-serialization-compression-and-data-movement]
 concepts: [parsing, serialization, compression, data movement, zero copy, serde, buffering]
 root_concepts: [data movement]
 index_roles: [guide, root-concept]
@@ -62,6 +65,8 @@ JSON-to-struct and fixed-schema binary-to-borrowed-view are not equivalent jobs.
 Compare throughput only after preserving required behavior.
 
 ## Borrowed vs Owned Parsing
+
+A deserializer that can lend input data may return a value borrowing from that input. When the parsed value must outlive the input buffer, request an owned result [@serdeLifetimes].
 
 ```rust
 #[derive(serde::Deserialize)]

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-STRANGE-ATTRACTORS.md or promote .proof/backfill/sources/dynamical-systems/proof-source/06-STRANGE-ATTRACTORS.source.md after review"
 proof_original: "06-STRANGE-ATTRACTORS.md"
+proof_repair_command: "proof backfill 06-STRANGE-ATTRACTORS.md --output-source .proof/backfill/sources/dynamical-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -92,6 +95,8 @@ fractal. Strange attractors are what that contradiction forces into existence.
 ---
 
 ## The Lorenz System
+
+Lorenz derived a three-variable convection model and found bounded, nonperiodic trajectories in numerical solutions. This provides an example of limited predictability in a deterministic system [@lorenz1963-nonperiodic].
 
 Edward Lorenz, 1963, derived three ODEs by truncating the convection equations to a single
 Fourier–Galerkin mode set. Their accidental discovery of SDIC (a rounded restart diverging from the

@@ -171,6 +171,11 @@ BSI vs FSI SENSOR STRUCTURE:
 
 ## Bayer Color Filter Array
 
+Bayer's 1976 patent describes an array with more luminance-sensitive sites
+than either group of chrominance-sensitive sites. In the familiar RGB
+arrangement, the two green sites in each 2×2 cell sample that channel more
+densely than red or blue [@bayer1976Array].
+
 The Bayer CFA is a **spatial sampling problem**: each color channel (R, G, B) is sampled at half (or quarter) the full pixel pitch, so the effective Nyquist frequency for color information is half the luminance Nyquist. Color detail above this frequency aliases as moiré. Anti-aliasing (AA) filters are optical low-pass filters placed before the sensor — they blur the image just enough to attenuate spatial frequencies above the color Nyquist limit. Demosaicing is signal reconstruction from this undersampled data: interpolating the missing color values at each pixel position, analogous to sinc interpolation in 1D signal recovery.
 
 ```

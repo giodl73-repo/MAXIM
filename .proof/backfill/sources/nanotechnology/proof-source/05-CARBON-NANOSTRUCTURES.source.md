@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CARBON-NANOSTRUCTURES.md or promote .proof/backfill/sources/nanotechnology/proof-source/05-CARBON-NANOSTRUCTURES.source.md after review"
 proof_original: "05-CARBON-NANOSTRUCTURES.md"
+proof_repair_command: "proof backfill 05-CARBON-NANOSTRUCTURES.md --output-source .proof/backfill/sources/nanotechnology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Carbon Nanostructures: Fullerenes, Nanotubes, Graphene
 
 ## The Big Picture
+
+Graphene is a single atomic layer of carbon [@nanotechnology-source-06].
 
 Carbon forms multiple nanoscale allotropes with radically different properties.
 All are built from sp2-hybridized carbon (graphene-like bonding) but differ in

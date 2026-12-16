@@ -47,6 +47,8 @@ updated: null
 
 ## Egyptian Blue — First Synthetic Pigment
 
+Cuprorivaite, a calcium copper silicate, is the principal blue phase in Egyptian blue [@pig-rsc-egyptian].
+
 ```
 COMPOSITION: CaCuSi₂O₆ (calcium copper silicate)
 DATE: ~3,100 BCE - earliest confirmed example at Saqqara

@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 87,
+      "line": 89,
       "heading_context": "## Delivery Semantics",
       "confidence": "candidate",
       "text": "delivery D\n   |\n   v\nbegin state transaction\n   |\n   +--> D already complete --> commit/no-op --> ack\n   |\n   `--> apply effects + record D complete\n             |\n             v\n          commit --> ack",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 117,
+      "line": 119,
       "heading_context": "## Concurrency, Ordering, and Failure",
       "confidence": "candidate",
       "text": "receive loop ----> bounded channel ----> N handlers\n     |                                      |\n     +-- pause when full                    +-- report outcome\n     |                                      |\nshutdown: stop receive -> drain until deadline -> release unfinished",

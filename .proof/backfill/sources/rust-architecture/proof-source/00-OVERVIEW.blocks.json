@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 153,
+      "line": 155,
       "heading_context": "## A Single Trace: `cargo build` on a Two-Crate Project",
       "confidence": "candidate",
       "text": "$ cargo build\n  |\n  | (rustup proxy on PATH resolves the active toolchain)      [02]\n  v\ncargo reads Cargo.toml + Cargo.lock, builds the unit graph    [17]\n  | resolves features, decides host vs target units           [18]\n  v\nfor each crate, in dependency order:\n  cargo spawns:  rustc --edition 2021 --crate-type lib ...    [03]\n    |\n    v\n  rustc: parse -> expand macros -> resolve names              [04][05]\n         lower to HIR -> typeck -> trait select               [06][07][08]\n         build MIR -> borrow-check -> optimize for codegen    [09][10]\n         monomorphize -> partition into codegen units         [11]\n         hand each CGU to LLVM -> object code                 [12]\n         emit rlib (objects + rmeta metadata)                 [13]\n  |\n  v\nrustc drives the final platform link for the unit Cargo scheduled [13]\n  | records fingerprints for next-time freshness              [14][17]\n  v\ntarget/debug/<bin>",

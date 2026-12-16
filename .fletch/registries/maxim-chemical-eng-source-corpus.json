@@ -4,7 +4,7 @@
   "registry_id": "maxim-chemical-eng-source-corpus",
   "fletches": [
     {
-      "id": "maxim.chemical-eng.source-corpus.pebble",
+      "id": "maxim.chemical-eng.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,62 @@
       ],
       "edges": [
         {
-          "to": "maxim-chemical-eng-source-corpus",
+          "to": "maxim.chemical-eng.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-chemical-eng-source-corpus.json",
             "module": "chemical-eng",
+            "guide": "chemical-eng/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemical-eng.thermo.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemical-eng",
+            "guide": "chemical-eng/01-THERMO.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemical-eng.reaction-engineering.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemical-eng",
+            "guide": "chemical-eng/02-REACTION-ENGINEERING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemical-eng.transport.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemical-eng",
+            "guide": "chemical-eng/03-TRANSPORT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemical-eng.separations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemical-eng",
+            "guide": "chemical-eng/04-SEPARATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.chemical-eng.process-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "chemical-eng",
+            "guide": "chemical-eng/05-PROCESS-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -35,14 +85,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "chemical-eng",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +108,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
+          "to": "maxim.chemical-eng.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemical-eng",
             "guide": "chemical-eng/00-OVERVIEW.md",
@@ -91,7 +142,7 @@
       }
     },
     {
-      "id": "maxim.chemical-eng.overview.pebble",
+      "id": "maxim.chemical-eng.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +152,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.overview.view",
+          "to": "maxim.chemical-eng.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemical-eng",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemical-eng-overview.json",
-            "module": "chemical-eng",
+            "guide": "chemical-eng/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +168,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemical-eng-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +329,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
+          "to": "maxim.chemical-eng.thermo.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemical-eng",
             "guide": "chemical-eng/01-THERMO.md",
@@ -320,7 +363,7 @@
       }
     },
     {
-      "id": "maxim.chemical-eng.thermo.pebble",
+      "id": "maxim.chemical-eng.thermo.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +373,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.thermo.view",
+          "to": "maxim.chemical-eng.thermo.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemical-eng",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemical-eng-thermo.json",
-            "module": "chemical-eng",
+            "guide": "chemical-eng/01-THERMO.md",
             "custody": "partial"
           }
         }
@@ -355,13 +389,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemical-eng-thermo.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +550,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
+          "to": "maxim.chemical-eng.reaction-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemical-eng",
             "guide": "chemical-eng/02-REACTION-ENGINEERING.md",
@@ -549,7 +584,7 @@
       }
     },
     {
-      "id": "maxim.chemical-eng.reaction-engineering.pebble",
+      "id": "maxim.chemical-eng.reaction-engineering.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +594,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.reaction-engineering.view",
+          "to": "maxim.chemical-eng.reaction-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemical-eng",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemical-eng-reaction-engineering.json",
-            "module": "chemical-eng",
+            "guide": "chemical-eng/02-REACTION-ENGINEERING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +610,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemical-eng-reaction-engineering.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +771,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
+          "to": "maxim.chemical-eng.transport.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemical-eng",
             "guide": "chemical-eng/03-TRANSPORT.md",
@@ -778,7 +805,7 @@
       }
     },
     {
-      "id": "maxim.chemical-eng.transport.pebble",
+      "id": "maxim.chemical-eng.transport.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +815,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.transport.view",
+          "to": "maxim.chemical-eng.transport.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemical-eng",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemical-eng-transport.json",
-            "module": "chemical-eng",
+            "guide": "chemical-eng/03-TRANSPORT.md",
             "custody": "partial"
           }
         }
@@ -813,13 +831,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemical-eng-transport.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +992,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
+          "to": "maxim.chemical-eng.separations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemical-eng",
             "guide": "chemical-eng/04-SEPARATIONS.md",
@@ -1007,7 +1026,7 @@
       }
     },
     {
-      "id": "maxim.chemical-eng.separations.pebble",
+      "id": "maxim.chemical-eng.separations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1036,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.separations.view",
+          "to": "maxim.chemical-eng.separations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemical-eng",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemical-eng-separations.json",
-            "module": "chemical-eng",
+            "guide": "chemical-eng/04-SEPARATIONS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1052,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemical-eng-separations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1213,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
+          "to": "maxim.chemical-eng.process-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "chemical-eng",
             "guide": "chemical-eng/05-PROCESS-DESIGN.md",
@@ -1236,7 +1247,7 @@
       }
     },
     {
-      "id": "maxim.chemical-eng.process-design.pebble",
+      "id": "maxim.chemical-eng.process-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1257,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.chemical-eng.process-design.view",
+          "to": "maxim.chemical-eng.process-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "chemical-eng",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.chemical-eng.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-chemical-eng-process-design.json",
-            "module": "chemical-eng",
+            "guide": "chemical-eng/05-PROCESS-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1273,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-chemical-eng-process-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

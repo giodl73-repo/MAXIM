@@ -151,6 +151,8 @@ game is balanced.
 
 ## The Shapley Value
 
+For a transferable-utility coalitional game, a player’s Shapley value is the average marginal contribution the player makes to the coalition of predecessors over uniformly random player orders [@osborneRubinsteinGameTheory, ch. 14].
+
 ### Axioms
 
 **Efficiency (EFF)**: Σᵢ φᵢ(v) = v(N) (total value is distributed)

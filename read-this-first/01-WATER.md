@@ -16,6 +16,8 @@
 
 ## Why water is first
 
+Boiling or disinfecting water cannot make it safe if it contains fuel, toxic chemicals, or radioactive material [@read-this-first-source-01].
+
 Your body is mostly water. When you run low, your thinking gets cloudy
 first. Then your muscles stop working. Then your heart.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TRIANGULATION-GEODESY.md or promote .proof/backfill/sources/cartography/proof-source/05-TRIANGULATION-GEODESY.source.md after review"
 proof_original: "05-TRIANGULATION-GEODESY.md"
+proof_repair_command: "proof backfill 05-TRIANGULATION-GEODESY.md --output-source .proof/backfill/sources/cartography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -404,6 +407,8 @@ THE PROLATE/OBLATE CONTROVERSY — RESOLUTION
 ---
 
 ## Vertical Datums and Height Systems
+
+An ellipsoidal height and an orthometric height use different reference surfaces. With a compatible geoid model, subtract the geoid height from the ellipsoidal height to estimate the orthometric height [@ngsGpsHeight].
 
 ```
 HEIGHT SYSTEMS — THE VERTICAL DATUM PROBLEM

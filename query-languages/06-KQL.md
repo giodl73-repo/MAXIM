@@ -25,6 +25,8 @@ KQL is Microsoft's pipe-based query language for log analytics and telemetry at 
 
 ## 1. BIG PICTURE — KQL in the Azure Ecosystem
 
+A Kusto tabular expression can pass the output of one operator to the next using the pipe operator [@ql-kusto-queries].
+
 ```
 KQL-powered Azure services:
 

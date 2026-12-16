@@ -74,6 +74,8 @@ all domain behavior.
 
 ## Select the Execution Contract
 
+Rust's `wasm32-wasip2` target produces a WebAssembly component for WASI Preview 2. Choose a host that can instantiate components and supply the imports the application needs [@rustWasip2].
+
 | Environment | Inputs/outputs | Capability source |
 |-------------|----------------|-------------------|
 | Browser core Wasm | JavaScript/Web APIs and linear-memory bindings | embedding page/runtime |

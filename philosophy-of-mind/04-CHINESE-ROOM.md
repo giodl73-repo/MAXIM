@@ -50,6 +50,8 @@ Searle's Chinese Room (1980) is the most influential and most debated argument i
 
 ## The Argument
 
+Searle uses the room to argue that executing a program for manipulating symbols is insufficient for understanding their meaning [@philmind-sep-chinese-room].
+
 ### The Scenario
 
 ```

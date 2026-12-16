@@ -52,6 +52,8 @@ Industrial design as a named discipline is roughly 100 years old, though its con
 
 ## The Pre-Industrial Problem: Why Design Emerged
 
+The Arts and Crafts movement responded both to the effects of industrialization and to the lower status accorded to decorative arts [@vam-arts-crafts].
+
 Before the Industrial Revolution, objects were designed and made by the same person or guild. The craftsman understood material, process, and use simultaneously. Industrialization severed this:
 
 ```

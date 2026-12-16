@@ -84,6 +84,10 @@ ultraproducts — that have applications across mathematics.
 
 ## Structures and Theories
 
+An interpretation supplies a domain and meanings for the nonlogical
+symbols. It is a model of a theory when every sentence of the theory
+comes out true in that interpretation [@forallxCalgary, chapters 30–32].
+
 ### Structures (Review)
 
 A structure M = (D, I) interprets a signature sigma:

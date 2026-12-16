@@ -173,6 +173,8 @@ AMSTERDAM EXCHANGE BANK (WISSELBANK, 1609):
 
 ## Double-Entry Bookkeeping
 
+Luca Pacioli described double-entry bookkeeping in print in Venice in 1494. Merchants, bankers, and public officials in northern Italy had already used forms of double-entry accounting [@icaew-accountancy-timeline].
+
 ### Why Luca Pacioli Matters
 
 Luca Pacioli published "Summa de Arithmetica, Geometria, Proportioni et Proportionalita" in Venice in 1494. Part of it — "Particularis de Computis et Scripturis" — is the first printed description of double-entry bookkeeping. Pacioli did not invent double-entry (Florentine merchants were using it by 1300; the Farolfi ledger of 1299 is the oldest surviving example), but his publication standardized and spread the practice.

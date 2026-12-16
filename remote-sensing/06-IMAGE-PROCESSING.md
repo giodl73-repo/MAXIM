@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Landsat surface reflectance products correct for atmospheric effects so measurements can be compared more reliably across scenes [@remote-sensing-06].
+
 An EO image is a measurement of electromagnetic energy, distorted by the sensor optics, the satellite's position and attitude, the atmosphere, and terrain geometry. Image processing removes these distortions and extracts thematic information. The pipeline is always: geometric -> radiometric -> thematic.
 
 ```

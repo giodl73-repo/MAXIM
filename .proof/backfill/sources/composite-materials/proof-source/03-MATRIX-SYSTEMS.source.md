@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MATRIX-SYSTEMS.md or promote .proof/backfill/sources/composite-materials/proof-source/03-MATRIX-SYSTEMS.source.md after review"
 proof_original: "03-MATRIX-SYSTEMS.md"
+proof_repair_command: "proof backfill 03-MATRIX-SYSTEMS.md --output-source .proof/backfill/sources/composite-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -297,6 +300,8 @@ Dominant thermoplastic composite matrix for high-performance applications.
 ---
 
 ## Matrix Selection Decision Map
+
+The FAA airframe handbook distinguishes thermosetting matrices, which harden through cure, from thermoplastic matrices, which soften again when reheated [@faa-airframe-31b, chapter 7 Matrix Materials].
 
 ```
    SELECTION CRITERIA:

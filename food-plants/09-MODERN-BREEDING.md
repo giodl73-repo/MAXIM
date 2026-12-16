@@ -76,6 +76,8 @@ BREEDING TECHNOLOGY TIMELINE
 
 ## F1 Hybrid Vigor (Heterosis)
 
+Seed saved from a hybrid plant can produce offspring with a different mix of traits. Gardeners who want to preserve a variety’s characteristics typically save seed from open-pollinated varieties [@umn-saving-vegetable-seeds].
+
 ### The Mechanism
 
 ```

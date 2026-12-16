@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Oxygen and carbon dioxide diffuse across the respiratory membrane according to their partial-pressure gradients [@openstax-ap-22-4-gas-exchange].
+
 ```
 RESPIRATORY SYSTEM: Two Jobs
 ┌──────────────────────────────────────────────────────────┐

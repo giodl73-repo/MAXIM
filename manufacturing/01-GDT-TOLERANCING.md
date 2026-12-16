@@ -44,6 +44,8 @@ area = 0.000314 in²              57% more tolerance than square zone
 
 ## The GD&T Symbol Set
 
+ASME Y14.5 defines the symbols and rules used to communicate geometric dimensioning and tolerancing requirements in drawings and digital models [@mfg-asme-y145].
+
 ### Characteristic Symbols (ASME Y14.5-2018)
 
 ```

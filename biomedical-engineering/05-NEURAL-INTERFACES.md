@@ -54,6 +54,8 @@ brain — the "biotic-abiotic interface problem."
 
 ## Neural Signal Characteristics
 
+Scalp EEG, electrocorticography, and intracortical recordings differ in where electrodes sit relative to the brain. This changes the signals each can observe [@bci-recording-review].
+
 ### Action Potentials
 
 ```

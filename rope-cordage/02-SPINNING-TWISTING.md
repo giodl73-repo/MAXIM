@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+S and Z identify the direction of twist by the slope of the strands relative to the middle stroke of each letter [@textiles-source-04].
+
 Twist is the fundamental operation that converts a bundle of fibers into a coherent yarn, and yarns into rope. Twist direction — S or Z — and the rule of alternating direction at successive construction levels are what prevent the finished rope from self-untwisting or kinking under load.
 
 ```

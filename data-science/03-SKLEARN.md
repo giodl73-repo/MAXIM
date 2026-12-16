@@ -156,6 +156,8 @@ data using the parameters learned from training. Never `fit_transform` on test d
 
 ## Pipeline
 
+A scikit-learn pipeline puts preprocessing and model fitting inside the same estimator. When the whole pipeline is cross-validated, learned preprocessing is fit on each fold’s training subset before being applied to its validation subset [@sklearn-common-pitfalls, Data leakage].
+
 Pipeline chains transformers and a final estimator. It solves the fit-vs-transform
 problem automatically and makes cross-validation correct by default.
 

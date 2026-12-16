@@ -4,7 +4,7 @@
   "registry_id": "maxim-control-theory-source-corpus",
   "fletches": [
     {
-      "id": "maxim.control-theory.source-corpus.pebble",
+      "id": "maxim.control-theory.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-control-theory-source-corpus",
+          "to": "maxim.control-theory.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-source-corpus.json",
             "module": "control-theory",
+            "guide": "control-theory/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.control-theory.pid-classical.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "control-theory",
+            "guide": "control-theory/01-PID-CLASSICAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.control-theory.state-space.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "control-theory",
+            "guide": "control-theory/02-STATE-SPACE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.control-theory.optimal-control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "control-theory",
+            "guide": "control-theory/03-OPTIMAL-CONTROL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.control-theory.kalman-filter.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "control-theory",
+            "guide": "control-theory/04-KALMAN-FILTER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.control-theory.robust-control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "control-theory",
+            "guide": "control-theory/05-ROBUST-CONTROL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.control-theory.nonlinear-control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "control-theory",
+            "guide": "control-theory/06-NONLINEAR-CONTROL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.control-theory.mpc.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "control-theory",
+            "guide": "control-theory/07-MPC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.control-theory.adaptive-control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "control-theory",
+            "guide": "control-theory/08-ADAPTIVE-CONTROL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.control-theory.learning-based-control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "control-theory",
+            "guide": "control-theory/09-LEARNING-BASED-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "control-theory",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.source-corpus.pebble",
+          "to": "maxim.control-theory.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "control-theory",
             "guide": "control-theory/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.control-theory.overview.pebble",
+      "id": "maxim.control-theory.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.overview.view",
+          "to": "maxim.control-theory.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "control-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.control-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-overview.json",
-            "module": "control-theory",
+            "guide": "control-theory/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-control-theory-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.source-corpus.pebble",
+          "to": "maxim.control-theory.pid-classical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "control-theory",
             "guide": "control-theory/01-PID-CLASSICAL.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.control-theory.pid-classical.pebble",
+      "id": "maxim.control-theory.pid-classical.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.pid-classical.view",
+          "to": "maxim.control-theory.pid-classical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "control-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.control-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-pid-classical.json",
-            "module": "control-theory",
+            "guide": "control-theory/01-PID-CLASSICAL.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-control-theory-pid-classical.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.source-corpus.pebble",
+          "to": "maxim.control-theory.state-space.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "control-theory",
             "guide": "control-theory/02-STATE-SPACE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.control-theory.state-space.pebble",
+      "id": "maxim.control-theory.state-space.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.state-space.view",
+          "to": "maxim.control-theory.state-space.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "control-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.control-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-state-space.json",
-            "module": "control-theory",
+            "guide": "control-theory/02-STATE-SPACE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-control-theory-state-space.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.source-corpus.pebble",
+          "to": "maxim.control-theory.optimal-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "control-theory",
             "guide": "control-theory/03-OPTIMAL-CONTROL.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.control-theory.optimal-control.pebble",
+      "id": "maxim.control-theory.optimal-control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.optimal-control.view",
+          "to": "maxim.control-theory.optimal-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "control-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.control-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-optimal-control.json",
-            "module": "control-theory",
+            "guide": "control-theory/03-OPTIMAL-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-control-theory-optimal-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.source-corpus.pebble",
+          "to": "maxim.control-theory.kalman-filter.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "control-theory",
             "guide": "control-theory/04-KALMAN-FILTER.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.control-theory.kalman-filter.pebble",
+      "id": "maxim.control-theory.kalman-filter.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.kalman-filter.view",
+          "to": "maxim.control-theory.kalman-filter.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "control-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.control-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-kalman-filter.json",
-            "module": "control-theory",
+            "guide": "control-theory/04-KALMAN-FILTER.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-control-theory-kalman-filter.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.source-corpus.pebble",
+          "to": "maxim.control-theory.robust-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "control-theory",
             "guide": "control-theory/05-ROBUST-CONTROL.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.control-theory.robust-control.pebble",
+      "id": "maxim.control-theory.robust-control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.robust-control.view",
+          "to": "maxim.control-theory.robust-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "control-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.control-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-robust-control.json",
-            "module": "control-theory",
+            "guide": "control-theory/05-ROBUST-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-control-theory-robust-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.source-corpus.pebble",
+          "to": "maxim.control-theory.nonlinear-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "control-theory",
             "guide": "control-theory/06-NONLINEAR-CONTROL.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.control-theory.nonlinear-control.pebble",
+      "id": "maxim.control-theory.nonlinear-control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.nonlinear-control.view",
+          "to": "maxim.control-theory.nonlinear-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "control-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.control-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-nonlinear-control.json",
-            "module": "control-theory",
+            "guide": "control-theory/06-NONLINEAR-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-control-theory-nonlinear-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.source-corpus.pebble",
+          "to": "maxim.control-theory.mpc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "control-theory",
             "guide": "control-theory/07-MPC.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.control-theory.mpc.pebble",
+      "id": "maxim.control-theory.mpc.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.mpc.view",
+          "to": "maxim.control-theory.mpc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "control-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.control-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-mpc.json",
-            "module": "control-theory",
+            "guide": "control-theory/07-MPC.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-control-theory-mpc.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.source-corpus.pebble",
+          "to": "maxim.control-theory.adaptive-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "control-theory",
             "guide": "control-theory/08-ADAPTIVE-CONTROL.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.control-theory.adaptive-control.pebble",
+      "id": "maxim.control-theory.adaptive-control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.adaptive-control.view",
+          "to": "maxim.control-theory.adaptive-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "control-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.control-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-adaptive-control.json",
-            "module": "control-theory",
+            "guide": "control-theory/08-ADAPTIVE-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-control-theory-adaptive-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.source-corpus.pebble",
+          "to": "maxim.control-theory.learning-based-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "control-theory",
             "guide": "control-theory/09-LEARNING-BASED-CONTROL.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.control-theory.learning-based-control.pebble",
+      "id": "maxim.control-theory.learning-based-control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.control-theory.learning-based-control.view",
+          "to": "maxim.control-theory.learning-based-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "control-theory",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.control-theory.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-control-theory-learning-based-control.json",
-            "module": "control-theory",
+            "guide": "control-theory/09-LEARNING-BASED-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-control-theory-learning-based-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

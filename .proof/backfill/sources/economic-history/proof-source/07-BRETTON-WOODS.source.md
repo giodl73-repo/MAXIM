@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-BRETTON-WOODS.md or promote .proof/backfill/sources/economic-history/proof-source/07-BRETTON-WOODS.source.md after review"
 proof_original: "07-BRETTON-WOODS.md"
+proof_repair_command: "proof backfill 07-BRETTON-WOODS.md --output-source .proof/backfill/sources/economic-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -474,6 +477,8 @@ THE TRIFFIN DILEMMA (Robert Triffin, 1960):
 ---
 
 ## Nixon Shock (August 15, 1971)
+
+In August 1971, the Nixon administration suspended the dollar’s official convertibility into gold and announced wage and price controls. The suspension removed a central feature of the Bretton Woods system [@fed-gold-convertibility].
 
 ### The Collapse of Bretton Woods
 

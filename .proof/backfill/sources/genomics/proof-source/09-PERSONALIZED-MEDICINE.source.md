@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PERSONALIZED-MEDICINE.md or promote .proof/backfill/sources/genomics/proof-source/09-PERSONALIZED-MEDICINE.source.md after review"
 proof_original: "09-PERSONALIZED-MEDICINE.md"
+proof_repair_command: "proof backfill 09-PERSONALIZED-MEDICINE.md --output-source .proof/backfill/sources/genomics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Personalized Medicine and Clinical Genomics
 
 ## The Big Picture
+
+Pharmacogenomics studies how differences in a person's DNA can affect their response to medicines [@genomics-source-09].
 
 ```
 PERSONALIZED MEDICINE: GENOMICS IN THE CLINIC

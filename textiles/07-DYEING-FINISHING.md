@@ -21,6 +21,8 @@ updated: null
 
 ## From Raw Gray Goods to Colored, Performance Fabric
 
+Dyeing can take place at the fiber, yarn, fabric, or finished garment stage [@textiles-source-07].
+
 ## The Big Picture: Wet Processing
 
 ```

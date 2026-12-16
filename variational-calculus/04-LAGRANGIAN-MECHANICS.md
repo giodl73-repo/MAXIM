@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Hamilton's principle makes the action stationary under variations
+that fix the endpoint configurations and times. The Euler–Lagrange
+equations describe the resulting equations of motion
+[@liberzonVariationalControl, §2.4.2].
+
 Lagrangian mechanics reformulates Newtonian mechanics using the **principle of stationary
 action**. It is more powerful than F=ma: it works in any coordinate system, handles
 constraints naturally, and directly reveals conservation laws via symmetry.

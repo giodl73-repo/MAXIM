@@ -21,6 +21,8 @@ updated: null
 
 ## The Transformation: Chemistry Enters Technology at Scale
 
+The DuPont laboratory led by Wallace Carothers developed neoprene and nylon, linking research on polymers to industrial materials [@shi-carothers].
+
 The 20th century saw chemistry move from laboratory science to planetary
 engineering. The figures here represent:
 - Nitrogen fixation (feeding ~half of humanity)

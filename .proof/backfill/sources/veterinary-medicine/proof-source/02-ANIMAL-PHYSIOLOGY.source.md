@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ANIMAL-PHYSIOLOGY.md or promote .proof/backfill/sources/veterinary-medicine/proof-source/02-ANIMAL-PHYSIOLOGY.source.md after review"
 proof_original: "02-ANIMAL-PHYSIOLOGY.md"
+proof_repair_command: "proof backfill 02-ANIMAL-PHYSIOLOGY.md --output-source .proof/backfill/sources/veterinary-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ trade-off — exactly the embedded-vs-cloud compute decision.
 ---
 
 ## Energy In — Digestive Physiology Across Strategies
+
+Cattle and other ruminants have four stomach compartments, including the rumen, where microbes help ferment feed [@veterinary-medicine-source-02].
 
 The anatomy (where fermentation happens) was covered in file 01. Here we care about the
 *throughput and chemistry* — what the animal actually runs on — because it dictates feeding,

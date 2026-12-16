@@ -56,6 +56,8 @@ constraint (residues must clear before slaughter/milk) absent from any single-te
 
 ## The Metabolic Gaps — Species-Specific Drug Traps
 
+Anesthesia care for dogs and cats includes preanesthetic assessment, monitoring during anesthesia, and monitoring through recovery [@veterinary-medicine-source-08].
+
 ```
 +------------------------------------------------------------------------------+
 |                   KNOWN SPECIES METABOLIC DEFICITS                           |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONTEMPORARY.md or promote .proof/backfill/sources/artists-architects/proof-source/09-CONTEMPORARY.source.md after review"
 proof_original: "09-CONTEMPORARY.md"
+proof_repair_command: "proof backfill 09-CONTEMPORARY.md --output-source .proof/backfill/sources/artists-architects/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Contemporary Art and Architecture — Koolhaas, Hadid, Piano, Foster, Gehry, Warhol, Rothko, Basquiat
 
 ## The Postwar Break
+
+Warhol’s Campbell’s Soup Cans uses a series of paintings to repeat the
+form of a supermarket product. MoMA dates the work to 1962.
+[@momaCampbellsSoup].
 
 After 1945, the twin certainties of modernism — that form follows function, that less is more — began to unravel. The confident programs of Sullivan, Corbusier, and Mies had produced brilliant buildings and disastrous urban plans. By the 1960s, both art and architecture were questioning their own foundations.
 

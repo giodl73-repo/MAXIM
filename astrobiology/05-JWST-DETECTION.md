@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Webb can use spectra to investigate whether some exoplanets have
+atmospheres and to constrain their composition. Those measurements can
+provide clues about conditions relevant to habitability.
+[@nasaWebbSearchLife].
+
 ```
 +-----------------------------------------------------------------------+
 |                    JWST EXOPLANET SCIENCE                             |

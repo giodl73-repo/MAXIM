@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-WATERSHED-ANALYSIS.md or promote .proof/backfill/sources/hydrology/proof-source/02-WATERSHED-ANALYSIS.source.md after review"
 proof_original: "02-WATERSHED-ANALYSIS.md"
+proof_repair_command: "proof backfill 02-WATERSHED-ANALYSIS.md --output-source .proof/backfill/sources/hydrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -204,6 +207,8 @@ TOPOLOGICAL NETWORK PROPERTIES:
 ---
 
 ## Watershed Delineation
+
+A raster watershed consists of cells whose modeled flow paths reach a specified outlet. Snapping the outlet to a high-accumulation cell can help align it with the drainage network derived from the elevation grid [@esriWatershedModel].
 
 ```
 DELINEATION ALGORITHM:

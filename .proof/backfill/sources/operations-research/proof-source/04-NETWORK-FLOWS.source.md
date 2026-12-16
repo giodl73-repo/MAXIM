@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-NETWORK-FLOWS.md or promote .proof/backfill/sources/operations-research/proof-source/04-NETWORK-FLOWS.source.md after review"
 proof_original: "04-NETWORK-FLOWS.md"
+proof_repair_command: "proof backfill 04-NETWORK-FLOWS.md --output-source .proof/backfill/sources/operations-research/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -28,6 +31,8 @@ updated: null
 > **Cross-reference**: Network flows sit at the boundary of operations research and graph algorithms. This file treats them as **structured linear programs** — emphasizing the LP/duality view, total unimodularity, and the OR algorithms. A future `graph-algorithms/` directory will treat the same problems from the pure combinatorial-algorithm side (data structures, asymptotic refinements, push-relabel internals). Where the algorithmic detail belongs there, this file points to it.
 
 ## The Big Picture
+
+With integer supplies, demands, and arc bounds, a feasible minimum-cost flow problem with a finite optimum has an integral optimal flow [@or-mit-network].
 
 Network-flow problems route a divisible commodity through a directed graph subject to **capacities** (edge limits) and **conservation** (flow in = flow out at every interior node). They are the most beautiful corner of OR because their constraint matrices are **totally unimodular**: the LP relaxation has integer vertices automatically, so these NP-hard-looking problems are actually **strongly polynomial**.
 

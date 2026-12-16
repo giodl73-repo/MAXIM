@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Each React render reads a snapshot of state, so calling a state setter does not change the state value captured by that render [@computing-source-07].
+
 State management is the most over-engineered topic in frontend. Most complexity comes from conflating different *categories* of state and trying to manage them all with one tool.
 
 ```

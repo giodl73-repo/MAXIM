@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-TYPE-INFERENCE-CHECKING-AND-REGION-CONSTRAINTS.md or promote .proof/backfill/sources/rust-architecture/proof-source/07-TYPE-INFERENCE-CHECKING-AND-REGION-CONSTRAINTS.source.md after review"
 proof_original: "07-TYPE-INFERENCE-CHECKING-AND-REGION-CONSTRAINTS.md"
+proof_repair_command: "proof backfill 07-TYPE-INFERENCE-CHECKING-AND-REGION-CONSTRAINTS.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/07-TYPE-INFERENCE-CHECKING-AND-REGION-CONSTRAINTS.md
 canonical_path: rust-architecture/07-TYPE-INFERENCE-CHECKING-AND-REGION-CONSTRAINTS.md
-backsource_ids: [proof-backfill:rust-architecture:07-type-inference-checking-regions]
+backsource_ids: [proof-backfill:rust-architecture:07-type-inference-checking-regions, git-history:rust-architecture:07-type-inference-checking-regions]
 concepts: [type inference, type checking, unification, coercion, method resolution, region constraints]
 root_concepts: [type inference]
 index_roles: [guide, root-concept]
@@ -102,6 +105,8 @@ function boundary. Genericity is declared in the item signature.
 ---
 
 ## InferCtxt, Unification, and Fallback
+
+Inference uses variables for types that are still unknown. Equality and subtyping constraints gradually narrow what those variables can represent [@rustcInference].
 
 `InferCtxt` is the rustc context that owns inference variables, unification
 state, snapshots, obligations, and error reporting hooks for a type-checking

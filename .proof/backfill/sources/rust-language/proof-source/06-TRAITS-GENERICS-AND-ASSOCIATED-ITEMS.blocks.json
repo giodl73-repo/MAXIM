@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 118,
+      "line": 120,
       "heading_context": "## Associated Types vs Generic Parameters",
       "confidence": "candidate",
       "text": "trait Iterator {                 // associated type: ONE Item per implementing type\n    type Item;\n    fn next(&mut self) -> Option<Self::Item>;\n}\n\ntrait From<T> {                  // generic param: MANY froms per type\n    fn from(value: T) -> Self;   // impl From<u8> and From<u16> for MyNum both allowed\n}",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 166,
+      "line": 168,
       "heading_context": "## Blanket Impls and Supertraits",
       "confidence": "candidate",
       "text": "trait Label { fn label(&self) -> String; }\nimpl<T: std::fmt::Display> Label for T {     // every Display type is now Label\n    fn label(&self) -> String { format!(\"[{self}]\") }\n}",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 207,
+      "line": 209,
       "heading_context": "## Common Confusion Points",
       "confidence": "candidate",
       "text": "  many-per-type -> parameter. Choosing wrong makes call sites verbose or impls",

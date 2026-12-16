@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SOCIAL-STRUCTURE.md or promote .proof/backfill/sources/sociology/proof-source/01-SOCIAL-STRUCTURE.source.md after review"
 proof_original: "01-SOCIAL-STRUCTURE.md"
+proof_repair_command: "proof backfill 01-SOCIAL-STRUCTURE.md --output-source .proof/backfill/sources/sociology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Social Structure
 
 ## The Big Picture
+
+A social role is the behavior expected of someone who occupies a particular social position [@sociology-source-01].
 
 Social structure is the **patterned organization of social relationships and institutions** that exists independently of particular individuals. Structures persist when individuals come and go because they are institutionalized — built into roles, norms, physical environments, and organizational routines.
 

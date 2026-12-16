@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/09-mir-construction-transforms.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/09-mir-construction-transforms.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:09-mir-construction-transforms]
 concepts: [mir, control flow graph, drop elaboration, mir optimization, const evaluation, ctfe]
 root_concepts: [mir]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `10` markdown tables, `7` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

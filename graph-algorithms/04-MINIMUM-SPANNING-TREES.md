@@ -73,6 +73,8 @@ never a mistake.
 
 ## The Two Structural Theorems
 
+For a connected undirected weighted graph, a lightest edge crossing a cut belongs to some minimum spanning tree. If it is uniquely lightest across the cut, it belongs to every minimum spanning tree [@ericksonAlgorithms, Minimum Spanning Trees].
+
 Everything rests on these. They are about *which edges must or must not appear*,
 independent of any algorithm.
 

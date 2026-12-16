@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-FERTILIZATION-CLEAVAGE.md or promote .proof/backfill/sources/developmental-biology/proof-source/01-FERTILIZATION-CLEAVAGE.source.md after review"
 proof_original: "01-FERTILIZATION-CLEAVAGE.md"
+proof_repair_command: "proof backfill 01-FERTILIZATION-CLEAVAGE.md --output-source .proof/backfill/sources/developmental-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Fertilization, Cleavage, and Blastulation
 
 ## The Big Picture
+
+Early cleavage divides the zygote into smaller cells called blastomeres [@openstax-embryonic-development].
 
 The first developmental events — fertilization, cleavage, and blastulation — transform a single diploid cell into a multicellular structure with its first differentiated cell populations. The key transitions: activation of the embryonic genome, establishment of embryonic vs extraembryonic lineages, and formation of the pluripotent inner cell mass.
 

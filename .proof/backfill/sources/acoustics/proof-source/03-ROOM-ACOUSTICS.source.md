@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ROOM-ACOUSTICS.md or promote .proof/backfill/sources/acoustics/proof-source/03-ROOM-ACOUSTICS.source.md after review"
 proof_original: "03-ROOM-ACOUSTICS.md"
+proof_repair_command: "proof backfill 03-ROOM-ACOUSTICS.md --output-source .proof/backfill/sources/acoustics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Room Acoustics — A Layered Guide
 
 ## The Big Picture
+
+Reverberation time describes how long the sound level takes to decay by 60 dB
+after the source stops. Room volume and absorption affect this time
+[@ioaSchoolAcoustics, Reverberation Time].
 
 A room transforms a direct sound into a complex reverberant field.
 Understanding this transformation determines how spaces sound and how to design them.

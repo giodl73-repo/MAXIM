@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-DOCKER.md or promote .proof/backfill/sources/computing-software/proof-source/11-DOCKER.source.md after review"
 proof_original: "11-DOCKER.md"
+proof_repair_command: "proof backfill 11-DOCKER.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 11 — Containers & Docker
 
 ## The Big Picture
+
+A container runs an application in an isolated environment using the contents of a container image [@computing-source-11].
 
 ```
 The Packaging Problem

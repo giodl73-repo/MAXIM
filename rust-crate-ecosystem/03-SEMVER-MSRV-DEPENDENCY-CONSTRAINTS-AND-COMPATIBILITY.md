@@ -49,6 +49,8 @@ others.
 
 ## Cargo Version Requirements
 
+A plain Cargo version such as `1.2.3` uses a caret requirement. To request only that version, use `=1.2.3` [@cargoSpecifyingDeps].
+
 Cargo's default plain requirement uses caret semantics.
 
 | Requirement | Representative accepted range |

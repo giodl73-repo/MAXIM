@@ -48,6 +48,8 @@ SILVICULTURAL SYSTEMS — DECISION SPACE
 
 ## Section 1 — Even-Aged Systems
 
+A shelterwood system can retain mature trees while seedlings establish. Later removal of the overstory releases the newly established cohort [@sfaShelterwood].
+
 Even-aged systems create a stand of trees all the same approximate age by removing the existing overstory completely or nearly so. They are favored for light-demanding species that cannot regenerate under an existing canopy.
 
 ### Clearcut

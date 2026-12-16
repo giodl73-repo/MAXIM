@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-REAL-TIME-CONSTRAINTS.md or promote .proof/backfill/sources/embedded-systems/proof-source/07-REAL-TIME-CONSTRAINTS.source.md after review"
 proof_original: "07-REAL-TIME-CONSTRAINTS.md"
+proof_repair_command: "proof backfill 07-REAL-TIME-CONSTRAINTS.md --output-source .proof/backfill/sources/embedded-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -111,6 +114,8 @@ method from measurement to analysis.
 ---
 
 ## WCET — Worst-Case Execution Time
+
+The Linux deadline scheduling documentation treats worst-case execution time, relative deadline, and period or minimum interarrival time as separate task parameters [@linux-deadline-scheduling].
 
 WCET is the longest time a piece of code can *ever* take to run, over all
 inputs and all hardware states. It is the C_i that fed the rate-monotonic math

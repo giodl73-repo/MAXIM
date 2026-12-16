@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-ABRAHAMIC-COMPARATIVE.md or promote .proof/backfill/sources/mythology/proof-source/11-ABRAHAMIC-COMPARATIVE.source.md after review"
 proof_original: "11-ABRAHAMIC-COMPARATIVE.md"
+proof_repair_command: "proof backfill 11-ABRAHAMIC-COMPARATIVE.md --output-source .proof/backfill/sources/mythology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ The Abrahamic traditions (Judaism, Christianity, Islam) are not usually framed a
 ---
 
 ## Genesis: Two Creation Accounts
+
+The chapter’s commentary identifies Genesis 2:4 onward as a second creation account, with a focus on the human and the garden [@myth-usccb-genesis].
 
 The book of Genesis contains TWO distinct creation accounts, written at different times and with different theological concerns:
 

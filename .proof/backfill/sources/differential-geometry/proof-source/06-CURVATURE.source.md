@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CURVATURE.md or promote .proof/backfill/sources/differential-geometry/proof-source/06-CURVATURE.source.md after review"
 proof_original: "06-CURVATURE.md"
+proof_repair_command: "proof backfill 06-CURVATURE.md --output-source .proof/backfill/sources/differential-geometry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,10 @@ Curvature measures how much a Riemannian manifold deviates from being flat. The 
 ---
 
 ## The Riemann Curvature Tensor
+
+The curvature tensor compares the two orders of covariant
+differentiation, correcting for the Lie bracket of the differentiating
+fields [@leeRiemannianManifolds, Curvature].
 
 **Definition**: The curvature measures the failure of parallel transport around infinitesimal loops:
 

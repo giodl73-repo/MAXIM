@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-AROMATICS-HERBS.md or promote .proof/backfill/sources/spices/proof-source/09-AROMATICS-HERBS.source.md after review"
 proof_original: "09-AROMATICS-HERBS.md"
+proof_repair_command: "proof backfill 09-AROMATICS-HERBS.md --output-source .proof/backfill/sources/spices/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Aromatics & Herbs — Lamiaceae and Mediterranean Culinary Botany
 
 ## The Big Picture
+
+Rosemary belongs to the mint family, Lamiaceae, and its leaves and flowers contain aromatic essential oil [@spices-source-09].
 
 ```
 +------------------------------------------------------------------+

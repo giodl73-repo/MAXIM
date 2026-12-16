@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ALGORITHMS.md or promote .proof/backfill/sources/media-studies/proof-source/08-ALGORITHMS.source.md after review"
 proof_original: "08-ALGORITHMS.md"
+proof_repair_command: "proof backfill 08-ALGORITHMS.md --output-source .proof/backfill/sources/media-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Algorithmic media is media whose curation, recommendation, and distribution is g
 ---
 
 ## How Recommendation Systems Work
+
+A common recommendation pipeline generates candidates, scores them, and then re-ranks the results to account for additional constraints or objectives [@media-google-recommendation].
 
 ### Technical Architecture
 

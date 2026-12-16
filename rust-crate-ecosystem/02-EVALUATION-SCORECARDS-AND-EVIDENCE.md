@@ -86,6 +86,8 @@ Keep the raw notes. A final `4.2` without evidence links is false precision.
 
 ## Evidence Ledger
 
+Use `cargo tree -e features` to inspect why features are enabled. Record the target and feature options with that output so the evidence can be reproduced [@cargoTreeCommand].
+
 For each material claim, retain its type and date.
 
 ```text

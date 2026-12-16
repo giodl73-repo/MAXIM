@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+At constant pressure, the enthalpy change equals the heat exchanged when the only work is pressure–volume work [@ns-os-enthalpy].
+
 ```
 ┌──────────────────────────────────────────────────────────────────┐
 │               THERMOCHEMISTRY & CHEMICAL THERMODYNAMICS          │

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-POWER-TRANSITION.md or promote .proof/backfill/sources/international-relations/proof-source/05-POWER-TRANSITION.source.md after review"
 proof_original: "05-POWER-TRANSITION.md"
+proof_repair_command: "proof backfill 05-POWER-TRANSITION.md --output-source .proof/backfill/sources/international-relations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ POWER TRANSITION THEORY — CORE LOGIC
 ---
 
 ## Organski: Power Transition Theory
+
+In power transition theory, the risk of major conflict rises when a challenger approaches parity and is dissatisfied with the existing order [@ir-oup-transition].
 
 A.F.K. Organski (*World Politics*, 1958) developed power transition theory as a critique of balance of power theory.
 

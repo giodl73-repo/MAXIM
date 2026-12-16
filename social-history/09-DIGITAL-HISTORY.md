@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Historical GIS can combine old maps with modern geographic data to study how places changed over time [@social-history-source-09].
+
 Digital history applies computational methods to historical questions — text mining, network
 analysis, geographic information systems (GIS), database construction, and machine learning.
 It ranges from digitizing archives to data-driven macro-history. The tools are from computer

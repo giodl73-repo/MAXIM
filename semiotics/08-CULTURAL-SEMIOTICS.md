@@ -21,6 +21,8 @@ updated: null
 
 ## Yuri Lotman and the Tartu-Moscow School
 
+Lotman's semiosphere has a boundary that mediates between its internal sign systems and what lies outside them [@semiotics-source-08].
+
 Yuri Lotman (1922–1993) was a Russian literary theorist and semiotician who developed cultural semiotics into a systematic theory of culture as a sign system. The Tartu-Moscow School (founded ~1964) applied structural-semiotic methods to culture, art, myth, behavior, and history. Lotman's most important contribution is the concept of the SEMIOSPHERE — the total space of semiotic activity within which meaning is possible.
 
 ```

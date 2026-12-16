@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/military-history/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/military-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Military History — Overview: War as Technology Driver and Social Organizer
 
 ## The Big Picture: Revolution in Military Affairs Timeline
+
+The First World War mobilized civilian institutions and economies as well as armed forces [@military-history-source-00].
 
 ```
 +------------------------------------------------------------------+

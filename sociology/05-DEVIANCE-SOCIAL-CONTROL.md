@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A formal sanction enforces a norm through an official process, while an informal sanction arises through everyday interaction [@sociology-source-05].
+
 Deviance is **behavior that violates social norms and is subject to negative social sanctions**. It is not inherent to the act but to the social reaction — the same act can be deviant in one context and normal in another, by one social group and criminal by another. Social control includes all mechanisms — formal and informal — through which societies enforce conformity to norms.
 
 ```

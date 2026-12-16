@@ -138,6 +138,8 @@ updated: null
 
 ## 3. 2D Convolution
 
+For a finite image, the boundary rule and the output size are separate choices. SciPy, for example, supports filled, circular, or symmetric boundaries and full, valid, or same-size output [@scipy-convolve2d].
+
 ### Direct Computation
 
 ```

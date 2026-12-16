@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 51,
+      "line": 53,
       "heading_context": "## 1. Von Neumann Entropy",
       "confidence": "candidate",
       "text": "S(ρ) = -Tr(ρ log ρ) = H({λᵢ})   [Shannon entropy of eigenvalues]\n\nKey values:\n  Pure state  |ψ⟩⟨ψ|:    eigenvalues {1,0,...,0} → S = 0\n  Qubit ρ = I/2:          eigenvalues {½,½}      → S = 1\n  d-dimensional I/d:      eigenvalues {1/d,...}  → S = log d",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 110,
+      "line": 112,
       "heading_context": "## 3. Entanglement Entropy",
       "confidence": "candidate",
       "text": "Schmidt decomposition: |ψ⟩ = Σᵢ √λᵢ |aᵢ⟩|bᵢ⟩\n\nEntanglement entropy: E(ψ) = S(ρ_A) = S(ρ_B) = H({λᵢ})\n\n  λᵢ: Schmidt coefficients (eigenvalues of reduced density matrix ρ_A)\n\n  Product state |ψ⟩ = |a⟩⊗|b⟩:     λ = {1,0,...}  → E = 0\n  Bell state (|00⟩+|11⟩)/√2:         λ = {½,½}     → E = 1 ebit\n  Maximally entangled d×d:            λ = {1/d,...} → E = log d ebits",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 138,
+      "line": 140,
       "heading_context": "## 4. Quantum Channel Capacities",
       "confidence": "candidate",
       "text": "┌─────────────────────────────────────────────────────────────────────┐\n│  Classical capacity C:  max bits/channel use                        │\n│    Holevo bound (single use): χ = S(Σᵢ pᵢ ε(ρᵢ)) - Σᵢ pᵢ S(ε(ρᵢ))   │\n│    HSW theorem: C = lim_{n→∞} χ(ε^{⊗n})/n                           │\n│    Superadditivity: χ(ε⊗ε) may exceed 2χ(ε) for some channels       │\n│                                                                     │\n│  Quantum capacity Q:  max qubits/channel use                        │\n│    Coherent information: Ic(ρ,ε) = S(ε(ρ)) - S((id⊗ε)(|φ⟩⟨φ|))      │\n│      where |φ⟩ is purification of ρ in reference system             │\n│    LSD theorem: Q = lim_{n→∞} max_ρ Ic(ρ,ε^{⊗n})/n                  │\n│    Superadditivity: Q > single-use coherent info for some channels  │\n│                                                                     │\n│  Entanglement-assisted capacity C_E:                                │\n│    C_E = max_{ρ} I(A:B) = max_{ρ} [S(ρ) + Ic(ρ,ε)]                  │\n│    No superadditivity: single-letter formula suffices               │\n│    C_E ≥ C, Q  (pre-shared entanglement only helps)                 │\n└─────────────────────────────────────────────────────────────────────┘",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 206,
+      "line": 208,
       "heading_context": "## 6. Holographic Principle and Ryu-Takayanagi Formula",
       "confidence": "candidate",
       "text": "Anti-de Sitter / Conformal Field Theory correspondence (Maldacena 1997):\n\n  CFT on boundary  ←→  gravity in bulk AdS space\n\n  ┌─────────────────────────────────────────────────────────┐\n  │     Bulk (AdS)                                          │\n  │        ·    ·                                           │\n  │      ·        ·                                         │\n  │     ·  γ_A ·   ·     γ_A = minimal surface              │\n  │     ·   ╔══╗   ·            anchored to ∂A              │\n  │     ·   ╚══╝   ·                                        │\n  │      ·        ·                                         │\n  │        ·    ·                                           │\n  │  A ═══════════════ Ā   (boundary CFT split)             │\n  └─────────────────────────────────────────────────────────┘\n\n  Ryu-Takayanagi formula (2006):\n    S(ρ_A) = Area(γ_A) / (4G_N)\n\n  Entanglement entropy of boundary region A =\n  Area of minimal bulk surface homologous to A,\n  measured in Planck units",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 252,
+      "line": 254,
       "heading_context": "## 7. Quantum Data Compression",
       "confidence": "candidate",
       "text": "Quantum typical subspace: span of typical eigenstates of ρ^{⊗n}\n  Dimension ≈ 2^{nS(ρ)}\n\nSchumacher's theorem:\n  Rate S(ρ) qubits/symbol is achievable and necessary for faithful compression\n\n  Compress: project onto typical subspace (dim 2^{nS(ρ)})\n  Decompress: embed back in original Hilbert space\n\nFidelity: F(ρ^{⊗n}, decompress(compress(ρ^{⊗n}))) → 1\n  as n → ∞ for rate > S(ρ)",

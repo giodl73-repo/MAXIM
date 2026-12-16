@@ -4,7 +4,7 @@
   "registry_id": "maxim-scripting-source-corpus",
   "fletches": [
     {
-      "id": "maxim.scripting.source-corpus.pebble",
+      "id": "maxim.scripting.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-scripting-source-corpus",
+          "to": "maxim.scripting.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-source-corpus.json",
             "module": "scripting",
+            "guide": "scripting/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.scripting.cheatsheet.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "scripting",
+            "guide": "scripting/01-CHEATSHEET.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.scripting.batch.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "scripting",
+            "guide": "scripting/02-BATCH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.scripting.powershell.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "scripting",
+            "guide": "scripting/03-POWERSHELL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.scripting.bash.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "scripting",
+            "guide": "scripting/04-BASH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.scripting.zsh.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "scripting",
+            "guide": "scripting/05-ZSH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.scripting.fish.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "scripting",
+            "guide": "scripting/06-FISH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.scripting.awk.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "scripting",
+            "guide": "scripting/07-AWK.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.scripting.sed.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "scripting",
+            "guide": "scripting/08-SED.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.scripting.perl.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "scripting",
+            "guide": "scripting/09-PERL.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "scripting",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.source-corpus.pebble",
+          "to": "maxim.scripting.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "scripting",
             "guide": "scripting/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.scripting.overview.pebble",
+      "id": "maxim.scripting.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.overview.view",
+          "to": "maxim.scripting.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "scripting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.scripting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-overview.json",
-            "module": "scripting",
+            "guide": "scripting/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-scripting-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.source-corpus.pebble",
+          "to": "maxim.scripting.cheatsheet.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "scripting",
             "guide": "scripting/01-CHEATSHEET.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.scripting.cheatsheet.pebble",
+      "id": "maxim.scripting.cheatsheet.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.cheatsheet.view",
+          "to": "maxim.scripting.cheatsheet.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "scripting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.scripting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-cheatsheet.json",
-            "module": "scripting",
+            "guide": "scripting/01-CHEATSHEET.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-scripting-cheatsheet.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.source-corpus.pebble",
+          "to": "maxim.scripting.batch.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "scripting",
             "guide": "scripting/02-BATCH.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.scripting.batch.pebble",
+      "id": "maxim.scripting.batch.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.batch.view",
+          "to": "maxim.scripting.batch.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "scripting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.scripting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-batch.json",
-            "module": "scripting",
+            "guide": "scripting/02-BATCH.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-scripting-batch.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.source-corpus.pebble",
+          "to": "maxim.scripting.powershell.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "scripting",
             "guide": "scripting/03-POWERSHELL.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.scripting.powershell.pebble",
+      "id": "maxim.scripting.powershell.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.powershell.view",
+          "to": "maxim.scripting.powershell.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "scripting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.scripting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-powershell.json",
-            "module": "scripting",
+            "guide": "scripting/03-POWERSHELL.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-scripting-powershell.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.source-corpus.pebble",
+          "to": "maxim.scripting.bash.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "scripting",
             "guide": "scripting/04-BASH.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.scripting.bash.pebble",
+      "id": "maxim.scripting.bash.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.bash.view",
+          "to": "maxim.scripting.bash.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "scripting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.scripting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-bash.json",
-            "module": "scripting",
+            "guide": "scripting/04-BASH.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-scripting-bash.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.source-corpus.pebble",
+          "to": "maxim.scripting.zsh.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "scripting",
             "guide": "scripting/05-ZSH.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.scripting.zsh.pebble",
+      "id": "maxim.scripting.zsh.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.zsh.view",
+          "to": "maxim.scripting.zsh.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "scripting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.scripting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-zsh.json",
-            "module": "scripting",
+            "guide": "scripting/05-ZSH.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-scripting-zsh.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.source-corpus.pebble",
+          "to": "maxim.scripting.fish.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "scripting",
             "guide": "scripting/06-FISH.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.scripting.fish.pebble",
+      "id": "maxim.scripting.fish.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.fish.view",
+          "to": "maxim.scripting.fish.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "scripting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.scripting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-fish.json",
-            "module": "scripting",
+            "guide": "scripting/06-FISH.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-scripting-fish.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.source-corpus.pebble",
+          "to": "maxim.scripting.awk.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "scripting",
             "guide": "scripting/07-AWK.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.scripting.awk.pebble",
+      "id": "maxim.scripting.awk.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.awk.view",
+          "to": "maxim.scripting.awk.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "scripting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.scripting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-awk.json",
-            "module": "scripting",
+            "guide": "scripting/07-AWK.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-scripting-awk.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.source-corpus.pebble",
+          "to": "maxim.scripting.sed.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "scripting",
             "guide": "scripting/08-SED.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.scripting.sed.pebble",
+      "id": "maxim.scripting.sed.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.sed.view",
+          "to": "maxim.scripting.sed.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "scripting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.scripting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-sed.json",
-            "module": "scripting",
+            "guide": "scripting/08-SED.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-scripting-sed.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.source-corpus.pebble",
+          "to": "maxim.scripting.perl.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "scripting",
             "guide": "scripting/09-PERL.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.scripting.perl.pebble",
+      "id": "maxim.scripting.perl.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.scripting.perl.view",
+          "to": "maxim.scripting.perl.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "scripting",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.scripting.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-scripting-perl.json",
-            "module": "scripting",
+            "guide": "scripting/09-PERL.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-scripting-perl.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

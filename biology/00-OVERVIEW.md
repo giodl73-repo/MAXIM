@@ -63,6 +63,11 @@ The modules below drill into each layer of this system.
 
 ## Big Picture
 
+At the cellular level, bacteria and archaea are prokaryotes: their genetic
+material is outside a membrane-bound nucleus. Eukaryotic cells characteristically
+organize their chromosomes in a nucleus. The terms describe cell organization.
+A single-celled organism can be eukaryotic. [@openstaxBioCells]
+
 ```
 BIOLOGY: the study of living systems — their structure, function, evolution,
          and molecular mechanisms

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/clinical-medicine/08-specialty-interfaces.source-record.md
 canonical_path: .proof/backfill/sources/clinical-medicine/08-specialty-interfaces.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:clinical-medicine:08-specialty-interfaces]
 concepts: [specialty-interfaces, care-levels, referral, consultation, comanagement, closed-loop-followup, practice-variation]
 root_concepts: [care-architecture]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `13` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

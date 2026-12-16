@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-HIGHER-EDUCATION.md or promote .proof/backfill/sources/education/proof-source/06-HIGHER-EDUCATION.source.md after review"
 proof_original: "06-HIGHER-EDUCATION.md"
+proof_repair_command: "proof backfill 06-HIGHER-EDUCATION.md --output-source .proof/backfill/sources/education/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -271,6 +274,8 @@ Higher education in the United States is an extraordinarily fragmented, decentra
 ---
 
 ## Completion Crisis
+
+The NCES six-year graduation measure for bachelor’s students follows first-time, full-time students and counts graduation from their original institution. Comparisons using that measure depend on both the entry cohort and the institution at which completion is counted [@nces-undergraduate-graduation, fig. 2].
 
 ```
   COMPLETION RATES

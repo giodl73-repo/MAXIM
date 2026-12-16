@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-FUNCTION-APPROXIMATION.md or promote .proof/backfill/sources/reinforcement-learning/proof-source/05-FUNCTION-APPROXIMATION.source.md after review"
 proof_original: "05-FUNCTION-APPROXIMATION.md"
+proof_repair_command: "proof backfill 05-FUNCTION-APPROXIMATION.md --output-source .proof/backfill/sources/reinforcement-learning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ value estimates can blow up to infinity.
 ---
 
 ## Value Function Approximation
+
+A parameterized value function can generalize updates across states that share features [@sutton-barto-reinforcement].
 
 We minimize the mean-squared value error, weighted by the state-visitation
 distribution `mu`:

@@ -118,14 +118,20 @@ RATIO METRICS (careful):
 
 ## Sample Ratio Mismatch (SRM)
 
+Compare counts at the unit of randomization with the proportions expected
+under the experiment's assignment design. Sample ratio mismatch is a
+diagnostic that can point to problems in assignment, measurement, or
+selection. Investigate where the counts diverge before interpreting an
+effect estimate. [@fabijan2019srm]
+
 ```
 DEFINITION:
   SRM: the ratio of units in treatment vs control in analysis data
        DOES NOT MATCH the intended randomization ratio
 
   Expected: 50/50 (1:1 randomization)
-  Observed in analysis: 48/52 (different)
-  → SRM detected
+  Observed in analysis: 48/52
+  → Whether this is evidence of SRM depends on the number of assigned units
 
 DETECTION:
   Chi-squared test: χ² = Σ(observed - expected)² / expected
@@ -142,7 +148,7 @@ CAUSES OF SRM:
 
 ROOT CAUSE STEPS:
   1. Check assignment log: were units assigned at right ratio?
-  2. Check exposure/trigger log: were triggered units at right ratio?
+  2. Check exposure/trigger logs using expectations for that eligibility rule
   3. Check analysis data: where did the divergence happen?
   4. Compare by platform, country, browser → find where ratio breaks
 
@@ -157,6 +163,12 @@ RULE: NEVER ANALYZE AN EXPERIMENT WITH SRM.
 
 ## CUPED — Variance Reduction
 
+Use a pre-experiment covariate whose value can be measured without exposure
+to the treatment. In the scalar control-variate calculation below, the
+optimal population coefficient gives the stated variance ratio. Actual
+precision gains depend on the metric, covariate, and analysis.
+[@deng2013cuped, §3]
+
 ```
 PROBLEM:
   Outcome metric Y has high variance → need large N for statistical power
@@ -164,7 +176,7 @@ PROBLEM:
   → Power requires millions of users; experiment runs for weeks
 
 CUPED (Control Using Pre-Experiment Data):
-  Deng, Xu, Ghosh, Zhang (2013) — Microsoft ExP team
+  Deng, Xu, Kohavi, and Walker (2013)
   Key insight: user's pre-experiment behavior is highly predictive of post-experiment behavior
 
   PROCEDURE:
@@ -176,7 +188,7 @@ CUPED (Control Using Pre-Experiment Data):
   VARIANCE REDUCTION:
   Var(Ỹ) = Var(Y) × (1 − ρ²)
   ρ = Cor(Y, X) = correlation between pre and post metric
-  ρ = 0.7: variance reduction = 1 − 0.49 = 51%
+  ρ = 0.7: 51% of variance remains, a 49% reduction
   ρ = 0.5: variance reduction = 1 − 0.25 = 25%
 
   TYPICAL VALUES:

@@ -79,6 +79,8 @@ THE MINERAL DEFICIT:
 
 ## Lapis Lazuli and Natural Ultramarine
 
+Natural ultramarine was prepared from lapis lazuli and was prized for its intense blue [@pig-ng-colour].
+
 ### The Sar-e-Sang Mine
 
 ```

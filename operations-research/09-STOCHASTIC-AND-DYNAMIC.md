@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Under the principle of optimality, the continuation of an optimal policy must be optimal for the remaining problem from the state it reaches [@or-bertsekas-dp].
+
 This is OR's treatment of **decisions over time under uncertainty**. Three frameworks dominate: **dynamic programming** (decompose a sequential decision into stages via the Bellman recursion), **Markov decision processes** (DP with a probabilistic state transition — the optimal-control of stochastic systems and the model behind reinforcement learning), and **stochastic programming** (optimize *now* with explicit recourse *later*, when uncertainty resolves). All three rest on one idea: the **principle of optimality** — an optimal policy's tail is itself optimal.
 
 ```

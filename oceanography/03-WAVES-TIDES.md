@@ -238,6 +238,8 @@ TIDAL HARMONIC DECOMPOSITION:
 
 ## Dynamic Tides — Real Ocean Response
 
+Tides originate in the ocean and propagate as long-period waves. Coastal water levels reflect the response of the ocean and coastline as well as the astronomical forcing [@noaaTidesBasics].
+
 The equilibrium tide (two bulges following the Moon) is almost entirely wrong for the actual ocean because:
 1. Ocean basins have boundaries (continents)
 2. Basin dimensions create resonance

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-FILM-CHEMISTRY.md or promote .proof/backfill/sources/photography/proof-source/02-FILM-CHEMISTRY.source.md after review"
 proof_original: "02-FILM-CHEMISTRY.md"
+proof_repair_command: "proof backfill 02-FILM-CHEMISTRY.md --output-source .proof/backfill/sources/photography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -195,6 +198,12 @@ DEVELOPER COMPONENTS:
 
 ### Development Sequence: Developer → Stop → Fix
 
+In conventional black-and-white negative processing, developer converts
+exposed silver halide into metallic silver. An acid stop bath interrupts
+development. Fixer makes the remaining silver halide soluble so it can
+be removed, and washing clears residual processing chemicals.
+[@kodakBwNegative] [@epaPhotographicProcessing]
+
 ```
 STEP 1: DEVELOPER (developing agent reduces Ag⁺ → Ag⁰ in exposed crystals)
   D-76 (Kodak), HC-110, Rodinal, XTOL, ID-11
@@ -209,7 +218,7 @@ STEP 2: STOP BATH (arrest development)
   Plain water rinse: acceptable for prints, less reliable for film
 
 STEP 3: FIXER (sodium thiosulfate — dissolves unexposed Ag halide)
-  Na₂S₂O₃ + AgBr → [Ag(S₂O₃)₂]³⁻ (water-soluble silver thiosulfate complex)
+  AgBr(s) + 2 S₂O₃²⁻ → [Ag(S₂O₃)₂]³⁻ + Br⁻
   Removes unexposed silver halide → image becomes stable, no longer light-sensitive
   Ammonium thiosulfate (rapid fixer): 1–2 min for film vs 5–10 min sodium
   Over-fixing: thiosulfate attacks developed silver → bleached, reduced density
@@ -412,5 +421,8 @@ Kodachrome had no couplers in the film; its unique dye stability required the ex
 **Film grain is silver, not dye**
 In B&W film, the visible grain in a developed negative is metallic silver. In color film after processing, the silver is bleached out entirely — what you see is the dye image. Color film grain is effectively dye cloud size, which correlates with original silver grain size but is not the same thing.
 
-**Fixing is not just stopping development**
-Fixing does two distinct things: (1) dissolves unexposed silver halide (making the image stable in light), and (2) removes it from the emulsion. Under-fixing leaves invisible residual silver halide that will slowly darken in light. Over-fixing attacks the developed silver image. The endpoint is when the "clearing time" is reached (when the milky undeveloped halide clears visually) — then continue for the same time again.
+**Why both stop and fix?**
+The stop bath arrests development. Fixing removes the light-sensitive silver
+halide that remains in the emulsion. Fixing and washing times depend on the
+film, the processing chemistry, and the process specification.
+[@kodakBwNegative] [@epaPhotographicProcessing]

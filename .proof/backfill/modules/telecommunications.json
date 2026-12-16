@@ -40,9 +40,10 @@
       "telecommunications/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-telecommunications-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-telecommunications-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-telecommunications-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-telecommunications-source-corpus.mdport.json",
+    "mdport_pack_sections": 106,
     "guide_packs": [
       ".mdport/packs/maxim-telecommunications-overview.mdport.json",
       ".mdport/packs/maxim-telecommunications-electromagnetic-spectrum.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-telecommunications-channel-coding.mdport.json",
       ".mdport/packs/maxim-telecommunications-security-spectrum.mdport.json"
     ],
+    "guide_pack_sections": {
+      "telecommunications/00-OVERVIEW.md": 9,
+      "telecommunications/01-ELECTROMAGNETIC-SPECTRUM.md": 10,
+      "telecommunications/02-MODULATION.md": 12,
+      "telecommunications/03-RADIO-BROADCASTING.md": 9,
+      "telecommunications/04-CELLULAR-NETWORKS.md": 9,
+      "telecommunications/05-SATELLITE-COMMUNICATIONS.md": 9,
+      "telecommunications/06-OPTICAL-COMMUNICATIONS.md": 9,
+      "telecommunications/07-INTERNET-BACKBONE.md": 9,
+      "telecommunications/08-WIRELESS-STANDARDS.md": 9,
+      "telecommunications/09-CHANNEL-CODING.md": 11,
+      "telecommunications/10-SECURITY-SPECTRUM.md": 10
+    },
     "fletch_registry": ".fletch/registries/maxim-telecommunications-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

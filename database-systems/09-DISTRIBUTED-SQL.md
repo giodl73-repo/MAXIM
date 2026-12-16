@@ -55,10 +55,12 @@ PACELC actually impose.
 
 ## CAP — stated precisely (the part everyone gets wrong)
 
-CAP (Brewer's conjecture; Gilbert–Lynch 2002 proof) says: when a network **partition (P)**
-occurs, a distributed system must choose between **consistency (C, linearizability)** and
-**availability (A, every request gets a non-error response)**. It cannot have both *during a
-partition*.
+In Gilbert and Lynch's asynchronous model for a read/write object, atomic
+consistency is linearizability. Availability requires every request received
+by a non-failing node to eventually receive a response. When communication
+can be partitioned, the proof rules out guaranteeing both properties for
+all executions. This definition is distinct from database transaction
+isolation and from an uptime percentage. [@gilbertLynch2002, §§2–3]
 
 ```
    CAP IS A CHOICE THAT ONLY APPLIES DURING A PARTITION:
@@ -77,7 +79,8 @@ partition*.
      => CP system   => AP system
 
    WHEN THERE IS NO PARTITION (the normal case), you can have BOTH C and A.
-   So CAP does NOT say "pick 2 of 3 always" — it says "during a partition, C xor A."
+   The impossibility concerns guaranteeing both properties in all
+   executions when the network may partition.
 ```
 
 Common misreadings to avoid (all corrected here):

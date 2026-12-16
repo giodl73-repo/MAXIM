@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The walls of fungal cells commonly contain chitin and glucans [@mycology-source-00].
+
 ```
 +------------------------------------------------------------------+
 |                    FUNGAL CELL BIOLOGY                           |

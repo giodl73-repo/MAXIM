@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Weak duality gives a bound on the primal objective from any feasible dual solution [@or-mit-duality].
+
 Every linear program (the **primal**) has a twin (the **dual**). The primal allocates resources to maximize value; the dual prices those resources to minimize the cost of "buying them out." The two are bound by two theorems: **weak duality** (the dual always bounds the primal) and **strong duality** (at optimum, the bounds meet — *for LP, whenever a feasible optimum exists*). The dual variables are **shadow prices**: the marginal value of each constraint.
 
 ```

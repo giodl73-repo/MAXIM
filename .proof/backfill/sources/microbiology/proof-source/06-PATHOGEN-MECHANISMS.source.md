@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PATHOGEN-MECHANISMS.md or promote .proof/backfill/sources/microbiology/proof-source/06-PATHOGEN-MECHANISMS.source.md after review"
 proof_original: "06-PATHOGEN-MECHANISMS.md"
+proof_repair_command: "proof backfill 06-PATHOGEN-MECHANISMS.md --output-source .proof/backfill/sources/microbiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Pathogen Mechanisms and Virulence
 
 ## The Big Picture
+
+Microbes can be present on or in the body as colonizers without causing symptoms of infection [@microbiology-source-06].
 
 ```
 PATHOGEN MECHANISMS: HOW MICROBES CAUSE DISEASE

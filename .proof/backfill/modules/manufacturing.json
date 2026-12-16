@@ -39,9 +39,10 @@
       "manufacturing/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-manufacturing-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-manufacturing-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-manufacturing-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-manufacturing-source-corpus.mdport.json",
+    "mdport_pack_sections": 224,
     "guide_packs": [
       ".mdport/packs/maxim-manufacturing-overview.mdport.json",
       ".mdport/packs/maxim-manufacturing-gdt-tolerancing.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-manufacturing-quality.mdport.json",
       ".mdport/packs/maxim-manufacturing-industry-40.mdport.json"
     ],
+    "guide_pack_sections": {
+      "manufacturing/00-OVERVIEW.md": 16,
+      "manufacturing/01-GDT-TOLERANCING.md": 24,
+      "manufacturing/02-MACHINING.md": 25,
+      "manufacturing/03-CNC-CAM.md": 25,
+      "manufacturing/04-ADDITIVE.md": 24,
+      "manufacturing/05-CASTING-FORMING.md": 24,
+      "manufacturing/06-JOINING.md": 26,
+      "manufacturing/07-LEAN-TPS.md": 21,
+      "manufacturing/08-QUALITY.md": 22,
+      "manufacturing/09-INDUSTRY-40.md": 17
+    },
     "fletch_registry": ".fletch/registries/maxim-manufacturing-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

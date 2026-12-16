@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Sponges and cnidarians illustrate different body plans. Sponges feed by
+moving water through their bodies, while cnidarians use specialized stinging
+cells in prey capture [@openstaxInvertebratesSummary, §§28.1–28.2].
+
 ```
 ANIMAL PHYLOGENY — Non-bilaterian grade
 

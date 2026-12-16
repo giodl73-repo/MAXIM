@@ -48,6 +48,8 @@ The four outer planets dominate the solar system's mass and angular momentum. Th
 
 ## Gas Giants: Jupiter and Saturn
 
+Jupiter and Saturn are dominated by hydrogen and helium [@planet-nasa-giants].
+
 ### Jupiter: Internal Structure
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## Era Overview
 
+The Silk Roads linked overland and maritime routes. Goods and ideas moved through many trading communities along the way [@unesco-silk-roads-network].
+
 ```
 MEDIEVAL LONG-DISTANCE TRAVEL: 1200–1450
 ==========================================

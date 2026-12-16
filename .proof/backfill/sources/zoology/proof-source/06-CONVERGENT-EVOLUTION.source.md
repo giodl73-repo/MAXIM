@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CONVERGENT-EVOLUTION.md or promote .proof/backfill/sources/zoology/proof-source/06-CONVERGENT-EVOLUTION.source.md after review"
 proof_original: "06-CONVERGENT-EVOLUTION.md"
+proof_repair_command: "proof backfill 06-CONVERGENT-EVOLUTION.md --output-source .proof/backfill/sources/zoology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Convergent Evolution: Conway Morris vs Gould
 
 ## The Big Picture
+
+Convergent evolution occurs when similar traits arise independently in different lineages [@zoology-source-06].
 
 The Conway Morris vs Gould debate is one of evolutionary biology's deepest arguments: is evolution deterministic (similar selective pressures reliably produce similar outcomes) or contingent (the history of life depends on unpredictable accidents)? Their direct disagreement about the Cambrian Burgess Shale fauna crystallized into a broader argument about whether evolution would replay the same way if the tape were run again. Both positions are partially correct, and the resolution involves understanding when convergence is expected vs when it is absent.
 

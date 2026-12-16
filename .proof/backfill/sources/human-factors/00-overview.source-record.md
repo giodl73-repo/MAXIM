@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-factors/00-overview.source-record.md
 canonical_path: .proof/backfill/sources/human-factors/00-overview.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-factors:00-overview]
 concepts: [human-factors, discipline-map, fit-load-frame, workload-sa-frame, error-safety-spine, ownership-boundaries, safety-ethics-contract, hci-hf-seam]
 root_concepts: [human-factors]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

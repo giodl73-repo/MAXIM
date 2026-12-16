@@ -66,6 +66,8 @@ Metal Refiner                   Rough dealer
 
 ## Goldsmith
 
+The U.S. Bureau of Labor Statistics describes jewelry design, fabrication, adjustment, and repair as duties in the jewelry trades [@jewelry-bls-trades].
+
 The master precious metal trade. In medieval Europe, goldsmith guilds were among the most powerful in any city.
 
 ```

@@ -4,7 +4,7 @@
   "registry_id": "maxim-materials-processing-source-corpus",
   "fletches": [
     {
-      "id": "maxim.materials-processing.source-corpus.pebble",
+      "id": "maxim.materials-processing.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-materials-processing-source-corpus",
+          "to": "maxim.materials-processing.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-source-corpus.json",
             "module": "materials-processing",
+            "guide": "materials-processing/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials-processing.phase-transformations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials-processing",
+            "guide": "materials-processing/01-PHASE-TRANSFORMATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials-processing.heat-treatment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials-processing",
+            "guide": "materials-processing/02-HEAT-TREATMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials-processing.solidification.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials-processing",
+            "guide": "materials-processing/03-SOLIDIFICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials-processing.deformation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials-processing",
+            "guide": "materials-processing/04-DEFORMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials-processing.fracture-mechanics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials-processing",
+            "guide": "materials-processing/05-FRACTURE-MECHANICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials-processing.surface-treatment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials-processing",
+            "guide": "materials-processing/06-SURFACE-TREATMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials-processing.powder-processing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials-processing",
+            "guide": "materials-processing/07-POWDER-PROCESSING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials-processing.polymers-processing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials-processing",
+            "guide": "materials-processing/08-POLYMERS-PROCESSING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.materials-processing.characterization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "materials-processing",
+            "guide": "materials-processing/09-CHARACTERIZATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "materials-processing",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.source-corpus.pebble",
+          "to": "maxim.materials-processing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials-processing",
             "guide": "materials-processing/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.materials-processing.overview.pebble",
+      "id": "maxim.materials-processing.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.overview.view",
+          "to": "maxim.materials-processing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-overview.json",
-            "module": "materials-processing",
+            "guide": "materials-processing/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-processing-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.source-corpus.pebble",
+          "to": "maxim.materials-processing.phase-transformations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials-processing",
             "guide": "materials-processing/01-PHASE-TRANSFORMATIONS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.materials-processing.phase-transformations.pebble",
+      "id": "maxim.materials-processing.phase-transformations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.phase-transformations.view",
+          "to": "maxim.materials-processing.phase-transformations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-phase-transformations.json",
-            "module": "materials-processing",
+            "guide": "materials-processing/01-PHASE-TRANSFORMATIONS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-processing-phase-transformations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.source-corpus.pebble",
+          "to": "maxim.materials-processing.heat-treatment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials-processing",
             "guide": "materials-processing/02-HEAT-TREATMENT.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.materials-processing.heat-treatment.pebble",
+      "id": "maxim.materials-processing.heat-treatment.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.heat-treatment.view",
+          "to": "maxim.materials-processing.heat-treatment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-heat-treatment.json",
-            "module": "materials-processing",
+            "guide": "materials-processing/02-HEAT-TREATMENT.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-processing-heat-treatment.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.source-corpus.pebble",
+          "to": "maxim.materials-processing.solidification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials-processing",
             "guide": "materials-processing/03-SOLIDIFICATION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.materials-processing.solidification.pebble",
+      "id": "maxim.materials-processing.solidification.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.solidification.view",
+          "to": "maxim.materials-processing.solidification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-solidification.json",
-            "module": "materials-processing",
+            "guide": "materials-processing/03-SOLIDIFICATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-processing-solidification.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.source-corpus.pebble",
+          "to": "maxim.materials-processing.deformation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials-processing",
             "guide": "materials-processing/04-DEFORMATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.materials-processing.deformation.pebble",
+      "id": "maxim.materials-processing.deformation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.deformation.view",
+          "to": "maxim.materials-processing.deformation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-deformation.json",
-            "module": "materials-processing",
+            "guide": "materials-processing/04-DEFORMATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-processing-deformation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.source-corpus.pebble",
+          "to": "maxim.materials-processing.fracture-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials-processing",
             "guide": "materials-processing/05-FRACTURE-MECHANICS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.materials-processing.fracture-mechanics.pebble",
+      "id": "maxim.materials-processing.fracture-mechanics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.fracture-mechanics.view",
+          "to": "maxim.materials-processing.fracture-mechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-fracture-mechanics.json",
-            "module": "materials-processing",
+            "guide": "materials-processing/05-FRACTURE-MECHANICS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-processing-fracture-mechanics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.source-corpus.pebble",
+          "to": "maxim.materials-processing.surface-treatment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials-processing",
             "guide": "materials-processing/06-SURFACE-TREATMENT.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.materials-processing.surface-treatment.pebble",
+      "id": "maxim.materials-processing.surface-treatment.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.surface-treatment.view",
+          "to": "maxim.materials-processing.surface-treatment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-surface-treatment.json",
-            "module": "materials-processing",
+            "guide": "materials-processing/06-SURFACE-TREATMENT.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-processing-surface-treatment.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.source-corpus.pebble",
+          "to": "maxim.materials-processing.powder-processing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials-processing",
             "guide": "materials-processing/07-POWDER-PROCESSING.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.materials-processing.powder-processing.pebble",
+      "id": "maxim.materials-processing.powder-processing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.powder-processing.view",
+          "to": "maxim.materials-processing.powder-processing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-powder-processing.json",
-            "module": "materials-processing",
+            "guide": "materials-processing/07-POWDER-PROCESSING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-processing-powder-processing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.source-corpus.pebble",
+          "to": "maxim.materials-processing.polymers-processing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials-processing",
             "guide": "materials-processing/08-POLYMERS-PROCESSING.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.materials-processing.polymers-processing.pebble",
+      "id": "maxim.materials-processing.polymers-processing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.polymers-processing.view",
+          "to": "maxim.materials-processing.polymers-processing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-polymers-processing.json",
-            "module": "materials-processing",
+            "guide": "materials-processing/08-POLYMERS-PROCESSING.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-processing-polymers-processing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.source-corpus.pebble",
+          "to": "maxim.materials-processing.characterization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "materials-processing",
             "guide": "materials-processing/09-CHARACTERIZATION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.materials-processing.characterization.pebble",
+      "id": "maxim.materials-processing.characterization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.materials-processing.characterization.view",
+          "to": "maxim.materials-processing.characterization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "materials-processing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.materials-processing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-materials-processing-characterization.json",
-            "module": "materials-processing",
+            "guide": "materials-processing/09-CHARACTERIZATION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-materials-processing-characterization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

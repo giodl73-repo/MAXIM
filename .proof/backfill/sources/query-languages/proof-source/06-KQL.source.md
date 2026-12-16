@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-KQL.md or promote .proof/backfill/sources/query-languages/proof-source/06-KQL.source.md after review"
 proof_original: "06-KQL.md"
+proof_repair_command: "proof backfill 06-KQL.md --output-source .proof/backfill/sources/query-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ KQL is Microsoft's pipe-based query language for log analytics and telemetry at 
 ---
 
 ## 1. BIG PICTURE — KQL in the Azure Ecosystem
+
+A Kusto tabular expression can pass the output of one operator to the next using the pipe operator [@ql-kusto-queries].
 
 ```
 KQL-powered Azure services:

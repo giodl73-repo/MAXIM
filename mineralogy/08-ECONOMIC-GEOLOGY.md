@@ -48,6 +48,8 @@ An ore deposit is a concentration of useful mineral(s) that can be extracted eco
 
 ## Magmatic Ore Deposits
 
+Magmatic nickel-copper sulfide deposits can form when an immiscible sulfide liquid separates from silicate magma and concentrates metals [@min-usgs-ni-cu].
+
 ### Chromite Deposits
 
 ```

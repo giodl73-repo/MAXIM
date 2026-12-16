@@ -47,6 +47,8 @@ Fluoride (ZBLAN)    Mid-IR transparent    Specialty fiber optics
 
 ## Borosilicate Glass
 
+For one commercial borosilicate glass, SCHOTT reports a mean linear thermal expansion coefficient of 3.25 × 10⁻⁶ K⁻¹ from 20 to 300 °C. Treat that value as specific to the grade and temperature interval [@schottBorofloatDetails].
+
 ```
 BOROSILICATE — COMPOSITION AND PROPERTIES
 ==========================================

@@ -75,6 +75,8 @@ arrived in China via the Silk Road (~1st c CE), then spread to Korea, Japan, Vie
 
 ## Daoism
 
+The *Daodejing* and the *Zhuangzi* are central texts in the classical Daoist philosophical tradition [@rs-sep-daoism].
+
 ### Philosophical Daoism — The Daodejing
 
 Laozi ("Old Master") — probably a legendary figure, though tradition dates him

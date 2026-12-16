@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-EPIGENOMICS.md or promote .proof/backfill/sources/genomics/proof-source/05-EPIGENOMICS.source.md after review"
 proof_original: "05-EPIGENOMICS.md"
+proof_repair_command: "proof backfill 05-EPIGENOMICS.md --output-source .proof/backfill/sources/genomics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Epigenomics
 
 ## The Big Picture
+
+Epigenomic marks such as DNA methylation can influence whether genes are expressed without changing the underlying DNA sequence [@genomics-source-05].
 
 ```
 EPIGENOMICS: THE CHEMICAL LAYER ABOVE THE SEQUENCE

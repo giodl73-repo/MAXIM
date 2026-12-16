@@ -99,6 +99,8 @@ The vellum material is not incidental. Vellum is durable, relatively waterproof,
 
 ## The Rhumb Line and Compass Rose Network
 
+The Library of Congress identifies the network of rhumb lines covering the chart as a characteristic feature of portolan charts [@locPortolanCharts].
+
 The defining technical feature of portolan charts is the wind rose network overlaid across the entire chart.
 
 ```
@@ -270,41 +272,16 @@ The Catalan Atlas represents the moment when portolan accuracy (empirical coasta
 
 ## The Magnetic Declination Problem
 
-Portolan charts contain an embedded error that wasn't fully recognized until centuries later: they are oriented to **magnetic north**, not **geographic north**.
+Magnetic declination is the angle between magnetic north and true north.
+NOAA uses positive values for east declination and negative values for
+west declination. The correction depends on the location and date
+[@noaaMagneticDeclination].
 
-```
-MAGNETIC DECLINATION EFFECT ON PORTOLANS
-══════════════════════════════════════════════════════════════
-
-  Magnetic north ≠ Geographic north (pole)
-
-  In the 13th–15th century Mediterranean:
-  - Magnetic declination: approximately 6–10° east
-  - (The magnetic pole was positioned such that
-    compass north was east of true north)
-
-  Effect on portolan charts:
-  - The entire chart is rotated ~6–10° clockwise
-    relative to modern geographic north
-  - Italy points slightly differently than on modern maps
-  - The Mediterranean is oriented at an angle
-
-  This is WHY:
-  - Portolans look slightly skewed compared to modern maps
-  - They look MORE accurate when rotated ~8° clockwise
-  - Scholars debated this for centuries before recognizing
-    the magnetic declination explanation
-
-  Modern implication:
-  - GPS gives magnetic declination at your location
-  - Aviation sectionals show isogonic lines (equal declination)
-  - WMM (World Magnetic Model) updated every 5 years
-    because the magnetic pole wanders
-
-══════════════════════════════════════════════════════════════
-```
-
-The magnetic declination explanation for portolan chart orientation was not definitively established until the 20th century. For the medieval navigator, the compass pointed north, the chart was made with the compass, and the two were consistent — the system worked for its purpose even though both were offset from geographic north by the same amount.
+Some early Mediterranean portolan charts show a systematic rotation when
+aligned with modern geographic coordinates. Gaspar compares chart bearings
+with bearings adjusted for historical declination [@gaspar2010portolans]. Nicolai questions whether
+the similarity between the rotation and reconstructed declination establishes
+how the charts were made [@nicolai2021portolans, sections 3–4].
 
 ---
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-HUMAN-DEVELOPMENT.md or promote .proof/backfill/sources/development-studies/proof-source/03-HUMAN-DEVELOPMENT.source.md after review"
 proof_original: "03-HUMAN-DEVELOPMENT.md"
+proof_repair_command: "proof backfill 03-HUMAN-DEVELOPMENT.md --output-source .proof/backfill/sources/development-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ The capabilities approach is a fundamental critique of income-based development 
 ---
 
 ## 1. Sen's Capabilities Approach
+
+In the capability approach, functionings are what a person actually does or is, while capabilities are the genuine opportunities to achieve those functionings [@sep-capability-approach].
 
 Amartya Sen developed the capabilities approach in a series of works: *Equality of What?* (Tanner Lecture 1979), *Commodities and Capabilities* (1985), *Development as Freedom* (1999).
 

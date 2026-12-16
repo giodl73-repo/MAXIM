@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONTEMPORARY.md or promote .proof/backfill/sources/writers-poets/proof-source/09-CONTEMPORARY.source.md after review"
 proof_original: "09-CONTEMPORARY.md"
+proof_repair_command: "proof backfill 09-CONTEMPORARY.md --output-source .proof/backfill/sources/writers-poets/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Contemporary World Literature — Morrison, Achebe, Rushdie, Gordimer, Coetzee, Pamuk, Munro
 
 ## The Post-Colonial and Global Turn
+
+Toni Morrison published *Beloved* in 1987 and received the Nobel Prize in Literature in 1993 [@writers-poets-source-09].
 
 The second half of the 20th century sees literary authority distributed globally. The canonical tradition — European, male, modernist — is not rejected but is appropriated, argued with, and transformed by writers from formerly colonized cultures, women, and writers working in English from the outside.
 

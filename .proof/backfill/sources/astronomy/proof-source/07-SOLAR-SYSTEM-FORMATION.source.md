@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SOLAR-SYSTEM-FORMATION.md or promote .proof/backfill/sources/astronomy/proof-source/07-SOLAR-SYSTEM-FORMATION.source.md after review"
 proof_original: "07-SOLAR-SYSTEM-FORMATION.md"
+proof_repair_command: "proof backfill 07-SOLAR-SYSTEM-FORMATION.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ updated: null
 ---
 
 ## 2. The Solar Nebula — Disk Formation and Structure
+
+Rock and metal can condense at higher temperatures than water ice. In the solar nebula model, this let icy solids contribute to the material available for accretion in cooler parts of the disk [@openstaxSolarSystemFormation].
 
 ### 2.1 Collapse and Angular Momentum
 
@@ -240,12 +245,12 @@ Grain growth from μm → km involves collisions at increasing relative velociti
   └────────────────────────────────────────────────────────────────────┘
 ```
 
-### 4.3 Mdport Accretion — The Speed Solution
+### 4.3 Pebble Accretion — The Speed Solution
 
-Classic core accretion (Pollack 1996) was too slow at 5 AU. Mdport accretion (Lambrechts & Johansen 2012) is ~100× faster:
+Classic core accretion (Pollack 1996) was too slow at 5 AU. Pebble accretion (Lambrechts & Johansen 2012) is ~100× faster:
 
 ```
-  MDPORT ACCRETION:
+  PEBBLE ACCRETION:
   Drifting pebbles (St ~ 0.01–0.1, roughly cm-scale) are captured
   by a growing protoplanet in the planet's Hill sphere.
   Headwind-deflected pebbles on approach → enhanced capture cross section.
@@ -255,14 +260,14 @@ Classic core accretion (Pollack 1996) was too slow at 5 AU. Mdport accretion (La
 
   Much faster than planetesimal accretion (R_H >> R_planet)
 
-  MDPORT ISOLATION MASS:
+  PEBBLE ISOLATION MASS:
   When planet mass exceeds:
   M_iso,pebble ~ h³ M_☉ ≈ 20 M_Earth at 5 AU   (h = H/r = disk aspect ratio)
 
   Planet opens partial gap in pebble disk → pebble flux stops → growth halts
   → Next step: trigger runaway gas accretion (for giants) or be stranded (super-Earths)
 
-  KEY: Mdport accretion explains why Jupiter formed before Saturn (closer,
+  KEY: Pebble accretion explains why Jupiter formed before Saturn (closer,
   faster pebble flux), why giant cores needed ~3–5 Myr not 8 Myr.
 ```
 

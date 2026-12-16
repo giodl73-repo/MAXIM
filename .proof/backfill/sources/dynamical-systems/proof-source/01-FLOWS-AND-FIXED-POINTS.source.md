@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-FLOWS-AND-FIXED-POINTS.md or promote .proof/backfill/sources/dynamical-systems/proof-source/01-FLOWS-AND-FIXED-POINTS.source.md after review"
 proof_original: "01-FLOWS-AND-FIXED-POINTS.md"
+proof_repair_command: "proof backfill 01-FLOWS-AND-FIXED-POINTS.md --output-source .proof/backfill/sources/dynamical-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ trajectories the arrows demand.
 ---
 
 ## The 1D Case: Phase Lines
+
+For a scalar autonomous flow, the sign of the vector field determines the direction of motion between equilibria. Comparing the arrows on either side shows whether nearby trajectories approach or leave an isolated equilibrium [@strogatz-nonlinear-dynamics, chapter 2].
 
 In one dimension `x' = f(x)`, the phase space is a line and the analysis is complete and exact —
 no eigenvalues needed yet. You read everything off the sign of `f`.

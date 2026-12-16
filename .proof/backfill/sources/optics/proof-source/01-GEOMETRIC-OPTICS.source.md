@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-GEOMETRIC-OPTICS.md or promote .proof/backfill/sources/optics/proof-source/01-GEOMETRIC-OPTICS.source.md after review"
 proof_original: "01-GEOMETRIC-OPTICS.md"
+proof_repair_command: "proof backfill 01-GEOMETRIC-OPTICS.md --output-source .proof/backfill/sources/optics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,7 +60,8 @@ Geometric optics treats light as rays — directed lines that carry power, obey 
 
 ### Snell's Law
 
-At any interface between media with refractive indices n1 and n2:
+At the interface between two isotropic media, measure both ray angles from the
+surface normal. [@openstaxOptics, §1.3]
 
 ```
               Normal to surface
@@ -72,20 +76,30 @@ At any interface between media with refractive indices n1 and n2:
 
 **Physical meaning**: phase velocity changes at the interface (v = c/n), so the wavefront tilts. The phase matching condition along the surface gives Snell's law.
 
-Selected refractive indices:
-| Medium | n (at 589 nm) |
-|--------|--------------|
-| Vacuum | 1.0000 |
-| Air | 1.0003 |
-| Water | 1.333 |
-| Crown glass (BK7) | 1.517 |
-| Flint glass | 1.620 |
-| Silicon | 3.48 (at 1550 nm) |
-| Diamond | 2.42 |
+Selected refractive indices
+
+| Medium | Source wavelength (nm) | Index and conditions |
+| --- | ---: | --- |
+| Vacuum | Any | 1 by definition |
+| Air | 589 | 1.000293 at 0 °C and 1 atm [@openstaxPhysicsReferenceTables, table A19] |
+| Water | 589 | 1.333 at 20 °C [@openstaxPhysicsReferenceTables, table A19] |
+| Diamond | 589 | 2.419 at 20 °C [@openstaxPhysicsReferenceTables, table A19] |
+| SCHOTT N-BK7 crown glass | 587.6 | 1.51680 relative to normal air [@schottNBK7Index] |
+| SCHOTT N-F2 flint glass | 587.6 | 1.62005 relative to normal air [@schottNF2Index] |
+| Silicon | 1550 | 3.48, rounded value used in an optical model [@huangOpticalNanowires2007, table 1] |
+
+Use indices at the same wavelength and with the same reference medium
+when applying Snell's law. For precise glass-to-air calculations, use
+the catalog ratio for the specified glass grade and conditions.
+[@schottIndexTemperature, §1]
 
 ### Total Internal Reflection (TIR)
 
-When light goes from a dense medium (n1 > n2) to a less dense one, there exists a critical angle beyond which no transmitted ray exists:
+For an interface between lossless media, total internal reflection occurs when
+light is incident from the higher-index side and the angle exceeds the critical
+angle. At the critical angle the refracted ray is tangent to the interface.
+Above it, an evanescent field extends into the second medium without carrying
+net power across the interface. [@openstaxOptics, §1.4] [@mitTirEvanescent]
 
 ```
   n1 * sin(theta_c) = n2 * sin(90 deg) = n2
@@ -117,6 +131,11 @@ TIR is the physical mechanism behind optical fiber waveguiding, corner-cube retr
 "Paraxial" = small-angle approximation: sin(theta) ~ theta ~ tan(theta). This linearizes all optics and enables the elegant thin-lens and ABCD machinery.
 
 ### Thin Lens Equation
+
+Use the thin-lens approximation and the real-is-positive convention below.
+The distances are measured from the lens plane, and the equation assumes
+paraxial rays in the same surrounding medium on both sides.
+[@openstaxOptics, §2.4]
 
 ```
     Object                Lens            Image
@@ -161,7 +180,7 @@ Connects focal length to surface curvatures:
 
 ## ABCD Ray Transfer Matrix Formalism
 
-This is the matrix mechanics of geometric optics. Every optical element is a 2x2 matrix; compose a system by multiplying matrices. Identical in structure to state transfer matrices in control theory.
+First-order optical elements act on paraxial rays by 2×2 matrices. Compose a system by multiplying the matrices in the order described below. [@steckClassicalModernOptics, chapter 2]
 
 ### The Ray Vector
 
@@ -172,9 +191,11 @@ A ray is represented as a column vector:
   [u ]
 
   y = height from optical axis
-  u = paraxial angle (ray slope, in radians, small angle)
-      or sometimes nu = n*u (reduced angle, more common in thick lens work)
+  u = paraxial angle (ray slope, in radians)
 ```
+
+All matrices below use the angle `u`. In the alternative coordinates
+`(y, n*u)`, the interface and propagation matrices take different forms.
 
 ### ABCD Matrices for Common Elements
 
@@ -190,18 +211,23 @@ A ray is represented as a column vector:
 |  (focal length f)     [-1/f  1]       u' = u - y/f               |
 |                                                                  |
 |  Flat interface       [1  0]          n1, n2 = refractive index  |
-|  (refraction)         [0  n1/n2]      (using reduced angle nu)   |
+|  (refraction)         [0  n1/n2]      u' = (n1/n2)*u             |
 |                                                                  |
 |  Curved interface     [ 1      0   ]  R > 0: center to right     |
-|  (refraction, R)      [-(n2-n1)/R n1/n2]                         |
+|  (refraction, R)      [-(n2-n1)/(n2*R)  n1/n2]                   |
 |                                                                  |
-|  Flat mirror          [1  0]          same as free space but     |
-|  (reflection)         [0  1]          reverses direction         |
+|  Flat mirror          [1  0]          output axis follows        |
+|  (reflection)         [0  1]          the reflected ray direction |
 |                                                                  |
 |  Curved mirror        [ 1    0]       f = R/2 (R = mirror radius)|
 |  (focal length f)     [-1/f  1]       same form as thin lens     |
 +------------------------------------------------------------------+
 ```
+
+For mirrors, the output axis follows the reflected light. The mirror
+matrix acts across the surface, and propagation to or from the surface
+uses a separate matrix. The refractive interface matrices follow the
+small-angle form of Snell's law. [@steckClassicalModernOptics, problem 2.7]
 
 ### System Matrix Composition
 
@@ -218,27 +244,37 @@ A ray is represented as a column vector:
   M = [1   0 ] * [1  f1+f2] * [1   0 ]
       [-1/f2 1]   [0    1  ]   [-1/f1 1]
 
-  This gives the system matrix from which you extract:
-    - Back focal distance (where image forms)
-    - Front focal distance
-    - Angular magnification
-    - Pupil locations
+  M = [-f2/f1  f1+f2 ]
+      [   0    -f1/f2]
 ```
 
+For two converging lenses in air with focal lengths of 200 mm and 40 mm,
+a separation of 240 mm makes `C = 0`. A parallel bundle exits
+parallel, and the output angle is −5 times the input angle. The negative
+sign indicates inversion. Tracing the entrance or exit pupil also
+requires the aperture stop's location.
+
 ### Key System Properties from ABCD
+
+For a system with the same refractive index on both sides and nonzero `C`,
+use the following distances. Signs refer to the direction specified for
+each distance.
 
 ```
   M = [A  B]
       [C  D]
 
   Back focal length (from last surface to rear focal point):  BFL = -A/C
-  Front focal length (from first surface to front focal pt):  FFL = -D/C
+  Front focal distance (positive upstream from first plane): FFD = -D/C
   Rear principal plane location: H' = (1-A)/C from last surface
   Front principal plane location: H = (D-1)/C from first surface
   Focal length: f = -1/C
-
-  For a complete system: det(M) = 1 (energy conservation in lossless system)
 ```
+
+In angle coordinates, the determinant is `n_in/n_out`.
+Propagation and thin lenses in a single medium have determinant one.
+Interface determinants multiply, and their intermediate indices cancel.
+[@steckClassicalModernOptics, problem 2.9]
 
 ---
 

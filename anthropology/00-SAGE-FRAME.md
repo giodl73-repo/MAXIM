@@ -21,6 +21,11 @@ updated: null
 
 ## The Sage's Frame
 
+Anthropology can approach a question about human life through material
+remains, human biology, cultural practices, or language. Its four-field
+tradition gives readers a way to compare those perspectives
+[@openstaxAnthroFourFields, §1.2].
+
 *Before the tool came the story, the question, the ritual.*
 
 *Before architecture came myth. Before law came taboo. Before science came divination. Before the compiler came the syllogism.*

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-RENAISSANCE-MASTERS.md or promote .proof/backfill/sources/artists-architects/proof-source/01-RENAISSANCE-MASTERS.source.md after review"
 proof_original: "01-RENAISSANCE-MASTERS.md"
+proof_repair_command: "proof backfill 01-RENAISSANCE-MASTERS.md --output-source .proof/backfill/sources/artists-architects/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Renaissance Masters — Brunelleschi, Alberti, Leonardo, Michelangelo, Raphael
 
 ## The Renaissance as Intellectual Program
+
+In Masaccio’s Trinity, perspective makes the painted architecture appear
+to extend behind the wall. The National Gallery of Art traces how the
+construction produces that illusion.
+[@ngaMasaccioTrinity].
 
 The Renaissance is not simply "more realistic art." It is a systematic rethinking of what art is for, who artists are, and how art relates to knowledge. The key moves:
 

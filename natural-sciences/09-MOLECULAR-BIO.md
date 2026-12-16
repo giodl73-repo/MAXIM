@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+Ribosomes translate the sequence of an mRNA into a polypeptide [@ns-os-ribosomes].
+
 ```
               Replication
           ┌──────────────────┐

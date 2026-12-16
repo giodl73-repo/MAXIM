@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/rust-language/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/00-OVERVIEW.md
 canonical_path: rust-language/00-OVERVIEW.md
-backsource_ids: [proof-backfill:rust-language:00-overview]
+backsource_ids: [proof-backfill:rust-language:00-overview, git-history:rust-language:00-overview]
 concepts: [rust, language overview, ownership, traits, reading paths]
 root_concepts: [rust]
 index_roles: [guide, root-concept]
@@ -170,6 +173,8 @@ fn in traits, the 2024 edition, `LazyLock`), the guide names the approximate
 Rust version so you can check against your own toolchain with `rustc --version`.
 
 ## Version Posture
+
+A Rust edition changes the language rules for an individual crate. Crates using different editions can still be linked as dependencies in the same program [@rustEditionGuide].
 
 Rust ships a new stable every six weeks; the language is defined by **editions**
 (2015, 2018, 2021, 2024) that opt into breaking surface changes without splitting

@@ -20,6 +20,8 @@ updated: null
 # Watchmaking — 00 Overview
 ## Timekeeping as Civilization Infrastructure: From Sundial to Atomic Clock
 
+A mechanical watch uses a mainspring to supply energy and a regulating oscillator to pace its release [@watchmaking-source-00].
+
 ---
 
 ## The Big Picture

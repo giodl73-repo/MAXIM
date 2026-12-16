@@ -106,6 +106,8 @@ claim can be revised.
 
 ## Transform, Quality, and Rejection
 
+Arrow defines a columnar representation for in-memory data. It can carry typed batches between pipeline stages, while your pipeline still defines which schema changes and invalid rows it accepts [@arrowColumnar].
+
 | Rule class | Example outcome |
 |------------|-----------------|
 | Structural | reject malformed encoding with source position |

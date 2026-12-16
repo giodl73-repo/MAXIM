@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BIOMATERIALS.md or promote .proof/backfill/sources/biomedical-engineering/proof-source/02-BIOMATERIALS.source.md after review"
 proof_original: "02-BIOMATERIALS.md"
+proof_repair_command: "proof backfill 02-BIOMATERIALS.md --output-source .proof/backfill/sources/biomedical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ host, and must perform its mechanical function for the device's intended lifetim
 ---
 
 ## Metals
+
+FDA’s material safety summaries cover several implant metals, including titanium and cobalt-chromium alloys. The reports assemble evidence about biological responses and known gaps [@fda-device-material-safety].
 
 Metals dominate load-bearing implant applications because of their high strength, toughness,
 and fatigue resistance. The challenge is corrosion, ion release, and MRI compatibility.

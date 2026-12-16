@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DISTRIBUTED-SQL.md or promote .proof/backfill/sources/database-systems/proof-source/09-DISTRIBUTED-SQL.source.md after review"
 proof_original: "09-DISTRIBUTED-SQL.md"
+proof_repair_command: "proof backfill 09-DISTRIBUTED-SQL.md --output-source .proof/backfill/sources/database-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,10 +64,12 @@ PACELC actually impose.
 
 ## CAP — stated precisely (the part everyone gets wrong)
 
-CAP (Brewer's conjecture; Gilbert–Lynch 2002 proof) says: when a network **partition (P)**
-occurs, a distributed system must choose between **consistency (C, linearizability)** and
-**availability (A, every request gets a non-error response)**. It cannot have both *during a
-partition*.
+In Gilbert and Lynch's asynchronous model for a read/write object, atomic
+consistency is linearizability. Availability requires every request received
+by a non-failing node to eventually receive a response. When communication
+can be partitioned, the proof rules out guaranteeing both properties for
+all executions. This definition is distinct from database transaction
+isolation and from an uptime percentage. [@gilbertLynch2002, §§2–3]
 
 ```
    CAP IS A CHOICE THAT ONLY APPLIES DURING A PARTITION:
@@ -83,7 +88,8 @@ partition*.
      => CP system   => AP system
 
    WHEN THERE IS NO PARTITION (the normal case), you can have BOTH C and A.
-   So CAP does NOT say "pick 2 of 3 always" — it says "during a partition, C xor A."
+   The impossibility concerns guaranteeing both properties in all
+   executions when the network may partition.
 ```
 
 Common misreadings to avoid (all corrected here):
@@ -171,7 +177,7 @@ The whole game is choosing the weakest level that still satisfies correctness.
 ```
    COCKROACHDB
    - inspired by Spanner; uses RAFT (not Paxos) per range, MVCC, 2PC across ranges.
-   - storage engine: MDPORT (an LSM-tree, RocksDB-family) -> guide 01.
+   - storage engine: PEBBLE (an LSM-tree, RocksDB-family) -> guide 01.
    - DEFAULT isolation: SERIALIZABLE (SSI lineage) -> strongest, no write skew (guide 05).
    - NO TrueTime hardware: uses HLC (hybrid logical clocks) + a configured max clock OFFSET;
      on uncertainty it may RESTART a transaction rather than commit-wait. Linearizable per key;
@@ -203,7 +209,7 @@ dial with five precisely-defined points, rather than a fixed architectural choic
 | System | Consensus | Storage | Default isolation/consistency | Distinguishing mechanism |
 |--------|-----------|---------|-------------------------------|--------------------------|
 | **Spanner** | Paxos per split | Colossus/tablets | External consistency (linearizable txns) | **TrueTime** (GPS+atomic clocks) + commit-wait |
-| **CockroachDB** | Raft per range | Mdport (LSM) | **SERIALIZABLE** | HLC + clock-offset + txn restarts; PG wire |
+| **CockroachDB** | Raft per range | Pebble (LSM) | **SERIALIZABLE** | HLC + clock-offset + txn restarts; PG wire |
 | **YugabyteDB** | Raft per tablet | DocDB (RocksDB) | Serializable / snapshot | PG-compatible (YSQL) |
 | **TiDB** | Raft (per region) | TiKV (RocksDB) | Snapshot / serializable opt-in | MySQL-compatible; Percolator-style txns |
 | **Cosmos DB** | (internal) | LSM-family | **Session** (5 tunable levels) | Per-request consistency dial + SLAs |

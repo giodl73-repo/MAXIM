@@ -59,6 +59,8 @@ The sustainability challenge in development is a genuine structural tension: the
 
 ## 1. Brundtland and the Sustainability Definition
 
+The Brundtland report balances present needs against future generations’ ability to meet theirs. It also gives priority to the essential needs of people living in poverty [@un-our-common-future].
+
 World Commission on Environment and Development, *Our Common Future* (1987), chaired by Gro Harlem Brundtland:
 
 **The canonical definition**:

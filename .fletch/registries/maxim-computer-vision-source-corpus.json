@@ -4,7 +4,7 @@
   "registry_id": "maxim-computer-vision-source-corpus",
   "fletches": [
     {
-      "id": "maxim.computer-vision.source-corpus.pebble",
+      "id": "maxim.computer-vision.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-computer-vision-source-corpus",
+          "to": "maxim.computer-vision.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-source-corpus.json",
             "module": "computer-vision",
+            "guide": "computer-vision/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-vision.image-formation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-vision",
+            "guide": "computer-vision/01-IMAGE-FORMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-vision.filtering-and-features.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-vision",
+            "guide": "computer-vision/02-FILTERING-AND-FEATURES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-vision.segmentation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-vision",
+            "guide": "computer-vision/03-SEGMENTATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-vision.classical-recognition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-vision",
+            "guide": "computer-vision/04-CLASSICAL-RECOGNITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-vision.deep-vision.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-vision",
+            "guide": "computer-vision/05-DEEP-VISION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-vision.multiview-geometry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-vision",
+            "guide": "computer-vision/06-MULTIVIEW-GEOMETRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-vision.detection-and-tracking.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-vision",
+            "guide": "computer-vision/07-DETECTION-AND-TRACKING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-vision.3d-and-slam.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-vision",
+            "guide": "computer-vision/08-3D-AND-SLAM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-vision.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-vision",
+            "guide": "computer-vision/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "computer-vision",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.source-corpus.pebble",
+          "to": "maxim.computer-vision.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-vision",
             "guide": "computer-vision/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.computer-vision.overview.pebble",
+      "id": "maxim.computer-vision.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.overview.view",
+          "to": "maxim.computer-vision.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-vision",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-vision.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-overview.json",
-            "module": "computer-vision",
+            "guide": "computer-vision/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-vision-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.source-corpus.pebble",
+          "to": "maxim.computer-vision.image-formation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-vision",
             "guide": "computer-vision/01-IMAGE-FORMATION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.computer-vision.image-formation.pebble",
+      "id": "maxim.computer-vision.image-formation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.image-formation.view",
+          "to": "maxim.computer-vision.image-formation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-vision",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-vision.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-image-formation.json",
-            "module": "computer-vision",
+            "guide": "computer-vision/01-IMAGE-FORMATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-vision-image-formation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.source-corpus.pebble",
+          "to": "maxim.computer-vision.filtering-and-features.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-vision",
             "guide": "computer-vision/02-FILTERING-AND-FEATURES.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.computer-vision.filtering-and-features.pebble",
+      "id": "maxim.computer-vision.filtering-and-features.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.filtering-and-features.view",
+          "to": "maxim.computer-vision.filtering-and-features.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-vision",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-vision.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-filtering-and-features.json",
-            "module": "computer-vision",
+            "guide": "computer-vision/02-FILTERING-AND-FEATURES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-vision-filtering-and-features.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.source-corpus.pebble",
+          "to": "maxim.computer-vision.segmentation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-vision",
             "guide": "computer-vision/03-SEGMENTATION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.computer-vision.segmentation.pebble",
+      "id": "maxim.computer-vision.segmentation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.segmentation.view",
+          "to": "maxim.computer-vision.segmentation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-vision",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-vision.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-segmentation.json",
-            "module": "computer-vision",
+            "guide": "computer-vision/03-SEGMENTATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-vision-segmentation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.source-corpus.pebble",
+          "to": "maxim.computer-vision.classical-recognition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-vision",
             "guide": "computer-vision/04-CLASSICAL-RECOGNITION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.computer-vision.classical-recognition.pebble",
+      "id": "maxim.computer-vision.classical-recognition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.classical-recognition.view",
+          "to": "maxim.computer-vision.classical-recognition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-vision",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-vision.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-classical-recognition.json",
-            "module": "computer-vision",
+            "guide": "computer-vision/04-CLASSICAL-RECOGNITION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-vision-classical-recognition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.source-corpus.pebble",
+          "to": "maxim.computer-vision.deep-vision.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-vision",
             "guide": "computer-vision/05-DEEP-VISION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.computer-vision.deep-vision.pebble",
+      "id": "maxim.computer-vision.deep-vision.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.deep-vision.view",
+          "to": "maxim.computer-vision.deep-vision.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-vision",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-vision.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-deep-vision.json",
-            "module": "computer-vision",
+            "guide": "computer-vision/05-DEEP-VISION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-vision-deep-vision.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.source-corpus.pebble",
+          "to": "maxim.computer-vision.multiview-geometry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-vision",
             "guide": "computer-vision/06-MULTIVIEW-GEOMETRY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.computer-vision.multiview-geometry.pebble",
+      "id": "maxim.computer-vision.multiview-geometry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.multiview-geometry.view",
+          "to": "maxim.computer-vision.multiview-geometry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-vision",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-vision.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-multiview-geometry.json",
-            "module": "computer-vision",
+            "guide": "computer-vision/06-MULTIVIEW-GEOMETRY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-vision-multiview-geometry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.source-corpus.pebble",
+          "to": "maxim.computer-vision.detection-and-tracking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-vision",
             "guide": "computer-vision/07-DETECTION-AND-TRACKING.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.computer-vision.detection-and-tracking.pebble",
+      "id": "maxim.computer-vision.detection-and-tracking.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.detection-and-tracking.view",
+          "to": "maxim.computer-vision.detection-and-tracking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-vision",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-vision.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-detection-and-tracking.json",
-            "module": "computer-vision",
+            "guide": "computer-vision/07-DETECTION-AND-TRACKING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-vision-detection-and-tracking.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.source-corpus.pebble",
+          "to": "maxim.computer-vision.3d-and-slam.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-vision",
             "guide": "computer-vision/08-3D-AND-SLAM.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.computer-vision.3d-and-slam.pebble",
+      "id": "maxim.computer-vision.3d-and-slam.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.3d-and-slam.view",
+          "to": "maxim.computer-vision.3d-and-slam.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-vision",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-vision.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-3d-and-slam.json",
-            "module": "computer-vision",
+            "guide": "computer-vision/08-3D-AND-SLAM.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-vision-3d-and-slam.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.source-corpus.pebble",
+          "to": "maxim.computer-vision.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-vision",
             "guide": "computer-vision/09-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.computer-vision.applications.pebble",
+      "id": "maxim.computer-vision.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-vision.applications.view",
+          "to": "maxim.computer-vision.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-vision",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-vision.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-vision-applications.json",
-            "module": "computer-vision",
+            "guide": "computer-vision/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-vision-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

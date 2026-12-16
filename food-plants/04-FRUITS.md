@@ -90,6 +90,8 @@ ACCESSORY FRUITS (receptacle tissue contributes)
 
 ## Apple: From Kazakhstan to the World
 
+The Central Asian wild apple *Malus sieversii* is the primary progenitor of cultivated apples. Wild populations retain genetic variation relevant to conservation and breeding [@wild-apple-progenitor].
+
 ### Origin and Wild Ancestor
 
 Malus sieversii, growing wild in the mountains of Kazakhstan (Tian Shan range), is the primary ancestor of all cultivated apple varieties. This was established genetically by 1999 (Barrie Juniper, Oxford) — a clean correction of the earlier hypothesis that apples domesticated from multiple wild species.

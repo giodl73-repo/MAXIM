@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-performance/01-measurement-methodology-workloads-baselines-and-variance.source-record.md
 canonical_path: .proof/backfill/sources/rust-performance/01-measurement-methodology-workloads-baselines-and-variance.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-performance:01-measurement-methodology-workloads-baselines-and-variance]
 concepts: [performance measurement, workloads, baselines, variance, latency, throughput, experimental design]
 root_concepts: [performance measurement]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `6` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

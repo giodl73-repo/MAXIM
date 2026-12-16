@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MHD.md or promote .proof/backfill/sources/physics/proof-source/06-MHD.source.md after review"
 proof_original: "06-MHD.md"
+proof_repair_command: "proof backfill 06-MHD.md --output-source .proof/backfill/sources/physics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -179,6 +182,8 @@ Two competing effects:
 ---
 
 ## Magnetic Reynolds Number
+
+The magnetic Reynolds number compares advection of magnetic field to magnetic diffusion at a chosen length and velocity scale. A large value supports neglecting diffusion where those scales describe the flow. Exact flux freezing follows in the smooth ideal limit [@yeatesMhdKinematics, §3].
 
 The ratio of advection to diffusion:
 

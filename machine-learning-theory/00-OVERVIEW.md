@@ -60,6 +60,8 @@ ML theory asks: *why does learning work at all?* Three lineages of answer, conve
 
 ## The Central Question
 
+Empirical risk is measured on the training sample, while true risk is the expected loss on an example drawn from the underlying distribution [@mlt-shalev-learning].
+
 You have a hypothesis class H (e.g., all linear classifiers, all depth-3 networks). You train on m samples from distribution D. Will your learned hypothesis generalize?
 
 ```

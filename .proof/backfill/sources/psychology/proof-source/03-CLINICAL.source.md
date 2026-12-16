@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CLINICAL.md or promote .proof/backfill/sources/psychology/proof-source/03-CLINICAL.source.md after review"
 proof_original: "03-CLINICAL.md"
+proof_repair_command: "proof backfill 03-CLINICAL.md --output-source .proof/backfill/sources/psychology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ for most major disorders, with CBT having the broadest support.
 ---
 
 ## Section 1: Diagnostic Systems
+
+The DSM-5-TR provides diagnostic criteria and descriptive information for mental disorders [@psych-apa-dsm].
 
 ```
   DSM-5 (Diagnostic and Statistical Manual, 5th ed., 2013):

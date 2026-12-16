@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Reverberation time describes how long the sound level takes to decay by 60 dB
+after the source stops. Room volume and absorption affect this time
+[@ioaSchoolAcoustics, Reverberation Time].
+
 A room transforms a direct sound into a complex reverberant field.
 Understanding this transformation determines how spaces sound and how to design them.
 

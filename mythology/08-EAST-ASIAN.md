@@ -62,6 +62,8 @@ East Asian mythology divides into two major streams — Chinese and Japanese —
 
 ## Chinese Creation: Pangu and Nu Wa
 
+One Chinese creation account describes Pangu separating heaven and earth, while stories of Nüwa associate her with the creation of humans [@myth-beijing-creation].
+
 ```
 ┌──────────────────────────────────────────────────────────────────┐
 │                    CHINESE CREATION MYTHS                        │

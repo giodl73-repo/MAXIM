@@ -39,9 +39,10 @@
       "horticulture/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-horticulture-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-horticulture-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-horticulture-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-horticulture-source-corpus.mdport.json",
+    "mdport_pack_sections": 171,
     "guide_packs": [
       ".mdport/packs/maxim-horticulture-overview.mdport.json",
       ".mdport/packs/maxim-horticulture-plant-propagation.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-horticulture-controlled-environment.mdport.json",
       ".mdport/packs/maxim-horticulture-landscape-design.mdport.json"
     ],
+    "guide_pack_sections": {
+      "horticulture/00-OVERVIEW.md": 14,
+      "horticulture/01-PLANT-PROPAGATION.md": 17,
+      "horticulture/02-GRAFTING.md": 15,
+      "horticulture/03-TISSUE-CULTURE.md": 18,
+      "horticulture/04-SOIL-SCIENCE.md": 16,
+      "horticulture/05-NUTRITION-IRRIGATION.md": 21,
+      "horticulture/06-IPM.md": 19,
+      "horticulture/07-PRUNING-TRAINING.md": 17,
+      "horticulture/08-CONTROLLED-ENVIRONMENT.md": 14,
+      "horticulture/09-LANDSCAPE-DESIGN.md": 20
+    },
     "fletch_registry": ".fletch/registries/maxim-horticulture-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

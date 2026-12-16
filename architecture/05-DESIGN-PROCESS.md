@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+An integrated design process brings design disciplines together to
+evaluate shared goals during the design. Decisions in one discipline can
+change the options available to another.
+[@wbdgIntegratedDesign].
+
 The architecture design process is not linear. It spirals: each phase revisits earlier decisions at higher resolution. But the phases impose a governance structure — major decisions made late cost exponentially more to change, so the process front-loads design intent and back-loads documentation.
 
 ```

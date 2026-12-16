@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-GDT-TOLERANCING.md or promote .proof/backfill/sources/manufacturing/proof-source/01-GDT-TOLERANCING.source.md after review"
 proof_original: "01-GDT-TOLERANCING.md"
+proof_repair_command: "proof backfill 01-GDT-TOLERANCING.md --output-source .proof/backfill/sources/manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -49,6 +52,8 @@ area = 0.000314 in²              57% more tolerance than square zone
 ---
 
 ## The GD&T Symbol Set
+
+ASME Y14.5 defines the symbols and rules used to communicate geometric dimensioning and tolerancing requirements in drawings and digital models [@mfg-asme-y145].
 
 ### Characteristic Symbols (ASME Y14.5-2018)
 

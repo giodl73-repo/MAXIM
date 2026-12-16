@@ -27,6 +27,8 @@ GraphQL is a typed API query language and runtime. This guide covers it at the l
 
 ## 1. Big Picture — GraphQL vs REST vs tRPC vs OData
 
+A GraphQL query names the requested fields in a selection set, which determines the shape of the corresponding response data [@ql-graphql-2025].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                   API Query Language Landscape                           │

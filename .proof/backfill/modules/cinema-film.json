@@ -40,9 +40,10 @@
       "cinema-film/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-cinema-film-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-cinema-film-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-cinema-film-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-cinema-film-source-corpus.mdport.json",
+    "mdport_pack_sections": 118,
     "guide_packs": [
       ".mdport/packs/maxim-cinema-film-overview.mdport.json",
       ".mdport/packs/maxim-cinema-film-optical-persistence.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-cinema-film-industry-economics.mdport.json",
       ".mdport/packs/maxim-cinema-film-digital-revolution.mdport.json"
     ],
+    "guide_pack_sections": {
+      "cinema-film/00-OVERVIEW.md": 9,
+      "cinema-film/01-OPTICAL-PERSISTENCE.md": 11,
+      "cinema-film/02-SILENT-ERA.md": 11,
+      "cinema-film/03-NARRATIVE-GRAMMAR.md": 13,
+      "cinema-film/04-SOUND-COLOR.md": 11,
+      "cinema-film/05-CLASSICAL-HOLLYWOOD.md": 10,
+      "cinema-film/06-WORLD-CINEMA.md": 10,
+      "cinema-film/07-CINEMATOGRAPHY-OPTICS.md": 12,
+      "cinema-film/08-EDITING-THEORY.md": 11,
+      "cinema-film/09-INDUSTRY-ECONOMICS.md": 10,
+      "cinema-film/10-DIGITAL-REVOLUTION.md": 10
+    },
     "fletch_registry": ".fletch/registries/maxim-cinema-film-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

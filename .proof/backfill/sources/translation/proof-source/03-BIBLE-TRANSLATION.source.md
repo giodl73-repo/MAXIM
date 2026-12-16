@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-BIBLE-TRANSLATION.md or promote .proof/backfill/sources/translation/proof-source/03-BIBLE-TRANSLATION.source.md after review"
 proof_original: "03-BIBLE-TRANSLATION.md"
+proof_repair_command: "proof backfill 03-BIBLE-TRANSLATION.md --output-source .proof/backfill/sources/translation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Bible Translation: Vulgate, Luther, KJV
 
 ## The Big Picture
+
+The English Bible commissioned by James I was published in 1611 and became known as the King James or Authorized Version [@translation-source-03].
 
 ```
 BIBLE TRANSLATION — HISTORICAL ARC

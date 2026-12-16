@@ -81,6 +81,8 @@ instead of consuming a vendor's.
 
 ## Persistent Identifiers — Why a URL Is Not a Key
 
+A DOI stays associated with its referent while the URL it resolves to can be updated when the resource moves [@lis-doi-handbook].
+
 The web's native identifier, the URL, is a *location*. Locations move and die; the
 average URL rots within years ("link rot"). A scholarly or cultural record needs an
 identifier that is a **stable, resolvable primary key independent of current location**

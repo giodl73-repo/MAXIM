@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-GPU-AND-SHADERS.md or promote .proof/backfill/sources/computer-graphics/proof-source/06-GPU-AND-SHADERS.source.md after review"
 proof_original: "06-GPU-AND-SHADERS.md"
+proof_repair_command: "proof backfill 06-GPU-AND-SHADERS.md --output-source .proof/backfill/sources/computer-graphics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: computer-graphics/06-GPU-AND-SHADERS.md
 canonical_path: computer-graphics/06-GPU-AND-SHADERS.md
-backsource_ids: [proof-backfill:computer-graphics:06-gpu, git-history:computer-graphics:06-gpu]
+backsource_ids: [proof-backfill:computer-graphics:06-gpu-and-shaders, git-history:computer-graphics:06-gpu-and-shaders]
 concepts: [programmable pipeline, vertex shader, fragment shader, compute shader, SIMT, warp, GPU memory hierarchy]
 root_concepts: [GPU, shaders]
 index_roles: [guide]
@@ -26,6 +29,10 @@ updated: null
 # GPU and Shaders
 
 ## The Big Picture: A Throughput Machine Running Tiny Programs in Lockstep
+
+In the OpenGL pipeline, vertex shaders process individual vertices and
+fragment shaders process fragments produced by rasterization. The stage
+determines what data each invocation receives [@khronosOpenGlPipeline].
 
 A GPU renders by running small programs — **shaders** — across millions of vertices and
 pixels simultaneously. Understanding graphics performance means understanding the GPU's

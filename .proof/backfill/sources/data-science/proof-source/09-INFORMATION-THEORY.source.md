@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-INFORMATION-THEORY.md or promote .proof/backfill/sources/data-science/proof-source/09-INFORMATION-THEORY.source.md after review"
 proof_original: "09-INFORMATION-THEORY.md"
+proof_repair_command: "proof backfill 09-INFORMATION-THEORY.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -46,6 +49,8 @@ THE INFORMATION THEORY MAP
 ---
 
 ## 1. Shannon Entropy
+
+For a discrete source, Shannon entropy weights each outcome’s information content by its probability. Choosing logarithms base two expresses entropy in bits [@shannon1948Communication, section 6].
 
 **Definition**: expected surprise (in bits if log₂, nats if ln):
 ```

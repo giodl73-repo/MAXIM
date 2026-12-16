@@ -4,7 +4,7 @@
   "registry_id": "maxim-oral-tradition-source-corpus",
   "fletches": [
     {
-      "id": "maxim.oral-tradition.source-corpus.pebble",
+      "id": "maxim.oral-tradition.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-oral-tradition-source-corpus",
+          "to": "maxim.oral-tradition.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-source-corpus.json",
             "module": "oral-tradition",
+            "guide": "oral-tradition/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oral-tradition.oral-composition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oral-tradition",
+            "guide": "oral-tradition/01-ORAL-COMPOSITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oral-tradition.homeric-tradition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oral-tradition",
+            "guide": "oral-tradition/02-HOMERIC-TRADITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oral-tradition.memory-techniques.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oral-tradition",
+            "guide": "oral-tradition/03-MEMORY-TECHNIQUES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oral-tradition.world-epic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oral-tradition",
+            "guide": "oral-tradition/04-WORLD-EPIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oral-tradition.folklore.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oral-tradition",
+            "guide": "oral-tradition/05-FOLKLORE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oral-tradition.transmission.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oral-tradition",
+            "guide": "oral-tradition/06-TRANSMISSION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oral-tradition.performance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oral-tradition",
+            "guide": "oral-tradition/07-PERFORMANCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oral-tradition.oral-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oral-tradition",
+            "guide": "oral-tradition/08-ORAL-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.oral-tradition.digital-preservation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "oral-tradition",
+            "guide": "oral-tradition/09-DIGITAL-PRESERVATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "oral-tradition",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
+          "to": "maxim.oral-tradition.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oral-tradition",
             "guide": "oral-tradition/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.oral-tradition.overview.pebble",
+      "id": "maxim.oral-tradition.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.overview.view",
+          "to": "maxim.oral-tradition.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oral-tradition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-overview.json",
-            "module": "oral-tradition",
+            "guide": "oral-tradition/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oral-tradition-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
+          "to": "maxim.oral-tradition.oral-composition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oral-tradition",
             "guide": "oral-tradition/01-ORAL-COMPOSITION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.oral-tradition.oral-composition.pebble",
+      "id": "maxim.oral-tradition.oral-composition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.oral-composition.view",
+          "to": "maxim.oral-tradition.oral-composition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oral-tradition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-oral-composition.json",
-            "module": "oral-tradition",
+            "guide": "oral-tradition/01-ORAL-COMPOSITION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oral-tradition-oral-composition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
+          "to": "maxim.oral-tradition.homeric-tradition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oral-tradition",
             "guide": "oral-tradition/02-HOMERIC-TRADITION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.oral-tradition.homeric-tradition.pebble",
+      "id": "maxim.oral-tradition.homeric-tradition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.homeric-tradition.view",
+          "to": "maxim.oral-tradition.homeric-tradition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oral-tradition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-homeric-tradition.json",
-            "module": "oral-tradition",
+            "guide": "oral-tradition/02-HOMERIC-TRADITION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oral-tradition-homeric-tradition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
+          "to": "maxim.oral-tradition.memory-techniques.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oral-tradition",
             "guide": "oral-tradition/03-MEMORY-TECHNIQUES.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.oral-tradition.memory-techniques.pebble",
+      "id": "maxim.oral-tradition.memory-techniques.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.memory-techniques.view",
+          "to": "maxim.oral-tradition.memory-techniques.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oral-tradition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-memory-techniques.json",
-            "module": "oral-tradition",
+            "guide": "oral-tradition/03-MEMORY-TECHNIQUES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oral-tradition-memory-techniques.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
+          "to": "maxim.oral-tradition.world-epic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oral-tradition",
             "guide": "oral-tradition/04-WORLD-EPIC.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.oral-tradition.world-epic.pebble",
+      "id": "maxim.oral-tradition.world-epic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.world-epic.view",
+          "to": "maxim.oral-tradition.world-epic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oral-tradition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-world-epic.json",
-            "module": "oral-tradition",
+            "guide": "oral-tradition/04-WORLD-EPIC.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oral-tradition-world-epic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
+          "to": "maxim.oral-tradition.folklore.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oral-tradition",
             "guide": "oral-tradition/05-FOLKLORE.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.oral-tradition.folklore.pebble",
+      "id": "maxim.oral-tradition.folklore.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.folklore.view",
+          "to": "maxim.oral-tradition.folklore.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oral-tradition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-folklore.json",
-            "module": "oral-tradition",
+            "guide": "oral-tradition/05-FOLKLORE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oral-tradition-folklore.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
+          "to": "maxim.oral-tradition.transmission.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oral-tradition",
             "guide": "oral-tradition/06-TRANSMISSION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.oral-tradition.transmission.pebble",
+      "id": "maxim.oral-tradition.transmission.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.transmission.view",
+          "to": "maxim.oral-tradition.transmission.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oral-tradition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-transmission.json",
-            "module": "oral-tradition",
+            "guide": "oral-tradition/06-TRANSMISSION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oral-tradition-transmission.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
+          "to": "maxim.oral-tradition.performance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oral-tradition",
             "guide": "oral-tradition/07-PERFORMANCE.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.oral-tradition.performance.pebble",
+      "id": "maxim.oral-tradition.performance.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.performance.view",
+          "to": "maxim.oral-tradition.performance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oral-tradition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-performance.json",
-            "module": "oral-tradition",
+            "guide": "oral-tradition/07-PERFORMANCE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oral-tradition-performance.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
+          "to": "maxim.oral-tradition.oral-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oral-tradition",
             "guide": "oral-tradition/08-ORAL-HISTORY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.oral-tradition.oral-history.pebble",
+      "id": "maxim.oral-tradition.oral-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.oral-history.view",
+          "to": "maxim.oral-tradition.oral-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oral-tradition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-oral-history.json",
-            "module": "oral-tradition",
+            "guide": "oral-tradition/08-ORAL-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oral-tradition-oral-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
+          "to": "maxim.oral-tradition.digital-preservation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "oral-tradition",
             "guide": "oral-tradition/09-DIGITAL-PRESERVATION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.oral-tradition.digital-preservation.pebble",
+      "id": "maxim.oral-tradition.digital-preservation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.oral-tradition.digital-preservation.view",
+          "to": "maxim.oral-tradition.digital-preservation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "oral-tradition",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.oral-tradition.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-oral-tradition-digital-preservation.json",
-            "module": "oral-tradition",
+            "guide": "oral-tradition/09-DIGITAL-PRESERVATION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-oral-tradition-digital-preservation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

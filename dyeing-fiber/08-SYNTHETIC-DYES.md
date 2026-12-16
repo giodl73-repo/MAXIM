@@ -49,6 +49,8 @@ NATURAL DYE MARKET:
 
 ## William Perkin and Mauveine (1856)
 
+Perkin discovered mauveine in 1856 and went on to commercialize the synthetic purple dye [@shi-perkin].
+
 The canonical origin story of the synthetic dye industry:
 
 ```

@@ -56,6 +56,8 @@ exposure. This layer is where you shape your public API surface.
 
 ## Crate: The Compilation Unit
 
+The compiler starts from one crate root source file. That file can include additional module files, which remain part of the same crate [@rustRefCrates].
+
 `rustc` compiles one **crate** at a time. A crate is either a **library** (root
 `src/lib.rs`) or a **binary** (root with a `main`). Cargo's default library
 artifact is a Rust `rlib`; optional `dylib`, `cdylib`, and `staticlib` crate

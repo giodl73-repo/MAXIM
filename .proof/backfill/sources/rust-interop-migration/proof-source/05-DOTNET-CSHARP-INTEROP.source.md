@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-DOTNET-CSHARP-INTEROP.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/05-DOTNET-CSHARP-INTEROP.source.md after review"
 proof_original: "05-DOTNET-CSHARP-INTEROP.md"
+proof_repair_command: "proof backfill 05-DOTNET-CSHARP-INTEROP.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/05-DOTNET-CSHARP-INTEROP.md
 canonical_path: rust-interop-migration/05-DOTNET-CSHARP-INTEROP.md
-backsource_ids: [proof-backfill:rust-interop-migration:05-dotnet-csharp-interop]
+backsource_ids: [proof-backfill:rust-interop-migration:05-dotnet-csharp-interop, git-history:rust-interop-migration:05-dotnet-csharp-interop]
 concepts: [.NET interop, C# interop, P/Invoke, LibraryImport, SafeHandle, reverse P/Invoke, NuGet RID, native library]
 root_concepts: [.NET interop]
 index_roles: [guide, root-concept]
@@ -132,6 +135,8 @@ Rust `extern "C"` on its supported targets; if an export uses `extern "system"`
 or another ABI, the managed declaration must match it exactly.
 
 ## Own Native Resources with `SafeHandle`
+
+Microsoft recommends `SafeHandle` for owning unmanaged handles. Pair each native acquisition with the native release operation and keep the resource alive for calls that use it [@dotnetNativeInterop].
 
 ```
   Rust: parser_new -> opaque pointer

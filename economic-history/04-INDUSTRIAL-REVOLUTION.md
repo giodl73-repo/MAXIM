@@ -73,6 +73,8 @@ KEY COMPETING EXPLANATIONS FOR "WHY BRITAIN FIRST":
 
 ## The "Why Britain First" Debate
 
+Robert Allen argues that relatively high wages and cheap energy helped make labor-saving machinery profitable in Britain. This is one explanation for where industrialization began [@allen-british-industrial-revolution].
+
 ### Allen's High-Wage Hypothesis
 
 Robert Allen (Oxford, then NYU) constructed detailed wage and energy price series across Europe, India, and China for 1700-1850. His argument is the most data-driven explanation for why Britain industrialized first.

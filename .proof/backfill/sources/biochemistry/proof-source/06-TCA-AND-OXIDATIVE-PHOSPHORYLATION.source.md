@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-TCA-AND-OXIDATIVE-PHOSPHORYLATION.md or promote .proof/backfill/sources/biochemistry/proof-source/06-TCA-AND-OXIDATIVE-PHOSPHORYLATION.source.md after review"
 proof_original: "06-TCA-AND-OXIDATIVE-PHOSPHORYLATION.md"
+proof_repair_command: "proof backfill 06-TCA-AND-OXIDATIVE-PHOSPHORYLATION.md --output-source .proof/backfill/sources/biochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: biochemistry/06-TCA-AND-OXIDATIVE-PHOSPHORYLATION.md
 canonical_path: biochemistry/06-TCA-AND-OXIDATIVE-PHOSPHORYLATION.md
-backsource_ids: [proof-backfill:biochemistry:06-tca-and-oxidative-phosphorylation, git-history:biochemistry:06-tca]
+backsource_ids: [proof-backfill:biochemistry:06-tca-and-oxidative-phosphorylation, git-history:biochemistry:06-tca-and-oxidative-phosphorylation]
 concepts: [TCA cycle, citric acid cycle, electron transport chain, chemiosmosis, ATP synthase, ATP yield]
 root_concepts: [oxidative phosphorylation]
 index_roles: [guide]
@@ -72,6 +75,8 @@ stored as a *gradient* rather than a chemical bond).
 ---
 
 ## Step 0: Pyruvate -> Acetyl-CoA (The Link Reaction)
+
+Pyruvate oxidation yields acetyl-CoA, releases carbon dioxide, and reduces NAD⁺ to NADH [@openstax-bio2e-7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle].
 
 Before the cycle, pyruvate (from glycolysis) must enter the mitochondrion and be
 converted to acetyl-CoA by the **pyruvate dehydrogenase complex (PDH)**:

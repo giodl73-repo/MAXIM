@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-TYPE-THEORY.md or promote .proof/backfill/sources/programming-language-theory/proof-source/02-TYPE-THEORY.source.md after review"
 proof_original: "02-TYPE-THEORY.md"
+proof_repair_command: "proof backfill 02-TYPE-THEORY.md --output-source .proof/backfill/sources/programming-language-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ Type theory is lambda calculus + types. The progression STLC → System F → Hi
 ---
 
 ## 1. Simply Typed Lambda Calculus (STLC)
+
+Progress says a closed, well-typed term is a value or can step. Preservation says a reduction step retains its type [@plt-sf-type-safety].
 
 **Syntax**:
 ```

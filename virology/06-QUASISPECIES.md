@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Viral genomes can change over time, and public-health agencies monitor variants to assess whether changes have clinical significance [@virology-source-06].
+
 A viral population is not a collection of identical genomes — it is a cloud of
 mutants (quasispecies) centered on a master sequence. This is the fundamental
 difference between thinking about viruses as single molecules vs. populations.

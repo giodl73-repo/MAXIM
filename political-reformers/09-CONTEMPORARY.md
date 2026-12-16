@@ -63,6 +63,8 @@ updated: null
 
 ## Lech Walesa (b. 1943)
 
+Wałęsa helped lead the 1980 Gdańsk shipyard strike and became a leader of the independent Solidarity trade union [@reform-nobel-walesa].
+
 ### What He Did
 
 Walesa was an electrician at the Lenin Shipyard in Gdansk, Poland. On August 14, 1980, he climbed over the shipyard wall to join a wildcat strike — and through a combination of personal authority, tactical intelligence, and luck became the symbol of a movement that would end communism in Poland.

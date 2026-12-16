@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/00-OVERVIEW.md
 canonical_path: rust-application-blueprints/00-OVERVIEW.md
-backsource_ids: [proof-backfill:rust-application-blueprints:00-overview]
+backsource_ids: [proof-backfill:rust-application-blueprints:00-overview, git-history:rust-application-blueprints:00-overview]
 concepts: [rust applications, application blueprints, architecture selection, cargo workspace, operational boundaries, reading paths]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide, root-concept]
@@ -106,6 +109,8 @@ before copying any tree. It explains which layers own policy and which remain
 replaceable adapters.
 
 ## A Baseline Workspace Shape
+
+Treat the workspace as a build and coordination boundary. It shares a lockfile and normally a target directory, while its member packages can define distinct executables and libraries [@cargoWorkspaces].
 
 Start with one package when it has one owner, one policy surface, and one
 deployment unit. When domain policy, application orchestration, adapters, and

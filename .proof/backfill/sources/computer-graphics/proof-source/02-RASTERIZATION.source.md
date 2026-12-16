@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-RASTERIZATION.md or promote .proof/backfill/sources/computer-graphics/proof-source/02-RASTERIZATION.source.md after review"
 proof_original: "02-RASTERIZATION.md"
+proof_repair_command: "proof backfill 02-RASTERIZATION.md --output-source .proof/backfill/sources/computer-graphics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Rasterization
 
 ## The Big Picture: From Triangle to Lit Pixels
+
+In OpenGL, rasterization produces fragments for covered locations.
+Fragment shading and later tests can change or discard them before any
+framebuffer update [@khronosOpenGlPipeline, Rasterization and Per-Sample Processing].
 
 Rasterization is the object-order strategy: walk each triangle, find the pixels it covers,
 and for each covered pixel interpolate the vertex data, test depth, and shade. It is the

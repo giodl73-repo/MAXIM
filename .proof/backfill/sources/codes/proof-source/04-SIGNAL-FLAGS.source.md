@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SIGNAL-FLAGS.md or promote .proof/backfill/sources/codes/proof-source/04-SIGNAL-FLAGS.source.md after review"
 proof_original: "04-SIGNAL-FLAGS.md"
+proof_repair_command: "proof backfill 04-SIGNAL-FLAGS.md --output-source .proof/backfill/sources/codes/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ Signal flags are the maritime lingua franca: a standardized visual communication
 ---
 
 ## Single-Letter Flag Meanings (ICS A–Z)
+
+The International Code of Signals reserves single-letter groups for frequent, important, or urgent messages. Its single-letter table lists the meaning and any conditions on the use of each signal [@nga-international-code-signals, chapter 1].
 
 Each letter flag has a **single-letter procedural signal** — a meaning when flown alone. These are the most important signals; memorized by all mariners.
 

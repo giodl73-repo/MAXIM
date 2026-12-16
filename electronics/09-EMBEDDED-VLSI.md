@@ -287,6 +287,8 @@ overflows are silent corruption bugs in bare-metal contexts.
 
 ## Part 2: VLSI Design Flow
 
+OpenROAD illustrates the physical implementation path from synthesizable Verilog to a chip layout represented in GDSII [@openroad-developer-guide].
+
 ### The Complete Flow
 
 ```

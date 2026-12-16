@@ -72,6 +72,8 @@ code inspection show a material issue.
 
 ## Bounds Checks
 
+Iteration over a slice avoids indexing it manually. If indexing is needed, bounds checks may be eliminated when the compiler can prove the index is valid. Check the emitted code before counting on that optimization [@perfBookBounds].
+
 The compiler removes checks when it proves indices are in range. Slice iteration
 usually communicates this well:
 

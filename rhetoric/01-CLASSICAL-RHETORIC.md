@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Aristotle distinguishes persuasion through the speaker’s character, the audience’s emotional state, and the argument given in the speech [@rhetoric-source-00].
+
 Classical Greek rhetoric developed in the 5th century BCE in Athens and Sicily as a response to democratic institutions that required citizens to speak in courts, assemblies, and public occasions. Aristotle systematized it in the 4th century; it became the dominant intellectual discipline of the Hellenistic and Roman world.
 
 ```

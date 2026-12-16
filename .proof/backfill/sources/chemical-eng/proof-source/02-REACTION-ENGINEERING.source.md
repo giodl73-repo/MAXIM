@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-REACTION-ENGINEERING.md or promote .proof/backfill/sources/chemical-eng/proof-source/02-REACTION-ENGINEERING.source.md after review"
 proof_original: "02-REACTION-ENGINEERING.md"
+proof_repair_command: "proof backfill 02-REACTION-ENGINEERING.md --output-source .proof/backfill/sources/chemical-eng/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -41,6 +44,8 @@ REACTION ENGINEERING WORKFLOW
 ---
 
 ## Rate of Reaction
+
+Reaction rate describes how quickly the reaction proceeds locally. Residence time describes how long material spends in the reactor on average [@csu-intro-reactor-design].
 
 **Definition:** rate of disappearance of A per unit volume [mol/(L·s) or mol/(m³·s)]
 ```

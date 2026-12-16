@@ -108,6 +108,8 @@ SOLUTIONS REQUIRED:
 
 ## Vitaphone and The Jazz Singer (1926-1927)
 
+Vitaphone used one motor to drive the projector and soundtrack turntable. Much of the 1927 feature retained silent-film staging with recorded accompaniment, alongside sequences with synchronized speech and singing [@loc-jazz-singer, pp. 1–2].
+
 ```
 VITAPHONE: DISC-ON-FILM SYNCHRONIZATION
 

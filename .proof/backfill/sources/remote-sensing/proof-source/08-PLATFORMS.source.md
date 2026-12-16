@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PLATFORMS.md or promote .proof/backfill/sources/remote-sensing/proof-source/08-PLATFORMS.source.md after review"
 proof_original: "08-PLATFORMS.md"
+proof_repair_command: "proof backfill 08-PLATFORMS.md --output-source .proof/backfill/sources/remote-sensing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Earth Observation Platforms: Missions, Sensors, Archives
 
 ## The Big Picture
+
+Landsat Collection 2 organizes imagery from successive Landsat missions into a consistently processed archive [@remote-sensing-08].
 
 The EO platform landscape divides cleanly into free/government and commercial tiers, and within each tier by resolution and capability. The 2008 Landsat free data policy — and ESA's matching it with Sentinel in 2014 — transformed the field by enabling global-scale science that was previously cost-prohibitive.
 

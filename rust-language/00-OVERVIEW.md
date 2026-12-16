@@ -165,6 +165,8 @@ Rust version so you can check against your own toolchain with `rustc --version`.
 
 ## Version Posture
 
+A Rust edition changes the language rules for an individual crate. Crates using different editions can still be linked as dependencies in the same program [@rustEditionGuide].
+
 Rust ships a new stable every six weeks; the language is defined by **editions**
 (2015, 2018, 2021, 2024) that opt into breaking surface changes without splitting
 the ecosystem — see [18](18-CONST-STATICS-CFG-FEATURES-AND-EDITIONS.md). Unless a

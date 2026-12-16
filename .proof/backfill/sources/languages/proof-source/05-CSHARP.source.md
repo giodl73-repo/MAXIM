@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CSHARP.md or promote .proof/backfill/sources/languages/proof-source/05-CSHARP.source.md after review"
 proof_original: "05-CSHARP.md"
+proof_repair_command: "proof backfill 05-CSHARP.md --output-source .proof/backfill/sources/languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Type System Snapshot
+
+C# distinguishes value types, whose variables directly contain their data, from reference types, whose variables hold references [@languages-csharp-spec].
 
 | Axis | C# |
 |------|-----|

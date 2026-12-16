@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-EDUCATION-REFORMERS.md or promote .proof/backfill/sources/social-reformers/proof-source/05-EDUCATION-REFORMERS.source.md after review"
 proof_original: "05-EDUCATION-REFORMERS.md"
+proof_repair_command: "proof backfill 05-EDUCATION-REFORMERS.md --output-source .proof/backfill/sources/social-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Education Reformers: Pestalozzi, Froebel, Montessori, Dewey, Freire
 
 ## The Big Picture
+
+Maria Montessori opened her first Casa dei Bambini in 1907 and brought educational materials she had developed in earlier work [@social-reformers-source-05].
 
 ```
   EDUCATION REFORM: THE RECURRING PARADIGM SHIFTS

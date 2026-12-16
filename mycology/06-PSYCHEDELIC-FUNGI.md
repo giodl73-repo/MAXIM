@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Researchers are studying psilocybin for several mental health conditions, and evidence about its benefits and risks is still developing [@mycology-source-06].
+
 ```
 +------------------------------------------------------------------+
 |              PSILOCYBIN: FROM MOLECULE TO MIND                   |

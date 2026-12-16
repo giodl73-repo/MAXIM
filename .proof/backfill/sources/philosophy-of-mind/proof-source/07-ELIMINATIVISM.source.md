@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ELIMINATIVISM.md or promote .proof/backfill/sources/philosophy-of-mind/proof-source/07-ELIMINATIVISM.source.md after review"
 proof_original: "07-ELIMINATIVISM.md"
+proof_repair_command: "proof backfill 07-ELIMINATIVISM.md --output-source .proof/backfill/sources/philosophy-of-mind/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ updated: null
 ---
 
 ## Folk Psychology as Theory
+
+One form of eliminative materialism treats everyday explanations in terms of beliefs and desires as a theory whose categories might be displaced by mature neuroscience [@philmind-sep-materialism-eliminative].
 
 ### The Theoretical Character of Belief/Desire Explanation
 

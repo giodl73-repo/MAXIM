@@ -21,6 +21,8 @@ updated: null
 
 ## General, Regional, Local Anesthesia, Neuromuscular Blockers, Perioperative Medicine
 
+Regional anesthesia numbs a larger region of the body, while local anesthesia numbs a small area around the procedure [@medicine-source-09].
+
 ---
 
 ## Big Picture: The Anesthesia Triad

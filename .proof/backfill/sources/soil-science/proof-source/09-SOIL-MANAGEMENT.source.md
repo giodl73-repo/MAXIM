@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-SOIL-MANAGEMENT.md or promote .proof/backfill/sources/soil-science/proof-source/09-SOIL-MANAGEMENT.source.md after review"
 proof_original: "09-SOIL-MANAGEMENT.md"
+proof_repair_command: "proof backfill 09-SOIL-MANAGEMENT.md --output-source .proof/backfill/sources/soil-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -537,6 +540,10 @@ Cover crops are non-cash crops grown between cash crop seasons (or interseeded i
 ---
 
 ## Section 6 — Integrated Soil Health Assessment
+
+The NRCS soil health framework pairs protection of the soil habitat through
+cover and reduced disturbance with support for soil organisms through
+living roots and biodiversity [@nrcsSoilHealthPrinciples, p. 1].
 
 ### Soil Health Indicators
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Symptoms of poisoning from some wild mushrooms can be delayed, so an absence of immediate symptoms does not establish that a mushroom was safe to eat [@read-this-first-source-04].
+
 ```
 +------------------------------------------------------------------+
 |                    MUSHROOM TOXICITY CATEGORIES                  |

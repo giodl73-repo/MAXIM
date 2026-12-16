@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SHARDING-PARTITIONING.md or promote .proof/backfill/sources/database-systems/proof-source/08-SHARDING-PARTITIONING.source.md after review"
 proof_original: "08-SHARDING-PARTITIONING.md"
+proof_repair_command: "proof backfill 08-SHARDING-PARTITIONING.md --output-source .proof/backfill/sources/database-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,12 @@ painful rebalancing.
 ---
 
 ## Partitioning schemes
+
+In PostgreSQL 18 declarative partitioning, partition bounds let the planner
+or executor skip partitions that cannot satisfy a predicate. That local
+optimization does not require distributing the partitions over servers.
+Cross-server placement adds separate routing and transaction concerns.
+[@postgres18Partitioning, §5.12.4]
 
 ### Range partitioning
 

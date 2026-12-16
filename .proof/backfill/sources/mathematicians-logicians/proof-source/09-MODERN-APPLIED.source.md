@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MODERN-APPLIED.md or promote .proof/backfill/sources/mathematicians-logicians/proof-source/09-MODERN-APPLIED.source.md after review"
 proof_original: "09-MODERN-APPLIED.md"
+proof_repair_command: "proof backfill 09-MODERN-APPLIED.md --output-source .proof/backfill/sources/mathematicians-logicians/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ KEY THEME: These figures applied rigorous mathematical thinking
 ---
 
 ## Alan Turing (1912–1954)
+
+Turing’s 1936 work introduced a model of computation and used it to show that the general decision problem for first-order logic has no algorithmic solution [@mathbio-turing].
 
 ### Who He Was
 

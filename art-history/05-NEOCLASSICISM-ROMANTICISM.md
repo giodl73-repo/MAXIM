@@ -109,6 +109,8 @@ BURKE'S CATEGORIES
 
 ## Neoclassicism
 
+Eighteenth-century studies of ancient art and archaeological discoveries helped shape Neoclassicism. Compare which features of a work borrow from an ancient model with how the artist uses them in a contemporary setting [@metNeoclassicism].
+
 ### David: Political Painting as Republican Instrument
 
 Jacques-Louis David (1748–1825) is the most explicitly political painter in Western art:

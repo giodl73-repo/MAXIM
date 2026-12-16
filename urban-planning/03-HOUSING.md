@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In U.S. housing statistics, a household is generally considered cost-burdened when housing costs exceed 30 percent of household income [@urban-planning-source-03].
+
 Housing markets are economically unusual: inelastic supply (building takes years), inelastic demand (people need shelter), durable assets (buildings last 50-100+ years), and location-specific (you cannot move a unit to where demand is higher). These characteristics combine to make housing markets volatile and policy interventions frequently counterproductive.
 
 ```

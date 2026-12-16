@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-URBAN-ARCHITECTURE.md or promote .proof/backfill/sources/architecture/proof-source/07-URBAN-ARCHITECTURE.source.md after review"
 proof_original: "07-URBAN-ARCHITECTURE.md"
+proof_repair_command: "proof backfill 07-URBAN-ARCHITECTURE.md --output-source .proof/backfill/sources/architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Architecture in the Urban Context
 
 ## The Big Picture
+
+A sidewalk serves people moving along the street and people using
+adjacent buildings or street amenities. A clear walking zone helps keep
+these activities compatible.
+[@nactoSidewalkDesign].
 
 No building exists in isolation. Every building is simultaneously a private artifact (serving its program and client) and a public artifact (contributing to or degrading the city around it). Urban architecture is the discipline of managing both dimensions at once.
 

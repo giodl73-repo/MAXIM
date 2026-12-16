@@ -63,6 +63,8 @@ CROP DEPENDENCY:
 
 ## Pollinator-Flower Syndrome
 
+Pollination syndromes link combinations of floral traits, such as color, scent, and shape, with the kinds of pollinators likely to visit [@osu-beneficial-insects].
+
 Convergent evolution produced predictable associations between flower morphology and pollinator type. These "pollination syndromes" are heuristic rather than rigid rules.
 
 ```

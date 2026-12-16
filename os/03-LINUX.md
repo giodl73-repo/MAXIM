@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture — Linux System Architecture
 
+Control groups organize Linux processes hierarchically and let controllers account for or distribute resources [@os-linux-cgroup2].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                         USERSPACE                                           │

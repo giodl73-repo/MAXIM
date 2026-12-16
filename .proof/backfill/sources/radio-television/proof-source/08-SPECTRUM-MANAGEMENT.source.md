@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SPECTRUM-MANAGEMENT.md or promote .proof/backfill/sources/radio-television/proof-source/08-SPECTRUM-MANAGEMENT.source.md after review"
 proof_original: "08-SPECTRUM-MANAGEMENT.md"
+proof_repair_command: "proof backfill 08-SPECTRUM-MANAGEMENT.md --output-source .proof/backfill/sources/radio-television/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ ERA 3: SPECTRUM AUCTIONS (1994-present)
 ---
 
 ## How Spectrum Auctions Work
+
+Section 309(j) establishes competitive bidding for certain mutually exclusive applications for initial licenses, subject to statutory exceptions [@rtv-uscode-auction].
 
 ```
 SPECTRUM AUCTION MECHANICS

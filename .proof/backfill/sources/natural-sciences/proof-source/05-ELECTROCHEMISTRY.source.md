@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ELECTROCHEMISTRY.md or promote .proof/backfill/sources/natural-sciences/proof-source/05-ELECTROCHEMISTRY.source.md after review"
 proof_original: "05-ELECTROCHEMISTRY.md"
+proof_repair_command: "proof backfill 05-ELECTROCHEMISTRY.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## The Big Picture
+
+In a galvanic cell, oxidation occurs at the anode and reduction occurs at the cathode [@ns-os-galvanic].
 
 ```
 ┌───────────────────────────────────────────────────────────────────┐

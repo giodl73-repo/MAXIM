@@ -6,7 +6,12 @@
 
 ## Major Bird Flyways
 
-Eight major flyways funnel billions of birds between breeding and wintering grounds each year. The routes follow coastlines, river valleys, and mountain passes — the same corridors humans use.
+The arrows summarize broad migration corridors between breeding and
+nonbreeding areas. Birds may use several stopover sites along a journey.
+Use BirdLife’s flyway maps to place a breeding area, stopover, or wintering
+area in its regional context [@birdlifeGlobalFlyways]. In North America,
+the Atlantic, Mississippi, Central, and Pacific flyways are also used for
+administrative coordination [@fwsAdministrativeFlyways].
 
 <svg viewBox="-185 -90 370 180" width="960" height="480" xmlns="http://www.w3.org/2000/svg" style="background:#faf8f5; font-family: Georgia, serif;">
 
@@ -310,15 +315,15 @@ MIGRATION MECHANICS — WHAT DRIVES THE JOURNEY
 | How do birds navigate? | 4 systems: sun compass, star compass, magnetic sense, landmarks |
 | Why migrate at all? | Arctic summer food bonanza > energy cost of flight |
 | Largest land migration? | Wildebeest — 1.5 million animals circling the Serengeti |
-| Which flyway has most birds? | East Asian-Australasian — ~50 million shorebirds |
-| Most threatened flyway? | East Asian-Australasian — Yellow Sea stopover sites being lost to development |
+| Can I trace an individual bird from the arrows? | The arrows show broad corridors. Use tracking or observation data for a particular species or population. |
+| Why do stopovers matter? | Birds rest and refuel there. Protecting breeding and wintering sites alone can leave gaps along the route. |
 
 ---
 
 ## Cross-References
 
-- **Ornithology** → [ornithology/](../ornithology/00-OVERVIEW.md)
+- [Bird migration and stopover ecology](../ornithology/04-MIGRATION.md#stopover-ecology)
 - **Marine biology** → [marine-biology/](../marine-biology/00-OVERVIEW.md)
 - **Biomes** → [atlas/05-GLOBAL-BIOMES.md](05-GLOBAL-BIOMES.md)
-- **Ocean currents** → [atlas/18-OCEAN-CURRENTS.md](18-OCEAN-CURRENTS.md) *(planned)*
-- **Exploration routes** → [atlas/41-EXPLORATION-ROUTES.md](41-EXPLORATION-ROUTES.md) *(planned)*
+- [Ocean currents](../oceanography/04-OCEAN-CURRENTS.md)
+- [Exploration routes](../explorers/02-AGE-OF-EXPLORATION.md)

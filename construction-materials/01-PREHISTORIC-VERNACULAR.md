@@ -59,6 +59,8 @@ accumulated empirical knowledge encoded in building tradition.
 
 ## Mud Brick (Adobe)
 
+Traditional adobe bricks are molded from an earthen mixture and sun-dried without firing. Moisture is a major cause of deterioration in unprotected historic adobe [@nps-historic-adobe].
+
 ### Soil Composition for Adobe
 
 Adobe is unfired sun-dried brick. The critical variable is soil composition.

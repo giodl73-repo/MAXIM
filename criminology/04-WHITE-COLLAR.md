@@ -52,6 +52,8 @@ White-collar crime is crime committed by persons of respectability and high soci
 
 ## Sutherland's Founding Argument (1939-1949)
 
+Sutherland argued that explanations centered on poverty overlooked offenses committed by people in positions of occupational and social standing [@sutherland-white-collar-criminality].
+
 ### The Core Challenge
 
 ```

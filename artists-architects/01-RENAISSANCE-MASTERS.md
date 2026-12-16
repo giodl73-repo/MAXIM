@@ -21,6 +21,11 @@ updated: null
 
 ## The Renaissance as Intellectual Program
 
+In Masaccio’s Trinity, perspective makes the painted architecture appear
+to extend behind the wall. The National Gallery of Art traces how the
+construction produces that illusion.
+[@ngaMasaccioTrinity].
+
 The Renaissance is not simply "more realistic art." It is a systematic rethinking of what art is for, who artists are, and how art relates to knowledge. The key moves:
 
 ```

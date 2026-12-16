@@ -21,9 +21,10 @@ updated: null
 
 ## The Big Picture
 
-Electroacoustics is the conversion between acoustic (pressure/velocity) and electrical
-(voltage/current) energy. Microphones convert acoustic → electrical; loudspeakers do the reverse.
-All transducers obey the same reciprocity principle.
+Electroacoustics concerns conversion between acoustic and electrical energy.
+In a moving-coil microphone, diaphragm motion induces a voltage in the coil.
+In a moving-coil loudspeaker, current through the coil drives the diaphragm
+to produce sound [@hyperphysicsMicrophones].
 
 ```
 ELECTROACOUSTIC TRANSDUCER MAP

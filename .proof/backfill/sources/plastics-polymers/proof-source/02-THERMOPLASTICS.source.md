@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-THERMOPLASTICS.md or promote .proof/backfill/sources/plastics-polymers/proof-source/02-THERMOPLASTICS.source.md after review"
 proof_original: "02-THERMOPLASTICS.md"
+proof_repair_command: "proof backfill 02-THERMOPLASTICS.md --output-source .proof/backfill/sources/plastics-polymers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ updated: null
 ---
 
 ## Polyethylene (PE)
+
+Branching in low-density polyethylene interferes with close chain packing, reducing crystallinity and density compared with more linear high-density polyethylene [@plast-ou-branching].
 
 ### The Grade Landscape
 

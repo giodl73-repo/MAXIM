@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-FUZZING-PROPERTY-TESTING-AND-CORPUS-MANAGEMENT.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/10-FUZZING-PROPERTY-TESTING-AND-CORPUS-MANAGEMENT.source.md after review"
 proof_original: "10-FUZZING-PROPERTY-TESTING-AND-CORPUS-MANAGEMENT.md"
+proof_repair_command: "proof backfill 10-FUZZING-PROPERTY-TESTING-AND-CORPUS-MANAGEMENT.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/10-FUZZING-PROPERTY-TESTING-AND-CORPUS-MANAGEMENT.md
 canonical_path: rust-security-assurance/10-FUZZING-PROPERTY-TESTING-AND-CORPUS-MANAGEMENT.md
-backsource_ids: [proof-backfill:rust-security-assurance:10-fuzzing-property-testing-and-corpus-management]
+backsource_ids: [proof-backfill:rust-security-assurance:10-fuzzing-property-testing-and-corpus-management, git-history:rust-security-assurance:10-fuzzing-property-testing-and-corpus-management]
 concepts: [fuzzing, property testing, corpus management, cargo fuzz, security testing]
 root_concepts: [fuzzing]
 index_roles: [guide, root-concept]
@@ -52,6 +55,8 @@ A campaign result is meaningful only with that scope. "Fuzzed" without target,
 duration, corpus, configuration, and oracle is not reproducible evidence.
 
 ## Choose the Right Test Generator
+
+Property tests generate inputs from a defined strategy and shrink failures to simpler cases. Choose a strategy that represents the inputs your API contract accepts, and record the properties it checks [@proptestDocs].
 
 | Technique | Input model | Best at | Limit |
 |-----------|-------------|---------|-------|

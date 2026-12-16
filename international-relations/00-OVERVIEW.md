@@ -64,6 +64,8 @@ INTERNATIONAL RELATIONS — FIELD MAP
 
 ## The Great Debates
 
+Historians of the discipline have questioned the familiar account of a single, clearly bounded first debate between idealists and realists [@ir-schmidt-debates].
+
 International Relations as an academic discipline has been structured by a series of "great debates":
 
 ```

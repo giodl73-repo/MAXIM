@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 19-NUMERICAL-METHODS.md or promote .proof/backfill/sources/mathematics/proof-source/19-NUMERICAL-METHODS.source.md after review"
 proof_original: "19-NUMERICAL-METHODS.md"
+proof_repair_command: "proof backfill 19-NUMERICAL-METHODS.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ with error analysis as the unifying thread.
 ---
 
 ## 1. Floating-Point Arithmetic
+
+When two previously rounded values are nearly equal, subtraction can expose their existing rounding errors. Reformulating the calculation can reduce this loss of relative accuracy [@goldberg1991FloatingPoint].
 
 ### 1.1 IEEE 754 Representation
 

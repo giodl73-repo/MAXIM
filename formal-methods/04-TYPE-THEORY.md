@@ -76,6 +76,8 @@ You know lambda calculus from MIT — this builds that directly into modern PL p
 
 ## STLC: Simply Typed Lambda Calculus
 
+Progress says a closed well-typed term is a value or can take a computation step. Preservation says that such a step retains the term’s type [@fstar-stlc].
+
 You know this. The relevant pieces for what follows:
 
 ```

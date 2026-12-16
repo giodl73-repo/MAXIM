@@ -63,6 +63,10 @@ entirely (counting/radix) to go linear, at the cost of assuming structured keys.
 
 ## Layer 1: The Comparison-Sort Lower Bound
 
+For distinct keys, a deterministic comparison sort must distinguish n! input
+orderings. Its binary decision tree therefore has a worst-case depth of at
+least log₂(n!) comparisons [@mitIntroAlgorithms, Lecture 5].
+
 This is the cleanest impossibility result in the directory, and it pins down
 *exactly* what "you can't sort faster than n log n" means.
 

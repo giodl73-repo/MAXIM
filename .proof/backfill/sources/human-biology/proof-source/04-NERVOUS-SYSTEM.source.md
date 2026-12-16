@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-NERVOUS-SYSTEM.md or promote .proof/backfill/sources/human-biology/proof-source/04-NERVOUS-SYSTEM.source.md after review"
 proof_original: "04-NERVOUS-SYSTEM.md"
+proof_repair_command: "proof backfill 04-NERVOUS-SYSTEM.md --output-source .proof/backfill/sources/human-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Nervous System
 
 ## The Big Picture
+
+Neurons transmit signals, while glial cells support nervous tissue through functions such as regulating the local environment and forming myelin [@openstax-ap-12-2-nervous-tissue].
 
 ```
 NERVOUS SYSTEM

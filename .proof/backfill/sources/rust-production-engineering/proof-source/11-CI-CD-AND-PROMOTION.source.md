@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-CI-CD-AND-PROMOTION.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/11-CI-CD-AND-PROMOTION.source.md after review"
 proof_original: "11-CI-CD-AND-PROMOTION.md"
+proof_repair_command: "proof backfill 11-CI-CD-AND-PROMOTION.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/11-CI-CD-AND-PROMOTION.md
 canonical_path: rust-production-engineering/11-CI-CD-AND-PROMOTION.md
-backsource_ids: [proof-backfill:rust-production-engineering:11-ci-cd-promotion]
+backsource_ids: [proof-backfill:rust-production-engineering:11-ci-cd-promotion, git-history:rust-production-engineering:11-ci-cd-promotion]
 concepts: [continuous integration, continuous delivery, promotion, build once, pipeline security, deployment, progressive delivery]
 root_concepts: [software delivery]
 index_roles: [guide]
@@ -54,6 +57,8 @@ An environment should supply configuration and identity, not rebuild source.
 Promotion is a metadata and policy transition around a digest.
 
 ## Integration Gates
+
+`cargo test` can run unit, integration, and documentation tests. Record any flags that restrict the selected packages or targets so the gate describes what actually ran [@cargoTestCommand].
 
 | Gate | Question |
 |---|---|

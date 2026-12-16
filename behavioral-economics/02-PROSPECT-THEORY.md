@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Prospect theory evaluates gains and losses relative to a reference point
+and uses decision weights to represent the effect of probabilities on
+choices.
+[@kahnemanTverskyProspect1979].
+
 Kahneman & Tversky (1979), "Prospect Theory: An Analysis of Decision under Risk," *Econometrica* 47(2): 263-291.
 
 The most-cited paper in economics. As of 2024: ~80,000 citations. Published in *Econometrica* — the flagship theory journal — by two psychologists. Replaced expected utility theory as the dominant descriptive model of individual choice under risk. Kahneman received the 2002 Nobel Prize in Economics (Tversky died in 1996; Nobel not awarded posthumously).

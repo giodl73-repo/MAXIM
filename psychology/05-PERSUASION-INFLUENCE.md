@@ -52,6 +52,8 @@ mechanisms with identified neural correlates and measurable effect sizes.
 
 ## Section 1: Cialdini's Six Principles
 
+The original six-principle framework preceded Cialdini’s later inclusion of unity as a seventh principle [@psych-cialdini-influence].
+
 Robert Cialdini's *Influence* (1984) identified six universal persuasion principles
 through field research. Each has a mechanism — not just a label.
 

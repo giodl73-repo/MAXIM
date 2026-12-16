@@ -47,6 +47,8 @@ reduces chain conformational entropy, which drives elastic recovery.
 
 ## The Physics of Rubber Elasticity
 
+In an entropic model of rubber elasticity, stretching reduces the number of configurations available to the network chains, contributing to the restoring force [@plast-weizmann-elasticity].
+
 ```
    UNSTRETCHED                 STRETCHED
    ───────────                 ─────────

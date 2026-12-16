@@ -46,6 +46,8 @@ updated: null
 
 ## The Classical Cognitive Science Target
 
+Embodied approaches to cognition ask how the body’s capacities and interactions with its surroundings contribute to cognitive processes [@philmind-sep-embodied-cognition].
+
 ```
 GOFAI: GOOD OLD-FASHIONED AI (Haugeland's term)
 =================================================

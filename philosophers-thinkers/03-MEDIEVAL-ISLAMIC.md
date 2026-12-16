@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Transmission and Transformation
 
+Avicenna distinguishes a thing's essence, or what it is, from the fact that it exists [@philosophers-thinkers-source-03].
+
 Greek philosophy didn't die when Rome declined. It was preserved, translated, and transformed across three intellectual traditions before returning to Western Europe:
 
 ```

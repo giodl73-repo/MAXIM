@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Cardiovascular disease includes disorders of the heart and blood vessels, such as coronary heart disease and cerebrovascular disease [@disease-source-05].
+
 ```
 CVD is the leading cause of death globally (~18M/year)
 All major CV diseases trace to a common upstream driver: ATHEROSCLEROSIS

@@ -21,6 +21,11 @@ updated: null
 
 ## The Challenge to Homo Economicus
 
+Behavioral economics asks where observed choices depart from a model's
+predictions. Kahneman and Tversky used choices between risky prospects
+to examine departures from expected utility.
+[@kahnemanTverskyProspect1979].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                   BEHAVIORAL ECONOMICS LANDSCAPE                            │

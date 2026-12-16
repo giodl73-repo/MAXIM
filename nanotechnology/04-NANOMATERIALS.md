@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Quantum dots of the same composition can emit different colors depending on their size [@nanotechnology-source-02].
+
 Nanomaterials are materials with at least one dimension in the 1-100 nm range, giving them
 properties that differ from their bulk counterparts. The field spans semiconductor nanocrystals,
 metal nanoparticles, metal oxide nanoparticles, and bio-derived nanostructures.

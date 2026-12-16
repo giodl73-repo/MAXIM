@@ -268,6 +268,8 @@ Pool hall culture, 1920s-1960s:
 
 ## Section 5: Snooker — The British Apex
 
+The sport’s governing body traces snooker’s origins to British Army players in Jubbulpore, now Jabalpur, in 1875 [@wpbsaSnookerHistory].
+
 ### Origin Story
 
 Snooker was invented in 1875 by British Army officers stationed in Jabalpur, India (Neville Chamberlain's mess — this Neville Chamberlain was a different person from the later Prime Minister).

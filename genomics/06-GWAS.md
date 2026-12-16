@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A genome-wide association study tests whether variants are statistically associated with a trait or disease risk [@genomics-source-06].
+
 ```
 GWAS: CONNECTING VARIANTS TO TRAITS AT POPULATION SCALE
 =========================================================

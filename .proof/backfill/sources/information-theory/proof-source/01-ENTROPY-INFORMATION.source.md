@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ENTROPY-INFORMATION.md or promote .proof/backfill/sources/information-theory/proof-source/01-ENTROPY-INFORMATION.source.md after review"
 proof_original: "01-ENTROPY-INFORMATION.md"
+proof_repair_command: "proof backfill 01-ENTROPY-INFORMATION.md --output-source .proof/backfill/sources/information-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ updated: null
 ---
 
 ## Entropy H(X): Axiomatics and Properties
+
+For a finite alphabet, entropy is largest for a uniform distribution. With base-two logarithms, the result is measured in bits [@mit-information-theory-2016].
 
 ### Shannon's Uniqueness Theorem
 

@@ -91,6 +91,8 @@ carry the load) and how hard that takeover is**.
 
 ## 1. Levels and Types of Automation
 
+Automation can be allocated separately to information acquisition, analysis, decision selection, and action implementation [@nasa-automation-allocation].
+
 - **Sheridan & Verplank (1978)** proposed a **10-level scale** from fully manual (level 1),
   through the computer *suggesting* options and *executing with approval*, to the computer acting
   autonomously and *optionally* informing the human (level 10). It made "automation" a *continuum*

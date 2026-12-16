@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In animals with three germ layers, gastrulation establishes the ectoderm, mesoderm, and endoderm through coordinated cell movements [@openstax-development-organogenesis].
+
 Gastrulation is the most consequential single event in development — Lewis Wolpert famously called it "the most important event in your life." It transforms the radially symmetric blastula into the trilaminar gastrula with all three germ layers (ectoderm, mesoderm, endoderm) and establishes all three body axes.
 
 ```

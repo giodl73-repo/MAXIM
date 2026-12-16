@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PIPE-MATERIALS.md or promote .proof/backfill/sources/plumbing/proof-source/02-PIPE-MATERIALS.source.md after review"
 proof_original: "02-PIPE-MATERIALS.md"
+proof_repair_command: "proof backfill 02-PIPE-MATERIALS.md --output-source .proof/backfill/sources/plumbing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Pipe Materials
 
 ## Copper, PEX, PVC, CPVC, Cast Iron — Properties, Ratings, Applications
+
+NSF/ANSI 61 sets health-effects criteria for contaminants that components and materials can contribute to drinking water [@plumbing-source-02].
 
 ## The Selection Matrix
 

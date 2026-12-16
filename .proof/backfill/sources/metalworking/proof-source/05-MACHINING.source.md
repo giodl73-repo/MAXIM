@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MACHINING.md or promote .proof/backfill/sources/metalworking/proof-source/05-MACHINING.source.md after review"
 proof_original: "05-MACHINING.md"
+proof_repair_command: "proof backfill 05-MACHINING.md --output-source .proof/backfill/sources/metalworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ MACHINING LANDSCAPE:
 ---
 
 ## Cutting Mechanics
+
+The simple orthogonal cutting model idealizes chip formation as shear along a plane ahead of the cutting edge [@metal-mit-cutting].
 
 ### The Metal Cutting Zone
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-STRUCTURAL-MASONRY.md or promote .proof/backfill/sources/masonry/proof-source/05-STRUCTURAL-MASONRY.source.md after review"
 proof_original: "05-STRUCTURAL-MASONRY.md"
+proof_repair_command: "proof backfill 05-STRUCTURAL-MASONRY.md --output-source .proof/backfill/sources/masonry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ STRUCTURAL MASONRY DESIGN DECISION TREE
 ---
 
 ## Load Paths in Masonry
+
+A loadbearing concrete masonry wall can carry vertical loads from floors or roofs while also resisting lateral loads such as wind [@mas-cmha-design].
 
 ```
 VERTICAL LOAD PATH

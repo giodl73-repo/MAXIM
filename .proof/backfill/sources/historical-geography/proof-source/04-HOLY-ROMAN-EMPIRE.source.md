@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-HOLY-ROMAN-EMPIRE.md or promote .proof/backfill/sources/historical-geography/proof-source/04-HOLY-ROMAN-EMPIRE.source.md after review"
 proof_original: "04-HOLY-ROMAN-EMPIRE.md"
+proof_repair_command: "proof backfill 04-HOLY-ROMAN-EMPIRE.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Holy Roman Empire — The Bewildering Fragmentation
 
 ## The Famous Quip and What It Actually Means
+
+The Golden Bull of 1356 set the number of imperial electors at seven [@historical-geography-source-04].
 
 Voltaire: "This agglomeration which was called and which still calls itself the Holy Roman Empire was neither holy, nor Roman, nor an empire."
 

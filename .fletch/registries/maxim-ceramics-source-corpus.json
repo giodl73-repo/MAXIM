@@ -4,7 +4,7 @@
   "registry_id": "maxim-ceramics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.ceramics.source-corpus.pebble",
+      "id": "maxim.ceramics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-ceramics-source-corpus",
+          "to": "maxim.ceramics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-source-corpus.json",
             "module": "ceramics",
+            "guide": "ceramics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ceramics.clay-types.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ceramics",
+            "guide": "ceramics/01-CLAY-TYPES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ceramics.forming.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ceramics",
+            "guide": "ceramics/02-FORMING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ceramics.drying-firing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ceramics",
+            "guide": "ceramics/03-DRYING-FIRING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ceramics.glazes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ceramics",
+            "guide": "ceramics/04-GLAZES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ceramics.decoration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ceramics",
+            "guide": "ceramics/05-DECORATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ceramics.porcelain-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ceramics",
+            "guide": "ceramics/06-PORCELAIN-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ceramics.earthenware-traditions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ceramics",
+            "guide": "ceramics/07-EARTHENWARE-TRADITIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ceramics.industrial-ceramics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ceramics",
+            "guide": "ceramics/08-INDUSTRIAL-CERAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ceramics.studio-ceramics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ceramics",
+            "guide": "ceramics/09-STUDIO-CERAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ceramics.ceramic-trades.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ceramics",
+            "guide": "ceramics/10-CERAMIC-TRADES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "ceramics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.overview.pebble",
+      "id": "maxim.ceramics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.overview.view",
+          "to": "maxim.ceramics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-overview.json",
-            "module": "ceramics",
+            "guide": "ceramics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.clay-types.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/01-CLAY-TYPES.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.clay-types.pebble",
+      "id": "maxim.ceramics.clay-types.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.clay-types.view",
+          "to": "maxim.ceramics.clay-types.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-clay-types.json",
-            "module": "ceramics",
+            "guide": "ceramics/01-CLAY-TYPES.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-clay-types.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.forming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/02-FORMING.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.forming.pebble",
+      "id": "maxim.ceramics.forming.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.forming.view",
+          "to": "maxim.ceramics.forming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-forming.json",
-            "module": "ceramics",
+            "guide": "ceramics/02-FORMING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-forming.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.drying-firing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/03-DRYING-FIRING.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.drying-firing.pebble",
+      "id": "maxim.ceramics.drying-firing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.drying-firing.view",
+          "to": "maxim.ceramics.drying-firing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-drying-firing.json",
-            "module": "ceramics",
+            "guide": "ceramics/03-DRYING-FIRING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-drying-firing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.glazes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/04-GLAZES.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.glazes.pebble",
+      "id": "maxim.ceramics.glazes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.glazes.view",
+          "to": "maxim.ceramics.glazes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-glazes.json",
-            "module": "ceramics",
+            "guide": "ceramics/04-GLAZES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-glazes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.decoration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/05-DECORATION.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.decoration.pebble",
+      "id": "maxim.ceramics.decoration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.decoration.view",
+          "to": "maxim.ceramics.decoration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-decoration.json",
-            "module": "ceramics",
+            "guide": "ceramics/05-DECORATION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-decoration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.porcelain-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/06-PORCELAIN-HISTORY.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.porcelain-history.pebble",
+      "id": "maxim.ceramics.porcelain-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.porcelain-history.view",
+          "to": "maxim.ceramics.porcelain-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-porcelain-history.json",
-            "module": "ceramics",
+            "guide": "ceramics/06-PORCELAIN-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-porcelain-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.earthenware-traditions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/07-EARTHENWARE-TRADITIONS.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.earthenware-traditions.pebble",
+      "id": "maxim.ceramics.earthenware-traditions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.earthenware-traditions.view",
+          "to": "maxim.ceramics.earthenware-traditions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-earthenware-traditions.json",
-            "module": "ceramics",
+            "guide": "ceramics/07-EARTHENWARE-TRADITIONS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-earthenware-traditions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.industrial-ceramics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/08-INDUSTRIAL-CERAMICS.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.industrial-ceramics.pebble",
+      "id": "maxim.ceramics.industrial-ceramics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.industrial-ceramics.view",
+          "to": "maxim.ceramics.industrial-ceramics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-industrial-ceramics.json",
-            "module": "ceramics",
+            "guide": "ceramics/08-INDUSTRIAL-CERAMICS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-industrial-ceramics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.studio-ceramics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/09-STUDIO-CERAMICS.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.studio-ceramics.pebble",
+      "id": "maxim.ceramics.studio-ceramics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.studio-ceramics.view",
+          "to": "maxim.ceramics.studio-ceramics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-studio-ceramics.json",
-            "module": "ceramics",
+            "guide": "ceramics/09-STUDIO-CERAMICS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-studio-ceramics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.source-corpus.pebble",
+          "to": "maxim.ceramics.ceramic-trades.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ceramics",
             "guide": "ceramics/10-CERAMIC-TRADES.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.ceramics.ceramic-trades.pebble",
+      "id": "maxim.ceramics.ceramic-trades.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ceramics.ceramic-trades.view",
+          "to": "maxim.ceramics.ceramic-trades.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ceramics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ceramics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ceramics-ceramic-trades.json",
-            "module": "ceramics",
+            "guide": "ceramics/10-CERAMIC-TRADES.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ceramics-ceramic-trades.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

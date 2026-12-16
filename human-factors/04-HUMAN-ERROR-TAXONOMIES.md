@@ -91,6 +91,8 @@ function — is the most common analytic error in this guide's domain.
 
 ## 1. Slips and Lapses — When the Action Betrays the Intention
 
+Selecting the wrong control during a familiar task is a slip. Forgetting a planned step is a lapse [@hse-human-failures].
+
 At the **skill-based** level, behavior is automatic and attention is elsewhere. The plan is
 correct; execution goes wrong.
 

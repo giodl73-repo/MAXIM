@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-COOPERATIVE.md or promote .proof/backfill/sources/game-theory/proof-source/04-COOPERATIVE.source.md after review"
 proof_original: "04-COOPERATIVE.md"
+proof_repair_command: "proof backfill 04-COOPERATIVE.md --output-source .proof/backfill/sources/game-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -156,6 +159,8 @@ game is balanced.
 ---
 
 ## The Shapley Value
+
+For a transferable-utility coalitional game, a player’s Shapley value is the average marginal contribution the player makes to the coalition of predecessors over uniformly random player orders [@osborneRubinsteinGameTheory, ch. 14].
 
 ### Axioms
 

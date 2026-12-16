@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-ASTROBIOLOGY.md or promote .proof/backfill/sources/astronomy/proof-source/12-ASTROBIOLOGY.source.md after review"
 proof_original: "12-ASTROBIOLOGY.md"
+proof_repair_command: "proof backfill 12-ASTROBIOLOGY.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -229,6 +232,8 @@ This is the exact reaction methanogenic Archaea use on Earth. The thermodynamic 
 ---
 
 ## 4. Biosignatures — Atmospheric and Surface
+
+Candidate biosignatures include gases, surface reflectance features, and changes over time. Their interpretation depends on whether biological sources, abiotic sources, and processes that remove the signal can account for the observation [@schwietermanBiosignatureOverview].
 
 ### Atmospheric Disequilibrium
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/soil-science/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/soil-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -86,6 +89,10 @@ CRITICAL ZONE ARCHITECTURE:
 ---
 
 ## Soil Formation Factors (CLORPT)
+
+Climate, organisms, relief, parent material, and time interact as a soil
+profile develops. A change in one factor can produce a different soil
+even when the others are similar [@nrcsSoilFormation, Soil Formation].
 
 Hans Jenny's state factor model (1941): soil = f(climate, organisms, relief, parent material, time)
 

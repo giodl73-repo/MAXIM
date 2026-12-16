@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-GREEK-ORIGINS.md or promote .proof/backfill/sources/theater-performance/proof-source/01-GREEK-ORIGINS.source.md after review"
 proof_original: "01-GREEK-ORIGINS.md"
+proof_repair_command: "proof backfill 01-GREEK-ORIGINS.md --output-source .proof/backfill/sources/theater-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Greek Origins of Theater
 
 ## The Big Picture
+
+In ancient Athens, the festival honoring Dionysus included competitions for playwrights [@theater-performance-source-01].
 
 Greek theater is the origin point of Western theatrical tradition and of formal dramatic theory. The physical structure (orchestra, skene, theatron), the formal structural principles (the five-part structure of tragedy), and the philosophical framework (Aristotle's Poetics) all emerged from the Athenian dramatic festivals of the 5th century BCE and have shaped theater ever since.
 

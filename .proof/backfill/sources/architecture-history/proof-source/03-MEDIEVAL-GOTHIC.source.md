@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MEDIEVAL-GOTHIC.md or promote .proof/backfill/sources/architecture-history/proof-source/03-MEDIEVAL-GOTHIC.source.md after review"
 proof_original: "03-MEDIEVAL-GOTHIC.md"
+proof_repair_command: "proof backfill 03-MEDIEVAL-GOTHIC.md --output-source .proof/backfill/sources/architecture-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Medieval and Gothic Architecture
 
 ## The Big Picture
+
+The Chartres Cathedral record describes the building's architecture and
+decoration as a unified ensemble. Use it to study Gothic structure
+alongside sculpture and stained glass.
+[@unescoChartresArchitecture].
 
 The Gothic cathedral is one of the most audacious structural achievements in human
 history. A system of stone, lime mortar, and gravity creates a self-supporting

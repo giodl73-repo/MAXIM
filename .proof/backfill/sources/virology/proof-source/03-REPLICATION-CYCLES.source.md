@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-REPLICATION-CYCLES.md or promote .proof/backfill/sources/virology/proof-source/03-REPLICATION-CYCLES.source.md after review"
 proof_original: "03-REPLICATION-CYCLES.md"
+proof_repair_command: "proof backfill 03-REPLICATION-CYCLES.md --output-source .proof/backfill/sources/virology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Viral Replication Cycles
 
 ## The Big Picture
+
+Viruses depend on host cells to make new viral particles [@virology-source-01].
 
 All viral replication cycles share the same phases: attachment, entry, uncoating,
 genome expression, genome replication, assembly, and release. The specifics differ

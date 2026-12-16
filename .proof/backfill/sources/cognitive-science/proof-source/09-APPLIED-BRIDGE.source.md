@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-APPLIED-BRIDGE.md or promote .proof/backfill/sources/cognitive-science/proof-source/09-APPLIED-BRIDGE.source.md after review"
 proof_original: "09-APPLIED-BRIDGE.md"
+proof_repair_command: "proof backfill 09-APPLIED-BRIDGE.md --output-source .proof/backfill/sources/cognitive-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -199,6 +202,8 @@ A framework for modeling user task performance:
 ---
 
 ## Learning Science — What Actually Works
+
+Dunlosky and colleagues rated practice testing and distributed practice as high-utility techniques, based on evidence across learners, study materials, and ways of measuring learning [@dunlosky-learning-techniques].
 
 These findings have survived the replication crisis and have large effect sizes.
 

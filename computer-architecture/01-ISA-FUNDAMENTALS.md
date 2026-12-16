@@ -21,6 +21,8 @@ updated: null
 
 ## What an ISA Is
 
+An ISA specifies behavior visible to software. RV32I, for example, defines the integer register state and makes reads of register `x0` return zero. A processor designer can choose how to implement that rule internally [@riscv-rv32i, Programmers’ Model].
+
 The Instruction Set Architecture is the contract between software and hardware. It specifies:
 
 1. The set of instructions (opcodes and their semantics)

@@ -58,6 +58,10 @@ automatically verifies whether a finite-state system satisfies a temporal specif
 
 ### Intended Semantics
 
+Along a trace, “always” requires a formula to hold at the current
+position and every later position. “Eventually” requires it to hold at
+least once from the current position onward [@cambridgeLtlNotes, Lecture 8].
+
 LTL formulas are evaluated over **infinite sequences** (traces) of states:
 
 ```

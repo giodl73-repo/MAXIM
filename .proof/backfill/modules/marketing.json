@@ -39,9 +39,10 @@
       "marketing/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-marketing-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-marketing-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-marketing-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-marketing-source-corpus.mdport.json",
+    "mdport_pack_sections": 166,
     "guide_packs": [
       ".mdport/packs/maxim-marketing-overview.mdport.json",
       ".mdport/packs/maxim-marketing-consumer-behavior.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-marketing-digital-marketing.mdport.json",
       ".mdport/packs/maxim-marketing-metrics-and-analytics.mdport.json"
     ],
+    "guide_pack_sections": {
+      "marketing/00-OVERVIEW.md": 15,
+      "marketing/01-CONSUMER-BEHAVIOR.md": 19,
+      "marketing/02-SEGMENTATION-TARGETING.md": 17,
+      "marketing/03-BRANDING.md": 15,
+      "marketing/04-PRODUCT-AND-PRICE.md": 17,
+      "marketing/05-ADVERTISING-AND-PROMOTION.md": 17,
+      "marketing/06-CHANNELS-AND-DISTRIBUTION.md": 19,
+      "marketing/07-MARKET-RESEARCH.md": 15,
+      "marketing/08-DIGITAL-MARKETING.md": 14,
+      "marketing/09-METRICS-AND-ANALYTICS.md": 18
+    },
     "fletch_registry": ".fletch/registries/maxim-marketing-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -122,6 +122,8 @@ reopen the durable state.
 
 ## Fault Model
 
+Include failure and recovery scenarios alongside ordinary behavior. Define the expected observable result before injecting a fault so the exercise can distinguish detection from successful recovery [@sreTestingReliability].
+
 ```
 process: panic | abort | deadlock | leak | CPU starvation
 host:    kill | reboot | clock jump | disk full | descriptor exhaustion

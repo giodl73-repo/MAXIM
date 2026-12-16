@@ -21,6 +21,8 @@ updated: null
 
 ## The Arc
 
+Integration tests occupy the middle layer of the test pyramid, between unit and end-to-end tests [@computing-source-18].
+
 ```
 Testing has evolved through five distinct eras.
 Each era solved the previous era's bottleneck —

@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Insulation, window placement, glazing, and external shading affect
+heating and cooling loads. Consider these envelope decisions alongside
+the mechanical system.
+[@wbdgEnvelopeHvac].
+
 A building is a climate-control device. Before any mechanical system is switched on, the building's geometry, orientation, mass, and skin determine the baseline thermal and lighting environment. Passive design reduces the load on active systems (HVAC, lighting). The building that needs no air conditioning is better than the one that cools efficiently.
 
 ```

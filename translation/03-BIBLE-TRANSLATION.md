@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The English Bible commissioned by James I was published in 1611 and became known as the King James or Authorized Version [@translation-source-03].
+
 ```
 BIBLE TRANSLATION — HISTORICAL ARC
 ════════════════════════════════════════════════════════════════════

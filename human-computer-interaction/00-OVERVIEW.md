@@ -52,6 +52,8 @@ published sources.*
 
 ## The Big Picture: A Lifecycle Wrapped in Cross-Cutting Concerns
 
+ISO 9241-210 places human-centred design activities throughout the life cycle of interactive systems [@iso-hcd-9241-210].
+
 HCI is the discipline of **designing and evaluating interactive computing systems for human
 use**. The single most important structural decision (ratified in the module architecture) is
 to organize it **by the design↔evaluate lifecycle and its cross-cutting concerns — not by

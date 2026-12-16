@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BINDINGS-TYPES-AND-INFERENCE.md or promote .proof/backfill/sources/rust-language/proof-source/02-BINDINGS-TYPES-AND-INFERENCE.source.md after review"
 proof_original: "02-BINDINGS-TYPES-AND-INFERENCE.md"
+proof_repair_command: "proof backfill 02-BINDINGS-TYPES-AND-INFERENCE.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/02-BINDINGS-TYPES-AND-INFERENCE.md
 canonical_path: rust-language/02-BINDINGS-TYPES-AND-INFERENCE.md
-backsource_ids: [proof-backfill:rust-language:02-bindings-types-and-inference]
+backsource_ids: [proof-backfill:rust-language:02-bindings-types-and-inference, git-history:rust-language:02-bindings-types-and-inference]
 concepts: [bindings, mutability, shadowing, scalar types, tuples, arrays, type inference, coercions, casts, never type, unit type]
 root_concepts: [type system]
 index_roles: [guide]
@@ -59,6 +62,8 @@ the primitive layer holds no surprises.
 ```
 
 ## Bindings: Immutable by Default, Shadowing, Mutability
+
+`let mut` permits updates to the same binding within its type. A new `let` can shadow the name with a new binding of a different type [@rustBookBindings, §3.1].
 
 `let x = 5` creates an **immutable** binding. This is the reverse of C#/C++/Java,
 where `int x = 5` is mutable and you add `const`/`readonly`/`final` to lock it.

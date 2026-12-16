@@ -60,6 +60,8 @@ FOREIGN POLICY ANALYSIS — LEVELS AND MODELS
 
 ## Graham Allison: Essence of Decision
 
+Allison examines the Cuban Missile Crisis through three models of decision-making: rational policy, organizational processes, and bureaucratic politics [@ir-allison-models].
+
 Graham Allison (*Essence of Decision: Explaining the Cuban Missile Crisis*, 1971; revised with Zelikow 1999) applied three analytical lenses to the Cuban Missile Crisis.
 
 ### Model I: Rational Actor

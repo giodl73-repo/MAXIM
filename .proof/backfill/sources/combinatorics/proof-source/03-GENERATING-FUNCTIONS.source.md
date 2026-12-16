@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-GENERATING-FUNCTIONS.md or promote .proof/backfill/sources/combinatorics/proof-source/03-GENERATING-FUNCTIONS.source.md after review"
 proof_original: "03-GENERATING-FUNCTIONS.md"
+proof_repair_command: "proof backfill 03-GENERATING-FUNCTIONS.md --output-source .proof/backfill/sources/combinatorics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -103,6 +106,8 @@ the EGF product rule carries that binomial coefficient.
 ---
 
 ## Layer 2 — The Operations Dictionary (OGF)
+
+In a product of ordinary generating functions, the coefficient of degree n sums products of coefficients whose degrees add to n [@stanleyEnumerative].
 
 Master this table and most recurrences solve themselves. Let `A(x) = Σ a_n x^n`.
 

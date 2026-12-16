@@ -56,6 +56,8 @@ decompositional (treewidth) — unified at the bottom by the graph-minors theory
 
 ## Euler's Formula — The Backbone of Planar Graphs
 
+For a connected plane graph, Euler’s formula counts the unbounded region as a face alongside the bounded regions [@mitCountingText, planar graphs].
+
 For any **connected planar** graph drawn without crossings, with V vertices, E
 edges, and F faces (regions, including the unbounded outer one):
 

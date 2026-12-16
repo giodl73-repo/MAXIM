@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 22-COMPILERS.md or promote .proof/backfill/sources/computing-software/proof-source/22-COMPILERS.source.md after review"
 proof_original: "22-COMPILERS.md"
+proof_repair_command: "proof backfill 22-COMPILERS.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 22 — Compilers & Interpreters in Modern Systems
 
 ## The Frame
+
+A compiler parser can turn a sequence of tokens into an abstract syntax tree that represents the program's structure [@computing-source-22].
 
 Lexing and parsing are covered in 21-AUTOMATA. This guide picks up after the AST exists and focuses on what modern compilers do with it: IR design, SSA form, optimization passes, code generation, and the JIT/AOT spectrum. Then it maps these concepts to the specific compilers you interact with daily — TypeScript, V8, LLVM, esbuild, the Rust compiler.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-QUANTUM-ML.md or promote .proof/backfill/sources/quantum-computing/proof-source/09-QUANTUM-ML.source.md after review"
 proof_original: "09-QUANTUM-ML.md"
+proof_repair_command: "proof backfill 09-QUANTUM-ML.md --output-source .proof/backfill/sources/quantum-computing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Quantum Machine Learning — Honest Assessment
 
 ## Big Picture: Hype vs Reality
+
+Access to training data can let a classical model learn some prediction tasks that would otherwise appear to favor a quantum model [@quantum-computing-source-09].
 
 ```
 

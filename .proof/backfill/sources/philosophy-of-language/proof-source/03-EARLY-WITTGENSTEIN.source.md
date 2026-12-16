@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-EARLY-WITTGENSTEIN.md or promote .proof/backfill/sources/philosophy-of-language/proof-source/03-EARLY-WITTGENSTEIN.source.md after review"
 proof_original: "03-EARLY-WITTGENSTEIN.md"
+proof_repair_command: "proof backfill 03-EARLY-WITTGENSTEIN.md --output-source .proof/backfill/sources/philosophy-of-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ The central claim: language can express what is the case (facts about the world)
 ---
 
 ## The Picture Theory of Meaning
+
+In the *Tractatus*, a proposition can represent a possible state of affairs because it shares a logical form with what it depicts [@phillang-sep-wittgenstein].
 
 The core of the Tractatus. A proposition is a picture of a possible state of affairs.
 

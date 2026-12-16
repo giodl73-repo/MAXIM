@@ -326,6 +326,8 @@ New Materialism and Actor-Network Theory describe exactly the dynamics of distri
 
 ## Global Intellectual History
 
+The global turn asks how intellectual histories framed around Europe change when scholars examine connections, exchanges, and comparisons across regions [@cambridge-intellectual-global-turn].
+
 ```
   GLOBAL INTELLECTUAL HISTORY (2000s-present):
 

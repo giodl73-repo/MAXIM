@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/animal-phylogeny/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/animal-phylogeny/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Animal Phylogeny — Overview & Tree of Life
 
 ## The Big Picture
+
+An animal phylogeny is a hypothesis about shared ancestry. Researchers
+compare evidence from anatomy, development, and molecular data when inferring
+where lineages branch [@openstaxAnimalPhylogeny].
 
 ```
 DOMAINS OF LIFE:

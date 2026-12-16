@@ -4,7 +4,7 @@
   "registry_id": "maxim-statistics-applied-source-corpus",
   "fletches": [
     {
-      "id": "maxim.statistics-applied.source-corpus.pebble",
+      "id": "maxim.statistics-applied.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,62 @@
       ],
       "edges": [
         {
-          "to": "maxim-statistics-applied-source-corpus",
+          "to": "maxim.statistics-applied.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-statistics-applied-source-corpus.json",
             "module": "statistics-applied",
+            "guide": "statistics-applied/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistics-applied.experimental-design.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistics-applied",
+            "guide": "statistics-applied/01-EXPERIMENTAL-DESIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistics-applied.ab-testing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistics-applied",
+            "guide": "statistics-applied/02-AB-TESTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistics-applied.quasi-experimental.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistics-applied",
+            "guide": "statistics-applied/03-QUASI-EXPERIMENTAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistics-applied.bayesian-practice.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistics-applied",
+            "guide": "statistics-applied/04-BAYESIAN-PRACTICE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistics-applied.reliability-spc.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistics-applied",
+            "guide": "statistics-applied/05-RELIABILITY-SPC.md",
             "custody": "partial"
           }
         }
@@ -35,14 +85,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "statistics-applied",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +108,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
+          "to": "maxim.statistics-applied.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistics-applied",
             "guide": "statistics-applied/00-OVERVIEW.md",
@@ -91,7 +142,7 @@
       }
     },
     {
-      "id": "maxim.statistics-applied.overview.pebble",
+      "id": "maxim.statistics-applied.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +152,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.overview.view",
+          "to": "maxim.statistics-applied.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistics-applied",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistics-applied-overview.json",
-            "module": "statistics-applied",
+            "guide": "statistics-applied/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +168,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistics-applied-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +329,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
+          "to": "maxim.statistics-applied.experimental-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistics-applied",
             "guide": "statistics-applied/01-EXPERIMENTAL-DESIGN.md",
@@ -320,7 +363,7 @@
       }
     },
     {
-      "id": "maxim.statistics-applied.experimental-design.pebble",
+      "id": "maxim.statistics-applied.experimental-design.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +373,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.experimental-design.view",
+          "to": "maxim.statistics-applied.experimental-design.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistics-applied",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistics-applied-experimental-design.json",
-            "module": "statistics-applied",
+            "guide": "statistics-applied/01-EXPERIMENTAL-DESIGN.md",
             "custody": "partial"
           }
         }
@@ -355,13 +389,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistics-applied-experimental-design.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +550,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
+          "to": "maxim.statistics-applied.ab-testing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistics-applied",
             "guide": "statistics-applied/02-AB-TESTING.md",
@@ -549,7 +584,7 @@
       }
     },
     {
-      "id": "maxim.statistics-applied.ab-testing.pebble",
+      "id": "maxim.statistics-applied.ab-testing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +594,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.ab-testing.view",
+          "to": "maxim.statistics-applied.ab-testing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistics-applied",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistics-applied-ab-testing.json",
-            "module": "statistics-applied",
+            "guide": "statistics-applied/02-AB-TESTING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +610,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistics-applied-ab-testing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +771,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
+          "to": "maxim.statistics-applied.quasi-experimental.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistics-applied",
             "guide": "statistics-applied/03-QUASI-EXPERIMENTAL.md",
@@ -778,7 +805,7 @@
       }
     },
     {
-      "id": "maxim.statistics-applied.quasi-experimental.pebble",
+      "id": "maxim.statistics-applied.quasi-experimental.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +815,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.quasi-experimental.view",
+          "to": "maxim.statistics-applied.quasi-experimental.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistics-applied",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistics-applied-quasi-experimental.json",
-            "module": "statistics-applied",
+            "guide": "statistics-applied/03-QUASI-EXPERIMENTAL.md",
             "custody": "partial"
           }
         }
@@ -813,13 +831,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistics-applied-quasi-experimental.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +992,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
+          "to": "maxim.statistics-applied.bayesian-practice.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistics-applied",
             "guide": "statistics-applied/04-BAYESIAN-PRACTICE.md",
@@ -1007,7 +1026,7 @@
       }
     },
     {
-      "id": "maxim.statistics-applied.bayesian-practice.pebble",
+      "id": "maxim.statistics-applied.bayesian-practice.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1036,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.bayesian-practice.view",
+          "to": "maxim.statistics-applied.bayesian-practice.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistics-applied",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistics-applied-bayesian-practice.json",
-            "module": "statistics-applied",
+            "guide": "statistics-applied/04-BAYESIAN-PRACTICE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1052,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistics-applied-bayesian-practice.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1213,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
+          "to": "maxim.statistics-applied.reliability-spc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistics-applied",
             "guide": "statistics-applied/05-RELIABILITY-SPC.md",
@@ -1236,7 +1247,7 @@
       }
     },
     {
-      "id": "maxim.statistics-applied.reliability-spc.pebble",
+      "id": "maxim.statistics-applied.reliability-spc.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1257,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistics-applied.reliability-spc.view",
+          "to": "maxim.statistics-applied.reliability-spc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistics-applied",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistics-applied.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistics-applied-reliability-spc.json",
-            "module": "statistics-applied",
+            "guide": "statistics-applied/05-RELIABILITY-SPC.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1273,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistics-applied-reliability-spc.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -188,6 +188,8 @@ supp(σᵢ*) is a pure best response to σ*₋ᵢ.
 
 ## Nash Equilibrium
 
+A Nash equilibrium rules out profitable unilateral deviations while the other players keep their strategies fixed. Every finite game has an equilibrium in mixed strategies, though it may have no equilibrium in pure strategies [@osborneRubinsteinGameTheory, chs. 2–3].
+
 ### Definition
 
 A **Nash Equilibrium** is a strategy profile σ* ∈ Δ(S₁) × ... × Δ(Sₙ) such that:

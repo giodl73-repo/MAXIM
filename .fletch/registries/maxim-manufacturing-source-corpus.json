@@ -4,7 +4,7 @@
   "registry_id": "maxim-manufacturing-source-corpus",
   "fletches": [
     {
-      "id": "maxim.manufacturing.source-corpus.pebble",
+      "id": "maxim.manufacturing.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-manufacturing-source-corpus",
+          "to": "maxim.manufacturing.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-source-corpus.json",
             "module": "manufacturing",
+            "guide": "manufacturing/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.manufacturing.gdt-tolerancing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "manufacturing",
+            "guide": "manufacturing/01-GDT-TOLERANCING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.manufacturing.machining.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "manufacturing",
+            "guide": "manufacturing/02-MACHINING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.manufacturing.cnc-cam.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "manufacturing",
+            "guide": "manufacturing/03-CNC-CAM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.manufacturing.additive.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "manufacturing",
+            "guide": "manufacturing/04-ADDITIVE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.manufacturing.casting-forming.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "manufacturing",
+            "guide": "manufacturing/05-CASTING-FORMING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.manufacturing.joining.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "manufacturing",
+            "guide": "manufacturing/06-JOINING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.manufacturing.lean-tps.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "manufacturing",
+            "guide": "manufacturing/07-LEAN-TPS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.manufacturing.quality.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "manufacturing",
+            "guide": "manufacturing/08-QUALITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.manufacturing.industry-40.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "manufacturing",
+            "guide": "manufacturing/09-INDUSTRY-40.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "manufacturing",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.source-corpus.pebble",
+          "to": "maxim.manufacturing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "manufacturing",
             "guide": "manufacturing/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.manufacturing.overview.pebble",
+      "id": "maxim.manufacturing.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.overview.view",
+          "to": "maxim.manufacturing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-overview.json",
-            "module": "manufacturing",
+            "guide": "manufacturing/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-manufacturing-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.source-corpus.pebble",
+          "to": "maxim.manufacturing.gdt-tolerancing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "manufacturing",
             "guide": "manufacturing/01-GDT-TOLERANCING.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.manufacturing.gdt-tolerancing.pebble",
+      "id": "maxim.manufacturing.gdt-tolerancing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.gdt-tolerancing.view",
+          "to": "maxim.manufacturing.gdt-tolerancing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-gdt-tolerancing.json",
-            "module": "manufacturing",
+            "guide": "manufacturing/01-GDT-TOLERANCING.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-manufacturing-gdt-tolerancing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.source-corpus.pebble",
+          "to": "maxim.manufacturing.machining.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "manufacturing",
             "guide": "manufacturing/02-MACHINING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.manufacturing.machining.pebble",
+      "id": "maxim.manufacturing.machining.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.machining.view",
+          "to": "maxim.manufacturing.machining.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-machining.json",
-            "module": "manufacturing",
+            "guide": "manufacturing/02-MACHINING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-manufacturing-machining.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.source-corpus.pebble",
+          "to": "maxim.manufacturing.cnc-cam.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "manufacturing",
             "guide": "manufacturing/03-CNC-CAM.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.manufacturing.cnc-cam.pebble",
+      "id": "maxim.manufacturing.cnc-cam.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.cnc-cam.view",
+          "to": "maxim.manufacturing.cnc-cam.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-cnc-cam.json",
-            "module": "manufacturing",
+            "guide": "manufacturing/03-CNC-CAM.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-manufacturing-cnc-cam.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.source-corpus.pebble",
+          "to": "maxim.manufacturing.additive.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "manufacturing",
             "guide": "manufacturing/04-ADDITIVE.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.manufacturing.additive.pebble",
+      "id": "maxim.manufacturing.additive.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.additive.view",
+          "to": "maxim.manufacturing.additive.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-additive.json",
-            "module": "manufacturing",
+            "guide": "manufacturing/04-ADDITIVE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-manufacturing-additive.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.source-corpus.pebble",
+          "to": "maxim.manufacturing.casting-forming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "manufacturing",
             "guide": "manufacturing/05-CASTING-FORMING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.manufacturing.casting-forming.pebble",
+      "id": "maxim.manufacturing.casting-forming.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.casting-forming.view",
+          "to": "maxim.manufacturing.casting-forming.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-casting-forming.json",
-            "module": "manufacturing",
+            "guide": "manufacturing/05-CASTING-FORMING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-manufacturing-casting-forming.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.source-corpus.pebble",
+          "to": "maxim.manufacturing.joining.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "manufacturing",
             "guide": "manufacturing/06-JOINING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.manufacturing.joining.pebble",
+      "id": "maxim.manufacturing.joining.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.joining.view",
+          "to": "maxim.manufacturing.joining.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-joining.json",
-            "module": "manufacturing",
+            "guide": "manufacturing/06-JOINING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-manufacturing-joining.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.source-corpus.pebble",
+          "to": "maxim.manufacturing.lean-tps.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "manufacturing",
             "guide": "manufacturing/07-LEAN-TPS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.manufacturing.lean-tps.pebble",
+      "id": "maxim.manufacturing.lean-tps.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.lean-tps.view",
+          "to": "maxim.manufacturing.lean-tps.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-lean-tps.json",
-            "module": "manufacturing",
+            "guide": "manufacturing/07-LEAN-TPS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-manufacturing-lean-tps.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.source-corpus.pebble",
+          "to": "maxim.manufacturing.quality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "manufacturing",
             "guide": "manufacturing/08-QUALITY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.manufacturing.quality.pebble",
+      "id": "maxim.manufacturing.quality.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.quality.view",
+          "to": "maxim.manufacturing.quality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-quality.json",
-            "module": "manufacturing",
+            "guide": "manufacturing/08-QUALITY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-manufacturing-quality.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.source-corpus.pebble",
+          "to": "maxim.manufacturing.industry-40.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "manufacturing",
             "guide": "manufacturing/09-INDUSTRY-40.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.manufacturing.industry-40.pebble",
+      "id": "maxim.manufacturing.industry-40.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.manufacturing.industry-40.view",
+          "to": "maxim.manufacturing.industry-40.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "manufacturing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.manufacturing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-manufacturing-industry-40.json",
-            "module": "manufacturing",
+            "guide": "manufacturing/09-INDUSTRY-40.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-manufacturing-industry-40.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

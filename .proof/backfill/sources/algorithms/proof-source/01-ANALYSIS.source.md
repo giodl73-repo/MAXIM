@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANALYSIS.md or promote .proof/backfill/sources/algorithms/proof-source/01-ANALYSIS.source.md after review"
 proof_original: "01-ANALYSIS.md"
+proof_repair_command: "proof backfill 01-ANALYSIS.md --output-source .proof/backfill/sources/algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,11 @@ guarantee you actually need, then use the technique in its column.
 ---
 
 ## Layer 1: Asymptotic Notation, Used Precisely
+
+Big-O is an upper bound on a function's growth. Worst-case analysis first
+defines a cost function by taking the maximum over inputs of a given size.
+Big-O can then describe that function or another cost measure
+[@mitIntroAlgorithms, Lecture 1].
 
 A one-screen refresher only to fix *usage*, since the common errors are about
 which symbol to use, not what they mean.

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Flatworms and annelids both belong to lophotrochozoan lineages. Annelids have
+repeated body segments, one reason the everyday label 'worm' is too broad to
+describe a single body plan [@openstaxInvertebratesSummary, §§28.3–28.4].
+
 ```
 LOPHOTROCHOZOA — defined by two synapomorphies:
   Trochophore larva (shared by many members)

@@ -4,7 +4,7 @@
   "registry_id": "maxim-psychology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.psychology.source-corpus.pebble",
+      "id": "maxim.psychology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,72 @@
       ],
       "edges": [
         {
-          "to": "maxim-psychology-source-corpus",
+          "to": "maxim.psychology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-psychology-source-corpus.json",
             "module": "psychology",
+            "guide": "psychology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.psychology.social-psychology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "psychology",
+            "guide": "psychology/01-SOCIAL-PSYCHOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.psychology.personality.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "psychology",
+            "guide": "psychology/02-PERSONALITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.psychology.clinical.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "psychology",
+            "guide": "psychology/03-CLINICAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.psychology.organizational.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "psychology",
+            "guide": "psychology/04-ORGANIZATIONAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.psychology.persuasion-influence.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "psychology",
+            "guide": "psychology/05-PERSUASION-INFLUENCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.psychology.health-stress.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "psychology",
+            "guide": "psychology/06-HEALTH-STRESS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +95,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "psychology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +118,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.source-corpus.pebble",
+          "to": "maxim.psychology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "psychology",
             "guide": "psychology/00-OVERVIEW.md",
@@ -91,7 +152,7 @@
       }
     },
     {
-      "id": "maxim.psychology.overview.pebble",
+      "id": "maxim.psychology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +162,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.overview.view",
+          "to": "maxim.psychology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "psychology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.psychology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-psychology-overview.json",
-            "module": "psychology",
+            "guide": "psychology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +178,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-psychology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +339,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.source-corpus.pebble",
+          "to": "maxim.psychology.social-psychology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "psychology",
             "guide": "psychology/01-SOCIAL-PSYCHOLOGY.md",
@@ -320,7 +373,7 @@
       }
     },
     {
-      "id": "maxim.psychology.social-psychology.pebble",
+      "id": "maxim.psychology.social-psychology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +383,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.social-psychology.view",
+          "to": "maxim.psychology.social-psychology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "psychology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.psychology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-psychology-social-psychology.json",
-            "module": "psychology",
+            "guide": "psychology/01-SOCIAL-PSYCHOLOGY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +399,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-psychology-social-psychology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +560,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.source-corpus.pebble",
+          "to": "maxim.psychology.personality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "psychology",
             "guide": "psychology/02-PERSONALITY.md",
@@ -549,7 +594,7 @@
       }
     },
     {
-      "id": "maxim.psychology.personality.pebble",
+      "id": "maxim.psychology.personality.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +604,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.personality.view",
+          "to": "maxim.psychology.personality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "psychology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.psychology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-psychology-personality.json",
-            "module": "psychology",
+            "guide": "psychology/02-PERSONALITY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +620,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-psychology-personality.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +781,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.source-corpus.pebble",
+          "to": "maxim.psychology.clinical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "psychology",
             "guide": "psychology/03-CLINICAL.md",
@@ -778,7 +815,7 @@
       }
     },
     {
-      "id": "maxim.psychology.clinical.pebble",
+      "id": "maxim.psychology.clinical.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +825,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.clinical.view",
+          "to": "maxim.psychology.clinical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "psychology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.psychology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-psychology-clinical.json",
-            "module": "psychology",
+            "guide": "psychology/03-CLINICAL.md",
             "custody": "partial"
           }
         }
@@ -813,13 +841,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-psychology-clinical.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1002,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.source-corpus.pebble",
+          "to": "maxim.psychology.organizational.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "psychology",
             "guide": "psychology/04-ORGANIZATIONAL.md",
@@ -1007,7 +1036,7 @@
       }
     },
     {
-      "id": "maxim.psychology.organizational.pebble",
+      "id": "maxim.psychology.organizational.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1046,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.organizational.view",
+          "to": "maxim.psychology.organizational.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "psychology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.psychology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-psychology-organizational.json",
-            "module": "psychology",
+            "guide": "psychology/04-ORGANIZATIONAL.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1062,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-psychology-organizational.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1223,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.source-corpus.pebble",
+          "to": "maxim.psychology.persuasion-influence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "psychology",
             "guide": "psychology/05-PERSUASION-INFLUENCE.md",
@@ -1236,7 +1257,7 @@
       }
     },
     {
-      "id": "maxim.psychology.persuasion-influence.pebble",
+      "id": "maxim.psychology.persuasion-influence.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1267,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.persuasion-influence.view",
+          "to": "maxim.psychology.persuasion-influence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "psychology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.psychology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-psychology-persuasion-influence.json",
-            "module": "psychology",
+            "guide": "psychology/05-PERSUASION-INFLUENCE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1283,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-psychology-persuasion-influence.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1444,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.source-corpus.pebble",
+          "to": "maxim.psychology.health-stress.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "psychology",
             "guide": "psychology/06-HEALTH-STRESS.md",
@@ -1465,7 +1478,7 @@
       }
     },
     {
-      "id": "maxim.psychology.health-stress.pebble",
+      "id": "maxim.psychology.health-stress.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1488,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.psychology.health-stress.view",
+          "to": "maxim.psychology.health-stress.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "psychology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.psychology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-psychology-health-stress.json",
-            "module": "psychology",
+            "guide": "psychology/06-HEALTH-STRESS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1504,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-psychology-health-stress.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

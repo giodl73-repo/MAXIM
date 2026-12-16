@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-RHETORIC-COMPOSITION.md or promote .proof/backfill/sources/rhetoric/proof-source/09-RHETORIC-COMPOSITION.source.md after review"
 proof_original: "09-RHETORIC-COMPOSITION.md"
+proof_repair_command: "proof backfill 09-RHETORIC-COMPOSITION.md --output-source .proof/backfill/sources/rhetoric/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Rhetoric and Composition
 
 ## The Big Picture
+
+A rhetorical situation includes an author, an audience, a purpose, a text, and a setting [@rhetoric-source-09].
 
 Rhetoric and Composition (Rhet/Comp) is the academic field concerned with the teaching and theory of writing. It emerged as a distinct discipline in the late 19th century when universities began offering composition courses, and developed a theoretical framework in the 20th century through the influence of cognitive science, linguistics, and rhetorical theory. For a VP-level reader, the practical payoffs are in sentence-level style, writing process theory, and genre awareness — understanding not just *what* to write but *how* the writing decisions affect the reader.
 

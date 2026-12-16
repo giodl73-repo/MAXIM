@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A momentum-space renormalization step removes short-wavelength modes to obtain an effective description at longer distances [@statistical-mechanics-source-06].
+
 Near a critical point, the correlation length ξ diverges — the system has structure on all
 length scales simultaneously. Ordinary perturbation theory in a small parameter breaks down.
 The renormalization group (RG), developed by Wilson (1971), handles this by asking: how does

@@ -64,6 +64,8 @@ cryptographic primitives it composes — ECDHE, AES-GCM, signatures — are prov
 
 ## The Hybrid Model: Why Two Kinds of Crypto
 
+TLS 1.3 derives symmetric traffic keys during the handshake and uses authenticated encryption to protect application records [@net-rfc8446].
+
 ```
    ASYMMETRIC (public-key)              SYMMETRIC
    =======================              =========
@@ -148,22 +150,17 @@ A **certificate** is a signed statement binding a **public key** to an
 do I know this ECDHE public key belongs to the *real* example.com and not an
 impostor who hijacked my route?"
 
-```
-   AN X.509 CERTIFICATE (the essentials):
-   +-----------------------------------------------+
-   | Subject:        example.com                   |  who it's for
-   | SAN:            example.com, www.example.com  |  Subject Alt Names
-   | Public Key:     <the server's public key>     |  the bound key
-   | Issuer:         "R3" (an intermediate CA)     |  who vouches
-   | Validity:       notBefore .. notAfter         |  expiry window
-   | Serial / Ext:   key usage, CT, OCSP info...   |
-   |-----------------------------------------------|
-   | SIGNATURE by the Issuer's private key         |  <- the trust glue
-   +-----------------------------------------------+
+| Certificate field | Purpose |
+| --- | --- |
+| Subject | Identifies the certificate subject |
+| Subject Alternative Name | Lists names such as `example.com` and `www.example.com` |
+| Public key | Binds a public key to the certificate |
+| Issuer | Identifies the signing authority |
+| Validity | Gives the start and end of the validity interval |
+| Serial number and extensions | Identify the certificate and carry additional constraints |
+| Signature | Authenticates the certificate as signed by its issuer |
 
-   NOTE: modern validation uses the SAN field, NOT the old Subject CN,
-   to match the hostname.
-```
+Modern TLS hostname verification uses the Subject Alternative Name extension.
 
 The certificate is worthless on its own — anyone can generate one claiming to be
 example.com. Its value comes entirely from **who signed it**, and that signature

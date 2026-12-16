@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ORG-DESIGN.md or promote .proof/backfill/sources/organizational-behavior/proof-source/04-ORG-DESIGN.source.md after review"
 proof_original: "04-ORG-DESIGN.md"
+proof_repair_command: "proof backfill 04-ORG-DESIGN.md --output-source .proof/backfill/sources/organizational-behavior/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ Adhocracy                   High (expert)  Low              Low (mutual adjustme
 ---
 
 ## Mintzberg's Organizational Configurations
+
+Mintzberg’s five configurations include the simple structure, machine bureaucracy, professional bureaucracy, divisionalized form, and adhocracy [@ob-mintzberg-structure].
 
 ```
 MINTZBERG'S FIVE (PLUS TWO) CONFIGURATIONS

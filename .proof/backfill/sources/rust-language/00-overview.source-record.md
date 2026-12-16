@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/00-overview.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/00-overview.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:00-overview]
 concepts: [rust, language overview, ownership, traits, reading paths]
 root_concepts: [rust]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 263,
+      "line": 265,
       "heading_context": "## Grid in Web Layout",
       "confidence": "candidate",
       "text": "PRINT -> WEB TRANSLATION\n------------------------\n\nPrint: fixed page; absolute units (mm, pt)\nWeb:   fluid viewport; relative units (%, vw, rem)\n\nEARLY WEB (1990s-2000s): No real grid\n  Tables used for layout (hack)\n  Fixed-width (760px for 800px monitors)\n\nWEB FRAMEWORKS (2010s):\n  Bootstrap, Foundation -> 12-column fluid grid\n  960.gs -> 12/16/24 column grid systems\n\nMODERN CSS GRID (2017+):\n  grid-template-columns: repeat(12, 1fr)\n  gap: 1.5rem\n\n  .hero { grid-column: 1 / -1; }    /* full width */\n  .main { grid-column: 1 / 9; }     /* 8 of 12 cols */\n  .sidebar { grid-column: 9 / 13; } /* 4 of 12 cols */\n\nRESPONSIVE GRID:\n  Columns collapse at breakpoints:\n  Desktop: 12 cols\n  Tablet:  8 cols (or same 12 narrower)\n  Mobile:  4 cols (or stack to 1)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 299,
+      "line": 301,
       "heading_context": "## Layout Composition Principles",
       "confidence": "candidate",
       "text": "VISUAL HIERARCHY\n  Size + weight + color + position = reading order\n  Reader enters at largest/most prominent element\n  Moves to next in hierarchy\n  Designer controls this sequence\n\n  +----HEADLINE----+\n  |  (primary)     |\n  +----------------+\n  SUBHEAD (secondary, smaller)\n  Body text (tertiary, smallest)\n  Caption (quaternary, smallest + different weight)\n\nENTRY POINT\n  Every layout needs one dominant element.\n  Swiss posters: one large photograph or abstract form.\n  Magazine cover: one face, one dominant headline.\n  Web homepage: one value proposition headline.\n\nVISUAL FLOW\n  Z-pattern (scanning): Top-left -> top-right -> bottom-left -> bottom-right\n  F-pattern (reading): Top line -> left side scan -> bottom\n  Both observed in eye-tracking studies.\n  Design either accommodates or deliberately subverts these.\n\nPROPORTION: THE GOLDEN RATIO\n  phi = 1.618\n  Rectangle: short side x phi = long side\n  Used in margin proportions, image sizing, layout division\n  Not mandatory, not magic -- but produces pleasing proportions\n  because it appears throughout natural systems.",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 337,
+      "line": 339,
       "heading_context": "## White Space as a Design Element",
       "confidence": "candidate",
       "text": "PASSIVE WHITE SPACE        ACTIVE WHITE SPACE\n-------------------        ------------------\nUnintentional gaps         Deliberately placed breathing room\nHappens when layout        Used to isolate elements, create\nisn't filled deliberately  emphasis, signal premium quality\n\nSIGNAL VALUE:\n  Dense layout -> lots of information, affordable, busy\n  Open layout  -> few key ideas, premium, calm\n\nMAGAZINE EXAMPLE:\n  Consumer magazine: dense columns, small margins, many ads\n  Luxury magazine (Vogue, Wallpaper): large white space,\n  single image per spread, big margins = quality signal\n\n  White space is expensive (fewer words per page =\n  more pages = more paper cost). Therefore it signals\n  the publisher values quality over information density.",

@@ -39,9 +39,10 @@
       "partial-differential-equations/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-partial-differential-equations-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-partial-differential-equations-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-partial-differential-equations-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-partial-differential-equations-source-corpus.mdport.json",
+    "mdport_pack_sections": 175,
     "guide_packs": [
       ".mdport/packs/maxim-partial-differential-equations-overview.mdport.json",
       ".mdport/packs/maxim-partial-differential-equations-classification.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-partial-differential-equations-variational-weak.mdport.json",
       ".mdport/packs/maxim-partial-differential-equations-numerical-pdes.mdport.json"
     ],
+    "guide_pack_sections": {
+      "partial-differential-equations/00-OVERVIEW.md": 15,
+      "partial-differential-equations/01-CLASSIFICATION.md": 19,
+      "partial-differential-equations/02-FIRST-ORDER.md": 15,
+      "partial-differential-equations/03-WAVE-EQUATION.md": 18,
+      "partial-differential-equations/04-HEAT-EQUATION.md": 15,
+      "partial-differential-equations/05-LAPLACE-POISSON.md": 17,
+      "partial-differential-equations/06-FOURIER-METHODS.md": 19,
+      "partial-differential-equations/07-GREENS-FUNCTIONS.md": 18,
+      "partial-differential-equations/08-VARIATIONAL-WEAK.md": 15,
+      "partial-differential-equations/09-NUMERICAL-PDES.md": 24
+    },
     "fletch_registry": ".fletch/registries/maxim-partial-differential-equations-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

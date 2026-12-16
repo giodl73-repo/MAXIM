@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-MULTIMODAL.md or promote .proof/backfill/sources/ai-engineering/proof-source/07-MULTIMODAL.source.md after review"
 proof_original: "07-MULTIMODAL.md"
+proof_repair_command: "proof backfill 07-MULTIMODAL.md --output-source .proof/backfill/sources/ai-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ updated: null
 ## Vision-Language Models
 
 ### CLIP — Contrastive Pretraining
+
+CLIP trains image and text encoders on paired examples. For zero-shot classification, text prompts describe candidate labels and the image embedding is compared with the label embeddings [@radford2021clip, §§2.3, 3.1].
 
 ```
   CLIP (Radford et al., OpenAI 2021) — The Foundation

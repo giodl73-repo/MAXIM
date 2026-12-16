@@ -4,7 +4,7 @@
   "registry_id": "maxim-journalism-source-corpus",
   "fletches": [
     {
-      "id": "maxim.journalism.source-corpus.pebble",
+      "id": "maxim.journalism.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-journalism-source-corpus",
+          "to": "maxim.journalism.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-source-corpus.json",
             "module": "journalism",
+            "guide": "journalism/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.journalism.history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "journalism",
+            "guide": "journalism/01-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.journalism.news-gathering.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "journalism",
+            "guide": "journalism/02-NEWS-GATHERING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.journalism.reporting-writing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "journalism",
+            "guide": "journalism/03-REPORTING-WRITING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.journalism.editorial-standards.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "journalism",
+            "guide": "journalism/04-EDITORIAL-STANDARDS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.journalism.investigative.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "journalism",
+            "guide": "journalism/05-INVESTIGATIVE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.journalism.press-freedom.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "journalism",
+            "guide": "journalism/06-PRESS-FREEDOM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.journalism.photojournalism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "journalism",
+            "guide": "journalism/07-PHOTOJOURNALISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.journalism.broadcast.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "journalism",
+            "guide": "journalism/08-BROADCAST.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.journalism.digital-journalism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "journalism",
+            "guide": "journalism/09-DIGITAL-JOURNALISM.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "journalism",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.source-corpus.pebble",
+          "to": "maxim.journalism.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "journalism",
             "guide": "journalism/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.journalism.overview.pebble",
+      "id": "maxim.journalism.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.overview.view",
+          "to": "maxim.journalism.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "journalism",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.journalism.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-overview.json",
-            "module": "journalism",
+            "guide": "journalism/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-journalism-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.source-corpus.pebble",
+          "to": "maxim.journalism.history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "journalism",
             "guide": "journalism/01-HISTORY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.journalism.history.pebble",
+      "id": "maxim.journalism.history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.history.view",
+          "to": "maxim.journalism.history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "journalism",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.journalism.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-history.json",
-            "module": "journalism",
+            "guide": "journalism/01-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-journalism-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.source-corpus.pebble",
+          "to": "maxim.journalism.news-gathering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "journalism",
             "guide": "journalism/02-NEWS-GATHERING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.journalism.news-gathering.pebble",
+      "id": "maxim.journalism.news-gathering.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.news-gathering.view",
+          "to": "maxim.journalism.news-gathering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "journalism",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.journalism.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-news-gathering.json",
-            "module": "journalism",
+            "guide": "journalism/02-NEWS-GATHERING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-journalism-news-gathering.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.source-corpus.pebble",
+          "to": "maxim.journalism.reporting-writing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "journalism",
             "guide": "journalism/03-REPORTING-WRITING.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.journalism.reporting-writing.pebble",
+      "id": "maxim.journalism.reporting-writing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.reporting-writing.view",
+          "to": "maxim.journalism.reporting-writing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "journalism",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.journalism.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-reporting-writing.json",
-            "module": "journalism",
+            "guide": "journalism/03-REPORTING-WRITING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-journalism-reporting-writing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.source-corpus.pebble",
+          "to": "maxim.journalism.editorial-standards.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "journalism",
             "guide": "journalism/04-EDITORIAL-STANDARDS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.journalism.editorial-standards.pebble",
+      "id": "maxim.journalism.editorial-standards.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.editorial-standards.view",
+          "to": "maxim.journalism.editorial-standards.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "journalism",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.journalism.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-editorial-standards.json",
-            "module": "journalism",
+            "guide": "journalism/04-EDITORIAL-STANDARDS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-journalism-editorial-standards.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.source-corpus.pebble",
+          "to": "maxim.journalism.investigative.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "journalism",
             "guide": "journalism/05-INVESTIGATIVE.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.journalism.investigative.pebble",
+      "id": "maxim.journalism.investigative.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.investigative.view",
+          "to": "maxim.journalism.investigative.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "journalism",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.journalism.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-investigative.json",
-            "module": "journalism",
+            "guide": "journalism/05-INVESTIGATIVE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-journalism-investigative.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.source-corpus.pebble",
+          "to": "maxim.journalism.press-freedom.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "journalism",
             "guide": "journalism/06-PRESS-FREEDOM.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.journalism.press-freedom.pebble",
+      "id": "maxim.journalism.press-freedom.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.press-freedom.view",
+          "to": "maxim.journalism.press-freedom.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "journalism",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.journalism.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-press-freedom.json",
-            "module": "journalism",
+            "guide": "journalism/06-PRESS-FREEDOM.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-journalism-press-freedom.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.source-corpus.pebble",
+          "to": "maxim.journalism.photojournalism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "journalism",
             "guide": "journalism/07-PHOTOJOURNALISM.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.journalism.photojournalism.pebble",
+      "id": "maxim.journalism.photojournalism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.photojournalism.view",
+          "to": "maxim.journalism.photojournalism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "journalism",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.journalism.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-photojournalism.json",
-            "module": "journalism",
+            "guide": "journalism/07-PHOTOJOURNALISM.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-journalism-photojournalism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.source-corpus.pebble",
+          "to": "maxim.journalism.broadcast.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "journalism",
             "guide": "journalism/08-BROADCAST.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.journalism.broadcast.pebble",
+      "id": "maxim.journalism.broadcast.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.broadcast.view",
+          "to": "maxim.journalism.broadcast.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "journalism",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.journalism.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-broadcast.json",
-            "module": "journalism",
+            "guide": "journalism/08-BROADCAST.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-journalism-broadcast.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.source-corpus.pebble",
+          "to": "maxim.journalism.digital-journalism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "journalism",
             "guide": "journalism/09-DIGITAL-JOURNALISM.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.journalism.digital-journalism.pebble",
+      "id": "maxim.journalism.digital-journalism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.journalism.digital-journalism.view",
+          "to": "maxim.journalism.digital-journalism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "journalism",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.journalism.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-journalism-digital-journalism.json",
-            "module": "journalism",
+            "guide": "journalism/09-DIGITAL-JOURNALISM.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-journalism-digital-journalism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

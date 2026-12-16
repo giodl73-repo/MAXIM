@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-COMPUTATIONAL-LINGUISTICS.md or promote .proof/backfill/sources/linguistics/proof-source/09-COMPUTATIONAL-LINGUISTICS.source.md after review"
 proof_original: "09-COMPUTATIONAL-LINGUISTICS.md"
+proof_repair_command: "proof backfill 09-COMPUTATIONAL-LINGUISTICS.md --output-source .proof/backfill/sources/linguistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -135,7 +138,9 @@ CHOMSKY NORMAL FORM:
 
 ### CYK Algorithm — O(n³)
 
-For a grammar in CNF:
+The CKY chart combines analyses of shorter spans into analyses of longer
+ones. The cubic bound in sentence length assumes a fixed grammar in Chomsky
+normal form [@jurafskyMartinSlp3, “Constituency Parsing”].
 
 ```
 CYK ALGORITHM (Cocke-Younger-Kasami):

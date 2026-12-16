@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-BAYESIAN-STATISTICS.md or promote .proof/backfill/sources/probability-statistics/proof-source/06-BAYESIAN-STATISTICS.source.md after review"
 proof_original: "06-BAYESIAN-STATISTICS.md"
+proof_repair_command: "proof backfill 06-BAYESIAN-STATISTICS.md --output-source .proof/backfill/sources/probability-statistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -89,7 +92,10 @@ Bayesian statistics treats parameters as random variables and updates beliefs us
 
 ## Conjugate Priors
 
-A **conjugate prior** is a prior such that the posterior is in the same family.
+A **conjugate prior** yields a posterior in the same family for the specified
+likelihood. With a Beta prior for a shared Bernoulli success probability,
+add the observed success count to the first shape parameter and the failure
+count to the second [@statProofBookBetaBinomial].
 
 ```
   Likelihood        Prior           Posterior

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Sports nutrition recommendations account for the type, amount, and timing of food and fluids in relation to exercise and recovery [@sports-science-source-06].
+
 Sports nutrition is the application of nutritional science to optimize training adaptation and competitive performance. The key insight: fueling strategy is as trainable as any physical quality.
 
 ```

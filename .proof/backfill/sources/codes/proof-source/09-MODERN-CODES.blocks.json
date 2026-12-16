@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 148,
+      "line": 150,
       "heading_context": "### Structure",
       "confidence": "candidate",
       "text": "┌──────────────────────────────────────────────────────────────────┐\n│                    QR CODE ANATOMY                               │\n│                                                                  │\n│  ┌─────┐  . . . . . .  ┌─────┐                                   │\n│  │■■■■■│  . . . . . .  │■■■■■│   FINDER PATTERNS (3 corners)    │\n│  │■   ■│  . . . . . .  │■   ■│   7×7 squares with white border  │\n│  │■ ■ ■│  . . . . . .  │■ ■ ■│   Unique pattern; tells scanner  │\n│  │■   ■│  . . . . . .  │■   ■│   orientation and scale          │\n│  │■■■■■│  . . . . . .  │■■■■■│                                  │\n│  └─────┘  . . . . . .  └─────┘                                  │\n│  . . . . . FORMAT INFO . . . . .   FORMAT INFORMATION STRIP      │\n│  . ■■■■■ . ─────────── . ■■■■■ .  (error level + mask pattern)  │\n│  . . . . . . . . . . . . . . . .                                 │\n│  . . . . . . . . . . . . . . . .  DATA AREA (variable)          │\n│  . . . . . . . . . . . . . . . .                                 │\n│  . . . . ■ . . . . . . . . . . .  ALIGNMENT PATTERN             │\n│  . . . . . . . . . . . . . . . .  (larger QR codes have more)   │\n│  ┌─────┐  . . . . . . . . . . .                                  │\n│  │■■■■■│  . . . . . . . . . . .  TIMING PATTERNS                │\n│  │■   ■│  (alternating ■·■·■ strips for coordinate reference)   │\n│  │■ ■ ■│                                                        │\n│  │■   ■│  ── QUIET ZONE: 4-module white border on all sides     │\n│  │■■■■■│                                                        │\n│  └─────┘                                                        │\n└──────────────────────────────────────────────────────────────────┘",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 178,
+      "line": 180,
       "heading_context": "### Versions and Capacity",
       "confidence": "candidate",
       "text": "Version = size, from 1 (21×21 modules) to 40 (177×177 modules)\n\n┌──────────────────────────────────────────────────────────────┐\n│         QR CODE CAPACITY vs. VERSION                         │\n├─────────┬──────────────┬─────────────────────────────────────┤\n│ Version │  Size        │  Max numeric / alphanumeric / byte  │\n├─────────┼──────────────┼────────────────────────────────────┤\n│    1    │  21×21       │  41 / 25 / 17                      │\n│    3    │  29×29       │  127 / 77 / 53                     │\n│    5    │  37×37       │  277 / 167 / 115                   │\n│   10    │  57×57       │  652 / 395 / 271                   │\n│   20    │  97×97       │  1817 / 1096 / 754                 │\n│   30    │  137×137     │  3057 / 1985 / 1367                │\n│   40    │  177×177     │  7089 / 4296 / 2953                │\n└─────────┴──────────────┴────────────────────────────────────┘",

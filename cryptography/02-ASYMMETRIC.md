@@ -21,6 +21,8 @@ updated: null
 
 ## RSA, Diffie-Hellman, Elliptic Curves, Pairings, KEM-DEM
 
+A digital signature is generated with a private key and verified with its corresponding public key [@cryptography-source-02].
+
 ---
 
 ## Big Picture: Asymmetric Crypto Landscape

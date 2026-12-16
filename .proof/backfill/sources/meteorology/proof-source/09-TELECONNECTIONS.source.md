@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-TELECONNECTIONS.md or promote .proof/backfill/sources/meteorology/proof-source/09-TELECONNECTIONS.source.md after review"
 proof_original: "09-TELECONNECTIONS.md"
+proof_repair_command: "proof backfill 09-TELECONNECTIONS.md --output-source .proof/backfill/sources/meteorology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ Teleconnections are statistical relationships between climate anomalies in geogr
 ---
 
 ## ENSO — El Niño-Southern Oscillation
+
+The Oceanic Niño Index tracks sea-surface temperature anomalies in a region of the tropical Pacific. Diagnosing ENSO conditions also involves looking for a corresponding atmospheric response [@noaaOceanicNinoIndex].
 
 The dominant mode of interannual climate variability. Ocean-atmosphere coupling in the tropical Pacific that modulates global weather on 3–7 year cycles.
 

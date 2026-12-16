@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Stacked nanosheet transistors place multiple horizontal channels inside a gate-all-around structure [@nanotechnology-source-08].
+
 Nanoelectronics tracks the consequence of scaling transistors to single-digit nanometers.
 Classical MOSFET operation breaks down. New device concepts emerge -- some implemented
 commercially (FinFET, GAA), some in research (SET, molecular switches), some enabling

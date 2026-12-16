@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-QUANTITATIVE-HISTORY.md or promote .proof/backfill/sources/social-history/proof-source/04-QUANTITATIVE-HISTORY.source.md after review"
 proof_original: "04-QUANTITATIVE-HISTORY.md"
+proof_repair_command: "proof backfill 04-QUANTITATIVE-HISTORY.md --output-source .proof/backfill/sources/social-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Quantitative and Cliometric History
 
 ## The Big Picture
+
+Cliometrics applies economic theory and quantitative methods to questions about historical change [@social-history-source-04].
 
 Quantitative history applies statistical and econometric methods to historical questions.
 "Cliometrics" (from Clio, the muse of history + metrics) uses formal economic models.

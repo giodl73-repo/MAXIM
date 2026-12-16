@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The Ottoman dynasty takes its name from its founder, Osman Gazi [@historical-geography-source-17].
+
 ```
 OTTOMAN SPATIAL EXPANSION — FROM BEYLIK TO THREE-CONTINENT EMPIRE
 ===================================================================

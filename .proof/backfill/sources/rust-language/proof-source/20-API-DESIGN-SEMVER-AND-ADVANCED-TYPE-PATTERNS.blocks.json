@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 98,
+      "line": 100,
       "heading_context": "## The Newtype Pattern",
       "confidence": "candidate",
       "text": "#[derive(Debug)]\npub struct InvalidEmail;\n\npub struct Email(String);                 // cannot be confused with a raw String\n\nimpl Email {\n    pub fn parse(s: &str) -> Result<Self, InvalidEmail> {\n        let Some((local, domain)) = s.split_once('@') else {\n            return Err(InvalidEmail);\n        };\n        if !local.is_empty() && !domain.is_empty() && !domain.contains('@') {\n            Ok(Email(s.to_owned()))\n        } else {\n            Err(InvalidEmail)\n        }\n    }\n}\n// `Email` guarantees this narrow invariant: exactly one '@', with nonempty sides.\n// RFC syntax, normalization, and deliverability require a stronger policy.",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 140,
+      "line": 142,
       "heading_context": "## Typestate: Encode State in the Type",
       "confidence": "candidate",
       "text": "struct Open; struct Closed;\nstruct Connection<S> { sock: TcpStream, _state: std::marker::PhantomData<S> }\n\nimpl Connection<Closed> {\n    fn open(self) -> Connection<Open> { /* ... */ }\n}\nimpl Connection<Open> {\n    fn send(&mut self, data: &[u8]) { /* only callable when Open */ }\n    fn close(self) -> Connection<Closed> { /* ... */ }\n}\n// conn.send(..) on a Closed connection -> does not compile",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 165,
+      "line": 167,
       "heading_context": "## Sealed Traits",
       "confidence": "candidate",
       "text": "mod private { pub trait Sealed {} }\npub trait Format: private::Sealed {        // downstream can call, cannot impl\n    fn render(&self) -> String;\n}\nimpl private::Sealed for Json {}\nimpl Format for Json { fn render(&self) -> String { /* ... */ } }",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "chart_like",
-      "line": 191,
+      "line": 193,
       "heading_context": "### HRTBs — Higher-Ranked Trait Bounds",
       "confidence": "candidate",
       "text": "### GATs — Generic Associated Types (stable since Rust 1.65)",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 196,
+      "line": 198,
       "heading_context": "### GATs — Generic Associated Types (stable since Rust 1.65)",
       "confidence": "candidate",
       "text": "trait LendingIterator {\n    type Item<'a> where Self: 'a;          // the associated type is generic in 'a\n    fn next(&mut self) -> Option<Self::Item<'_>>;\n}",

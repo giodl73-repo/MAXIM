@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 16-RUBY.md or promote .proof/backfill/sources/languages/proof-source/16-RUBY.source.md after review"
 proof_original: "16-RUBY.md"
+proof_repair_command: "proof backfill 16-RUBY.md --output-source .proof/backfill/sources/languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -43,6 +46,8 @@ updated: null
 ---
 
 ## Ruby Method Lookup & Object Model Landscape
+
+Ruby’s method call syntax allows parentheses around arguments to be omitted in many calls [@languages-ruby-lookup].
 
 ```
 METHOD LOOKUP: obj.some_method

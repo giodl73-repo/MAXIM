@@ -51,6 +51,8 @@ THE IKEA SYSTEM:
 
 ## Ingvar Kamprad and the IKEA Origin
 
+IKEA first advertised furniture in 1948 and opened its first showroom in Älmhult in 1953 [@ikea-maybe-furniture].
+
 ```
 KAMPRAD'S BIOGRAPHY:
   1926: Born in Agunnaryd, Smaland, Sweden

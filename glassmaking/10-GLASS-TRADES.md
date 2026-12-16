@@ -162,6 +162,8 @@ FLAMEWORK APPLICATIONS:
 
 ## Glazier
 
+The U.S. Bureau of Labor Statistics describes glaziers as workers who install glass in building fixtures such as windows and skylights. Their duties can include removing existing glass and fitting new panes into prepared frames [@blsGlaziers].
+
 ```
 GLAZIER — FLAT GLASS INSTALLATION
 ====================================

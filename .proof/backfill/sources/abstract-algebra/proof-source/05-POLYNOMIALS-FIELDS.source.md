@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-POLYNOMIALS-FIELDS.md or promote .proof/backfill/sources/abstract-algebra/proof-source/05-POLYNOMIALS-FIELDS.source.md after review"
 proof_original: "05-POLYNOMIALS-FIELDS.md"
+proof_repair_command: "proof backfill 05-POLYNOMIALS-FIELDS.md --output-source .proof/backfill/sources/abstract-algebra/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -81,6 +84,8 @@ FINITE FIELDS:
 ---
 
 ## Polynomial Rings over Fields
+
+Over a field, division by a nonzero polynomial yields a unique quotient and remainder, with the remainder either zero or of smaller degree than the divisor. The division step uses the inverse of the divisor's leading coefficient [@judsonAbstractAlgebra, §17.2].
 
 ```
 F[x] for field F:

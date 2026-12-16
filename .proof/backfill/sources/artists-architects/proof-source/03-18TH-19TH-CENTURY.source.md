@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-18TH-19TH-CENTURY.md or promote .proof/backfill/sources/artists-architects/proof-source/03-18TH-19TH-CENTURY.source.md after review"
 proof_original: "03-18TH-19TH-CENTURY.md"
+proof_repair_command: "proof backfill 03-18TH-19TH-CENTURY.md --output-source .proof/backfill/sources/artists-architects/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # 18th and 19th Century — Goya, David, Turner, Constable, Delacroix, Courbet
 
 ## The Political Context
+
+Neoclassical artists drew on ancient Greek and Roman art. Excavations at
+Herculaneum and Pompeii helped renew European interest in classical
+forms.
+[@metNeoclassicism].
 
 Art in this period is inseparable from the convulsive political history:
 

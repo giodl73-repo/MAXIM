@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/07-dispatch-trait-objects-and-impl-trait.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/07-dispatch-trait-objects-and-impl-trait.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:07-dispatch-trait-objects-and-impl-trait]
 concepts: [monomorphization, static dispatch, dynamic dispatch, trait objects, dyn, object safety, dyn compatibility, impl Trait, RPIT, RPITIT, TAIT]
 root_concepts: [dispatch]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

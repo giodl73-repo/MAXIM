@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BYZANTINE-ISLAMIC.md or promote .proof/backfill/sources/architecture-history/proof-source/02-BYZANTINE-ISLAMIC.source.md after review"
 proof_original: "02-BYZANTINE-ISLAMIC.md"
+proof_repair_command: "proof backfill 02-BYZANTINE-ISLAMIC.md --output-source .proof/backfill/sources/architecture-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Byzantine and Islamic Architecture
 
 ## The Big Picture
+
+Istanbul's historic areas preserve monuments from the Eastern Roman and
+Ottoman empires. The UNESCO record places Hagia Sophia and the
+Süleymaniye Mosque in that broader urban history.
+[@unescoIstanbulArchitecture].
 
 Both traditions grapple with the same structural problem: how do you cover large
 interior spaces with domes when the floor plan is square or irregular? Both develop

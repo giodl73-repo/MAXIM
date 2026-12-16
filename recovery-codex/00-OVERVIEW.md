@@ -2,6 +2,8 @@
 
 ## The Big Picture
 
+UNESCO recommends identifying documentary heritage at risk and making preservation and continued access part of the response [@recovery-codex-wave-00].
+
 The Recovery Codex is the **civilizational continuity layer** of MAXIM. The
 sections teach domains. The crosscuts teach portable patterns. The Recovery
 Codex asks a harder question:

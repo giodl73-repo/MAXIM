@@ -25,6 +25,8 @@ updated: null
 
 ## Type System Snapshot
 
+ECMAScript defines both Number and BigInt as numeric types [@languages-ecma].
+
 | Axis | JavaScript |
 |------|-----------|
 | Binding | Late — prototype chain lookup at runtime |

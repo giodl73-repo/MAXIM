@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-BORROW-CHECKING-NLL-AND-POLONIUS.md or promote .proof/backfill/sources/rust-architecture/proof-source/10-BORROW-CHECKING-NLL-AND-POLONIUS.source.md after review"
 proof_original: "10-BORROW-CHECKING-NLL-AND-POLONIUS.md"
+proof_repair_command: "proof backfill 10-BORROW-CHECKING-NLL-AND-POLONIUS.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/10-BORROW-CHECKING-NLL-AND-POLONIUS.md
 canonical_path: rust-architecture/10-BORROW-CHECKING-NLL-AND-POLONIUS.md
-backsource_ids: [proof-backfill:rust-architecture:10-borrow-checking-nll-polonius]
+backsource_ids: [proof-backfill:rust-architecture:10-borrow-checking-nll-polonius, git-history:rust-architecture:10-borrow-checking-nll-polonius]
 concepts: [borrow checking, nll, region inference, loans, moves, polonius]
 root_concepts: [borrow checking]
 index_roles: [guide, root-concept]
@@ -65,6 +68,8 @@ not enforce borrowing; ecosystem tools may reuse or approximate compiler facts.
 ---
 
 ## What Borrowck Proves
+
+Rustc uses MIR for flow-sensitive checks, including borrow checking. The explicit control-flow graph lets the analysis reason about where a reference can be used [@rustcMir].
 
 The checks are whole-function static analyses over MIR. The reader already knows
 liveness and dataflow; the Rust-specific part is what facts are being made

@@ -4,7 +4,7 @@
   "registry_id": "maxim-meteorology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.meteorology.source-corpus.pebble",
+      "id": "maxim.meteorology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-meteorology-source-corpus",
+          "to": "maxim.meteorology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-source-corpus.json",
             "module": "meteorology",
+            "guide": "meteorology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.meteorology.atmospheric-thermodynamics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "meteorology",
+            "guide": "meteorology/01-ATMOSPHERIC-THERMODYNAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.meteorology.atmospheric-dynamics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "meteorology",
+            "guide": "meteorology/02-ATMOSPHERIC-DYNAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.meteorology.air-masses-fronts.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "meteorology",
+            "guide": "meteorology/03-AIR-MASSES-FRONTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.meteorology.cyclones-anticyclones.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "meteorology",
+            "guide": "meteorology/04-CYCLONES-ANTICYCLONES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.meteorology.precipitation-clouds.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "meteorology",
+            "guide": "meteorology/05-PRECIPITATION-CLOUDS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.meteorology.severe-weather.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "meteorology",
+            "guide": "meteorology/06-SEVERE-WEATHER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.meteorology.numerical-weather-prediction.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "meteorology",
+            "guide": "meteorology/07-NUMERICAL-WEATHER-PREDICTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.meteorology.observation-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "meteorology",
+            "guide": "meteorology/08-OBSERVATION-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.meteorology.teleconnections.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "meteorology",
+            "guide": "meteorology/09-TELECONNECTIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "meteorology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.source-corpus.pebble",
+          "to": "maxim.meteorology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "meteorology",
             "guide": "meteorology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.meteorology.overview.pebble",
+      "id": "maxim.meteorology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.overview.view",
+          "to": "maxim.meteorology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "meteorology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.meteorology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-overview.json",
-            "module": "meteorology",
+            "guide": "meteorology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-meteorology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.source-corpus.pebble",
+          "to": "maxim.meteorology.atmospheric-thermodynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "meteorology",
             "guide": "meteorology/01-ATMOSPHERIC-THERMODYNAMICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.meteorology.atmospheric-thermodynamics.pebble",
+      "id": "maxim.meteorology.atmospheric-thermodynamics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.atmospheric-thermodynamics.view",
+          "to": "maxim.meteorology.atmospheric-thermodynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "meteorology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.meteorology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-atmospheric-thermodynamics.json",
-            "module": "meteorology",
+            "guide": "meteorology/01-ATMOSPHERIC-THERMODYNAMICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-meteorology-atmospheric-thermodynamics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.source-corpus.pebble",
+          "to": "maxim.meteorology.atmospheric-dynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "meteorology",
             "guide": "meteorology/02-ATMOSPHERIC-DYNAMICS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.meteorology.atmospheric-dynamics.pebble",
+      "id": "maxim.meteorology.atmospheric-dynamics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.atmospheric-dynamics.view",
+          "to": "maxim.meteorology.atmospheric-dynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "meteorology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.meteorology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-atmospheric-dynamics.json",
-            "module": "meteorology",
+            "guide": "meteorology/02-ATMOSPHERIC-DYNAMICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-meteorology-atmospheric-dynamics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.source-corpus.pebble",
+          "to": "maxim.meteorology.air-masses-fronts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "meteorology",
             "guide": "meteorology/03-AIR-MASSES-FRONTS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.meteorology.air-masses-fronts.pebble",
+      "id": "maxim.meteorology.air-masses-fronts.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.air-masses-fronts.view",
+          "to": "maxim.meteorology.air-masses-fronts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "meteorology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.meteorology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-air-masses-fronts.json",
-            "module": "meteorology",
+            "guide": "meteorology/03-AIR-MASSES-FRONTS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-meteorology-air-masses-fronts.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.source-corpus.pebble",
+          "to": "maxim.meteorology.cyclones-anticyclones.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "meteorology",
             "guide": "meteorology/04-CYCLONES-ANTICYCLONES.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.meteorology.cyclones-anticyclones.pebble",
+      "id": "maxim.meteorology.cyclones-anticyclones.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.cyclones-anticyclones.view",
+          "to": "maxim.meteorology.cyclones-anticyclones.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "meteorology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.meteorology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-cyclones-anticyclones.json",
-            "module": "meteorology",
+            "guide": "meteorology/04-CYCLONES-ANTICYCLONES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-meteorology-cyclones-anticyclones.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.source-corpus.pebble",
+          "to": "maxim.meteorology.precipitation-clouds.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "meteorology",
             "guide": "meteorology/05-PRECIPITATION-CLOUDS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.meteorology.precipitation-clouds.pebble",
+      "id": "maxim.meteorology.precipitation-clouds.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.precipitation-clouds.view",
+          "to": "maxim.meteorology.precipitation-clouds.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "meteorology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.meteorology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-precipitation-clouds.json",
-            "module": "meteorology",
+            "guide": "meteorology/05-PRECIPITATION-CLOUDS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-meteorology-precipitation-clouds.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.source-corpus.pebble",
+          "to": "maxim.meteorology.severe-weather.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "meteorology",
             "guide": "meteorology/06-SEVERE-WEATHER.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.meteorology.severe-weather.pebble",
+      "id": "maxim.meteorology.severe-weather.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.severe-weather.view",
+          "to": "maxim.meteorology.severe-weather.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "meteorology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.meteorology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-severe-weather.json",
-            "module": "meteorology",
+            "guide": "meteorology/06-SEVERE-WEATHER.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-meteorology-severe-weather.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.source-corpus.pebble",
+          "to": "maxim.meteorology.numerical-weather-prediction.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "meteorology",
             "guide": "meteorology/07-NUMERICAL-WEATHER-PREDICTION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.meteorology.numerical-weather-prediction.pebble",
+      "id": "maxim.meteorology.numerical-weather-prediction.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.numerical-weather-prediction.view",
+          "to": "maxim.meteorology.numerical-weather-prediction.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "meteorology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.meteorology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-numerical-weather-prediction.json",
-            "module": "meteorology",
+            "guide": "meteorology/07-NUMERICAL-WEATHER-PREDICTION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-meteorology-numerical-weather-prediction.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.source-corpus.pebble",
+          "to": "maxim.meteorology.observation-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "meteorology",
             "guide": "meteorology/08-OBSERVATION-SYSTEMS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.meteorology.observation-systems.pebble",
+      "id": "maxim.meteorology.observation-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.observation-systems.view",
+          "to": "maxim.meteorology.observation-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "meteorology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.meteorology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-observation-systems.json",
-            "module": "meteorology",
+            "guide": "meteorology/08-OBSERVATION-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-meteorology-observation-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.source-corpus.pebble",
+          "to": "maxim.meteorology.teleconnections.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "meteorology",
             "guide": "meteorology/09-TELECONNECTIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.meteorology.teleconnections.pebble",
+      "id": "maxim.meteorology.teleconnections.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.meteorology.teleconnections.view",
+          "to": "maxim.meteorology.teleconnections.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "meteorology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.meteorology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-meteorology-teleconnections.json",
-            "module": "meteorology",
+            "guide": "meteorology/09-TELECONNECTIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-meteorology-teleconnections.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

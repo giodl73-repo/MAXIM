@@ -64,6 +64,8 @@ Materials science is structured around one central organizing insight:
 
 ## The Four Material Families
 
+Materials selection charts compare properties across families and show the range of values within each family [@mat-ashby-properties].
+
 ```
     MATERIALS
     │

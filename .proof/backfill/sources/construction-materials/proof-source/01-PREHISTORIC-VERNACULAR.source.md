@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PREHISTORIC-VERNACULAR.md or promote .proof/backfill/sources/construction-materials/proof-source/01-PREHISTORIC-VERNACULAR.source.md after review"
 proof_original: "01-PREHISTORIC-VERNACULAR.md"
+proof_repair_command: "proof backfill 01-PREHISTORIC-VERNACULAR.md --output-source .proof/backfill/sources/construction-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ accumulated empirical knowledge encoded in building tradition.
 ---
 
 ## Mud Brick (Adobe)
+
+Traditional adobe bricks are molded from an earthen mixture and sun-dried without firing. Moisture is a major cause of deterioration in unprotected historic adobe [@nps-historic-adobe].
 
 ### Soil Composition for Adobe
 

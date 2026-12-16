@@ -215,6 +215,8 @@ SHIBORI + INDIGO:
 
 ## Slow Fashion Connection
 
+Design choices for durability, repair, reuse, and recycling can help reduce textile impacts across a product’s life cycle [@eea-textile-design].
+
 ```
 SLOW FASHION PRINCIPLES (Fletcher 2007, "Sustainable Fashion and Textiles")
 

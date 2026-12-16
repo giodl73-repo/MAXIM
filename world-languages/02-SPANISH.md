@@ -21,6 +21,8 @@ updated: null
 
 ## Profile at a Glance
 
+Castilian became the principal language of the united crowns of Castile and Aragon in the late fifteenth century [@world-languages-source-02].
+
 ```
 +--------------------------------------------------------------------+
 | SPANISH (Español)                                                  |

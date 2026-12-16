@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In the vapor-compression cycle, the refrigerant absorbs heat in the evaporator and releases heat in the condenser. Compression and expansion establish the pressure difference between those stages [@bccampus-vapor-compression].
+
 Refrigeration doesn't create cold — it moves heat from where you don't want it
 to where you don't mind it. This distinction is fundamental: you're not removing
 cold from a room, you're removing heat from it. The vapor compression cycle is

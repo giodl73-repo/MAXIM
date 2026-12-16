@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 139,
+      "line": 141,
       "heading_context": "### CRT Applications",
       "confidence": "candidate",
       "text": "RSA speedup:\n  Decryption: m = c^d mod n (n = pq)\n  Without CRT: one big exponentiation mod n\n  With CRT:\n    m_p = c^{d mod (p-1)} mod p  ← small modulus\n    m_q = c^{d mod (q-1)} mod q  ← small modulus\n    Combine via CRT\n  Speedup: ~4× (two quarter-size exponentiations vs one full-size)\n  This is how all real RSA implementations work.\n\nInteger arithmetic in multi-precision:\n  Represent big integer as residues mod several small primes.\n  Arithmetic is parallel, no carries.\n  Recover result via CRT.\n  Used in: NTT-based polynomial multiplication (cryptography).",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 161,
+      "line": 163,
       "heading_context": "## Euler's Phi Function",
       "confidence": "candidate",
       "text": "φ(n) = |{k : 1 ≤ k ≤ n, gcd(k,n) = 1}|\n\nMultiplicative: φ(mn) = φ(m)φ(n) when gcd(m,n) = 1\nFormula: φ(n) = n · ∏_{p|n} (1 - 1/p)\n\nExamples:\n  φ(1) = 1\n  φ(p) = p-1  (for prime p)\n  φ(p^k) = p^k - p^{k-1} = p^{k-1}(p-1)\n  φ(12) = φ(4)·φ(3) = 2·2 = 4  → {1,5,7,11}\n  φ(pq) = (p-1)(q-1)  for distinct primes p,q  ← RSA key formula\n\nSum formula: Σ_{d|n} φ(d) = n\n  (Proof: partition {1,...,n} by gcd(k,n))",

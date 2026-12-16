@@ -62,6 +62,8 @@ machinery lives in `statistics-applied/`; this guide is the *applied design*.
 
 ## Qualitative vs Quantitative
 
+Focus groups can explore how participants describe a problem, while structured surveys can collect comparable responses across a sample [@mkt-os-research].
+
 The first fork. They answer different questions and are usually *sequenced*, not
 chosen between.
 

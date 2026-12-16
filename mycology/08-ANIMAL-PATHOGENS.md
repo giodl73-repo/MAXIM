@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Ringworm is a fungal skin infection that affects animals, including dogs and cats [@disease-source-03].
+
 ```
 +------------------------------------------------------------------+
 |           FUNGAL PATHOGENS OF ANIMALS: SCOPE                     |

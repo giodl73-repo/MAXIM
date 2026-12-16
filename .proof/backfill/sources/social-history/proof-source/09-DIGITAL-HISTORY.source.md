@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DIGITAL-HISTORY.md or promote .proof/backfill/sources/social-history/proof-source/09-DIGITAL-HISTORY.source.md after review"
 proof_original: "09-DIGITAL-HISTORY.md"
+proof_repair_command: "proof backfill 09-DIGITAL-HISTORY.md --output-source .proof/backfill/sources/social-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Digital History and Big Data Methods
 
 ## The Big Picture
+
+Historical GIS can combine old maps with modern geographic data to study how places changed over time [@social-history-source-09].
 
 Digital history applies computational methods to historical questions — text mining, network
 analysis, geographic information systems (GIS), database construction, and machine learning.

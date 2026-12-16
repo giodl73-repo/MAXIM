@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-LEADERSHIP.md or promote .proof/backfill/sources/organizational-behavior/proof-source/02-LEADERSHIP.source.md after review"
 proof_original: "02-LEADERSHIP.md"
+proof_repair_command: "proof backfill 02-LEADERSHIP.md --output-source .proof/backfill/sources/organizational-behavior/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -72,6 +75,8 @@ CURRENT FRONTIER:
 ---
 
 ## Trait Theories — Big Five and Intelligence
+
+Judge and colleagues found extraversion to be the most consistent Big Five correlate of leadership across the studies they reviewed [@ob-judge-leadership].
 
 ```
 WHAT PREDICTS LEADERSHIP EMERGENCE AND EFFECTIVENESS?

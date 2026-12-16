@@ -147,6 +147,8 @@ The spacing effect is one of the oldest and most replicated findings in experime
 
 ## Retrieval Practice (The Testing Effect)
 
+A review of ten learning techniques rated practice testing and distributed practice as high utility across a range of learners, materials, and assessment tasks [@dunlosky-learning-techniques].
+
 ### Core Finding
 
 Testing yourself on material -- trying to recall it from memory -- produces dramatically better long-term retention than re-reading, even when total time is held constant. This is the "testing effect" or "retrieval practice effect."

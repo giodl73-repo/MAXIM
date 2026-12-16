@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Phytoplankton form the base of many marine food webs [@marbio-noaa-phyto].
+
 Ocean covers 71% of Earth's surface. Average depth: 3,688 m. Volume: ~1.335 billion km³.
 The ocean is not just a habitat — it is the largest, most structurally complex biosphere on
 Earth, and the one we understand least. Most of it has never been directly observed.

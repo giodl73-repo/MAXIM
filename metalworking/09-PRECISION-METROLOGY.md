@@ -51,6 +51,8 @@ TOLERANCE MAGNITUDE EXAMPLES:
 
 ## Dimensional Tolerances and ISO 286 Fits
 
+ISO 286-1 defines the basis of the ISO tolerance code for linear sizes and the terminology for deviations and fits [@metal-iso-fits].
+
 ### ISO 286 System
 
 ```

@@ -34,9 +34,10 @@
       "economics/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-economics-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-economics-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-economics-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-economics-source-corpus.mdport.json",
+    "mdport_pack_sections": 94,
     "guide_packs": [
       ".mdport/packs/maxim-economics-overview.mdport.json",
       ".mdport/packs/maxim-economics-microeconomics.mdport.json",
@@ -44,6 +45,13 @@
       ".mdport/packs/maxim-economics-mechanism-design.mdport.json",
       ".mdport/packs/maxim-economics-macroeconomics.mdport.json"
     ],
+    "guide_pack_sections": {
+      "economics/00-OVERVIEW.md": 8,
+      "economics/01-MICROECONOMICS.md": 25,
+      "economics/02-GAME-THEORY.md": 18,
+      "economics/03-MECHANISM-DESIGN.md": 16,
+      "economics/04-MACROECONOMICS.md": 27
+    },
     "fletch_registry": ".fletch/registries/maxim-economics-source-corpus.json"
   },
   "source_custody": {
@@ -52,7 +60,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 5 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 5 guides; Git provenance is recorded for 5 guides and pending for 0.",
+      "All 5 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -113,7 +122,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

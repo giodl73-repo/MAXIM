@@ -44,6 +44,8 @@ Population dynamics is the quantitative core of ecology. The mathematical struct
 
 ## Single-Species Growth Models
 
+In the logistic model, the per-capita growth rate falls as population size approaches the modeled carrying capacity. Carrying capacity is a parameter of the model and can change with conditions in real populations [@openstaxEcoGrowth].
+
 ### Exponential Growth
 
 In a constant, unlimited environment:

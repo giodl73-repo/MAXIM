@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SORTING-SEARCHING.md or promote .proof/backfill/sources/algorithms/proof-source/02-SORTING-SEARCHING.source.md after review"
 proof_original: "02-SORTING-SEARCHING.md"
+proof_repair_command: "proof backfill 02-SORTING-SEARCHING.md --output-source .proof/backfill/sources/algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,10 @@ entirely (counting/radix) to go linear, at the cost of assuming structured keys.
 ---
 
 ## Layer 1: The Comparison-Sort Lower Bound
+
+For distinct keys, a deterministic comparison sort must distinguish n! input
+orderings. Its binary decision tree therefore has a worst-case depth of at
+least log₂(n!) comparisons [@mitIntroAlgorithms, Lecture 5].
 
 This is the cleanest impossibility result in the directory, and it pins down
 *exactly* what "you can't sort faster than n log n" means.

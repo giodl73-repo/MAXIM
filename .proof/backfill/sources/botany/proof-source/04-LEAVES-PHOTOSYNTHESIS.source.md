@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LEAVES-PHOTOSYNTHESIS.md or promote .proof/backfill/sources/botany/proof-source/04-LEAVES-PHOTOSYNTHESIS.source.md after review"
 proof_original: "04-LEAVES-PHOTOSYNTHESIS.md"
+proof_repair_command: "proof backfill 04-LEAVES-PHOTOSYNTHESIS.md --output-source .proof/backfill/sources/botany/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -104,6 +107,8 @@ CO₂ SETPOINT:
 ---
 
 ## Photosynthesis: Two Stages
+
+The light-dependent reactions supply ATP and NADPH. The Calvin cycle uses them to incorporate carbon from carbon dioxide into organic molecules [@openstaxPhotosynthesis].
 
 ### Stage 1: Light Reactions (thylakoid membrane)
 

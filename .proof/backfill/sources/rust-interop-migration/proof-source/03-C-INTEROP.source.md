@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-C-INTEROP.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/03-C-INTEROP.source.md after review"
 proof_original: "03-C-INTEROP.md"
+proof_repair_command: "proof backfill 03-C-INTEROP.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/03-C-INTEROP.md
 canonical_path: rust-interop-migration/03-C-INTEROP.md
-backsource_ids: [proof-backfill:rust-interop-migration:03-c-interop]
+backsource_ids: [proof-backfill:rust-interop-migration:03-c-interop, git-history:rust-interop-migration:03-c-interop]
 concepts: [C interop, C ABI, opaque handle, bindgen, cbindgen, pkg-config, ownership across FFI, panic containment]
 root_concepts: [C interop]
 index_roles: [guide, root-concept]
@@ -93,6 +96,8 @@ The API uses caller-owned inputs and scalar outputs, with allocation confined to
 an opaque handle that Rust also frees.
 
 ## Implement an Opaque Handle
+
+Keep the fields of an opaque type private to the implementation. Give C callers a pointer and documented operations on that pointer, including how and when to release it [@rustNomiconFfi].
 
 ```rust
 use std::{

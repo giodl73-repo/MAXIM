@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Bazel uses dependencies between build targets to model which inputs a target needs [@computing-source-16].
+
 ```
 Polyrepo vs Monorepo
 =====================

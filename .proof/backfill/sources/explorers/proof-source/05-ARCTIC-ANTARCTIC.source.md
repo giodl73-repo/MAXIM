@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ARCTIC-ANTARCTIC.md or promote .proof/backfill/sources/explorers/proof-source/05-ARCTIC-ANTARCTIC.source.md after review"
 proof_original: "05-ARCTIC-ANTARCTIC.md"
+proof_repair_command: "proof backfill 05-ARCTIC-ANTARCTIC.md --output-source .proof/backfill/sources/explorers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ POLAR EXPLORATION: 1845–1922
 ---
 
 ## John Franklin (1786–1847)
+
+Parks Canada documents the 2014 search that located the wreck of HMS Erebus in Canadian Arctic waters [@parks-canada-finding-erebus].
 
 ### Bio Snapshot
 

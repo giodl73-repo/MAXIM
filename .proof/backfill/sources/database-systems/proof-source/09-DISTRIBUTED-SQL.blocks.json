@@ -16,10 +16,10 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 63,
+      "line": 65,
       "heading_context": "## CAP — stated precisely (the part everyone gets wrong)",
       "confidence": "candidate",
-      "text": "   CAP IS A CHOICE THAT ONLY APPLIES DURING A PARTITION:\n\n        partition happens\n              |\n        +-----+-----+\n        |           |\n        v           v\n     keep C       keep A\n     (refuse/      (answer\n      block        from one\n      writes on    side ->\n      minority     may serve\n      side)        stale/diverge)\n     => CP system   => AP system\n\n   WHEN THERE IS NO PARTITION (the normal case), you can have BOTH C and A.\n   So CAP does NOT say \"pick 2 of 3 always\" — it says \"during a partition, C xor A.\"",
+      "text": "   CAP IS A CHOICE THAT ONLY APPLIES DURING A PARTITION:\n\n        partition happens\n              |\n        +-----+-----+\n        |           |\n        v           v\n     keep C       keep A\n     (refuse/      (answer\n      block        from one\n      writes on    side ->\n      minority     may serve\n      side)        stale/diverge)\n     => CP system   => AP system\n\n   WHEN THERE IS NO PARTITION (the normal case), you can have BOTH C and A.\n   The impossibility concerns guaranteeing both properties in all\n   executions when the network may partition.",
       "notes": [
         "fenced visual/source block"
       ]
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 116,
+      "line": 119,
       "heading_context": "## The consistency spectrum",
       "confidence": "candidate",
       "text": "   STRONGEST  ----------------------------------------------------------->  WEAKEST\n   linearizable   sequential   bounded     causal      session    eventual\n   (external                   staleness   consistency consistency\n    consistency)\n       |             |            |           |            |          |\n   read sees      a single    reads lag    causally    your own    converges\n   the latest     global      by <= T or   related     reads/      eventually;\n   committed      order, not  K versions   writes seen  writes      no ordering\n   write          real-time                in order     consistent  guarantee\n   (Spanner)      (some        (Cosmos)     (Cosmos)    (Cosmos     (Dynamo,\n                  systems)                              default)    Cassandra)",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "chart_like",
-      "line": 265,
+      "line": 268,
       "heading_context": "## Common Confusion Points",
       "confidence": "candidate",
       "text": "### \"CAP says pick 2 of 3\"",

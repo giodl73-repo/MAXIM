@@ -51,6 +51,8 @@ DATA PLATFORM ARCHITECTURE EVOLUTION
 
 ## Medallion Architecture (Bronze/Silver/Gold)
 
+Azure Databricks describes bronze as raw ingestion, silver as cleaned and validated records, and gold as datasets shaped for downstream needs such as reporting [@azure-databricks-medallion].
+
 The standard pattern for organizing data in a lakehouse:
 
 ```
@@ -317,6 +319,10 @@ They are fundamentally different engines. Serverless SQL: query files in ADLS, p
 ---
 
 ## Cross-References
+
+The [data governance walkthrough](../docs/data-governance-walkthrough.md#exercise-deletion-and-recovery)
+traces a deletion through derived data and a restore, with a reproducible
+SQLite exercise.
 
 - `cloud-architecture/05-MICROSERVICES.md` — service data ownership and integration.
 - `data-science/01-NUMPY.md` — analytical compute context downstream of data platforms.

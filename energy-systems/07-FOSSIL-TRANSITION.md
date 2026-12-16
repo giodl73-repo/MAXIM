@@ -123,6 +123,8 @@ FOSSIL FUEL ROLE IN GLOBAL ENERGY (2023)
 
 ## Stranded Asset Risk
 
+The IPCC identifies both unextracted fossil resources and built assets such as power plants as exposed to stranding under pathways that limit warming to 2°C or 1.5°C [@ipcc-ar6-wg3-technical-summary].
+
 ```
   DEFINITION:
   Stranded asset = asset that loses value before end of physical life

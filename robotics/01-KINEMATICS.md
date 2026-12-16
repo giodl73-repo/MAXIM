@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The manipulator Jacobian relates joint rates to the velocity of the end effector [@robotics-source-01].
+
 Kinematics answers one question: given joint angles, where is the end-effector?
 And its inverse: given a desired end-effector pose, what joint angles achieve it?
 

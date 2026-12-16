@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+For missions to other worlds, the contamination assessment considers the
+destination and the mission’s objectives. Protecting the integrity of a
+search for indigenous life is one reason these controls matter.
+[@nasaPlanetaryProtection].
+
 ```
 +-----------------------------------------------------------------------+
 |              SYNTHETIC BIOLOGY / ASTROBIOLOGY INTERSECTION            |

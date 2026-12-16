@@ -53,6 +53,8 @@ Ecosystems are open thermodynamic systems: energy flows in (solar radiation or c
 
 ## Primary Production — Capturing Solar Energy
 
+Net primary production is gross primary production less the respiration of the primary producers. It describes production remaining for growth and transfer to other parts of the food web [@openstaxEcoEnergy].
+
 ### Gross vs Net Primary Production
 
 ```

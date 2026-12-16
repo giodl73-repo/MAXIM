@@ -45,6 +45,11 @@ updated: null
 
 ## Key Period Fertility Measures
 
+Period total fertility applies one period's age-specific rates to a
+hypothetical cohort. It summarizes the rates at that time rather than
+counting the births a real cohort eventually has
+[@unWpp2024Methodology, Glossary].
+
 ```
 AGE-SPECIFIC FERTILITY RATE (ASFR):
   ASFR_x = (Births to women aged x) / (Women aged x) × 1000

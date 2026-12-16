@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-WRISTWATCH-ERA.md or promote .proof/backfill/sources/watchmaking/proof-source/06-WRISTWATCH-ERA.source.md after review"
 proof_original: "06-WRISTWATCH-ERA.md"
+proof_repair_command: "proof backfill 06-WRISTWATCH-ERA.md --output-source .proof/backfill/sources/watchmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -25,6 +28,8 @@ updated: null
 ---
 # Watchmaking — 06 The Wristwatch Era
 ## From Pocket to Wrist: Industry, Complications, and the Luxury Economy of Mechanical Time
+
+During the First World War, soldiers experimented with wearing pocket watches on their sleeves or legs [@watchmaking-source-06].
 
 ---
 

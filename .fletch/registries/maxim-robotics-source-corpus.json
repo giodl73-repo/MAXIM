@@ -4,7 +4,7 @@
   "registry_id": "maxim-robotics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.robotics.source-corpus.pebble",
+      "id": "maxim.robotics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-robotics-source-corpus",
+          "to": "maxim.robotics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-source-corpus.json",
             "module": "robotics",
+            "guide": "robotics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.robotics.kinematics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "robotics",
+            "guide": "robotics/01-KINEMATICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.robotics.dynamics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "robotics",
+            "guide": "robotics/02-DYNAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.robotics.sensors.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "robotics",
+            "guide": "robotics/03-SENSORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.robotics.slam.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "robotics",
+            "guide": "robotics/04-SLAM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.robotics.planning.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "robotics",
+            "guide": "robotics/05-PLANNING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.robotics.control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "robotics",
+            "guide": "robotics/06-CONTROL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.robotics.actuators.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "robotics",
+            "guide": "robotics/07-ACTUATORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.robotics.ros.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "robotics",
+            "guide": "robotics/08-ROS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.robotics.ai-robotics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "robotics",
+            "guide": "robotics/09-AI-ROBOTICS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "robotics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.source-corpus.pebble",
+          "to": "maxim.robotics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "robotics",
             "guide": "robotics/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.robotics.overview.pebble",
+      "id": "maxim.robotics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.overview.view",
+          "to": "maxim.robotics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "robotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.robotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-overview.json",
-            "module": "robotics",
+            "guide": "robotics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-robotics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.source-corpus.pebble",
+          "to": "maxim.robotics.kinematics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "robotics",
             "guide": "robotics/01-KINEMATICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.robotics.kinematics.pebble",
+      "id": "maxim.robotics.kinematics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.kinematics.view",
+          "to": "maxim.robotics.kinematics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "robotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.robotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-kinematics.json",
-            "module": "robotics",
+            "guide": "robotics/01-KINEMATICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-robotics-kinematics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.source-corpus.pebble",
+          "to": "maxim.robotics.dynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "robotics",
             "guide": "robotics/02-DYNAMICS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.robotics.dynamics.pebble",
+      "id": "maxim.robotics.dynamics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.dynamics.view",
+          "to": "maxim.robotics.dynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "robotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.robotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-dynamics.json",
-            "module": "robotics",
+            "guide": "robotics/02-DYNAMICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-robotics-dynamics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.source-corpus.pebble",
+          "to": "maxim.robotics.sensors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "robotics",
             "guide": "robotics/03-SENSORS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.robotics.sensors.pebble",
+      "id": "maxim.robotics.sensors.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.sensors.view",
+          "to": "maxim.robotics.sensors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "robotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.robotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-sensors.json",
-            "module": "robotics",
+            "guide": "robotics/03-SENSORS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-robotics-sensors.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.source-corpus.pebble",
+          "to": "maxim.robotics.slam.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "robotics",
             "guide": "robotics/04-SLAM.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.robotics.slam.pebble",
+      "id": "maxim.robotics.slam.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.slam.view",
+          "to": "maxim.robotics.slam.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "robotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.robotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-slam.json",
-            "module": "robotics",
+            "guide": "robotics/04-SLAM.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-robotics-slam.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.source-corpus.pebble",
+          "to": "maxim.robotics.planning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "robotics",
             "guide": "robotics/05-PLANNING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.robotics.planning.pebble",
+      "id": "maxim.robotics.planning.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.planning.view",
+          "to": "maxim.robotics.planning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "robotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.robotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-planning.json",
-            "module": "robotics",
+            "guide": "robotics/05-PLANNING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-robotics-planning.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.source-corpus.pebble",
+          "to": "maxim.robotics.control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "robotics",
             "guide": "robotics/06-CONTROL.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.robotics.control.pebble",
+      "id": "maxim.robotics.control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.control.view",
+          "to": "maxim.robotics.control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "robotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.robotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-control.json",
-            "module": "robotics",
+            "guide": "robotics/06-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-robotics-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.source-corpus.pebble",
+          "to": "maxim.robotics.actuators.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "robotics",
             "guide": "robotics/07-ACTUATORS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.robotics.actuators.pebble",
+      "id": "maxim.robotics.actuators.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.actuators.view",
+          "to": "maxim.robotics.actuators.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "robotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.robotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-actuators.json",
-            "module": "robotics",
+            "guide": "robotics/07-ACTUATORS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-robotics-actuators.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.source-corpus.pebble",
+          "to": "maxim.robotics.ros.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "robotics",
             "guide": "robotics/08-ROS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.robotics.ros.pebble",
+      "id": "maxim.robotics.ros.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.ros.view",
+          "to": "maxim.robotics.ros.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "robotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.robotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-ros.json",
-            "module": "robotics",
+            "guide": "robotics/08-ROS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-robotics-ros.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.source-corpus.pebble",
+          "to": "maxim.robotics.ai-robotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "robotics",
             "guide": "robotics/09-AI-ROBOTICS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.robotics.ai-robotics.pebble",
+      "id": "maxim.robotics.ai-robotics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.robotics.ai-robotics.view",
+          "to": "maxim.robotics.ai-robotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "robotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.robotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-robotics-ai-robotics.json",
-            "module": "robotics",
+            "guide": "robotics/09-AI-ROBOTICS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-robotics-ai-robotics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

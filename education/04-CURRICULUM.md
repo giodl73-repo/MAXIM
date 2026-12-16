@@ -79,8 +79,8 @@ Ralph Tyler's *Basic Principles of Curriculum and Instruction* defined the moder
   | OBJECTIVES | -------------> | EXPERIENCES  |
   +------------+                | (Instruction)|
         ^                       +--------------+
-        |                                |    
-        |                                v    
+        ↑                                ↓
+        ↑                                ↓
   +------------+                +--------------+
   | EVALUATION | <------------- | ORGANIZATION |
   +------------+                | (Sequence)   |
@@ -410,6 +410,8 @@ Structure of Observed Learning Outcomes -- an alternative to Bloom's with differ
 ---
 
 ## Universal Design for Learning (UDL)
+
+CAST’s version 3.0 guidelines organize instructional design around multiple means of engagement, representation, and action and expression [@cast-udl-3].
 
 ```
   UNIVERSAL DESIGN FOR LEARNING

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-WHISKEY.md or promote .proof/backfill/sources/fermentation-spirits/proof-source/04-WHISKEY.source.md after review"
 proof_original: "04-WHISKEY.md"
+proof_repair_command: "proof backfill 04-WHISKEY.md --output-source .proof/backfill/sources/fermentation-spirits/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ updated: null
 ---
 
 ## Scotch Whisky
+
+The Scotch Whisky Regulations require maturation in Scotland for at least three years in oak casks no larger than 700 litres [@uk-scotch-whisky-regulations].
 
 ### The Legal Framework (Scotch Whisky Regulations 2009)
 

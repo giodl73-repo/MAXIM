@@ -57,6 +57,8 @@ CONTEMPORARY (global, post-2000)
 
 ## Bernard Leach (1887–1979)
 
+Bernard Leach and Shōji Hamada founded the Leach Pottery at St Ives in 1920 [@leachPotteryHistory].
+
 The most influential figure in Western studio ceramics. Built a bridge between East Asian craft philosophy and Western studio practice.
 
 ```

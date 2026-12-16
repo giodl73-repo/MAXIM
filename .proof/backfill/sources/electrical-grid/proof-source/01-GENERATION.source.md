@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-GENERATION.md or promote .proof/backfill/sources/electrical-grid/proof-source/01-GENERATION.source.md after review"
 proof_original: "01-GENERATION.md"
+proof_repair_command: "proof backfill 01-GENERATION.md --output-source .proof/backfill/sources/electrical-grid/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ Modern plants fight hard to raise T_hot and lower T_cold to approach this limit.
 ---
 
 ## Thermal Cycle Fundamentals
+
+A steam turbine converts the energy of moving steam into shaft rotation. The shaft drives a generator that produces electricity [@eia-electricity-generation].
 
 ### The Rankine Cycle (Steam Plants: Coal, Nuclear, Some Gas)
 

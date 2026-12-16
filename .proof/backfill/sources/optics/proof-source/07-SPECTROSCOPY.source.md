@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SPECTROSCOPY.md or promote .proof/backfill/sources/optics/proof-source/07-SPECTROSCOPY.source.md after review"
 proof_original: "07-SPECTROSCOPY.md"
+proof_repair_command: "proof backfill 07-SPECTROSCOPY.md --output-source .proof/backfill/sources/optics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,11 @@ Spectroscopy is the measurement of how matter interacts with light as a function
 ---
 
 ## Beer-Lambert Law — Foundation of Quantitative Spectroscopy
+
+The proportionality assumes collimated, monochromatic light passing through
+a homogeneous, isotropic medium. Interpret the measured transmission as
+absorption only when other losses are negligible or accounted for
+[@iupacBeerLambert].
 
 ```
   A = epsilon * c * l

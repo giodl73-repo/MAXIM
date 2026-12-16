@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SCANDINAVIA-NORSE.md or promote .proof/backfill/sources/historical-geography/proof-source/05-SCANDINAVIA-NORSE.source.md after review"
 proof_original: "05-SCANDINAVIA-NORSE.md"
+proof_repair_command: "proof backfill 05-SCANDINAVIA-NORSE.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Scandinavia & the Norse World
 
 ## The Big Picture
+
+Viking ships traveled west to Greenland and North America and east to Constantinople and the Abbasid caliphate [@historical-geography-source-05].
 
 ```
 NORSE WORLD AT ITS EXTENT (c. 900–1100 CE):

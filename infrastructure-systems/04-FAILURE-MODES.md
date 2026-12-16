@@ -59,6 +59,8 @@ INFRASTRUCTURE FAILURE TAXONOMY
 
 ## Physical Failure Modes
 
+The Fern Hollow Bridge investigation found that corrosion and loss of steel section contributed to the failure of a nonredundant member. It also linked the deterioration to failures to act on maintenance recommendations [@ntsb-fern-hollow].
+
 ### Corrosion
 
 ```

@@ -90,6 +90,8 @@ THE LANDSCAPE
 
 ## 2. Surfaces in ℝ³ — First Fundamental Form
 
+For a regular surface in Euclidean three-space, the first fundamental form is the Euclidean inner product restricted to each tangent plane. In coordinates its coefficients are the dot products of the parametrization's tangent vectors [@gallowayDifferentialGeometry].
+
 ### 2.1 Surface Parameterization and Metric
 
 ```

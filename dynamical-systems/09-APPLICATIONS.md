@@ -49,6 +49,8 @@ unstable orbits inside an attractor). Each is a re-reading of earlier chapters i
 
 ## Synchronization: the Kuramoto Model
 
+The standard Kuramoto model uses all-to-all sinusoidal coupling between phase oscillators. The magnitude of its complex order parameter measures phase coherence across the population [@strogatz-kuramoto-crawford, section 2].
+
 How do fireflies flash in unison, power-grid generators stay in phase, or pacemaker cells fire
 together? Each is a **limit-cycle oscillator** (Ch. 04) reduced to its phase, weakly coupled to the
 others. The Kuramoto model is the canonical reduction.

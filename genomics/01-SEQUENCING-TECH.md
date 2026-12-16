@@ -122,6 +122,11 @@ Illumina holds ~80% of the global sequencing market. Understanding its chemistry
 
 ---
 
+A Phred-style quality score estimates the probability that one base call is
+wrong. Q30 corresponds to a predicted error probability of 0.001 per base.
+The percentage of bases at Q30 or above is a different measure from the
+percentage of reads that are error-free. [@illuminaQualityScores]
+
 ## Oxford Nanopore: Electrical Sequencing
 
 ```

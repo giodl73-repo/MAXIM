@@ -21,6 +21,8 @@ updated: null
 
 ## Cytotoxics, Targeted Therapy (Kinase Inhibitors, mAbs), Immunotherapy, ADCs, Hormone Therapy
 
+Chemotherapy can affect rapidly dividing healthy cells as well as cancer cells, which helps explain some of its side effects [@medicine-source-06].
+
 ---
 
 **Systems Bridge:** Targeted oncology therapy exploits two related architectural vulnerabilities. Oncogene addiction is a SPOF (single point of failure) problem: a cancer cell that has amplified or constitutively activated a single oncogenic pathway becomes dependent on that pathway for survival — it has traded pathway redundancy for proliferative gain. When you inhibit that pathway (imatinib → BCR-ABL; trastuzumab → HER2; erlotinib → mutant EGFR), the cell has no fallback. Normal cells have parallel signaling pathways and tolerate the loss of one; the addicted cancer cell cannot. Synthetic lethality is the redundancy analysis version: if two repair pathways (BRCA homologous recombination + PARP base excision repair) are both individually essential for survival under DNA damage, and you knock out one (BRCA mutation in the tumor), then the other becomes the sole critical path. Inhibit the sole remaining path (PARP inhibitor) → the system crashes — but only in the BRCA-mutant cell, not in normal cells that still have both pathways. This is exactly the logic of fault injection against a system that has one redundancy layer already removed: inject a fault in the remaining path → failure. The precision of targeted therapy relative to cytotoxic chemotherapy comes from this architectural specificity: cytotoxics kill all dividing cells (low specificity); targeted drugs kill only cells with the specific vulnerability.

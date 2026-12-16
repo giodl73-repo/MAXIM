@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-REVOLUTIONARY-ERA.md or promote .proof/backfill/sources/political-reformers/proof-source/03-REVOLUTIONARY-ERA.source.md after review"
 proof_original: "03-REVOLUTIONARY-ERA.md"
+proof_repair_command: "proof backfill 03-REVOLUTIONARY-ERA.md --output-source .proof/backfill/sources/political-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ updated: null
 ---
 
 ## Oliver Cromwell (1599–1658)
+
+Cromwell became Lord Protector in 1653 under the Instrument of Government [@reform-uk-protectorate].
 
 ### What He Did
 

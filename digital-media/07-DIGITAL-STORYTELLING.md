@@ -128,6 +128,8 @@ TOOLS (2025):
 
 ## Data Visualization Storytelling
 
+Segel and Heer describe narrative visualizations by how they balance the sequence imposed by the author with the discoveries readers can make through interaction [@segel-heer-narrative-visualization].
+
 ### Narrative vs. Exploratory Visualization
 
 ```

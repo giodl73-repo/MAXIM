@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The fluid mosaic model describes a phospholipid bilayer with associated proteins and other components, many of which can move within the membrane [@openstaxBioMembranes].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │               MEMBRANE BIOPHYSICS LANDSCAPE                              │

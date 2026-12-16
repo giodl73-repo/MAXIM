@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SCIENTIFIC-REVOLUTION.md or promote .proof/backfill/sources/history-of-science/proof-source/03-SCIENTIFIC-REVOLUTION.source.md after review"
 proof_original: "03-SCIENTIFIC-REVOLUTION.md"
+proof_repair_command: "proof backfill 03-SCIENTIFIC-REVOLUTION.md --output-source .proof/backfill/sources/history-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -27,7 +30,11 @@ updated: null
 
 ## The Big Picture
 
-The Scientific Revolution (roughly 1543-1687) spans Copernicus's *De Revolutionibus* to Newton's *Principia*. The conventional story — "science replaced superstition" — is too simple. What actually changed was: the relationship between mathematics and physical description, the role of experiment as arbiter, and the organizational infrastructure of knowledge production.
+This guide uses two publications to frame the Scientific Revolution:
+Copernicus's *De Revolutionibus* (1543) and Newton's *Principia* (1687).
+The dates frame the guide's astronomy and mechanics narrative. The changes
+it describes also involved instruments, mathematical modeling, and new
+ways of circulating evidence. [@locCopernicus] [@locNewton1687]
 
 ```
 +------------------------------------------------------------------+
@@ -99,7 +106,10 @@ This debate was live in 1543 and remains live in quantum mechanics today:
 | **Realism** | The heliocentric model describes how the planets actually move | Heliocentrism is a truth claim about the universe |
 | **Instrumentalism** | The model is a mathematical device for prediction | No commitment to physical reality of the model |
 
-**Osiander's preface** (added without Copernicus's permission): treated heliocentrism as a calculating device. This is why the Church initially tolerated *De Revolutionibus* — the instrumentalist reading made it theologically harmless. The danger came when Galileo and later scientists insisted on the **realist** interpretation.
+**Osiander's anonymous preface** presented the book's hypotheses as devices
+for calculation whose usefulness did not depend on their truth. That was
+Osiander's editorial framing. Readers should distinguish it from
+Copernicus's own argument in the book. [@sepCopernicus]
 
 ---
 
@@ -246,11 +256,11 @@ GALILEO'S CONTRIBUTIONS:
    Galileo improved Dutch telescope from 3x to 30x
    Jupiter's four large moons: not everything orbits Earth
    Moon's craters: imperfect celestial surface
-   Phases of Venus: conclusive for Copernican model
+   Phases of Venus: evidence against the traditional Ptolemaic arrangement
    Stars in Milky Way: far more than naked eye sees
 ```
 
-### Phases of Venus — The Decisive Evidence
+### Which Models Could Explain the Phases of Venus?
 
 ```
 PHASES OF VENUS:
@@ -262,9 +272,14 @@ If Venus orbits Sun (Copernicus):
   Venus sometimes on far side of Sun from Earth
   Venus should show full phases
 
-Galileo's observation (1610-1611): Venus shows FULL phases.
-This is logically incompatible with Ptolemaic model.
+Galileo observed a wide range of phases, including gibbous Venus.
+In Tycho's model Venus also orbits the Sun, though the Sun orbits Earth.
+That model can account for the observed phases as well.
 ```
+
+These observations discriminated between arrangements of Venus and the Sun.
+The distinction between Tycho's system and Copernicus's system required
+other evidence. [@oxfordVenus]
 
 ### The Trial of Galileo — What It Was Actually About
 

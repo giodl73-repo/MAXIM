@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 111,
+      "line": 113,
       "heading_context": "## Mono Item Collection",
       "confidence": "candidate",
       "text": "+-------------------------+\n| roots                   |\n| main, exports, reachable|\n| #[no_mangle], lang glue |\n+------------+------------+\n             |\n             v\n+-------------------------+        calls/uses/needs        +----------------+\n| collect mono items      | -----------------------------> | more instances |\n| functions, statics      |                                | statics, glue  |\n| vtables, drop glue      | <----------------------------- | vtables        |\n+------------+------------+            until fixed point   +----------------+\n             |\n             v\n      partition into CGUs",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 179,
+      "line": 181,
       "heading_context": "## Codegen Units",
       "confidence": "candidate",
       "text": "mono items\n   |\n   v\n+------------------ codegen-unit partitioner -------------------+\n| module affinity, inlining pressure, size, incremental reuse   |\n| heuristics are internal and change over time                  |\n+-------------+------------------+------------------+-----------+\n              |                  |                  |\n              v                  v                  v\n          CGU A              CGU B              CGU C\n              |                  |                  |\n              v                  v                  v\n          backend job        backend job        backend job",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 218,
+      "line": 220,
       "heading_context": "## Dynamic Dispatch and Vtables",
       "confidence": "candidate",
       "text": "&dyn Draw\ndata pointer   -----> concrete value: Button\nvtable pointer -----> table below\n                     |\n                     v\n             +-----------------------------------+\n             | drop-in-place fn                  |\n             | size / align                      |\n             | Draw::draw method fn              |\n             | more dyn-compatible method fns    |\n             +-----------------------------------+",

@@ -4,7 +4,7 @@
   "registry_id": "maxim-spices-source-corpus",
   "fletches": [
     {
-      "id": "maxim.spices.source-corpus.pebble",
+      "id": "maxim.spices.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-spices-source-corpus",
+          "to": "maxim.spices.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-spices-source-corpus.json",
             "module": "spices",
+            "guide": "spices/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.spices.pepper-salt.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "spices",
+            "guide": "spices/01-PEPPER-SALT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.spices.cinnamon-cassia.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "spices",
+            "guide": "spices/02-CINNAMON-CASSIA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.spices.turmeric-ginger-galangal.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "spices",
+            "guide": "spices/03-TURMERIC-GINGER-GALANGAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.spices.saffron-vanilla.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "spices",
+            "guide": "spices/04-SAFFRON-VANILLA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.spices.nutmeg-cloves-mace.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "spices",
+            "guide": "spices/05-NUTMEG-CLOVES-MACE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.spices.capsicum-chili.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "spices",
+            "guide": "spices/06-CAPSICUM-CHILI.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.spices.cumin-coriander-fennel.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "spices",
+            "guide": "spices/07-CUMIN-CORIANDER-FENNEL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.spices.cardamom-star-anise.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "spices",
+            "guide": "spices/08-CARDAMOM-STAR-ANISE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.spices.aromatics-herbs.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "spices",
+            "guide": "spices/09-AROMATICS-HERBS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.spices.chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "spices",
+            "guide": "spices/10-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "spices",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.spices.overview.pebble",
+      "id": "maxim.spices.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.overview.view",
+          "to": "maxim.spices.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-overview.json",
-            "module": "spices",
+            "guide": "spices/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.pepper-salt.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/01-PEPPER-SALT.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.spices.pepper-salt.pebble",
+      "id": "maxim.spices.pepper-salt.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.pepper-salt.view",
+          "to": "maxim.spices.pepper-salt.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-pepper-salt.json",
-            "module": "spices",
+            "guide": "spices/01-PEPPER-SALT.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-pepper-salt.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.cinnamon-cassia.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/02-CINNAMON-CASSIA.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.spices.cinnamon-cassia.pebble",
+      "id": "maxim.spices.cinnamon-cassia.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.cinnamon-cassia.view",
+          "to": "maxim.spices.cinnamon-cassia.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-cinnamon-cassia.json",
-            "module": "spices",
+            "guide": "spices/02-CINNAMON-CASSIA.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-cinnamon-cassia.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.turmeric-ginger-galangal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/03-TURMERIC-GINGER-GALANGAL.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.spices.turmeric-ginger-galangal.pebble",
+      "id": "maxim.spices.turmeric-ginger-galangal.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.turmeric-ginger-galangal.view",
+          "to": "maxim.spices.turmeric-ginger-galangal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-turmeric-ginger-galangal.json",
-            "module": "spices",
+            "guide": "spices/03-TURMERIC-GINGER-GALANGAL.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-turmeric-ginger-galangal.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.saffron-vanilla.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/04-SAFFRON-VANILLA.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.spices.saffron-vanilla.pebble",
+      "id": "maxim.spices.saffron-vanilla.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.saffron-vanilla.view",
+          "to": "maxim.spices.saffron-vanilla.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-saffron-vanilla.json",
-            "module": "spices",
+            "guide": "spices/04-SAFFRON-VANILLA.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-saffron-vanilla.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.nutmeg-cloves-mace.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/05-NUTMEG-CLOVES-MACE.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.spices.nutmeg-cloves-mace.pebble",
+      "id": "maxim.spices.nutmeg-cloves-mace.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.nutmeg-cloves-mace.view",
+          "to": "maxim.spices.nutmeg-cloves-mace.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-nutmeg-cloves-mace.json",
-            "module": "spices",
+            "guide": "spices/05-NUTMEG-CLOVES-MACE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-nutmeg-cloves-mace.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.capsicum-chili.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/06-CAPSICUM-CHILI.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.spices.capsicum-chili.pebble",
+      "id": "maxim.spices.capsicum-chili.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.capsicum-chili.view",
+          "to": "maxim.spices.capsicum-chili.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-capsicum-chili.json",
-            "module": "spices",
+            "guide": "spices/06-CAPSICUM-CHILI.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-capsicum-chili.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.cumin-coriander-fennel.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/07-CUMIN-CORIANDER-FENNEL.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.spices.cumin-coriander-fennel.pebble",
+      "id": "maxim.spices.cumin-coriander-fennel.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.cumin-coriander-fennel.view",
+          "to": "maxim.spices.cumin-coriander-fennel.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-cumin-coriander-fennel.json",
-            "module": "spices",
+            "guide": "spices/07-CUMIN-CORIANDER-FENNEL.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-cumin-coriander-fennel.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.cardamom-star-anise.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/08-CARDAMOM-STAR-ANISE.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.spices.cardamom-star-anise.pebble",
+      "id": "maxim.spices.cardamom-star-anise.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.cardamom-star-anise.view",
+          "to": "maxim.spices.cardamom-star-anise.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-cardamom-star-anise.json",
-            "module": "spices",
+            "guide": "spices/08-CARDAMOM-STAR-ANISE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-cardamom-star-anise.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.aromatics-herbs.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/09-AROMATICS-HERBS.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.spices.aromatics-herbs.pebble",
+      "id": "maxim.spices.aromatics-herbs.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.aromatics-herbs.view",
+          "to": "maxim.spices.aromatics-herbs.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-aromatics-herbs.json",
-            "module": "spices",
+            "guide": "spices/09-AROMATICS-HERBS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-aromatics-herbs.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.source-corpus.pebble",
+          "to": "maxim.spices.chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "spices",
             "guide": "spices/10-CHEMISTRY.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.spices.chemistry.pebble",
+      "id": "maxim.spices.chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.spices.chemistry.view",
+          "to": "maxim.spices.chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "spices",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.spices.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-spices-chemistry.json",
-            "module": "spices",
+            "guide": "spices/10-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-spices-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

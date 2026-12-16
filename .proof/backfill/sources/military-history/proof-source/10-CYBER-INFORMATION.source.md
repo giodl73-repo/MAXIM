@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-CYBER-INFORMATION.md or promote .proof/backfill/sources/military-history/proof-source/10-CYBER-INFORMATION.source.md after review"
 proof_original: "10-CYBER-INFORMATION.md"
+proof_repair_command: "proof backfill 10-CYBER-INFORMATION.md --output-source .proof/backfill/sources/military-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cyber and Information Warfare: The Fifth Domain
 
 ## The Big Picture: Cyber and Information Warfare Architecture
+
+At its 2016 Warsaw Summit, NATO recognized cyberspace as a domain of operations [@military-history-source-10].
 
 ```
 +------------------------------------------------------------------+

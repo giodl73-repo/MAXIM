@@ -52,6 +52,8 @@ MESOAMERICAN WRITING SYSTEMS
 
 ## Maya Writing: System Architecture
 
+A Maya word can be written with a logogram or assembled from syllabic signs. In some spellings, syllabic signs help indicate the reading of a logogram [@bmMayaGlyphs].
+
 ### Sign Count and Script Type
 
 ```

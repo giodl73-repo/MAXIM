@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Precipitation, runoff, and evaporation are transfers between water stores. A water budget accounts for both those transfers across its boundary and the change in storage [@usgsWaterCycle].
+
 ```
 +===========================================================================+
 |                    THE GLOBAL HYDROLOGICAL CYCLE                          |

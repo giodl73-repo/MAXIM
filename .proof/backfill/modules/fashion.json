@@ -40,9 +40,10 @@
       "fashion/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-fashion-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-fashion-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-fashion-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-fashion-source-corpus.mdport.json",
+    "mdport_pack_sections": 187,
     "guide_packs": [
       ".mdport/packs/maxim-fashion-overview.mdport.json",
       ".mdport/packs/maxim-fashion-couture-system.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-fashion-digital-fashion.mdport.json",
       ".mdport/packs/maxim-fashion-design-principles.mdport.json"
     ],
+    "guide_pack_sections": {
+      "fashion/00-OVERVIEW.md": 21,
+      "fashion/01-COUTURE-SYSTEM.md": 16,
+      "fashion/02-RTW-PRÊT.md": 13,
+      "fashion/03-FASHION-HISTORY.md": 21,
+      "fashion/04-FASHION-INDUSTRY.md": 15,
+      "fashion/05-FAST-FASHION.md": 14,
+      "fashion/06-RANA-PLAZA.md": 16,
+      "fashion/07-SUSTAINABILITY.md": 17,
+      "fashion/08-FASHION-THEORY.md": 19,
+      "fashion/09-DIGITAL-FASHION.md": 14,
+      "fashion/10-DESIGN-PRINCIPLES.md": 21
+    },
     "fletch_registry": ".fletch/registries/maxim-fashion-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

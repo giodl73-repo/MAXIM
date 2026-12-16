@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-POWER-TOOLS.md or promote .proof/backfill/sources/woodworking/proof-source/03-POWER-TOOLS.source.md after review"
 proof_original: "03-POWER-TOOLS.md"
+proof_repair_command: "proof backfill 03-POWER-TOOLS.md --output-source .proof/backfill/sources/woodworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Power Tools: Table Saw, Band Saw, Router, Lathe — Safety and Use
 
 ## The Big Picture
+
+A table saw guard covers the exposed portion of the blade above the table to reduce accidental contact [@woodworking-source-03].
 
 Power tools are force multipliers for stock preparation and repetitive operations. The table saw is the center of the modern power shop — every other tool position relative to it. Safety in power tools is not optional and not separable from technique: most serious injuries result from technique errors, not equipment failure.
 

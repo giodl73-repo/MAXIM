@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONTEMPORARY.md or promote .proof/backfill/sources/culinary-history/proof-source/09-CONTEMPORARY.source.md after review"
 proof_original: "09-CONTEMPORARY.md"
+proof_repair_command: "proof backfill 09-CONTEMPORARY.md --output-source .proof/backfill/sources/culinary-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -148,6 +151,8 @@ New garum-style applications (Noma, etc.):
 ---
 
 ## Food System Critique
+
+USDA’s Food Dollar series separates the share attributable to farm commodity sales from the share attributable to marketing costs. The measure tracks how domestic food spending is distributed through the supply chain [@usda-food-dollar].
 
 ### Michael Pollan's Framework
 

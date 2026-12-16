@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ENTIRE-MEROMORPHIC.md or promote .proof/backfill/sources/complex-analysis/proof-source/06-ENTIRE-MEROMORPHIC.source.md after review"
 proof_original: "06-ENTIRE-MEROMORPHIC.md"
+proof_repair_command: "proof backfill 06-ENTIRE-MEROMORPHIC.md --output-source .proof/backfill/sources/complex-analysis/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -219,6 +222,8 @@ HIERARCHY:
 ---
 
 ## Meromorphic Functions
+
+A meromorphic function is holomorphic away from its isolated poles. An isolated essential singularity cannot be included as a pole in its meromorphic domain [@dlmfComplexVariables].
 
 A **meromorphic function** on a domain Ω is holomorphic on Ω except at a set of isolated poles.
 

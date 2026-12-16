@@ -113,6 +113,8 @@ HTA vs CTA  (decompose the OBSERVABLE vs elicit the HIDDEN)
 
 ## 2. Observation and Self-Report
 
+NASA-TLX captures perceived workload through self-ratings on dimensions including mental demand, time pressure, effort, and frustration [@nasa-tlx].
+
 - **Direct observation and field study** capture work-as-done in context; **ethnographic** methods
   capture the culture (`11`). **Link analysis** counts movements/transitions between displays,
   controls, or people to inform layout (`06`).

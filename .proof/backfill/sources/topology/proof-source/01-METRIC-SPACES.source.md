@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-METRIC-SPACES.md or promote .proof/backfill/sources/topology/proof-source/01-METRIC-SPACES.source.md after review"
 proof_original: "01-METRIC-SPACES.md"
+proof_repair_command: "proof backfill 01-METRIC-SPACES.md --output-source .proof/backfill/sources/topology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -99,6 +102,8 @@ EQUIVALENT METRICS (give same open sets):
 ---
 
 ## Open and Closed Sets
+
+A set is open in a metric space when each of its points has a positive-radius open ball contained in the set [@leinsterGeneralTopology, §A1].
 
 ```
 OPEN BALL: B(x,r) = {y : d(x,y) < r}.  (Open — strict inequality)

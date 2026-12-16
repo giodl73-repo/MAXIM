@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 69,
+      "line": 71,
       "heading_context": "### Logistic Growth — Density Dependence",
       "confidence": "candidate",
       "text": "dN/dt = rN(1 - N/K)\n\nWHERE:\n  r = intrinsic rate of increase (maximal; at N→0)\n  K = carrying capacity (equilibrium at N = K)\n  (1 - N/K) = density-dependent damping term\n\nSOLUTION: Sigmoidal (S-curve)\n  N(t) = K / (1 + ((K-N₀)/N₀) × e^(-rt))\n\nN << K: growth ≈ exponential (N/K ≈ 0)\nN ≈ K/2: fastest growth (inflection point)\nN → K: growth slows to zero\nN > K: negative growth (population declines)",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 102,
+      "line": 104,
       "heading_context": "## Lotka-Volterra Predator-Prey Model",
       "confidence": "candidate",
       "text": "PREY (N): dN/dt = rN - αNP\n          [grows exponentially] - [killed by predators]\n\nPREDATOR (P): dP/dt = βNP - dP\n              [grows from prey] - [dies at rate d]\n\nPARAMETERS:\n  r = prey intrinsic growth rate\n  α = predation rate (probability of predator-prey encounter → kill)\n  β = conversion efficiency (prey eaten → predator offspring)\n  d = predator mortality rate\n\nEQUILIBRIUM (coexistence):\n  N* = d/β   (prey level that sustains predators)\n  P* = r/α   (predator level that controls prey)",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 153,
+      "line": 155,
       "heading_context": "## Lotka-Volterra Predator-Prey Model",
       "confidence": "candidate",
       "text": "TYPE I: Linear (passive filter feeders)\n  Consumption ∝ N (constant proportion)\n\nTYPE II: Saturating (most vertebrate predators)\n  Consumption plateaus (handling time limits)\n  At high N, predator is always handling prey\n  → \"Prey switching\" + \"low-density prey escape\"\n\nTYPE III: Sigmoidal (prey switching, learning predators)\n  At low N: reduced hunting effort (other prey available)\n  At medium N: switch + learn → rising\n  At high N: saturates like Type II\n  → Stabilizes predator-prey dynamics at low prey density",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 269,
+      "line": 271,
       "heading_context": "## Stochastic Demography — Extinction Risk",
       "confidence": "candidate",
       "text": "STOCHASTIC RISKS:\n  Environmental stochasticity: year-to-year variation in r\n    (droughts, harsh winters) → variance adds\n\n  Demographic stochasticity: random deaths/births in small N\n    (even at K=0 average drift, small N → random extinction)\n    Important when N < ~100 individuals\n\n  Genetic: inbreeding depression, loss of adaptive variation\n    (minimum viable population: MVP ~50-500 individuals)\n\n  Allee effects: positive density dependence at low N\n    (hard to find mates; reduced anti-predator defense)\n    → Below Allee threshold, population → 0 even with resources",

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/programming-language-theory/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/programming-language-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Programming Language Theory: Foundations and Frontiers — Landscape
 
 ## The Big Picture
+
+Operational semantics gives rules for program execution, and a type system can then be studied through theorems about how well-typed programs execute [@plt-sf-plf].
 
 PLT is the mathematical study of programming languages: what they mean, what they can express, how they ensure correctness. The central unifying insight — the Curry-Howard correspondence — reveals that type systems are logics, programs are proofs, and computation is proof normalization. This is not a metaphor; it is a theorem.
 

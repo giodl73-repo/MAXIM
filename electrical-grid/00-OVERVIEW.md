@@ -24,6 +24,8 @@ updated: null
 
 ## The Big Picture
 
+The grid connects generators and consumers through transmission lines, substations, transformers, and local distribution networks [@eia-grid-delivery].
+
 ```
 GENERATION              STEP-UP TX    HV TRANSMISSION           DISTRIBUTION       END USE
 (10 MW–1500 MW units)                 (230 kV – 765 kV)         (4–35 kV)

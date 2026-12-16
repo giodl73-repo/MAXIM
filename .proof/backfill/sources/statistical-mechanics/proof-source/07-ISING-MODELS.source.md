@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ISING-MODELS.md or promote .proof/backfill/sources/statistical-mechanics/proof-source/07-ISING-MODELS.source.md after review"
 proof_original: "07-ISING-MODELS.md"
+proof_repair_command: "proof backfill 07-ISING-MODELS.md --output-source .proof/backfill/sources/statistical-mechanics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Ising Model and Lattice Systems
 
 ## The Big Picture
+
+The nearest-neighbor Ising model places two-valued spins on a lattice and couples adjacent spins [@statistical-mechanics-source-05].
 
 The Ising model is the hydrogen atom of statistical mechanics. Simple enough to admit exact
 solutions in 1D and 2D, rich enough to capture the essential physics of phase transitions,

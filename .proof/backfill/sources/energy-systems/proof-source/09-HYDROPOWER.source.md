@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-HYDROPOWER.md or promote .proof/backfill/sources/energy-systems/proof-source/09-HYDROPOWER.source.md after review"
 proof_original: "09-HYDROPOWER.md"
+proof_repair_command: "proof backfill 09-HYDROPOWER.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ HYDROPOWER'S UNIQUE GRID ROLE:
 ---
 
 ## Fundamental Physics — Head, Flow, and Power
+
+Hydropower potential grows with both the rate of water flow and the change in elevation, called head [@doe-hydropower-works].
 
 ```
 HYDROPOWER EQUATION:

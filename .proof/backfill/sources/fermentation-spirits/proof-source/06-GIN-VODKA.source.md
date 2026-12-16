@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-GIN-VODKA.md or promote .proof/backfill/sources/fermentation-spirits/proof-source/06-GIN-VODKA.source.md after review"
 proof_original: "06-GIN-VODKA.md"
+proof_repair_command: "proof backfill 06-GIN-VODKA.md --output-source .proof/backfill/sources/fermentation-spirits/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ HISTORICAL FLOW:
 ---
 
 ## Vodka
+
+The U.S. standard classifies vodka as a type of neutral spirit and permits limited additions of sugar and citric acid [@cfr-vodka-neutral-spirits].
 
 ### The Neutral Spirit Paradox
 

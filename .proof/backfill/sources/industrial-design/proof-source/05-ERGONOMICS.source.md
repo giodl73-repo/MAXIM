@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ERGONOMICS.md or promote .proof/backfill/sources/industrial-design/proof-source/05-ERGONOMICS.source.md after review"
 proof_original: "05-ERGONOMICS.md"
+proof_repair_command: "proof backfill 05-ERGONOMICS.md --output-source .proof/backfill/sources/industrial-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ Ergonomics (human factors engineering) is the scientific discipline of designing
 > *population* doing a *task* over time.
 
 ## Anthropometrics: The Body's Dimensions
+
+Anthropometric data help designers accommodate differences in body dimensions across an intended user population [@nasa-human-integration-design].
 
 Anthropometrics is the systematic measurement of the human body for design purposes. The fundamental challenge: humans vary enormously, but designed objects must work for a range of users.
 

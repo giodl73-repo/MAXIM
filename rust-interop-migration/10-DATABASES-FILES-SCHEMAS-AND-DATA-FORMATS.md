@@ -66,6 +66,8 @@ can otherwise become accidental storage ABI.
 
 ## Expand, Migrate, Contract
 
+Add the new form while keeping the old form usable, migrate its consumers, and remove the old form after migration. Apply those phases separately when old consumers and new writers may overlap [@fowlerParallelChange].
+
 ```
   phase 1 EXPAND
     add nullable/new column, new event field, or new file version

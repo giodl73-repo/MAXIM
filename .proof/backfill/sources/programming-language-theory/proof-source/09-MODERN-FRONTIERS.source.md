@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MODERN-FRONTIERS.md or promote .proof/backfill/sources/programming-language-theory/proof-source/09-MODERN-FRONTIERS.source.md after review"
 proof_original: "09-MODERN-FRONTIERS.md"
+proof_repair_command: "proof backfill 09-MODERN-FRONTIERS.md --output-source .proof/backfill/sources/programming-language-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ The current frontiers of type theory are about extending static guarantees to mo
 ---
 
 ## 1. Gradual Typing
+
+Gradual typing allows precise and less precise type annotations within one language, with runtime checks where static information is insufficient [@plt-siek-taha].
 
 Siek and Taha (2006) — the foundational paper for mixing static and dynamic types:
 

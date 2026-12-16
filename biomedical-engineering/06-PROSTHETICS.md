@@ -56,6 +56,8 @@ with pattern recognition control, and is advancing toward direct neural integrat
 
 ## Amputation Levels and Biomechanical Implications
 
+The VA and DoD guideline considers amputation level alongside individual rehabilitation goals and outcomes [@va-dod-lower-limb-amputation].
+
 ### Amputation Level Classification
 
 ```

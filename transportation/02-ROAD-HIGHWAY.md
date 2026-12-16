@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Stopping sight distance includes the distance traveled while the driver reacts and the distance traveled while braking [@transportation-source-02].
+
 Roads are the default transportation infrastructure of the 20th and 21st centuries. Every other mode feeds into the road network at origin and destination. Understanding the engineering determines what roads can and cannot do — and why adding capacity often fails to solve congestion.
 
 ```

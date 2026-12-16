@@ -274,48 +274,21 @@ vulnerabilities exposed by COVID and Suez are now reshaping the map.
 
 ## Section 5: Global Value Chains & the Smile Curve
 
-```
-  GLOBAL VALUE CHAINS (GVCs):
-  Production fragmented across multiple countries, each specialized
-  in one stage of value chain based on comparative advantage
+A global value chain spreads production stages across countries. Gross
+exports record the full value of a shipment at the border. OECD Trade
+in Value Added indicators estimate which countries and industries
+contributed to that value [@oecdTradeValueAdded].
 
-  APPLE iPhONE — CANONICAL EXAMPLE:
-  ┌──────────────────────────────────────────────────────────────┐
-  │ Design + R&D: California (US) — highest value                │
-  │ Chip design: Apple Silicon, ARM (UK/US IP)                   │
-  │ Memory chips: Samsung/SK Hynix (Korea)                       │
-  │ Display: Samsung/LG/BOE (Korea/China)                        │
-  │ Camera: Sony sensors (Japan)                                 │
-  │ Rare Earth magnets: China                                    │
-  │ Assembly: Foxconn/TSMC contract (China/Taiwan/India now)     │
-  │ Software: iOS — California (US) — highest value              │
-  │ Brand + marketing: California (US)                           │
-  │ → Assembled in China for ~$5-10 labor value of $600 product  │
-  └──────────────────────────────────────────────────────────────┘
+Suppose country A exports a component worth $60 to country B. Country B
+assembles and tests the finished product and exports it to country C
+for $100. In this simplified example, A contributes $60 and B contributes
+$40. Adding the two gross exports gives $160 because the component
+appears in both shipments.
 
-  SMILE CURVE (Stan Shih, Acer, 1992):
-  ┌────────────────────────────────────────────────────────────────┐
-  │         Value                                                  │
-  │           ↑                                                    │
-  │    High ──│─────────────────────────────────────────────────   │
-  │           │ \                                           /      │
-  │           │  \   R&D/                       Branding  /        │
-  │           │   \  Design                     Marketing/         │
-  │           │    \                            Services/          │
-  │    Low  ──│─────────────────────────────────────────────────   │
-  │           │         \                      /                   │
-  │           │          \  Manufacturing     /                    │
-  │           │           ────────────────────                     │
-  │           +──────────────────────────────────→                 │
-  │                    Stage in value chain                        │
-  └────────────────────────────────────────────────────────────────┘
-
-  Curve has DEEPENED since 1990s: manufacturing value share declining;
-  intellectual property + brand value increasing
-  → "Factory of the world" = low-margin commodity
-  China's industrial policy goal: move up the smile curve (COMAC aircraft,
-    Huawei 5G equipment, BYD EVs with own design) — moving up the curve
-```
+The smile curve depicts a pattern in which activities such as design and
+branding capture more value than assembly. The curve is a hypothesis to
+check against evidence for a particular product or industry. An export
+price alone cannot tell you which activity captured the most value.
 
 ---
 
@@ -577,7 +550,7 @@ vulnerabilities exposed by COVID and Suez are now reshaping the map.
 | Economic Geography Question | Key Answer |
 |---|---|
 | Why does Silicon Valley persist despite high costs? | Deep talent pool + VC network + knowledge spillovers (agglomeration lock-in) |
-| What is the smile curve? | Value distribution in GVC — R&D/design + branding capture most value; manufacturing least |
+| What is the smile curve? | An illustrative pattern in which design and branding capture more value than assembly |
 | Why was Shenzhen SEZ transformative? | First Chinese laboratory for market mechanisms; proved export-led manufacturing model |
 | What made container shipping revolutionary? | Standardization → 10-20× faster loading → 90% cost reduction → enabled GVC fragmentation |
 | What is world systems theory's lasting contribution? | Core-periphery value extraction patterns; unequal exchange; challenged by China's mobility between zones |

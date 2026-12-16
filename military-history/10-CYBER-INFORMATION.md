@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Cyber and Information Warfare Architecture
 
+At its 2016 Warsaw Summit, NATO recognized cyberspace as a domain of operations [@military-history-source-10].
+
 ```
 +------------------------------------------------------------------+
 |           CYBER AND INFORMATION WARFARE DOMAIN MAP               |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-DEPENDENT-TYPES.md or promote .proof/backfill/sources/programming-language-theory/proof-source/06-DEPENDENT-TYPES.source.md after review"
 proof_original: "06-DEPENDENT-TYPES.md"
+proof_repair_command: "proof backfill 06-DEPENDENT-TYPES.md --output-source .proof/backfill/sources/programming-language-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ Dependent types are types that depend on *values*. This collapses the distinctio
 ---
 
 ## 1. The Dependent Type Vocabulary
+
+A dependent function type permits the result type to refer to the function argument [@plt-lean-pi].
 
 **Π type (dependent product)**:
 ```

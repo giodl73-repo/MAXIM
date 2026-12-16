@@ -72,6 +72,8 @@ THE OPENING
 
 ## Paul Rand (1914-1996)
 
+IBM credits Paul Rand with its striped lettermark. The eight-bar design belongs to a sequence of IBM marks that also included an earlier solid-letter design [@ibmLogoHistory].
+
 The theorist-practitioner who defined American corporate modernism.
 
 ```

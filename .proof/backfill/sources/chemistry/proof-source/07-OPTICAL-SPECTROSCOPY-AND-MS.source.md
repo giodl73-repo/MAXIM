@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-OPTICAL-SPECTROSCOPY-AND-MS.md or promote .proof/backfill/sources/chemistry/proof-source/07-OPTICAL-SPECTROSCOPY-AND-MS.source.md after review"
 proof_original: "07-OPTICAL-SPECTROSCOPY-AND-MS.md"
+proof_repair_command: "proof backfill 07-OPTICAL-SPECTROSCOPY-AND-MS.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -85,6 +88,8 @@ either/or IR answers this guide is for.
 ---
 
 ## UV-Vis, Fluorescence, Photochemistry
+
+The Beer–Lambert relationship describes absorbance as proportional to path length and concentration for monochromatic radiation in a homogeneous medium. Use the molar absorption coefficient for the wavelength being measured [@iupacBeerLambert].
 
 **UV-Vis** probes electronic transitions of chromophores: π→π* (intense, ε ~10⁴) and
 n→π* (weak, ε ~10–100). Extending **conjugation raises λ_max** (bathochromic/red

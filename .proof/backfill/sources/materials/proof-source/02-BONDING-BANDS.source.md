@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BONDING-BANDS.md or promote .proof/backfill/sources/materials/proof-source/02-BONDING-BANDS.source.md after review"
 proof_original: "02-BONDING-BANDS.md"
+proof_repair_command: "proof backfill 02-BONDING-BANDS.md --output-source .proof/backfill/sources/materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ electrons are shared between atoms.
 ---
 
 ## Four Bonding Types
+
+The metallic bonding model treats valence electrons as delocalized across the solid [@mat-os-solids].
 
 ### 1. Ionic Bonding
 

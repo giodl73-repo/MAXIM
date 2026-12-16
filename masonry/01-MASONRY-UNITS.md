@@ -48,6 +48,8 @@ MASONRY UNIT FAMILIES
 
 ## Brick: Sizes
 
+Nominal brick dimensions used for modular layout include the intended mortar joint allowance [@mas-bia-dimensions].
+
 Brick dimensions are expressed as **actual × nominal**. Nominal = actual + one mortar joint (typically 3/8").
 
 ```

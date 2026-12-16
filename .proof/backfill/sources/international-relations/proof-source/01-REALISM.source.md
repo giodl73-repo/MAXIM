@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-REALISM.md or promote .proof/backfill/sources/international-relations/proof-source/01-REALISM.source.md after review"
 proof_original: "01-REALISM.md"
+proof_repair_command: "proof backfill 01-REALISM.md --output-source .proof/backfill/sources/international-relations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ REALISM — FAMILY TREE
 ---
 
 ## Classical Realism: Morgenthau
+
+Morgenthau defines political interest in terms of power, giving classical realism a way to interpret foreign policy across cases [@ir-sep-realism].
 
 Hans Morgenthau (*Politics Among Nations*, 1948) built the foundational American IR realist framework. Written for postwar policy audience; the most influential IR textbook of the 20th century.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Veron and colleagues mapped coral species distributions to identify the Coral Triangle as a region of unusually high reef-building coral diversity [@veron-coral-triangle].
+
 Reef biodiversity is not uniformly distributed. The Indo-Pacific contains the overwhelming majority of coral and reef-fish species, with an epicenter in the Coral Triangle. The Caribbean is a separate, impoverished fauna by comparison — the result of geological isolation, extinction events, and a smaller total reef area. Understanding this pattern requires both evolutionary history and ecology.
 
 ```

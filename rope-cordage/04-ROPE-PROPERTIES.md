@@ -21,6 +21,8 @@ updated: null
 
 ## The Performance Framework
 
+Creep is a gradual increase in rope length under sustained load [@rope-cordage-source-04].
+
 Rope performance is multidimensional. A rope optimized for strength may fail on UV exposure; a rope optimized for shock absorption may creep unacceptably under sustained load. The correct specification requires knowing which properties govern the application.
 
 ```

@@ -4,7 +4,7 @@
   "registry_id": "maxim-pathology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.pathology.source-corpus.pebble",
+      "id": "maxim.pathology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,122 @@
       ],
       "edges": [
         {
-          "to": "maxim-pathology-source-corpus",
+          "to": "maxim.pathology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-source-corpus.json",
             "module": "pathology",
+            "guide": "pathology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.cell-injury-adaptation-and-death.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/01-CELL-INJURY-ADAPTATION-AND-DEATH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.inflammation-and-tissue-repair.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/02-INFLAMMATION-AND-TISSUE-REPAIR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.hemodynamic-disorders-thrombosis-and-shock.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/03-HEMODYNAMIC-DISORDERS-THROMBOSIS-AND-SHOCK.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.immunopathology-and-tissue-injury.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/04-IMMUNOPATHOLOGY-AND-TISSUE-INJURY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.neoplasia-carcinogenesis-and-tumor-biology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/05-NEOPLASIA-CARCINOGENESIS-AND-TUMOR-BIOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.genetic-developmental-and-metabolic-pathology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/06-GENETIC-DEVELOPMENTAL-AND-METABOLIC-PATHOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.environmental-nutritional-and-toxic-injury.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/07-ENVIRONMENTAL-NUTRITIONAL-AND-TOXIC-INJURY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.laboratory-medicine.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/08-LABORATORY-MEDICINE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.anatomic-pathology-technique.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/09-ANATOMIC-PATHOLOGY-TECHNIQUE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.diagnosis-pattern-recognition-and-reporting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/10-DIAGNOSIS-PATTERN-RECOGNITION-AND-REPORTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.pathology.quality-error-and-the-diagnostic-laboratory-as-system.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "pathology",
+            "guide": "pathology/11-QUALITY-ERROR-AND-THE-DIAGNOSTIC-LABORATORY-AS-SYSTEM.md",
             "custody": "partial"
           }
         }
@@ -35,14 +145,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "pathology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +168,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/00-OVERVIEW.md",
@@ -91,7 +202,7 @@
       }
     },
     {
-      "id": "maxim.pathology.overview.pebble",
+      "id": "maxim.pathology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +212,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.overview.view",
+          "to": "maxim.pathology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-overview.json",
-            "module": "pathology",
+            "guide": "pathology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +228,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +389,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.cell-injury-adaptation-and-death.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/01-CELL-INJURY-ADAPTATION-AND-DEATH.md",
@@ -320,7 +423,7 @@
       }
     },
     {
-      "id": "maxim.pathology.cell-injury-adaptation-and-death.pebble",
+      "id": "maxim.pathology.cell-injury-adaptation-and-death.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +433,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.cell-injury-adaptation-and-death.view",
+          "to": "maxim.pathology.cell-injury-adaptation-and-death.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-cell-injury-adaptation-and-death.json",
-            "module": "pathology",
+            "guide": "pathology/01-CELL-INJURY-ADAPTATION-AND-DEATH.md",
             "custody": "partial"
           }
         }
@@ -355,13 +449,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-cell-injury-adaptation-and-death.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +610,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.inflammation-and-tissue-repair.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/02-INFLAMMATION-AND-TISSUE-REPAIR.md",
@@ -549,7 +644,7 @@
       }
     },
     {
-      "id": "maxim.pathology.inflammation-and-tissue-repair.pebble",
+      "id": "maxim.pathology.inflammation-and-tissue-repair.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +654,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.inflammation-and-tissue-repair.view",
+          "to": "maxim.pathology.inflammation-and-tissue-repair.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-inflammation-and-tissue-repair.json",
-            "module": "pathology",
+            "guide": "pathology/02-INFLAMMATION-AND-TISSUE-REPAIR.md",
             "custody": "partial"
           }
         }
@@ -584,13 +670,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-inflammation-and-tissue-repair.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +831,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.hemodynamic-disorders-thrombosis-and-shock.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/03-HEMODYNAMIC-DISORDERS-THROMBOSIS-AND-SHOCK.md",
@@ -778,7 +865,7 @@
       }
     },
     {
-      "id": "maxim.pathology.hemodynamic-disorders-thrombosis-and-shock.pebble",
+      "id": "maxim.pathology.hemodynamic-disorders-thrombosis-and-shock.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +875,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.hemodynamic-disorders-thrombosis-and-shock.view",
+          "to": "maxim.pathology.hemodynamic-disorders-thrombosis-and-shock.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-hemodynamic-disorders-thrombosis-and-shock.json",
-            "module": "pathology",
+            "guide": "pathology/03-HEMODYNAMIC-DISORDERS-THROMBOSIS-AND-SHOCK.md",
             "custody": "partial"
           }
         }
@@ -813,13 +891,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-hemodynamic-disorders-thrombosis-and-shock.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1052,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.immunopathology-and-tissue-injury.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/04-IMMUNOPATHOLOGY-AND-TISSUE-INJURY.md",
@@ -1007,7 +1086,7 @@
       }
     },
     {
-      "id": "maxim.pathology.immunopathology-and-tissue-injury.pebble",
+      "id": "maxim.pathology.immunopathology-and-tissue-injury.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1096,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.immunopathology-and-tissue-injury.view",
+          "to": "maxim.pathology.immunopathology-and-tissue-injury.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-immunopathology-and-tissue-injury.json",
-            "module": "pathology",
+            "guide": "pathology/04-IMMUNOPATHOLOGY-AND-TISSUE-INJURY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1112,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-immunopathology-and-tissue-injury.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1273,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.neoplasia-carcinogenesis-and-tumor-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/05-NEOPLASIA-CARCINOGENESIS-AND-TUMOR-BIOLOGY.md",
@@ -1236,7 +1307,7 @@
       }
     },
     {
-      "id": "maxim.pathology.neoplasia-carcinogenesis-and-tumor-biology.pebble",
+      "id": "maxim.pathology.neoplasia-carcinogenesis-and-tumor-biology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1317,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.neoplasia-carcinogenesis-and-tumor-biology.view",
+          "to": "maxim.pathology.neoplasia-carcinogenesis-and-tumor-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-neoplasia-carcinogenesis-and-tumor-biology.json",
-            "module": "pathology",
+            "guide": "pathology/05-NEOPLASIA-CARCINOGENESIS-AND-TUMOR-BIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1333,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-neoplasia-carcinogenesis-and-tumor-biology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1494,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.genetic-developmental-and-metabolic-pathology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/06-GENETIC-DEVELOPMENTAL-AND-METABOLIC-PATHOLOGY.md",
@@ -1465,7 +1528,7 @@
       }
     },
     {
-      "id": "maxim.pathology.genetic-developmental-and-metabolic-pathology.pebble",
+      "id": "maxim.pathology.genetic-developmental-and-metabolic-pathology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1538,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.genetic-developmental-and-metabolic-pathology.view",
+          "to": "maxim.pathology.genetic-developmental-and-metabolic-pathology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-genetic-developmental-and-metabolic-pathology.json",
-            "module": "pathology",
+            "guide": "pathology/06-GENETIC-DEVELOPMENTAL-AND-METABOLIC-PATHOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1554,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-genetic-developmental-and-metabolic-pathology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1715,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.environmental-nutritional-and-toxic-injury.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/07-ENVIRONMENTAL-NUTRITIONAL-AND-TOXIC-INJURY.md",
@@ -1694,7 +1749,7 @@
       }
     },
     {
-      "id": "maxim.pathology.environmental-nutritional-and-toxic-injury.pebble",
+      "id": "maxim.pathology.environmental-nutritional-and-toxic-injury.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1759,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.environmental-nutritional-and-toxic-injury.view",
+          "to": "maxim.pathology.environmental-nutritional-and-toxic-injury.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-environmental-nutritional-and-toxic-injury.json",
-            "module": "pathology",
+            "guide": "pathology/07-ENVIRONMENTAL-NUTRITIONAL-AND-TOXIC-INJURY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1775,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-environmental-nutritional-and-toxic-injury.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1936,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.laboratory-medicine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/08-LABORATORY-MEDICINE.md",
@@ -1923,7 +1970,7 @@
       }
     },
     {
-      "id": "maxim.pathology.laboratory-medicine.pebble",
+      "id": "maxim.pathology.laboratory-medicine.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1980,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.laboratory-medicine.view",
+          "to": "maxim.pathology.laboratory-medicine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-laboratory-medicine.json",
-            "module": "pathology",
+            "guide": "pathology/08-LABORATORY-MEDICINE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1996,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-laboratory-medicine.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2157,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.anatomic-pathology-technique.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/09-ANATOMIC-PATHOLOGY-TECHNIQUE.md",
@@ -2152,7 +2191,7 @@
       }
     },
     {
-      "id": "maxim.pathology.anatomic-pathology-technique.pebble",
+      "id": "maxim.pathology.anatomic-pathology-technique.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2201,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.anatomic-pathology-technique.view",
+          "to": "maxim.pathology.anatomic-pathology-technique.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-anatomic-pathology-technique.json",
-            "module": "pathology",
+            "guide": "pathology/09-ANATOMIC-PATHOLOGY-TECHNIQUE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2217,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-anatomic-pathology-technique.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2378,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.diagnosis-pattern-recognition-and-reporting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/10-DIAGNOSIS-PATTERN-RECOGNITION-AND-REPORTING.md",
@@ -2381,7 +2412,7 @@
       }
     },
     {
-      "id": "maxim.pathology.diagnosis-pattern-recognition-and-reporting.pebble",
+      "id": "maxim.pathology.diagnosis-pattern-recognition-and-reporting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2422,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.diagnosis-pattern-recognition-and-reporting.view",
+          "to": "maxim.pathology.diagnosis-pattern-recognition-and-reporting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-diagnosis-pattern-recognition-and-reporting.json",
-            "module": "pathology",
+            "guide": "pathology/10-DIAGNOSIS-PATTERN-RECOGNITION-AND-REPORTING.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2438,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-diagnosis-pattern-recognition-and-reporting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2576,9 +2599,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.source-corpus.pebble",
+          "to": "maxim.pathology.quality-error-and-the-diagnostic-laboratory-as-system.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "pathology",
             "guide": "pathology/11-QUALITY-ERROR-AND-THE-DIAGNOSTIC-LABORATORY-AS-SYSTEM.md",
@@ -2610,7 +2633,7 @@
       }
     },
     {
-      "id": "maxim.pathology.quality-error-and-the-diagnostic-laboratory-as-system.pebble",
+      "id": "maxim.pathology.quality-error-and-the-diagnostic-laboratory-as-system.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2620,21 +2643,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.pathology.quality-error-and-the-diagnostic-laboratory-as-system.view",
+          "to": "maxim.pathology.quality-error-and-the-diagnostic-laboratory-as-system.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "pathology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.pathology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-pathology-quality-error-and-the-diagnostic-laboratory-as-system.json",
-            "module": "pathology",
+            "guide": "pathology/11-QUALITY-ERROR-AND-THE-DIAGNOSTIC-LABORATORY-AS-SYSTEM.md",
             "custody": "partial"
           }
         }
@@ -2645,13 +2659,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-pathology-quality-error-and-the-diagnostic-laboratory-as-system.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

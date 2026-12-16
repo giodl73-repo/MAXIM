@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Planetary protection seeks to prevent harmful forward contamination.
+This preserves the ability of later missions to distinguish indigenous
+evidence from material brought from Earth.
+[@nasaPlanetaryProtection].
+
 ```
 +-----------------------------------------------------------------------+
 |                    PANSPERMIA TAXONOMY                                |

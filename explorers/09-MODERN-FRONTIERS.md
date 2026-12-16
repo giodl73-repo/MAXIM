@@ -61,6 +61,8 @@ THE NEW FRONTIERS: 1930–PRESENT
 
 ## Auguste Piccard (1884–1962) and Jean Piccard (1884–1963)
 
+A contemporary report identifies Charles Kipfer as Auguste Piccard’s companion on the 1931 balloon flight into the stratosphere [@jama-piccard-kipfer].
+
 ### Bio Snapshot
 
 **Auguste Piccard**: Swiss physicist. ETH Zurich professor. Identical twin (Jean). Built the world's first pressurized balloon gondola to study cosmic rays in the stratosphere. Later designed the bathyscaphe — applied the same floating-chamber principle to the ocean abyss.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-PACIFIC-EXPLORATION.md or promote .proof/backfill/sources/explorers/proof-source/04-PACIFIC-EXPLORATION.source.md after review"
 proof_original: "04-PACIFIC-EXPLORATION.md"
+proof_repair_command: "proof backfill 04-PACIFIC-EXPLORATION.md --output-source .proof/backfill/sources/explorers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -48,6 +51,8 @@ MAPPING THE PACIFIC: 1642–1795
 ---
 
 ## James Cook (1728–1779)
+
+One objective of the Endeavour voyage was to observe the 1769 transit of Venus from Tahiti [@rmg-cook-timeline].
 
 ### Bio Snapshot
 

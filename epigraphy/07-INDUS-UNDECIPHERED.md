@@ -50,6 +50,8 @@ or guessing the language -- an extremely high bar.
 
 ## Indus Valley Script: The Major Unsolved Problem
 
+The surviving corpus includes inscriptions on several kinds of objects, including seals and pottery. Context can inform how an object was used without establishing the reading of its signs [@harappaInscribedObjects].
+
 ### Basic Facts
 
 ```

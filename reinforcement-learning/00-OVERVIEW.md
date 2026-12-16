@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Reinforcement learning studies how an agent can learn to act from interaction and reward feedback [@sutton-barto-reinforcement].
+
 Reinforcement learning is the study of agents that learn to act by interacting
 with an environment, optimizing a scalar reward over time. Unlike supervised
 learning, there is no labeled "correct action" — only a delayed, evaluative

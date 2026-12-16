@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-STRONG-CONNECTIVITY.md or promote .proof/backfill/sources/graph-algorithms/proof-source/05-STRONG-CONNECTIVITY.source.md after review"
 proof_original: "05-STRONG-CONNECTIVITY.md"
+proof_repair_command: "proof backfill 05-STRONG-CONNECTIVITY.md --output-source .proof/backfill/sources/graph-algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ trick worth owning; everything here is a corollary of it.
 ---
 
 ## Strongly Connected Components (SCCs)
+
+Contracting each strongly connected component of a directed graph to one vertex gives an acyclic graph after dropping internal edges. A cycle between components would make all of them mutually reachable [@ericksonAlgorithms, Depth-First Search].
 
 In a **directed** graph, an SCC is a maximal set of vertices that are *mutually
 reachable*: for every pair u, v in the SCC, there is a path u→v *and* a path v→u.

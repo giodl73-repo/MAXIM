@@ -59,6 +59,8 @@ ship. Everything else is bookkeeping on that idea.
 
 ## Layer 1: Longitudinal Strength — Hogging and Sagging
 
+The hull-girder model treats a ship as a beam, with bending caused by the difference between longitudinal distributions of weight and buoyancy [@nav-usna-hull].
+
 Sum weight and buoyancy at each station along the length. Their difference is the **load
 curve** q(x). Integrate q(x) once to get the **shear force** Q(x); integrate again to get
 the **bending moment** M(x). This is ordinary Euler-Bernoulli beam theory (`structural/`),

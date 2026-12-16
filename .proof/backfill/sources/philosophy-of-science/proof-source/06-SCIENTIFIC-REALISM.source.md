@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SCIENTIFIC-REALISM.md or promote .proof/backfill/sources/philosophy-of-science/proof-source/06-SCIENTIFIC-REALISM.source.md after review"
 proof_original: "06-SCIENTIFIC-REALISM.md"
+proof_repair_command: "proof backfill 06-SCIENTIFIC-REALISM.md --output-source .proof/backfill/sources/philosophy-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ The central question: do theoretical entities posited by successful science — 
 ---
 
 ## Inference to Best Explanation (IBE)
+
+The no-miracles argument treats the empirical success of mature theories as evidence for their approximate truth, a conclusion critics dispute [@philsci-sep-realism].
 
 ### The Realist's Core Inference
 

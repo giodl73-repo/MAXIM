@@ -88,6 +88,8 @@ STORAGE APPLICATION LANDSCAPE (duration vs power)
 
 ## Pumped Hydro — The Incumbent
 
+An open-loop pumped storage system has a connection to a naturally flowing water feature, while a closed-loop system uses reservoirs without that connection [@doe-pumped-hydropower].
+
 Pumped hydro stores 93% of global installed grid storage capacity (by GWh). It works
 by moving water uphill (off-peak, cheap electricity) and generating downhill (on-peak).
 

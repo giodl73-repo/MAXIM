@@ -23,6 +23,8 @@ updated: null
 
 ## 0. Object Pipeline → Text Stream: The Fundamental Shift
 
+PowerShell cmdlets pass objects through the pipeline so downstream commands can inspect their properties [@scripting-source-00].
+
 The single most disorienting aspect of moving from PowerShell (or NuShell, or any object-pipeline shell) to Bash/Zsh/Fish is not the syntax — it is the pipeline model. Everything else follows from this.
 
 ```

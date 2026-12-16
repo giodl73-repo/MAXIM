@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-PROCESSES-SERVICES-IPC-AND-NETWORKING.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/11-PROCESSES-SERVICES-IPC-AND-NETWORKING.source.md after review"
 proof_original: "11-PROCESSES-SERVICES-IPC-AND-NETWORKING.md"
+proof_repair_command: "proof backfill 11-PROCESSES-SERVICES-IPC-AND-NETWORKING.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/11-PROCESSES-SERVICES-IPC-AND-NETWORKING.md
 canonical_path: rust-interop-migration/11-PROCESSES-SERVICES-IPC-AND-NETWORKING.md
-backsource_ids: [proof-backfill:rust-interop-migration:11-processes-services-ipc-networking]
+backsource_ids: [proof-backfill:rust-interop-migration:11-processes-services-ipc-networking, git-history:rust-interop-migration:11-processes-services-ipc-networking]
 concepts: [process boundary, service migration, IPC, networking, sidecar, protocol, backpressure, idempotency]
 root_concepts: [process interop]
 index_roles: [guide, root-concept]
@@ -98,6 +101,8 @@ transforms overload into cascading failure.
 | Shutdown | Drain, cancel, checkpoint, and forced termination behavior |
 
 ## Child Process Example
+
+Dropping a Rust `Child` handle does not wait for the process. The parent should define how it waits for or reaps the child during normal completion and shutdown [@rustStdChild].
 
 ```rust
 use std::{

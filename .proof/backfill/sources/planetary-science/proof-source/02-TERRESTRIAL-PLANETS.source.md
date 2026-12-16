@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-TERRESTRIAL-PLANETS.md or promote .proof/backfill/sources/planetary-science/proof-source/02-TERRESTRIAL-PLANETS.source.md after review"
 proof_original: "02-TERRESTRIAL-PLANETS.md"
+proof_repair_command: "proof backfill 02-TERRESTRIAL-PLANETS.md --output-source .proof/backfill/sources/planetary-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ Earth's plate tectonics are all poorly understood from first principles.
 ---
 
 ## Internal Structure
+
+Mercury has a metallic core that occupies an unusually large fraction of its radius compared with the other terrestrial planets [@planet-nasa-mercury].
 
 All terrestrial planets differentiated: heavy metals sank to form an iron core; silicate mantle surrounds it; thin crust on top.
 

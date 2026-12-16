@@ -55,6 +55,8 @@ H.P. Grice (1913–1988) laid the foundations by identifying the inferential mec
 
 ## Grice's Cooperative Principle
 
+Grice explains conversational implicatures through inferences about a speaker’s utterance, the conversational context, and expectations of cooperation [@sepImplicature].
+
 Paul Grice's 1967 William James Lectures (published 1975 as "Logic and Conversation") introduced the framework.
 
 ### The Cooperative Principle

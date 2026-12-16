@@ -39,9 +39,10 @@
       "graph-algorithms/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-graph-algorithms-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-graph-algorithms-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-graph-algorithms-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-graph-algorithms-source-corpus.mdport.json",
+    "mdport_pack_sections": 87,
     "guide_packs": [
       ".mdport/packs/maxim-graph-algorithms-overview.mdport.json",
       ".mdport/packs/maxim-graph-algorithms-representations.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-graph-algorithms-spectral-and-random.mdport.json",
       ".mdport/packs/maxim-graph-algorithms-planarity-and-structure.mdport.json"
     ],
+    "guide_pack_sections": {
+      "graph-algorithms/00-OVERVIEW.md": 7,
+      "graph-algorithms/01-REPRESENTATIONS.md": 9,
+      "graph-algorithms/02-TRAVERSAL.md": 10,
+      "graph-algorithms/03-SHORTEST-PATHS.md": 9,
+      "graph-algorithms/04-MINIMUM-SPANNING-TREES.md": 10,
+      "graph-algorithms/05-STRONG-CONNECTIVITY.md": 9,
+      "graph-algorithms/06-MAX-FLOW-MATCHING.md": 8,
+      "graph-algorithms/07-NP-HARD-GRAPHS.md": 8,
+      "graph-algorithms/08-SPECTRAL-AND-RANDOM.md": 8,
+      "graph-algorithms/09-PLANARITY-AND-STRUCTURE.md": 9
+    },
     "fletch_registry": ".fletch/registries/maxim-graph-algorithms-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

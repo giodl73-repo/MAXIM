@@ -95,6 +95,8 @@ The standard cache coherence protocol. Each cache line is in one of four states.
 
 ## MOESI: Adding the Owned State
 
+In AMD’s description of MOESI, an Owned line holds the latest value and can coexist with Shared copies in other caches. The owner remains responsible for supplying the data while memory may hold an older value [@amd-amd64-system-programming, Cache Coherency].
+
 ```
   MOESI extends MESI with:
 

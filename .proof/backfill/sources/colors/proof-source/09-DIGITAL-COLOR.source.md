@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DIGITAL-COLOR.md or promote .proof/backfill/sources/colors/proof-source/09-DIGITAL-COLOR.source.md after review"
 proof_original: "09-DIGITAL-COLOR.md"
+proof_repair_command: "proof backfill 09-DIGITAL-COLOR.md --output-source .proof/backfill/sources/colors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -111,6 +114,8 @@ BANDING ARTIFACT:
 ---
 
 ## Gamma Encoding
+
+The sRGB transfer function is piecewise. It uses a linear segment near black and a power-law segment across the rest of its standard range [@w3c-css-color-4, section 10.2].
 
 ```
 THE PROBLEM (perceptual quantization):

@@ -21,6 +21,8 @@ updated: null
 
 ## Big Picture: The Hybrid Classical-Quantum Loop
 
+Variational quantum algorithms use a classical optimizer to adjust the parameters of a quantum circuit [@quantum-computing-source-05].
+
 ```
 
                    VARIATIONAL HYBRID ARCHITECTURE

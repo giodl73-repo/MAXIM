@@ -4,7 +4,7 @@
   "registry_id": "maxim-glassmaking-source-corpus",
   "fletches": [
     {
-      "id": "maxim.glassmaking.source-corpus.pebble",
+      "id": "maxim.glassmaking.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-glassmaking-source-corpus",
+          "to": "maxim.glassmaking.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-source-corpus.json",
             "module": "glassmaking",
+            "guide": "glassmaking/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.glassmaking.glass-science.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "glassmaking",
+            "guide": "glassmaking/01-GLASS-SCIENCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.glassmaking.raw-materials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "glassmaking",
+            "guide": "glassmaking/02-RAW-MATERIALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.glassmaking.forming-techniques.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "glassmaking",
+            "guide": "glassmaking/03-FORMING-TECHNIQUES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.glassmaking.float-glass.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "glassmaking",
+            "guide": "glassmaking/04-FLOAT-GLASS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.glassmaking.specialty-glass.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "glassmaking",
+            "guide": "glassmaking/05-SPECIALTY-GLASS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.glassmaking.safety-glass.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "glassmaking",
+            "guide": "glassmaking/06-SAFETY-GLASS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.glassmaking.optical-fiber.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "glassmaking",
+            "guide": "glassmaking/07-OPTICAL-FIBER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.glassmaking.historical-glassmaking.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "glassmaking",
+            "guide": "glassmaking/08-HISTORICAL-GLASSMAKING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.glassmaking.art-glass.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "glassmaking",
+            "guide": "glassmaking/09-ART-GLASS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.glassmaking.glass-trades.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "glassmaking",
+            "guide": "glassmaking/10-GLASS-TRADES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "glassmaking",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.overview.pebble",
+      "id": "maxim.glassmaking.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.overview.view",
+          "to": "maxim.glassmaking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-overview.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.glass-science.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/01-GLASS-SCIENCE.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.glass-science.pebble",
+      "id": "maxim.glassmaking.glass-science.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.glass-science.view",
+          "to": "maxim.glassmaking.glass-science.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-glass-science.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/01-GLASS-SCIENCE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-glass-science.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.raw-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/02-RAW-MATERIALS.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.raw-materials.pebble",
+      "id": "maxim.glassmaking.raw-materials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.raw-materials.view",
+          "to": "maxim.glassmaking.raw-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-raw-materials.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/02-RAW-MATERIALS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-raw-materials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.forming-techniques.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/03-FORMING-TECHNIQUES.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.forming-techniques.pebble",
+      "id": "maxim.glassmaking.forming-techniques.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.forming-techniques.view",
+          "to": "maxim.glassmaking.forming-techniques.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-forming-techniques.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/03-FORMING-TECHNIQUES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-forming-techniques.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.float-glass.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/04-FLOAT-GLASS.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.float-glass.pebble",
+      "id": "maxim.glassmaking.float-glass.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.float-glass.view",
+          "to": "maxim.glassmaking.float-glass.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-float-glass.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/04-FLOAT-GLASS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-float-glass.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.specialty-glass.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/05-SPECIALTY-GLASS.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.specialty-glass.pebble",
+      "id": "maxim.glassmaking.specialty-glass.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.specialty-glass.view",
+          "to": "maxim.glassmaking.specialty-glass.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-specialty-glass.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/05-SPECIALTY-GLASS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-specialty-glass.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.safety-glass.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/06-SAFETY-GLASS.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.safety-glass.pebble",
+      "id": "maxim.glassmaking.safety-glass.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.safety-glass.view",
+          "to": "maxim.glassmaking.safety-glass.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-safety-glass.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/06-SAFETY-GLASS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-safety-glass.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.optical-fiber.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/07-OPTICAL-FIBER.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.optical-fiber.pebble",
+      "id": "maxim.glassmaking.optical-fiber.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.optical-fiber.view",
+          "to": "maxim.glassmaking.optical-fiber.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-optical-fiber.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/07-OPTICAL-FIBER.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-optical-fiber.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.historical-glassmaking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/08-HISTORICAL-GLASSMAKING.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.historical-glassmaking.pebble",
+      "id": "maxim.glassmaking.historical-glassmaking.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.historical-glassmaking.view",
+          "to": "maxim.glassmaking.historical-glassmaking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-historical-glassmaking.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/08-HISTORICAL-GLASSMAKING.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-historical-glassmaking.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.art-glass.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/09-ART-GLASS.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.art-glass.pebble",
+      "id": "maxim.glassmaking.art-glass.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.art-glass.view",
+          "to": "maxim.glassmaking.art-glass.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-art-glass.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/09-ART-GLASS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-art-glass.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.source-corpus.pebble",
+          "to": "maxim.glassmaking.glass-trades.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "glassmaking",
             "guide": "glassmaking/10-GLASS-TRADES.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.glassmaking.glass-trades.pebble",
+      "id": "maxim.glassmaking.glass-trades.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.glassmaking.glass-trades.view",
+          "to": "maxim.glassmaking.glass-trades.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "glassmaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.glassmaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-glassmaking-glass-trades.json",
-            "module": "glassmaking",
+            "guide": "glassmaking/10-GLASS-TRADES.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-glassmaking-glass-trades.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

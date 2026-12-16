@@ -21,6 +21,11 @@ updated: null
 
 ## What Impressionism Actually Was
 
+In 1874 a group of artists exhibited independently of the official
+Salon. The Met uses that exhibition to situate Impressionism in the
+institutions of modern Paris.
+[@metImpressionismModernity].
+
 Impressionism is regularly described as "painting what the eye sees." This is correct but incomplete. It was also:
 - A rejection of academic painting's hierarchy of subjects
 - An application of Chevreul's color theory and Helmholtz's optics

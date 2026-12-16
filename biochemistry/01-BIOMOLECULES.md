@@ -56,6 +56,8 @@ breaks). That single bidirectional rule covers digestion, synthesis, and turnove
 
 ## Water and pH — The Substrate Layer
 
+Buffers limit changes in pH by taking up or releasing hydrogen ions as conditions change [@openstax-bio2e-2-2-water].
+
 Water is not a passive background; it is an active component of every reaction. A
 software analogy: water is the **runtime environment** — its properties determine
 what runs and how.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/veterinary-medicine/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/veterinary-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -77,6 +80,8 @@ heterogeneous nodes under economic and public-health constraints."
 ---
 
 ## What Veterinary Medicine Is — and Is Not
+
+Veterinarians care for animals and contribute to food safety, research, and public health [@veterinary-medicine-source-00].
 
 This directory is **comparative animal health**. It deliberately does not re-teach material
 that already has a home in the library.

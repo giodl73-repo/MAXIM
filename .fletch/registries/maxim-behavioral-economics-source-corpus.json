@@ -4,7 +4,7 @@
   "registry_id": "maxim-behavioral-economics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.behavioral-economics.source-corpus.pebble",
+      "id": "maxim.behavioral-economics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-behavioral-economics-source-corpus",
+          "to": "maxim.behavioral-economics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-source-corpus.json",
             "module": "behavioral-economics",
+            "guide": "behavioral-economics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.behavioral-economics.rational-choice-critique.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "behavioral-economics",
+            "guide": "behavioral-economics/01-RATIONAL-CHOICE-CRITIQUE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.behavioral-economics.prospect-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "behavioral-economics",
+            "guide": "behavioral-economics/02-PROSPECT-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.behavioral-economics.heuristics-biases.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "behavioral-economics",
+            "guide": "behavioral-economics/03-HEURISTICS-BIASES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.behavioral-economics.mental-accounting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "behavioral-economics",
+            "guide": "behavioral-economics/04-MENTAL-ACCOUNTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.behavioral-economics.social-preferences.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "behavioral-economics",
+            "guide": "behavioral-economics/05-SOCIAL-PREFERENCES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.behavioral-economics.intertemporal-choice.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "behavioral-economics",
+            "guide": "behavioral-economics/06-INTERTEMPORAL-CHOICE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.behavioral-economics.nudge-choice-architecture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "behavioral-economics",
+            "guide": "behavioral-economics/07-NUDGE-CHOICE-ARCHITECTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.behavioral-economics.market-anomalies.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "behavioral-economics",
+            "guide": "behavioral-economics/08-MARKET-ANOMALIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.behavioral-economics.applications-policy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "behavioral-economics",
+            "guide": "behavioral-economics/09-APPLICATIONS-POLICY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.behavioral-economics.applications-product-ux.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "behavioral-economics",
+            "guide": "behavioral-economics/10-APPLICATIONS-PRODUCT-UX.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "behavioral-economics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.overview.pebble",
+      "id": "maxim.behavioral-economics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.overview.view",
+          "to": "maxim.behavioral-economics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-overview.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.rational-choice-critique.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/01-RATIONAL-CHOICE-CRITIQUE.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.rational-choice-critique.pebble",
+      "id": "maxim.behavioral-economics.rational-choice-critique.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.rational-choice-critique.view",
+          "to": "maxim.behavioral-economics.rational-choice-critique.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-rational-choice-critique.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/01-RATIONAL-CHOICE-CRITIQUE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-rational-choice-critique.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.prospect-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/02-PROSPECT-THEORY.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.prospect-theory.pebble",
+      "id": "maxim.behavioral-economics.prospect-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.prospect-theory.view",
+          "to": "maxim.behavioral-economics.prospect-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-prospect-theory.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/02-PROSPECT-THEORY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-prospect-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.heuristics-biases.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/03-HEURISTICS-BIASES.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.heuristics-biases.pebble",
+      "id": "maxim.behavioral-economics.heuristics-biases.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.heuristics-biases.view",
+          "to": "maxim.behavioral-economics.heuristics-biases.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-heuristics-biases.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/03-HEURISTICS-BIASES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-heuristics-biases.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.mental-accounting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/04-MENTAL-ACCOUNTING.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.mental-accounting.pebble",
+      "id": "maxim.behavioral-economics.mental-accounting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.mental-accounting.view",
+          "to": "maxim.behavioral-economics.mental-accounting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-mental-accounting.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/04-MENTAL-ACCOUNTING.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-mental-accounting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.social-preferences.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/05-SOCIAL-PREFERENCES.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.social-preferences.pebble",
+      "id": "maxim.behavioral-economics.social-preferences.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.social-preferences.view",
+          "to": "maxim.behavioral-economics.social-preferences.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-social-preferences.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/05-SOCIAL-PREFERENCES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-social-preferences.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.intertemporal-choice.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/06-INTERTEMPORAL-CHOICE.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.intertemporal-choice.pebble",
+      "id": "maxim.behavioral-economics.intertemporal-choice.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.intertemporal-choice.view",
+          "to": "maxim.behavioral-economics.intertemporal-choice.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-intertemporal-choice.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/06-INTERTEMPORAL-CHOICE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-intertemporal-choice.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.nudge-choice-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/07-NUDGE-CHOICE-ARCHITECTURE.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.nudge-choice-architecture.pebble",
+      "id": "maxim.behavioral-economics.nudge-choice-architecture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.nudge-choice-architecture.view",
+          "to": "maxim.behavioral-economics.nudge-choice-architecture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-nudge-choice-architecture.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/07-NUDGE-CHOICE-ARCHITECTURE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-nudge-choice-architecture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.market-anomalies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/08-MARKET-ANOMALIES.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.market-anomalies.pebble",
+      "id": "maxim.behavioral-economics.market-anomalies.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.market-anomalies.view",
+          "to": "maxim.behavioral-economics.market-anomalies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-market-anomalies.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/08-MARKET-ANOMALIES.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-market-anomalies.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.applications-policy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/09-APPLICATIONS-POLICY.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.applications-policy.pebble",
+      "id": "maxim.behavioral-economics.applications-policy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.applications-policy.view",
+          "to": "maxim.behavioral-economics.applications-policy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-applications-policy.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/09-APPLICATIONS-POLICY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-applications-policy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
+          "to": "maxim.behavioral-economics.applications-product-ux.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "behavioral-economics",
             "guide": "behavioral-economics/10-APPLICATIONS-PRODUCT-UX.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.behavioral-economics.applications-product-ux.pebble",
+      "id": "maxim.behavioral-economics.applications-product-ux.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.behavioral-economics.applications-product-ux.view",
+          "to": "maxim.behavioral-economics.applications-product-ux.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "behavioral-economics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.behavioral-economics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-behavioral-economics-applications-product-ux.json",
-            "module": "behavioral-economics",
+            "guide": "behavioral-economics/10-APPLICATIONS-PRODUCT-UX.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-behavioral-economics-applications-product-ux.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

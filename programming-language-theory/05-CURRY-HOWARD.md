@@ -57,6 +57,8 @@ The Curry-Howard correspondence is the deepest structural insight in PLT: type s
 
 ## 1. The Basic Correspondence: STLC ↔ Propositional Logic
 
+Under the propositions-as-types correspondence, implication corresponds to a function type, and a proof of the implication corresponds to a term of that type [@plt-wadler-types].
+
 The simple typed lambda calculus corresponds to propositional intuitionistic logic:
 
 ```

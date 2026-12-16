@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Sputnik 1 became the first artificial satellite to orbit Earth in 1957 [@space-exploration-source-00].
+
 Space exploration is the application of physics, engineering, and systems design to put objects and humans beyond Earth's atmosphere. The physics is orbital mechanics and propulsion; the engineering is reliability under extreme conditions; the systems challenge is the hardest integration problem humans routinely tackle.
 
 ```

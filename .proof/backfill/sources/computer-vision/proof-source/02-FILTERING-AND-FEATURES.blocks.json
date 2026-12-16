@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 241,
+      "line": 243,
       "heading_context": "## Layer 6: SIFT — The Canonical Descriptor",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------------------+\n|                          SIFT PIPELINE  (4 steps)                            |\n|                                                                              |\n|  1. SCALE-SPACE EXTREMA   DoG pyramid; find extrema across x, y, scale       |\n|  2. KEYPOINT LOCALIZE     sub-pixel fit; reject low-contrast + edge points   |\n|                          (edge rejection uses the Harris-like Hessian ratio) |\n|  3. ORIENTATION ASSIGN    histogram of gradient directions -> dominant       |\n|                           orientation -> ROTATION invariance                 |\n|  4. DESCRIPTOR            4x4 grid of 8-bin gradient histograms = 128-D      |\n|                           vector, normalized for illumination invariance     |\n+------------------------------------------------------------------------------+\n\n   Invariances achieved:\n     scale       <- detected at its characteristic scale\n     rotation    <- descriptor rotated to the dominant orientation\n     illumination<- gradient-based + normalized (cancels affine brightness)",

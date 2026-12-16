@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/meteorology/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/meteorology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Meteorology — Overview
 
 ## The Big Picture
+
+The troposphere extends from the surface to the tropopause. Its temperature generally falls with height, with local exceptions such as inversions [@nwsTroposphere].
 
 The atmosphere is a thin fluid shell (99% of mass below 30 km; Earth's radius is 6,371 km) driven by differential solar heating and shaped by Earth's rotation. Weather is the short-term state; climate is the long-term statistics. All of meteorology follows from fluid dynamics + thermodynamics applied to a rotating, stratified fluid on a sphere.
 

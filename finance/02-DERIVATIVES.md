@@ -68,6 +68,8 @@ STRUCTURED PRODUCTS (combine multiple instruments):
 
 ## Options Fundamentals
 
+A call gives its holder the right to buy the underlying asset at the strike price. A put gives its holder the right to sell at that price, subject to the contract’s exercise terms [@sec-options-bulletin].
+
 ```
 CALL OPTION: right to BUY S at strike K at/before expiry T
   Payoff at expiry: max(S_T - K, 0) = (S_T - K)⁺

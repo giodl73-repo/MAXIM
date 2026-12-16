@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-JOINING.md or promote .proof/backfill/sources/manufacturing/proof-source/06-JOINING.source.md after review"
 proof_original: "06-JOINING.md"
+proof_repair_command: "proof backfill 06-JOINING.md --output-source .proof/backfill/sources/manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ JOINING PROCESS MAP
 ---
 
 ## Fusion Welding Processes
+
+Fusion welding joins workpieces by locally melting material at the joint [@mfg-twi-fusion].
 
 ### MIG Welding (GMAW — Gas Metal Arc Welding)
 

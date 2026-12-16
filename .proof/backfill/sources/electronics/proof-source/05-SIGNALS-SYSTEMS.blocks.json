@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 109,
+      "line": 111,
       "heading_context": "### Continuous-Time",
       "confidence": "candidate",
       "text": "  y(t) = x(t) * h(t) = ∫_{-∞}^∞ x(τ) h(t-τ) dτ\n\n  How to compute graphically:\n    1. Reflect h(τ) → h(-τ)\n    2. Slide h(-τ) right by t → h(t-τ)\n    3. Multiply x(τ) · h(t-τ), integrate over τ\n    4. Result is y(t) for that specific t value\n    5. Repeat for all t\n\n  Properties:\n    Commutative: x*h = h*x\n    Associative: (x*h₁)*h₂ = x*(h₁*h₂)\n    Distributive: x*(h₁+h₂) = x*h₁ + x*h₂\n\n  Important: h₁*h₂ is cascade connection of two systems.\n    Cascade order doesn't matter for LTI (commutative).",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 130,
+      "line": 132,
       "heading_context": "### Discrete-Time",
       "confidence": "candidate",
       "text": "  y[n] = x[n]*h[n] = Σₖ x[k]h[n-k]   (sum instead of integral)\n\n  For finite-length sequences: FIR (finite impulse response)\n    h[n] has finite duration N → convolution sum has N terms\n    Length of y = length of x + length of h - 1\n    Efficiently computed via FFT for large N.",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 164,
+      "line": 166,
       "heading_context": "### Group Delay",
       "confidence": "candidate",
       "text": "  Group delay: τ(ω) = -d∠H(jω)/dω\n\n  Physical meaning: time delay experienced by a narrow-band signal at frequency ω.\n  Constant group delay → all frequencies delayed equally → shape preserved.\n\n  Linear phase: ∠H(jω) = -ωt_0  →  τ = t_0 (constant)\n    FIR filters can have exact linear phase (symmetric coefficients).\n    IIR filters cannot (poles introduce phase nonlinearity).",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 229,
+      "line": 231,
       "heading_context": "## 7. Z-Transform (Discrete-Time Systems)",
       "confidence": "candidate",
       "text": "  For DT LTI:\n    H(z) = Σₙ h[n] z^(-n)   (z-transform of impulse response)\n    Y(z) = H(z) X(z)\n\n  Frequency response: H(e^(jω)) = H(z)|_{z=e^(jω)}\n    DTFT evaluated on unit circle.\n\n  Stability: all poles of H(z) inside unit circle (|pole| < 1)\n  Causal: h[n] = 0 for n < 0\n\n  Difference equations ↔ H(z):\n    y[n] + a₁y[n-1] + ... = b₀x[n] + b₁x[n-1] + ...\n    H(z) = (b₀ + b₁z⁻¹ + ...) / (1 + a₁z⁻¹ + ...)\n\n  FIR: all poles at z=0 (or no poles). Always stable.\n  IIR: poles at other locations. Can be unstable.",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 307,
+      "line": 309,
       "heading_context": "## 9. Interconnected Systems",
       "confidence": "candidate",
       "text": "  ┌───────────────────────────────────────────────────────────────────┐\n  │  Series (cascade):  H = H₁ · H₂   (multiply transfer functions)   │\n  │                                                                   │\n  │  Parallel:  H = H₁ + H₂   (add transfer functions)                │\n  │                                                                   │\n  │  Feedback:                                                        │\n  │         E = X - Y·B                                               │\n  │         Y = E·A                                                   │\n  │         Y = A·X/(1+AB)   (closed-loop TF)                         │\n  │                                                                   │\n  │  Control loop:                                                    │\n  │    R ──►(Σ)──►[C(s)]──►[G(s)]──► Y                                │\n  │          ↑─────────────────────┘                                  │\n  │                                                                   │\n  │    Closed-loop: T = CG/(1+CG)                                     │\n  │    Sensitivity: S = 1/(1+CG)   (disturbance rejection)            │\n  └───────────────────────────────────────────────────────────────────┘",

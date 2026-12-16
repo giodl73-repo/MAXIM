@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+NASA project life-cycle reviews assess whether the work is mature enough to proceed to the next phase [@systems-engineering-source-01].
+
 SE process is the structured sequence of activities that transforms stakeholder needs into a verified, validated system and sustains it through its lifecycle. ISO 15288 defines the canonical framework; it is process-agnostic (works with waterfall, agile, iterative).
 
 ```

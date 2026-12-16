@@ -52,6 +52,8 @@ Underdetermination is the thesis that evidence never uniquely determines which t
 
 ## Duhem's Problem (1906)
 
+Duhem argues that a failed prediction can show that some part of a tested set of assumptions is wrong without identifying which assumption failed [@philsci-sep-duhem].
+
 Pierre Duhem, in *The Aim and Structure of Physical Theory* (1906), made the observation that has shaped all subsequent epistemology of science:
 
 **A physical hypothesis cannot be tested in isolation. It is always tested in conjunction with a whole system of hypotheses.**

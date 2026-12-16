@@ -268,6 +268,8 @@ Embedding models convert text (or images) into dense vectors. The geometry of th
 
 ## Vector Databases
 
+When pgvector uses an approximate index scan, a SQL filter may discard enough of the candidates that the query returns fewer rows than its limit. Since pgvector 0.8.0, optional iterative scans can examine more candidates until they find enough results or hit a scan limit [@pgvectorIterativeScans].
+
 ```
   Vector Database Comparison
   ──────────────────────────────────────────────────────────────────────

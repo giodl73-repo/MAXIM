@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-EVOLUTIONARY.md or promote .proof/backfill/sources/game-theory/proof-source/05-EVOLUTIONARY.source.md after review"
 proof_original: "05-EVOLUTIONARY.md"
+proof_repair_command: "proof backfill 05-EVOLUTIONARY.md --output-source .proof/backfill/sources/game-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -129,6 +132,8 @@ is more nuanced than in standard population genetics.
 ---
 
 ## Evolutionary Stable Strategy (ESS)
+
+In a symmetric two-player game, a resident strategy can withstand a mutant that ties it against the resident only if the resident earns more against the mutant than the mutant earns against itself [@osborneRubinsteinGameTheory, §3.4].
 
 ### Definition
 

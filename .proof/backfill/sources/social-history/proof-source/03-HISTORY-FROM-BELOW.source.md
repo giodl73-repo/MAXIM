@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-HISTORY-FROM-BELOW.md or promote .proof/backfill/sources/social-history/proof-source/03-HISTORY-FROM-BELOW.source.md after review"
 proof_original: "03-HISTORY-FROM-BELOW.md"
+proof_repair_command: "proof backfill 03-HISTORY-FROM-BELOW.md --output-source .proof/backfill/sources/social-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # History from Below: Workers and Everyday Life
 
 ## The Big Picture
+
+E. P. Thompson traces how English workers developed a shared culture and political consciousness during industrialization [@social-history-source-03].
 
 "History from below" recovers the experiences, perspectives, and agency of those largely absent
 from traditional historical narratives: workers, peasants, women, the poor, enslaved people, the

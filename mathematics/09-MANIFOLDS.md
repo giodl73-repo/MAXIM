@@ -97,6 +97,8 @@ An **n-dimensional manifold** M is a topological space that looks locally like â
 
 ## 2. Tangent Spaces
 
+A chart gives coordinates for tangent vectors at a point. When the chart changes, those coordinates transform by the derivative of the transition map, so the tangent vector is independent of the chart [@leeSmoothManifolds].
+
 ### 2.1 Tangent Vectors
 
 ```

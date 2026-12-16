@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SEPARATIONS.md or promote .proof/backfill/sources/chemical-eng/proof-source/04-SEPARATIONS.source.md after review"
 proof_original: "04-SEPARATIONS.md"
+proof_repair_command: "proof backfill 04-SEPARATIONS.md --output-source .proof/backfill/sources/chemical-eng/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -71,6 +74,8 @@ Choosing the right separation method is as important as the reaction.
 ---
 
 ## Vapor-Liquid Equilibrium Fundamentals for Separations
+
+Partial vaporization can yield liquid and vapor with different compositions. Equilibrium diagrams show those compositions at a specified pressure or temperature [@chetl-phase-equilibrium].
 
 **Relative volatility:**
 ```

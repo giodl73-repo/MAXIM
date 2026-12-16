@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-FINE-TUNING.md or promote .proof/backfill/sources/ai-engineering/proof-source/06-FINE-TUNING.source.md after review"
 proof_original: "06-FINE-TUNING.md"
+proof_repair_command: "proof backfill 06-FINE-TUNING.md --output-source .proof/backfill/sources/ai-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -110,6 +113,8 @@ Full fine-tuning updates every parameter in the model. Rarely the right choice f
 The dominant approach for application engineers. Trains a tiny fraction of parameters while keeping the base model frozen.
 
 ### LoRA (Low-Rank Adaptation)
+
+LoRA freezes the pretrained weight matrix and learns a low-rank update for each adapted matrix. The number of trained parameters depends on the rank and which matrices are adapted [@hu2021lora, §4.1].
 
 ```
   LoRA: The Core Idea (Hu et al. 2021)

@@ -69,6 +69,8 @@ The stable contract is the public library API marked stable. The implementation 
 
 ## `core`: The Freestanding Base
 
+A `no_std` crate can use heap-backed types from `alloc` on targets with suitable allocator support. `alloc` supplies types such as `Box`, `Vec`, and `String` [@rustAlloc].
+
 `core` is the Rust library you get when there is no heap and no operating system. It is not a miniature `std`; it is the semantic substrate for Rust programs.
 
 | `core` provides | Why it can exist without an OS |

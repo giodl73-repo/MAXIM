@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Participant observation involves taking part in activities while observing
+them. Interviews offer another way to learn how participants explain what
+they do [@openstaxParticipantObservation, §2.4].
+
 ```
 +------------------------------------------------------------------+
 |                  CULTURAL ANTHROPOLOGY                           |

@@ -50,6 +50,8 @@ updated: null
 
 ## 3D Design Tools: Digital Before Physical
 
+CLO lets a designer preview pattern pieces on an avatar with simulated fabric behavior before making a physical sample [@clo-garment-design].
+
 The most commercially significant "digital fashion" application is not virtual
 dress -- it is designing and sampling garments digitally before cutting fabric.
 

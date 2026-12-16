@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-BYZANTINE-EMPIRE.md or promote .proof/backfill/sources/historical-geography/proof-source/08-BYZANTINE-EMPIRE.source.md after review"
 proof_original: "08-BYZANTINE-EMPIRE.md"
+proof_repair_command: "proof backfill 08-BYZANTINE-EMPIRE.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Byzantine Empire — Eastern Rome, 330–1453
 
 ## The Big Picture — Geographic Extent and Contraction
+
+Constantinople remained the center of the Byzantine Empire until the Ottomans captured the city in 1453 [@historical-geography-source-08].
 
 ```
 BYZANTINE EMPIRE: SPATIAL CONTRACTION ACROSS TIME

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Planting and harvest windows depend on the crop and local growing conditions.
+The FAO Crop Calendar organizes them by crop and agroecological zone
+[@faoCropCalendar].
+
 How crops are arranged in space and time determines pest pressure, nutrient cycling, water use, soil health, and resilience. Industrial agriculture converged on monoculture because it maximizes mechanization efficiency. The cost: ecosystem services lost, external inputs required, vulnerability to pests and climate. The trend is toward diversified systems that recover those services without sacrificing productivity.
 
 ```

@@ -128,6 +128,8 @@ by extensive studies. "Pure" abstraction was a program, not a single moment.
 
 ## Mondrian (1872–1944) and Neo-Plasticism
 
+MoMA dates *Broadway Boogie Woogie* to 1942–43. Compare its small blocks of color along the grid with the continuous dark lines of Mondrian's earlier compositions [@momaBroadwayBoogie].
+
 ### The Reduction to Grid and Primary Colors
 
 Piet Mondrian's development is the most documented self-willed reduction in art history:

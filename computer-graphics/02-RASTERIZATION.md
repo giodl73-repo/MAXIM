@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture: From Triangle to Lit Pixels
 
+In OpenGL, rasterization produces fragments for covered locations.
+Fragment shading and later tests can change or discard them before any
+framebuffer update [@khronosOpenGlPipeline, Rasterization and Per-Sample Processing].
+
 Rasterization is the object-order strategy: walk each triangle, find the pixels it covers,
 and for each covered pixel interpolate the vertex data, test depth, and shade. It is the
 workhorse of all real-time graphics.

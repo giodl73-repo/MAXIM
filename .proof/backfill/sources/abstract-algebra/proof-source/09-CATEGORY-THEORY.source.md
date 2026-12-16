@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CATEGORY-THEORY.md or promote .proof/backfill/sources/abstract-algebra/proof-source/09-CATEGORY-THEORY.source.md after review"
 proof_original: "09-CATEGORY-THEORY.md"
+proof_repair_command: "proof backfill 09-CATEGORY-THEORY.md --output-source .proof/backfill/sources/abstract-algebra/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -89,6 +92,8 @@ OPPOSITE CATEGORY C^op: same objects, morphisms reversed.
 ---
 
 ## Functors
+
+Preserving identities and composition means that functors carry isomorphisms to isomorphisms. The image of an inverse is an inverse of the image [@riehlCategoryTheory, §1.3].
 
 ```
 FUNCTOR F: C → D:

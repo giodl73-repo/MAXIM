@@ -71,6 +71,8 @@ FROM GEARS TO SILICON: 1820–1970
 
 ## Babbage — Engineering Challenges
 
+The Science Museum completed the calculating section of Difference Engine No. 2 in 1991, using Babbage’s original designs as the basis for the reconstruction [@science-museum-difference-engine].
+
 **See also: `computing-pioneers/01-MECHANICAL-ERA.md`**
 
 The Difference Engine's failure was primarily a manufacturing problem, not a design problem:

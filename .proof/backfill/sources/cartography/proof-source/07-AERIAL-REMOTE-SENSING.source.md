@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-AERIAL-REMOTE-SENSING.md or promote .proof/backfill/sources/cartography/proof-source/07-AERIAL-REMOTE-SENSING.source.md after review"
 proof_original: "07-AERIAL-REMOTE-SENSING.md"
+proof_repair_command: "proof backfill 07-AERIAL-REMOTE-SENSING.md --output-source .proof/backfill/sources/cartography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -232,6 +235,8 @@ CORONA SATELLITE PROGRAM
 ---
 
 ## Landsat — Multispectral Civil Monitoring
+
+Landsat 1 began acquiring imagery in 1972. Its Multispectral Scanner recorded visible and near-infrared bands, giving analysts more than a single brightness measurement [@usgsLandsatOne].
 
 Landsat 1 (launched 1972, originally ERTS-1: Earth Resources Technology Satellite) was the first civilian Earth observation satellite. It established the paradigm of multispectral scanning that dominates satellite remote sensing today.
 

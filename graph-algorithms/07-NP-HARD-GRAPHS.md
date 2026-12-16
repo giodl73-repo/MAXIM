@@ -89,6 +89,8 @@ asymmetry is the interesting part.
 
 ## Approximation — How Close Can Polynomial Time Get?
 
+The endpoints of any maximal matching form a vertex cover. Every cover needs at least one vertex per matching edge, so this construction uses at most twice the optimal number of vertices [@ericksonAlgorithms, Approximation Algorithms].
+
 NP-hardness forbids exact polynomial solutions (unless P=NP), but *approximation*
 algorithms with provable ratios often exist. The ratios are wildly uneven across
 these closely-related problems — a deep fact from PCP theory.

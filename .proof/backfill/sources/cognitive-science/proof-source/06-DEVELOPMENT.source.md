@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-DEVELOPMENT.md or promote .proof/backfill/sources/cognitive-science/proof-source/06-DEVELOPMENT.source.md after review"
 proof_original: "06-DEVELOPMENT.md"
+proof_repair_command: "proof backfill 06-DEVELOPMENT.md --output-source .proof/backfill/sources/cognitive-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -249,6 +252,8 @@ Results:
 ---
 
 ## Marshmallow Test — And Its Replication Crisis
+
+Watts and colleagues found a smaller association between waiting time and later achievement than earlier studies reported. The association weakened further after accounting for family background, early cognitive ability, and the home environment [@watts2018-marshmallow].
 
 **Mischel et al. (1972)**: Stanford marshmallow test.
 - Child offered 1 marshmallow now OR 2 marshmallows if they wait 15 minutes

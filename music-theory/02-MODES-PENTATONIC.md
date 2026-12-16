@@ -45,6 +45,8 @@ Rotate the starting point → 7 different modes, same pitch content:
 
 ## The Seven Church Modes in Detail
 
+Relative diatonic modes can share a pitch collection while using different tonal centers [@music-omt-modes].
+
 ### Ionian (Major) — W W H W W W H
 
 ```

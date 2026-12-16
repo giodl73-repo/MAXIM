@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-STRUCTURES.md or promote .proof/backfill/sources/aeronautics/proof-source/05-STRUCTURES.source.md after review"
 proof_original: "05-STRUCTURES.md"
+proof_repair_command: "proof backfill 05-STRUCTURES.md --output-source .proof/backfill/sources/aeronautics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,10 @@ updated: null
 ---
 
 ## Big Picture: Structures Design Framework
+
+A load-factor diagram relates airspeed to structural and aerodynamic
+limits for a stated aircraft configuration. Its limits apply to
+that configuration [@faaPilotHandbook25c, Chapter 5].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

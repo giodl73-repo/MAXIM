@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PRIMITIVE-ROOTS.md or promote .proof/backfill/sources/number-theory/proof-source/03-PRIMITIVE-ROOTS.source.md after review"
 proof_original: "03-PRIMITIVE-ROOTS.md"
+proof_repair_command: "proof backfill 03-PRIMITIVE-ROOTS.md --output-source .proof/backfill/sources/number-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -85,6 +88,8 @@ Elements of order 6 (= p-1): {3, 5} — these are the primitive roots.
 ---
 
 ## Primitive Roots
+
+A primitive root generates the entire multiplicative group of units. When this group is cyclic, its generators are precisely the powers of any fixed generator with exponents coprime to the group order [@steinElementaryNumberTheory].
 
 ```
 DEFINITION: g is a primitive root mod p if ord_p(g) = p-1.

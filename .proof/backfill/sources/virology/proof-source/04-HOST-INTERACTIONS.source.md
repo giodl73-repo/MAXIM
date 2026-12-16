@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-HOST-INTERACTIONS.md or promote .proof/backfill/sources/virology/proof-source/04-HOST-INTERACTIONS.source.md after review"
 proof_original: "04-HOST-INTERACTIONS.md"
+proof_repair_command: "proof backfill 04-HOST-INTERACTIONS.md --output-source .proof/backfill/sources/virology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Virus-Host Interactions and Tropism
 
 ## The Big Picture
+
+Hepatitis A illustrates how infection with a virus can cause inflammation in a particular organ, in this case the liver [@virology-source-04].
 
 Viral tropism — which cells and tissues a virus can infect — determines disease
 manifestation, transmission route, and pandemic potential. Tropism is determined

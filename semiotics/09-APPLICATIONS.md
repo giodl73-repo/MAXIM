@@ -21,6 +21,8 @@ updated: null
 
 ## Overview
 
+Umberto Eco examines how architectural forms can communicate their intended functions [@semiotics-source-09].
+
 Semiotics is not just a theoretical framework — it is an analytical tool applicable to any domain where meaning is produced and interpreted. This guide covers three major applied domains: advertising (the designed manipulation of sign systems for commercial ends), architecture (built space as sign system), and code (programming languages as semiotic objects).
 
 ```

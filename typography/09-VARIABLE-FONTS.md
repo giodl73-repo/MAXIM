@@ -125,6 +125,8 @@ CONSTRAINT: POINT COMPATIBILITY
 
 ## OpenType Variable Font Tables
 
+The `fvar` table records the variation axes and named instances. Additional variation tables carry data that changes across the design space, depending on the outline format and the values being varied [@openTypeVariations].
+
 ```
 VARIABLE FONT SPECIFIC TABLES
 ──────────────────────────────────────────────────────────────────────────────

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BIOGEOGRAPHY.md or promote .proof/backfill/sources/geography/proof-source/04-BIOGEOGRAPHY.source.md after review"
 proof_original: "04-BIOGEOGRAPHY.md"
+proof_repair_command: "proof backfill 04-BIOGEOGRAPHY.md --output-source .proof/backfill/sources/geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,11 @@ Climate change is now rewriting species distributions in real time.
 ---
 
 ## Section 1: Biogeographic Realms
+
+Biogeographic realms group places by the history of their plants and animals.
+The same biome can occur in different realms. For example, the tropical moist
+forests of the Amazon and Congo occupy different realms in the terrestrial
+ecoregion map [@olson2001ecoregions, Figure 1].
 
 ```
   THE EIGHT REALMS (updated Wallace zones):

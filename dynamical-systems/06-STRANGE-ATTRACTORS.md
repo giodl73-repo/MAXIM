@@ -87,6 +87,8 @@ fractal. Strange attractors are what that contradiction forces into existence.
 
 ## The Lorenz System
 
+Lorenz derived a three-variable convection model and found bounded, nonperiodic trajectories in numerical solutions. This provides an example of limited predictability in a deterministic system [@lorenz1963-nonperiodic].
+
 Edward Lorenz, 1963, derived three ODEs by truncating the convection equations to a single
 Fourier–Galerkin mode set. Their accidental discovery of SDIC (a rounded restart diverging from the
 original run) launched chaos theory.

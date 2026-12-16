@@ -47,6 +47,8 @@ updated: null
 
 ## Darcy's Law — The Fundamental Equation
 
+Darcy’s law relates specific discharge to the hydraulic head gradient through hydraulic conductivity. The negative sign indicates flow toward lower head [@usgsGroundwaterHydraulics].
+
 ### The Ohm's Law Analog
 
 ```

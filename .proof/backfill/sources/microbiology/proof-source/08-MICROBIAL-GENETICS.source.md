@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MICROBIAL-GENETICS.md or promote .proof/backfill/sources/microbiology/proof-source/08-MICROBIAL-GENETICS.source.md after review"
 proof_original: "08-MICROBIAL-GENETICS.md"
+proof_repair_command: "proof backfill 08-MICROBIAL-GENETICS.md --output-source .proof/backfill/sources/microbiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Microbial Genetics
 
 ## The Big Picture
+
+For a protein-coding gene, the genetic code specifies how nucleotide sequences correspond to amino acids [@microbiology-source-08].
 
 ```
 MICROBIAL GENETICS: REGULATION AS COMPUTATION

@@ -84,6 +84,8 @@ OPPOSITE CATEGORY C^op: same objects, morphisms reversed.
 
 ## Functors
 
+Preserving identities and composition means that functors carry isomorphisms to isomorphisms. The image of an inverse is an inverse of the image [@riehlCategoryTheory, §1.3].
+
 ```
 FUNCTOR F: C → D:
   F maps: Ob(C) → Ob(D) and Hom_C(A,B) → Hom_D(F(A),F(B)).

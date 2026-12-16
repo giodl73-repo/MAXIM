@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MICROCANONICAL.md or promote .proof/backfill/sources/statistical-mechanics/proof-source/02-MICROCANONICAL.source.md after review"
 proof_original: "02-MICROCANONICAL.md"
+proof_repair_command: "proof backfill 02-MICROCANONICAL.md --output-source .proof/backfill/sources/statistical-mechanics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Microcanonical Ensemble
 
 ## The Big Picture
+
+The microcanonical ensemble assigns equal probability to accessible microstates within the specified energy shell [@statistical-mechanics-source-00].
 
 The microcanonical ensemble is the foundational ensemble: an isolated system with fixed energy
 E, volume V, and particle number N. No energy or particles are exchanged with any reservoir.

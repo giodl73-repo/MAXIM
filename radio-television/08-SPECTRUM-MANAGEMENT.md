@@ -60,6 +60,8 @@ ERA 3: SPECTRUM AUCTIONS (1994-present)
 
 ## How Spectrum Auctions Work
 
+Section 309(j) establishes competitive bidding for certain mutually exclusive applications for initial licenses, subject to statutory exceptions [@rtv-uscode-auction].
+
 ```
 SPECTRUM AUCTION MECHANICS
 

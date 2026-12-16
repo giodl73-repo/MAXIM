@@ -59,6 +59,8 @@ them into a set; ranked retrieval weights and sums them into a score.
 
 ## The Inverted Index
 
+An inverted index maps terms to postings lists that identify the documents containing those terms [@lis-stanford-ir].
+
 The substrate of all retrieval. For each term, store the list of documents
 containing it (the postings list). A query touches only the terms it mentions, not
 the whole corpus — the reason search is sublinear in collection size.

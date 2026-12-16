@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-COMPLIANCE-MAPPINGS-SAFETY-CASES-AND-AUDIT-EVIDENCE.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/14-COMPLIANCE-MAPPINGS-SAFETY-CASES-AND-AUDIT-EVIDENCE.source.md after review"
 proof_original: "14-COMPLIANCE-MAPPINGS-SAFETY-CASES-AND-AUDIT-EVIDENCE.md"
+proof_repair_command: "proof backfill 14-COMPLIANCE-MAPPINGS-SAFETY-CASES-AND-AUDIT-EVIDENCE.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/14-COMPLIANCE-MAPPINGS-SAFETY-CASES-AND-AUDIT-EVIDENCE.md
 canonical_path: rust-security-assurance/14-COMPLIANCE-MAPPINGS-SAFETY-CASES-AND-AUDIT-EVIDENCE.md
-backsource_ids: [proof-backfill:rust-security-assurance:14-compliance-mappings-safety-cases-and-audit-evidence]
+backsource_ids: [proof-backfill:rust-security-assurance:14-compliance-mappings-safety-cases-and-audit-evidence, git-history:rust-security-assurance:14-compliance-mappings-safety-cases-and-audit-evidence]
 concepts: [compliance, control mapping, safety case, assurance case, audit evidence]
 root_concepts: [assurance case]
 index_roles: [guide, root-concept]
@@ -74,6 +77,8 @@ Use a notation such as Goal Structuring Notation if it improves review, but the
 logic matters more than the diagramming syntax.
 
 ## Map Rust Evidence to Control Intent
+
+Map each control claim to a specific practice and name the artifact or activity that supports it. Keep residual findings open when the collected evidence only covers part of the practice [@nistSsdf11].
 
 | Engineering artifact | Can support control intent for | Must not be claimed as |
 |----------------------|-------------------------------|------------------------|

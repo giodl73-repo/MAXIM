@@ -51,6 +51,8 @@ STORY FORM SELECTION
 
 ## The Inverted Pyramid
 
+The inverted pyramid places the most important facts first and orders the remaining details by decreasing importance [@journalism-purdue-pyramid].
+
 The inverted pyramid is the default structure for news stories. It places the most newsworthy information first, allowing editors to cut from the bottom and readers to get the key facts quickly.
 
 ```

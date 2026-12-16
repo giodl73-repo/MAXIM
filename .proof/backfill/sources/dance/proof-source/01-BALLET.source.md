@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-BALLET.md or promote .proof/backfill/sources/dance/proof-source/01-BALLET.source.md after review"
 proof_original: "01-BALLET.md"
+proof_repair_command: "proof backfill 01-BALLET.md --output-source .proof/backfill/sources/dance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ Ballet is a codified theatrical dance system developed over 500 years into one o
 ---
 
 ## Historical Development
+
+Louis XIV founded the Académie royale de danse by letters patent in March 1661. The Bibliothèque nationale de France describes the academy as part of the institutional development of professional dance in France [@bnf-louis-xiv-dance, p. 12].
 
 ### Phase 1: Court Origins (1489-1700)
 

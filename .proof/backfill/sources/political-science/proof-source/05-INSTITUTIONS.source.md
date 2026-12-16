@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-INSTITUTIONS.md or promote .proof/backfill/sources/political-science/proof-source/05-INSTITUTIONS.source.md after review"
 proof_original: "05-INSTITUTIONS.md"
+proof_repair_command: "proof backfill 05-INSTITUTIONS.md --output-source .proof/backfill/sources/political-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ agreement, which is why Turkey and Hungary can block decisions unilaterally.
 ---
 
 ## Section 1: UN Security Council
+
+A permanent member’s abstention does not block a substantive Security Council resolution that otherwise has the required affirmative votes [@ps-un-voting].
 
 The most powerful body in international law — and the most dysfunctional:
 

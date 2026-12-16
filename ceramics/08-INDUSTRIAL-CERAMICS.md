@@ -60,6 +60,8 @@ TRADITIONAL CERAMICS (by volume)
 
 ## Alumina (Al₂O₃) — The Workhorse
 
+Alumina is used for electrical insulation and wear-resistant components. The relevant properties depend on the grade, so a material specification should identify the composition in use [@kyoceraCeramicAlumina].
+
 The most widely used technical ceramic. Combines high hardness, thermal stability, chemical inertness, and electrical insulation.
 
 ```

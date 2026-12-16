@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-GLOBAL-HISTORY.md or promote .proof/backfill/sources/historiography/proof-source/08-GLOBAL-HISTORY.source.md after review"
 proof_original: "08-GLOBAL-HISTORY.md"
+proof_repair_command: "proof backfill 08-GLOBAL-HISTORY.md --output-source .proof/backfill/sources/historiography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ GLOBAL HISTORY LANDSCAPE
 ---
 
 ## World Systems Theory (Wallerstein)
+
+Wallerstein takes the modern world-system as the unit of analysis and examines how a division of labor connects core and peripheral regions [@wallerstein-world-systems].
 
 Immanuel Wallerstein's The Modern World-System (4 volumes, 1974-2011) is the most systematic attempt to theorize global economic history as a single structure:
 

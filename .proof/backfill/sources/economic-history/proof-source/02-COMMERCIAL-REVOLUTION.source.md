@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-COMMERCIAL-REVOLUTION.md or promote .proof/backfill/sources/economic-history/proof-source/02-COMMERCIAL-REVOLUTION.source.md after review"
 proof_original: "02-COMMERCIAL-REVOLUTION.md"
+proof_repair_command: "proof backfill 02-COMMERCIAL-REVOLUTION.md --output-source .proof/backfill/sources/economic-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -178,6 +181,8 @@ AMSTERDAM EXCHANGE BANK (WISSELBANK, 1609):
 ---
 
 ## Double-Entry Bookkeeping
+
+Luca Pacioli described double-entry bookkeeping in print in Venice in 1494. Merchants, bankers, and public officials in northern Italy had already used forms of double-entry accounting [@icaew-accountancy-timeline].
 
 ### Why Luca Pacioli Matters
 

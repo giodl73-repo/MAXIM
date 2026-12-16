@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The Delhi Sultanate period encompasses successive Muslim dynasties that ruled from Delhi [@historical-geography-source-14].
+
 ```
 SOUTH ASIA — POLITICAL FRAGMENTATION AND CONSOLIDATION:
 

@@ -53,6 +53,8 @@ updated: null
 
 ## Additive Mixing (Light)
 
+When computing the combination of emitted lights in an RGB space, use channel values that are linear in light intensity. CSS Color 4 distinguishes linear-light sRGB from the usual transfer-encoded sRGB [@w3c-css-color-4, sections 10.2–10.3].
+
 ```
 PHYSICS:
   Multiple light sources illuminate same spot

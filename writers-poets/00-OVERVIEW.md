@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Literary archives preserve drafts and manuscripts alongside printed editions, recordings, and other records of a work's reception [@writers-poets-source-00].
+
 Literature is the art form that thinks. Where painting works through visual space and music works through time and sound, literature works through language — the same material as thought. This gives it a unique capacity: it can represent consciousness directly, render argument as narrative, and embed philosophy in character.
 
 ```

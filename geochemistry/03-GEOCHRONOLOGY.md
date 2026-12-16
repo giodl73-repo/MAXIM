@@ -58,6 +58,8 @@ GEOCHRONOLOGY: METHODS ORDERED BY CLOSURE TEMPERATURE
 
 ## U-Pb Geochronology: The Gold Standard
 
+Uranium-238 and uranium-235 decay to different lead isotopes. Comparing the ages from the two decay chains provides an internal consistency check [@vermeesch-isoplotr].
+
 ### Why U-Pb is the Best System
 
 ```

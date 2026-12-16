@@ -21,6 +21,11 @@ updated: null
 
 ## The Discounting Problem
 
+Measured discount rates vary across tasks and studies. Frederick and
+colleagues examine how these measures can reflect more than pure time
+preference.
+[@frederickTimeDiscounting2002].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    INTERTEMPORAL CHOICE FRAMEWORK                           │

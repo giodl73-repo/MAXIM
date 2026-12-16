@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Competition for the spice trade shaped Portuguese efforts to control ports and sea routes in the Indian Ocean [@spices-source-00].
+
 ```
 +------------------------------------------------------------------+
 |                    THE SPICE WORLD                               |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-QUALITY-ERROR-AND-THE-DIAGNOSTIC-LABORATORY-AS-SYSTEM.md or promote .proof/backfill/sources/pathology/proof-source/11-QUALITY-ERROR-AND-THE-DIAGNOSTIC-LABORATORY-AS-SYSTEM.source.md after review"
 proof_original: "11-QUALITY-ERROR-AND-THE-DIAGNOSTIC-LABORATORY-AS-SYSTEM.md"
+proof_repair_command: "proof backfill 11-QUALITY-ERROR-AND-THE-DIAGNOSTIC-LABORATORY-AS-SYSTEM.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/11-QUALITY-ERROR-AND-THE-DIAGNOSTIC-LABORATORY-AS-SYSTEM.md
 canonical_path: pathology/11-QUALITY-ERROR-AND-THE-DIAGNOSTIC-LABORATORY-AS-SYSTEM.md
-backsource_ids: [proof-backfill:pathology:11-quality-error-and-the-diagnostic-laboratory-as-system]
+backsource_ids: [proof-backfill:pathology:11-quality-error-and-the-diagnostic-laboratory-as-system, git-history:pathology:11-quality-error-and-the-diagnostic-laboratory-as-system]
 concepts: [total-testing-process-governance, quality-control, quality-assurance, external-quality-assessment, accreditation-and-competence, document-and-change-control, validation-verification-governance, error-taxonomy, incident-and-amendment-loops, turnaround-and-traceability, laboratory-resilience]
 root_concepts: [diagnostic-laboratory-as-system]
 index_roles: [guide, root-concept]
@@ -97,6 +100,8 @@ instructions.*
 ---
 
 ## The Big Picture: The Unit of Quality Is the Process, Not the Result
+
+Laboratory occurrence management includes investigating the causes of errors and taking corrective action to reduce recurrence [@pathology-source-11].
 
 The novice mental model is "a good laboratory produces correct results." The expert model is
 that **a laboratory is a system whose product is a *process* with bounded, monitored, and

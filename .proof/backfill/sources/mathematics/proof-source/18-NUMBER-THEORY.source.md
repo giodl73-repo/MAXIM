@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 18-NUMBER-THEORY.md or promote .proof/backfill/sources/mathematics/proof-source/18-NUMBER-THEORY.source.md after review"
 proof_original: "18-NUMBER-THEORY.md"
+proof_repair_command: "proof backfill 18-NUMBER-THEORY.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ you've seen much of this; this module refreshes it with the crypto angle promine
 ---
 
 ## 1. Divisibility and the Integers
+
+For positive integers, replacing a pair by the smaller entry and the division remainder preserves the common divisors. The last nonzero remainder is the greatest common divisor [@mitDivisibility].
 
 ### 1.1 Divisibility
 

@@ -52,6 +52,8 @@ INVESTIGATIVE vs. BEAT JOURNALISM
 
 ## Document-First vs. Source-First Methodology
 
+Records can help reporters test each part of an investigation by corroborating, challenging, or adding context to what sources say [@journalism-gijn-sources].
+
 ```
 TWO INVESTIGATIVE STARTING POINTS
 ====================================

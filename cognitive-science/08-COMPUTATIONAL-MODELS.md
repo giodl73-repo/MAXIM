@@ -241,6 +241,8 @@ The pattern: LLMs handle distributional semantics and in-distribution generaliza
 
 ## Bayesian Brain and Predictive Coding
 
+Rao and Ballard modeled visual processing as an exchange between descending predictions and ascending signals carrying differences between predictions and lower-level activity. Their simulations addressed specific visual receptive-field effects [@rao-ballard-predictive-coding].
+
 ### Bayesian Models of Perception
 
 The starting insight: perception is *inverse inference*. Given sensory data, infer the most probable world state that caused it.

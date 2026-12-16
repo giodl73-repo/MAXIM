@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MEASUREMENT-METHODOLOGY-WORKLOADS-BASELINES-AND-VARIANCE.md or promote .proof/backfill/sources/rust-performance/proof-source/01-MEASUREMENT-METHODOLOGY-WORKLOADS-BASELINES-AND-VARIANCE.source.md after review"
 proof_original: "01-MEASUREMENT-METHODOLOGY-WORKLOADS-BASELINES-AND-VARIANCE.md"
+proof_repair_command: "proof backfill 01-MEASUREMENT-METHODOLOGY-WORKLOADS-BASELINES-AND-VARIANCE.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/01-MEASUREMENT-METHODOLOGY-WORKLOADS-BASELINES-AND-VARIANCE.md
 canonical_path: rust-performance/01-MEASUREMENT-METHODOLOGY-WORKLOADS-BASELINES-AND-VARIANCE.md
-backsource_ids: [proof-backfill:rust-performance:01-measurement-methodology-workloads-baselines-and-variance]
+backsource_ids: [proof-backfill:rust-performance:01-measurement-methodology-workloads-baselines-and-variance, git-history:rust-performance:01-measurement-methodology-workloads-baselines-and-variance]
 concepts: [performance measurement, workloads, baselines, variance, latency, throughput, experimental design]
 root_concepts: [performance measurement]
 index_roles: [guide, root-concept]
@@ -91,6 +94,8 @@ benchmark over one tiny ASCII string says little about a production corpus of
 large UTF-8 records with malformed tails.
 
 ## Baselines and Experimental Design
+
+Measure the baseline and candidate under comparable conditions. Repeat the runs and look at their variation before attributing a difference to the code change [@perfBookBenchmark].
 
 The safest comparison is an interleaved A/B sequence on the same host:
 

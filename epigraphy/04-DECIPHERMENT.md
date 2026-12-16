@@ -260,6 +260,8 @@ FAVORABLE CONDITIONS FOR LINEAR B
 
 ## Maya Decipherment: A Case Study in Resistance
 
+Maya writing combines signs for words with signs for syllables. Recognizing syllabic readings made it possible to test how whole words were spelled in different inscriptions [@bmMayaGlyphs].
+
 Maya decipherment took ~140 years because Western scholars systematically resisted key insights:
 
 ```

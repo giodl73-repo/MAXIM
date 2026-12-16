@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-FRESHWATER-ORGANISMS.md or promote .proof/backfill/sources/freshwater-biology/proof-source/04-FRESHWATER-ORGANISMS.source.md after review"
 proof_original: "04-FRESHWATER-ORGANISMS.md"
+proof_repair_command: "proof backfill 04-FRESHWATER-ORGANISMS.md --output-source .proof/backfill/sources/freshwater-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -152,6 +155,8 @@ Amphibians serve as sensitive indicators because:
 ---
 
 ## Section 3 — Macroinvertebrates and EPT Groups
+
+The composition of bottom-dwelling invertebrate communities can indicate the biological condition of a waterbody because taxa differ in their tolerance of environmental stress [@epa-benthic-macroinvertebrates].
 
 Macroinvertebrates are animals visible to the naked eye (> 0.5 mm) living on or in the substrate. They are the most widely used bioassessment tool in freshwater systems.
 

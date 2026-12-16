@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ANIMAL-PATHOGENS.md or promote .proof/backfill/sources/mycology/proof-source/08-ANIMAL-PATHOGENS.source.md after review"
 proof_original: "08-ANIMAL-PATHOGENS.md"
+proof_repair_command: "proof backfill 08-ANIMAL-PATHOGENS.md --output-source .proof/backfill/sources/mycology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Fungal Animal Pathogens
 
 ## The Big Picture
+
+Ringworm is a fungal skin infection that affects animals, including dogs and cats [@disease-source-03].
 
 ```
 +------------------------------------------------------------------+

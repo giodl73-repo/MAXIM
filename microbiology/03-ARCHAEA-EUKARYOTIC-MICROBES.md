@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Archaea and bacteria belong to separate domains and both lack the membrane-bound nucleus found in eukaryotic cells [@microbiology-source-03].
+
 ```
 THE FORGOTTEN DOMAINS: ARCHAEA AND MICROBIAL EUKARYOTES
 =========================================================

@@ -58,6 +58,8 @@ updated: null
 
 ## Mohandas Karamchand Gandhi (1869–1948)
 
+The 1930 Salt Satyagraha challenged British colonial control over salt in India [@reform-gandhi-salt].
+
 ### What He Did
 
 Gandhi's contribution is the development and demonstration of *Satyagraha* — "truth-force" or "soul-force" — as a systematic political strategy. This was not just passive resistance or nonviolence; it was a coherent doctrine about how to delegitimize power.

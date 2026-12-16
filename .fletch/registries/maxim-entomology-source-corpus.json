@@ -4,7 +4,7 @@
   "registry_id": "maxim-entomology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.entomology.source-corpus.pebble",
+      "id": "maxim.entomology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-entomology-source-corpus",
+          "to": "maxim.entomology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-source-corpus.json",
             "module": "entomology",
+            "guide": "entomology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.entomology.insect-body-plan.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "entomology",
+            "guide": "entomology/01-INSECT-BODY-PLAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.entomology.diversity-classification.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "entomology",
+            "guide": "entomology/02-DIVERSITY-CLASSIFICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.entomology.metamorphosis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "entomology",
+            "guide": "entomology/03-METAMORPHOSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.entomology.eusociality.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "entomology",
+            "guide": "entomology/04-EUSOCIALITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.entomology.insect-plant.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "entomology",
+            "guide": "entomology/05-INSECT-PLANT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.entomology.pollination.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "entomology",
+            "guide": "entomology/06-POLLINATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.entomology.insect-ecology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "entomology",
+            "guide": "entomology/07-INSECT-ECOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.entomology.economic-entomology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "entomology",
+            "guide": "entomology/08-ECONOMIC-ENTOMOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.entomology.forensic-medical.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "entomology",
+            "guide": "entomology/09-FORENSIC-MEDICAL.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "entomology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.source-corpus.pebble",
+          "to": "maxim.entomology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "entomology",
             "guide": "entomology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.entomology.overview.pebble",
+      "id": "maxim.entomology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.overview.view",
+          "to": "maxim.entomology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "entomology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.entomology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-overview.json",
-            "module": "entomology",
+            "guide": "entomology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-entomology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.source-corpus.pebble",
+          "to": "maxim.entomology.insect-body-plan.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "entomology",
             "guide": "entomology/01-INSECT-BODY-PLAN.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.entomology.insect-body-plan.pebble",
+      "id": "maxim.entomology.insect-body-plan.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.insect-body-plan.view",
+          "to": "maxim.entomology.insect-body-plan.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "entomology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.entomology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-insect-body-plan.json",
-            "module": "entomology",
+            "guide": "entomology/01-INSECT-BODY-PLAN.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-entomology-insect-body-plan.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.source-corpus.pebble",
+          "to": "maxim.entomology.diversity-classification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "entomology",
             "guide": "entomology/02-DIVERSITY-CLASSIFICATION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.entomology.diversity-classification.pebble",
+      "id": "maxim.entomology.diversity-classification.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.diversity-classification.view",
+          "to": "maxim.entomology.diversity-classification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "entomology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.entomology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-diversity-classification.json",
-            "module": "entomology",
+            "guide": "entomology/02-DIVERSITY-CLASSIFICATION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-entomology-diversity-classification.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.source-corpus.pebble",
+          "to": "maxim.entomology.metamorphosis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "entomology",
             "guide": "entomology/03-METAMORPHOSIS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.entomology.metamorphosis.pebble",
+      "id": "maxim.entomology.metamorphosis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.metamorphosis.view",
+          "to": "maxim.entomology.metamorphosis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "entomology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.entomology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-metamorphosis.json",
-            "module": "entomology",
+            "guide": "entomology/03-METAMORPHOSIS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-entomology-metamorphosis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.source-corpus.pebble",
+          "to": "maxim.entomology.eusociality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "entomology",
             "guide": "entomology/04-EUSOCIALITY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.entomology.eusociality.pebble",
+      "id": "maxim.entomology.eusociality.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.eusociality.view",
+          "to": "maxim.entomology.eusociality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "entomology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.entomology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-eusociality.json",
-            "module": "entomology",
+            "guide": "entomology/04-EUSOCIALITY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-entomology-eusociality.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.source-corpus.pebble",
+          "to": "maxim.entomology.insect-plant.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "entomology",
             "guide": "entomology/05-INSECT-PLANT.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.entomology.insect-plant.pebble",
+      "id": "maxim.entomology.insect-plant.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.insect-plant.view",
+          "to": "maxim.entomology.insect-plant.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "entomology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.entomology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-insect-plant.json",
-            "module": "entomology",
+            "guide": "entomology/05-INSECT-PLANT.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-entomology-insect-plant.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.source-corpus.pebble",
+          "to": "maxim.entomology.pollination.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "entomology",
             "guide": "entomology/06-POLLINATION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.entomology.pollination.pebble",
+      "id": "maxim.entomology.pollination.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.pollination.view",
+          "to": "maxim.entomology.pollination.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "entomology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.entomology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-pollination.json",
-            "module": "entomology",
+            "guide": "entomology/06-POLLINATION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-entomology-pollination.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.source-corpus.pebble",
+          "to": "maxim.entomology.insect-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "entomology",
             "guide": "entomology/07-INSECT-ECOLOGY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.entomology.insect-ecology.pebble",
+      "id": "maxim.entomology.insect-ecology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.insect-ecology.view",
+          "to": "maxim.entomology.insect-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "entomology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.entomology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-insect-ecology.json",
-            "module": "entomology",
+            "guide": "entomology/07-INSECT-ECOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-entomology-insect-ecology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.source-corpus.pebble",
+          "to": "maxim.entomology.economic-entomology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "entomology",
             "guide": "entomology/08-ECONOMIC-ENTOMOLOGY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.entomology.economic-entomology.pebble",
+      "id": "maxim.entomology.economic-entomology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.economic-entomology.view",
+          "to": "maxim.entomology.economic-entomology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "entomology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.entomology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-economic-entomology.json",
-            "module": "entomology",
+            "guide": "entomology/08-ECONOMIC-ENTOMOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-entomology-economic-entomology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.source-corpus.pebble",
+          "to": "maxim.entomology.forensic-medical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "entomology",
             "guide": "entomology/09-FORENSIC-MEDICAL.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.entomology.forensic-medical.pebble",
+      "id": "maxim.entomology.forensic-medical.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.entomology.forensic-medical.view",
+          "to": "maxim.entomology.forensic-medical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "entomology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.entomology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-entomology-forensic-medical.json",
-            "module": "entomology",
+            "guide": "entomology/09-FORENSIC-MEDICAL.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-entomology-forensic-medical.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

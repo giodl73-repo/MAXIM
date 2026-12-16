@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Marc Bloch and Lucien Febvre founded the journal that became associated with the Annales School in 1929 [@social-history-source-01].
+
 The Annales school (named for its journal, Annales d'histoire économique et sociale, founded
 1929) transformed historical practice in the 20th century more than any other single movement.
 It challenged narrative political history with structural, interdisciplinary, long-term analysis.

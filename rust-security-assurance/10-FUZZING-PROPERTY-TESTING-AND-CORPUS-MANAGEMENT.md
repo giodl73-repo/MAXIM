@@ -47,6 +47,8 @@ duration, corpus, configuration, and oracle is not reproducible evidence.
 
 ## Choose the Right Test Generator
 
+Property tests generate inputs from a defined strategy and shrink failures to simpler cases. Choose a strategy that represents the inputs your API contract accepts, and record the properties it checks [@proptestDocs].
+
 | Technique | Input model | Best at | Limit |
 |-----------|-------------|---------|-------|
 | Example test | hand-selected values | known cases and regressions | narrow exploration |

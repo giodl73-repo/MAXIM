@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-computer-interaction/06-research-methods.source-record.md
 canonical_path: .proof/backfill/sources/human-computer-interaction/06-research-methods.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-computer-interaction:06-research-methods]
 concepts: [research-methods, field-studies, interviews, surveys, diary-esm, ethnography, experiment-design, mixed-methods, research-ethics]
 root_concepts: [research-methods]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

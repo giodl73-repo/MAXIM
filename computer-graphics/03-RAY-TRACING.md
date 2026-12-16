@@ -50,6 +50,10 @@ intersection) and one organizing principle (recursion).
 
 ## Layer 1: The Ray and Why We Go Backward
 
+A camera ray first asks which surface is visible along a sample direction.
+To estimate illumination there, a renderer can trace additional rays,
+including paths that account for indirect light [@pbrtRayTracing].
+
 A ray is a parametric half-line.
 
 ```

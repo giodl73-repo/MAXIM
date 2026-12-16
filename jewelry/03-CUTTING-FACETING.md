@@ -55,6 +55,8 @@ stones                 emphasizes clarity
 
 ## The Optics: Why Cutting Matters
 
+GIA assesses a round brilliant diamond's face-up appearance through brightness, fire, and scintillation [@jewelry-gia-cut].
+
 ```
 TOTAL INTERNAL REFLECTION (TIR)
 ================================

@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-performance/12-compile-time-performance-workspaces-incremental-builds-and-ci-caches.source-record.md
 canonical_path: .proof/backfill/sources/rust-performance/12-compile-time-performance-workspaces-incremental-builds-and-ci-caches.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-performance:12-compile-time-performance-workspaces-incremental-builds-and-ci-caches]
 concepts: [compile time, cargo workspaces, incremental compilation, ci caches, sccache, build timings]
 root_concepts: [compile-time performance]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `7` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

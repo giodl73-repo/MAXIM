@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-factors/09-domain-applications.source-record.md
 canonical_path: .proof/backfill/sources/human-factors/09-domain-applications.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-factors:09-domain-applications]
 concepts: [domain-applications, crew-resource-management, patient-safety-hf, control-room-hf, rail-hf, maritime-hf, road-hf, apply-and-defer]
 root_concepts: [domain-applications]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `3` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

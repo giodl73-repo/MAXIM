@@ -131,6 +131,8 @@ NEOs: a < 1.3 AU, perihelion q < 1.3 AU.
 
 ## 3. Comets — Structure and Dynamics
 
+As a comet approaches the Sun, volatile ice can release gas and lift dust from the nucleus. The surrounding coma supplies material to the tail, which extends away from the Sun [@openstaxCometSummary].
+
 ### Nucleus Structure
 
 Comet nuclei: "dirty snowballs" (Whipple 1950) or better "icy dirtballs" — DIII/dust-to-ice ratio > 1 by mass in most observed cases.

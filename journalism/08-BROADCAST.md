@@ -63,6 +63,8 @@ BROADCAST JOURNALISM ECOSYSTEM
 
 ## Television News Structure
 
+Broadcast copy is written for listeners. Reading a script aloud helps catch sentences that are hard to follow on first hearing [@journalism-uf-broadcast].
+
 ```
 TV NEWS PACKAGE ANATOMY
 ========================

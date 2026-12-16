@@ -198,6 +198,8 @@ In practice, GIS workflows combine vector and raster: extract elevation values a
 
 ## Spatial Reference Systems and EPSG Codes
 
+Assigning a layer’s CRS tells the software how to interpret existing coordinates. Reprojecting uses that interpretation to compute coordinates in another CRS [@qgisProjectionGuide].
+
 ```
 COORDINATE REFERENCE SYSTEMS IN GIS
 ══════════════════════════════════════════════════════════════════════

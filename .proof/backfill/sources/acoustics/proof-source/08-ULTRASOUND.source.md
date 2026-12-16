@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ULTRASOUND.md or promote .proof/backfill/sources/acoustics/proof-source/08-ULTRASOUND.source.md after review"
 proof_original: "08-ULTRASOUND.md"
+proof_repair_command: "proof backfill 08-ULTRASOUND.md --output-source .proof/backfill/sources/acoustics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,9 @@ updated: null
 # Ultrasound — A Layered Guide
 
 ## The Big Picture
+
+Ultrasound denotes sound above the conventional upper frequency limit of
+human hearing, about 20 kHz [@openstaxSoundHearing, §17.6].
 
 Ultrasound (> 20 kHz) uses acoustic waves for imaging, therapy, cleaning, and sensing.
 The fundamental advantage: short wavelengths (< 1 mm) enable millimeter-scale resolution.

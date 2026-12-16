@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-OTHER-ASIAN.md or promote .proof/backfill/sources/world-languages/proof-source/12-OTHER-ASIAN.source.md after review"
 proof_original: "12-OTHER-ASIAN.md"
+proof_repair_command: "proof backfill 12-OTHER-ASIAN.md --output-source .proof/backfill/sources/world-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Other Asian Languages — Vietnamese, Thai, Indonesian, Southeast Asian Scripts
 
 ## Overview
+
+Vietnamese is an Austroasiatic language with lexical tones and regional differences in its tone system [@world-languages-source-12].
 
 ```
 SOUTHEAST ASIAN LANGUAGE LANDSCAPE

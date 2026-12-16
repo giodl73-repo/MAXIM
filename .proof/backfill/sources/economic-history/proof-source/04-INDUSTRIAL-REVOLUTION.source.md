@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-INDUSTRIAL-REVOLUTION.md or promote .proof/backfill/sources/economic-history/proof-source/04-INDUSTRIAL-REVOLUTION.source.md after review"
 proof_original: "04-INDUSTRIAL-REVOLUTION.md"
+proof_repair_command: "proof backfill 04-INDUSTRIAL-REVOLUTION.md --output-source .proof/backfill/sources/economic-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -78,6 +81,8 @@ KEY COMPETING EXPLANATIONS FOR "WHY BRITAIN FIRST":
 ---
 
 ## The "Why Britain First" Debate
+
+Robert Allen argues that relatively high wages and cheap energy helped make labor-saving machinery profitable in Britain. This is one explanation for where industrialization began [@allen-british-industrial-revolution].
 
 ### Allen's High-Wage Hypothesis
 

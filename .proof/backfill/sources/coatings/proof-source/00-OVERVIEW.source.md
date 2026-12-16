@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/coatings/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/coatings/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ updated: null
 ---
 
 ## Film Formation: The Core Chemistry
+
+In a typical latex coating, water evaporation concentrates dispersed polymer particles. If conditions allow, the particles deform and coalesce into a continuous film [@latex-film-coalescence].
 
 All liquid coatings start wet and cure to solid film. The mechanism determines:
 - Can you recoat after full cure?

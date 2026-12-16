@@ -39,9 +39,10 @@
       "mineralogy/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-mineralogy-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-mineralogy-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-mineralogy-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-mineralogy-source-corpus.mdport.json",
+    "mdport_pack_sections": 151,
     "guide_packs": [
       ".mdport/packs/maxim-mineralogy-overview.mdport.json",
       ".mdport/packs/maxim-mineralogy-mineral-chemistry.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-mineralogy-economic-geology.mdport.json",
       ".mdport/packs/maxim-mineralogy-mineral-identification.mdport.json"
     ],
+    "guide_pack_sections": {
+      "mineralogy/00-OVERVIEW.md": 11,
+      "mineralogy/01-MINERAL-CHEMISTRY.md": 12,
+      "mineralogy/02-CRYSTAL-SYSTEMS.md": 12,
+      "mineralogy/03-SILICATES.md": 16,
+      "mineralogy/04-OXIDES-SULFIDES.md": 10,
+      "mineralogy/05-CARBONATES-PHOSPHATES.md": 16,
+      "mineralogy/06-PHYSICAL-PROPERTIES.md": 20,
+      "mineralogy/07-GEMOLOGY.md": 15,
+      "mineralogy/08-ECONOMIC-GEOLOGY.md": 22,
+      "mineralogy/09-MINERAL-IDENTIFICATION.md": 17
+    },
     "fletch_registry": ".fletch/registries/maxim-mineralogy-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-STRAIN-ANOMIE.md or promote .proof/backfill/sources/criminology/proof-source/02-STRAIN-ANOMIE.source.md after review"
 proof_original: "02-STRAIN-ANOMIE.md"
+proof_repair_command: "proof backfill 02-STRAIN-ANOMIE.md --output-source .proof/backfill/sources/criminology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -114,6 +117,8 @@ Durkheim's concept predates modern criminology. He introduced anomie in *The Div
 ---
 
 ## Robert Merton: Strain Theory (1938)
+
+Merton distinguishes culturally valued goals from the approved means of pursuing them. His account links some forms of deviance to a social structure in which access to those means is uneven [@merton-1938-anomie].
 
 "Social Structure and Anomie" is probably the most cited article in criminology. Merton redeployed Durkheim's anomie concept to explain American crime patterns.
 

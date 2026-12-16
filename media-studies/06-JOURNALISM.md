@@ -51,6 +51,8 @@ Journalism is the practice of gathering, verifying, and distributing information
 
 ## Professional Norms: The Objectivity Ideal
 
+Schudson links the emergence of objectivity as a professional norm in U.S. journalism to institutional changes around the turn of the twentieth century [@journalism-schudson-objectivity].
+
 ### Origins of Objectivity
 
 ```

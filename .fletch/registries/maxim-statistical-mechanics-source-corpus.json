@@ -4,7 +4,7 @@
   "registry_id": "maxim-statistical-mechanics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.statistical-mechanics.source-corpus.pebble",
+      "id": "maxim.statistical-mechanics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-statistical-mechanics-source-corpus",
+          "to": "maxim.statistical-mechanics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-source-corpus.json",
             "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistical-mechanics.foundations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/01-FOUNDATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistical-mechanics.microcanonical.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/02-MICROCANONICAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistical-mechanics.canonical.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/03-CANONICAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistical-mechanics.quantum-stats.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/04-QUANTUM-STATS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistical-mechanics.phase-transitions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/05-PHASE-TRANSITIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistical-mechanics.renormalization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/06-RENORMALIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistical-mechanics.ising-models.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/07-ISING-MODELS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistical-mechanics.non-equilibrium.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/08-NON-EQUILIBRIUM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.statistical-mechanics.connections.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/09-CONNECTIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "statistical-mechanics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
+          "to": "maxim.statistical-mechanics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistical-mechanics",
             "guide": "statistical-mechanics/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.statistical-mechanics.overview.pebble",
+      "id": "maxim.statistical-mechanics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.overview.view",
+          "to": "maxim.statistical-mechanics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistical-mechanics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-overview.json",
-            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistical-mechanics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
+          "to": "maxim.statistical-mechanics.foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistical-mechanics",
             "guide": "statistical-mechanics/01-FOUNDATIONS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.statistical-mechanics.foundations.pebble",
+      "id": "maxim.statistical-mechanics.foundations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.foundations.view",
+          "to": "maxim.statistical-mechanics.foundations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistical-mechanics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-foundations.json",
-            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/01-FOUNDATIONS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistical-mechanics-foundations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
+          "to": "maxim.statistical-mechanics.microcanonical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistical-mechanics",
             "guide": "statistical-mechanics/02-MICROCANONICAL.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.statistical-mechanics.microcanonical.pebble",
+      "id": "maxim.statistical-mechanics.microcanonical.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.microcanonical.view",
+          "to": "maxim.statistical-mechanics.microcanonical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistical-mechanics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-microcanonical.json",
-            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/02-MICROCANONICAL.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistical-mechanics-microcanonical.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
+          "to": "maxim.statistical-mechanics.canonical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistical-mechanics",
             "guide": "statistical-mechanics/03-CANONICAL.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.statistical-mechanics.canonical.pebble",
+      "id": "maxim.statistical-mechanics.canonical.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.canonical.view",
+          "to": "maxim.statistical-mechanics.canonical.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistical-mechanics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-canonical.json",
-            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/03-CANONICAL.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistical-mechanics-canonical.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
+          "to": "maxim.statistical-mechanics.quantum-stats.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistical-mechanics",
             "guide": "statistical-mechanics/04-QUANTUM-STATS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.statistical-mechanics.quantum-stats.pebble",
+      "id": "maxim.statistical-mechanics.quantum-stats.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.quantum-stats.view",
+          "to": "maxim.statistical-mechanics.quantum-stats.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistical-mechanics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-quantum-stats.json",
-            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/04-QUANTUM-STATS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistical-mechanics-quantum-stats.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
+          "to": "maxim.statistical-mechanics.phase-transitions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistical-mechanics",
             "guide": "statistical-mechanics/05-PHASE-TRANSITIONS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.statistical-mechanics.phase-transitions.pebble",
+      "id": "maxim.statistical-mechanics.phase-transitions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.phase-transitions.view",
+          "to": "maxim.statistical-mechanics.phase-transitions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistical-mechanics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-phase-transitions.json",
-            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/05-PHASE-TRANSITIONS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistical-mechanics-phase-transitions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
+          "to": "maxim.statistical-mechanics.renormalization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistical-mechanics",
             "guide": "statistical-mechanics/06-RENORMALIZATION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.statistical-mechanics.renormalization.pebble",
+      "id": "maxim.statistical-mechanics.renormalization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.renormalization.view",
+          "to": "maxim.statistical-mechanics.renormalization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistical-mechanics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-renormalization.json",
-            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/06-RENORMALIZATION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistical-mechanics-renormalization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
+          "to": "maxim.statistical-mechanics.ising-models.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistical-mechanics",
             "guide": "statistical-mechanics/07-ISING-MODELS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.statistical-mechanics.ising-models.pebble",
+      "id": "maxim.statistical-mechanics.ising-models.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.ising-models.view",
+          "to": "maxim.statistical-mechanics.ising-models.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistical-mechanics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-ising-models.json",
-            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/07-ISING-MODELS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistical-mechanics-ising-models.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
+          "to": "maxim.statistical-mechanics.non-equilibrium.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistical-mechanics",
             "guide": "statistical-mechanics/08-NON-EQUILIBRIUM.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.statistical-mechanics.non-equilibrium.pebble",
+      "id": "maxim.statistical-mechanics.non-equilibrium.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.non-equilibrium.view",
+          "to": "maxim.statistical-mechanics.non-equilibrium.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistical-mechanics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-non-equilibrium.json",
-            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/08-NON-EQUILIBRIUM.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistical-mechanics-non-equilibrium.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
+          "to": "maxim.statistical-mechanics.connections.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "statistical-mechanics",
             "guide": "statistical-mechanics/09-CONNECTIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.statistical-mechanics.connections.pebble",
+      "id": "maxim.statistical-mechanics.connections.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.statistical-mechanics.connections.view",
+          "to": "maxim.statistical-mechanics.connections.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "statistical-mechanics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.statistical-mechanics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-statistical-mechanics-connections.json",
-            "module": "statistical-mechanics",
+            "guide": "statistical-mechanics/09-CONNECTIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-statistical-mechanics-connections.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

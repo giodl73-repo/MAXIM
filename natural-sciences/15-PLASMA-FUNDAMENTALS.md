@@ -27,6 +27,8 @@ updated: null
 
 ## What is a Plasma?
 
+A plasma contains mobile charged particles, including electrons and ions [@ns-doe-plasma].
+
 ```
 A plasma is a quasi-neutral gas of charged particles that exhibits COLLECTIVE behavior.
 

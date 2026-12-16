@@ -54,6 +54,8 @@ nonlinear, anisotropic, viscoelastic, heterogeneous, and alive (they remodel in 
 
 ## Bone Mechanics
 
+Trabecular bone’s mechanical contribution depends on location. Near joints it can transfer loads from the articular surface to cortical bone, while in vertebral bodies it supports much of the load [@trabecular-bone-mechanics].
+
 ### Structure
 
 Bone is a hierarchical composite material. At the nano level: collagen fibrils (~40%,

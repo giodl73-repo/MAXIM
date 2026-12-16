@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PROBABILISTIC-ML.md or promote .proof/backfill/sources/data-science/proof-source/08-PROBABILISTIC-ML.source.md after review"
 proof_original: "08-PROBABILISTIC-ML.md"
+proof_repair_command: "proof backfill 08-PROBABILISTIC-ML.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -252,6 +255,8 @@ HMC dramatically reduces autocorrelation compared to random-walk MH. The gold st
 ---
 
 ## 6. Variational Inference
+
+Variational inference turns posterior approximation into an optimization problem by choosing a tractable distribution family and searching it for a distribution close to the target posterior [@blei-variational-inference].
 
 Rather than sampling from the posterior, approximate it with a tractable distribution.
 

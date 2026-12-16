@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-LABOR-MOVEMENT.md or promote .proof/backfill/sources/social-reformers/proof-source/03-LABOR-MOVEMENT.source.md after review"
 proof_original: "03-LABOR-MOVEMENT.md"
+proof_repair_command: "proof backfill 03-LABOR-MOVEMENT.md --output-source .proof/backfill/sources/social-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Labor Movement: Owen, Debs, Gompers, Chavez, Walesa
 
 ## The Big Picture
+
+Dolores Huerta and César Chavez founded the National Farm Workers Association in 1962, and it later joined with the Agricultural Workers Organizing Committee to form United Farm Workers [@social-reformers-source-03].
 
 ```
   THE LABOR MOVEMENT: 1810–1980

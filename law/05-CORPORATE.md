@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: Corporate Law Landscape
 
+Section 141(a) generally places management of a Delaware corporation's business and affairs under the direction of its board, subject to exceptions in the statute or certificate of incorporation [@law-delaware-board].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                      CORPORATE LAW FRAMEWORK                             │

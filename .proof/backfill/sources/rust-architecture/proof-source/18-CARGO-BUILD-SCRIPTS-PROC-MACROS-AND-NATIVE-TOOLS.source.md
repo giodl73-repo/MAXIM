@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 18-CARGO-BUILD-SCRIPTS-PROC-MACROS-AND-NATIVE-TOOLS.md or promote .proof/backfill/sources/rust-architecture/proof-source/18-CARGO-BUILD-SCRIPTS-PROC-MACROS-AND-NATIVE-TOOLS.source.md after review"
 proof_original: "18-CARGO-BUILD-SCRIPTS-PROC-MACROS-AND-NATIVE-TOOLS.md"
+proof_repair_command: "proof backfill 18-CARGO-BUILD-SCRIPTS-PROC-MACROS-AND-NATIVE-TOOLS.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/18-CARGO-BUILD-SCRIPTS-PROC-MACROS-AND-NATIVE-TOOLS.md
 canonical_path: rust-architecture/18-CARGO-BUILD-SCRIPTS-PROC-MACROS-AND-NATIVE-TOOLS.md
-backsource_ids: [proof-backfill:rust-architecture:18-cargo-build-scripts-proc-macros-native]
+backsource_ids: [proof-backfill:rust-architecture:18-cargo-build-scripts-proc-macros-native, git-history:rust-architecture:18-cargo-build-scripts-proc-macros-native]
 concepts: [build scripts, proc macros, host target split, native libraries, links key, cross compilation]
 root_concepts: [build scripts]
 index_roles: [guide, root-concept]
@@ -65,6 +68,8 @@ protocol is the stable bridge into the Rust build.
 ---
 
 ## Build Scripts: The Stable Stdout Protocol
+
+Cargo reads directives emitted on a build script's standard output. The order of emitted instructions can affect the order of arguments passed to the linker [@cargoBuildScripts].
 
 A `build.rs` file is compiled for the host and run before the package's normal
 targets. It communicates with Cargo by printing directives to stdout. Modern

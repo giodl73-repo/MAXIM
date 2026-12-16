@@ -20,6 +20,8 @@ updated: null
 # Watchmaking — 09 Movement Anatomy
 ## The Complete Technical Tour: Mainspring to Balance Wheel
 
+The mainspring sits inside the barrel, whose toothed wheel transmits motion to the gear train [@watchmaking-source-09].
+
 ---
 
 ## The Big Picture

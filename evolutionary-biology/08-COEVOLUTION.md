@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Coevolution involves reciprocal evolutionary change. A close association can suggest a hypothesis, but testing it requires evidence that each lineage imposes selection on the other [@berkeleyCoevolution].
+
 Coevolution is reciprocal evolutionary change in two or more species, each acting as
 a selective agent on the other. It drives some of the most spectacular adaptations
 in biology — and some of the most rapid evolutionary change.

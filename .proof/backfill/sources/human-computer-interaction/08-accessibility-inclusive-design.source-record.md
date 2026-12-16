@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-computer-interaction/08-accessibility-inclusive-design.source-record.md
 canonical_path: .proof/backfill/sources/human-computer-interaction/08-accessibility-inclusive-design.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-computer-interaction:08-accessibility-inclusive-design]
 concepts: [accessibility, inclusive-design, disability-models, wcag, assistive-technology, accessibility-tree, conformance-vs-usability]
 root_concepts: [accessibility]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

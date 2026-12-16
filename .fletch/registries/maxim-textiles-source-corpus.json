@@ -4,7 +4,7 @@
   "registry_id": "maxim-textiles-source-corpus",
   "fletches": [
     {
-      "id": "maxim.textiles.source-corpus.pebble",
+      "id": "maxim.textiles.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,142 @@
       ],
       "edges": [
         {
-          "to": "maxim-textiles-source-corpus",
+          "to": "maxim.textiles.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-source-corpus.json",
             "module": "textiles",
+            "guide": "textiles/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.natural-fibers-plant.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/01-NATURAL-FIBERS-PLANT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.natural-fibers-animal.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/02-NATURAL-FIBERS-ANIMAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.synthetic-fibers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/03-SYNTHETIC-FIBERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.yarn-spinning.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/04-YARN-SPINNING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.fabric-construction.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/05-FABRIC-CONSTRUCTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.weave-structures.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/06-WEAVE-STRUCTURES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.dyeing-finishing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/07-DYEING-FINISHING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.historical-trade.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/08-HISTORICAL-TRADE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.leatherworking.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/09-LEATHERWORKING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.pattern-making.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/10-PATTERN-MAKING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.clothesmaking.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/11-CLOTHESMAKING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.technical-fabrics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/12-TECHNICAL-FABRICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.textiles.fashion-industry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "textiles",
+            "guide": "textiles/13-FASHION-INDUSTRY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +165,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "textiles",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +188,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/00-OVERVIEW.md",
@@ -91,7 +222,7 @@
       }
     },
     {
-      "id": "maxim.textiles.overview.pebble",
+      "id": "maxim.textiles.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +232,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.overview.view",
+          "to": "maxim.textiles.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-overview.json",
-            "module": "textiles",
+            "guide": "textiles/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +248,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +409,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.natural-fibers-plant.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/01-NATURAL-FIBERS-PLANT.md",
@@ -320,7 +443,7 @@
       }
     },
     {
-      "id": "maxim.textiles.natural-fibers-plant.pebble",
+      "id": "maxim.textiles.natural-fibers-plant.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +453,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.natural-fibers-plant.view",
+          "to": "maxim.textiles.natural-fibers-plant.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-natural-fibers-plant.json",
-            "module": "textiles",
+            "guide": "textiles/01-NATURAL-FIBERS-PLANT.md",
             "custody": "partial"
           }
         }
@@ -355,13 +469,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-natural-fibers-plant.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +630,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.natural-fibers-animal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/02-NATURAL-FIBERS-ANIMAL.md",
@@ -549,7 +664,7 @@
       }
     },
     {
-      "id": "maxim.textiles.natural-fibers-animal.pebble",
+      "id": "maxim.textiles.natural-fibers-animal.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +674,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.natural-fibers-animal.view",
+          "to": "maxim.textiles.natural-fibers-animal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-natural-fibers-animal.json",
-            "module": "textiles",
+            "guide": "textiles/02-NATURAL-FIBERS-ANIMAL.md",
             "custody": "partial"
           }
         }
@@ -584,13 +690,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-natural-fibers-animal.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +851,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.synthetic-fibers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/03-SYNTHETIC-FIBERS.md",
@@ -778,7 +885,7 @@
       }
     },
     {
-      "id": "maxim.textiles.synthetic-fibers.pebble",
+      "id": "maxim.textiles.synthetic-fibers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +895,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.synthetic-fibers.view",
+          "to": "maxim.textiles.synthetic-fibers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-synthetic-fibers.json",
-            "module": "textiles",
+            "guide": "textiles/03-SYNTHETIC-FIBERS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +911,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-synthetic-fibers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1072,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.yarn-spinning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/04-YARN-SPINNING.md",
@@ -1007,7 +1106,7 @@
       }
     },
     {
-      "id": "maxim.textiles.yarn-spinning.pebble",
+      "id": "maxim.textiles.yarn-spinning.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1116,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.yarn-spinning.view",
+          "to": "maxim.textiles.yarn-spinning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-yarn-spinning.json",
-            "module": "textiles",
+            "guide": "textiles/04-YARN-SPINNING.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1132,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-yarn-spinning.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1293,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.fabric-construction.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/05-FABRIC-CONSTRUCTION.md",
@@ -1236,7 +1327,7 @@
       }
     },
     {
-      "id": "maxim.textiles.fabric-construction.pebble",
+      "id": "maxim.textiles.fabric-construction.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1337,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.fabric-construction.view",
+          "to": "maxim.textiles.fabric-construction.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-fabric-construction.json",
-            "module": "textiles",
+            "guide": "textiles/05-FABRIC-CONSTRUCTION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1353,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-fabric-construction.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1514,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.weave-structures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/06-WEAVE-STRUCTURES.md",
@@ -1465,7 +1548,7 @@
       }
     },
     {
-      "id": "maxim.textiles.weave-structures.pebble",
+      "id": "maxim.textiles.weave-structures.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1558,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.weave-structures.view",
+          "to": "maxim.textiles.weave-structures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-weave-structures.json",
-            "module": "textiles",
+            "guide": "textiles/06-WEAVE-STRUCTURES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1574,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-weave-structures.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1735,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.dyeing-finishing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/07-DYEING-FINISHING.md",
@@ -1694,7 +1769,7 @@
       }
     },
     {
-      "id": "maxim.textiles.dyeing-finishing.pebble",
+      "id": "maxim.textiles.dyeing-finishing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1779,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.dyeing-finishing.view",
+          "to": "maxim.textiles.dyeing-finishing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-dyeing-finishing.json",
-            "module": "textiles",
+            "guide": "textiles/07-DYEING-FINISHING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1795,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-dyeing-finishing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1956,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.historical-trade.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/08-HISTORICAL-TRADE.md",
@@ -1923,7 +1990,7 @@
       }
     },
     {
-      "id": "maxim.textiles.historical-trade.pebble",
+      "id": "maxim.textiles.historical-trade.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +2000,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.historical-trade.view",
+          "to": "maxim.textiles.historical-trade.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-historical-trade.json",
-            "module": "textiles",
+            "guide": "textiles/08-HISTORICAL-TRADE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +2016,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-historical-trade.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2177,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.leatherworking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/09-LEATHERWORKING.md",
@@ -2152,7 +2211,7 @@
       }
     },
     {
-      "id": "maxim.textiles.leatherworking.pebble",
+      "id": "maxim.textiles.leatherworking.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2221,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.leatherworking.view",
+          "to": "maxim.textiles.leatherworking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-leatherworking.json",
-            "module": "textiles",
+            "guide": "textiles/09-LEATHERWORKING.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2237,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-leatherworking.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2398,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.pattern-making.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/10-PATTERN-MAKING.md",
@@ -2381,7 +2432,7 @@
       }
     },
     {
-      "id": "maxim.textiles.pattern-making.pebble",
+      "id": "maxim.textiles.pattern-making.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2442,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.pattern-making.view",
+          "to": "maxim.textiles.pattern-making.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-pattern-making.json",
-            "module": "textiles",
+            "guide": "textiles/10-PATTERN-MAKING.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2458,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-pattern-making.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2576,9 +2619,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.clothesmaking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/11-CLOTHESMAKING.md",
@@ -2610,7 +2653,7 @@
       }
     },
     {
-      "id": "maxim.textiles.clothesmaking.pebble",
+      "id": "maxim.textiles.clothesmaking.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2620,21 +2663,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.clothesmaking.view",
+          "to": "maxim.textiles.clothesmaking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-clothesmaking.json",
-            "module": "textiles",
+            "guide": "textiles/11-CLOTHESMAKING.md",
             "custody": "partial"
           }
         }
@@ -2645,13 +2679,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-clothesmaking.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2805,9 +2840,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.technical-fabrics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/12-TECHNICAL-FABRICS.md",
@@ -2839,7 +2874,7 @@
       }
     },
     {
-      "id": "maxim.textiles.technical-fabrics.pebble",
+      "id": "maxim.textiles.technical-fabrics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2849,21 +2884,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.technical-fabrics.view",
+          "to": "maxim.textiles.technical-fabrics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-technical-fabrics.json",
-            "module": "textiles",
+            "guide": "textiles/12-TECHNICAL-FABRICS.md",
             "custody": "partial"
           }
         }
@@ -2874,13 +2900,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-technical-fabrics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -3034,9 +3061,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.source-corpus.pebble",
+          "to": "maxim.textiles.fashion-industry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "textiles",
             "guide": "textiles/13-FASHION-INDUSTRY.md",
@@ -3068,7 +3095,7 @@
       }
     },
     {
-      "id": "maxim.textiles.fashion-industry.pebble",
+      "id": "maxim.textiles.fashion-industry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -3078,21 +3105,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.textiles.fashion-industry.view",
+          "to": "maxim.textiles.fashion-industry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "textiles",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.textiles.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-textiles-fashion-industry.json",
-            "module": "textiles",
+            "guide": "textiles/13-FASHION-INDUSTRY.md",
             "custody": "partial"
           }
         }
@@ -3103,13 +3121,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-textiles-fashion-industry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

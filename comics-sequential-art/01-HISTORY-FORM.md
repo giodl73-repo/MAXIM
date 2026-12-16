@@ -89,6 +89,8 @@ RODOLPHE TOPFFER (1799-1846) -- THE REAL ORIGIN POINT
 
 ## The Newspaper Strip Era (1895-1940s)
 
+Two versions of the Yellow Kid appeared in competing New York newspapers after Richard F. Outcault moved to Hearst’s *Journal*. George Luks continued *Hogan’s Alley* in Pulitzer’s *World* [@osu-yellow-kid].
+
 ### The Yellow Kid and the Origin Story
 
 ```

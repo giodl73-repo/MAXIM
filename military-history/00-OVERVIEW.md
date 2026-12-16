@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Revolution in Military Affairs Timeline
 
+The First World War mobilized civilian institutions and economies as well as armed forces [@military-history-source-00].
+
 ```
 +------------------------------------------------------------------+
 |              REVOLUTION IN MILITARY AFFAIRS (RMA) CYCLE          |

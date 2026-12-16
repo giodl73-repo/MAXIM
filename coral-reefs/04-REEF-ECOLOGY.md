@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Grazing by herbivorous fish limits algal overgrowth that can compete with corals for space [@hawaii-reef-herbivores].
+
 A reef is not one ecosystem — it is a mosaic of overlapping communities shaped by water energy, depth, light, and substrate. Understanding reef ecology requires layering three frameworks: spatial zonation (where), trophic structure (who eats whom), and temporal dynamics (day vs. night, season, recruitment pulses).
 
 ```

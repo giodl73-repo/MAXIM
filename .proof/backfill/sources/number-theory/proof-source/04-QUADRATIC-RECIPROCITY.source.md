@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-QUADRATIC-RECIPROCITY.md or promote .proof/backfill/sources/number-theory/proof-source/04-QUADRATIC-RECIPROCITY.source.md after review"
 proof_original: "04-QUADRATIC-RECIPROCITY.md"
+proof_repair_command: "proof backfill 04-QUADRATIC-RECIPROCITY.md --output-source .proof/backfill/sources/number-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -132,6 +135,8 @@ EXAMPLES:
 ---
 
 ## Quadratic Reciprocity — The Golden Theorem
+
+For distinct odd primes, interchanging numerator and denominator in the Legendre symbol changes its sign precisely when both primes are 3 modulo 4 [@steinElementaryNumberTheory].
 
 ### Statement
 

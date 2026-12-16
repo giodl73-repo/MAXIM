@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CARE-TRANSITIONS.md or promote .proof/backfill/sources/clinical-medicine/proof-source/07-CARE-TRANSITIONS.source.md after review"
 proof_original: "07-CARE-TRANSITIONS.md"
+proof_repair_command: "proof backfill 07-CARE-TRANSITIONS.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/07-CARE-TRANSITIONS.md
 canonical_path: clinical-medicine/07-CARE-TRANSITIONS.md
-backsource_ids: [proof-backfill:clinical-medicine:07-care-transitions]
+backsource_ids: [proof-backfill:clinical-medicine:07-care-transitions, git-history:clinical-medicine:07-care-transitions]
 concepts: [care-transitions, handoff, medication-reconciliation, problem-list, continuity-of-care]
 root_concepts: [care-architecture]
 index_roles: [guide, root-concept]
@@ -55,6 +58,8 @@ described as communication schemas; any figure is illustrative and attributed.*
 ---
 
 ## The Big Picture: A Transition Is State Transfer Across a Boundary
+
+The I-PASS handoff includes illness severity, a patient summary, actions, contingency planning, and a synthesis by the receiving clinician [@clinical-medicine-source-07].
 
 The novice model treats a handoff as "telling the next person about the patient." The expert
 model treats it as **serialize → transmit → deserialize → acknowledge** across a process

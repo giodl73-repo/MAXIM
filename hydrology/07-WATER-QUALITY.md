@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Excess nitrogen and phosphorus can stimulate algal blooms. Decomposition of algal material can then reduce dissolved oxygen [@epaNutrientPollution].
+
 ```
 +===========================================================================+
 |                   WATER QUALITY FRAMEWORK                                 |

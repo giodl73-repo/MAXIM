@@ -39,9 +39,10 @@
       "programming-language-theory/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-programming-language-theory-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-programming-language-theory-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-programming-language-theory-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-programming-language-theory-source-corpus.mdport.json",
+    "mdport_pack_sections": 112,
     "guide_packs": [
       ".mdport/packs/maxim-programming-language-theory-overview.mdport.json",
       ".mdport/packs/maxim-programming-language-theory-lambda-calculus.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-programming-language-theory-compiler-semantics.mdport.json",
       ".mdport/packs/maxim-programming-language-theory-modern-frontiers.mdport.json"
     ],
+    "guide_pack_sections": {
+      "programming-language-theory/00-OVERVIEW.md": 7,
+      "programming-language-theory/01-LAMBDA-CALCULUS.md": 12,
+      "programming-language-theory/02-TYPE-THEORY.md": 12,
+      "programming-language-theory/03-OPERATIONAL-SEM.md": 12,
+      "programming-language-theory/04-DENOTATIONAL-SEM.md": 11,
+      "programming-language-theory/05-CURRY-HOWARD.md": 12,
+      "programming-language-theory/06-DEPENDENT-TYPES.md": 12,
+      "programming-language-theory/07-EFFECT-SYSTEMS.md": 12,
+      "programming-language-theory/08-COMPILER-SEMANTICS.md": 11,
+      "programming-language-theory/09-MODERN-FRONTIERS.md": 11
+    },
     "fletch_registry": ".fletch/registries/maxim-programming-language-theory-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

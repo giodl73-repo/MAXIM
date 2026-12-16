@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 138,
+      "line": 140,
       "heading_context": "### Euclid's Lemma (the key tool)",
       "confidence": "candidate",
       "text": "If p is prime and p | ab, then p | a or p | b.\n\nProof: If p ∤ a, then gcd(p,a) = 1 (p has no divisors between 1 and p).\n       Bezout: sp + ta = 1\n       Multiply by b: spb + tab = b\n       p | spb and p | pab, so p | b.  □\n\nThis is EXACTLY what fails in Z[√-5]:\n  2 | (1+√-5)(1-√-5) = 6, but 2 ∤ (1+√-5) and 2 ∤ (1-√-5).\n  \"2\" is not prime in Z[√-5] in the sense of Euclid's lemma.\n  (It's irreducible but not prime — these coincide in PIDs, not in general.)",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 391,
+      "line": 393,
       "heading_context": "## Common Confusion Points",
       "confidence": "candidate",
       "text": "  (s + kb/d)a + (t - ka/d)b = gcd(a,b) for any k ∈ Z.",

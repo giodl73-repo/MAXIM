@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Voretigene neparvovec is an FDA-approved gene therapy for retinal dystrophy associated with confirmed biallelic variants in *RPE65* [@virology-source-09].
+
 Viruses are sophisticated molecular machines that evolved to efficiently: find
 target cells, enter them, and deliver genetic material. These same properties
 make viruses powerful tools for medicine, research, and biotechnology.

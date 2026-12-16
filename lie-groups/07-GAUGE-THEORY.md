@@ -54,6 +54,8 @@ a Lie group; the forces are the curvature of a connection on a principal bundle.
 
 ## U(1) Gauge Theory: Electromagnetism
 
+In an abelian gauge theory, adding a gradient to the gauge potential leaves its field strength invariant [@lie-tong-qed].
+
 **Global U(1) symmetry:** A free charged particle with field psi(x) is invariant under
 psi(x) -> e^{i alpha} psi(x) for constant alpha. This is a global U(1) symmetry.
 

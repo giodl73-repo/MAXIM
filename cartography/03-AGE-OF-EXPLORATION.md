@@ -226,6 +226,8 @@ The intelligence value of a map was concrete. A Spanish chart showing the coastl
 
 ## Waldseemüller's Universalis Cosmographia (1507)
 
+The Library of Congress copy shows the name America on the southern landmass. The catalog associates the name with Amerigo Vespucci [@locWaldseemullerMap].
+
 The Waldseemüller map is the birth certificate of the Americas. Martin Waldseemüller, a German cartographer at Saint-Dié-des-Vosges, printed 12 sheets that, when assembled, produced the first world map to:
 
 1. Show the Americas as a separate continent (not part of Asia)

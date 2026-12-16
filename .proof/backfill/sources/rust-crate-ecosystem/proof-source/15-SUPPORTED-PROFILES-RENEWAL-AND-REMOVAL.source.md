@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-SUPPORTED-PROFILES-RENEWAL-AND-REMOVAL.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/15-SUPPORTED-PROFILES-RENEWAL-AND-REMOVAL.source.md after review"
 proof_original: "15-SUPPORTED-PROFILES-RENEWAL-AND-REMOVAL.md"
+proof_repair_command: "proof backfill 15-SUPPORTED-PROFILES-RENEWAL-AND-REMOVAL.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/15-SUPPORTED-PROFILES-RENEWAL-AND-REMOVAL.md
 canonical_path: rust-crate-ecosystem/15-SUPPORTED-PROFILES-RENEWAL-AND-REMOVAL.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:15-supported-profiles-renewal-removal]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:15-supported-profiles-renewal-removal, git-history:rust-crate-ecosystem:15-supported-profiles-renewal-removal]
 concepts: [dependency support profile, renewal, rollback, dependency removal, crate lifecycle]
 root_concepts: [dependency lifecycle]
 index_roles: [guide, root-concept]
@@ -46,6 +49,8 @@ This "profile" is a governance profile, not Cargo's `[profile.release]` build
 optimization table.
 
 ## Supported Profile Record
+
+The manifest's `rust-version` declares the supported minimum toolchain. For a supported profile, record the tested compiler alongside the target and enabled features [@cargoRustVersion].
 
 ```text
 Dependency: example-crate

@@ -21,6 +21,8 @@ updated: null
 
 ## Profile at a Glance
 
+Standard Mandarin distinguishes four main tones and also has a neutral tone [@world-languages-source-09].
+
 ```
 +--------------------------------------------------------------------+
 | MANDARIN CHINESE (普通话 Pǔtōnghuà / 國語 Guóyǔ)                   |

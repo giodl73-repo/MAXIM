@@ -67,6 +67,8 @@ Third fire     Cone 022-010    Fixes overglaze colors permanently
 
 ## Slip Decoration
 
+Slip decoration can be painted or trailed onto the surface, or inlaid into a design. The decorative material is a liquid clay suspension [@vamCeramicsGlossary].
+
 Applied to wet or leather-hard clay — the oldest ceramic surface technique.
 
 ```

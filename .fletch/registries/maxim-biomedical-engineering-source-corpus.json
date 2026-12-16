@@ -4,7 +4,7 @@
   "registry_id": "maxim-biomedical-engineering-source-corpus",
   "fletches": [
     {
-      "id": "maxim.biomedical-engineering.source-corpus.pebble",
+      "id": "maxim.biomedical-engineering.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,92 @@
       ],
       "edges": [
         {
-          "to": "maxim-biomedical-engineering-source-corpus",
+          "to": "maxim.biomedical-engineering.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-biomedical-engineering-source-corpus.json",
             "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biomedical-engineering.biomechanics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/01-BIOMECHANICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biomedical-engineering.biomaterials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/02-BIOMATERIALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biomedical-engineering.medical-imaging.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/03-MEDICAL-IMAGING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biomedical-engineering.biosensors.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/04-BIOSENSORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biomedical-engineering.neural-interfaces.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/05-NEURAL-INTERFACES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biomedical-engineering.prosthetics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/06-PROSTHETICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biomedical-engineering.medical-devices.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/07-MEDICAL-DEVICES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biomedical-engineering.tissue-engineering.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/08-TISSUE-ENGINEERING.md",
             "custody": "partial"
           }
         }
@@ -35,14 +115,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "biomedical-engineering",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +138,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
+          "to": "maxim.biomedical-engineering.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biomedical-engineering",
             "guide": "biomedical-engineering/00-OVERVIEW.md",
@@ -91,7 +172,7 @@
       }
     },
     {
-      "id": "maxim.biomedical-engineering.overview.pebble",
+      "id": "maxim.biomedical-engineering.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +182,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.overview.view",
+          "to": "maxim.biomedical-engineering.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biomedical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biomedical-engineering-overview.json",
-            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +198,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biomedical-engineering-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +359,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
+          "to": "maxim.biomedical-engineering.biomechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biomedical-engineering",
             "guide": "biomedical-engineering/01-BIOMECHANICS.md",
@@ -320,7 +393,7 @@
       }
     },
     {
-      "id": "maxim.biomedical-engineering.biomechanics.pebble",
+      "id": "maxim.biomedical-engineering.biomechanics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +403,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.biomechanics.view",
+          "to": "maxim.biomedical-engineering.biomechanics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biomedical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biomedical-engineering-biomechanics.json",
-            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/01-BIOMECHANICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +419,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biomedical-engineering-biomechanics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +580,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
+          "to": "maxim.biomedical-engineering.biomaterials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biomedical-engineering",
             "guide": "biomedical-engineering/02-BIOMATERIALS.md",
@@ -549,7 +614,7 @@
       }
     },
     {
-      "id": "maxim.biomedical-engineering.biomaterials.pebble",
+      "id": "maxim.biomedical-engineering.biomaterials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +624,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.biomaterials.view",
+          "to": "maxim.biomedical-engineering.biomaterials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biomedical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biomedical-engineering-biomaterials.json",
-            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/02-BIOMATERIALS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +640,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biomedical-engineering-biomaterials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +801,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
+          "to": "maxim.biomedical-engineering.medical-imaging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biomedical-engineering",
             "guide": "biomedical-engineering/03-MEDICAL-IMAGING.md",
@@ -778,7 +835,7 @@
       }
     },
     {
-      "id": "maxim.biomedical-engineering.medical-imaging.pebble",
+      "id": "maxim.biomedical-engineering.medical-imaging.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +845,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.medical-imaging.view",
+          "to": "maxim.biomedical-engineering.medical-imaging.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biomedical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biomedical-engineering-medical-imaging.json",
-            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/03-MEDICAL-IMAGING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +861,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biomedical-engineering-medical-imaging.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1022,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
+          "to": "maxim.biomedical-engineering.biosensors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biomedical-engineering",
             "guide": "biomedical-engineering/04-BIOSENSORS.md",
@@ -1007,7 +1056,7 @@
       }
     },
     {
-      "id": "maxim.biomedical-engineering.biosensors.pebble",
+      "id": "maxim.biomedical-engineering.biosensors.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1066,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.biosensors.view",
+          "to": "maxim.biomedical-engineering.biosensors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biomedical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biomedical-engineering-biosensors.json",
-            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/04-BIOSENSORS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1082,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biomedical-engineering-biosensors.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1243,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
+          "to": "maxim.biomedical-engineering.neural-interfaces.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biomedical-engineering",
             "guide": "biomedical-engineering/05-NEURAL-INTERFACES.md",
@@ -1236,7 +1277,7 @@
       }
     },
     {
-      "id": "maxim.biomedical-engineering.neural-interfaces.pebble",
+      "id": "maxim.biomedical-engineering.neural-interfaces.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1287,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.neural-interfaces.view",
+          "to": "maxim.biomedical-engineering.neural-interfaces.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biomedical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biomedical-engineering-neural-interfaces.json",
-            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/05-NEURAL-INTERFACES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1303,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biomedical-engineering-neural-interfaces.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1464,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
+          "to": "maxim.biomedical-engineering.prosthetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biomedical-engineering",
             "guide": "biomedical-engineering/06-PROSTHETICS.md",
@@ -1465,7 +1498,7 @@
       }
     },
     {
-      "id": "maxim.biomedical-engineering.prosthetics.pebble",
+      "id": "maxim.biomedical-engineering.prosthetics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1508,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.prosthetics.view",
+          "to": "maxim.biomedical-engineering.prosthetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biomedical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biomedical-engineering-prosthetics.json",
-            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/06-PROSTHETICS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1524,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biomedical-engineering-prosthetics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1685,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
+          "to": "maxim.biomedical-engineering.medical-devices.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biomedical-engineering",
             "guide": "biomedical-engineering/07-MEDICAL-DEVICES.md",
@@ -1694,7 +1719,7 @@
       }
     },
     {
-      "id": "maxim.biomedical-engineering.medical-devices.pebble",
+      "id": "maxim.biomedical-engineering.medical-devices.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1729,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.medical-devices.view",
+          "to": "maxim.biomedical-engineering.medical-devices.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biomedical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biomedical-engineering-medical-devices.json",
-            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/07-MEDICAL-DEVICES.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1745,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biomedical-engineering-medical-devices.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1906,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
+          "to": "maxim.biomedical-engineering.tissue-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biomedical-engineering",
             "guide": "biomedical-engineering/08-TISSUE-ENGINEERING.md",
@@ -1923,7 +1940,7 @@
       }
     },
     {
-      "id": "maxim.biomedical-engineering.tissue-engineering.pebble",
+      "id": "maxim.biomedical-engineering.tissue-engineering.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1950,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biomedical-engineering.tissue-engineering.view",
+          "to": "maxim.biomedical-engineering.tissue-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biomedical-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biomedical-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biomedical-engineering-tissue-engineering.json",
-            "module": "biomedical-engineering",
+            "guide": "biomedical-engineering/08-TISSUE-ENGINEERING.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1966,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biomedical-engineering-tissue-engineering.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

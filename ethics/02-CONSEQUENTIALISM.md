@@ -50,6 +50,8 @@ updated: null
 
 ## Bentham's Utilitarianism
 
+Bentham evaluates actions and policies by their consequences for pleasure and pain, including the effects on others [@sep-utilitarianism-history].
+
 ```
 JEREMY BENTHAM: "AN INTRODUCTION TO THE PRINCIPLES OF MORALS
 AND LEGISLATION" (1780/1789)

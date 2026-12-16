@@ -49,6 +49,8 @@ CFD PIPELINE
 
 ## Finite Difference Method (FDM)
 
+Taylor expansion shows how the leading truncation error of a finite-difference derivative scales with grid spacing [@fnc-finite-difference-convergence].
+
 Approximate derivatives by finite differences on a structured grid.
 
 **First derivative** (central, 2nd-order accurate):

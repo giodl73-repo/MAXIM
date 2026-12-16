@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ALLOCATION-OWNERSHIP-MEMORY-FOOTPRINT-AND-ALLOCATORS.md or promote .proof/backfill/sources/rust-performance/proof-source/04-ALLOCATION-OWNERSHIP-MEMORY-FOOTPRINT-AND-ALLOCATORS.source.md after review"
 proof_original: "04-ALLOCATION-OWNERSHIP-MEMORY-FOOTPRINT-AND-ALLOCATORS.md"
+proof_repair_command: "proof backfill 04-ALLOCATION-OWNERSHIP-MEMORY-FOOTPRINT-AND-ALLOCATORS.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/04-ALLOCATION-OWNERSHIP-MEMORY-FOOTPRINT-AND-ALLOCATORS.md
 canonical_path: rust-performance/04-ALLOCATION-OWNERSHIP-MEMORY-FOOTPRINT-AND-ALLOCATORS.md
-backsource_ids: [proof-backfill:rust-performance:04-allocation-ownership-memory-footprint-and-allocators]
+backsource_ids: [proof-backfill:rust-performance:04-allocation-ownership-memory-footprint-and-allocators, git-history:rust-performance:04-allocation-ownership-memory-footprint-and-allocators]
 concepts: [allocation, ownership, memory footprint, allocators, collections, cloning, reference counting]
 root_concepts: [memory performance]
 index_roles: [guide, root-concept]
@@ -94,6 +97,8 @@ The most valuable Rust optimization is often changing ownership so data moves
 once through the pipeline rather than cloning across layer boundaries.
 
 ## Collection Capacity and Reuse
+
+`Vec::clear` drops the elements and preserves the allocated capacity for reuse. A drop in logical length therefore does not imply a matching drop in allocated capacity [@rustStdVec].
 
 ```rust
 fn encode_rows(rows: &[Row], out: &mut Vec<u8>) {

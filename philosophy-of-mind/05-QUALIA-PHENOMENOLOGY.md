@@ -46,6 +46,8 @@ updated: null
 
 ## Qualia: Definition and Properties
 
+In a broad use of the word, qualia are the phenomenal features that characterize what an experience feels like [@philmind-sep-qualia].
+
 ```
 QUALIA DEFINED
 ===============

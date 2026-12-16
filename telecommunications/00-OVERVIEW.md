@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Shannon's communication model distinguishes the information source, transmitter, channel, receiver, and destination [@shannon-communication-1948].
+
 Telecommunications is the engineering of transmitting information across distance.
 The fundamental constraint is Shannon's channel capacity — a hard physical limit
 on how much information can flow through any channel.

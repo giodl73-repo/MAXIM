@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CODES-STANDARDS.md or promote .proof/backfill/sources/plumbing/proof-source/09-CODES-STANDARDS.source.md after review"
 proof_original: "09-CODES-STANDARDS.md"
+proof_repair_command: "proof backfill 09-CODES-STANDARDS.md --output-source .proof/backfill/sources/plumbing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Codes & Standards
 
 ## IRC, IPC, UPC, Permits, Sizing Tables
+
+The International Plumbing Code is a model code that jurisdictions can adopt and amend to reflect local requirements [@plumbing-source-00].
 
 ## The Big Picture
 

@@ -4,7 +4,7 @@
   "registry_id": "maxim-planetary-science-source-corpus",
   "fletches": [
     {
-      "id": "maxim.planetary-science.source-corpus.pebble",
+      "id": "maxim.planetary-science.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-planetary-science-source-corpus",
+          "to": "maxim.planetary-science.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-source-corpus.json",
             "module": "planetary-science",
+            "guide": "planetary-science/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.planetary-science.solar-system-formation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "planetary-science",
+            "guide": "planetary-science/01-SOLAR-SYSTEM-FORMATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.planetary-science.terrestrial-planets.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "planetary-science",
+            "guide": "planetary-science/02-TERRESTRIAL-PLANETS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.planetary-science.venus.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "planetary-science",
+            "guide": "planetary-science/03-VENUS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.planetary-science.mars.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "planetary-science",
+            "guide": "planetary-science/04-MARS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.planetary-science.gas-giant-ice-giant.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "planetary-science",
+            "guide": "planetary-science/05-GAS-GIANT-ICE-GIANT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.planetary-science.small-bodies.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "planetary-science",
+            "guide": "planetary-science/06-SMALL-BODIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.planetary-science.exoplanets.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "planetary-science",
+            "guide": "planetary-science/07-EXOPLANETS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.planetary-science.habitability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "planetary-science",
+            "guide": "planetary-science/08-HABITABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.planetary-science.planetary-interiors.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "planetary-science",
+            "guide": "planetary-science/09-PLANETARY-INTERIORS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "planetary-science",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.source-corpus.pebble",
+          "to": "maxim.planetary-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "planetary-science",
             "guide": "planetary-science/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.planetary-science.overview.pebble",
+      "id": "maxim.planetary-science.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.overview.view",
+          "to": "maxim.planetary-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "planetary-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.planetary-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-overview.json",
-            "module": "planetary-science",
+            "guide": "planetary-science/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-planetary-science-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.source-corpus.pebble",
+          "to": "maxim.planetary-science.solar-system-formation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "planetary-science",
             "guide": "planetary-science/01-SOLAR-SYSTEM-FORMATION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.planetary-science.solar-system-formation.pebble",
+      "id": "maxim.planetary-science.solar-system-formation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.solar-system-formation.view",
+          "to": "maxim.planetary-science.solar-system-formation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "planetary-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.planetary-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-solar-system-formation.json",
-            "module": "planetary-science",
+            "guide": "planetary-science/01-SOLAR-SYSTEM-FORMATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-planetary-science-solar-system-formation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.source-corpus.pebble",
+          "to": "maxim.planetary-science.terrestrial-planets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "planetary-science",
             "guide": "planetary-science/02-TERRESTRIAL-PLANETS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.planetary-science.terrestrial-planets.pebble",
+      "id": "maxim.planetary-science.terrestrial-planets.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.terrestrial-planets.view",
+          "to": "maxim.planetary-science.terrestrial-planets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "planetary-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.planetary-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-terrestrial-planets.json",
-            "module": "planetary-science",
+            "guide": "planetary-science/02-TERRESTRIAL-PLANETS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-planetary-science-terrestrial-planets.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.source-corpus.pebble",
+          "to": "maxim.planetary-science.venus.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "planetary-science",
             "guide": "planetary-science/03-VENUS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.planetary-science.venus.pebble",
+      "id": "maxim.planetary-science.venus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.venus.view",
+          "to": "maxim.planetary-science.venus.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "planetary-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.planetary-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-venus.json",
-            "module": "planetary-science",
+            "guide": "planetary-science/03-VENUS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-planetary-science-venus.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.source-corpus.pebble",
+          "to": "maxim.planetary-science.mars.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "planetary-science",
             "guide": "planetary-science/04-MARS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.planetary-science.mars.pebble",
+      "id": "maxim.planetary-science.mars.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.mars.view",
+          "to": "maxim.planetary-science.mars.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "planetary-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.planetary-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-mars.json",
-            "module": "planetary-science",
+            "guide": "planetary-science/04-MARS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-planetary-science-mars.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.source-corpus.pebble",
+          "to": "maxim.planetary-science.gas-giant-ice-giant.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "planetary-science",
             "guide": "planetary-science/05-GAS-GIANT-ICE-GIANT.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.planetary-science.gas-giant-ice-giant.pebble",
+      "id": "maxim.planetary-science.gas-giant-ice-giant.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.gas-giant-ice-giant.view",
+          "to": "maxim.planetary-science.gas-giant-ice-giant.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "planetary-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.planetary-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-gas-giant-ice-giant.json",
-            "module": "planetary-science",
+            "guide": "planetary-science/05-GAS-GIANT-ICE-GIANT.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-planetary-science-gas-giant-ice-giant.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.source-corpus.pebble",
+          "to": "maxim.planetary-science.small-bodies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "planetary-science",
             "guide": "planetary-science/06-SMALL-BODIES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.planetary-science.small-bodies.pebble",
+      "id": "maxim.planetary-science.small-bodies.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.small-bodies.view",
+          "to": "maxim.planetary-science.small-bodies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "planetary-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.planetary-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-small-bodies.json",
-            "module": "planetary-science",
+            "guide": "planetary-science/06-SMALL-BODIES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-planetary-science-small-bodies.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.source-corpus.pebble",
+          "to": "maxim.planetary-science.exoplanets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "planetary-science",
             "guide": "planetary-science/07-EXOPLANETS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.planetary-science.exoplanets.pebble",
+      "id": "maxim.planetary-science.exoplanets.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.exoplanets.view",
+          "to": "maxim.planetary-science.exoplanets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "planetary-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.planetary-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-exoplanets.json",
-            "module": "planetary-science",
+            "guide": "planetary-science/07-EXOPLANETS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-planetary-science-exoplanets.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.source-corpus.pebble",
+          "to": "maxim.planetary-science.habitability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "planetary-science",
             "guide": "planetary-science/08-HABITABILITY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.planetary-science.habitability.pebble",
+      "id": "maxim.planetary-science.habitability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.habitability.view",
+          "to": "maxim.planetary-science.habitability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "planetary-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.planetary-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-habitability.json",
-            "module": "planetary-science",
+            "guide": "planetary-science/08-HABITABILITY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-planetary-science-habitability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.source-corpus.pebble",
+          "to": "maxim.planetary-science.planetary-interiors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "planetary-science",
             "guide": "planetary-science/09-PLANETARY-INTERIORS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.planetary-science.planetary-interiors.pebble",
+      "id": "maxim.planetary-science.planetary-interiors.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.planetary-science.planetary-interiors.view",
+          "to": "maxim.planetary-science.planetary-interiors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "planetary-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.planetary-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-planetary-science-planetary-interiors.json",
-            "module": "planetary-science",
+            "guide": "planetary-science/09-PLANETARY-INTERIORS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-planetary-science-planetary-interiors.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

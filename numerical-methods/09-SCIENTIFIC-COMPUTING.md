@@ -835,6 +835,8 @@ NUMBA — JIT for Python loops:
 
 ## Putting It Together: A Scientific Computing Workflow
 
+Track scripts and configuration in version control and keep the workflow that regenerates results. Recording those inputs makes it possible to connect a numerical result to the revision that produced it [@wilsonScientificComputing].
+
 ```
 PROBLEM: Solve 2D Poisson equation on irregular domain (FEM, module 07)
          with 10^5 degrees of freedom, need solution and sensitivity.

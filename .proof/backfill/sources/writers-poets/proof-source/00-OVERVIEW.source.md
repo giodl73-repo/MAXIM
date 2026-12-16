@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/writers-poets/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/writers-poets/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Writers & Poets — Overview
 
 ## The Big Picture
+
+Literary archives preserve drafts and manuscripts alongside printed editions, recordings, and other records of a work's reception [@writers-poets-source-00].
 
 Literature is the art form that thinks. Where painting works through visual space and music works through time and sound, literature works through language — the same material as thought. This gives it a unique capacity: it can represent consciousness directly, render argument as narrative, and embed philosophy in character.
 

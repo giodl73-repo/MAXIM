@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SECURE-SDLC.md or promote .proof/backfill/sources/security-engineering/proof-source/04-SECURE-SDLC.source.md after review"
 proof_original: "04-SECURE-SDLC.md"
+proof_repair_command: "proof backfill 04-SECURE-SDLC.md --output-source .proof/backfill/sources/security-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Secure SDLC: SDL at Microsoft, DevSecOps, SBOM, Secret Scanning
 
 ## The Big Picture
+
+NIST's Secure Software Development Framework describes security practices that teams can integrate into their existing software development lifecycle [@security-engineering-source-04].
 
 A Secure Software Development Lifecycle integrates security practices into every phase of development — requirements through response. The goal is not to slow down development but to move security feedback left, where it is cheapest to fix.
 

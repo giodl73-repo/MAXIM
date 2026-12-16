@@ -235,6 +235,8 @@ If you want to be found:
 
 ## Fire safety
 
+Check local fire restrictions before making a campfire, and stay with it until it is fully extinguished [@read-this-first-source-02].
+
 Fire that escapes becomes your enemy.
 
 ```

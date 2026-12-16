@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/periodic-table/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/periodic-table/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ so that **every column shares a chemical personality** and **every row shares a 
 ---
 
 ## Periodic Law
+
+The modern periodic table orders elements by atomic number and groups elements with recurring chemical properties [@pt-iupac-table].
 
 **Original (Mendeleev, 1869):** Properties of elements are a periodic function of their atomic weight.
 **Modern:** Properties are a periodic function of their **atomic number** (proton count).

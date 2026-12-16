@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DEMOGRAPHIC-DIVIDEND.md or promote .proof/backfill/sources/demography/proof-source/09-DEMOGRAPHIC-DIVIDEND.source.md after review"
 proof_original: "09-DEMOGRAPHIC-DIVIDEND.md"
+proof_repair_command: "proof backfill 09-DEMOGRAPHIC-DIVIDEND.md --output-source .proof/backfill/sources/demography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Demographic Dividend
 
 ## The Dividend Mechanism
+
+A rising working-age share creates an opportunity for faster economic
+growth. Whether it yields a dividend depends in part on access to
+education, health care, and productive employment
+[@unfpaDemographicDividend].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

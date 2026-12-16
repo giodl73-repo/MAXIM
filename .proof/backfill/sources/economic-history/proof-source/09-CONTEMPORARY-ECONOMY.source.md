@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONTEMPORARY-ECONOMY.md or promote .proof/backfill/sources/economic-history/proof-source/09-CONTEMPORARY-ECONOMY.source.md after review"
 proof_original: "09-CONTEMPORARY-ECONOMY.md"
+proof_repair_command: "proof backfill 09-CONTEMPORARY-ECONOMY.md --output-source .proof/backfill/sources/economic-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -388,6 +391,8 @@ GLOBAL VALUE CHAINS:
 ---
 
 ## China's Rise
+
+China became the WTO’s 143rd member on December 11, 2001. The accession record links the protocol and schedules of commitments associated with membership [@wto-china-accession].
 
 ```
 CHINA'S ECONOMIC DEVELOPMENT PATH

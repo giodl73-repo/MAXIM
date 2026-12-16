@@ -55,6 +55,8 @@ and immune-cell biology is `immunology/`.*
 
 ## The Big Picture: Immunopathology Is Friendly Fire — a Defense System Injuring Its Own Host
 
+Type I hypersensitivity involves IgE, while type IV hypersensitivity is mediated by T cells [@pathology-source-04].
+
 The novice mental model is "the immune system fights infection; sometimes it's weak." The
 expert model is that the immune system is a **powerful weapons platform** whose whole job is to
 destroy targets, and immunopathology is the study of **that platform injuring the host** — by

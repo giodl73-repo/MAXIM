@@ -42,6 +42,8 @@ CNC-cut solid wood 1990s–2000s        Manufacturing automation   Custom furnit
 
 ## Plywood Engineering
 
+Cross-laminating veneer restrains moisture-driven movement in both directions across a plywood panel [@fpl-plywood-cross-lamination].
+
 Plywood is the first major material departure from solid wood in furniture. Its properties are a direct consequence of its cross-grain laminate structure.
 
 ### Structure and Properties

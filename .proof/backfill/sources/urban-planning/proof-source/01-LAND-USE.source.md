@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-LAND-USE.md or promote .proof/backfill/sources/urban-planning/proof-source/01-LAND-USE.source.md after review"
 proof_original: "01-LAND-USE.md"
+proof_repair_command: "proof backfill 01-LAND-USE.md --output-source .proof/backfill/sources/urban-planning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Land Use and Zoning
 
 ## The Big Picture
+
+New York City's zoning rules regulate permitted uses, building size and placement, and parking [@urban-planning-source-01].
 
 Zoning is the primary legal mechanism through which cities control what gets built where. It is the API contract of the built environment — defining permitted uses, dimensional limits, and procedural requirements for every parcel of land.
 

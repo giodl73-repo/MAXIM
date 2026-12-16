@@ -112,6 +112,8 @@ boundary — and closes with the reader tasks, cheat sheet, confusions, caveats,
 
 ## 1. The Population Is a Distribution, Not a Person
 
+FAA guidance starts by identifying the intended user population and using data for that population when evaluating the fit of displays and controls [@faa-human-spaceflight-human-factors].
+
 A body dimension — stature, eye height, forearm length, grip strength — is a random
 variable over a **defined population** (a place, an era, a sex, an age band, an
 occupational group). Model it, within that population and sex, as approximately normal,

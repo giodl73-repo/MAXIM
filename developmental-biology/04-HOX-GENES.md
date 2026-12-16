@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In fruit flies, homeotic selector genes help determine segment identity along the head-to-tail axis [@homeotic-selector-genes].
+
 HOX genes are master transcription factors that specify positional identity along the anterior-posterior body axis. Their discovery — and the finding that they are conserved from insects to humans — was one of the most spectacular discoveries in 20th-century biology.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PIGEONHOLE-AND-RAMSEY.md or promote .proof/backfill/sources/combinatorics/proof-source/06-PIGEONHOLE-AND-RAMSEY.source.md after review"
 proof_original: "06-PIGEONHOLE-AND-RAMSEY.md"
+proof_repair_command: "proof backfill 06-PIGEONHOLE-AND-RAMSEY.md --output-source .proof/backfill/sources/combinatorics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ famously scarce.
 ---
 
 ## Layer 1 — The Pigeonhole Principle
+
+If N objects are assigned to k nonempty or empty boxes with k positive, some box has at least the ceiling of N/k objects [@mitCountingText, ch. 14].
 
 ```
    BASIC      If n+1 objects go into n boxes, some box has >= 2.

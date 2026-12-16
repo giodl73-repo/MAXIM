@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-BEER.md or promote .proof/backfill/sources/fermentation-spirits/proof-source/01-BEER.source.md after review"
 proof_original: "01-BEER.md"
+proof_repair_command: "proof backfill 01-BEER.md --output-source .proof/backfill/sources/fermentation-spirits/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ KEY INPUTS AT EACH STAGE:
 ---
 
 ## Stage 1: Malting
+
+Steeping hydrates barley and initiates germination. During germination the grain develops enzymes that later help break down starch, and kilning stops growth [@ukmalt-malting].
 
 Malting converts raw barley into a stable enzyme-rich substrate for mashing.
 

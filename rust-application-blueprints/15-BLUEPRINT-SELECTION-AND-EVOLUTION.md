@@ -108,6 +108,8 @@ cost.
 
 ## Evolution Paths
 
+Use `cargo metadata --format-version 1` to inspect workspace members and the resolved dependency graph before and after splitting a package. The explicit format version makes the JSON contract clear to consumers [@cargoMetadata].
+
 | From | Pressure | Evolution | Preserve |
 |------|----------|-----------|----------|
 | CLI | reusable engine | extract library facade | exit/output compatibility |

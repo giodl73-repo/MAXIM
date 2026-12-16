@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-DENOTATIONAL-SEM.md or promote .proof/backfill/sources/programming-language-theory/proof-source/04-DENOTATIONAL-SEM.source.md after review"
 proof_original: "04-DENOTATIONAL-SEM.md"
+proof_repair_command: "proof backfill 04-DENOTATIONAL-SEM.md --output-source .proof/backfill/sources/programming-language-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ Denotational semantics assigns mathematical objects to programs — independentl
 ---
 
 ## 1. Scott Domains
+
+Domain-theoretic semantics uses least fixed points to give meaning to recursive definitions [@plt-cam-denotational].
 
 Dana Scott (1969–70) — invented to give semantics to λ-calculus (which can apply functions to themselves, requiring D ≅ D → D).
 

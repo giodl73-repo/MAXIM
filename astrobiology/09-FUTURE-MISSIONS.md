@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Europa Clipper’s mission objectives focus on the ice shell and ocean,
+composition, and geology. Its measurements are designed to inform a
+habitability assessment.
+[@nasaEuropaClipperScience].
+
 ```
 +-----------------------------------------------------------------------+
 |                    ASTROBIOLOGY MISSION PIPELINE                      |

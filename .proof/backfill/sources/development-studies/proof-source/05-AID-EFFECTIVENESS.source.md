@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-AID-EFFECTIVENESS.md or promote .proof/backfill/sources/development-studies/proof-source/05-AID-EFFECTIVENESS.source.md after review"
 proof_original: "05-AID-EFFECTIVENESS.md"
+proof_repair_command: "proof backfill 05-AID-EFFECTIVENESS.md --output-source .proof/backfill/sources/development-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -263,6 +266,8 @@ SELF-TARGETING:
 ---
 
 ## 6. Aid Modalities
+
+The 2005 Paris Declaration calls for partner countries to lead their development strategies, donors to align with those strategies and coordinate their work, and both sides to account for results [@oecd-paris-aid-effectiveness].
 
 Not all aid is alike:
 

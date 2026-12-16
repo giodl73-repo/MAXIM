@@ -4,7 +4,7 @@
   "registry_id": "maxim-masonry-source-corpus",
   "fletches": [
     {
-      "id": "maxim.masonry.source-corpus.pebble",
+      "id": "maxim.masonry.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-masonry-source-corpus",
+          "to": "maxim.masonry.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-source-corpus.json",
             "module": "masonry",
+            "guide": "masonry/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.masonry.masonry-units.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "masonry",
+            "guide": "masonry/01-MASONRY-UNITS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.masonry.mortar-grout.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "masonry",
+            "guide": "masonry/02-MORTAR-GROUT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.masonry.bricklaying.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "masonry",
+            "guide": "masonry/03-BRICKLAYING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.masonry.stonework.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "masonry",
+            "guide": "masonry/04-STONEWORK.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.masonry.structural-masonry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "masonry",
+            "guide": "masonry/05-STRUCTURAL-MASONRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.masonry.arches-vaults.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "masonry",
+            "guide": "masonry/06-ARCHES-VAULTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.masonry.historic-masonry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "masonry",
+            "guide": "masonry/07-HISTORIC-MASONRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.masonry.repair-restoration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "masonry",
+            "guide": "masonry/08-REPAIR-RESTORATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.masonry.modern-applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "masonry",
+            "guide": "masonry/09-MODERN-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "masonry",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.source-corpus.pebble",
+          "to": "maxim.masonry.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "masonry",
             "guide": "masonry/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.masonry.overview.pebble",
+      "id": "maxim.masonry.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.overview.view",
+          "to": "maxim.masonry.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "masonry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.masonry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-overview.json",
-            "module": "masonry",
+            "guide": "masonry/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-masonry-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.source-corpus.pebble",
+          "to": "maxim.masonry.masonry-units.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "masonry",
             "guide": "masonry/01-MASONRY-UNITS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.masonry.masonry-units.pebble",
+      "id": "maxim.masonry.masonry-units.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.masonry-units.view",
+          "to": "maxim.masonry.masonry-units.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "masonry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.masonry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-masonry-units.json",
-            "module": "masonry",
+            "guide": "masonry/01-MASONRY-UNITS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-masonry-masonry-units.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.source-corpus.pebble",
+          "to": "maxim.masonry.mortar-grout.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "masonry",
             "guide": "masonry/02-MORTAR-GROUT.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.masonry.mortar-grout.pebble",
+      "id": "maxim.masonry.mortar-grout.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.mortar-grout.view",
+          "to": "maxim.masonry.mortar-grout.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "masonry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.masonry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-mortar-grout.json",
-            "module": "masonry",
+            "guide": "masonry/02-MORTAR-GROUT.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-masonry-mortar-grout.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.source-corpus.pebble",
+          "to": "maxim.masonry.bricklaying.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "masonry",
             "guide": "masonry/03-BRICKLAYING.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.masonry.bricklaying.pebble",
+      "id": "maxim.masonry.bricklaying.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.bricklaying.view",
+          "to": "maxim.masonry.bricklaying.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "masonry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.masonry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-bricklaying.json",
-            "module": "masonry",
+            "guide": "masonry/03-BRICKLAYING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-masonry-bricklaying.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.source-corpus.pebble",
+          "to": "maxim.masonry.stonework.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "masonry",
             "guide": "masonry/04-STONEWORK.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.masonry.stonework.pebble",
+      "id": "maxim.masonry.stonework.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.stonework.view",
+          "to": "maxim.masonry.stonework.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "masonry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.masonry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-stonework.json",
-            "module": "masonry",
+            "guide": "masonry/04-STONEWORK.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-masonry-stonework.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.source-corpus.pebble",
+          "to": "maxim.masonry.structural-masonry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "masonry",
             "guide": "masonry/05-STRUCTURAL-MASONRY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.masonry.structural-masonry.pebble",
+      "id": "maxim.masonry.structural-masonry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.structural-masonry.view",
+          "to": "maxim.masonry.structural-masonry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "masonry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.masonry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-structural-masonry.json",
-            "module": "masonry",
+            "guide": "masonry/05-STRUCTURAL-MASONRY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-masonry-structural-masonry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.source-corpus.pebble",
+          "to": "maxim.masonry.arches-vaults.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "masonry",
             "guide": "masonry/06-ARCHES-VAULTS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.masonry.arches-vaults.pebble",
+      "id": "maxim.masonry.arches-vaults.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.arches-vaults.view",
+          "to": "maxim.masonry.arches-vaults.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "masonry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.masonry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-arches-vaults.json",
-            "module": "masonry",
+            "guide": "masonry/06-ARCHES-VAULTS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-masonry-arches-vaults.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.source-corpus.pebble",
+          "to": "maxim.masonry.historic-masonry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "masonry",
             "guide": "masonry/07-HISTORIC-MASONRY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.masonry.historic-masonry.pebble",
+      "id": "maxim.masonry.historic-masonry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.historic-masonry.view",
+          "to": "maxim.masonry.historic-masonry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "masonry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.masonry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-historic-masonry.json",
-            "module": "masonry",
+            "guide": "masonry/07-HISTORIC-MASONRY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-masonry-historic-masonry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.source-corpus.pebble",
+          "to": "maxim.masonry.repair-restoration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "masonry",
             "guide": "masonry/08-REPAIR-RESTORATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.masonry.repair-restoration.pebble",
+      "id": "maxim.masonry.repair-restoration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.repair-restoration.view",
+          "to": "maxim.masonry.repair-restoration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "masonry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.masonry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-repair-restoration.json",
-            "module": "masonry",
+            "guide": "masonry/08-REPAIR-RESTORATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-masonry-repair-restoration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.source-corpus.pebble",
+          "to": "maxim.masonry.modern-applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "masonry",
             "guide": "masonry/09-MODERN-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.masonry.modern-applications.pebble",
+      "id": "maxim.masonry.modern-applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.masonry.modern-applications.view",
+          "to": "maxim.masonry.modern-applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "masonry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.masonry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-masonry-modern-applications.json",
-            "module": "masonry",
+            "guide": "masonry/09-MODERN-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-masonry-modern-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

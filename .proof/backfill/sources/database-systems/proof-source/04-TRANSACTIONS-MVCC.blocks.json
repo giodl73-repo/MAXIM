@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 128,
+      "line": 133,
       "heading_context": "## Optimistic Concurrency: MVCC mechanics",
       "confidence": "candidate",
       "text": "   VERSION CHAIN for one logical row (key = 42), newest first:\n\n   +----------------------------------------------------------------------------------+\n   | v3  value=300  created_by=T9 (uncommitted)   ----.                               |\n   | v2  value=200  created_by=T7 (committed)      <--+-- a reader at snapshot S sees  |\n   | v1  value=100  created_by=T3 (committed)          |   the NEWEST version COMMITTED |\n   +---------------------------------------------------+   and <= S; ignores v3, v2 if  |\n                                                          they're newer than S.         |\n   VISIBILITY RULE (essence): a version is visible to txn T iff\n     - it was created by a transaction that COMMITTED before T's snapshot, AND\n     - it was not superseded by another such committed version, AND\n     - it was not deleted by a transaction committed before T's snapshot.",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 145,
+      "line": 150,
       "heading_context": "## Optimistic Concurrency: MVCC mechanics",
       "confidence": "candidate",
       "text": "   POSTGRES — versions live IN the heap                ORACLE / SQL SERVER — versions in a\n   --------------------------------------              separate area\n   Each tuple has xmin (creating txn) and xmax         Oracle: UNDO segments hold prior images;\n   (deleting/superseding txn). An UPDATE writes a       a read reconstructs the old version by\n   NEW tuple and sets the old tuple's xmax. Old         applying undo. SQL Server RCSI/SI: the\n   versions accumulate in the table -> VACUUM           VERSION STORE in tempdb holds prior\n   reclaims dead tuples. Visibility checked via         row versions, pointed to by a 14-byte\n   xmin/xmax against the txn's snapshot.                versioning tag on the row.",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 169,
+      "line": 174,
       "heading_context": "## Snapshot Isolation (SI) — the mechanism MVCC most naturally provides",
       "confidence": "candidate",
       "text": "   SNAPSHOT ISOLATION timeline\n\n   T1: --[snapshot @ s1]------------ reads x (sees value @ s1) ------- reads x (STILL @ s1) --commit\n   T2:           --------- writes x, COMMITS ------------------^\n                                                   T1 never sees T2's write -> repeatable, no\n                                                   non-repeatable read, no phantom for T1's reads.\n\n   WRITE-WRITE rule under SI: \"FIRST COMMITTER WINS.\"\n   If two txns both update the same row from the same snapshot, the first to commit succeeds;\n   the second gets a serialization/write-conflict error and must retry (or, with locking, blocks).",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 199,
+      "line": 204,
       "heading_context": "### Write skew — the anomaly SI does NOT prevent (the famous gap)",
       "confidence": "candidate",
       "text": "   CLASSIC: two on-call doctors, invariant \"at least one must remain on call.\"\n   Both rows currently \"on call\". Both doctors try to go off call simultaneously.\n\n   snapshot @ s: {Alice=on, Bob=on}\n   T1 (Alice): reads \"Bob is on, so I may go off\" -> sets Alice = off\n   T2 (Bob):   reads \"Alice is on, so I may go off\" -> sets Bob = off\n\n   Different rows updated -> NO write-write conflict -> BOTH COMMIT under SI.\n   Result: nobody on call. Invariant violated. This is WRITE SKEW.",

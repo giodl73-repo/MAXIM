@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CASTING-FORMING.md or promote .proof/backfill/sources/manufacturing/proof-source/05-CASTING-FORMING.source.md after review"
 proof_original: "05-CASTING-FORMING.md"
+proof_repair_command: "proof backfill 05-CASTING-FORMING.md --output-source .proof/backfill/sources/manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ FORMATIVE MANUFACTURING MAP
 ---
 
 ## Sand Casting
+
+In conventional sand casting, a reusable pattern can shape a mold that is broken to remove the casting [@mfg-asm-expendable].
 
 ### Process Flow
 

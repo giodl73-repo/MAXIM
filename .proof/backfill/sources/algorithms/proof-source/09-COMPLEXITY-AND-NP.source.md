@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-COMPLEXITY-AND-NP.md or promote .proof/backfill/sources/algorithms/proof-source/09-COMPLEXITY-AND-NP.source.md after review"
 proof_original: "09-COMPLEXITY-AND-NP.md"
+proof_repair_command: "proof backfill 09-COMPLEXITY-AND-NP.md --output-source .proof/backfill/sources/algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,10 @@ you *engineer around* an NP-hard problem you actually have to ship.
 ---
 
 ## Layer 1: The Classes, Precisely
+
+A decision problem is NP-complete if it belongs to NP and every problem in NP
+reduces to it in polynomial time. A hardness proof commonly reduces a known
+NP-complete problem to the target [@ericksonAlgorithms, Chapter 12].
 
 ```
    P        a DETERMINISTIC poly-time algorithm decides it.

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A cold front marks advancing cooler air replacing warmer air. A warm front marks advancing warmer air replacing cooler air [@nwsFrontGlossary].
+
 An air mass is a large body of air with horizontally uniform temperature and humidity, acquired by sitting over a source region. Fronts are the narrow boundaries between contrasting air masses. The Norwegian cyclone model (Bjerknes et al., 1918–1920) describes how extratropical cyclones develop along the polar front — still the conceptual foundation of synoptic forecasting.
 
 ```

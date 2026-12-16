@@ -58,6 +58,8 @@ MATERIAL MATCHING RULE: All hardware on a piece should be same finish
 
 ## Rivets
 
+For the cap-and-post rivets in Tandy's guide, a setter and anvil seat the cap on the post [@leather-tandy-hardware].
+
 ```
 RIVET TYPES AND SETTING
 ========================

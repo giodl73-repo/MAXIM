@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONTEMPORARY.md or promote .proof/backfill/sources/dyeing-fiber/proof-source/09-CONTEMPORARY.source.md after review"
 proof_original: "09-CONTEMPORARY.md"
+proof_repair_command: "proof backfill 09-CONTEMPORARY.md --output-source .proof/backfill/sources/dyeing-fiber/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -220,6 +223,8 @@ SHIBORI + INDIGO:
 ---
 
 ## Slow Fashion Connection
+
+Design choices for durability, repair, reuse, and recycling can help reduce textile impacts across a product’s life cycle [@eea-textile-design].
 
 ```
 SLOW FASHION PRINCIPLES (Fletcher 2007, "Sustainable Fashion and Textiles")

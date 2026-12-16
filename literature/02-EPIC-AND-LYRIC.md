@@ -53,6 +53,8 @@ updated: null
 
 ## Oral-Formulaic Theory: The Generative Grammar of Epic
 
+Milman Parry defined a Homeric formula by its recurring use under the same metrical conditions to express a particular idea [@lit-parry-formula].
+
 The most important contribution to the study of oral epic is **Milman Parry's** doctoral work (Paris, 1928) and **Albert Lord's** continuation in **The Singer of Tales** (1960). Their joint fieldwork in Yugoslavia (1930s–50s) recording South Slavic epic singers transformed understanding of Homer.
 
 ### The Core Discovery

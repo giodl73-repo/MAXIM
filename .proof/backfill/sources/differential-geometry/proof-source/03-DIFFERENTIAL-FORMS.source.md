@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-DIFFERENTIAL-FORMS.md or promote .proof/backfill/sources/differential-geometry/proof-source/03-DIFFERENTIAL-FORMS.source.md after review"
 proof_original: "03-DIFFERENTIAL-FORMS.md"
+proof_repair_command: "proof backfill 03-DIFFERENTIAL-FORMS.md --output-source .proof/backfill/sources/differential-geometry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -200,6 +203,11 @@ The fundamental reason k-forms are the right things to integrate:
 ---
 
 ## Stokes' Theorem
+
+For a compact oriented smooth manifold with boundary, Stokes' theorem
+relates the integral of the exterior derivative to the integral of the
+form on the boundary with its induced orientation
+[@leeSmoothManifolds, Integration on Manifolds].
 
 The master theorem:
 

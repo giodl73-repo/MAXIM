@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+The UN uses the demographic transition to describe the long-run shift
+toward longer lives and smaller families. Countries differ in the
+timing and pace of that shift and in when their populations reach a
+peak [@unWpp2024Summary, Introduction].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    CLASSIC DEMOGRAPHIC TRANSITION (4 Stages)                │

@@ -70,6 +70,8 @@ REGULATORY LAYER:
 
 ## The Spectrum as Shared Resource
 
+Spectrum management coordinates use of radio frequencies so different services can operate while limiting harmful interference [@rtv-gao-spectrum].
+
 Spectrum is the fundamental constraint that makes radio economics different from all other media. Unlike paper or bandwidth, spectrum is finite, non-excludable in its physics, and requires coordination to use.
 
 ```

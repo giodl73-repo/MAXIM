@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+NIST's incident response guidance aligns detection, response, and recovery with the organization's broader cybersecurity risk management [@security-engineering-source-07].
+
 Incident response is the structured process for detecting, analyzing, containing, and recovering from security incidents. The goal is not just to stop the current attack but to learn from it and improve the security posture.
 
 ```

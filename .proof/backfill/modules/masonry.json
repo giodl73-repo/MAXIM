@@ -39,9 +39,10 @@
       "masonry/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-masonry-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-masonry-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-masonry-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-masonry-source-corpus.mdport.json",
+    "mdport_pack_sections": 134,
     "guide_packs": [
       ".mdport/packs/maxim-masonry-overview.mdport.json",
       ".mdport/packs/maxim-masonry-masonry-units.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-masonry-repair-restoration.mdport.json",
       ".mdport/packs/maxim-masonry-modern-applications.mdport.json"
     ],
+    "guide_pack_sections": {
+      "masonry/00-OVERVIEW.md": 15,
+      "masonry/01-MASONRY-UNITS.md": 15,
+      "masonry/02-MORTAR-GROUT.md": 13,
+      "masonry/03-BRICKLAYING.md": 16,
+      "masonry/04-STONEWORK.md": 13,
+      "masonry/05-STRUCTURAL-MASONRY.md": 15,
+      "masonry/06-ARCHES-VAULTS.md": 13,
+      "masonry/07-HISTORIC-MASONRY.md": 13,
+      "masonry/08-REPAIR-RESTORATION.md": 10,
+      "masonry/09-MODERN-APPLICATIONS.md": 11
+    },
     "fletch_registry": ".fletch/registries/maxim-masonry-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

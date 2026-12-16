@@ -480,6 +480,8 @@ Larger vocab → fewer tokens per text → faster inference
 
 ## 9. Transformer (Architecture)
 
+The original Transformer combines self-attention with position-wise feed-forward layers. Its decoder masks future positions in self-attention so that training predictions depend only on earlier tokens [@vaswani-transformer, sections 3.1–3.3].
+
 **Scaled dot-product attention** (Vaswani et al. 2017):
 ```
   Attention(Q, K, V) = softmax(QKᵀ / √d_k) V

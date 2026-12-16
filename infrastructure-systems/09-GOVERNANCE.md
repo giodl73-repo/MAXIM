@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A life-cycle approach to procurement considers costs and risks during operation and maintenance as well as during construction [@oecd-infrastructure-life-cycle-procurement].
+
 Infrastructure governance determines who builds it, who owns it, who pays for it, who
 regulates it, and who is accountable when it fails. These are not peripheral administrative
 questions -- they directly determine the condition of infrastructure. The US has ~$20T

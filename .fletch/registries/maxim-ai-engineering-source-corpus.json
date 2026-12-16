@@ -4,7 +4,7 @@
   "registry_id": "maxim-ai-engineering-source-corpus",
   "fletches": [
     {
-      "id": "maxim.ai-engineering.source-corpus.pebble",
+      "id": "maxim.ai-engineering.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-ai-engineering-source-corpus",
+          "to": "maxim.ai-engineering.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-source-corpus.json",
             "module": "ai-engineering",
+            "guide": "ai-engineering/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ai-engineering.llm-concepts.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ai-engineering",
+            "guide": "ai-engineering/01-LLM-CONCEPTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ai-engineering.evals-harness.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ai-engineering",
+            "guide": "ai-engineering/02-EVALS-HARNESS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ai-engineering.orchestration.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ai-engineering",
+            "guide": "ai-engineering/03-ORCHESTRATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ai-engineering.agents.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ai-engineering",
+            "guide": "ai-engineering/04-AGENTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ai-engineering.safety.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ai-engineering",
+            "guide": "ai-engineering/05-SAFETY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ai-engineering.fine-tuning.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ai-engineering",
+            "guide": "ai-engineering/06-FINE-TUNING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ai-engineering.multimodal.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ai-engineering",
+            "guide": "ai-engineering/07-MULTIMODAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ai-engineering.inference-deployment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ai-engineering",
+            "guide": "ai-engineering/08-INFERENCE-DEPLOYMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.ai-engineering.vector-databases.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "ai-engineering",
+            "guide": "ai-engineering/09-VECTOR-DATABASES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "ai-engineering",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
+          "to": "maxim.ai-engineering.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ai-engineering",
             "guide": "ai-engineering/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.ai-engineering.overview.pebble",
+      "id": "maxim.ai-engineering.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.overview.view",
+          "to": "maxim.ai-engineering.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ai-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-overview.json",
-            "module": "ai-engineering",
+            "guide": "ai-engineering/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ai-engineering-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
+          "to": "maxim.ai-engineering.llm-concepts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ai-engineering",
             "guide": "ai-engineering/01-LLM-CONCEPTS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.ai-engineering.llm-concepts.pebble",
+      "id": "maxim.ai-engineering.llm-concepts.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.llm-concepts.view",
+          "to": "maxim.ai-engineering.llm-concepts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ai-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-llm-concepts.json",
-            "module": "ai-engineering",
+            "guide": "ai-engineering/01-LLM-CONCEPTS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ai-engineering-llm-concepts.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
+          "to": "maxim.ai-engineering.evals-harness.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ai-engineering",
             "guide": "ai-engineering/02-EVALS-HARNESS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.ai-engineering.evals-harness.pebble",
+      "id": "maxim.ai-engineering.evals-harness.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.evals-harness.view",
+          "to": "maxim.ai-engineering.evals-harness.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ai-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-evals-harness.json",
-            "module": "ai-engineering",
+            "guide": "ai-engineering/02-EVALS-HARNESS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ai-engineering-evals-harness.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
+          "to": "maxim.ai-engineering.orchestration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ai-engineering",
             "guide": "ai-engineering/03-ORCHESTRATION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.ai-engineering.orchestration.pebble",
+      "id": "maxim.ai-engineering.orchestration.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.orchestration.view",
+          "to": "maxim.ai-engineering.orchestration.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ai-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-orchestration.json",
-            "module": "ai-engineering",
+            "guide": "ai-engineering/03-ORCHESTRATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ai-engineering-orchestration.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
+          "to": "maxim.ai-engineering.agents.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ai-engineering",
             "guide": "ai-engineering/04-AGENTS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.ai-engineering.agents.pebble",
+      "id": "maxim.ai-engineering.agents.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.agents.view",
+          "to": "maxim.ai-engineering.agents.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ai-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-agents.json",
-            "module": "ai-engineering",
+            "guide": "ai-engineering/04-AGENTS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ai-engineering-agents.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
+          "to": "maxim.ai-engineering.safety.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ai-engineering",
             "guide": "ai-engineering/05-SAFETY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.ai-engineering.safety.pebble",
+      "id": "maxim.ai-engineering.safety.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.safety.view",
+          "to": "maxim.ai-engineering.safety.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ai-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-safety.json",
-            "module": "ai-engineering",
+            "guide": "ai-engineering/05-SAFETY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ai-engineering-safety.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
+          "to": "maxim.ai-engineering.fine-tuning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ai-engineering",
             "guide": "ai-engineering/06-FINE-TUNING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.ai-engineering.fine-tuning.pebble",
+      "id": "maxim.ai-engineering.fine-tuning.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.fine-tuning.view",
+          "to": "maxim.ai-engineering.fine-tuning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ai-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-fine-tuning.json",
-            "module": "ai-engineering",
+            "guide": "ai-engineering/06-FINE-TUNING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ai-engineering-fine-tuning.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
+          "to": "maxim.ai-engineering.multimodal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ai-engineering",
             "guide": "ai-engineering/07-MULTIMODAL.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.ai-engineering.multimodal.pebble",
+      "id": "maxim.ai-engineering.multimodal.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.multimodal.view",
+          "to": "maxim.ai-engineering.multimodal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ai-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-multimodal.json",
-            "module": "ai-engineering",
+            "guide": "ai-engineering/07-MULTIMODAL.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ai-engineering-multimodal.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
+          "to": "maxim.ai-engineering.inference-deployment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ai-engineering",
             "guide": "ai-engineering/08-INFERENCE-DEPLOYMENT.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.ai-engineering.inference-deployment.pebble",
+      "id": "maxim.ai-engineering.inference-deployment.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.inference-deployment.view",
+          "to": "maxim.ai-engineering.inference-deployment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ai-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-inference-deployment.json",
-            "module": "ai-engineering",
+            "guide": "ai-engineering/08-INFERENCE-DEPLOYMENT.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ai-engineering-inference-deployment.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
+          "to": "maxim.ai-engineering.vector-databases.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "ai-engineering",
             "guide": "ai-engineering/09-VECTOR-DATABASES.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.ai-engineering.vector-databases.pebble",
+      "id": "maxim.ai-engineering.vector-databases.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.ai-engineering.vector-databases.view",
+          "to": "maxim.ai-engineering.vector-databases.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "ai-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.ai-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-ai-engineering-vector-databases.json",
-            "module": "ai-engineering",
+            "guide": "ai-engineering/09-VECTOR-DATABASES.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-ai-engineering-vector-databases.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+A space program records functional relationships alongside area
+requirements. Two rooms can each meet their area targets while still
+being poorly placed for the activities they support.
+[@wbdgArchitecturalProgramming].
+
 Space is the core medium of architecture. Not walls, not floors, not roofs — the void those elements define. A wall is just a wall; it becomes architecture when it bounds space that humans can inhabit and experience.
 
 ```

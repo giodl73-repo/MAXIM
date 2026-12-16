@@ -76,6 +76,8 @@ Early glass properties:
 
 ## Core-Formed Glass (~1,550 BCE – 100 BCE, then revival)
 
+The Met places early core-formed and cast glass vessels in Egypt and Mesopotamia by the fifteenth century BCE. This dates evidence for vessels and should be distinguished from the history of glass beads or other small objects [@metRomanGlass].
+
 ```
 CORE-FORMING TECHNIQUE
 =======================

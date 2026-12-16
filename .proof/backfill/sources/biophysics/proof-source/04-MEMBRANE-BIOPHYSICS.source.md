@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MEMBRANE-BIOPHYSICS.md or promote .proof/backfill/sources/biophysics/proof-source/04-MEMBRANE-BIOPHYSICS.source.md after review"
 proof_original: "04-MEMBRANE-BIOPHYSICS.md"
+proof_repair_command: "proof backfill 04-MEMBRANE-BIOPHYSICS.md --output-source .proof/backfill/sources/biophysics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Membrane Biophysics — Lipid Bilayers, Membrane Potential, and Ion Channels
 
 ## The Big Picture
+
+The fluid mosaic model describes a phospholipid bilayer with associated proteins and other components, many of which can move within the membrane [@openstaxBioMembranes].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

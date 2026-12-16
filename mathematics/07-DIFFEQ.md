@@ -47,6 +47,8 @@ THE LANDSCAPE
 
 ## 1. First-Order ODEs
 
+For an initial-value problem y′ = f(x,y), continuity of f and its partial derivative with respect to y near the initial point is a sufficient condition for local existence and uniqueness. This local theorem leaves the maximal interval of the solution to be determined [@leblDiffyQs, §1.2.2].
+
 An ODE is **first-order** if only y and y' appear (no y'', etc.).
 
 ### 1.1 Separable Equations

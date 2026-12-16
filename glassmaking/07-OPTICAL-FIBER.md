@@ -53,6 +53,8 @@ NETWORK CONTEXT:
 
 ## Total Internal Reflection (TIR) — The Physics
 
+Fiber guidance depends on the core–cladding interface. The core has the higher refractive index, so the relevant critical angle inside the fiber differs from the one calculated for glass against air [@foaOpticalFiber].
+
 ```
 TIR FUNDAMENTALS
 =================
@@ -81,6 +83,7 @@ FIBER GEOMETRY:
    Or: pure silica cladding + Ge-doped core (most common SMF)
 
 NUMERICAL APERTURE (NA):
+ For a step-index fiber in air:
  NA = sin(half-angle of acceptance cone) = √(n₁² - n₂²)
  SMF typical NA: 0.12-0.14
  MMF typical NA: 0.20-0.30

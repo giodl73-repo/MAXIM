@@ -112,6 +112,8 @@ BOURDIEU'S "DISTINCTION" (1979)
 
 ## The Sociological Frame: Simmel and Barthes
 
+Simmel describes fashion as satisfying two social impulses: imitation lets people take part in a group, while changes in style distinguish groups and periods [@simmel-fashion].
+
 ### Georg Simmel: Fashion as Imitation and Differentiation (1904)
 
 ```

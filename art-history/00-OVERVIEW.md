@@ -141,8 +141,10 @@ art as product of social relations, class struggle, ideology.
 
 ### Feminist Art History — Nochlin, Pollock, Chicago
 
-Linda Nochlin's 1971 essay "Why Have There Been No Great Women Artists?" reframed the
-question: the problem is institutional exclusion, not innate ability.
+Linda Nochlin's 1971 essay "Why Have There Been No Great Women Artists?"
+asked how institutions such as academies and systems of patronage shaped
+who could train as an artist and whose work received recognition.
+[@nochlin1971artists]
 
 Key interventions:
 - Recovery projects: naming and documenting women artists erased by canon formation
@@ -328,22 +330,18 @@ TECHNOLOGY → STYLE CAUSATION CHAIN
 
 **Engineering parallel for the methodological schools above:** each school applies a different analytical lens to the same artifact — the same way a software system can be analyzed at structural (architecture review), semantic (requirements traceability), contextual (stakeholder and political audit), or materialist (supply chain, infrastructure cost) levels. Formalism = structural review: does the design cohere on its own terms? Iconography = requirements traceability: does the output match the stated spec? Social history = stakeholder analysis: who commissioned this and why, and whose interests does it serve? Psychoanalytic = latent dependency analysis: what unstated assumptions are baked in? You pick the lens for the question — no single method is universally correct, and combining them produces the richest reading.
 
-## Global Art History vs Western Canon
+## Reading Across Regions and Periods
 
-The Western periodization — Greek → Roman → Medieval → Renaissance → Modern —
-is geographically narrow and teleological. It implies progress toward Enlightenment ideals.
+The timeline above organizes selected movements in European and Mediterranean
+art. To study another region, start with its local chronology, the object's
+date and place, and the institutions or communities that commissioned, made,
+and used such objects. The Met's Heilbrunn timeline lets you browse by region,
+period, or subject through objects in its collection. Use it to compare what
+was happening at the same time in different places. [@metHeilbrunn]
 
-What it excludes or subordinates:
-- Chinese painting traditions of equal sophistication and different priorities
-- Islamic geometric art (non-figurative not from prohibition alone, but from mathematical delight)
-- Sub-Saharan African sculpture, which Picasso "discovered" — but which had continuous
-  sophisticated traditions he stripped of context
-- Pre-Columbian monumental architecture and image-making
-- South Asian sculptural and architectural traditions (Angkor Wat, Khajuraho)
-
-The structural problem: art history was institutionalized in 19th-century German
-universities with Greek antiquity as the baseline. That institutional origin still shapes
-which objects are studied, where, and how.
+Use the [three art-history reading paths](../docs/art-history-reading-paths.md)
+to practice reading a Tang painting, comparing Ilkhanid tiles, and tracing
+the provenance of an object from the Edo court of Benin.
 
 ---
 

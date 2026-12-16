@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RAY-TRACING.md or promote .proof/backfill/sources/computer-graphics/proof-source/03-RAY-TRACING.source.md after review"
 proof_original: "03-RAY-TRACING.md"
+proof_repair_command: "proof backfill 03-RAY-TRACING.md --output-source .proof/backfill/sources/computer-graphics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,10 @@ intersection) and one organizing principle (recursion).
 ---
 
 ## Layer 1: The Ray and Why We Go Backward
+
+A camera ray first asks which surface is visible along a sample direction.
+To estimate illumination there, a renderer can trace additional rays,
+including paths that account for indirect light [@pbrtRayTracing].
 
 A ray is a parametric half-line.
 

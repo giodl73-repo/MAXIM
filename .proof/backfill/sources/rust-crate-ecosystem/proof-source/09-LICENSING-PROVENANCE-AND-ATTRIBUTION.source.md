@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-LICENSING-PROVENANCE-AND-ATTRIBUTION.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/09-LICENSING-PROVENANCE-AND-ATTRIBUTION.source.md after review"
 proof_original: "09-LICENSING-PROVENANCE-AND-ATTRIBUTION.md"
+proof_repair_command: "proof backfill 09-LICENSING-PROVENANCE-AND-ATTRIBUTION.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/09-LICENSING-PROVENANCE-AND-ATTRIBUTION.md
 canonical_path: rust-crate-ecosystem/09-LICENSING-PROVENANCE-AND-ATTRIBUTION.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:09-licensing-provenance-attribution]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:09-licensing-provenance-attribution, git-history:rust-crate-ecosystem:09-licensing-provenance-attribution]
 concepts: [rust licensing, SPDX, provenance, attribution, cargo metadata]
 root_concepts: [dependency licensing]
 index_roles: [guide, root-concept]
@@ -47,6 +50,8 @@ This guide is engineering governance, not legal advice. Organizations should
 route ambiguous or high-impact terms through qualified counsel.
 
 ## Manifest License Fields
+
+Cargo uses `license` for an SPDX license expression and `license-file` to name a file containing license terms. Keep the published package metadata and referenced files together in review [@cargoManifestFormat].
 
 Preferred SPDX expression:
 

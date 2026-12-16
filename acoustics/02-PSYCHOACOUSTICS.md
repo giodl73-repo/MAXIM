@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Pitch is related to frequency and loudness to intensity. The intensity needed
+to produce the same perceived loudness can differ with frequency
+[@openstaxSoundHearing, Equal-Loudness Curves].
+
 Psychoacoustics is the study of subjective perception of sound — how the auditory system
 processes physical stimuli into perceived loudness, pitch, timbre, and location.
 It is the foundation of lossy audio compression (MP3, AAC) and spatial audio.

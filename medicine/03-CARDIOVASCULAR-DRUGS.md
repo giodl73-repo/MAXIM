@@ -21,6 +21,8 @@ updated: null
 
 ## Lipid-Lowering, Antihypertensives, Anticoagulants, Antiarrhythmics, Heart Failure
 
+ACE inhibitors and angiotensin receptor blockers help lower blood pressure by limiting the narrowing of blood vessels [@medicine-source-03].
+
 ---
 
 **Systems Bridge:** The cardiovascular pharmacology landscape is organized around two negative-feedback control systems and one cascading activation network. The RAAS (renin-angiotensin-aldosterone system) is a classic multi-level feedback loop: ↓ renal perfusion pressure → ↑ renin → Ang I → ACE → Ang II → ↑ aldosterone + ↑ vasoconstriction → ↑ blood pressure and volume → restore renal perfusion. Chronic activation of this loop in heart failure causes remodeling and fluid overload — so ACEi/ARBs/ARNi are not just antihypertensives, they interrupt pathological compensatory feedback. The coagulation cascade is a directed acyclic graph (DAG) with convergent paths: the intrinsic pathway (contact activation, XII→XI→IX) and extrinsic pathway (tissue factor, VII) both converge on factor X → thrombin (IIa) → fibrin. Two paths in, one bottleneck (thrombin), one output (clot). This convergent architecture means anticoagulants that block the bottleneck (thrombin inhibitors: dabigatran; Xa inhibitors: rivaroxaban, apixaban) are more efficient than blocking upstream branches. Warfarin is an unusual target: it blocks the synthesis of all vitamin K-dependent factors (II, VII, IX, X) simultaneously — not one node in the cascade but the shared post-translational modification step.

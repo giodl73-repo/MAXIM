@@ -21,6 +21,8 @@ updated: null
 
 ## Pressure, Water Heaters, Hammer, Recirculation, Anti-Scald
 
+Backflow protection at cross-connections helps keep water from nonpotable systems out of the potable supply [@plumbing-source-04].
+
 ## The Big Picture
 
 ```

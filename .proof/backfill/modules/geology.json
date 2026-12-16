@@ -40,9 +40,10 @@
       "geology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-geology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-geology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-geology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-geology-source-corpus.mdport.json",
+    "mdport_pack_sections": 149,
     "guide_packs": [
       ".mdport/packs/maxim-geology-overview.mdport.json",
       ".mdport/packs/maxim-geology-minerals.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-geology-surficial-geology.mdport.json",
       ".mdport/packs/maxim-geology-planetary-geology.mdport.json"
     ],
+    "guide_pack_sections": {
+      "geology/00-OVERVIEW.md": 10,
+      "geology/01-MINERALS.md": 17,
+      "geology/02-IGNEOUS-ROCKS.md": 11,
+      "geology/03-SEDIMENTARY-ROCKS.md": 14,
+      "geology/04-METAMORPHIC-ROCKS.md": 12,
+      "geology/05-PLATE-TECTONICS.md": 12,
+      "geology/06-EARTHQUAKES-VOLCANOES.md": 12,
+      "geology/07-GEOLOGIC-TIME.md": 14,
+      "geology/08-ECONOMIC-GEOLOGY.md": 13,
+      "geology/09-SURFICIAL-GEOLOGY.md": 20,
+      "geology/10-PLANETARY-GEOLOGY.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-geology-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

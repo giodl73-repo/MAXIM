@@ -39,9 +39,10 @@
       "infrastructure-systems/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-infrastructure-systems-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-infrastructure-systems-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-infrastructure-systems-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-infrastructure-systems-source-corpus.mdport.json",
+    "mdport_pack_sections": 118,
     "guide_packs": [
       ".mdport/packs/maxim-infrastructure-systems-overview.mdport.json",
       ".mdport/packs/maxim-infrastructure-systems-classification.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-infrastructure-systems-security.mdport.json",
       ".mdport/packs/maxim-infrastructure-systems-governance.mdport.json"
     ],
+    "guide_pack_sections": {
+      "infrastructure-systems/00-OVERVIEW.md": 8,
+      "infrastructure-systems/01-CLASSIFICATION.md": 10,
+      "infrastructure-systems/02-INTERDEPENDENCY.md": 13,
+      "infrastructure-systems/03-RESILIENCE.md": 11,
+      "infrastructure-systems/04-FAILURE-MODES.md": 16,
+      "infrastructure-systems/05-LIFECYCLE.md": 9,
+      "infrastructure-systems/06-SMART-INFRA.md": 13,
+      "infrastructure-systems/07-CLIMATE-ADAPTATION.md": 13,
+      "infrastructure-systems/08-SECURITY.md": 13,
+      "infrastructure-systems/09-GOVERNANCE.md": 12
+    },
     "fletch_registry": ".fletch/registries/maxim-infrastructure-systems-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

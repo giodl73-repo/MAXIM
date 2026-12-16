@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NUCLEAR-SYSTEMS.md or promote .proof/backfill/sources/energy-systems/proof-source/06-NUCLEAR-SYSTEMS.source.md after review"
 proof_original: "06-NUCLEAR-SYSTEMS.md"
+proof_repair_command: "proof backfill 06-NUCLEAR-SYSTEMS.md --output-source .proof/backfill/sources/energy-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -134,6 +137,8 @@ NUCLEAR POWER ECONOMICS SPECTRUM
 ---
 
 ## Generation III+ Reactors
+
+The AP1000 safety evaluation describes passive systems that use gravity, natural circulation, and other physical processes to perform functions such as residual heat removal [@nrc-ap1000-safety-evaluation].
 
 Currently operating or under construction globally.
 

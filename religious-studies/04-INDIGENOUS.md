@@ -64,6 +64,8 @@ Alice Kehoe (shamanism critique, 1990).
 
 ## Comparative Framework: Four Core Concepts Across Traditions
 
+The museum emphasizes that Indigenous peoples of the Americas have diverse cultures and ways of life. Comparative categories need to be tested against the practices and histories of particular communities [@rs-smithsonian-native].
+
 | Concept | Core claim | Representative traditions | Analytic status |
 |---------|-----------|--------------------------|----------------|
 | **Animism** (Tylor 1871 / Harvey 2005) | Tylor: belief in spiritual beings as minimum of religion. Harvey: relational ontology — other-than-human entities treated as persons | Shinto (kami in objects), Amazonian perspectivism, Aboriginal Dreaming, Siberian shamanism | Tylor's evolutionary version is rejected; Harvey's relational reframe is productive — asks "what kinds of entities count as persons?" rather than "what false beliefs do primitives hold?" |

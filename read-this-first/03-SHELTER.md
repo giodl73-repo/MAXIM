@@ -23,6 +23,8 @@
 
 ## Why shelter is urgent
 
+Hypothermia can develop even in cool weather if rain, sweat, or cold water leaves a person wet and chilled [@read-this-first-source-03].
+
 Your body must stay near its normal temperature to work.
 
 When you get cold and wet, your body works very hard to stay warm.

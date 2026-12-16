@@ -66,6 +66,8 @@ migration decision.
 
 ## Transactions and Isolation
 
+SQLite permits only one writer at a time. In WAL mode a read transaction sees a snapshot, even if a concurrent writer commits changes [@sqliteIsolation].
+
 | Concern | Question |
 |---|---|
 | Atomicity | Which writes must commit together? |

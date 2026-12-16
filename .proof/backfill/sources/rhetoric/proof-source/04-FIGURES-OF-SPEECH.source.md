@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-FIGURES-OF-SPEECH.md or promote .proof/backfill/sources/rhetoric/proof-source/04-FIGURES-OF-SPEECH.source.md after review"
 proof_original: "04-FIGURES-OF-SPEECH.md"
+proof_repair_command: "proof backfill 04-FIGURES-OF-SPEECH.md --output-source .proof/backfill/sources/rhetoric/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Figures of Speech: Schemes and Tropes
 
 ## The Big Picture
+
+The anonymous Rhetorica ad Herennium treats figures of diction and figures of thought as distinct categories [@rhetoric-source-04].
 
 Figures of speech are departures from ordinary language use — ways of arranging words (schemes) or substituting meanings (tropes) that produce emphasis, beauty, emotional force, or memorable expression. Classical rhetoric catalogued hundreds of figures; this guide covers the most important ones with definitions, examples, and practical effects.
 

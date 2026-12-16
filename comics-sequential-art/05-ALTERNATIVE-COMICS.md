@@ -100,6 +100,8 @@ R. CRUMB (b. 1943)
 
 ## Feminist Underground Comics
 
+Michigan State University Libraries catalogs *Wimmen’s Comix* as a women’s underground anthology that began publication in 1972. Its index identifies contributors and stories by issue [@msu-wimmens-comix, Wimmen’s Comix].
+
 ```
 IT AIN'T ME BABE (1970)
   First all-women underground comix anthology

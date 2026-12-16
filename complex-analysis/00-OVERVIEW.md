@@ -181,6 +181,8 @@ NYQUIST STABILITY CRITERION:
 
 ## The Fundamental Chain of Theorems
 
+Cauchy’s integral formula recovers the value of a holomorphic function inside a disk from its boundary values, provided the function is holomorphic on a neighborhood of the closed disk [@dlmfComplexVariables].
+
 Understanding complex analysis means following the logical chain from Cauchy-Riemann to everything else:
 
 ```

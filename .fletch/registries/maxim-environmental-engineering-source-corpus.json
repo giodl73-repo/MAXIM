@@ -4,7 +4,7 @@
   "registry_id": "maxim-environmental-engineering-source-corpus",
   "fletches": [
     {
-      "id": "maxim.environmental-engineering.source-corpus.pebble",
+      "id": "maxim.environmental-engineering.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,72 @@
       ],
       "edges": [
         {
-          "to": "maxim-environmental-engineering-source-corpus",
+          "to": "maxim.environmental-engineering.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-environmental-engineering-source-corpus.json",
             "module": "environmental-engineering",
+            "guide": "environmental-engineering/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.environmental-engineering.water-treatment.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "environmental-engineering",
+            "guide": "environmental-engineering/01-WATER-TREATMENT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.environmental-engineering.wastewater.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "environmental-engineering",
+            "guide": "environmental-engineering/02-WASTEWATER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.environmental-engineering.air-quality.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "environmental-engineering",
+            "guide": "environmental-engineering/03-AIR-QUALITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.environmental-engineering.solid-waste.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "environmental-engineering",
+            "guide": "environmental-engineering/04-SOLID-WASTE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.environmental-engineering.remediation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "environmental-engineering",
+            "guide": "environmental-engineering/05-REMEDIATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.environmental-engineering.sustainability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "environmental-engineering",
+            "guide": "environmental-engineering/06-SUSTAINABILITY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +95,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "environmental-engineering",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +118,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
+          "to": "maxim.environmental-engineering.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "environmental-engineering",
             "guide": "environmental-engineering/00-OVERVIEW.md",
@@ -91,7 +152,7 @@
       }
     },
     {
-      "id": "maxim.environmental-engineering.overview.pebble",
+      "id": "maxim.environmental-engineering.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +162,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.overview.view",
+          "to": "maxim.environmental-engineering.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "environmental-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-environmental-engineering-overview.json",
-            "module": "environmental-engineering",
+            "guide": "environmental-engineering/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +178,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-environmental-engineering-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +339,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
+          "to": "maxim.environmental-engineering.water-treatment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "environmental-engineering",
             "guide": "environmental-engineering/01-WATER-TREATMENT.md",
@@ -320,7 +373,7 @@
       }
     },
     {
-      "id": "maxim.environmental-engineering.water-treatment.pebble",
+      "id": "maxim.environmental-engineering.water-treatment.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +383,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.water-treatment.view",
+          "to": "maxim.environmental-engineering.water-treatment.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "environmental-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-environmental-engineering-water-treatment.json",
-            "module": "environmental-engineering",
+            "guide": "environmental-engineering/01-WATER-TREATMENT.md",
             "custody": "partial"
           }
         }
@@ -355,13 +399,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-environmental-engineering-water-treatment.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +560,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
+          "to": "maxim.environmental-engineering.wastewater.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "environmental-engineering",
             "guide": "environmental-engineering/02-WASTEWATER.md",
@@ -549,7 +594,7 @@
       }
     },
     {
-      "id": "maxim.environmental-engineering.wastewater.pebble",
+      "id": "maxim.environmental-engineering.wastewater.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +604,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.wastewater.view",
+          "to": "maxim.environmental-engineering.wastewater.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "environmental-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-environmental-engineering-wastewater.json",
-            "module": "environmental-engineering",
+            "guide": "environmental-engineering/02-WASTEWATER.md",
             "custody": "partial"
           }
         }
@@ -584,13 +620,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-environmental-engineering-wastewater.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +781,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
+          "to": "maxim.environmental-engineering.air-quality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "environmental-engineering",
             "guide": "environmental-engineering/03-AIR-QUALITY.md",
@@ -778,7 +815,7 @@
       }
     },
     {
-      "id": "maxim.environmental-engineering.air-quality.pebble",
+      "id": "maxim.environmental-engineering.air-quality.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +825,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.air-quality.view",
+          "to": "maxim.environmental-engineering.air-quality.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "environmental-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-environmental-engineering-air-quality.json",
-            "module": "environmental-engineering",
+            "guide": "environmental-engineering/03-AIR-QUALITY.md",
             "custody": "partial"
           }
         }
@@ -813,13 +841,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-environmental-engineering-air-quality.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1002,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
+          "to": "maxim.environmental-engineering.solid-waste.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "environmental-engineering",
             "guide": "environmental-engineering/04-SOLID-WASTE.md",
@@ -1007,7 +1036,7 @@
       }
     },
     {
-      "id": "maxim.environmental-engineering.solid-waste.pebble",
+      "id": "maxim.environmental-engineering.solid-waste.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1046,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.solid-waste.view",
+          "to": "maxim.environmental-engineering.solid-waste.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "environmental-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-environmental-engineering-solid-waste.json",
-            "module": "environmental-engineering",
+            "guide": "environmental-engineering/04-SOLID-WASTE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1062,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-environmental-engineering-solid-waste.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1223,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
+          "to": "maxim.environmental-engineering.remediation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "environmental-engineering",
             "guide": "environmental-engineering/05-REMEDIATION.md",
@@ -1236,7 +1257,7 @@
       }
     },
     {
-      "id": "maxim.environmental-engineering.remediation.pebble",
+      "id": "maxim.environmental-engineering.remediation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1267,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.remediation.view",
+          "to": "maxim.environmental-engineering.remediation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "environmental-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-environmental-engineering-remediation.json",
-            "module": "environmental-engineering",
+            "guide": "environmental-engineering/05-REMEDIATION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1283,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-environmental-engineering-remediation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1444,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
+          "to": "maxim.environmental-engineering.sustainability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "environmental-engineering",
             "guide": "environmental-engineering/06-SUSTAINABILITY.md",
@@ -1465,7 +1478,7 @@
       }
     },
     {
-      "id": "maxim.environmental-engineering.sustainability.pebble",
+      "id": "maxim.environmental-engineering.sustainability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1488,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.environmental-engineering.sustainability.view",
+          "to": "maxim.environmental-engineering.sustainability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "environmental-engineering",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.environmental-engineering.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-environmental-engineering-sustainability.json",
-            "module": "environmental-engineering",
+            "guide": "environmental-engineering/06-SUSTAINABILITY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1504,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-environmental-engineering-sustainability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

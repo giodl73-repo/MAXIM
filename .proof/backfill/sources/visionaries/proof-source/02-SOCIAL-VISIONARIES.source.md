@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SOCIAL-VISIONARIES.md or promote .proof/backfill/sources/visionaries/proof-source/02-SOCIAL-VISIONARIES.source.md after review"
 proof_original: "02-SOCIAL-VISIONARIES.md"
+proof_repair_command: "proof backfill 02-SOCIAL-VISIONARIES.md --output-source .proof/backfill/sources/visionaries/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Social Visionaries: Saint-Simon, Fourier, Owen, Marx
 
 ## The Big Picture
+
+Robert Owen's reforms at New Lanark linked factory management with worker welfare and progressive education [@visionaries-source-02].
 
 ```
   THE SOCIALIST VISIONARIES: 1800-1883

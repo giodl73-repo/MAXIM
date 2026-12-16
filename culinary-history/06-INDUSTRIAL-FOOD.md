@@ -55,6 +55,8 @@ INDUSTRIAL FOOD TIMELINE
 
 ## Canning: The Napoleonic Prize
 
+In 1810 Nicolas Appert published his method for preserving animal and plant foods. The first edition is cataloged by the Wellcome Collection [@appert-art-preserving].
+
 ### Nicolas Appert (1749–1841)
 
 The French government under Napoleon offered a prize of 12,000 francs for a practical food preservation method that could supply the army on long campaigns. Nicolas Appert, a Parisian confectioner, won it in 1809 after 14 years of experimentation.

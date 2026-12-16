@@ -23,6 +23,8 @@ updated: null
 
 ## The Big Picture
 
+With integer supplies, demands, and arc bounds, a feasible minimum-cost flow problem with a finite optimum has an integral optimal flow [@or-mit-network].
+
 Network-flow problems route a divisible commodity through a directed graph subject to **capacities** (edge limits) and **conservation** (flow in = flow out at every interior node). They are the most beautiful corner of OR because their constraint matrices are **totally unimodular**: the LP relaxation has integer vertices automatically, so these NP-hard-looking problems are actually **strongly polynomial**.
 
 ```

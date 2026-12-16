@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Some systems deliver heated or cooled air directly to occupied zones. Others circulate water from central equipment and transfer heat closer to each zone [@doe-hvac-modeling].
+
 HVAC is one integrated control problem: move heat where you want it, dilute contaminants
 to acceptable concentration, and maintain moisture in the human comfort band — all while
 spending as little energy as possible. The thermodynamic ceiling is the Carnot bound:

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-MODULES-CRATES-PACKAGES-AND-VISIBILITY.md or promote .proof/backfill/sources/rust-language/proof-source/12-MODULES-CRATES-PACKAGES-AND-VISIBILITY.source.md after review"
 proof_original: "12-MODULES-CRATES-PACKAGES-AND-VISIBILITY.md"
+proof_repair_command: "proof backfill 12-MODULES-CRATES-PACKAGES-AND-VISIBILITY.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/12-MODULES-CRATES-PACKAGES-AND-VISIBILITY.md
 canonical_path: rust-language/12-MODULES-CRATES-PACKAGES-AND-VISIBILITY.md
-backsource_ids: [proof-backfill:rust-language:12-modules-crates-packages-and-visibility]
+backsource_ids: [proof-backfill:rust-language:12-modules-crates-packages-and-visibility, git-history:rust-language:12-modules-crates-packages-and-visibility]
 concepts: [modules, crates, packages, workspaces, visibility, pub, use, crate root, prelude, re-exports, API layout]
 root_concepts: [modules]
 index_roles: [guide]
@@ -61,6 +64,8 @@ exposure. This layer is where you shape your public API surface.
 ```
 
 ## Crate: The Compilation Unit
+
+The compiler starts from one crate root source file. That file can include additional module files, which remain part of the same crate [@rustRefCrates].
 
 `rustc` compiles one **crate** at a time. A crate is either a **library** (root
 `src/lib.rs`) or a **binary** (root with a `main`). Cargo's default library

@@ -54,6 +54,8 @@ TERMINOLOGY:
 
 ## The Tanning Spectrum
 
+Industrial production includes mineral and organic tannages, and processing can combine agents, as when chromium-tanned leather is retanned with vegetable agents [@leather-jrc-tanning].
+
 The most important buying decision in leather: what tanning method was used.
 
 ```

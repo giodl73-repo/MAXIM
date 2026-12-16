@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-OPTIMIZATION.md or promote .proof/backfill/sources/numerical-methods/proof-source/08-OPTIMIZATION.source.md after review"
 proof_original: "08-OPTIMIZATION.md"
+proof_repair_command: "proof backfill 08-OPTIMIZATION.md --output-source .proof/backfill/sources/numerical-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -107,6 +110,8 @@ Optimization finds the minimum (or maximum) of an objective function, possibly s
 ---
 
 ## Newton and Quasi-Newton Methods
+
+With a positive-definite Hessian and a nonzero gradient, the Newton direction is a descent direction. Backtracking can shorten the step when the full update fails the decrease test [@boydVandenbergheConvex, §9.5].
 
 **Newton's method** uses second-order information:
 

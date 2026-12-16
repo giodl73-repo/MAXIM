@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-NANOMATERIALS.md or promote .proof/backfill/sources/nanotechnology/proof-source/04-NANOMATERIALS.source.md after review"
 proof_original: "04-NANOMATERIALS.md"
+proof_repair_command: "proof backfill 04-NANOMATERIALS.md --output-source .proof/backfill/sources/nanotechnology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Nanomaterials: Quantum Dots, Nanoparticles, and Size-Dependent Properties
 
 ## The Big Picture
+
+Quantum dots of the same composition can emit different colors depending on their size [@nanotechnology-source-02].
 
 Nanomaterials are materials with at least one dimension in the 1-100 nm range, giving them
 properties that differ from their bulk counterparts. The field spans semiconductor nanocrystals,

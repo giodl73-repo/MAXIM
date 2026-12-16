@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Primary immunodeficiencies have a genetic basis, while secondary immunodeficiencies are acquired [@immunology-source-09].
+
 ```
 IMMUNODEFICIENCY: WHEN IMMUNITY IS INSUFFICIENT
 =================================================

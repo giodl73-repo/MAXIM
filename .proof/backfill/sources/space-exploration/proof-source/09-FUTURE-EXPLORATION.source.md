@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-FUTURE-EXPLORATION.md or promote .proof/backfill/sources/space-exploration/proof-source/09-FUTURE-EXPLORATION.source.md after review"
 proof_original: "09-FUTURE-EXPLORATION.md"
+proof_repair_command: "proof backfill 09-FUTURE-EXPLORATION.md --output-source .proof/backfill/sources/space-exploration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Future Exploration: Moon, Mars, and Beyond
 
 ## The Big Picture
+
+NASA's Moon to Mars architecture sets out objectives for science, technology, and infrastructure that could support sustained lunar exploration and future Mars missions [@space-exploration-source-09].
 
 The next phase of space exploration is defined by three overlapping programs: (1) Artemis — NASA's return to the Moon with international and commercial partners; (2) Mars — robotic precursors leading to eventual human missions; (3) Deep space — outer solar system science missions and the long-horizon vision of human expansion. The critical constraint on all of them is the same: launch cost, in-space propulsion capability, and life support for long-duration human missions.
 

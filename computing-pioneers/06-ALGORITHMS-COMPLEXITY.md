@@ -45,6 +45,11 @@ ALGORITHMS AS A SCIENCE: 1950–1975
 
 ## Edsger Dijkstra (1930–2002)
 
+Dijkstra's 1959 paper describes two graph problems. The minimum spanning
+tree and the minimum-length path between two vertices are separate
+problems, although both solutions maintain a growing set of selected
+vertices or edges [@dijkstra1959Graphs].
+
 ### Bio Snapshot
 
 Dutch mathematician and computer scientist. Leiden, Amsterdam, Eindhoven, Texas. One of the most quotable figures in computing — "Computer science is no more about computers than astronomy is about telescopes." Won Turing Award 1972. Wrote his scientific correspondence by hand on paper, mailed it to a distribution list (EWD — Edsger W. Dijkstra memos), and rejected email as degrading to the craft of thinking.

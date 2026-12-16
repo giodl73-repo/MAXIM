@@ -124,6 +124,8 @@ is more nuanced than in standard population genetics.
 
 ## Evolutionary Stable Strategy (ESS)
 
+In a symmetric two-player game, a resident strategy can withstand a mutant that ties it against the resident only if the resident earns more against the mutant than the mutant earns against itself [@osborneRubinsteinGameTheory, §3.4].
+
 ### Definition
 
 Strategy σ* is an **Evolutionary Stable Strategy (ESS)** if it can resist invasion by

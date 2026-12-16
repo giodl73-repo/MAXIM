@@ -149,6 +149,8 @@ OTHER SPECIES:
 
 ## Color Science Architecture
 
+Standard colorimetry uses three color-matching functions to convert a spectral distribution into three tristimulus values for a specified observer. Many different spectra can produce the same three values [@nist-cie-color-measurements, Tristimulus Value].
+
 ```
 COLORIMETRY (measurement and specification):
   Spectrophotometry → SPD → tristimulus XYZ

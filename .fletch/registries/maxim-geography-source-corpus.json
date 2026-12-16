@@ -4,7 +4,7 @@
   "registry_id": "maxim-geography-source-corpus",
   "fletches": [
     {
-      "id": "maxim.geography.source-corpus.pebble",
+      "id": "maxim.geography.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,92 @@
       ],
       "edges": [
         {
-          "to": "maxim-geography-source-corpus",
+          "to": "maxim.geography.cultivator-frame.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-geography-source-corpus.json",
             "module": "geography",
+            "guide": "geography/00-CULTIVATOR-FRAME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geography.overview.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geography",
+            "guide": "geography/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geography.physical-geography.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geography",
+            "guide": "geography/01-PHYSICAL-GEOGRAPHY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geography.climate-zones.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geography",
+            "guide": "geography/02-CLIMATE-ZONES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geography.ocean-atmosphere.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geography",
+            "guide": "geography/03-OCEAN-ATMOSPHERE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geography.biogeography.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geography",
+            "guide": "geography/04-BIOGEOGRAPHY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geography.population-urban.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geography",
+            "guide": "geography/05-POPULATION-URBAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geography.geopolitics-resources.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geography",
+            "guide": "geography/06-GEOPOLITICS-RESOURCES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.geography.economic-geography.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "geography",
+            "guide": "geography/07-ECONOMIC-GEOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +115,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "geography",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +138,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.source-corpus.pebble",
+          "to": "maxim.geography.cultivator-frame.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geography",
             "guide": "geography/00-CULTIVATOR-FRAME.md",
@@ -91,7 +172,7 @@
       }
     },
     {
-      "id": "maxim.geography.cultivator-frame.pebble",
+      "id": "maxim.geography.cultivator-frame.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +182,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.cultivator-frame.view",
+          "to": "maxim.geography.cultivator-frame.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geography-cultivator-frame.json",
-            "module": "geography",
+            "guide": "geography/00-CULTIVATOR-FRAME.md",
             "custody": "partial"
           }
         }
@@ -126,13 +198,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geography-cultivator-frame.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +359,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.source-corpus.pebble",
+          "to": "maxim.geography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geography",
             "guide": "geography/00-OVERVIEW.md",
@@ -320,7 +393,7 @@
       }
     },
     {
-      "id": "maxim.geography.overview.pebble",
+      "id": "maxim.geography.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +403,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.overview.view",
+          "to": "maxim.geography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geography-overview.json",
-            "module": "geography",
+            "guide": "geography/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -355,13 +419,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geography-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +580,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.source-corpus.pebble",
+          "to": "maxim.geography.physical-geography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geography",
             "guide": "geography/01-PHYSICAL-GEOGRAPHY.md",
@@ -549,7 +614,7 @@
       }
     },
     {
-      "id": "maxim.geography.physical-geography.pebble",
+      "id": "maxim.geography.physical-geography.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +624,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.physical-geography.view",
+          "to": "maxim.geography.physical-geography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geography-physical-geography.json",
-            "module": "geography",
+            "guide": "geography/01-PHYSICAL-GEOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +640,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geography-physical-geography.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +801,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.source-corpus.pebble",
+          "to": "maxim.geography.climate-zones.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geography",
             "guide": "geography/02-CLIMATE-ZONES.md",
@@ -778,7 +835,7 @@
       }
     },
     {
-      "id": "maxim.geography.climate-zones.pebble",
+      "id": "maxim.geography.climate-zones.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +845,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.climate-zones.view",
+          "to": "maxim.geography.climate-zones.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geography-climate-zones.json",
-            "module": "geography",
+            "guide": "geography/02-CLIMATE-ZONES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +861,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geography-climate-zones.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1022,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.source-corpus.pebble",
+          "to": "maxim.geography.ocean-atmosphere.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geography",
             "guide": "geography/03-OCEAN-ATMOSPHERE.md",
@@ -1007,7 +1056,7 @@
       }
     },
     {
-      "id": "maxim.geography.ocean-atmosphere.pebble",
+      "id": "maxim.geography.ocean-atmosphere.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1066,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.ocean-atmosphere.view",
+          "to": "maxim.geography.ocean-atmosphere.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geography-ocean-atmosphere.json",
-            "module": "geography",
+            "guide": "geography/03-OCEAN-ATMOSPHERE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1082,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geography-ocean-atmosphere.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1243,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.source-corpus.pebble",
+          "to": "maxim.geography.biogeography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geography",
             "guide": "geography/04-BIOGEOGRAPHY.md",
@@ -1236,7 +1277,7 @@
       }
     },
     {
-      "id": "maxim.geography.biogeography.pebble",
+      "id": "maxim.geography.biogeography.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1287,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.biogeography.view",
+          "to": "maxim.geography.biogeography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geography-biogeography.json",
-            "module": "geography",
+            "guide": "geography/04-BIOGEOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1303,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geography-biogeography.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1464,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.source-corpus.pebble",
+          "to": "maxim.geography.population-urban.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geography",
             "guide": "geography/05-POPULATION-URBAN.md",
@@ -1465,7 +1498,7 @@
       }
     },
     {
-      "id": "maxim.geography.population-urban.pebble",
+      "id": "maxim.geography.population-urban.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1508,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.population-urban.view",
+          "to": "maxim.geography.population-urban.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geography-population-urban.json",
-            "module": "geography",
+            "guide": "geography/05-POPULATION-URBAN.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1524,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geography-population-urban.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1685,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.source-corpus.pebble",
+          "to": "maxim.geography.geopolitics-resources.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geography",
             "guide": "geography/06-GEOPOLITICS-RESOURCES.md",
@@ -1694,7 +1719,7 @@
       }
     },
     {
-      "id": "maxim.geography.geopolitics-resources.pebble",
+      "id": "maxim.geography.geopolitics-resources.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1729,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.geopolitics-resources.view",
+          "to": "maxim.geography.geopolitics-resources.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geography-geopolitics-resources.json",
-            "module": "geography",
+            "guide": "geography/06-GEOPOLITICS-RESOURCES.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1745,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geography-geopolitics-resources.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1906,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.source-corpus.pebble",
+          "to": "maxim.geography.economic-geography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "geography",
             "guide": "geography/07-ECONOMIC-GEOGRAPHY.md",
@@ -1923,7 +1940,7 @@
       }
     },
     {
-      "id": "maxim.geography.economic-geography.pebble",
+      "id": "maxim.geography.economic-geography.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1950,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.geography.economic-geography.view",
+          "to": "maxim.geography.economic-geography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "geography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.geography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-geography-economic-geography.json",
-            "module": "geography",
+            "guide": "geography/07-ECONOMIC-GEOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1966,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-geography-economic-geography.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

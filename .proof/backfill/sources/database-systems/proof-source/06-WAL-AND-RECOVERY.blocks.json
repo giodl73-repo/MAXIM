@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 178,
+      "line": 180,
       "heading_context": "## Group commit and the COMMIT latency story",
       "confidence": "candidate",
       "text": "   Without group commit: each COMMIT = its own fsync (slow under load)\n   With group commit:    many txns' commit records accumulate, ONE fsync flushes them all\n                         -> throughput scales; individual latency rises slightly under load",

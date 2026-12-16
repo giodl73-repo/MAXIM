@@ -142,6 +142,8 @@ The power of U-Pb dating: two independent clocks (²³⁸U/²⁰⁶Pb and ²³�
 
 ## The Geologic Time Scale — Calibrated
 
+The December 2024 chart puts the base of the Cambrian at about 538.8 Ma. For the Phanerozoic and Ediacaran, designated stratigraphic reference points define unit boundaries while the numerical ages can be recalibrated [@icsChart202412].
+
 Full eon→era→period→epoch hierarchy:
 
 ```

@@ -52,6 +52,8 @@ CONNECTION:
 
 ## Albert Einstein (1879–1955)
 
+Einstein’s 1905 special relativity paper and his short paper on mass and energy were separate publications. The Library of Congress guide lists both in its survey of the 1905 papers [@locEinstein1905].
+
 ### Who He Was
 
 German-Swiss-American physicist. Failed to get an academic job after graduation;

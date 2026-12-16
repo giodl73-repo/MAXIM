@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-NEURAL-INTERFACES.md or promote .proof/backfill/sources/biomedical-engineering/proof-source/05-NEURAL-INTERFACES.source.md after review"
 proof_original: "05-NEURAL-INTERFACES.md"
+proof_repair_command: "proof backfill 05-NEURAL-INTERFACES.md --output-source .proof/backfill/sources/biomedical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ brain — the "biotic-abiotic interface problem."
 ---
 
 ## Neural Signal Characteristics
+
+Scalp EEG, electrocorticography, and intracortical recordings differ in where electrodes sit relative to the brain. This changes the signals each can observe [@bci-recording-review].
 
 ### Action Potentials
 

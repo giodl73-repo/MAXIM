@@ -227,6 +227,8 @@ The most important source of catastrophic accuracy loss:
 
 ## Backward Error Analysis
 
+When two nearby rounded operands are subtracted, rounding already present in the operands can dominate the small result, even if the subtraction itself is exact [@goldberg1991FloatingPoint].
+
 Backward error analysis (Wilkinson 1960s) is the standard framework for analyzing numerical algorithms:
 
 ```

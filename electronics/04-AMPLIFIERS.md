@@ -101,6 +101,8 @@ AMPLIFIER LANDSCAPE
 
 ## 2. MOSFET — Field Effect Transistor
 
+The small-signal model describes changes in drain current around a chosen DC bias point. The large-signal transfer characteristic helps establish that bias point [@mit-circuits-lecture-notes].
+
 ### Physical Operation (Behavioral Model)
 
 ```

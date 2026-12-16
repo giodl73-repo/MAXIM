@@ -147,14 +147,14 @@ to economic and political geography.
 
 ## Section 3: Urbanization
 
-```
-  GLOBAL URBANIZATION TREND:
-  1950: ~30% urban
-  2007: first year >50% urban (milestone)
-  2024: ~57% urban
-  2050: ~68% projected urban
-  → Fastest urbanization in Africa and Asia (from low base)
+The UN's harmonized 2025 classification distinguishes cities, towns,
+and rural areas using population and density. On that basis, the share
+of people living in cities rose from about 20% in 1950 to 45% in 2025.
+That city share excludes towns. When comparing it with an official
+urban share, check how that country defines urban areas
+[@unWup2025, Key message 1].
 
+```
   URBANIZATION-DEVELOPMENT CORRELATION:
   Strong positive correlation between urbanization % and income/HDI
   Causation debate: does urbanization cause development, or is it a symptom?
@@ -252,21 +252,13 @@ to economic and political geography.
 
 ## Section 5: Megacities
 
+The UN's 2025 harmonized series defines a megacity as a city with at
+least 10 million residents. It counts 33 in 2025, up from eight in
+1975. Jakarta, Dhaka, and Tokyo are the three largest in that series.
+Rankings from metropolitan or municipal datasets can differ because
+their boundaries differ [@unWup2025, Key message 2].
+
 ```
-  DEFINITION: metropolitan area > 10 million population
-  Count: ~35 megacities as of 2024
-
-  TOP MEGACITIES:
-  ┌──────────────────────────────────────────────────────────────┐
-  │ Tokyo-Yokohama: ~37M (world's largest metro area)            │
-  │ Delhi: ~33M (growing fastest; will exceed Tokyo)             │
-  │ Shanghai: ~29M                                               │
-  │ Dhaka: ~23M (density: 44,000 people/km² in core)             │
-  │ São Paulo, Mexico City, Cairo, Mumbai, Beijing, Osaka: 20M+  │
-  │ Lagos, Kinshasa: rapidly approaching 20M+                    │
-  │ Notable: only 6 megacities in 1975; rapid 20th C expansion   │
-  └──────────────────────────────────────────────────────────────┘
-
   GOVERNANCE CHALLENGES:
   • Infrastructure: water, sanitation, transit overwhelmed by growth
   • Housing: formal sector can't absorb urban growth rate
@@ -393,9 +385,9 @@ All European countries, Japan, S. Korea, and potentially China face this. The
 question is how fast and whether immigration offsets natural decrease. Japan
 has chosen to manage decline rather than open immigration — unique case study.
 
-**Megacity ≠ dense city**: Tokyo-Yokohama at 37M spans a huge area; Paris inner
-city is far denser per km². Megacity is a population threshold, not a density
-measure. Some sprawling megacities have lower density than mid-sized European cities.
+**Population and density answer different questions.** The megacity threshold
+uses the total population within the defined boundary. To compare density,
+use population per square kilometre and check how each boundary was drawn.
 
 **"Climate refugee" has no legal status**: the 1951 Refugee Convention covers
 persecution-based displacement. People fleeing sea level rise or drought have

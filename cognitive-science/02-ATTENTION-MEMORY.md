@@ -93,6 +93,8 @@ Response                  Response
 
 ## Feature Integration Theory (Treisman & Gelade 1980)
 
+Feature integration theory proposed that the visual system initially registers features in parallel and uses focused attention to combine them into representations of objects [@treisman-gelade-feature-integration].
+
 How do you find a red vertical bar among red horizontal bars and blue vertical bars? You need to *bind* features (color + orientation) — they don't come pre-bound.
 
 ```

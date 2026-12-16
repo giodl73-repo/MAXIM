@@ -25,6 +25,10 @@ updated: null
 
 ## Big Picture: Propulsion Landscape
 
+In a control-volume model of an air-breathing engine, thrust depends on
+the change in momentum flux through the engine and any pressure
+imbalance at the exit [@nasaThrustEquation, General Thrust Equation].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                      PROPULSION TAXONOMY                                 │

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TELEVISION-TECHNOLOGY.md or promote .proof/backfill/sources/radio-television/proof-source/05-TELEVISION-TECHNOLOGY.source.md after review"
 proof_original: "05-TELEVISION-TECHNOLOGY.md"
+proof_repair_command: "proof backfill 05-TELEVISION-TECHNOLOGY.md --output-source .proof/backfill/sources/radio-television/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -71,6 +74,8 @@ DIGITAL BROADCAST:
 ---
 
 ## Mechanical Television: Nipkow Disc
+
+A Nipkow disk uses a spiral of holes to scan successive lines of an image as the disk rotates [@rtv-si-nipkow].
 
 ```
 NIPKOW DISC (1884)

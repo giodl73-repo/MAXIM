@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+NIST's smart cities program emphasizes standards and measurable outcomes so cities can compare and reuse technology approaches [@urban-planning-source-05].
+
 "Smart city" is a contested term. It ranges from IBM's 2010s "instrument everything" marketing to bottom-up civic tech. The useful framing: technology applied to urban systems to improve efficiency, service delivery, equity, and sustainability — with the city as a complex adaptive system, not a machine to be optimized.
 
 ```

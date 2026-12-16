@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 75,
+      "line": 78,
       "heading_context": "## General Relativity",
       "confidence": "candidate",
       "text": "**The manifold setup**: Spacetime is a 4-dimensional smooth manifold M with a **Lorentzian metric** g of signature (-,+,+,+):",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 77,
+      "line": 80,
       "heading_context": "## General Relativity",
       "confidence": "candidate",
       "text": "  ds^2 = g_{mu nu} dx^mu dx^nu\n       = -c^2 dt^2 + dx^2 + dy^2 + dz^2   (flat Minkowski, locally)\n\n  The metric has one negative eigenvalue (time direction).\n  Geodesics: timelike (ds^2 < 0), null (ds^2 = 0), spacelike (ds^2 > 0).\n\n  Physical objects travel on timelike geodesics.\n  Light travels on null geodesics.",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 109,
+      "line": 112,
       "heading_context": "## General Relativity",
       "confidence": "candidate",
       "text": "  SCHWARZSCHILD METRIC (vacuum, spherically symmetric):\n  ds^2 = -(1 - r_s/r) dt^2 + (1 - r_s/r)^{-1} dr^2 + r^2 dOmega^2\n  r_s = 2GM/c^2  (Schwarzschild radius)\n\n  Singularity at r=0 (physical) and r=r_s (coordinate singularity -- horizon).\n  r = r_s defines the event horizon: null geodesics can escape from r>r_s but not r<r_s.\n\n  GRAVITATIONAL WAVES:\n  Linearized GR: perturb Minkowski metric g_{mu nu} = eta_{mu nu} + h_{mu nu}.\n  h_{mu nu} satisfies wave equation: Box h_{mu nu} = -16 pi G T_{mu nu}.\n  Transverse-traceless waves propagate at speed c.\n  LIGO detects: strain h ~ 10^{-21} (10^{-21} relative length change).",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 142,
+      "line": 145,
       "heading_context": "## Gauge Theories in Physics",
       "confidence": "candidate",
       "text": "  Connection: A_mu (electromagnetic 4-potential)\n  Curvature: F_{mu nu} = partial_mu A_nu - partial_nu A_mu  (EM field tensor)\n  Contains: E_i = F_{0i} (electric field), B_i = epsilon_{ijk} F_{jk}/2 (magnetic field)\n\n  Maxwell equations in differential form language:\n  dF = 0               (Bianchi identity, automatic since F = dA)\n                       = magnetic Gauss law + Faraday's law\n  d * F = * J          (Yang-Mills equation)\n                       = electric Gauss law + Ampere's law\n\n  Gauge transformation: A -> A + d lambda  (lambda: M -> R)\n  F -> F + d(d lambda) = F + 0 = F   (invariant)\n\n  Minimal coupling to matter: replace partial_mu with D_mu = partial_mu - ieA_mu\n  This is covariant derivative on the associated line bundle.\n  Dirac equation with EM: (i D_mu gamma^mu - m) psi = 0",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 187,
+      "line": 190,
       "heading_context": "## Robot Kinematics via SE(3)",
       "confidence": "candidate",
       "text": "  A robot arm with n joints:\n  Configuration: (theta_1, ..., theta_n) in T^n = S^1 x ... x S^1 or R^n\n  End-effector pose: g in SE(3)\n\n  Each joint contributes a transformation in SE(3):\n  g(theta) = g_1(theta_1) * g_2(theta_2) * ... * g_n(theta_n)\n\n  For revolute joint i (rotation around axis k_i through point q_i):\n  g_i(theta_i) = exp(theta_i * xi_i)   where xi_i in se(3) is the twist of joint i\n\n  The exponential map exp: se(3) -> SE(3) gives:\n  exp(theta * [omega_x; v; 0; 0]) = [exp(omega_x theta), (I - exp(omega_x theta)) omega x v + omega omega^T v theta; 0, 1]\n  (Rodrigues formula extended to SE(3))\n\n  PRODUCT OF EXPONENTIALS (POE) formula:\n  g_st(theta) = exp(xi_1 theta_1) ... exp(xi_n theta_n) g_st(0)\n  Clean, singularity-free formulation of forward kinematics.",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 295,
+      "line": 298,
       "heading_context": "## Machine Learning on Manifolds",
       "confidence": "candidate",
       "text": "  f: M -> R is geodesically convex if for any geodesic gamma:\n  f(gamma(t)) <= (1-t) f(gamma(0)) + t f(gamma(1))\n\n  Examples:\n  Log-det(A) is geodesically convex on Sym+(n) with the natural metric.\n  d(., p)^2 is geodesically convex on manifolds with K <= 0.\n  Energy functions in graph Laplacian problems.\n\n  Geodesic convexity unlocks global convergence guarantees for Riemannian GD.",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 309,
+      "line": 312,
       "heading_context": "## Machine Learning on Manifolds",
       "confidence": "candidate",
       "text": "  Principle: Build neural networks that respect the symmetries of the data.\n\n  G-EQUIVARIANT NETWORKS:\n  If data x transforms as x -> rho(g) x (representation rho of group G),\n  the network should satisfy: f(rho(g)x) = rho'(g) f(x)\n\n  Applications:\n  SO(3)-equivariant networks: for 3D molecular data (SchNet, DimeNet, NequIP)\n  SE(3)-equivariant: protein structure prediction (AlphaFold uses IPA attention)\n  Grid data on S^2: SE(2)-equivariant CNNs for satellite imagery\n  Graphs: permutation-equivariant (GNNs are implicitly equivariant to graph automorphisms)\n\n  Key mathematical tool: Peter-Weyl theorem -- decompose representations of\n  compact Lie groups into irreducibles. For SO(3): spherical harmonics basis.\n  Clebsch-Gordan coefficients: how tensor products of irreps decompose.",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "diagram_like",
-      "line": 355,
+      "line": 358,
       "heading_context": "## Symplectic Geometry and Hamiltonian Mechanics",
       "confidence": "candidate",
       "text": "  SYMPLECTIC MANIFOLD (M, omega):\n  omega = closed, non-degenerate 2-form (omega^n != 0, d omega = 0)\n\n  Phase space: M = T*Q (cotangent bundle of configuration space Q)\n  Natural symplectic form: omega = dq^i wedge dp_i  (in coordinates)\n\n  Hamiltonian H: M -> R (total energy)\n  Hamilton's equations from omega:\n  dH = omega(X_H, -)  defines the Hamiltonian vector field X_H\n  q_dot^i = partial H / partial p_i,    p_dot_i = -partial H / partial q_i\n\n  Symplectic connection: Liouville's theorem (symplectomorphisms preserve volume)\n  = conservation of phase space volume under Hamiltonian flow.\n\n  MOMENT MAP mu: M -> g*  (Lie algebra dual)\n  Encodes conserved quantities for G-symmetric Hamiltonians.\n  Angular momentum = moment map for SO(3) action on T*R^3.",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "ascii_table_candidate",
-      "line": 374,
+      "line": 377,
       "heading_context": "## Symplectic Geometry and Hamiltonian Mechanics",
       "confidence": "candidate",
       "text": "**Symplectic integrators**: Numerical methods that exactly preserve the symplectic form ω = dp ∧ dq. Leapfrog/Störmer-Verlet: q_{n+1/2} = q_n + (h/2)p_n/m, p_{n+1} = p_n − h∇V(q_{n+1/2}), q_{n+1} = q_{n+1/2} + (h/2)p_{n+1}/m. Symplectic Runge-Kutta methods (Ruth-Forest) give higher-order preservation. Key property: energy is bounded (oscillates but does not drift) for exponentially long times — unlike non-symplectic methods which accumulate energy error. Used in: molecular dynamics (all modern MD codes), N-body simulation (planetary orbits for Gyr), and Hamiltonian Monte Carlo (HMC). HMC = Hamiltonian dynamics + Metropolis accept/reject, the standard algorithm for Bayesian posterior sampling in Stan, PyMC, NumPyro.",

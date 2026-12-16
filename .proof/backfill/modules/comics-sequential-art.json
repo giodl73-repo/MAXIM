@@ -39,9 +39,10 @@
       "comics-sequential-art/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-comics-sequential-art-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-comics-sequential-art-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-comics-sequential-art-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-comics-sequential-art-source-corpus.mdport.json",
+    "mdport_pack_sections": 148,
     "guide_packs": [
       ".mdport/packs/maxim-comics-sequential-art-overview.mdport.json",
       ".mdport/packs/maxim-comics-sequential-art-history-form.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-comics-sequential-art-graphic-novel.mdport.json",
       ".mdport/packs/maxim-comics-sequential-art-digital-webcomics.mdport.json"
     ],
+    "guide_pack_sections": {
+      "comics-sequential-art/00-OVERVIEW.md": 11,
+      "comics-sequential-art/01-HISTORY-FORM.md": 16,
+      "comics-sequential-art/02-MCCLOUD-THEORY.md": 16,
+      "comics-sequential-art/03-PANEL-GRAMMAR.md": 13,
+      "comics-sequential-art/04-SUPERHERO-TRADITION.md": 16,
+      "comics-sequential-art/05-ALTERNATIVE-COMICS.md": 13,
+      "comics-sequential-art/06-MAUS-LITERARY.md": 14,
+      "comics-sequential-art/07-MANGA.md": 18,
+      "comics-sequential-art/08-GRAPHIC-NOVEL.md": 15,
+      "comics-sequential-art/09-DIGITAL-WEBCOMICS.md": 16
+    },
     "fletch_registry": ".fletch/registries/maxim-comics-sequential-art-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

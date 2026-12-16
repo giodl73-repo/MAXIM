@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Ocean warming raises global mean sea level through thermal expansion. Melting land ice raises it by adding water to the ocean [@nasaSeaLevelCauses].
+
 ```
 +===========================================================================+
 |                  SEA LEVEL — COMPONENTS AND CAUSES                        |

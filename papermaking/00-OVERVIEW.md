@@ -111,6 +111,11 @@ Paper is cellulose in fiber form. Understanding the fiber is everything.
 
 ## The Three Pulping Routes
 
+Chemical pulping removes much of the lignin to free fibers. Mechanical
+pulping separates fibers by mechanical action and retains more of the original
+wood. Yield measures the share of input mass recovered as pulp. It varies with
+the process, furnish, and measurement point. [@epaPapermaking]
+
 ```
                         WOOD CHIPS
                             |
@@ -124,9 +129,8 @@ Paper is cellulose in fiber form. Understanding the fiber is everything.
     Kraft (kraft)    TMP                  NSSC
     Sulfite          CTMP                 (corrugating medium)
            |
-    60–65% yield     90–95% yield         80–85% yield
-    Strong fibers    Weaker fibers        Stiff (lignin retained)
-    Bleachable       Yellows (newsprint)  Medium-strength
+    More lignin      Higher mass yield    Some lignin
+    removed          Lignin retained      retained
 ```
 
 ---

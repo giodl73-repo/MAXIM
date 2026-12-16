@@ -63,6 +63,8 @@ SURFACE FINISHING — LANDSCAPE:
 
 ## Electroplating
 
+In metal electroplating, the object being plated is the cathode, where metal ions are reduced to deposit a coating [@metal-os-electrolysis].
+
 ### Faraday's Laws
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/media-studies/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/media-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ Media studies analyzes how media forms, industries, and texts shape culture, pow
 ---
 
 ## Theoretical Genealogy
+
+Stuart Hall distinguishes the production of a television message from its interpretation and allows that viewers can interpret a message differently from the meaning preferred by its producers [@media-hall-encoding].
 
 ```
   1920s   CHICAGO SCHOOL COMMUNICATION

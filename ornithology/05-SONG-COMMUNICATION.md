@@ -142,6 +142,11 @@ SONG LEARNING PHASES:
 
 ## Song Learning: The Process
 
+Marler and Tamura documented local song dialects and experimental evidence
+of copying in white-crowned sparrows. Treat this as evidence for cultural
+transmission in that species, with developmental timing and learning
+patterns that can vary across birds [@marlerTamura1964Song].
+
 ```
 SONG LEARNING DEVELOPMENTAL SEQUENCE
 ======================================

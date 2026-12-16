@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CHEATSHEET.md or promote .proof/backfill/sources/os/proof-source/01-CHEATSHEET.source.md after review"
 proof_original: "01-CHEATSHEET.md"
+proof_repair_command: "proof backfill 01-CHEATSHEET.md --output-source .proof/backfill/sources/os/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ KERNEL ARCHITECTURE AT A GLANCE
 ```
 
 ## Master Comparison Matrix
+
+Windows normally treats filenames case-insensitively, while Linux normally treats them case-sensitively. NTFS also supports per-directory case sensitivity [@os-ms-case].
 
 | Topic | Windows | Linux (Ubuntu/Debian) | Linux (RHEL/Fedora) | macOS | iOS | Android |
 |-------|---------|-----------------------|---------------------|-------|-----|---------|

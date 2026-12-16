@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-DEMOGRAPHIC-TRANSITION.md or promote .proof/backfill/sources/demography/proof-source/05-DEMOGRAPHIC-TRANSITION.source.md after review"
 proof_original: "05-DEMOGRAPHIC-TRANSITION.md"
+proof_repair_command: "proof backfill 05-DEMOGRAPHIC-TRANSITION.md --output-source .proof/backfill/sources/demography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Demographic Transition
 
 ## The Big Picture
+
+The UN uses the demographic transition to describe the long-run shift
+toward longer lives and smaller families. Countries differ in the
+timing and pace of that shift and in when their populations reach a
+peak [@unWpp2024Summary, Introduction].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

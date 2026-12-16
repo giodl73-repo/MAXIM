@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SOLIDIFICATION.md or promote .proof/backfill/sources/materials-processing/proof-source/03-SOLIDIFICATION.source.md after review"
 proof_original: "03-SOLIDIFICATION.md"
+proof_repair_command: "proof backfill 03-SOLIDIFICATION.md --output-source .proof/backfill/sources/materials-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Result determines:
 ---
 
 ## Nucleation in Solidification
+
+A mold wall or a suspended particle can provide a site for heterogeneous nucleation, reducing the energy barrier compared with homogeneous nucleation [@mp-nptel-nucleation].
 
 ### Undercooling and Nucleation
 

@@ -98,6 +98,8 @@ Implication: No computational system has genuine understanding — only *simulat
 
 ## Global Workspace Theory (GWT)
 
+The global neuronal workspace model proposes that information becomes consciously accessible when it is made available to multiple brain systems through long-range neural connections [@dehaene-changeux-conscious].
+
 **Baars (1988)**; Dehaene & Changeux ("global neuronal workspace"):
 
 ```

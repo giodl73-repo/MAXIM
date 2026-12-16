@@ -4,7 +4,7 @@
   "registry_id": "maxim-papermaking-source-corpus",
   "fletches": [
     {
-      "id": "maxim.papermaking.source-corpus.pebble",
+      "id": "maxim.papermaking.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-papermaking-source-corpus",
+          "to": "maxim.papermaking.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-source-corpus.json",
             "module": "papermaking",
+            "guide": "papermaking/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.papermaking.history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "papermaking",
+            "guide": "papermaking/01-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.papermaking.raw-materials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "papermaking",
+            "guide": "papermaking/02-RAW-MATERIALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.papermaking.kraft-process.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "papermaking",
+            "guide": "papermaking/03-KRAFT-PROCESS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.papermaking.paper-machine.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "papermaking",
+            "guide": "papermaking/04-PAPER-MACHINE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.papermaking.paper-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "papermaking",
+            "guide": "papermaking/05-PAPER-CHEMISTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.papermaking.archival-paper.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "papermaking",
+            "guide": "papermaking/06-ARCHIVAL-PAPER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.papermaking.specialty-papers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "papermaking",
+            "guide": "papermaking/07-SPECIALTY-PAPERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.papermaking.digital-disruption.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "papermaking",
+            "guide": "papermaking/08-DIGITAL-DISRUPTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.papermaking.sustainability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "papermaking",
+            "guide": "papermaking/09-SUSTAINABILITY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "papermaking",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.source-corpus.pebble",
+          "to": "maxim.papermaking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "papermaking",
             "guide": "papermaking/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.papermaking.overview.pebble",
+      "id": "maxim.papermaking.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.overview.view",
+          "to": "maxim.papermaking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "papermaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.papermaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-overview.json",
-            "module": "papermaking",
+            "guide": "papermaking/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-papermaking-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.source-corpus.pebble",
+          "to": "maxim.papermaking.history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "papermaking",
             "guide": "papermaking/01-HISTORY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.papermaking.history.pebble",
+      "id": "maxim.papermaking.history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.history.view",
+          "to": "maxim.papermaking.history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "papermaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.papermaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-history.json",
-            "module": "papermaking",
+            "guide": "papermaking/01-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-papermaking-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.source-corpus.pebble",
+          "to": "maxim.papermaking.raw-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "papermaking",
             "guide": "papermaking/02-RAW-MATERIALS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.papermaking.raw-materials.pebble",
+      "id": "maxim.papermaking.raw-materials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.raw-materials.view",
+          "to": "maxim.papermaking.raw-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "papermaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.papermaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-raw-materials.json",
-            "module": "papermaking",
+            "guide": "papermaking/02-RAW-MATERIALS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-papermaking-raw-materials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.source-corpus.pebble",
+          "to": "maxim.papermaking.kraft-process.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "papermaking",
             "guide": "papermaking/03-KRAFT-PROCESS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.papermaking.kraft-process.pebble",
+      "id": "maxim.papermaking.kraft-process.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.kraft-process.view",
+          "to": "maxim.papermaking.kraft-process.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "papermaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.papermaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-kraft-process.json",
-            "module": "papermaking",
+            "guide": "papermaking/03-KRAFT-PROCESS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-papermaking-kraft-process.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.source-corpus.pebble",
+          "to": "maxim.papermaking.paper-machine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "papermaking",
             "guide": "papermaking/04-PAPER-MACHINE.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.papermaking.paper-machine.pebble",
+      "id": "maxim.papermaking.paper-machine.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.paper-machine.view",
+          "to": "maxim.papermaking.paper-machine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "papermaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.papermaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-paper-machine.json",
-            "module": "papermaking",
+            "guide": "papermaking/04-PAPER-MACHINE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-papermaking-paper-machine.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.source-corpus.pebble",
+          "to": "maxim.papermaking.paper-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "papermaking",
             "guide": "papermaking/05-PAPER-CHEMISTRY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.papermaking.paper-chemistry.pebble",
+      "id": "maxim.papermaking.paper-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.paper-chemistry.view",
+          "to": "maxim.papermaking.paper-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "papermaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.papermaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-paper-chemistry.json",
-            "module": "papermaking",
+            "guide": "papermaking/05-PAPER-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-papermaking-paper-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.source-corpus.pebble",
+          "to": "maxim.papermaking.archival-paper.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "papermaking",
             "guide": "papermaking/06-ARCHIVAL-PAPER.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.papermaking.archival-paper.pebble",
+      "id": "maxim.papermaking.archival-paper.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.archival-paper.view",
+          "to": "maxim.papermaking.archival-paper.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "papermaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.papermaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-archival-paper.json",
-            "module": "papermaking",
+            "guide": "papermaking/06-ARCHIVAL-PAPER.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-papermaking-archival-paper.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.source-corpus.pebble",
+          "to": "maxim.papermaking.specialty-papers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "papermaking",
             "guide": "papermaking/07-SPECIALTY-PAPERS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.papermaking.specialty-papers.pebble",
+      "id": "maxim.papermaking.specialty-papers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.specialty-papers.view",
+          "to": "maxim.papermaking.specialty-papers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "papermaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.papermaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-specialty-papers.json",
-            "module": "papermaking",
+            "guide": "papermaking/07-SPECIALTY-PAPERS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-papermaking-specialty-papers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.source-corpus.pebble",
+          "to": "maxim.papermaking.digital-disruption.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "papermaking",
             "guide": "papermaking/08-DIGITAL-DISRUPTION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.papermaking.digital-disruption.pebble",
+      "id": "maxim.papermaking.digital-disruption.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.digital-disruption.view",
+          "to": "maxim.papermaking.digital-disruption.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "papermaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.papermaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-digital-disruption.json",
-            "module": "papermaking",
+            "guide": "papermaking/08-DIGITAL-DISRUPTION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-papermaking-digital-disruption.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.source-corpus.pebble",
+          "to": "maxim.papermaking.sustainability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "papermaking",
             "guide": "papermaking/09-SUSTAINABILITY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.papermaking.sustainability.pebble",
+      "id": "maxim.papermaking.sustainability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.papermaking.sustainability.view",
+          "to": "maxim.papermaking.sustainability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "papermaking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.papermaking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-papermaking-sustainability.json",
-            "module": "papermaking",
+            "guide": "papermaking/09-SUSTAINABILITY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-papermaking-sustainability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

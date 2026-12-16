@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CNS-PHARMACOLOGY.md or promote .proof/backfill/sources/pharmacology/proof-source/05-CNS-PHARMACOLOGY.source.md after review"
 proof_original: "05-CNS-PHARMACOLOGY.md"
+proof_repair_command: "proof backfill 05-CNS-PHARMACOLOGY.md --output-source .proof/backfill/sources/pharmacology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # CNS Pharmacology: Neurotransmitters and Targets
 
 ## The Big Picture
+
+Selective serotonin reuptake inhibitors and serotonin-norepinephrine reuptake inhibitors are distinct classes of antidepressants [@medicine-source-04].
 
 CNS pharmacology targets the chemical signaling systems of the brain. Each major neurotransmitter system has distinct anatomy, receptor types, and drugs that modulate it. The blood-brain barrier is an additional PK constraint.
 

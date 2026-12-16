@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/19-ecosystem-tools-rustdoc-clippy-ra-miri.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/19-ecosystem-tools-rustdoc-clippy-ra-miri.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:19-ecosystem-tools-rustdoc-clippy-ra-miri]
 concepts: [rustdoc, rustfmt, clippy, rust-analyzer, miri, compiler internal apis]
 root_concepts: [rust tooling]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `9` markdown tables, `4` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

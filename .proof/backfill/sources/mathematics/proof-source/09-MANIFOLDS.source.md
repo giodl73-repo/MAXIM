@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MANIFOLDS.md or promote .proof/backfill/sources/mathematics/proof-source/09-MANIFOLDS.source.md after review"
 proof_original: "09-MANIFOLDS.md"
+proof_repair_command: "proof backfill 09-MANIFOLDS.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -102,6 +105,8 @@ An **n-dimensional manifold** M is a topological space that looks locally like â
 ---
 
 ## 2. Tangent Spaces
+
+A chart gives coordinates for tangent vectors at a point. When the chart changes, those coordinates transform by the derivative of the transition map, so the tangent vector is independent of the chart [@leeSmoothManifolds].
 
 ### 2.1 Tangent Vectors
 

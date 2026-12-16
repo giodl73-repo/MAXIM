@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/04-borrowing-references-and-lifetimes.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/04-borrowing-references-and-lifetimes.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:04-borrowing-references-and-lifetimes]
 concepts: [borrowing, shared references, exclusive references, non-lexical lifetimes, lifetime elision, explicit lifetimes, reborrowing, variance]
 root_concepts: [borrowing]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `1` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In block copolymer blends, microphase separation can produce ordered domains whose shape depends on the polymers and processing conditions [@nanotechnology-source-07].
+
 Self-assembly is the spontaneous organization of components into ordered structures
 driven by thermodynamic forces, without external direction at each step. This is
 bottom-up nanofabrication at its most scalable -- trillions of components organize

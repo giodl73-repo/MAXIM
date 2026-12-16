@@ -48,6 +48,10 @@ A Riemannian metric turns a smooth manifold into a metric space with notions of 
 
 ## The Riemannian Metric
 
+A Riemannian metric gives each tangent space a positive-definite inner
+product that varies smoothly with the base point
+[@leeRiemannianManifolds, Riemannian Metrics].
+
 A **Riemannian metric** g on M is a smooth (0,2) tensor field that is:
 - Symmetric: g(X,Y) = g(Y,X)
 - Positive definite: g(X,X) > 0 for X != 0

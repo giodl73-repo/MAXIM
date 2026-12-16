@@ -54,6 +54,8 @@ We cannot drill to the core of any planet (except partially Earth). Everything w
 
 ## Seismology: Reading the Interior with Waves
 
+InSight used seismic waves traveling through Mars to constrain the structure of the crust, mantle, and core [@planet-nasa-insight].
+
 The mathematics of planetary seismology is the wave equation applied to an elastic medium with spatially varying parameters. Two complementary approaches:
 
 **Travel-time tomography**: P and S waves are ray-like at high frequency. Measure arrival time differences at multiple stations for many earthquakes → invert for the velocity field v(r,θ,φ) that best explains the travel times. This is exactly the same inverse problem as CT scanning: project measurements + algebraic reconstruction. The Earth's core was identified via the S-wave shadow zone (S-waves vanish beyond ~105° from the source because liquid iron has G=0); the inner core boundary by PKiKP reflections.

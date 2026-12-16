@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture: A Throughput Machine Running Tiny Programs in Lockstep
 
+In the OpenGL pipeline, vertex shaders process individual vertices and
+fragment shaders process fragments produced by rasterization. The stage
+determines what data each invocation receives [@khronosOpenGlPipeline].
+
 A GPU renders by running small programs — **shaders** — across millions of vertices and
 pixels simultaneously. Understanding graphics performance means understanding the GPU's
 execution model (SIMT) and its memory hierarchy, both of which differ sharply from a CPU.

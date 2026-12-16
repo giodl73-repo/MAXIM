@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Robert Owen's reforms at New Lanark linked factory management with worker welfare and progressive education [@visionaries-source-02].
+
 ```
   THE SOCIALIST VISIONARIES: 1800-1883
   ======================================

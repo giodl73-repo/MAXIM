@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MOLECULAR-AND-REGULATION.md or promote .proof/backfill/sources/biochemistry/proof-source/09-MOLECULAR-AND-REGULATION.source.md after review"
 proof_original: "09-MOLECULAR-AND-REGULATION.md"
+proof_repair_command: "proof backfill 09-MOLECULAR-AND-REGULATION.md --output-source .proof/backfill/sources/biochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: biochemistry/09-MOLECULAR-AND-REGULATION.md
 canonical_path: biochemistry/09-MOLECULAR-AND-REGULATION.md
-backsource_ids: [proof-backfill:biochemistry:09-molecular-and-regulation, git-history:biochemistry:09-molecular]
+backsource_ids: [proof-backfill:biochemistry:09-molecular-and-regulation, git-history:biochemistry:09-molecular-and-regulation]
 concepts: [signal transduction, hormones, second messengers, GPCR, cAMP, kinase cascades, regulation]
 root_concepts: [signal transduction]
 index_roles: [guide]
@@ -66,6 +69,8 @@ in `biology/`, not here.
 ---
 
 ## The Canonical Signaling Pathway
+
+A cell-surface receptor can relay an extracellular signal through intracellular events such as protein phosphorylation [@openstax-bio2e-9-2-propagation-of-the-signal].
 
 ```
 +------------------------------------------------------------------------+

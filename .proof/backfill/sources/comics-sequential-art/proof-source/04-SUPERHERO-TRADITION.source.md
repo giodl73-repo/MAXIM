@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SUPERHERO-TRADITION.md or promote .proof/backfill/sources/comics-sequential-art/proof-source/04-SUPERHERO-TRADITION.source.md after review"
 proof_original: "04-SUPERHERO-TRADITION.md"
+proof_repair_command: "proof backfill 04-SUPERHERO-TRADITION.md --output-source .proof/backfill/sources/comics-sequential-art/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ updated: null
 ---
 
 ## The Golden Age (1938-1956): Origin of the Genre
+
+The Library of Congress identifies *Action Comics* no. 1, published in 1938, as Superman’s debut and a landmark in the Golden Age of American comic books [@loc-action-comics].
 
 ### Superman and What He Invented
 

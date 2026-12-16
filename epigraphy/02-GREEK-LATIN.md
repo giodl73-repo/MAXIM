@@ -170,6 +170,8 @@ The Metroon (state archive):
 
 ## Latin Epigraphy: CIL and Scope
 
+The Corpus Inscriptionum Latinarum publishes Latin inscriptions from across the Roman world. Its volume and inscription numbers let readers identify entries across editions and catalogs [@bbawLatinInscriptions].
+
 ### Corpus Inscriptionum Latinarum (CIL)
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The common cold is an upper respiratory illness that can cause a runny nose, sore throat, and cough [@disease-source-02].
+
 ```
 VIRUS CLASSIFICATION BY GENOME → REPLICATION STRATEGY
 

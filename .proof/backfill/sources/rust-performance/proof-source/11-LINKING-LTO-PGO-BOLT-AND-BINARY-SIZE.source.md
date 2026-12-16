@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-LINKING-LTO-PGO-BOLT-AND-BINARY-SIZE.md or promote .proof/backfill/sources/rust-performance/proof-source/11-LINKING-LTO-PGO-BOLT-AND-BINARY-SIZE.source.md after review"
 proof_original: "11-LINKING-LTO-PGO-BOLT-AND-BINARY-SIZE.md"
+proof_repair_command: "proof backfill 11-LINKING-LTO-PGO-BOLT-AND-BINARY-SIZE.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/11-LINKING-LTO-PGO-BOLT-AND-BINARY-SIZE.md
 canonical_path: rust-performance/11-LINKING-LTO-PGO-BOLT-AND-BINARY-SIZE.md
-backsource_ids: [proof-backfill:rust-performance:11-linking-lto-pgo-bolt-and-binary-size]
+backsource_ids: [proof-backfill:rust-performance:11-linking-lto-pgo-bolt-and-binary-size, git-history:rust-performance:11-linking-lto-pgo-bolt-and-binary-size]
 concepts: [linking, link time optimization, profile guided optimization, bolt, binary size, symbols]
 root_concepts: [link optimization]
 index_roles: [guide, root-concept]
@@ -91,6 +94,8 @@ critical-path time. Preserve the exact Cargo version because profile semantics
 and backend implementation are part of the observation.
 
 ## PGO: Optimize for an Observed Workload
+
+Rustc's PGO workflow first builds an instrumented binary, collects profile data from representative runs, and then rebuilds using the profile. Keep a separate workload to check how well the gains generalize [@rustcPgo].
 
 Profile-guided optimization has three stages:
 

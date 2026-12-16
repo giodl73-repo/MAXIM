@@ -83,6 +83,8 @@ FLOW BATTERY:
 
 ## Vanadium Redox Flow Battery (VRFB / VRB)
 
+The two tanks hold vanadium in different oxidation states. Keeping the electrolyte tanks separate from the cell stack gives designers flexibility to size energy capacity and power independently [@doe-vanadium-flow-facts].
+
 ### Chemistry and Structure
 
 ```

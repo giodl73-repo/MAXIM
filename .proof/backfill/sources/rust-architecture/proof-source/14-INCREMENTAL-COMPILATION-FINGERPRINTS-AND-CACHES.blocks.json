@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 85,
+      "line": 87,
       "heading_context": "## The Red-Green Algorithm",
       "confidence": "candidate",
       "text": "Previous build saved:\n    query node -> fingerprint(result)\n    query node -> edges to input/query nodes\n\nNext build:\n    source/flags/dependency metadata get new input fingerprints\n           |\n           v\n    visit dependent query node\n           |\n           +-- all inputs green and fingerprint matches? --> mark GREEN, reuse\n           |\n           +-- some input red/unknown? -------------------> re-run query\n                                                          |\n                                                          v\n                                      result fingerprint same as before?\n                                          | yes -> mark GREEN for dependents\n                                          | no  -> mark RED",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 180,
+      "line": 182,
       "heading_context": "## Limits of Reuse",
       "confidence": "candidate",
       "text": "Edit local function body:\n    often narrow red region -> good reuse\n\nEdit public trait signature:\n    dependency metadata changes -> broad downstream invalidation\n\nSwitch rustc version or target flags:\n    old cache no longer trusted -> rebuild",

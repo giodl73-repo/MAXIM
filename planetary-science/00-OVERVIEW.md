@@ -63,6 +63,8 @@ Spectroscopy (remote sensing)Giant impact simulations (SPH/AMR codes)
 
 ## The Solar System at a Glance
 
+The Solar System has four inner rocky planets and four outer giant planets, with the main asteroid belt between Mars and Jupiter [@planet-nasa-system].
+
 ```
 DISTANCE FROM SUN (AU, approximate)
 

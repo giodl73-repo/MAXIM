@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DUCTWORK.md or promote .proof/backfill/sources/hvac/proof-source/07-DUCTWORK.source.md after review"
 proof_original: "07-DUCTWORK.md"
+proof_repair_command: "proof backfill 07-DUCTWORK.md --output-source .proof/backfill/sources/hvac/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Ductwork
 
 ## The Big Picture
+
+Pressure testing helps assess duct leakage. Sealing addresses air loss, while insulation limits heat transfer through the duct walls [@doe-hvac-energy-renovations].
 
 A properly designed, correctly sized, well-sealed duct system is the unsung variable
 in HVAC performance. Industry studies consistently find that typical existing US residential

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-STORAGE-PATTERNS.md or promote .proof/backfill/sources/cloud-architecture/proof-source/03-STORAGE-PATTERNS.source.md after review"
 proof_original: "03-STORAGE-PATTERNS.md"
+proof_repair_command: "proof backfill 03-STORAGE-PATTERNS.md --output-source .proof/backfill/sources/cloud-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ STORAGE TYPE TAXONOMY
 ---
 
 ## Azure Blob Storage
+
+Azure’s hot, cool, and cold blob tiers provide online access. Reading or downloading an archived blob requires rehydrating it into an online tier first [@azure-blob-access-tiers].
 
 Blob Storage is Azure's object store — the equivalent of Amazon S3. It is the foundation for data lakes, backups, content delivery, and analytical workloads.
 

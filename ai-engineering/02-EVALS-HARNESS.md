@@ -181,8 +181,9 @@ Use deterministic where possible. Add LLM-as-judge for semantic/subjective dimen
 
 ### LLM-as-Judge
 
-The key insight: use a capable model (Claude Opus, GPT-4o) to score outputs from a
-weaker/faster model. The judge receives:
+A model judge applies a rubric to candidate outputs. In pairwise comparisons it can prefer whichever answer appears in a particular position. Check whether the verdict survives swapping the answers, and compare the judge with human ratings on a held-out sample before relying on it for regression decisions [@zheng2023judge].
+
+The judge receives the materials it needs to apply the rubric:
 - The original prompt (or just the user query)
 - The model's output
 - A rubric defining what "good" means

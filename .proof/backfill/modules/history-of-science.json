@@ -39,9 +39,10 @@
       "history-of-science/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-history-of-science-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-history-of-science-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-history-of-science-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-history-of-science-source-corpus.mdport.json",
+    "mdport_pack_sections": 302,
     "guide_packs": [
       ".mdport/packs/maxim-history-of-science-overview.mdport.json",
       ".mdport/packs/maxim-history-of-science-ancient-natural-philosophy.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-history-of-science-big-science.mdport.json",
       ".mdport/packs/maxim-history-of-science-contemporary-science.mdport.json"
     ],
+    "guide_pack_sections": {
+      "history-of-science/00-OVERVIEW.md": 32,
+      "history-of-science/01-ANCIENT-NATURAL-PHILOSOPHY.md": 34,
+      "history-of-science/02-ISLAMIC-GOLDEN-AGE.md": 33,
+      "history-of-science/03-SCIENTIFIC-REVOLUTION.md": 30,
+      "history-of-science/04-CHEMISTRY-REVOLUTION.md": 30,
+      "history-of-science/05-PHYSICS-19TH-CENTURY.md": 28,
+      "history-of-science/06-RELATIVITY-QUANTUM-REVOLUTION.md": 27,
+      "history-of-science/07-BIOLOGY-REVOLUTION.md": 28,
+      "history-of-science/08-BIG-SCIENCE.md": 28,
+      "history-of-science/09-CONTEMPORARY-SCIENCE.md": 32
+    },
     "fletch_registry": ".fletch/registries/maxim-history-of-science-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

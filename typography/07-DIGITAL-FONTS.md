@@ -279,7 +279,9 @@ TRUETYPE HINTING:
 
 ## OpenType (Adobe + Microsoft, 1996/2000)
 
-OpenType is the unification: a single file format that can contain either CFF (PostScript cubic Bézier) or glyf (TrueType quadratic) outlines, plus an extensive table structure for advanced typographic features.
+OpenType is a table-based font file format. Outline fonts can store
+quadratic curves in `glyf` or cubic outlines in CFF or CFF2. The format
+also specifies tables for mapping and laying out glyphs [@openTypeFile].
 
 ```
 OPENTYPE FILE STRUCTURE

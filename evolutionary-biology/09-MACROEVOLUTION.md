@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Adaptive radiation involves diversification from a common ancestor into multiple related species. The term describes branching, rather than change confined to one lineage [@openstaxAdaptiveRadiation].
+
 Macroevolution encompasses evolutionary processes above the species level: clade
 diversification, mass extinctions, evolutionary trends, and the origin of body plans.
 The fossil record is the primary data source.

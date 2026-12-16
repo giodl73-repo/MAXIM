@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-PERFORMANCE-ENGINEERING.md or promote .proof/backfill/sources/sports-science/proof-source/10-PERFORMANCE-ENGINEERING.source.md after review"
 proof_original: "10-PERFORMANCE-ENGINEERING.md"
+proof_repair_command: "proof backfill 10-PERFORMANCE-ENGINEERING.md --output-source .proof/backfill/sources/sports-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Performance Engineering — The Body as a Tunable System
 
 ## The Big Picture
+
+Training load can be described by the external work performed and by the athlete's internal response, such as heart rate or perceived effort [@sports-science-source-10].
 
 Performance engineering is sports science viewed through a systems lens. The athlete is a complex adaptive system with measurable inputs (training load, nutrition, sleep), a transfer function (the body's adaptation machinery), and measurable outputs (force, velocity, power, endurance). The job of performance engineering is to optimize the output by controlling the inputs — subject to constraints that break the system if violated.
 

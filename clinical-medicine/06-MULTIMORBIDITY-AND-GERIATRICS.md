@@ -50,6 +50,8 @@ attributed.*
 
 ## The Big Picture: Single-Disease Logic Does Not Compose
 
+NICE recommends assessing treatment burden and taking the person's priorities and goals into account when planning care for multimorbidity [@clinical-medicine-source-06].
+
 The novice model treats a patient with five conditions as five separate problems, each managed
 by its own guideline. The expert model recognizes that **the conditions and their treatments
 interact**, that guidelines built on single-disease trials *do not compose*, and that in an

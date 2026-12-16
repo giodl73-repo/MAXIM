@@ -554,6 +554,8 @@ How we measure cosmic distances — each rung calibrates the next:
 
 ## 10. The Hubble Tension — Current Crisis
 
+The quoted Planck Hubble constant is an inference from cosmic microwave background observations under the six-parameter spatially flat ΛCDM model. The result and its uncertainty are conditional on that model [@planckCosmologicalParameters, abstract].
+
 ```
   THE 5σ DISCREPANCY:
 

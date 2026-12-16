@@ -48,6 +48,8 @@ THEORY LINEAGE
 
 ## Measurement: GDP vs. HDI vs. MPI
 
+UNDP publishes the Human Development Index alongside separate measures of multidimensional poverty, gender inequality, and inequality-adjusted human development [@undp-composite-indices].
+
 Three fundamentally different answers to "what is development?"
 
 ```

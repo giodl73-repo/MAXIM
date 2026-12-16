@@ -58,6 +58,8 @@ Every classical Lie group appears here.
 
 ## General Linear Group GL(n,R)
 
+The determinant is continuous, so its nonzero locus is open in the space of real matrices. This gives the general linear group its manifold structure [@lie-etingof].
+
 **Definition:** GL(n,R) = { A in M_n(R) : det(A) != 0 }
 
 This is an **open subset** of M_n(R) isomorphic to R^(n^2) — the preimage of R \ {0} under the

@@ -51,6 +51,8 @@ TRACE MINERALS (<100 mg/day required):
 
 ## Macrominerals
 
+Macrominerals include calcium, phosphorus, magnesium, sodium, potassium, chloride, and sulfur [@nut-medline-minerals].
+
 ### Calcium
 
 ```

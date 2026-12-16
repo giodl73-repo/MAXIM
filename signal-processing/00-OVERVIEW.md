@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The frequency response describes how a linear time-invariant system changes the amplitude and phase of sinusoidal inputs [@signal-processing-source-00].
+
 Signal processing is the mathematical engineering of information-bearing functions of time (or space).
 The field spans two sovereign domains and four signal categories, unified by one fundamental duality.
 

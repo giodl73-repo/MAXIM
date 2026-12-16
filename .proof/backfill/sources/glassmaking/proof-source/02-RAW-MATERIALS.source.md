@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-RAW-MATERIALS.md or promote .proof/backfill/sources/glassmaking/proof-source/02-RAW-MATERIALS.source.md after review"
 proof_original: "02-RAW-MATERIALS.md"
+proof_repair_command: "proof backfill 02-RAW-MATERIALS.md --output-source .proof/backfill/sources/glassmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ Note: proportions target finished glass composition;
 ---
 
 ## Silica Sand
+
+In conventional soda-lime glassmaking, sand supplies silica and the batch can also include limestone, soda ash, and recycled glass. Batch ingredients and the oxide composition of the finished glass describe different things [@epaGlassManufacturing].
 
 ```
 SILICA (SiO₂) — THE NETWORK FORMER

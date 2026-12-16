@@ -47,6 +47,8 @@ illustrations; safety statistics are cited to their source reports.*
 
 ## The Big Picture: Safety Is a System Property, Not a Character Trait
 
+A systems approach to patient safety looks for conditions in the care process that make errors more likely [@clinical-medicine-source-11].
+
 The novice model blames the person at the sharp end ("who made the mistake?"). The expert model,
 established by the IOM report *To Err Is Human* (1999), is that **most harm comes from system
 design, not bad individuals**, and that the same competent person will err at predictable rates

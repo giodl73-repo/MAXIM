@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-HEALTH-STRESS.md or promote .proof/backfill/sources/psychology/proof-source/06-HEALTH-STRESS.source.md after review"
 proof_original: "06-HEALTH-STRESS.md"
+proof_repair_command: "proof backfill 06-HEALTH-STRESS.md --output-source .proof/backfill/sources/psychology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ explain why ACEs (adverse childhood experiences) shorten life expectancy.
 ---
 
 ## Section 1: Stress Response Physiology
+
+In the hypothalamic–pituitary–adrenal response, the pituitary releases ACTH, which stimulates cortisol secretion by the adrenal cortex [@psych-endotext-stress].
 
 ```
   TWO SYSTEMS — DIFFERENT TIMESCALES:

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-HISTORICAL-LINGUISTICS.md or promote .proof/backfill/sources/linguistics/proof-source/06-HISTORICAL-LINGUISTICS.source.md after review"
 proof_original: "06-HISTORICAL-LINGUISTICS.md"
+proof_repair_command: "proof backfill 06-HISTORICAL-LINGUISTICS.md --output-source .proof/backfill/sources/linguistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -110,7 +113,10 @@ NEOGRAMMARIAN HYPOTHESIS:
 
 ## Part III: Grimm's Law — The Germanic Consonant Shift
 
-Jacob Grimm (1822) — the most famous sound law in historical linguistics.
+Use Grimm's Law as an example of regular sound correspondence. The comparative
+method looks for repeated correspondences across proposed cognates, then
+checks whether the changes explain their distribution
+[@mitHistoricalLinguistics, pp. 32, 43].
 
 ```
 PROTO-INDO-EUROPEAN (PIE) → PROTO-GERMANIC CONSONANT SHIFT

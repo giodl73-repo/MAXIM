@@ -63,6 +63,8 @@ methods.
 
 ## The Vienna Circle and Logical Positivism
 
+Members of the Vienna Circle drew on developments in logic and the physical sciences to reconsider what empiricism could explain [@sep-vienna-circle].
+
 ```
   VIENNA CIRCLE (1920s-1930s):
   Moritz Schlick, Rudolf Carnap, Otto Neurath, Herbert Feigl.

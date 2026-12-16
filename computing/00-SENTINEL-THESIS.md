@@ -27,6 +27,8 @@ updated: null
 
 ## The Landscape: Three Domains, One Principle
 
+The FLP result shows that deterministic consensus can fail to terminate in a fully asynchronous system that permits even one process to crash [@fischer1985flp].
+
 ```
 THE SENTINEL'S DOMAIN
 ======================================================================================

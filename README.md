@@ -93,6 +93,8 @@ Full list of library-level initiatives: [`PROJECTS.md`](PROJECTS.md). Expansion 
 
 ## Style Contract
 
+Use [the citation guide](docs/citations.md) to link claims to sources and add footnotes.
+
 Every file follows the format established in [`computing/01-PACKAGE.md`](computing/01-PACKAGE.md):
 
 1. **Landscape diagram first** — one picture of the whole territory.

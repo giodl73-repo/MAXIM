@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 77,
+      "line": 79,
       "heading_context": "## Draw Three Graphs",
       "confidence": "candidate",
       "text": "  CALL GRAPH                 OWNERSHIP GRAPH             DEPLOYMENT GRAPH\n\n  UI -> API -> engine       host owns request           package A\n              -> codec      engine borrows bytes           |\n                           codec returns buffer             +-> native DLL\n                                                           +-> config/schema\n\n  Shows fan-out             Shows free/retain risk       Shows rollback unit",

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MISINFORMATION.md or promote .proof/backfill/sources/digital-media/proof-source/08-MISINFORMATION.source.md after review"
 proof_original: "08-MISINFORMATION.md"
+proof_repair_command: "proof backfill 08-MISINFORMATION.md --output-source .proof/backfill/sources/digital-media/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ WHY THE TAXONOMY MATTERS FOR INTERVENTION:
 ---
 
 ## Viral Spread Mechanics
+
+Vosoughi and colleagues found that false stories in their fact-checked Twitter dataset from 2006 to 2017 traveled farther and faster than true stories. The comparison describes the stories and platform covered by the study [@vosoughi-true-false-news].
 
 ### MIT Twitter Study: False News Spreads Faster
 

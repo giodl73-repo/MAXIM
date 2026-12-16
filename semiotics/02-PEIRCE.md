@@ -21,6 +21,8 @@ updated: null
 
 ## Why Peirce Matters
 
+For Peirce, a sign can combine iconic, indexical, and symbolic features [@semiotics-source-02].
+
 Charles Sanders Peirce (1839–1914) is America's greatest philosopher and the founder of pragmatism. He developed his semiotic theory independently of Saussure, from a basis in logic and phenomenology. His sign theory is more analytically powerful than Saussure's because it types the relation between sign and object, accommodating all sign types in a unified framework.
 
 Crucially for CS: Peirce's disciple Charles Morris adapted the framework into the syntax/semantics/pragmatics triad that programming language theory inherited. Peirce also developed the concept of abduction (inference to the best explanation) — a mode of reasoning that has re-emerged in AI and logic programming.

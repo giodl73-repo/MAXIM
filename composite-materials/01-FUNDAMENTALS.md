@@ -45,6 +45,8 @@ from the scale below via micromechanical and structural mechanics models.
 
 ## Rule of Mixtures (ROM) — Micromechanics Foundation
 
+For a continuous, aligned fiber composite loaded along the fibers, an equal-strain model estimates the longitudinal modulus by weighting the fiber and matrix moduli by their volume fractions [@royLance-composite-materials, p. 3].
+
 The most important micromechanical model. Predicts ply properties from fiber
 and matrix properties + volume fraction.
 

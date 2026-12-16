@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/00-OVERVIEW.md
 canonical_path: rust-interop-migration/00-OVERVIEW.md
-backsource_ids: [proof-backfill:rust-interop-migration:00-overview]
+backsource_ids: [proof-backfill:rust-interop-migration:00-overview, git-history:rust-interop-migration:00-overview]
 concepts: [rust interop, migration, boundary design, ABI, wire protocols, strangler pattern, reading paths]
 root_concepts: [rust interop migration]
 index_roles: [guide, root-concept]
@@ -70,6 +73,8 @@ the contract that survives a runtime upgrade, target change, rollback, and
 eventual removal of either side.
 
 ## The Boundary Ladder
+
+For a WebAssembly component, WIT declares the imports and exports at the boundary. Treat the host's ability to provide those imports as a compatibility requirement [@wasmWit].
 
 | Boundary | Best property | Main cost | Typical lifetime |
 |----------|---------------|-----------|------------------|

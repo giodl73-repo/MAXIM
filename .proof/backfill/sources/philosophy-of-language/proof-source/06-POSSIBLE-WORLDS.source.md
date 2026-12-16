@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-POSSIBLE-WORLDS.md or promote .proof/backfill/sources/philosophy-of-language/proof-source/06-POSSIBLE-WORLDS.source.md after review"
 proof_original: "06-POSSIBLE-WORLDS.md"
+proof_repair_command: "proof backfill 06-POSSIBLE-WORLDS.md --output-source .proof/backfill/sources/philosophy-of-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ For a TCS background: possible worlds semantics is Kripke semantics for modal lo
 ---
 
 ## Kripke Semantics for Modal Logic
+
+In standard relational semantics, necessity at a world requires truth at every world accessible from it [@phillang-sep-logic-modal].
 
 Saul Kripke developed the standard model theory for modal logic in 1959 (at age 18). A Kripke model is a triple M = ⟨W, R, V⟩.
 

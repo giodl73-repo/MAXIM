@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-LANDSCAPE-DESIGN.md or promote .proof/backfill/sources/horticulture/proof-source/09-LANDSCAPE-DESIGN.source.md after review"
 proof_original: "09-LANDSCAPE-DESIGN.md"
+proof_repair_command: "proof backfill 09-LANDSCAPE-DESIGN.md --output-source .proof/backfill/sources/horticulture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Landscape Design Principles
 
 ## The Big Picture
+
+A site analysis records existing conditions such as sun exposure and drainage so the design can place plants where they are likely to thrive [@uga-landscape-site-analysis].
 
 Landscape design is the art and science of designing outdoor space to serve human needs while working within ecological constraints. It combines aesthetics, ecology, horticulture, civil engineering, and cultural context.
 

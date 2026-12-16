@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANNALES-SCHOOL.md or promote .proof/backfill/sources/social-history/proof-source/01-ANNALES-SCHOOL.source.md after review"
 proof_original: "01-ANNALES-SCHOOL.md"
+proof_repair_command: "proof backfill 01-ANNALES-SCHOOL.md --output-source .proof/backfill/sources/social-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Annales School and Total History
 
 ## The Big Picture
+
+Marc Bloch and Lucien Febvre founded the journal that became associated with the Annales School in 1929 [@social-history-source-01].
 
 The Annales school (named for its journal, Annales d'histoire économique et sociale, founded
 1929) transformed historical practice in the 20th century more than any other single movement.

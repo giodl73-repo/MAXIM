@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-EARTH-MOTIONS.md or promote .proof/backfill/sources/astronomy/proof-source/01-EARTH-MOTIONS.source.md after review"
 proof_original: "01-EARTH-MOTIONS.md"
+proof_repair_command: "proof backfill 01-EARTH-MOTIONS.md --output-source .proof/backfill/sources/astronomy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -116,6 +119,8 @@ Every rotational anomaly traces back to one fact: **Earth is not a sphere**.
 ---
 
 ## 3. Axial Precession — The 25,772-Year Great Year
+
+Axial precession describes the changing direction of Earth’s spin axis over roughly 26,000 years. The seasonal cycle relative to perihelion also depends on the orientation of the orbit [@nasaMilankovitch].
 
 ### 3.1 The Torque Mechanism
 

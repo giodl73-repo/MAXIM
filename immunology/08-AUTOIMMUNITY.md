@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In autoimmune disease, the immune system targets the body's own cells or tissues [@disease-source-07].
+
 ```
 AUTOIMMUNITY: WHEN TOLERANCE FAILS
 =====================================

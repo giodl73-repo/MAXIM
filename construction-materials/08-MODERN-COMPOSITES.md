@@ -177,6 +177,8 @@ FRP ANISOTROPY
 
 ## FRP in Construction Applications
 
+Bridge-strengthening examples include externally bonded carbon-fiber strips for flexural strengthening and U-jackets for shear strengthening of concrete girders. The reinforcement geometry depends on the load it is intended to carry [@fhwa-bridge-strengthening, section 8.2].
+
 ### Bridge Decks (GFRP)
 
 ```

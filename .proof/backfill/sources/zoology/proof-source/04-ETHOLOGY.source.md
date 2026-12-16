@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ETHOLOGY.md or promote .proof/backfill/sources/zoology/proof-source/04-ETHOLOGY.source.md after review"
 proof_original: "04-ETHOLOGY.md"
+proof_repair_command: "proof backfill 04-ETHOLOGY.md --output-source .proof/backfill/sources/zoology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Ethology: Tinbergen's Four Questions
 
 ## The Big Picture
+
+Tinbergen distinguished questions about a behavior's mechanism, development, adaptive function, and evolutionary history [@zoology-source-04].
 
 Ethology is the biology of animal behavior — understanding behavior with the same rigor applied to anatomy or physiology. The field was formalized in the 1930s-1950s by Konrad Lorenz and Nikolaas Tinbergen (Nobel Prize 1973, shared with Karl von Frisch). Tinbergen's Four Questions remain the most powerful organizing framework for behavioral biology: they specify that any behavioral phenomenon requires four distinct, non-redundant levels of explanation.
 

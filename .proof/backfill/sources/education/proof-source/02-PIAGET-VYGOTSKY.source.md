@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PIAGET-VYGOTSKY.md or promote .proof/backfill/sources/education/proof-source/02-PIAGET-VYGOTSKY.source.md after review"
 proof_original: "02-PIAGET-VYGOTSKY.md"
+proof_repair_command: "proof backfill 02-PIAGET-VYGOTSKY.md --output-source .proof/backfill/sources/education/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -175,6 +178,8 @@ Piaget's most famous contribution: cognitive development proceeds through four u
 ---
 
 ## Vygotsky: Socio-Cultural Theory
+
+Vygotsky’s zone of proximal development describes the gap between what a learner can solve independently and what they can solve with guidance or collaboration with a more capable peer [@vygotsky-mind-in-society, p. 86].
 
 ### Historical Context
 

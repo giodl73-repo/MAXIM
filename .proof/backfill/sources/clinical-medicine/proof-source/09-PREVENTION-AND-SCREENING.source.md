@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PREVENTION-AND-SCREENING.md or promote .proof/backfill/sources/clinical-medicine/proof-source/09-PREVENTION-AND-SCREENING.source.md after review"
 proof_original: "09-PREVENTION-AND-SCREENING.md"
+proof_repair_command: "proof backfill 09-PREVENTION-AND-SCREENING.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/09-PREVENTION-AND-SCREENING.md
 canonical_path: clinical-medicine/09-PREVENTION-AND-SCREENING.md
-backsource_ids: [proof-backfill:clinical-medicine:09-prevention-and-screening]
+backsource_ids: [proof-backfill:clinical-medicine:09-prevention-and-screening, git-history:clinical-medicine:09-prevention-and-screening]
 concepts: [prevention, screening, overdiagnosis, lead-time-bias, length-time-bias, natural-frequencies, shared-decision-making]
 root_concepts: [care-architecture]
 index_roles: [guide, root-concept]
@@ -55,6 +58,8 @@ guidance changes over time and differs by country and body.*
 ---
 
 ## The Big Picture: Screening Is Testing the Well — and the Math Is Unforgiving
+
+Lead-time bias can make survival measured from diagnosis look longer even when screening does not postpone death [@clinical-medicine-source-09].
 
 The novice model is "screening finds disease early, so more is better." The expert model is
 sober: screening runs a test on **asymptomatic people at low prevalence**, where guide 03's

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/philosophy-of-science/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/philosophy-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ Philosophy of science sits at the intersection of epistemology, metaphysics, and
 ---
 
 ## Major Traditions
+
+The question of whether sciences share a distinctive method is itself contested, in part because methods vary across fields and historical periods [@philsci-sep-method].
 
 The field developed in roughly three phases:
 

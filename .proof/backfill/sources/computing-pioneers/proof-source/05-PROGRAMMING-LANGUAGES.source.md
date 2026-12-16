@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PROGRAMMING-LANGUAGES.md or promote .proof/backfill/sources/computing-pioneers/proof-source/05-PROGRAMMING-LANGUAGES.source.md after review"
 proof_original: "05-PROGRAMMING-LANGUAGES.md"
+proof_repair_command: "proof backfill 05-PROGRAMMING-LANGUAGES.md --output-source .proof/backfill/sources/computing-pioneers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: computing-pioneers/05-PROGRAMMING-LANGUAGES.md
 canonical_path: computing-pioneers/05-PROGRAMMING-LANGUAGES.md
-backsource_ids: [proof-backfill:computing-pioneers:05-programming-languages, git-history:computing-pioneers:05-programming-languages]
+backsource_ids: [proof-backfill:computing-pioneers:05-programming-languages-05, git-history:computing-pioneers:05-programming-languages-05]
 concepts: [programming, languages]
 root_concepts: [programming, languages]
 index_roles: [guide, root-concept]
@@ -34,7 +37,7 @@ FROM MACHINE CODE TO HIGH-LEVEL LANGUAGES: 1945–1980
   1945–1950: All programming in machine code or assembly.
              Programmer = electrician + mathematician.
 
-  1952 ─── HOPPER: A-0 compiler. First program that writes programs.
+  1952 ─── HOPPER: A-0, an early system for automated programming.
            Key insight: the computer can translate its own instructions.
 
   1957 ─── BACKUS et al.: Fortran I released. IBM 704.
@@ -61,6 +64,11 @@ FROM MACHINE CODE TO HIGH-LEVEL LANGUAGES: 1945–1980
 ---
 
 ## Grace Hopper (1906–1992)
+
+Hopper's A-0 helped assemble programs from existing routines. The Computer
+History Museum describes it as having features of a modern compiler,
+which is more precise than treating it as identical to later compilers
+[@chmHopperA0].
 
 ### Bio Snapshot
 
@@ -340,7 +348,7 @@ PASCAL'S DESIGN PRINCIPLES
 
 | Figure | Life | Language(s) | Year | Key Innovation |
 |--------|------|-------------|------|---------------|
-| Hopper | 1906–1992 | FLOW-MATIC, COBOL; A-0 compiler | 1952–1960 | First compiler; English-like business language |
+| Hopper | 1906–1992 | FLOW-MATIC, COBOL; A-0 | 1952–1960 | Early automated programming and English-like business languages |
 | Backus | 1924–2007 | Fortran, ALGOL; BNF | 1957–1960 | First practical compiled language; formal grammar notation |
 | McCarthy | 1927–2011 | Lisp | 1958–1960 | Recursion, GC, first-class functions, homoiconicity |
 | Wirth | 1934–2024 | Pascal, Modula-2, Oberon | 1970–1988 | Structured programming in language design; minimalism |
@@ -351,7 +359,7 @@ PASCAL'S DESIGN PRINCIPLES
 
 | Concept | Figure |
 |---------|--------|
-| First compiler | Hopper (A-0, 1952) |
+| Early compiler work | Hopper (A-0, 1952) |
 | English-like programming language | Hopper (FLOW-MATIC, COBOL) |
 | COBOL / business data processing | Hopper |
 | First practical compiled language | Backus (Fortran, 1957) |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-GROWTH-THEORY.md or promote .proof/backfill/sources/development-studies/proof-source/02-GROWTH-THEORY.source.md after review"
 proof_original: "02-GROWTH-THEORY.md"
+proof_repair_command: "proof backfill 02-GROWTH-THEORY.md --output-source .proof/backfill/sources/development-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -102,6 +105,8 @@ HARROD INSTABILITY:
 ---
 
 ## 2. The Solow Model (1956)
+
+Solow’s 1956 model allows the capital-to-labor ratio to vary, relaxing the fixed-proportions assumption in the model he critiques [@solow-growth-1956].
 
 Robert Solow's model (*A Contribution to the Theory of Economic Growth*, QJE 1956) introduced two crucial changes from Harrod-Domar:
 1. **Diminishing returns** to capital: v is not constant, it rises as capital accumulates

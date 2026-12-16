@@ -148,6 +148,8 @@ LANGUAGES RANKED BY COLD START SPEED:
 
 ## Durable Functions
 
+The Durable Functions runtime replays orchestrator code to reconstruct workflow state. External calls belong in activity functions because replay can otherwise repeat I/O or produce different results [@azure-durable-replay].
+
 Durable Functions is a stateful workflow extension on top of Azure Functions. It uses the Task Hub (Azure Storage) to persist orchestration state.
 
 ### Core Patterns

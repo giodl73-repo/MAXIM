@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-QUARTZ-REVOLUTION.md or promote .proof/backfill/sources/watchmaking/proof-source/07-QUARTZ-REVOLUTION.source.md after review"
 proof_original: "07-QUARTZ-REVOLUTION.md"
+proof_repair_command: "proof backfill 07-QUARTZ-REVOLUTION.md --output-source .proof/backfill/sources/watchmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -25,6 +28,8 @@ updated: null
 ---
 # Watchmaking — 07 The Quartz Revolution
 ## Piezoelectric Oscillation, 32,768 Hz, the Swiss Crisis, and the Swatch Response
+
+Seiko brought the Quartz Astron 35 SQ, the first commercially available quartz wristwatch, to market in 1969 [@watchmaking-source-07].
 
 ---
 

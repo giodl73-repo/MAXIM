@@ -108,14 +108,16 @@ rows twice during page splits. Use only for rough monitoring counts.
 
 ### READ COMMITTED — the default almost everywhere
 
-You only ever read **committed** data, but the read snapshot is taken **per statement**, not per
-transaction. So within one transaction, two identical SELECTs can return different results
-(non-repeatable read) and different row sets (phantom). This is the default in **PostgreSQL,
-Oracle, and SQL Server**.
+In PostgreSQL 18, a plain SELECT at the default Read Committed level sees data
+committed before that statement began, along with the transaction's own
+earlier writes. A later statement can see a newer set of committed rows.
+Read Committed is an isolation contract whose implementation varies by engine.
+[@postgres18Isolation, §13.2.1]
 
 ```
    READ COMMITTED, MVCC flavor (Postgres / Oracle / SQL Server RCSI):
-   each STATEMENT gets a fresh snapshot of committed data; readers never block.
+   each plain SELECT gets a fresh snapshot; explicit locks and conflicting
+   updates follow separate rules.
 
    READ COMMITTED, lock flavor (classic SQL Server):
    short shared locks held only during the read, released immediately -> readers block writers

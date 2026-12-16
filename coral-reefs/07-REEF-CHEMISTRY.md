@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+As seawater absorbs carbon dioxide, pH falls and carbonate ions become less available for organisms that build calcium carbonate structures [@noaa-chemistry-acidification].
+
 Ocean acidification is the second great chemical threat to coral reefs (after thermal bleaching). It operates through a different mechanism — not heat but dissolution chemistry — and on a longer timescale. Understanding it requires the CO₂ equilibrium system: a set of coupled reactions that determine whether calcium carbonate precipitates or dissolves, and whether corals can build their skeletons at all.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-NANOFABRICATION.md or promote .proof/backfill/sources/nanotechnology/proof-source/02-NANOFABRICATION.source.md after review"
 proof_original: "02-NANOFABRICATION.md"
+proof_repair_command: "proof backfill 02-NANOFABRICATION.md --output-source .proof/backfill/sources/nanotechnology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Nanofabrication: Top-Down Lithography and Bottom-Up Deposition
 
 ## The Big Picture
+
+Photolithography transfers a pattern from a mask to a photosensitive layer on a wafer using light and projection optics [@nanotechnology-source-03].
 
 Nanofabrication is the set of processes that create structures at 1-100 nm. Top-down
 methods start with bulk material and remove or pattern it. Bottom-up methods build

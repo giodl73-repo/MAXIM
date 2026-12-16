@@ -30,7 +30,7 @@ updated: null
 | PROOF classification | `literal_markdown` |
 | PROOF confidence | `high` |
 | Round trip | `passed` |
-| Structured extraction | `1` markdown tables, `10` visual/block candidates |
+| Structured extraction | `1` markdown tables, `9` visual/block candidates |
 | Git provenance | `b634ee58`, `7a371623`, `5e20ef91`, `c3d7a740`, `617a3f37` |
 
 ## Custody note

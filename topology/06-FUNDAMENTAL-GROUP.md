@@ -49,6 +49,8 @@ updated: null
 
 ## Loops and Homotopy
 
+The fundamental group identifies loops by homotopies that hold the basepoint fixed throughout. The group operation comes from concatenating loops [@hatcherAlgebraicTopology, §1.1].
+
 ```
 LOOP at x₀ ∈ X:
   γ: [0,1] → X continuous with γ(0) = γ(1) = x₀.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ECOLOGY-FORAGING.md or promote .proof/backfill/sources/ornithology/proof-source/07-ECOLOGY-FORAGING.source.md after review"
 proof_original: "07-ECOLOGY-FORAGING.md"
+proof_repair_command: "proof backfill 07-ECOLOGY-FORAGING.md --output-source .proof/backfill/sources/ornithology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -143,6 +146,11 @@ GROUND FORAGERS:
 ---
 
 ## MacArthur's Warbler Study: Resource Partitioning
+
+MacArthur compared where and how several warbler species foraged in
+northeastern coniferous forests. Differences in foraging position and
+behavior supported a resource-partitioning interpretation in those study
+sites [@macarthur1958Warblers].
 
 ```
 MACARTHUR'S WARBLER STUDY (1958)

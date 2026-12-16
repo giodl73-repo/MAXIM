@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/neuroscience/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/neuroscience/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Neuroscience — Brain Architecture Overview
 
 ## The Big Picture
+
+Neural circuits link cells within and across brain regions, allowing signals to travel between them [@neuroscience-wave-00].
 
 ```
     NEUROSCIENCE LANDSCAPE — LEVELS WITH CROSS-LEVEL CAUSAL FLOW
@@ -65,6 +70,8 @@ updated: null
 ---
 
 ## Brain Anatomy Hierarchy
+
+The cerebellum contributes to coordination of movement and balance [@neuro-iqwig-brain].
 
 ```
     CENTRAL NERVOUS SYSTEM

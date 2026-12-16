@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-GLOBAL-GOVERNANCE.md or promote .proof/backfill/sources/international-relations/proof-source/07-GLOBAL-GOVERNANCE.source.md after review"
 proof_original: "07-GLOBAL-GOVERNANCE.md"
+proof_repair_command: "proof backfill 07-GLOBAL-GOVERNANCE.md --output-source .proof/backfill/sources/international-relations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ GLOBAL GOVERNANCE — THE LANDSCAPE
 ---
 
 ## G7 and G20: Informal Governance
+
+The G20 is an informal forum for international economic cooperation [@ir-italy-g20].
 
 The G7 (Group of Seven) and G20 are "club" governance mechanisms — not treaty-based organizations but recurring summits of major economies.
 

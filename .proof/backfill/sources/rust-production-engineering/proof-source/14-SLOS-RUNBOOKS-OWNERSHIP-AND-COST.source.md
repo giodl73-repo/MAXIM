@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-SLOS-RUNBOOKS-OWNERSHIP-AND-COST.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/14-SLOS-RUNBOOKS-OWNERSHIP-AND-COST.source.md after review"
 proof_original: "14-SLOS-RUNBOOKS-OWNERSHIP-AND-COST.md"
+proof_repair_command: "proof backfill 14-SLOS-RUNBOOKS-OWNERSHIP-AND-COST.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/14-SLOS-RUNBOOKS-OWNERSHIP-AND-COST.md
 canonical_path: rust-production-engineering/14-SLOS-RUNBOOKS-OWNERSHIP-AND-COST.md
-backsource_ids: [proof-backfill:rust-production-engineering:14-slos-runbooks-ownership-cost]
+backsource_ids: [proof-backfill:rust-production-engineering:14-slos-runbooks-ownership-cost, git-history:rust-production-engineering:14-slos-runbooks-ownership-cost]
 concepts: [slos, slis, error budgets, runbooks, ownership, on-call, cost, unit economics]
 root_concepts: [service reliability]
 index_roles: [guide]
@@ -93,6 +96,8 @@ systems need windowing, late data, low-volume statistics, multiple thresholds,
 and policy for missing telemetry.
 
 ## Burn-Rate Alerts
+
+Burn rate measures error budget consumption relative to the rate that would exhaust the budget over the SLO window. Use both short and long windows to detect sustained excessive burn while dropping alerts promptly after recovery [@sreAlertingSlos].
 
 An error budget converts objective breach into a rate. Fast-burn alerts detect
 severe failures over short and longer confirmation windows; slow-burn alerts

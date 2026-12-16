@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-DATABASES-FILES-SCHEMAS-AND-DATA-FORMATS.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/10-DATABASES-FILES-SCHEMAS-AND-DATA-FORMATS.source.md after review"
 proof_original: "10-DATABASES-FILES-SCHEMAS-AND-DATA-FORMATS.md"
+proof_repair_command: "proof backfill 10-DATABASES-FILES-SCHEMAS-AND-DATA-FORMATS.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/10-DATABASES-FILES-SCHEMAS-AND-DATA-FORMATS.md
 canonical_path: rust-interop-migration/10-DATABASES-FILES-SCHEMAS-AND-DATA-FORMATS.md
-backsource_ids: [proof-backfill:rust-interop-migration:10-databases-files-schemas-data-formats]
+backsource_ids: [proof-backfill:rust-interop-migration:10-databases-files-schemas-data-formats, git-history:rust-interop-migration:10-databases-files-schemas-data-formats]
 concepts: [database migration, schema evolution, file format, serialization, protobuf, Arrow, Parquet, expand contract, data compatibility]
 root_concepts: [data boundary]
 index_roles: [guide, root-concept]
@@ -71,6 +74,8 @@ compatibility policy. Rust enum/layout evolution and serializer configuration
 can otherwise become accidental storage ABI.
 
 ## Expand, Migrate, Contract
+
+Add the new form while keeping the old form usable, migrate its consumers, and remove the old form after migration. Apply those phases separately when old consumers and new writers may overlap [@fowlerParallelChange].
 
 ```
   phase 1 EXPAND

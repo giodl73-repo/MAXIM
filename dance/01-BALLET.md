@@ -48,6 +48,8 @@ Ballet is a codified theatrical dance system developed over 500 years into one o
 
 ## Historical Development
 
+Louis XIV founded the Académie royale de danse by letters patent in March 1661. The Bibliothèque nationale de France describes the academy as part of the institutional development of professional dance in France [@bnf-louis-xiv-dance, p. 12].
+
 ### Phase 1: Court Origins (1489-1700)
 
 ```

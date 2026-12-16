@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Sound speed in seawater varies with temperature, salinity, and pressure. A
+depth profile with a speed minimum can form a channel that guides sound over
+long distances [@dositsSoundSpeed].
+
 Sound is the dominant information-carrying wave in the ocean. EM waves attenuate within
 meters in seawater; sound can travel thousands of kilometers. This makes acoustics the
 foundation of underwater navigation, detection, communication, and sensing.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PORTUGUESE.md or promote .proof/backfill/sources/world-languages/proof-source/03-PORTUGUESE.source.md after review"
 proof_original: "03-PORTUGUESE.md"
+proof_repair_command: "proof backfill 03-PORTUGUESE.md --output-source .proof/backfill/sources/world-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Portuguese — Language Reference
 
 ## Profile at a Glance
+
+Portuguese is an official language in Portugal, Brazil, Angola, and Mozambique, among other countries [@world-languages-source-03].
 
 ```
 +--------------------------------------------------------------------+

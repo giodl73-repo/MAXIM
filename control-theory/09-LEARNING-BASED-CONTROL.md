@@ -117,6 +117,8 @@ SAC (Soft Actor-Critic):
 
 ## 2. Model-Based RL
 
+Dyna illustrates how a learned model can complement experience from the real environment. The model generates simulated transitions for planning while real transitions update both the learned model and the value estimates [@sutton-barto-reinforcement, section 8.2].
+
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │  MODEL-FREE RL:  x_t → [env] → r_t, x_{t+1}   (black box)       │

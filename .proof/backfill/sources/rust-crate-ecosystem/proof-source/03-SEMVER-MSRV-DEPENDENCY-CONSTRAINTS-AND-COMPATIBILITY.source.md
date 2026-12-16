@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SEMVER-MSRV-DEPENDENCY-CONSTRAINTS-AND-COMPATIBILITY.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/03-SEMVER-MSRV-DEPENDENCY-CONSTRAINTS-AND-COMPATIBILITY.source.md after review"
 proof_original: "03-SEMVER-MSRV-DEPENDENCY-CONSTRAINTS-AND-COMPATIBILITY.md"
+proof_repair_command: "proof backfill 03-SEMVER-MSRV-DEPENDENCY-CONSTRAINTS-AND-COMPATIBILITY.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/03-SEMVER-MSRV-DEPENDENCY-CONSTRAINTS-AND-COMPATIBILITY.md
 canonical_path: rust-crate-ecosystem/03-SEMVER-MSRV-DEPENDENCY-CONSTRAINTS-AND-COMPATIBILITY.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:03-semver-msrv-constraints-compatibility]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:03-semver-msrv-constraints-compatibility, git-history:rust-crate-ecosystem:03-semver-msrv-constraints-compatibility]
 concepts: [cargo semver, MSRV, rust-version, dependency constraints, compatibility]
 root_concepts: [cargo compatibility]
 index_roles: [guide, root-concept]
@@ -54,6 +57,8 @@ contract, and the lockfile as one selected graph. None substitutes for the
 others.
 
 ## Cargo Version Requirements
+
+A plain Cargo version such as `1.2.3` uses a caret requirement. To request only that version, use `=1.2.3` [@cargoSpecifyingDeps].
 
 Cargo's default plain requirement uses caret semantics.
 

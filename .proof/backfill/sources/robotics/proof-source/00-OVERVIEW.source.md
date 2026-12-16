@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/robotics/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/robotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Robotics — Landscape Overview
 
 ## The Big Picture
+
+In mobile robotics, sensing, localization, planning, and control address different parts of autonomous navigation [@robotics-source-00].
 
 Robotics is a systems integration discipline. A robot is a closed-loop cyber-physical system:
 sense → plan → act, continuously. Every subsystem maps to a well-defined engineering domain.

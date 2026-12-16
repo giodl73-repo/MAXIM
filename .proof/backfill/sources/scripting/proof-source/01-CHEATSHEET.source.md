@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CHEATSHEET.md or promote .proof/backfill/sources/scripting/proof-source/01-CHEATSHEET.source.md after review"
 proof_original: "01-CHEATSHEET.md"
+proof_repair_command: "proof backfill 01-CHEATSHEET.md --output-source .proof/backfill/sources/scripting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -75,6 +78,8 @@ SCRIPTING TOOL LANDSCAPE — TWO-AXIS MAP
 ---
 
 ## Task → Tool Decision Table
+
+A shell pipeline connects one command's standard output to the next command's standard input [@scripting-source-01].
 
 | I need to... | Reach for | Why |
 |---|---|---|

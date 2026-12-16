@@ -59,6 +59,8 @@ OWNERSHIP SPECTRUM:
 
 ## The CISA 16 Sectors in Detail
 
+The U.S. federal framework identifies 16 critical infrastructure sectors, including energy, communications, transportation, and water and wastewater systems [@cisa-critical-infrastructure-sectors].
+
 ### Lifeline Sectors (Tier 1)
 
 ```

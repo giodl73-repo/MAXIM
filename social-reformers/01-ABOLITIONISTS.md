@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Frederick Douglass spoke at abolitionist meetings and published his first autobiography in 1845 [@social-reformers-source-01].
+
 ```
   THE ABOLITION CAMPAIGNS: TWO PATHS, DIFFERENT TIMELINES
   =========================================================

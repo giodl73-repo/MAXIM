@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MICROBIOME.md or promote .proof/backfill/sources/microbiology/proof-source/04-MICROBIOME.source.md after review"
 proof_original: "04-MICROBIOME.md"
+proof_repair_command: "proof backfill 04-MICROBIOME.md --output-source .proof/backfill/sources/microbiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Human Microbiome
 
 ## The Big Picture
+
+The Human Microbiome Project characterized microbial communities at several sites in healthy people, including the skin, mouth, and gastrointestinal tract [@microbiology-source-04].
 
 ```
 THE HUMAN MICROBIOME: SCALE AND COMPOSITION

@@ -50,6 +50,8 @@ KEY DIFFERENCE:
 
 ## Solar PV: From Photon to Grid
 
+Photovoltaic cells convert sunlight directly into electricity. Wind turbines instead use moving air to turn a generator [@eia-electricity-generation].
+
 ### The Photovoltaic Effect
 
 A p-n semiconductor junction (typically silicon) absorbs photons. A photon with energy > bandgap (1.1 eV for silicon) promotes an electron from valence to conduction band, leaving a hole. The p-n junction's built-in electric field separates these charge carriers before they recombine — electron flows through external circuit to n-side, hole flows to p-side. This is the photocurrent.

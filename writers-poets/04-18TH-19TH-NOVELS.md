@@ -21,6 +21,8 @@ updated: null
 
 ## The Novel Becomes Dominant
 
+Jane Austen revised an earlier manuscript titled *First Impressions* before publishing it as *Pride and Prejudice* in 1813 [@writers-poets-source-04].
+
 The 18th century produces the English novel as a recognizable form. The 19th century sees the novel become the dominant literary form across Europe, with a scale and social ambition it has never quite matched since.
 
 ```

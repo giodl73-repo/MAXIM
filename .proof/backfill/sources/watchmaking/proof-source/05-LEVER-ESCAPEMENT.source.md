@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-LEVER-ESCAPEMENT.md or promote .proof/backfill/sources/watchmaking/proof-source/05-LEVER-ESCAPEMENT.source.md after review"
 proof_original: "05-LEVER-ESCAPEMENT.md"
+proof_repair_command: "proof backfill 05-LEVER-ESCAPEMENT.md --output-source .proof/backfill/sources/watchmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -25,6 +28,8 @@ updated: null
 ---
 # Watchmaking — 05 The Lever Escapement
 ## Thomas Mudge's 1759 Invention — The Escapement That Conquered the Wristwatch
+
+Thomas Mudge developed the lever escapement in the eighteenth century, and a watch associated with Queen Charlotte was an early example [@watchmaking-source-05].
 
 ---
 

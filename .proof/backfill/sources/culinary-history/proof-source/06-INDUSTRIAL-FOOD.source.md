@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-INDUSTRIAL-FOOD.md or promote .proof/backfill/sources/culinary-history/proof-source/06-INDUSTRIAL-FOOD.source.md after review"
 proof_original: "06-INDUSTRIAL-FOOD.md"
+proof_repair_command: "proof backfill 06-INDUSTRIAL-FOOD.md --output-source .proof/backfill/sources/culinary-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ INDUSTRIAL FOOD TIMELINE
 ---
 
 ## Canning: The Napoleonic Prize
+
+In 1810 Nicolas Appert published his method for preserving animal and plant foods. The first edition is cataloged by the Wellcome Collection [@appert-art-preserving].
 
 ### Nicolas Appert (1749–1841)
 

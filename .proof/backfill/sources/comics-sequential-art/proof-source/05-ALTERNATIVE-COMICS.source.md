@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ALTERNATIVE-COMICS.md or promote .proof/backfill/sources/comics-sequential-art/proof-source/05-ALTERNATIVE-COMICS.source.md after review"
 proof_original: "05-ALTERNATIVE-COMICS.md"
+proof_repair_command: "proof backfill 05-ALTERNATIVE-COMICS.md --output-source .proof/backfill/sources/comics-sequential-art/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -105,6 +108,8 @@ R. CRUMB (b. 1943)
 ---
 
 ## Feminist Underground Comics
+
+Michigan State University Libraries catalogs *Wimmen’s Comix* as a women’s underground anthology that began publication in 1972. Its index identifies contributors and stories by issue [@msu-wimmens-comix, Wimmen’s Comix].
 
 ```
 IT AIN'T ME BABE (1970)

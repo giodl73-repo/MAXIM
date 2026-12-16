@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-FASHION-THEORY.md or promote .proof/backfill/sources/fashion/proof-source/08-FASHION-THEORY.source.md after review"
 proof_original: "08-FASHION-THEORY.md"
+proof_repair_command: "proof backfill 08-FASHION-THEORY.md --output-source .proof/backfill/sources/fashion/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -117,6 +120,8 @@ BOURDIEU'S "DISTINCTION" (1979)
 ---
 
 ## The Sociological Frame: Simmel and Barthes
+
+Simmel describes fashion as satisfying two social impulses: imitation lets people take part in a group, while changes in style distinguish groups and periods [@simmel-fashion].
 
 ### Georg Simmel: Fashion as Imitation and Differentiation (1904)
 

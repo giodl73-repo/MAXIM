@@ -58,6 +58,8 @@ lockfile as its compatibility contract.
 
 ## Locked, Offline, and Frozen
 
+`--locked` requires Cargo to preserve the lockfile. `--offline` prevents network access. `--frozen` applies both restrictions [@cargoBuildCommand].
+
 | Flag | Meaning |
 |------|---------|
 | `--locked` | Fail if Cargo would change `Cargo.lock` |

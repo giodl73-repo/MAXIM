@@ -4,7 +4,7 @@
   "registry_id": "maxim-archaeology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.archaeology.source-corpus.pebble",
+      "id": "maxim.archaeology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-archaeology-source-corpus",
+          "to": "maxim.archaeology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-source-corpus.json",
             "module": "archaeology",
+            "guide": "archaeology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.archaeology.field-methods.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "archaeology",
+            "guide": "archaeology/01-FIELD-METHODS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.archaeology.dating-methods.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "archaeology",
+            "guide": "archaeology/02-DATING-METHODS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.archaeology.material-analysis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "archaeology",
+            "guide": "archaeology/03-MATERIAL-ANALYSIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.archaeology.prehistory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "archaeology",
+            "guide": "archaeology/04-PREHISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.archaeology.ancient-civilizations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "archaeology",
+            "guide": "archaeology/05-ANCIENT-CIVILIZATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.archaeology.classical-archaeology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "archaeology",
+            "guide": "archaeology/06-CLASSICAL-ARCHAEOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.archaeology.medieval-archaeology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "archaeology",
+            "guide": "archaeology/07-MEDIEVAL-ARCHAEOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.archaeology.historical-archaeology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "archaeology",
+            "guide": "archaeology/08-HISTORICAL-ARCHAEOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.archaeology.archaeological-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "archaeology",
+            "guide": "archaeology/09-ARCHAEOLOGICAL-THEORY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "archaeology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.source-corpus.pebble",
+          "to": "maxim.archaeology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "archaeology",
             "guide": "archaeology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.archaeology.overview.pebble",
+      "id": "maxim.archaeology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.overview.view",
+          "to": "maxim.archaeology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "archaeology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.archaeology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-overview.json",
-            "module": "archaeology",
+            "guide": "archaeology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-archaeology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.source-corpus.pebble",
+          "to": "maxim.archaeology.field-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "archaeology",
             "guide": "archaeology/01-FIELD-METHODS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.archaeology.field-methods.pebble",
+      "id": "maxim.archaeology.field-methods.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.field-methods.view",
+          "to": "maxim.archaeology.field-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "archaeology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.archaeology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-field-methods.json",
-            "module": "archaeology",
+            "guide": "archaeology/01-FIELD-METHODS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-archaeology-field-methods.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.source-corpus.pebble",
+          "to": "maxim.archaeology.dating-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "archaeology",
             "guide": "archaeology/02-DATING-METHODS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.archaeology.dating-methods.pebble",
+      "id": "maxim.archaeology.dating-methods.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.dating-methods.view",
+          "to": "maxim.archaeology.dating-methods.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "archaeology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.archaeology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-dating-methods.json",
-            "module": "archaeology",
+            "guide": "archaeology/02-DATING-METHODS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-archaeology-dating-methods.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.source-corpus.pebble",
+          "to": "maxim.archaeology.material-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "archaeology",
             "guide": "archaeology/03-MATERIAL-ANALYSIS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.archaeology.material-analysis.pebble",
+      "id": "maxim.archaeology.material-analysis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.material-analysis.view",
+          "to": "maxim.archaeology.material-analysis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "archaeology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.archaeology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-material-analysis.json",
-            "module": "archaeology",
+            "guide": "archaeology/03-MATERIAL-ANALYSIS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-archaeology-material-analysis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.source-corpus.pebble",
+          "to": "maxim.archaeology.prehistory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "archaeology",
             "guide": "archaeology/04-PREHISTORY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.archaeology.prehistory.pebble",
+      "id": "maxim.archaeology.prehistory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.prehistory.view",
+          "to": "maxim.archaeology.prehistory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "archaeology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.archaeology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-prehistory.json",
-            "module": "archaeology",
+            "guide": "archaeology/04-PREHISTORY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-archaeology-prehistory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.source-corpus.pebble",
+          "to": "maxim.archaeology.ancient-civilizations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "archaeology",
             "guide": "archaeology/05-ANCIENT-CIVILIZATIONS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.archaeology.ancient-civilizations.pebble",
+      "id": "maxim.archaeology.ancient-civilizations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.ancient-civilizations.view",
+          "to": "maxim.archaeology.ancient-civilizations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "archaeology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.archaeology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-ancient-civilizations.json",
-            "module": "archaeology",
+            "guide": "archaeology/05-ANCIENT-CIVILIZATIONS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-archaeology-ancient-civilizations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.source-corpus.pebble",
+          "to": "maxim.archaeology.classical-archaeology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "archaeology",
             "guide": "archaeology/06-CLASSICAL-ARCHAEOLOGY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.archaeology.classical-archaeology.pebble",
+      "id": "maxim.archaeology.classical-archaeology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.classical-archaeology.view",
+          "to": "maxim.archaeology.classical-archaeology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "archaeology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.archaeology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-classical-archaeology.json",
-            "module": "archaeology",
+            "guide": "archaeology/06-CLASSICAL-ARCHAEOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-archaeology-classical-archaeology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.source-corpus.pebble",
+          "to": "maxim.archaeology.medieval-archaeology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "archaeology",
             "guide": "archaeology/07-MEDIEVAL-ARCHAEOLOGY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.archaeology.medieval-archaeology.pebble",
+      "id": "maxim.archaeology.medieval-archaeology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.medieval-archaeology.view",
+          "to": "maxim.archaeology.medieval-archaeology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "archaeology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.archaeology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-medieval-archaeology.json",
-            "module": "archaeology",
+            "guide": "archaeology/07-MEDIEVAL-ARCHAEOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-archaeology-medieval-archaeology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.source-corpus.pebble",
+          "to": "maxim.archaeology.historical-archaeology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "archaeology",
             "guide": "archaeology/08-HISTORICAL-ARCHAEOLOGY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.archaeology.historical-archaeology.pebble",
+      "id": "maxim.archaeology.historical-archaeology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.historical-archaeology.view",
+          "to": "maxim.archaeology.historical-archaeology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "archaeology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.archaeology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-historical-archaeology.json",
-            "module": "archaeology",
+            "guide": "archaeology/08-HISTORICAL-ARCHAEOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-archaeology-historical-archaeology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.source-corpus.pebble",
+          "to": "maxim.archaeology.archaeological-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "archaeology",
             "guide": "archaeology/09-ARCHAEOLOGICAL-THEORY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.archaeology.archaeological-theory.pebble",
+      "id": "maxim.archaeology.archaeological-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.archaeology.archaeological-theory.view",
+          "to": "maxim.archaeology.archaeological-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "archaeology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.archaeology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-archaeology-archaeological-theory.json",
-            "module": "archaeology",
+            "guide": "archaeology/09-ARCHAEOLOGICAL-THEORY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-archaeology-archaeological-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

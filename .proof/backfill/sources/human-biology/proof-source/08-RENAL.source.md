@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-RENAL.md or promote .proof/backfill/sources/human-biology/proof-source/08-RENAL.source.md after review"
 proof_original: "08-RENAL.md"
+proof_repair_command: "proof backfill 08-RENAL.md --output-source .proof/backfill/sources/human-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Renal System
 
 ## The Big Picture
+
+After filtration, the nephron returns most filtered water and many solutes to the bloodstream through tubular reabsorption [@openstax-ap-25-6-tubular-reabsorption].
 
 ```
 KIDNEYS: two ~150g organs sitting retroperitoneally at T12–L3

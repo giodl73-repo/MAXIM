@@ -55,6 +55,8 @@ Political economy of media asks: who owns media, what are the economic imperativ
 
 ## Ownership Structure and Concentration
 
+UNESCO treats ownership concentration as one consideration when assessing media pluralism [@media-unesco-pluralism].
+
 ### Historical Consolidation
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## Tanning Chemistry, Leather Grades, Craft Roles — From Hide to Finished Goods
 
+Mineral tanning can stabilize hide by forming crosslinks in its collagen [@leather-cci-tannins].
+
 ## The Big Picture: The Transformation
 
 ```

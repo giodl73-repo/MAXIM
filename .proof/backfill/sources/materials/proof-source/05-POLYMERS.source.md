@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-POLYMERS.md or promote .proof/backfill/sources/materials/proof-source/05-POLYMERS.source.md after review"
 proof_original: "05-POLYMERS.md"
+proof_repair_command: "proof backfill 05-POLYMERS.md --output-source .proof/backfill/sources/materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -49,6 +52,8 @@ updated: null
 ---
 
 ## Chain Architecture
+
+IUPAC defines a branched polymer as one composed of branched macromolecules [@mat-iupac-branch].
 
 ### Repeat Units and Molecular Weight
 

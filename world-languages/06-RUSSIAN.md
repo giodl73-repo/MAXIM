@@ -21,6 +21,8 @@ updated: null
 
 ## Profile at a Glance
 
+Russian belongs to the East Slavic branch of Indo-European [@world-languages-source-06].
+
 ```
 +--------------------------------------------------------------------+
 | RUSSIAN (Русский)                                                  |

@@ -53,6 +53,8 @@ updated: null
 
 ## Attractor Networks: Hopfield as Ising Model
 
+In the original Hopfield model, asynchronous updates with symmetric couplings move the system toward a stable state that can represent a stored pattern [@neuro-hopfield-1982].
+
 ### Hopfield Network
 
 Hopfield (1982) showed that recurrent neural networks are equivalent to spin glasses.

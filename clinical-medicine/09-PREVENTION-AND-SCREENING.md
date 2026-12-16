@@ -50,6 +50,8 @@ guidance changes over time and differs by country and body.*
 
 ## The Big Picture: Screening Is Testing the Well — and the Math Is Unforgiving
 
+Lead-time bias can make survival measured from diagnosis look longer even when screening does not postpone death [@clinical-medicine-source-09].
+
 The novice model is "screening finds disease early, so more is better." The expert model is
 sober: screening runs a test on **asymptomatic people at low prevalence**, where guide 03's
 arithmetic guarantees a large false-positive share; it can **overdiagnose** disease that would

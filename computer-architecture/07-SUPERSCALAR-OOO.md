@@ -48,6 +48,8 @@ A pipelined in-order processor approaches 1 IPC (instruction per cycle). But sta
 
 ## Tomasulo's Algorithm
 
+The IBM System/360 Model 91 tracks pending floating-point operands with tags. A waiting reservation station can capture a matching result from the common data bus when the producing unit completes [@tomasulo1967-arithmetic].
+
 Robert Tomasulo described the out-of-order execution algorithm in 1967 for the IBM 360/91 floating-point unit. It is the basis for all modern OOO engines.
 
 ### Core Concepts

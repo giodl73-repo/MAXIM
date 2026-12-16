@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-LAYOUT-READABILITY.md or promote .proof/backfill/sources/typography/proof-source/08-LAYOUT-READABILITY.source.md after review"
 proof_original: "08-LAYOUT-READABILITY.md"
+proof_repair_command: "proof backfill 08-LAYOUT-READABILITY.md --output-source .proof/backfill/sources/typography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -104,6 +107,8 @@ PASSWORD FIELD EXAMPLE:
 ---
 
 ## Measure: The Most Important Layout Parameter
+
+Distinguish print layout heuristics from accessible web presentation. At Level AAA, WCAG 2.2 criterion 1.4.8 calls for a way to limit blocks of text to 80 characters or glyphs per line, or 40 for CJK [@wcagVisualPresentation].
 
 The **measure** is the line length — the horizontal width of a column of text. It is the single most consequential typographic layout decision.
 

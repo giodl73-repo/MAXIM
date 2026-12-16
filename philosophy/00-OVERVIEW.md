@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: The Philosophy Map
 
+Metaphilosophy examines the aims, methods, and limits of philosophy itself [@phil-iep-metaphilosophy].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                         PHILOSOPHY                                       │

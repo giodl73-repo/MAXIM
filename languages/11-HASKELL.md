@@ -25,6 +25,8 @@ updated: null
 
 ## Type System Snapshot
 
+The Haskell 2010 report describes Haskell as a purely functional language with non-strict semantics [@languages-haskell-report].
+
 | Axis | Haskell |
 |------|---------|
 | Binding | Early (static) + typeclass dictionary dispatch |

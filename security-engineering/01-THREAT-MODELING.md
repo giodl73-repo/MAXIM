@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Threat modeling gives teams a way to agree on what they are protecting, identify what could go wrong, and assess whether their mitigations address those risks [@security-engineering-source-01].
+
 Threat modeling is the structured process of identifying, enumerating, and prioritizing threats to a system. Done at design time, it surfaces the threats you need to address before they become vulnerabilities in production.
 
 ```

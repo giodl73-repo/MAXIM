@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Adaptive immune memory allows a faster response to a previously encountered antigen [@immunology-source-02].
+
 ```
 ADAPTIVE IMMUNITY: LEARNED, SPECIFIC, REMEMBERED
 =================================================

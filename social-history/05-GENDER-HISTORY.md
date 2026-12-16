@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Joan W. Scott uses gender as a category for analyzing both social relationships and the expression of power [@social-history-source-05].
+
 Gender history emerged from women's history in the 1970s and evolved into a broader analytical
 approach. Joan Scott's 1986 essay "Gender: A Useful Category of Historical Analysis" marked the
 theoretical turning point: gender is not just about women but is a fundamental organizing category

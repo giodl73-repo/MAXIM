@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-BIOLUMINESCENCE.md or promote .proof/backfill/sources/marine-biology/proof-source/07-BIOLUMINESCENCE.source.md after review"
 proof_original: "07-BIOLUMINESCENCE.md"
+proof_repair_command: "proof backfill 07-BIOLUMINESCENCE.md --output-source .proof/backfill/sources/marine-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -77,6 +80,8 @@ TERRESTRIAL (rare):
 ---
 
 ## Chemistry: The Luciferin-Luciferase Reaction
+
+In many bioluminescent organisms, a luciferase catalyzes a reaction involving luciferin that produces light [@marbio-noaa-light].
 
 Bioluminescence always requires the same basic components despite independent evolution:
 

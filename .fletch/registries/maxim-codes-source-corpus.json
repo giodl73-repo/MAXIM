@@ -4,7 +4,7 @@
   "registry_id": "maxim-codes-source-corpus",
   "fletches": [
     {
-      "id": "maxim.codes.source-corpus.pebble",
+      "id": "maxim.codes.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-codes-source-corpus",
+          "to": "maxim.codes.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-codes-source-corpus.json",
             "module": "codes",
+            "guide": "codes/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.codes.morse.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "codes",
+            "guide": "codes/01-MORSE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.codes.braille.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "codes",
+            "guide": "codes/02-BRAILLE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.codes.semaphore.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "codes",
+            "guide": "codes/03-SEMAPHORE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.codes.signal-flags.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "codes",
+            "guide": "codes/04-SIGNAL-FLAGS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.codes.nato-phonetic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "codes",
+            "guide": "codes/05-NATO-PHONETIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.codes.fingerspelling-sign.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "codes",
+            "guide": "codes/06-FINGERSPELLING-SIGN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.codes.musical-notation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "codes",
+            "guide": "codes/07-MUSICAL-NOTATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.codes.historical-ciphers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "codes",
+            "guide": "codes/08-HISTORICAL-CIPHERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.codes.modern-codes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "codes",
+            "guide": "codes/09-MODERN-CODES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "codes",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.source-corpus.pebble",
+          "to": "maxim.codes.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "codes",
             "guide": "codes/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.codes.overview.pebble",
+      "id": "maxim.codes.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.overview.view",
+          "to": "maxim.codes.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "codes",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.codes.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-codes-overview.json",
-            "module": "codes",
+            "guide": "codes/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-codes-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.source-corpus.pebble",
+          "to": "maxim.codes.morse.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "codes",
             "guide": "codes/01-MORSE.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.codes.morse.pebble",
+      "id": "maxim.codes.morse.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.morse.view",
+          "to": "maxim.codes.morse.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "codes",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.codes.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-codes-morse.json",
-            "module": "codes",
+            "guide": "codes/01-MORSE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-codes-morse.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.source-corpus.pebble",
+          "to": "maxim.codes.braille.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "codes",
             "guide": "codes/02-BRAILLE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.codes.braille.pebble",
+      "id": "maxim.codes.braille.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.braille.view",
+          "to": "maxim.codes.braille.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "codes",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.codes.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-codes-braille.json",
-            "module": "codes",
+            "guide": "codes/02-BRAILLE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-codes-braille.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.source-corpus.pebble",
+          "to": "maxim.codes.semaphore.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "codes",
             "guide": "codes/03-SEMAPHORE.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.codes.semaphore.pebble",
+      "id": "maxim.codes.semaphore.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.semaphore.view",
+          "to": "maxim.codes.semaphore.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "codes",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.codes.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-codes-semaphore.json",
-            "module": "codes",
+            "guide": "codes/03-SEMAPHORE.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-codes-semaphore.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.source-corpus.pebble",
+          "to": "maxim.codes.signal-flags.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "codes",
             "guide": "codes/04-SIGNAL-FLAGS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.codes.signal-flags.pebble",
+      "id": "maxim.codes.signal-flags.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.signal-flags.view",
+          "to": "maxim.codes.signal-flags.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "codes",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.codes.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-codes-signal-flags.json",
-            "module": "codes",
+            "guide": "codes/04-SIGNAL-FLAGS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-codes-signal-flags.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.source-corpus.pebble",
+          "to": "maxim.codes.nato-phonetic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "codes",
             "guide": "codes/05-NATO-PHONETIC.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.codes.nato-phonetic.pebble",
+      "id": "maxim.codes.nato-phonetic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.nato-phonetic.view",
+          "to": "maxim.codes.nato-phonetic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "codes",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.codes.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-codes-nato-phonetic.json",
-            "module": "codes",
+            "guide": "codes/05-NATO-PHONETIC.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-codes-nato-phonetic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.source-corpus.pebble",
+          "to": "maxim.codes.fingerspelling-sign.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "codes",
             "guide": "codes/06-FINGERSPELLING-SIGN.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.codes.fingerspelling-sign.pebble",
+      "id": "maxim.codes.fingerspelling-sign.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.fingerspelling-sign.view",
+          "to": "maxim.codes.fingerspelling-sign.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "codes",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.codes.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-codes-fingerspelling-sign.json",
-            "module": "codes",
+            "guide": "codes/06-FINGERSPELLING-SIGN.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-codes-fingerspelling-sign.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.source-corpus.pebble",
+          "to": "maxim.codes.musical-notation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "codes",
             "guide": "codes/07-MUSICAL-NOTATION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.codes.musical-notation.pebble",
+      "id": "maxim.codes.musical-notation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.musical-notation.view",
+          "to": "maxim.codes.musical-notation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "codes",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.codes.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-codes-musical-notation.json",
-            "module": "codes",
+            "guide": "codes/07-MUSICAL-NOTATION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-codes-musical-notation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.source-corpus.pebble",
+          "to": "maxim.codes.historical-ciphers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "codes",
             "guide": "codes/08-HISTORICAL-CIPHERS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.codes.historical-ciphers.pebble",
+      "id": "maxim.codes.historical-ciphers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.historical-ciphers.view",
+          "to": "maxim.codes.historical-ciphers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "codes",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.codes.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-codes-historical-ciphers.json",
-            "module": "codes",
+            "guide": "codes/08-HISTORICAL-CIPHERS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-codes-historical-ciphers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.source-corpus.pebble",
+          "to": "maxim.codes.modern-codes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "codes",
             "guide": "codes/09-MODERN-CODES.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.codes.modern-codes.pebble",
+      "id": "maxim.codes.modern-codes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.codes.modern-codes.view",
+          "to": "maxim.codes.modern-codes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "codes",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.codes.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-codes-modern-codes.json",
-            "module": "codes",
+            "guide": "codes/09-MODERN-CODES.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-codes-modern-codes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

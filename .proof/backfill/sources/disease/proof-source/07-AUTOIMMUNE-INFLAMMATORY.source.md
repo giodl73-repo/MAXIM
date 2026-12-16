@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-AUTOIMMUNE-INFLAMMATORY.md or promote .proof/backfill/sources/disease/proof-source/07-AUTOIMMUNE-INFLAMMATORY.source.md after review"
 proof_original: "07-AUTOIMMUNE-INFLAMMATORY.md"
+proof_repair_command: "proof backfill 07-AUTOIMMUNE-INFLAMMATORY.md --output-source .proof/backfill/sources/disease/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Autoimmune and Inflammatory Disease
 
 ## The Big Picture
+
+In autoimmune disease, the immune system targets the body's own cells or tissues [@disease-source-07].
 
 ```
 AUTOIMMUNE DISEASE: adaptive immune response against self-antigens

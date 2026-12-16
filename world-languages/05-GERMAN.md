@@ -21,6 +21,8 @@ updated: null
 
 ## Profile at a Glance
 
+The High German consonant shift helps explain why related German and English words can have different consonants [@world-languages-source-05].
+
 ```
 +--------------------------------------------------------------------+
 | GERMAN (Deutsch)                                                   |

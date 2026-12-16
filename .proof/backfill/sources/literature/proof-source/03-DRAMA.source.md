@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-DRAMA.md or promote .proof/backfill/sources/literature/proof-source/03-DRAMA.source.md after review"
 proof_original: "03-DRAMA.md"
+proof_repair_command: "proof backfill 03-DRAMA.md --output-source .proof/backfill/sources/literature/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ Drama is the literary mode in which characters speak and act before an audience 
 ---
 
 ## Layer 1: Aristotle's Poetics — The Formal Analysis
+
+In chapter 6 of the *Poetics*, Aristotle puts plot first among the parts of tragedy because tragedy represents action [@lit-aristotle-poetics].
 
 The **Poetics** (c. 335 BCE) is the foundational formal analysis of drama. It is not a prescriptive rulebook — Aristotle is analyzing existing practice (primarily Sophocles' Oedipus Rex). But it was read as prescriptive by Renaissance theorists, producing the "neoclassical rules."
 

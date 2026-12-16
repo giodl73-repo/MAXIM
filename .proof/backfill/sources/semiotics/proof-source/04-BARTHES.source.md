@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BARTHES.md or promote .proof/backfill/sources/semiotics/proof-source/04-BARTHES.source.md after review"
 proof_original: "04-BARTHES.md"
+proof_repair_command: "proof backfill 04-BARTHES.md --output-source .proof/backfill/sources/semiotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Barthes: Myth, Connotation, and Cultural Signs
 
 ## Roland Barthes and His Project
+
+In Barthes's account of myth, a sign from an existing system becomes the signifier in a second system [@semiotics-source-04].
 
 Roland Barthes (1915–1980) is the most readable and influential figure in French semiotics. His project across several decades: apply Saussure's structural linguistics to cultural phenomena — mass media, fashion, food, wrestling, photography — to show how ideology works through sign systems, and later to show how texts exceed any single interpretation.
 

@@ -118,6 +118,8 @@ DATA SCIENCE CONNECTION:
 
 ## Key Topological Invariants
 
+A homeomorphism induces an isomorphism of fundamental groups at corresponding basepoints. Groups that differ therefore rule out a homeomorphism [@hatcherAlgebraicTopology, §1.1].
+
 ```
 An invariant is a property preserved by homeomorphisms.
 If X and Y differ on an invariant: X ≇ Y (not homeomorphic).

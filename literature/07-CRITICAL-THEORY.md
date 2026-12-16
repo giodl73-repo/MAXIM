@@ -56,6 +56,8 @@ Literary critical theory is the set of epistemological frameworks for reading an
 
 ## Layer 1: New Criticism (1930s–1960s)
 
+Wimsatt and Beardsley argued against using the author’s intended meaning as the standard for interpreting or judging a literary work [@lit-wiley-intentional].
+
 New Criticism (Cleanth Brooks, Robert Penn Warren, I.A. Richards, William Empson, Allen Tate) is the dominant Anglo-American critical approach of the mid-20th century. Still the foundation of close reading as practiced in classrooms.
 
 ### Core Tenets

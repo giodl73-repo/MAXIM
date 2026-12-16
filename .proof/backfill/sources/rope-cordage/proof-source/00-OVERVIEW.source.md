@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/rope-cordage/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/rope-cordage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Rope and Cordage — Landscape Overview
 
 ## The Big Picture
+
+A double-braid rope has a braided core inside a separate braided cover [@rope-cordage-source-00].
 
 Rope is a composite structure: fibers twisted or braided into yarns, yarns into strands, strands into rope. Each level of the hierarchy trades some tensile efficiency for structural stability, handling properties, and resistance to failure by kinking, bending, or untwisting. The central design tension is between strength (maximized by straight parallel fibers) and usefulness (maximized by the helical twist that gives the rope its ability to be coiled, knotted, and handled).
 

@@ -27,6 +27,8 @@ Redis is not a query language in the SQL sense — it's a command-based interfac
 
 ## 1. Big Picture — Where Redis Sits
 
+Redis exposes different operations for types such as strings, hashes, lists, sets, and sorted sets [@ql-redis-types].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
 │                         Where Redis Sits                             │

@@ -63,6 +63,8 @@ Imre Lakatos's Methodology of Scientific Research Programs (MSRP) is the most so
 
 ## The Hard Core
 
+Lakatos’s negative heuristic directs researchers to protect a programme’s hard core by revising auxiliary hypotheses when problems arise [@philsci-sep-lakatos].
+
 The hard core consists of the central theoretical commitments of the research program — the propositions that define the program's identity and that scientists within the program agree, by convention, not to revise.
 
 ### Newtonian Mechanics as the Paradigm Case

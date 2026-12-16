@@ -59,6 +59,8 @@ CONSTRUCTIVISM — CORE CLAIMS
 
 ## Wendt: Anarchy Is What States Make of It
 
+Wendt treats self-help as an institution produced through interaction among states [@ir-wendt-anarchy].
+
 Alexander Wendt ("Anarchy Is What States Make of It," *International Organization*, 1992; *Social Theory of International Politics*, 1999) is the central constructivist text.
 
 ### The Three Anarchies (Cultures of Anarchy)

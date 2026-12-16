@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-THREADS-SYNCHRONIZATION-ATOMICS-AND-CONTENTION.md or promote .proof/backfill/sources/rust-performance/proof-source/08-THREADS-SYNCHRONIZATION-ATOMICS-AND-CONTENTION.source.md after review"
 proof_original: "08-THREADS-SYNCHRONIZATION-ATOMICS-AND-CONTENTION.md"
+proof_repair_command: "proof backfill 08-THREADS-SYNCHRONIZATION-ATOMICS-AND-CONTENTION.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/08-THREADS-SYNCHRONIZATION-ATOMICS-AND-CONTENTION.md
 canonical_path: rust-performance/08-THREADS-SYNCHRONIZATION-ATOMICS-AND-CONTENTION.md
-backsource_ids: [proof-backfill:rust-performance:08-threads-synchronization-atomics-and-contention]
+backsource_ids: [proof-backfill:rust-performance:08-threads-synchronization-atomics-and-contention, git-history:rust-performance:08-threads-synchronization-atomics-and-contention]
 concepts: [threads, synchronization, atomics, contention, mutexes, channels, false sharing]
 root_concepts: [concurrency performance]
 index_roles: [guide, root-concept]
@@ -66,6 +69,8 @@ Measure single-thread performance first. A parallel implementation that does
 twice the total work may still look faster at one core count and collapse later.
 
 ## Locks: Cost Is Mostly Contention
+
+A relaxed atomic operation gives atomicity for that access but does not order other memory accesses. The choice of ordering must follow the synchronization contract before it is tuned for speed [@rustStdOrdering].
 
 An uncontended mutex is often cheap. The expensive path includes cache
 coherence, parking, scheduler wakeups, and queueing behind long critical

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-USABILITY-EVALUATION.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/05-USABILITY-EVALUATION.source.md after review"
 proof_original: "05-USABILITY-EVALUATION.md"
+proof_repair_command: "proof backfill 05-USABILITY-EVALUATION.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/05-USABILITY-EVALUATION.md
 canonical_path: human-computer-interaction/05-USABILITY-EVALUATION.md
-backsource_ids: [proof-backfill:human-computer-interaction:05-usability-evaluation]
+backsource_ids: [proof-backfill:human-computer-interaction:05-usability-evaluation, git-history:human-computer-interaction:05-usability-evaluation]
 concepts: [usability-evaluation, heuristic-evaluation, think-aloud, usability-metrics, system-usability-scale, formative-summative, ab-testing]
 root_concepts: [usability-evaluation]
 index_roles: [guide, root-concept]
@@ -145,6 +148,8 @@ uninformative about mechanism.
 ---
 
 ## 1. Two Purposes: Formative vs Summative
+
+Formative evaluation helps the team identify what to improve during development. Summative testing evaluates how well an implemented design performs [@nist-formative-usability].
 
 The single most clarifying distinction in evaluation, borrowed from educational
 assessment (Scriven 1967): a **formative** evaluation exists to *change the thing being

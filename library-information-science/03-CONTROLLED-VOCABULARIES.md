@@ -95,6 +95,8 @@ authority records for the same person — entity resolution across organizations
 
 ## LCSH — Library of Congress Subject Headings
 
+The Library of Congress publishes LCSH as a controlled vocabulary for describing the subjects of materials [@lis-loc-lcsh].
+
 LCSH is the dominant subject vocabulary in the English-speaking world: a controlled
 list of subject headings maintained by the Library of Congress, attached to catalog
 records (MARC field 650) so that everything about a topic files under one heading.

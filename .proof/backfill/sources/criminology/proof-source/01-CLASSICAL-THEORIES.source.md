@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CLASSICAL-THEORIES.md or promote .proof/backfill/sources/criminology/proof-source/01-CLASSICAL-THEORIES.source.md after review"
 proof_original: "01-CLASSICAL-THEORIES.md"
+proof_repair_command: "proof backfill 01-CLASSICAL-THEORIES.md --output-source .proof/backfill/sources/criminology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -158,6 +161,8 @@ Bentham operationalized Beccaria through utilitarianism and the Panopticon.
 ---
 
 ## Deterrence Theory: Formal Structure
+
+Research summarized by NIJ finds that the perceived likelihood of being caught generally matters more for deterrence than increases in punishment severity [@nij-five-things-deterrence].
 
 Deterrence is the behavioral mechanism through which punishment reduces crime.
 

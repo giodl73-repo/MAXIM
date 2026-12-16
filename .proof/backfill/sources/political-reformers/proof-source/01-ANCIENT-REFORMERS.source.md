@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANCIENT-REFORMERS.md or promote .proof/backfill/sources/political-reformers/proof-source/01-ANCIENT-REFORMERS.source.md after review"
 proof_original: "01-ANCIENT-REFORMERS.md"
+proof_repair_command: "proof backfill 01-ANCIENT-REFORMERS.md --output-source .proof/backfill/sources/political-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ updated: null
 ---
 
 ## Solon of Athens (c. 638–558 BCE)
+
+The *Athenian Constitution* attributes to Solon the cancellation of debts and a prohibition on lending secured against the borrower’s person [@reform-aristotle-athens].
 
 ### What He Did
 

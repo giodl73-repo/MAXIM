@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-POSTMODERNISM.md or promote .proof/backfill/sources/architecture-history/proof-source/07-POSTMODERNISM.source.md after review"
 proof_original: "07-POSTMODERNISM.md"
+proof_repair_command: "proof backfill 07-POSTMODERNISM.md --output-source .proof/backfill/sources/architecture-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Postmodernism and After
 
 ## The Big Picture
+
+Philadelphia's preservation review identifies the Vanna Venturi House as
+a significant Postmodern work by Robert Venturi. The property record
+provides a starting point for studying the house itself.
+[@philaVannaVenturiHouse].
 
 Postmodernism is not one thing. It is a reaction against modernism's universalism —
 and that reaction took at least four distinct forms. What they share is a rejection

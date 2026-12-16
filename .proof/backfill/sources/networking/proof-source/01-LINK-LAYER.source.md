@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-LINK-LAYER.md or promote .proof/backfill/sources/networking/proof-source/01-LINK-LAYER.source.md after review"
 proof_original: "01-LINK-LAYER.md"
+proof_repair_command: "proof backfill 01-LINK-LAYER.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -115,6 +118,8 @@ in its domain. IP's hierarchy (02) is the fix.
 ---
 
 ## The Ethernet Frame
+
+Under the Ethernet encapsulation specified by RFC 894, the EtherType value 0x0800 identifies an IPv4 datagram [@net-rfc894].
 
 Ethernet (IEEE 802.3) is the dominant L2 framing on wired LANs. A frame wraps the
 L3 packet with a header and trailer. The classic Ethernet II frame:
@@ -250,21 +255,9 @@ each other at L2 even though they share the same hardware — they are as separa
 as if they were on different switches. Crossing between VLANs requires a router
 (or an L3 switch doing routing).
 
-```
-   ONE PHYSICAL SWITCH                Logical result:
-   +-------------------------+
-   | p1 p2  | p3 p4  | p5 p6 |        VLAN 10 ==  isolated LAN
-   |  VLAN  |  VLAN  | TRUNK |        VLAN 20 ==  isolated LAN
-   |   10   |   20   |       |        (cannot talk without
-   +---||---+---||---+---||--+         going through a router)
-       eng       fin     to other switch
+Example: a switch places the engineering and finance access ports in VLAN 10 and VLAN 20. A trunk to another switch can carry both VLANs.
 
-   802.1Q TAG inserted into the frame (after Src MAC, EtherType 0x8100):
-   +--------+--------+----+-------+----------+
-   |Dst MAC |Src MAC |TPID| VID.. | EtherType|  ...payload...
-   +--------+--------+----+-------+----------+
-                      0x8100  12-bit VLAN ID (1..4094)
-```
+An 802.1Q tag follows the source MAC address and precedes the original EtherType. The tag includes a protocol identifier and a 12-bit VLAN ID.
 
 - **Access port**: belongs to one VLAN; frames are untagged on the wire (the
   host is unaware of VLANs).

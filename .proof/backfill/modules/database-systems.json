@@ -39,9 +39,10 @@
       "database-systems/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-database-systems-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-database-systems-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-database-systems-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-database-systems-source-corpus.mdport.json",
+    "mdport_pack_sections": 163,
     "guide_packs": [
       ".mdport/packs/maxim-database-systems-overview.mdport.json",
       ".mdport/packs/maxim-database-systems-storage-engines.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-database-systems-sharding-partitioning.mdport.json",
       ".mdport/packs/maxim-database-systems-distributed-sql.mdport.json"
     ],
+    "guide_pack_sections": {
+      "database-systems/00-OVERVIEW.md": 15,
+      "database-systems/01-STORAGE-ENGINES.md": 16,
+      "database-systems/02-INDEXING.md": 16,
+      "database-systems/03-QUERY-PROCESSING.md": 17,
+      "database-systems/04-TRANSACTIONS-MVCC.md": 15,
+      "database-systems/05-ISOLATION-LEVELS.md": 19,
+      "database-systems/06-WAL-AND-RECOVERY.md": 14,
+      "database-systems/07-REPLICATION.md": 15,
+      "database-systems/08-SHARDING-PARTITIONING.md": 17,
+      "database-systems/09-DISTRIBUTED-SQL.md": 19
+    },
     "fletch_registry": ".fletch/registries/maxim-database-systems-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

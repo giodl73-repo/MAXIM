@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PHYSICAL-ERGONOMICS-ANTHROPOMETRICS.md or promote .proof/backfill/sources/human-factors/proof-source/02-PHYSICAL-ERGONOMICS-ANTHROPOMETRICS.source.md after review"
 proof_original: "02-PHYSICAL-ERGONOMICS-ANTHROPOMETRICS.md"
+proof_repair_command: "proof backfill 02-PHYSICAL-ERGONOMICS-ANTHROPOMETRICS.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/02-PHYSICAL-ERGONOMICS-ANTHROPOMETRICS.md
 canonical_path: human-factors/02-PHYSICAL-ERGONOMICS-ANTHROPOMETRICS.md
-backsource_ids: [proof-backfill:human-factors:02-physical-ergonomics-anthropometrics]
+backsource_ids: [proof-backfill:human-factors:02-physical-ergonomics-anthropometrics, git-history:human-factors:02-physical-ergonomics-anthropometrics]
 concepts: [physical-ergonomics, anthropometrics, percentile-design, accommodation, occupational-biomechanics, niosh-lifting-equation, musculoskeletal-risk]
 root_concepts: [physical-ergonomics]
 index_roles: [guide, root-concept]
@@ -117,6 +120,8 @@ boundary — and closes with the reader tasks, cheat sheet, confusions, caveats,
 ---
 
 ## 1. The Population Is a Distribution, Not a Person
+
+FAA guidance starts by identifying the intended user population and using data for that population when evaluating the fit of displays and controls [@faa-human-spaceflight-human-factors].
 
 A body dimension — stature, eye height, forearm length, grip strength — is a random
 variable over a **defined population** (a place, an era, a sex, an age band, an

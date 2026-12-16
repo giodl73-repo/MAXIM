@@ -109,6 +109,8 @@ implement.
 
 ## PPO: The Clipped Objective
 
+PPO’s clipped surrogate limits the objective’s incentive to move the new policy’s action probabilities too far from those of the sampling policy [@rl-source-07].
+
 PPO (Schulman et al., 2017) keeps TRPO's "stay close to the old policy" intent but
 replaces the hard KL constraint with a *clipped* surrogate — first-order, trivial
 to implement, and the de-facto default in deep RL and RLHF.

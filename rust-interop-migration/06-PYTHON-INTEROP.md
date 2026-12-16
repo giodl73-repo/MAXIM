@@ -90,6 +90,8 @@ domain model. Use a Rust core plus adapters or a C/message-shaped core contract.
 
 ## GIL, Threads, and Reentrancy
 
+PyO3 can detach a thread from the Python interpreter for Rust-only work. Keep Python object access within the attached portion, including when a callback returns to Python [@pyo3Parallelism].
+
 Python object access requires the interpreter attachment/lock rules of the
 supported Python build. Long CPU or blocking work should not monopolize that
 lock. Conversely, Rust worker threads that need to create/call Python objects

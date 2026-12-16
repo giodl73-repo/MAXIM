@@ -62,6 +62,8 @@ disruption      | Social media      | Advertising crisis   | interest/topic
 
 ## Pre-Newspaper: Handwritten Newsletters
 
+Early modern Venetian professionals compiled handwritten *avvisi* for subscribers [@journalism-devivo-avvisi].
+
 ```
 MANUSCRIPT NEWS NETWORKS (14th-16th c.)
 

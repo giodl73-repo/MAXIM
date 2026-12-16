@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LASER-PHYSICS.md or promote .proof/backfill/sources/optics/proof-source/04-LASER-PHYSICS.source.md after review"
 proof_original: "04-LASER-PHYSICS.md"
+proof_repair_command: "proof backfill 04-LASER-PHYSICS.md --output-source .proof/backfill/sources/optics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -90,14 +93,17 @@ Einstein derived three interaction processes between light and a two-level atom 
 
 ## Population Inversion
 
-Thermal equilibrium population follows Boltzmann:
+At thermal equilibrium the populations follow the Boltzmann distribution.
+The comparison below assumes levels with equal degeneracy. In this model,
+population inversion allows stimulated emission to exceed absorption
+[@mitSpectroscopyFundamentals].
 
 ```
   N2/N1 = exp(-(E2-E1) / kT)
 
   At any positive temperature: N2 < N1 (lower state always more populated)
   -> absorption always dominates over stimulated emission
-  -> no net gain -> can't lase with just two levels
+  -> no net optical gain in thermal equilibrium
 
   Need POPULATION INVERSION: N2 > N1 (more atoms in upper state)
   This is NOT a thermal equilibrium state -- it requires pumping

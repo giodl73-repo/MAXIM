@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-LOCKFILES-REPRODUCIBILITY-AND-UPDATE-POLICY.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/06-LOCKFILES-REPRODUCIBILITY-AND-UPDATE-POLICY.source.md after review"
 proof_original: "06-LOCKFILES-REPRODUCIBILITY-AND-UPDATE-POLICY.md"
+proof_repair_command: "proof backfill 06-LOCKFILES-REPRODUCIBILITY-AND-UPDATE-POLICY.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/06-LOCKFILES-REPRODUCIBILITY-AND-UPDATE-POLICY.md
 canonical_path: rust-crate-ecosystem/06-LOCKFILES-REPRODUCIBILITY-AND-UPDATE-POLICY.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:06-lockfiles-reproducibility-update-policy]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:06-lockfiles-reproducibility-update-policy, git-history:rust-crate-ecosystem:06-lockfiles-reproducibility-update-policy]
 concepts: [Cargo.lock, reproducible builds, cargo update, dependency policy, locked builds]
 root_concepts: [Cargo.lock]
 index_roles: [guide, root-concept]
@@ -63,6 +66,8 @@ the published manifest and consuming graph; do not use a library's repository
 lockfile as its compatibility contract.
 
 ## Locked, Offline, and Frozen
+
+`--locked` requires Cargo to preserve the lockfile. `--offline` prevents network access. `--frozen` applies both restrictions [@cargoBuildCommand].
 
 | Flag | Meaning |
 |------|---------|

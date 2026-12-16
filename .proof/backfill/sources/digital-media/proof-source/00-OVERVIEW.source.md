@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/digital-media/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/digital-media/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -139,6 +142,8 @@ BY CONTENT TYPE:
 ---
 
 ## The Attention Economy: Core Model
+
+Goldhaber argued that attention becomes scarce as online information grows more abundant. This is an account of competition for people’s attention, which can inform analysis of how digital publishers and platforms compete for audiences [@goldhaber-attention-economy].
 
 ```
 ATTENTION ECONOMY MECHANICS

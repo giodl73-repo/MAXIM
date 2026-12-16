@@ -91,6 +91,8 @@ idiom**.
 
 ## 1. Aviation — Where the Discipline Grew Up
 
+FAA crew resource management guidance covers developing, implementing, reinforcing, and assessing training for flightcrew members and other personnel essential to flight safety [@faa-crew-resource-management].
+
 Aviation is the discipline's birthplace (`01`), so its idioms are the most mature.
 
 - **Crew Resource Management (CRM)** — born from a **1979 NASA workshop** (Cockpit/Crew Resource

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Environmental health includes managing sanitation risks across the collection, transport, treatment, and disposal of human waste [@public-health-source-06].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                   ENVIRONMENTAL HEALTH CAUSAL CHAIN                         │

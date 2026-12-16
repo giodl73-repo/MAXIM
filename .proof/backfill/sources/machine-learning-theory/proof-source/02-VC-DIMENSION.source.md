@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-VC-DIMENSION.md or promote .proof/backfill/sources/machine-learning-theory/proof-source/02-VC-DIMENSION.source.md after review"
 proof_original: "02-VC-DIMENSION.md"
+proof_repair_command: "proof backfill 02-VC-DIMENSION.md --output-source .proof/backfill/sources/machine-learning-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ VC dimension (Vapnik-Chervonenkis, 1971) is the combinatorial measure of hypothe
 ---
 
 ## Shattering: Step by Step
+
+A binary hypothesis class shatters a set if its restrictions to that set realize every binary labeling [@mlt-shalev-learning].
 
 **Example 1: Intervals on the real line**
 

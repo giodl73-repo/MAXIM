@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MEDIEVAL.md or promote .proof/backfill/sources/culinary-history/proof-source/03-MEDIEVAL.source.md after review"
 proof_original: "03-MEDIEVAL.md"
+proof_repair_command: "proof backfill 03-MEDIEVAL.md --output-source .proof/backfill/sources/culinary-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -48,6 +51,8 @@ Famine every 5-10 years               Never goes hungry
 ---
 
 ## The Spice Trade: Economics and Infrastructure
+
+Medieval demand for imported spices involved cooking as well as contemporary beliefs about their effects on health. Routes, prices, and consumer preferences all matter when explaining the trade [@oup-medieval-spice-trade].
 
 ### Why Spices Were Worth Their Weight in Silver
 

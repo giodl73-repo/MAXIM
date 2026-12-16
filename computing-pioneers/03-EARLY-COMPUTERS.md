@@ -36,7 +36,8 @@ FIRST MACHINES: 1937–1952
   1948 ─── MANCHESTER BABY (Small-Scale Experimental Machine)
            — first stored-program computer to run a program
   1949 ─── EDSAC (Cambridge, UK) — first practical stored-program computer
-  1951 ─── UNIVAC I — first commercial computer sold (to US Census Bureau)
+  1951 ─── Ferranti Mark I delivered to the University of Manchester
+  1951 ─── UNIVAC I delivered to the US Census Bureau
   1952 ─── IAS machine (Princeton) — Von Neumann's own implementation
 ```
 
@@ -194,7 +195,9 @@ PROGRAMMING ENIAC
 ### UNIVAC
 
 After ENIAC, Eckert and Mauchly founded Eckert-Mauchly Computer Corporation. Their UNIVAC I (1951) was:
-- The first commercial computer sold
+- An early commercial computer, with its first installation at the U.S.
+  Census Bureau. The Ferranti Mark I was delivered to Manchester in the
+  same year and preceded that installation. [@chmEarlyComputers] [@ieeeManchesterBaby]
 - Delivered to the US Census Bureau (same customer as Hollerith)
 - Used magnetic tape for data storage (not punched cards)
 - Famous for predicting Eisenhower's 1952 election victory on live TV (CBS)
@@ -279,7 +282,11 @@ It was not published until 1972 and not implemented until 1975 — too late to i
 ## Common Confusion Points
 
 **"Von Neumann invented the stored-program computer."**
-He wrote the definitive architectural specification (1945). The first machine to actually run a stored program was the Manchester Baby (1948), designed by Kilburn and Williams. Von Neumann's IAS machine at Princeton came later (1952). He described the architecture before anyone built it.
+Von Neumann circulated the *First Draft of a Report on the EDVAC* in 1945.
+On 21 June 1948 the Manchester Baby ran a program held in electronic,
+writable memory. That milestone concerns a working implementation. The
+Ferranti Mark I later developed the Manchester design into a commercial
+product. [@chmEarlyComputers] [@ieeeManchesterBaby]
 
 **"ENIAC was the first computer."**
 Depends on definition. Zuse's Z3 (1941) was programmable but relay-based and destroyed. Atanasoff's ABC (1942) was electronic but special-purpose. Colossus (1943) was electronic and somewhat programmable but secret and special-purpose. ENIAC (1945) was the first general-purpose, electronic, programmable computer — and the first publicly demonstrated.

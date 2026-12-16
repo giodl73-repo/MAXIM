@@ -38,6 +38,8 @@ updated: null
 
 ## Ownership & Borrow Checker — Conceptual Landscape
 
+A Rust reference can borrow a value without taking ownership of it [@rustBookBorrowing].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
 │                    THE 3 OWNERSHIP RULES                            │

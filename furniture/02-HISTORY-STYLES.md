@@ -47,6 +47,8 @@ GEOGRAPHIC DIFFUSION:
 
 ## Ancient Egypt (3000–332 BC)
 
+A New Kingdom folding stool in the Met’s collection, dated about 1550–1300 BCE, combines a wooden frame with ebony and ivory inlay [@met-egyptian-folding-stool].
+
 Egyptian furniture survives better than almost any other ancient material culture because the dry climate of tombs preserved organic objects. Tutankhamun's tomb (1323 BC) contains complete furniture — we know exactly what a 3,300-year-old folding stool looks like.
 
 ```

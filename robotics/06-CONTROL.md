@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In feedback motion control, tracking error describes how the actual motion differs from the desired motion [@robotics-source-06].
+
 Control is what closes the loop between the desired trajectory and the actual motion.
 Every other subsystem (kinematics, dynamics, planning) feeds into the control layer.
 

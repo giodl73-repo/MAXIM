@@ -56,6 +56,8 @@ Feed form: LIQUID METAL
 
 ## Sand Casting
 
+A reusable pattern can form the cavity of a sand mold, which is then broken to free the solidified casting [@mfg-asm-expendable].
+
 ### Process Mechanics
 
 ```

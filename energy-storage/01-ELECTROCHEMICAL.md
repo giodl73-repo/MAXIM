@@ -59,6 +59,8 @@ TERMINOLOGY:
 
 ## Thermodynamics: Nernst Equation
 
+The Nernst equation relates the equilibrium cell potential to the standard cell potential and the reaction quotient at the specified temperature [@openstax-nernst].
+
 ### Electrode Potentials
 
 The standard electrode potential E° is defined relative to the Standard Hydrogen

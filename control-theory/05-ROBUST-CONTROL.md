@@ -112,6 +112,8 @@ EXAMPLE — Aircraft pitch axis:
 
 ## Small Gain Theorem
 
+A well-posed feedback interconnection of two finite-gain stable systems is finite-gain stable if the product of their gains, measured in the same signal norm, is strictly less than one [@dahleh-small-gain, section 20.6].
+
 ### Statement and Derivation
 
 ```

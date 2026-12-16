@@ -143,6 +143,8 @@ COMMON STRUCTURE AT EVERY SCALE:
 
 ### Nanotechnology — Operating at Quantum/Surface-Force Boundaries
 
+As particles of the same material and shape get smaller, they expose more surface area per unit volume [@nanotechnology-source-01].
+
 The nanoscale Operator works where thermal noise is not a nuisance but the
 dominant force. At 300 K, kT = 0.026 eV. A covalent bond is ~3 eV. The ratio
 is ~100:1, which sounds comfortable until you realize that self-assembly relies

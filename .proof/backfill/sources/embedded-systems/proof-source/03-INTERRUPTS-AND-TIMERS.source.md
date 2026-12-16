@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-INTERRUPTS-AND-TIMERS.md or promote .proof/backfill/sources/embedded-systems/proof-source/03-INTERRUPTS-AND-TIMERS.source.md after review"
 proof_original: "03-INTERRUPTS-AND-TIMERS.md"
+proof_repair_command: "proof backfill 03-INTERRUPTS-AND-TIMERS.md --output-source .proof/backfill/sources/embedded-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -135,6 +138,8 @@ priorities correctly*.
 ---
 
 ## Interrupt Latency — The Number That Matters
+
+Arm’s published Cortex-M interrupt entry cycle counts assume zero-wait-state memory and favorable conditions. Memory stalls and existing interrupt activity can affect latency in a real system [@arm-cortex-m-latency].
 
 Latency is the time from the hardware asserting the IRQ to the first useful
 instruction of your ISR. For real-time work this is part of your WCET budget

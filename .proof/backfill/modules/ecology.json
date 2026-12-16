@@ -39,9 +39,10 @@
       "ecology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-ecology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-ecology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-ecology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-ecology-source-corpus.mdport.json",
+    "mdport_pack_sections": 122,
     "guide_packs": [
       ".mdport/packs/maxim-ecology-overview.mdport.json",
       ".mdport/packs/maxim-ecology-population-dynamics.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-ecology-disturbance-ecology.mdport.json",
       ".mdport/packs/maxim-ecology-conservation-biology.mdport.json"
     ],
+    "guide_pack_sections": {
+      "ecology/00-OVERVIEW.md": 8,
+      "ecology/01-POPULATION-DYNAMICS.md": 13,
+      "ecology/02-COMMUNITY-ECOLOGY.md": 11,
+      "ecology/03-ECOSYSTEM-ENERGETICS.md": 16,
+      "ecology/04-BIOGEOCHEMICAL-CYCLES.md": 13,
+      "ecology/05-SUCCESSION-STABILITY.md": 12,
+      "ecology/06-BIOGEOGRAPHY.md": 11,
+      "ecology/07-AQUATIC-ECOSYSTEMS.md": 12,
+      "ecology/08-DISTURBANCE-ECOLOGY.md": 12,
+      "ecology/09-CONSERVATION-BIOLOGY.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-ecology-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

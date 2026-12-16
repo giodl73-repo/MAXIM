@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Read a historic building in its urban setting. UNESCO's Florence record
+brings together buildings, public spaces, and works from different
+periods within the same city.
+[@unescoFlorenceArchitecture].
+
 Architecture is the most legible artifact of a civilization. Every building is a frozen
 snapshot of what its builders knew how to do, what they believed, whom they feared, and
 what materials lay at hand. The structural system IS the architecture — ornament is the

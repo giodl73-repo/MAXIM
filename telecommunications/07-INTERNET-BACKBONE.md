@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+BGP exchanges network reachability information between autonomous systems [@telecommunications-source-07].
+
 The internet is a layered hierarchy of networks. The physical infrastructure
 of fiber, IXPs, and submarine cables underpins the logical structure of BGP routing.
 

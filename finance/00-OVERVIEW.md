@@ -55,6 +55,8 @@ mathematical problems live.
 
 ## Asset Classes
 
+Asset allocation describes how a portfolio is divided among categories such as stocks, bonds, and cash. Diversification also depends on how holdings are spread within those categories [@sec-introduction-investing].
+
 ```
 ASSET CLASS         DESCRIPTION                      EXAMPLES
 ──────────────────  ───────────────────────────────  ──────────────────────────

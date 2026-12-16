@@ -48,6 +48,8 @@ Industrial design is the engineering discipline of making manufactured objects b
 
 ## Taxonomy: Design by Scale and Domain
 
+The World Design Organization describes industrial design as a profession that shapes products, systems, services, and experiences [@wdo-about].
+
 ### By Scale
 
 ```

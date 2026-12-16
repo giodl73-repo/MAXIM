@@ -61,6 +61,8 @@ RELATIONSHIP MAP
 
 ## Lab-Grown Diamonds: HPHT
 
+During high-pressure, high-temperature growth, dissolved carbon crystallizes onto a diamond seed from a metallic solution [@jewelry-gia-hpht].
+
 Replicates conditions under which natural diamond forms in the earth's mantle (~150–200km deep, ~5 GPa, ~1300°C).
 
 ```

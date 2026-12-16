@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SOUND-COLOR.md or promote .proof/backfill/sources/cinema-film/proof-source/04-SOUND-COLOR.source.md after review"
 proof_original: "04-SOUND-COLOR.md"
+proof_repair_command: "proof backfill 04-SOUND-COLOR.md --output-source .proof/backfill/sources/cinema-film/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -113,6 +116,8 @@ SOLUTIONS REQUIRED:
 ---
 
 ## Vitaphone and The Jazz Singer (1926-1927)
+
+Vitaphone used one motor to drive the projector and soundtrack turntable. Much of the 1927 feature retained silent-film staging with recorded accompaniment, alongside sequences with synchronized speech and singing [@loc-jazz-singer, pp. 1–2].
 
 ```
 VITAPHONE: DISC-ON-FILM SYNCHRONIZATION

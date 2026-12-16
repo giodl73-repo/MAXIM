@@ -4,7 +4,7 @@
   "registry_id": "maxim-linguistics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.linguistics.source-corpus.pebble",
+      "id": "maxim.linguistics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-linguistics-source-corpus",
+          "to": "maxim.linguistics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-source-corpus.json",
             "module": "linguistics",
+            "guide": "linguistics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.phonetics-phonology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/01-PHONETICS-PHONOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.morphology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/02-MORPHOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.syntax.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/03-SYNTAX.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.semantics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/04-SEMANTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.pragmatics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/05-PRAGMATICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.historical-linguistics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/06-HISTORICAL-LINGUISTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.language-acquisition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/07-LANGUAGE-ACQUISITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.sociolinguistics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/08-SOCIOLINGUISTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.linguistics.computational-linguistics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "linguistics",
+            "guide": "linguistics/09-COMPUTATIONAL-LINGUISTICS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "linguistics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.source-corpus.pebble",
+          "to": "maxim.linguistics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "linguistics",
             "guide": "linguistics/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.linguistics.overview.pebble",
+      "id": "maxim.linguistics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.overview.view",
+          "to": "maxim.linguistics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "linguistics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.linguistics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-overview.json",
-            "module": "linguistics",
+            "guide": "linguistics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-linguistics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.source-corpus.pebble",
+          "to": "maxim.linguistics.phonetics-phonology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "linguistics",
             "guide": "linguistics/01-PHONETICS-PHONOLOGY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.linguistics.phonetics-phonology.pebble",
+      "id": "maxim.linguistics.phonetics-phonology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.phonetics-phonology.view",
+          "to": "maxim.linguistics.phonetics-phonology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "linguistics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.linguistics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-phonetics-phonology.json",
-            "module": "linguistics",
+            "guide": "linguistics/01-PHONETICS-PHONOLOGY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-linguistics-phonetics-phonology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.source-corpus.pebble",
+          "to": "maxim.linguistics.morphology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "linguistics",
             "guide": "linguistics/02-MORPHOLOGY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.linguistics.morphology.pebble",
+      "id": "maxim.linguistics.morphology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.morphology.view",
+          "to": "maxim.linguistics.morphology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "linguistics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.linguistics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-morphology.json",
-            "module": "linguistics",
+            "guide": "linguistics/02-MORPHOLOGY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-linguistics-morphology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.source-corpus.pebble",
+          "to": "maxim.linguistics.syntax.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "linguistics",
             "guide": "linguistics/03-SYNTAX.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.linguistics.syntax.pebble",
+      "id": "maxim.linguistics.syntax.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.syntax.view",
+          "to": "maxim.linguistics.syntax.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "linguistics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.linguistics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-syntax.json",
-            "module": "linguistics",
+            "guide": "linguistics/03-SYNTAX.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-linguistics-syntax.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.source-corpus.pebble",
+          "to": "maxim.linguistics.semantics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "linguistics",
             "guide": "linguistics/04-SEMANTICS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.linguistics.semantics.pebble",
+      "id": "maxim.linguistics.semantics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.semantics.view",
+          "to": "maxim.linguistics.semantics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "linguistics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.linguistics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-semantics.json",
-            "module": "linguistics",
+            "guide": "linguistics/04-SEMANTICS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-linguistics-semantics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.source-corpus.pebble",
+          "to": "maxim.linguistics.pragmatics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "linguistics",
             "guide": "linguistics/05-PRAGMATICS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.linguistics.pragmatics.pebble",
+      "id": "maxim.linguistics.pragmatics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.pragmatics.view",
+          "to": "maxim.linguistics.pragmatics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "linguistics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.linguistics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-pragmatics.json",
-            "module": "linguistics",
+            "guide": "linguistics/05-PRAGMATICS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-linguistics-pragmatics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.source-corpus.pebble",
+          "to": "maxim.linguistics.historical-linguistics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "linguistics",
             "guide": "linguistics/06-HISTORICAL-LINGUISTICS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.linguistics.historical-linguistics.pebble",
+      "id": "maxim.linguistics.historical-linguistics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.historical-linguistics.view",
+          "to": "maxim.linguistics.historical-linguistics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "linguistics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.linguistics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-historical-linguistics.json",
-            "module": "linguistics",
+            "guide": "linguistics/06-HISTORICAL-LINGUISTICS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-linguistics-historical-linguistics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.source-corpus.pebble",
+          "to": "maxim.linguistics.language-acquisition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "linguistics",
             "guide": "linguistics/07-LANGUAGE-ACQUISITION.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.linguistics.language-acquisition.pebble",
+      "id": "maxim.linguistics.language-acquisition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.language-acquisition.view",
+          "to": "maxim.linguistics.language-acquisition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "linguistics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.linguistics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-language-acquisition.json",
-            "module": "linguistics",
+            "guide": "linguistics/07-LANGUAGE-ACQUISITION.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-linguistics-language-acquisition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.source-corpus.pebble",
+          "to": "maxim.linguistics.sociolinguistics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "linguistics",
             "guide": "linguistics/08-SOCIOLINGUISTICS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.linguistics.sociolinguistics.pebble",
+      "id": "maxim.linguistics.sociolinguistics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.sociolinguistics.view",
+          "to": "maxim.linguistics.sociolinguistics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "linguistics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.linguistics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-sociolinguistics.json",
-            "module": "linguistics",
+            "guide": "linguistics/08-SOCIOLINGUISTICS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-linguistics-sociolinguistics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.source-corpus.pebble",
+          "to": "maxim.linguistics.computational-linguistics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "linguistics",
             "guide": "linguistics/09-COMPUTATIONAL-LINGUISTICS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.linguistics.computational-linguistics.pebble",
+      "id": "maxim.linguistics.computational-linguistics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.linguistics.computational-linguistics.view",
+          "to": "maxim.linguistics.computational-linguistics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "linguistics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.linguistics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-linguistics-computational-linguistics.json",
-            "module": "linguistics",
+            "guide": "linguistics/09-COMPUTATIONAL-LINGUISTICS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-linguistics-computational-linguistics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

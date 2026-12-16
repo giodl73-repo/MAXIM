@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-NUMERICAL-INTEGRATION.md or promote .proof/backfill/sources/numerical-methods/proof-source/05-NUMERICAL-INTEGRATION.source.md after review"
 proof_original: "05-NUMERICAL-INTEGRATION.md"
+proof_repair_command: "proof backfill 05-NUMERICAL-INTEGRATION.md --output-source .proof/backfill/sources/numerical-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ Numerical integration approximates Integral_a^b f(x) dx when the antiderivative 
 ---
 
 ## Newton-Cotes Rules
+
+Composite Simpson quadrature uses pairs of equal subintervals, so the total number of subintervals must be even. Its fourth-order error bound uses the fourth derivative of the integrand [@dlmfQuadrature, §3.5(ii)].
 
 **Midpoint rule** (degree 1):
 

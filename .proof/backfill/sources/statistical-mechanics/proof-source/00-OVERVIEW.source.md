@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/statistical-mechanics/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/statistical-mechanics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Statistical Mechanics — Landscape and Taxonomy
 
 ## The Big Picture
+
+Statistical mechanics relates macroscopic properties such as temperature and pressure to probabilities assigned to microscopic states [@statistical-mechanics-source-00].
 
 Statistical mechanics is the bridge between microscopic laws (Newtonian or quantum mechanics of individual particles) and macroscopic observables (temperature, pressure, entropy, heat capacity). The central insight is that macroscopic behavior emerges from statistical properties of an astronomically large number (N ~ 10²³) of microscopic degrees of freedom. You don't need to know the trajectory of every molecule — only the probability distribution over microstates. The partition function is the key object: it encodes all thermodynamic information.
 

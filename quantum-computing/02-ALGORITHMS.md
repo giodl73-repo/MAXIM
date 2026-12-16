@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Grover's algorithm finds a marked item in an unstructured space of N candidates using on the order of the square root of N oracle queries [@quantum-computing-source-02].
+
 ```
 +------------------------------------------------------------------+
 |                   QUANTUM ALGORITHM LANDSCAPE                    |

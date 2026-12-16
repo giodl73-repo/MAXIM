@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-DIFFERENTIAL-GEOMETRY.md or promote .proof/backfill/sources/mathematics/proof-source/10-DIFFERENTIAL-GEOMETRY.source.md after review"
 proof_original: "10-DIFFERENTIAL-GEOMETRY.md"
+proof_repair_command: "proof backfill 10-DIFFERENTIAL-GEOMETRY.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -95,6 +98,8 @@ THE LANDSCAPE
 ---
 
 ## 2. Surfaces in ℝ³ — First Fundamental Form
+
+For a regular surface in Euclidean three-space, the first fundamental form is the Euclidean inner product restricted to each tangent plane. In coordinates its coefficients are the dot products of the parametrization's tangent vectors [@gallowayDifferentialGeometry].
 
 ### 2.1 Surface Parameterization and Metric
 

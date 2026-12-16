@@ -58,6 +58,8 @@ KEY FINDING: Process quality depends heavily on emergent states.
 
 ## Group vs Team and Task Interdependence
 
+Work groups differ in how much members depend on one another to perform their tasks [@ob-openstax-groups].
+
 ```
 GROUP vs TEAM DISTINCTION
 ===========================

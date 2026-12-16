@@ -4,7 +4,7 @@
   "registry_id": "maxim-finance-source-corpus",
   "fletches": [
     {
-      "id": "maxim.finance.source-corpus.pebble",
+      "id": "maxim.finance.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,52 @@
       ],
       "edges": [
         {
-          "to": "maxim-finance-source-corpus",
+          "to": "maxim.finance.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-finance-source-corpus.json",
             "module": "finance",
+            "guide": "finance/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.finance.portfolio-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "finance",
+            "guide": "finance/01-PORTFOLIO-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.finance.derivatives.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "finance",
+            "guide": "finance/02-DERIVATIVES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.finance.fixed-income.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "finance",
+            "guide": "finance/03-FIXED-INCOME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.finance.risk-models.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "finance",
+            "guide": "finance/04-RISK-MODELS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +75,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "finance",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +98,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.finance.source-corpus.pebble",
+          "to": "maxim.finance.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "finance",
             "guide": "finance/00-OVERVIEW.md",
@@ -91,7 +132,7 @@
       }
     },
     {
-      "id": "maxim.finance.overview.pebble",
+      "id": "maxim.finance.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +142,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.finance.overview.view",
+          "to": "maxim.finance.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "finance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.finance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-finance-overview.json",
-            "module": "finance",
+            "guide": "finance/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +158,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-finance-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +319,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.finance.source-corpus.pebble",
+          "to": "maxim.finance.portfolio-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "finance",
             "guide": "finance/01-PORTFOLIO-THEORY.md",
@@ -320,7 +353,7 @@
       }
     },
     {
-      "id": "maxim.finance.portfolio-theory.pebble",
+      "id": "maxim.finance.portfolio-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +363,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.finance.portfolio-theory.view",
+          "to": "maxim.finance.portfolio-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "finance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.finance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-finance-portfolio-theory.json",
-            "module": "finance",
+            "guide": "finance/01-PORTFOLIO-THEORY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +379,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-finance-portfolio-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +540,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.finance.source-corpus.pebble",
+          "to": "maxim.finance.derivatives.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "finance",
             "guide": "finance/02-DERIVATIVES.md",
@@ -549,7 +574,7 @@
       }
     },
     {
-      "id": "maxim.finance.derivatives.pebble",
+      "id": "maxim.finance.derivatives.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +584,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.finance.derivatives.view",
+          "to": "maxim.finance.derivatives.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "finance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.finance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-finance-derivatives.json",
-            "module": "finance",
+            "guide": "finance/02-DERIVATIVES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +600,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-finance-derivatives.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +761,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.finance.source-corpus.pebble",
+          "to": "maxim.finance.fixed-income.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "finance",
             "guide": "finance/03-FIXED-INCOME.md",
@@ -778,7 +795,7 @@
       }
     },
     {
-      "id": "maxim.finance.fixed-income.pebble",
+      "id": "maxim.finance.fixed-income.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +805,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.finance.fixed-income.view",
+          "to": "maxim.finance.fixed-income.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "finance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.finance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-finance-fixed-income.json",
-            "module": "finance",
+            "guide": "finance/03-FIXED-INCOME.md",
             "custody": "partial"
           }
         }
@@ -813,13 +821,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-finance-fixed-income.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +982,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.finance.source-corpus.pebble",
+          "to": "maxim.finance.risk-models.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "finance",
             "guide": "finance/04-RISK-MODELS.md",
@@ -1007,7 +1016,7 @@
       }
     },
     {
-      "id": "maxim.finance.risk-models.pebble",
+      "id": "maxim.finance.risk-models.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1026,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.finance.risk-models.view",
+          "to": "maxim.finance.risk-models.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "finance",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.finance.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-finance-risk-models.json",
-            "module": "finance",
+            "guide": "finance/04-RISK-MODELS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1042,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-finance-risk-models.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+OpenID Connect adds an identity layer to OAuth 2.0 so a client can verify a user's identity [@computing-source-10].
+
 Auth has two distinct problems that are often conflated. Get the distinction clear first — everything else follows from it.
 
 ```

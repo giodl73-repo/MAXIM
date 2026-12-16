@@ -37,9 +37,10 @@
       "optics/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-optics-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-optics-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-optics-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-optics-source-corpus.mdport.json",
+    "mdport_pack_sections": 152,
     "guide_packs": [
       ".mdport/packs/maxim-optics-overview.mdport.json",
       ".mdport/packs/maxim-optics-geometric-optics.mdport.json",
@@ -50,6 +51,16 @@
       ".mdport/packs/maxim-optics-imaging-systems.mdport.json",
       ".mdport/packs/maxim-optics-spectroscopy.mdport.json"
     ],
+    "guide_pack_sections": {
+      "optics/00-OVERVIEW.md": 10,
+      "optics/01-GEOMETRIC-OPTICS.md": 24,
+      "optics/02-WAVE-OPTICS.md": 23,
+      "optics/03-POLARIZATION.md": 19,
+      "optics/04-LASER-PHYSICS.md": 18,
+      "optics/05-PHOTONIC-DEVICES.md": 22,
+      "optics/06-IMAGING-SYSTEMS.md": 16,
+      "optics/07-SPECTROSCOPY.md": 20
+    },
     "fletch_registry": ".fletch/registries/maxim-optics-source-corpus.json"
   },
   "source_custody": {
@@ -58,7 +69,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 8 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 8 guides; Git provenance is recorded for 8 guides and pending for 0.",
+      "All 8 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -149,7 +161,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

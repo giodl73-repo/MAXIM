@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-EGYPTIAN.md or promote .proof/backfill/sources/mythology/proof-source/05-EGYPTIAN.source.md after review"
 proof_original: "05-EGYPTIAN.md"
+proof_repair_command: "proof backfill 05-EGYPTIAN.md --output-source .proof/backfill/sources/mythology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ Egyptian religion is one of the world's longest-lived: 3,000+ years from c. 3000
 ---
 
 ## The Heliopolitan Ennead
+
+In the Heliopolitan tradition, the creator Atum brings forth Shu and Tefnut, the first generation after him in the Ennead [@myth-ucl-creation].
 
 The nine primary deities of the Heliopolitan tradition, the most widely disseminated Egyptian theology:
 

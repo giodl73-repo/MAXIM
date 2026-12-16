@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MEDIUM-IS-MESSAGE.md or promote .proof/backfill/sources/media-studies/proof-source/01-MEDIUM-IS-MESSAGE.source.md after review"
 proof_original: "01-MEDIUM-IS-MESSAGE.md"
+proof_repair_command: "proof backfill 01-MEDIUM-IS-MESSAGE.md --output-source .proof/backfill/sources/media-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # McLuhan: Medium Is the Message and the Tetrad
 
 ## The Big Picture
+
+McLuhan's argument directs attention to how a medium changes the scale, pace, or pattern of human activity [@media-mcluhan-medium].
 
 Marshall McLuhan (1911-1980) argued that the medium of communication is more consequential than the content it carries -- the medium shapes human perception, social organization, and consciousness in ways that the content cannot. This is a radical technological determinism: the *form* of information transmission reconfigures humanity, independent of what is transmitted.
 

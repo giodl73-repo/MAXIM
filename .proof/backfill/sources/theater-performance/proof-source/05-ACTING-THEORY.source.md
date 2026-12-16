@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ACTING-THEORY.md or promote .proof/backfill/sources/theater-performance/proof-source/05-ACTING-THEORY.source.md after review"
 proof_original: "05-ACTING-THEORY.md"
+proof_repair_command: "proof backfill 05-ACTING-THEORY.md --output-source .proof/backfill/sources/theater-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Acting Theory and Training
 
 ## The Big Picture
+
+Stanislavski's given circumstances are the conditions of the play that help an actor understand what a character does and why [@theater-performance-source-05].
 
 Acting theory is the systematic study of how performance is produced — how an actor creates a character, maintains consistency across performances, and produces an audience experience. Modern acting theory begins with Stanislavski's systematic approach (late 19th c.) and has branched into multiple traditions ranging from the strictly psychological (Method) to the rigorously physical (Lecoq, Suzuki) to the technique-focused (Meisner).
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-QUANTUM-INFORMATION.md or promote .proof/backfill/sources/information-theory/proof-source/08-QUANTUM-INFORMATION.source.md after review"
 proof_original: "08-QUANTUM-INFORMATION.md"
+proof_repair_command: "proof backfill 08-QUANTUM-INFORMATION.md --output-source .proof/backfill/sources/information-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ Von Neumann entropy: S(ρ) = -Tr(ρ log ρ)
 ---
 
 ## 1. Von Neumann Entropy
+
+Von Neumann entropy is computed from the eigenvalues of the density operator, using the same functional form as Shannon entropy [@ibm-quantum-info-entropy].
 
 ```
 S(ρ) = -Tr(ρ log ρ) = H({λᵢ})   [Shannon entropy of eigenvalues]

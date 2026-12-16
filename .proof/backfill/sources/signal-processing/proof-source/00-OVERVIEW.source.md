@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/signal-processing/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/signal-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Signal Processing — Overview
 
 ## The Big Picture
+
+The frequency response describes how a linear time-invariant system changes the amplitude and phase of sinusoidal inputs [@signal-processing-source-00].
 
 Signal processing is the mathematical engineering of information-bearing functions of time (or space).
 The field spans two sovereign domains and four signal categories, unified by one fundamental duality.

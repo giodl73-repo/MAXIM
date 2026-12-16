@@ -55,6 +55,8 @@ tuned around.
 
 ## Layer 1: How a Propeller Makes Thrust
 
+Propeller thrust follows from the change in axial momentum imparted to the water [@nav-noaa-propeller].
+
 A propeller is a set of rotating wings (blades). Each blade section is an airfoil moving
 through water; it generates lift, and the axial component of that lift, summed over all
 blades, is **thrust**. Equivalently — and this is the cleaner mental model — the propeller

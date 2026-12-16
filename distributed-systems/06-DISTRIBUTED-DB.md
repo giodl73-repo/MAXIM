@@ -52,6 +52,8 @@ DISTRIBUTED DATABASE LANDSCAPE
 
 ## Google Spanner
 
+In the original Spanner design, TrueTime reports an interval that bounds absolute time. Commit wait delays acknowledgment until that interval lies entirely after the chosen commit timestamp, helping preserve real-time order for transactions [@corbett2012spanner, §§3, 4.1.2].
+
 **Origin**: Google (2012 paper, Cloud Spanner GA 2017)
 **Consistency**: External consistency (strict serializability globally)
 **Model**: Globally distributed SQL

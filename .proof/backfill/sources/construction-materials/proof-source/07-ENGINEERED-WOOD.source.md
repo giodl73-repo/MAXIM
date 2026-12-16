@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ENGINEERED-WOOD.md or promote .proof/backfill/sources/construction-materials/proof-source/07-ENGINEERED-WOOD.source.md after review"
 proof_original: "07-ENGINEERED-WOOD.md"
+proof_repair_command: "proof backfill 07-ENGINEERED-WOOD.md --output-source .proof/backfill/sources/construction-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -247,6 +250,8 @@ GLULAM PRODUCTION AND GEOMETRY
 ---
 
 ## CLT (Cross-Laminated Timber)
+
+Cross-laminated timber panels consist of bonded layers of lumber. Adjacent layers are typically oriented at right angles, so a panel has a major and a minor strength direction [@apa-clt].
 
 CLT is the structural panel product enabling mass timber construction.
 Think: plywood at architectural scale.

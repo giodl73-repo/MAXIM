@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Commercial uses of nanomaterials include coatings and composites for products such as bicycles and automobiles [@nanotechnology-source-10].
+
 This module surveys deployed nanotechnology applications -- where nanoscale materials
 are in commercial products today, and where promising research is approaching
 commercialization. Emphasis on technical mechanism, not marketing claims.

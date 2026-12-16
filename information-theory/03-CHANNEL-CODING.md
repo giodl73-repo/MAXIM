@@ -71,6 +71,8 @@ PRACTICAL CODES vs SHANNON LIMIT:
 
 ## Channel Capacity
 
+For a discrete memoryless channel, capacity is the maximum mutual information between input and output over input distributions [@mit-information-theory-2016].
+
 ### Binary Symmetric Channel (BSC)
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The lateral earth pressure condition depends on wall movement. Movement away from the retained soil can mobilize active pressure, while movement into it can mobilize passive resistance [@fhwa-soils-foundations-vol2].
+
 Retaining structures hold back a mass of soil (or other material) against gravity and lateral loads. The driving force is lateral earth pressure from the retained soil. The resisting mechanism depends on the wall type: gravity (self-weight), cantilever (structural moment), or reinforced mass (internal reinforcement + friction).
 
 ```

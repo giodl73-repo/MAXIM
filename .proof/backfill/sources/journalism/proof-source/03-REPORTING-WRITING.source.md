@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-REPORTING-WRITING.md or promote .proof/backfill/sources/journalism/proof-source/03-REPORTING-WRITING.source.md after review"
 proof_original: "03-REPORTING-WRITING.md"
+proof_repair_command: "proof backfill 03-REPORTING-WRITING.md --output-source .proof/backfill/sources/journalism/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ STORY FORM SELECTION
 ---
 
 ## The Inverted Pyramid
+
+The inverted pyramid places the most important facts first and orders the remaining details by decreasing importance [@journalism-purdue-pyramid].
 
 The inverted pyramid is the default structure for news stories. It places the most newsworthy information first, allowing editors to cut from the bottom and readers to get the key facts quickly.
 

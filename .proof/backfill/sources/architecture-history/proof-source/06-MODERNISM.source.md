@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MODERNISM.md or promote .proof/backfill/sources/architecture-history/proof-source/06-MODERNISM.source.md after review"
 proof_original: "06-MODERNISM.md"
+proof_repair_command: "proof backfill 06-MODERNISM.md --output-source .proof/backfill/sources/architecture-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Modernism
 
 ## The Big Picture
+
+The Bauhaus heritage property includes sites in Weimar, Dessau, and
+Bernau. Its record connects the school's teaching with buildings
+produced during its history.
+[@unescoBauhausArchitecture].
 
 Modernism in architecture is a program, not just a style. The program: reject all
 historical ornament, embrace industrial production methods, design rationally for

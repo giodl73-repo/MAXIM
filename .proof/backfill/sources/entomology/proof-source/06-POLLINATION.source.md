@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-POLLINATION.md or promote .proof/backfill/sources/entomology/proof-source/06-POLLINATION.source.md after review"
 proof_original: "06-POLLINATION.md"
+proof_repair_command: "proof backfill 06-POLLINATION.md --output-source .proof/backfill/sources/entomology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ CROP DEPENDENCY:
 ---
 
 ## Pollinator-Flower Syndrome
+
+Pollination syndromes link combinations of floral traits, such as color, scent, and shape, with the kinds of pollinators likely to visit [@osu-beneficial-insects].
 
 Convergent evolution produced predictable associations between flower morphology and pollinator type. These "pollination syndromes" are heuristic rather than rigid rules.
 

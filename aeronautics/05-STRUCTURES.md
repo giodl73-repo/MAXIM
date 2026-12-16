@@ -25,6 +25,10 @@ updated: null
 
 ## Big Picture: Structures Design Framework
 
+A load-factor diagram relates airspeed to structural and aerodynamic
+limits for a stated aircraft configuration. Its limits apply to
+that configuration [@faaPilotHandbook25c, Chapter 5].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                      AEROSPACE STRUCTURES FRAMEWORK                         │

@@ -57,6 +57,8 @@ function. Iterate and you climb to the optimum.
 
 ## Building Block 1: Policy Evaluation
 
+Given a model and a fixed policy, iterative policy evaluation applies the Bellman expectation update to estimate the policy’s value function [@sutton-barto-reinforcement].
+
 Given a fixed policy `pi`, compute `v_pi`. Two routes:
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Gunpowder's Cascading Effects
 
+In 1539, Henry VIII's government began a program of building artillery forts on England's south coast [@military-history-source-03].
+
 ```
 +------------------------------------------------------------------+
 |              GUNPOWDER REVOLUTION: CASCADING EFFECTS             |

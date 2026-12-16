@@ -48,6 +48,8 @@ updated: null
 
 ## Cognac
 
+Cognac is a protected geographical indication. Producers may blend wine spirits from different permitted growing areas and of different ages [@bnic-cognac-origin].
+
 The world's most prestigious brandy and the defining example of grape distillate.
 
 ### The Geography (AOC Cognac)

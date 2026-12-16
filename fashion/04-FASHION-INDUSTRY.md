@@ -48,6 +48,8 @@ updated: null
 
 ## The Supply Chain in Detail
 
+Garment supply chains often have several tiers. A buyer may contract directly with a finished-garment supplier while textile producers and subcontractors sit farther upstream [@oecd-garment-footwear-due-diligence].
+
 ### Tier 1: Cut-and-Sew Factories (Final Assembly)
 
 ```

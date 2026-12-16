@@ -21,6 +21,8 @@ updated: null
 
 ## Weaving, Knitting, Felting, Nonwovens — How Yarn Becomes Cloth
 
+Weaving interlaces yarns, knitting interloops them, and nonwoven construction can bond fibers directly [@textiles-source-05].
+
 ## The Big Picture: Four Fundamentally Different Methods
 
 ```

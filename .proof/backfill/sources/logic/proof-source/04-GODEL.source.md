@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-GODEL.md or promote .proof/backfill/sources/logic/proof-source/04-GODEL.source.md after review"
 proof_original: "04-GODEL.md"
+proof_repair_command: "proof backfill 04-GODEL.md --output-source .proof/backfill/sources/logic/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -132,6 +135,11 @@ This lets us define:
 ---
 
 ## First Incompleteness Theorem
+
+In the Gödel–Rosser form, every consistent, effectively axiomatized
+formal theory that contains enough arithmetic leaves some sentence
+undecided. Neither the sentence nor its negation is provable within
+that theory [@sepGodelIncompleteness, The First Incompleteness Theorem].
 
 ### The Diagonal Lemma (Fixed-Point Theorem)
 

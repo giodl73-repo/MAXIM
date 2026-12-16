@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-TRAINING-PERIODIZATION.md or promote .proof/backfill/sources/sports-science/proof-source/05-TRAINING-PERIODIZATION.source.md after review"
 proof_original: "05-TRAINING-PERIODIZATION.md"
+proof_repair_command: "proof backfill 05-TRAINING-PERIODIZATION.md --output-source .proof/backfill/sources/sports-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Training Theory and Periodization
 
 ## The Big Picture
+
+Linear and undulating periodization vary training variables over different time scales [@sports-science-source-05].
 
 Periodization is the systematic organization of training over time to optimize performance at specific target events while minimizing injury and overtraining. It is fundamentally a load management problem with biological system dynamics.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SLAM.md or promote .proof/backfill/sources/robotics/proof-source/04-SLAM.source.md after review"
 proof_original: "04-SLAM.md"
+proof_repair_command: "proof backfill 04-SLAM.md --output-source .proof/backfill/sources/robotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Robotics — SLAM (Simultaneous Localization and Mapping)
 
 ## The Big Picture
+
+SLAM estimates a robot's location while building a map of the surrounding environment [@robotics-source-04].
 
 SLAM is the chicken-and-egg problem: you need a map to localize, and you need your
 pose to build a map. SLAM solves both simultaneously.

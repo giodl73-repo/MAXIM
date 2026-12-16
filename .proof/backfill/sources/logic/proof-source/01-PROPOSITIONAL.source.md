@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PROPOSITIONAL.md or promote .proof/backfill/sources/logic/proof-source/01-PROPOSITIONAL.source.md after review"
 proof_original: "01-PROPOSITIONAL.md"
+proof_repair_command: "proof backfill 01-PROPOSITIONAL.md --output-source .proof/backfill/sources/logic/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -92,6 +95,10 @@ phi ::= p                   (atom)
 ---
 
 ## Semantics: Truth Tables
+
+Each row of a complete truth table represents one assignment to the
+sentence letters. To test validity, look for a row with all premises
+true and the conclusion false [@forallxCalgary, chapters 11–12].
 
 A **valuation** v maps atoms to {0,1}. Truth of a formula under v is defined inductively:
 

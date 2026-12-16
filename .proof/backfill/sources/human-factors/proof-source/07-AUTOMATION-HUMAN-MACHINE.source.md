@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-AUTOMATION-HUMAN-MACHINE.md or promote .proof/backfill/sources/human-factors/proof-source/07-AUTOMATION-HUMAN-MACHINE.source.md after review"
 proof_original: "07-AUTOMATION-HUMAN-MACHINE.md"
+proof_repair_command: "proof backfill 07-AUTOMATION-HUMAN-MACHINE.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/07-AUTOMATION-HUMAN-MACHINE.md
 canonical_path: human-factors/07-AUTOMATION-HUMAN-MACHINE.md
-backsource_ids: [proof-backfill:human-factors:07-automation-human-machine]
+backsource_ids: [proof-backfill:human-factors:07-automation-human-machine, git-history:human-factors:07-automation-human-machine]
 concepts: [levels-of-automation, function-allocation, ironies-of-automation, trust-in-automation, automation-bias, out-of-the-loop, human-autonomy-teaming]
 root_concepts: [automation-human-machine]
 index_roles: [guide, root-concept]
@@ -96,6 +99,8 @@ carry the load) and how hard that takeover is**.
 ---
 
 ## 1. Levels and Types of Automation
+
+Automation can be allocated separately to information acquisition, analysis, decision selection, and action implementation [@nasa-automation-allocation].
 
 - **Sheridan & Verplank (1978)** proposed a **10-level scale** from fully manual (level 1),
   through the computer *suggesting* options and *executing with approval*, to the computer acting

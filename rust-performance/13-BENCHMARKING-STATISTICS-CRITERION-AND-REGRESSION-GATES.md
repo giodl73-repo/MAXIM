@@ -102,6 +102,8 @@ Cargo conventions, but inspect profile overrides and features in the repository.
 
 ## Protect the Benchmark from the Optimizer
 
+Use `std::hint::black_box` to discourage optimizations such as folding known benchmark inputs. Its effect is best effort and may vary by platform and compiler backend [@rustStdBlackBox].
+
 `std::hint::black_box` discourages constant folding/dead-code removal in
 benchmarks. Also:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MARINE-ORGANISMS.md or promote .proof/backfill/sources/marine-biology/proof-source/02-MARINE-ORGANISMS.source.md after review"
 proof_original: "02-MARINE-ORGANISMS.md"
+proof_repair_command: "proof backfill 02-MARINE-ORGANISMS.md --output-source .proof/backfill/sources/marine-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -82,6 +85,8 @@ DECOMPOSERS / MICROBIAL LOOP
 ---
 
 ## Phytoplankton: Engines of Ocean Carbon
+
+Photosynthetic phytoplankton use sunlight to fix carbon dioxide into organic matter [@marbio-nasa-phyto].
 
 Phytoplankton are unicellular photosynthetic organisms that drift in the photic zone.
 Collectively they fix ~50 Pg C/year — ~50% of global primary production.

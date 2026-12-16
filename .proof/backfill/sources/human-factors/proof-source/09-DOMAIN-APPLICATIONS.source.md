@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-DOMAIN-APPLICATIONS.md or promote .proof/backfill/sources/human-factors/proof-source/09-DOMAIN-APPLICATIONS.source.md after review"
 proof_original: "09-DOMAIN-APPLICATIONS.md"
+proof_repair_command: "proof backfill 09-DOMAIN-APPLICATIONS.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/09-DOMAIN-APPLICATIONS.md
 canonical_path: human-factors/09-DOMAIN-APPLICATIONS.md
-backsource_ids: [proof-backfill:human-factors:09-domain-applications]
+backsource_ids: [proof-backfill:human-factors:09-domain-applications, git-history:human-factors:09-domain-applications]
 concepts: [domain-applications, crew-resource-management, patient-safety-hf, control-room-hf, rail-hf, maritime-hf, road-hf, apply-and-defer]
 root_concepts: [domain-applications]
 index_roles: [guide, root-concept]
@@ -96,6 +99,8 @@ idiom**.
 ---
 
 ## 1. Aviation — Where the Discipline Grew Up
+
+FAA crew resource management guidance covers developing, implementing, reinforcing, and assessing training for flightcrew members and other personnel essential to flight safety [@faa-crew-resource-management].
 
 Aviation is the discipline's birthplace (`01`), so its idioms are the most mature.
 

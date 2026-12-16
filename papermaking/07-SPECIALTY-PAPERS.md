@@ -206,6 +206,10 @@ oriented polypropylene) substrate with window features:
 
 ## Filter Paper
 
+The filtration medium is part of a test method. For example, the USGS
+gravimetric method defines suspended solids operationally as material
+retained on the specified glass-fiber filter [@usgsSuspendedSolids].
+
 Filter paper must have precise, reproducible pore structures and well-
 controlled flow rates.
 

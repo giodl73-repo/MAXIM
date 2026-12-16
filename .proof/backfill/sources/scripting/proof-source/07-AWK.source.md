@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-AWK.md or promote .proof/backfill/sources/scripting/proof-source/07-AWK.source.md after review"
 proof_original: "07-AWK.md"
+proof_repair_command: "proof backfill 07-AWK.md --output-source .proof/backfill/sources/scripting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -28,6 +31,8 @@ updated: null
 > Record-oriented stream processor. Not a shell — a declarative query language for text tables. The Unix equivalent of a mini SQL for stdin.
 
 ## The Text-Processing Tool Landscape
+
+By default, awk separates fields at runs of whitespace within a record [@scripting-source-07].
 
 ```
 Unix text-processing tool space — by capability level:

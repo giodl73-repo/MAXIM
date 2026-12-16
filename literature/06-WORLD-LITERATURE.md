@@ -60,6 +60,8 @@ updated: null
 
 ## Sanskrit Kavya and Rasa Theory
 
+Bharata’s *Nāṭyaśāstra* places the evocation of rasa, the aesthetic experience elicited in the audience, at the center of dramatic theory [@lit-inflibnet-rasa].
+
 Sanskrit literary tradition produced a formal theory of aesthetics — the **rasa theory** — that is one of the most sophisticated formal affect taxonomies in any literary tradition.
 
 ### Rasa: Formal Taxonomy of Aesthetic Emotion

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/international-relations/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/international-relations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ INTERNATIONAL RELATIONS — FIELD MAP
 ---
 
 ## The Great Debates
+
+Historians of the discipline have questioned the familiar account of a single, clearly bounded first debate between idealists and realists [@ir-schmidt-debates].
 
 International Relations as an academic discipline has been structured by a series of "great debates":
 

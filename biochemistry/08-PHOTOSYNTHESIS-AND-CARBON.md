@@ -73,6 +73,8 @@ instead of by burning fuel.
 
 ## The Light Reactions — Photons to Currency
 
+Light-dependent reactions make ATP and NADPH, which provide energy and reducing power for carbon fixation [@openstax-bio2e-8-2-the-light-dependent-reactions-of-photosynthesis].
+
 Light reactions happen in the **thylakoid membrane** of the chloroplast. Two
 **photosystems** (PSII and PSI) absorb light via chlorophyll, boosting electrons to
 high energy. The electrons flow down a transport chain, pumping protons and reducing

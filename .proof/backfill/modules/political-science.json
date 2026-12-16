@@ -36,9 +36,10 @@
       "political-science/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-political-science-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-political-science-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-political-science-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-political-science-source-corpus.mdport.json",
+    "mdport_pack_sections": 93,
     "guide_packs": [
       ".mdport/packs/maxim-political-science-overview.mdport.json",
       ".mdport/packs/maxim-political-science-ir-theory.mdport.json",
@@ -48,6 +49,15 @@
       ".mdport/packs/maxim-political-science-institutions.mdport.json",
       ".mdport/packs/maxim-political-science-political-economy.mdport.json"
     ],
+    "guide_pack_sections": {
+      "political-science/00-OVERVIEW.md": 11,
+      "political-science/01-IR-THEORY.md": 17,
+      "political-science/02-NUCLEAR-DETERRENCE.md": 12,
+      "political-science/03-GEOPOLITICS.md": 16,
+      "political-science/04-COMPARATIVE-POLITICS.md": 13,
+      "political-science/05-INSTITUTIONS.md": 11,
+      "political-science/06-POLITICAL-ECONOMY.md": 13
+    },
     "fletch_registry": ".fletch/registries/maxim-political-science-source-corpus.json"
   },
   "source_custody": {
@@ -56,7 +66,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 7 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 7 guides; Git provenance is recorded for 7 guides and pending for 0.",
+      "All 7 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -137,7 +148,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

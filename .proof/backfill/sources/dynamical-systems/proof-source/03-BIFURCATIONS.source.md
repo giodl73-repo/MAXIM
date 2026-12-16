@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-BIFURCATIONS.md or promote .proof/backfill/sources/dynamical-systems/proof-source/03-BIFURCATIONS.source.md after review"
 proof_original: "03-BIFURCATIONS.md"
+proof_repair_command: "proof backfill 03-BIFURCATIONS.md --output-source .proof/backfill/sources/dynamical-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -184,6 +187,8 @@ leaps to a distant attractor. Engineers fear subcritical bifurcations for exactl
 ---
 
 ## Hopf (birth of oscillation)
+
+A generic Hopf bifurcation requires a conjugate eigenvalue pair to cross the imaginary axis transversely, with the other eigenvalues off the axis and a nonzero first Lyapunov coefficient. The coefficient’s sign distinguishes supercritical and subcritical cases [@kuznetsov-hopf].
 
 The only one of the four that needs **two dimensions** and produces a **limit cycle**. A complex
 conjugate eigenvalue pair `λ = α(μ) ± iω` crosses the imaginary axis: `α(μ)` changes sign while

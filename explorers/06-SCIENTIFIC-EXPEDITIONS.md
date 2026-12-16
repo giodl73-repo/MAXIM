@@ -55,6 +55,8 @@ SCIENCE AT THE FRONTIER: 1799–1876
 
 ## Alexander von Humboldt (1769–1859)
 
+The Smithsonian holds Helen Maria Williams’s English translation of Humboldt’s account of his travels with Aimé Bonpland from 1799 to 1804 [@smithsonian-humboldt-bonpland].
+
 ### Bio Snapshot
 
 Prussian naturalist. Berlin, Freiberg (geology). Independently wealthy — spent his entire fortune on science. Latin American expedition (1799–1804): ~6,000+ species new to European science, 60,000 plant specimens. Wrote 30+ volumes of results (*Voyage to the Equinoctial Regions*, *Personal Narrative*, *Kosmos*). Died at 89 still working on *Kosmos*.

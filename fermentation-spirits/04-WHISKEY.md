@@ -49,6 +49,8 @@ updated: null
 
 ## Scotch Whisky
 
+The Scotch Whisky Regulations require maturation in Scotland for at least three years in oak casks no larger than 700 litres [@uk-scotch-whisky-regulations].
+
 ### The Legal Framework (Scotch Whisky Regulations 2009)
 
 ```

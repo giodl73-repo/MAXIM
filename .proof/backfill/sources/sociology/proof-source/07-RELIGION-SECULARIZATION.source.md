@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-RELIGION-SECULARIZATION.md or promote .proof/backfill/sources/sociology/proof-source/07-RELIGION-SECULARIZATION.source.md after review"
 proof_original: "07-RELIGION-SECULARIZATION.md"
+proof_repair_command: "proof backfill 07-RELIGION-SECULARIZATION.md --output-source .proof/backfill/sources/sociology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Religion and Secularization
 
 ## The Big Picture
+
+Durkheim's account of religion centers on the distinction between things treated as sacred and ordinary life [@sociology-source-07].
 
 Religion is simultaneously the most universal human institution and the one whose future trajectory is most contested. Sociologists since Durkheim have analyzed it not as a question of theological truth but as a **social phenomenon**: what functions it serves, how it changes with modernization, and why the "death of religion" predicted by 19th-century theorists has not occurred uniformly. The secularization debate is now the central empirical controversy in the sociology of religion.
 

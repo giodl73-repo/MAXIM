@@ -52,6 +52,8 @@ PROVING THE GLOBE: 1519–1770
 
 ## Ferdinand Magellan (1480–1521) and Juan Sebastián Elcano (c. 1487–1526)
 
+Magellan led the expedition at its departure in 1519. Elcano commanded the Victoria when it returned to Spain in 1522, completing the circumnavigation [@museo-ejercito-circumnavigation].
+
 ### Bio Snapshot
 
 **Magellan**: Portuguese nobleman who served in India and Malacca. Lost favor with Portuguese king; switched allegiance to Spain (1518). Proposed to reach the Spice Islands (Moluccas) by sailing west.

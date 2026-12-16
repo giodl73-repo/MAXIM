@@ -21,6 +21,11 @@ updated: null
 
 ## What Post-Impressionism Is
 
+Seurat placed small touches of color side by side in A Sunday on La
+Grande Jatte. The Art Institute’s account relates that procedure to his
+experiments with color theory.
+[@aicSeuratGrandeJatte].
+
 "Post-Impressionism" is not a movement — it's a critical label (coined by Roger Fry, 1910) for four painters who each took Impressionism as their starting point and pushed it in fundamentally different directions. They are united only by what they came after.
 
 ```

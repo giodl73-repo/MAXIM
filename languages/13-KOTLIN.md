@@ -25,6 +25,8 @@ updated: null
 
 ## Type System Snapshot
 
+In Kotlin, the nullable form of a type is written with a trailing question mark, as in `String?` [@languages-kotlin-null].
+
 | Axis | Kotlin |
 |------|--------|
 | Binding | Late — virtual by default (like Java) |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ACCESSIBILITY-INCLUSIVE-DESIGN.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/08-ACCESSIBILITY-INCLUSIVE-DESIGN.source.md after review"
 proof_original: "08-ACCESSIBILITY-INCLUSIVE-DESIGN.md"
+proof_repair_command: "proof backfill 08-ACCESSIBILITY-INCLUSIVE-DESIGN.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/08-ACCESSIBILITY-INCLUSIVE-DESIGN.md
 canonical_path: human-computer-interaction/08-ACCESSIBILITY-INCLUSIVE-DESIGN.md
-backsource_ids: [proof-backfill:human-computer-interaction:08-accessibility-inclusive-design]
+backsource_ids: [proof-backfill:human-computer-interaction:08-accessibility-inclusive-design, git-history:human-computer-interaction:08-accessibility-inclusive-design]
 concepts: [accessibility, inclusive-design, disability-models, wcag, assistive-technology, accessibility-tree, conformance-vs-usability]
 root_concepts: [accessibility]
 index_roles: [guide, root-concept]
@@ -361,6 +364,8 @@ AT that mediates, and the interface's responsibility.
 ---
 
 ## 5. WCAG 2.2 — What the Standard Is, Dated and Bounded
+
+WCAG 2.2 defines testable success criteria and three conformance levels. A conformance claim applies to full pages and, for a multi-page process, covers every page in the process [@w3cWcag22Design].
 
 The **Web Content Accessibility Guidelines** are the dominant technical standard.
 Versions and dates matter and must be cited:

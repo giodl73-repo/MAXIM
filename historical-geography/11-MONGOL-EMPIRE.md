@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In 1206, the Mongols proclaimed Temujin Chinggis Khan, a name also rendered Genghis Khan [@historical-geography-source-11].
+
 ```
 MONGOL EMPIRE — STEPPE HEARTLAND AND CONQUEST VECTORS
 =======================================================

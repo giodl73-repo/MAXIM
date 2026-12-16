@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: Ethics Landscape
 
+Act consequentialism makes the moral rightness of an act depend on its consequences [@phil-sep-consequentialism].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                           ETHICS                                         │

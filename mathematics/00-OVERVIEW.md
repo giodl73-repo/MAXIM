@@ -640,12 +640,13 @@ programming languages (Curry-Howard-Lambek), Haskell's type class hierarchy,
 and the algebraic theory of databases.
 
 **"I can never remember which integral theorem to use."**
-They are all one theorem: Stokes' theorem on manifolds, which says the
-integral of d(omega) over a region M equals the integral of omega over the
-boundary of M. Green's theorem, the divergence theorem, and the classical
-Stokes' theorem are special cases for different dimensions and different
-types of forms. Module 02 makes this explicit; module 09 gives the general
-version.
+Green's theorem, the divergence theorem, and the classical Stokes theorem
+fit the same pattern. On a compact oriented n-dimensional manifold M with
+boundary, integrate d(omega) over M or integrate the smooth (n−1)-form omega
+over its boundary with the induced orientation. The form you choose
+determines which vector-calculus formula you recover. Module 02 works
+through those formulas and module 09 gives the general version.
+[@mit2024stokes, §34.3]
 
 **"Measure theory exists only to torture analysis students."**
 No. Measure theory exists because Riemann integration breaks on limits.

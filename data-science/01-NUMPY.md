@@ -94,6 +94,8 @@ SQL aggregate on multiple columns:
 
 ## The ndarray Memory Model
 
+NumPy strides give byte increments for each axis. The byte offset for a valid index tuple is the sum of each index multiplied by its axis stride [@numpy-array-strides].
+
 This is the thing that actually matters. Once you understand the memory layout,
 broadcasting, views, copies, and performance characteristics all follow.
 

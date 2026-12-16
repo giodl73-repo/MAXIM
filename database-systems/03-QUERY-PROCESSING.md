@@ -129,6 +129,12 @@ because the plan space explodes super-exponentially.
 
 ## Statistics and Cardinality Estimation
 
+When diagnosing PostgreSQL 18 plans, compare estimated rows with actual rows
+and loop counts at each operator. Plain `EXPLAIN` shows the estimated plan.
+`EXPLAIN ANALYZE` executes the statement, including its side effects. Use
+a read-only example or an isolated scratch database when measuring a
+statement that writes. [@postgres18Explain]
+
 The optimizer never looks at the data during planning — it looks at **statistics**: compact
 summaries of column distributions, refreshed periodically or on a row-change threshold.
 

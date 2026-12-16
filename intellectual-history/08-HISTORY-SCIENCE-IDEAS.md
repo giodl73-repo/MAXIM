@@ -65,6 +65,8 @@ through internalist-externalist debates, to contextual, sociological, and postco
 
 ## The Major Historiographical Debates
 
+Calling a change a scientific revolution raises questions about its scale and timing, and about which practices or concepts were retained through the change [@sep-scientific-revolutions].
+
 ### The Internalist-Externalist Debate
 
 ```

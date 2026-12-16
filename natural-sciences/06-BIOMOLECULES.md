@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+Carbohydrates, lipids, proteins, and nucleic acids are four major classes of biological molecules [@ns-os-biomolecules].
+
 ```
 BIOMOLECULE     MONOMER           POLYMER              PRIMARY FUNCTION
 ──────────────────────────────────────────────────────────────────────────

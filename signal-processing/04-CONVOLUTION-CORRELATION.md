@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+For a linear time-invariant system, convolving the input with the impulse response gives the output [@signal-processing-source-04].
+
 Convolution and correlation are the fundamental operations of LTI signal processing.
 Convolution IS filtering. Correlation IS similarity measurement.
 

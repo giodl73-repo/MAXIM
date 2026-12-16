@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-GPU-ARCHITECTURE.md or promote .proof/backfill/sources/computer-architecture/proof-source/08-GPU-ARCHITECTURE.source.md after review"
 proof_original: "08-GPU-ARCHITECTURE.md"
+proof_repair_command: "proof backfill 08-GPU-ARCHITECTURE.md --output-source .proof/backfill/sources/computer-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -91,6 +94,8 @@ A CPU is optimized for LATENCY — minimize the time to complete a single instru
 ---
 
 ## SIMT Execution Model
+
+NVIDIA groups threads into 32-thread warps. When threads in a warp follow different branch paths, fewer threads can participate in each path, reducing utilization [@nvidia-cuda-simt, SIMT Architecture].
 
 Single Instruction, Multiple Threads — GPU's version of SIMD.
 

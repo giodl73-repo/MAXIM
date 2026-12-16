@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-factors/02-physical-ergonomics-anthropometrics.source-record.md
 canonical_path: .proof/backfill/sources/human-factors/02-physical-ergonomics-anthropometrics.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-factors:02-physical-ergonomics-anthropometrics]
 concepts: [physical-ergonomics, anthropometrics, percentile-design, accommodation, occupational-biomechanics, niosh-lifting-equation, musculoskeletal-risk]
 root_concepts: [physical-ergonomics]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `24` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `96dcc122`, `0a189c79` |
 
 ## Custody note
 

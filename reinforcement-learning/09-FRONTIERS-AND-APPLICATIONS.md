@@ -53,6 +53,8 @@ broken assumption and the research line that repairs it.
 
 ## Offline (Batch) RL
 
+Offline reinforcement learning trains from a fixed dataset without collecting additional environment interactions during training [@rl-source-09].
+
 Learn the best possible policy from a *fixed* dataset of logged transitions, with
 **no further interaction**. Critical when exploration is expensive, slow, or
 dangerous (healthcare, robotics, recommender systems, autonomous driving).

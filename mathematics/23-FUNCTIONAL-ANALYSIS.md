@@ -123,6 +123,8 @@ Separability important for: Schauder bases (countable basis), second-countabilit
 
 ## 2. Hilbert Spaces
 
+A Hilbert space is an inner-product space that is complete in the norm induced by its inner product. Completeness is what lets limits of norm-Cauchy sequences remain in the space [@mitFunctionalAnalysis].
+
 ### Inner Product Spaces
 
 A **Hilbert space** H is a complete inner product space. Inner product ⟨·,·⟩: H×H → 𝕂:

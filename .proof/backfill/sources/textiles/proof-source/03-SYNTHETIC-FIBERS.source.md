@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SYNTHETIC-FIBERS.md or promote .proof/backfill/sources/textiles/proof-source/03-SYNTHETIC-FIBERS.source.md after review"
 proof_original: "03-SYNTHETIC-FIBERS.md"
+proof_repair_command: "proof backfill 03-SYNTHETIC-FIBERS.md --output-source .proof/backfill/sources/textiles/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Synthetic Fibers
 
 ## The Big Picture: Untethering Textiles from Agriculture
+
+Polyester, nylon, and acrylic are distinct generic fiber names under U.S. textile labeling rules [@textiles-source-03].
 
 ```
 NATURAL → MANUFACTURED FIBER TIMELINE

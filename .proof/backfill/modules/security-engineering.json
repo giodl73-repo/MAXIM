@@ -40,9 +40,10 @@
       "security-engineering/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-security-engineering-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-security-engineering-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-security-engineering-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-security-engineering-source-corpus.mdport.json",
+    "mdport_pack_sections": 202,
     "guide_packs": [
       ".mdport/packs/maxim-security-engineering-overview.mdport.json",
       ".mdport/packs/maxim-security-engineering-threat-modeling.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-security-engineering-compliance.mdport.json",
       ".mdport/packs/maxim-security-engineering-threat-models.mdport.json"
     ],
+    "guide_pack_sections": {
+      "security-engineering/00-OVERVIEW.md": 10,
+      "security-engineering/01-THREAT-MODELING.md": 18,
+      "security-engineering/02-SECURE-DESIGN.md": 22,
+      "security-engineering/03-VULNERABILITY-MGMT.md": 16,
+      "security-engineering/04-SECURE-SDLC.md": 16,
+      "security-engineering/05-IDENTITY-ACCESS.md": 21,
+      "security-engineering/06-NETWORK-SECURITY.md": 13,
+      "security-engineering/07-INCIDENT-RESPONSE.md": 19,
+      "security-engineering/08-RED-BLUE-TEAM.md": 14,
+      "security-engineering/09-COMPLIANCE.md": 20,
+      "security-engineering/10-THREAT-MODELS.md": 33
+    },
     "fletch_registry": ".fletch/registries/maxim-security-engineering-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/computer-vision/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/computer-vision/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ statistics, and learned priors.
 ---
 
 ## The Pipeline: What This Directory Covers
+
+Typical vision tasks range from describing image structure with features to estimating motion, reconstructing shape, and recognizing objects. Which stages are needed depends on the question and the available observations [@szeliski-computer-vision, Image Formation and Structure from Motion].
 
 The guides follow the natural flow from raw photons to scene understanding. Each layer
 below is one or two guides.

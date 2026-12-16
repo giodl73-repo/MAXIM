@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-SOIL-CHEMISTRY.md or promote .proof/backfill/sources/soil-science/proof-source/04-SOIL-CHEMISTRY.source.md after review"
 proof_original: "04-SOIL-CHEMISTRY.md"
+proof_repair_command: "proof backfill 04-SOIL-CHEMISTRY.md --output-source .proof/backfill/sources/soil-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,11 @@ SOIL CHEMISTRY — FOUR INTERACTING SYSTEMS
 ---
 
 ## Section 1 — Cation Exchange Capacity (CEC)
+
+Negatively charged sites on clay and organic matter can hold cations.
+Cations in soil water can displace those held on the surfaces. CEC
+measures the amount of exchangeable charge per unit mass of soil
+[@nrcsAgronomyManualSoils, Cation exchange capacity].
 
 CEC is the total capacity of a soil to hold exchangeable cations. It is the most important single chemical property for predicting nutrient-holding ability.
 

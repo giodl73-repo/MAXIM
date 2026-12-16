@@ -77,6 +77,8 @@ The central irony: humanity traded dietary diversity and resilience for caloric 
 
 ## Vavilov Centers of Origin
 
+A region rich in cultivated varieties is a center of crop diversity. Identifying where domestication began also requires evidence about wild relatives and the history of cultivation [@fao-crop-origin-diversity].
+
 Nikolai Vavilov (1887–1943) identified regions with highest genetic diversity in crop species as centers of origin. Diversity clusters where domestication occurred.
 
 ```

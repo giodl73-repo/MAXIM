@@ -39,9 +39,10 @@
       "geochemistry/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-geochemistry-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-geochemistry-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-geochemistry-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-geochemistry-source-corpus.mdport.json",
+    "mdport_pack_sections": 127,
     "guide_packs": [
       ".mdport/packs/maxim-geochemistry-overview.mdport.json",
       ".mdport/packs/maxim-geochemistry-element-distribution.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-geochemistry-ocean-geochemistry.mdport.json",
       ".mdport/packs/maxim-geochemistry-planetary-geochemistry.mdport.json"
     ],
+    "guide_pack_sections": {
+      "geochemistry/00-OVERVIEW.md": 10,
+      "geochemistry/01-ELEMENT-DISTRIBUTION.md": 13,
+      "geochemistry/02-ISOTOPE-SYSTEMS.md": 14,
+      "geochemistry/03-GEOCHRONOLOGY.md": 13,
+      "geochemistry/04-STABLE-ISOTOPE-PALEO.md": 13,
+      "geochemistry/05-CARBON-CYCLE.md": 13,
+      "geochemistry/06-HYDROTHERMAL.md": 11,
+      "geochemistry/07-WEATHERING-SOILS.md": 13,
+      "geochemistry/08-OCEAN-GEOCHEMISTRY.md": 13,
+      "geochemistry/09-PLANETARY-GEOCHEMISTRY.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-geochemistry-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

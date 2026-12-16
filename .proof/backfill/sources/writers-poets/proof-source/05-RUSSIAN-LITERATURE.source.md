@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-RUSSIAN-LITERATURE.md or promote .proof/backfill/sources/writers-poets/proof-source/05-RUSSIAN-LITERATURE.source.md after review"
 proof_original: "05-RUSSIAN-LITERATURE.md"
+proof_repair_command: "proof backfill 05-RUSSIAN-LITERATURE.md --output-source .proof/backfill/sources/writers-poets/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Russian Literature — Pushkin, Gogol, Turgenev, Dostoevsky, Tolstoy, Chekhov
 
 ## The Russian Literary Context
+
+Alexander Pushkin wrote *Eugene Onegin* as a novel in verse [@writers-poets-source-05].
 
 Russian literature develops roughly 100 years later than Western European literature but compresses that development rapidly and produces some of the most significant works in any tradition. The context:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/economics/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -28,6 +31,8 @@ updated: null
 ---
 
 ## Big Picture
+
+Scarcity creates trade-offs even when no money changes hands. The opportunity cost of a choice is the value of the best alternative forgone [@openstax-econ-tradeoffs].
 
 ```
 LAYERED STRUCTURE OF ECONOMICS:

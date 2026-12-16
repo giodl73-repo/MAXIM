@@ -4,7 +4,7 @@
   "registry_id": "maxim-climate-science-source-corpus",
   "fletches": [
     {
-      "id": "maxim.climate-science.source-corpus.pebble",
+      "id": "maxim.climate-science.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,72 @@
       ],
       "edges": [
         {
-          "to": "maxim-climate-science-source-corpus",
+          "to": "maxim.climate-science.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-climate-science-source-corpus.json",
             "module": "climate-science",
+            "guide": "climate-science/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.climate-science.carbon-cycle.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "climate-science",
+            "guide": "climate-science/01-CARBON-CYCLE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.climate-science.climate-models.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "climate-science",
+            "guide": "climate-science/02-CLIMATE-MODELS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.climate-science.feedbacks-tipping.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "climate-science",
+            "guide": "climate-science/03-FEEDBACKS-TIPPING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.climate-science.emissions-pathways.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "climate-science",
+            "guide": "climate-science/04-EMISSIONS-PATHWAYS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.climate-science.impacts.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "climate-science",
+            "guide": "climate-science/05-IMPACTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.climate-science.mitigation-geo.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "climate-science",
+            "guide": "climate-science/06-MITIGATION-GEO.md",
             "custody": "partial"
           }
         }
@@ -35,14 +95,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "climate-science",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +118,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.source-corpus.pebble",
+          "to": "maxim.climate-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "climate-science",
             "guide": "climate-science/00-OVERVIEW.md",
@@ -91,7 +152,7 @@
       }
     },
     {
-      "id": "maxim.climate-science.overview.pebble",
+      "id": "maxim.climate-science.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +162,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.overview.view",
+          "to": "maxim.climate-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "climate-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.climate-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-climate-science-overview.json",
-            "module": "climate-science",
+            "guide": "climate-science/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +178,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-climate-science-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +339,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.source-corpus.pebble",
+          "to": "maxim.climate-science.carbon-cycle.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "climate-science",
             "guide": "climate-science/01-CARBON-CYCLE.md",
@@ -320,7 +373,7 @@
       }
     },
     {
-      "id": "maxim.climate-science.carbon-cycle.pebble",
+      "id": "maxim.climate-science.carbon-cycle.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +383,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.carbon-cycle.view",
+          "to": "maxim.climate-science.carbon-cycle.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "climate-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.climate-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-climate-science-carbon-cycle.json",
-            "module": "climate-science",
+            "guide": "climate-science/01-CARBON-CYCLE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +399,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-climate-science-carbon-cycle.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +560,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.source-corpus.pebble",
+          "to": "maxim.climate-science.climate-models.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "climate-science",
             "guide": "climate-science/02-CLIMATE-MODELS.md",
@@ -549,7 +594,7 @@
       }
     },
     {
-      "id": "maxim.climate-science.climate-models.pebble",
+      "id": "maxim.climate-science.climate-models.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +604,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.climate-models.view",
+          "to": "maxim.climate-science.climate-models.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "climate-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.climate-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-climate-science-climate-models.json",
-            "module": "climate-science",
+            "guide": "climate-science/02-CLIMATE-MODELS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +620,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-climate-science-climate-models.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +781,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.source-corpus.pebble",
+          "to": "maxim.climate-science.feedbacks-tipping.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "climate-science",
             "guide": "climate-science/03-FEEDBACKS-TIPPING.md",
@@ -778,7 +815,7 @@
       }
     },
     {
-      "id": "maxim.climate-science.feedbacks-tipping.pebble",
+      "id": "maxim.climate-science.feedbacks-tipping.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +825,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.feedbacks-tipping.view",
+          "to": "maxim.climate-science.feedbacks-tipping.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "climate-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.climate-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-climate-science-feedbacks-tipping.json",
-            "module": "climate-science",
+            "guide": "climate-science/03-FEEDBACKS-TIPPING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +841,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-climate-science-feedbacks-tipping.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1002,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.source-corpus.pebble",
+          "to": "maxim.climate-science.emissions-pathways.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "climate-science",
             "guide": "climate-science/04-EMISSIONS-PATHWAYS.md",
@@ -1007,7 +1036,7 @@
       }
     },
     {
-      "id": "maxim.climate-science.emissions-pathways.pebble",
+      "id": "maxim.climate-science.emissions-pathways.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1046,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.emissions-pathways.view",
+          "to": "maxim.climate-science.emissions-pathways.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "climate-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.climate-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-climate-science-emissions-pathways.json",
-            "module": "climate-science",
+            "guide": "climate-science/04-EMISSIONS-PATHWAYS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1062,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-climate-science-emissions-pathways.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1223,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.source-corpus.pebble",
+          "to": "maxim.climate-science.impacts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "climate-science",
             "guide": "climate-science/05-IMPACTS.md",
@@ -1236,7 +1257,7 @@
       }
     },
     {
-      "id": "maxim.climate-science.impacts.pebble",
+      "id": "maxim.climate-science.impacts.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1267,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.impacts.view",
+          "to": "maxim.climate-science.impacts.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "climate-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.climate-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-climate-science-impacts.json",
-            "module": "climate-science",
+            "guide": "climate-science/05-IMPACTS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1283,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-climate-science-impacts.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1444,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.source-corpus.pebble",
+          "to": "maxim.climate-science.mitigation-geo.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "climate-science",
             "guide": "climate-science/06-MITIGATION-GEO.md",
@@ -1465,7 +1478,7 @@
       }
     },
     {
-      "id": "maxim.climate-science.mitigation-geo.pebble",
+      "id": "maxim.climate-science.mitigation-geo.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1488,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.climate-science.mitigation-geo.view",
+          "to": "maxim.climate-science.mitigation-geo.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "climate-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.climate-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-climate-science-mitigation-geo.json",
-            "module": "climate-science",
+            "guide": "climate-science/06-MITIGATION-GEO.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1504,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-climate-science-mitigation-geo.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

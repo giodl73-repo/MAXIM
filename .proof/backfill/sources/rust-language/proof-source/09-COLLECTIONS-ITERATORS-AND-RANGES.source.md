@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-COLLECTIONS-ITERATORS-AND-RANGES.md or promote .proof/backfill/sources/rust-language/proof-source/09-COLLECTIONS-ITERATORS-AND-RANGES.source.md after review"
 proof_original: "09-COLLECTIONS-ITERATORS-AND-RANGES.md"
+proof_repair_command: "proof backfill 09-COLLECTIONS-ITERATORS-AND-RANGES.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/09-COLLECTIONS-ITERATORS-AND-RANGES.md
 canonical_path: rust-language/09-COLLECTIONS-ITERATORS-AND-RANGES.md
-backsource_ids: [proof-backfill:rust-language:09-collections-iterators-and-ranges]
+backsource_ids: [proof-backfill:rust-language:09-collections-iterators-and-ranges, git-history:rust-language:09-collections-iterators-and-ranges]
 concepts: [Vec, HashMap, BTreeMap, HashSet, VecDeque, slices, iterators, iterator adapters, ranges, ExactSizeIterator, FusedIterator, DoubleEndedIterator]
 root_concepts: [collections, iterators]
 index_roles: [guide, root-concept]
@@ -99,6 +102,8 @@ sum(&[4, 5, 6]);
 ```
 
 ## Iterators: Lazy, Composable, Zero-Cost
+
+Constructing a `map` adapter does not call its mapping function. The work happens as a consumer requests items from the iterator [@rustStdIterator].
 
 Everything hangs off one method: `fn next(&mut self) -> Option<Self::Item>`.
 Adapters are lazy wrappers; consumers pull. Because each adapter is a distinct

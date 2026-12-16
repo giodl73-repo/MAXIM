@@ -62,6 +62,8 @@ optimization target differs.
 
 ## Layer 1: Dry Bulk and General Cargo
 
+SOLAS defines a bulk carrier by its primary intended cargo: dry cargo carried in bulk [@nav-solas-bulk].
+
 The oldest and simplest mission: move solid cargo. The split is **bulk** (loose,
 poured — grain, coal, ore) versus **unitized** (in containers or on pallets).
 

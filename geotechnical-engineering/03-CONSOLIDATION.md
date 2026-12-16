@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Under sustained loading, excess pore-water pressure dissipates as water drains. The soil skeleton progressively carries more of the load [@fhwa-site-characterization-consolidation].
+
 When a saturated, low-permeability soil (clay, silt) is loaded, it cannot immediately expel its pore water. The load is temporarily carried by increased pore pressure. Over time, the excess pore pressure dissipates, the effective stress increases, and the soil skeleton compresses — this is consolidation. The settlement can be large (meters for soft clay) and slow (years to decades). Understanding both magnitude and time rate is essential for foundation design.
 
 ```

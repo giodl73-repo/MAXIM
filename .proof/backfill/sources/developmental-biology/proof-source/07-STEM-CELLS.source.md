@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-STEM-CELLS.md or promote .proof/backfill/sources/developmental-biology/proof-source/07-STEM-CELLS.source.md after review"
 proof_original: "07-STEM-CELLS.md"
+proof_repair_command: "proof backfill 07-STEM-CELLS.md --output-source .proof/backfill/sources/developmental-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Stem Cells: Pluripotency and Differentiation
 
 ## The Big Picture
+
+Stem cells can renew themselves and generate differentiated cells. The range of cell types they can produce varies with the kind of stem cell [@nih-stem-cell-basics].
 
 Stem cells are defined by two properties: self-renewal (can make more stem cells) and potency (can generate differentiated cell types). The hierarchy from totipotent zygote to committed progenitor is a one-way cascade under normal conditions — until reprogramming broke that assumption.
 

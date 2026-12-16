@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+Weather describes atmospheric conditions over short periods, while climate describes patterns over longer periods [@ns-nasa-climate].
+
 ```
 LAYER          HEIGHT (km)   TEMP PROFILE   KEY PROCESSES
 ────────────────────────────────────────────────────────────────────

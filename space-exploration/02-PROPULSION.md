@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+NASA's Dawn mission used ion propulsion to visit and orbit both Vesta and Ceres [@space-exploration-source-02].
+
 All rocket propulsion works by the same principle: expelling mass backward to create thrust (Newton's third law). The systems differ in how energetically they can expel that mass, and this determines Isp (efficiency) and thrust (force). There is always a fundamental tradeoff: high Isp (efficiency) comes with low thrust, and vice versa.
 
 ```

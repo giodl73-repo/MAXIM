@@ -191,6 +191,8 @@ Standard: SQL                            Standard: emerging (ISO GQL 2024)
 
 ## 4. Graph Convolutional Network (GCN)
 
+Kipf and Welling’s graph convolution aggregates features from neighboring nodes and the node itself using a degree-normalized adjacency matrix with self-loops [@kipf-welling-gcn, section 2].
+
 **Kipf & Welling (2017)**: first-order approximation of ChebNet:
 
 ```

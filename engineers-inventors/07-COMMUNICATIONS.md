@@ -65,6 +65,8 @@ THE COMMUNICATIONS REVOLUTION: 1837–1950
 
 ## Samuel Morse (1791–1872) and Alfred Vail (1807–1859)
 
+The Library of Congress holds the outgoing paper tape from the May 24, 1844 demonstration, when Morse sent a message from Washington to Vail in Baltimore [@loc-first-telegraph-message].
+
 ### Bio Snapshot
 
 **Morse**: American painter and inventor. Yale. Portrait painter (painted Lafayette, DeWitt Clinton). Conceived the telegraph while sailing back from Europe in 1832, after hearing about electromagnets. Spent years developing it with limited resources.

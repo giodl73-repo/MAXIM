@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-RESTORATION.md or promote .proof/backfill/sources/coral-reefs/proof-source/09-RESTORATION.source.md after review"
 proof_original: "09-RESTORATION.md"
+proof_repair_command: "proof backfill 09-RESTORATION.md --output-source .proof/backfill/sources/coral-reefs/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Reef Restoration: Coral Gardening, Assisted Evolution, Scale
 
 ## The Big Picture
+
+Reef restoration can include returning nursery-grown colonies to damaged sites and improving habitat conditions for natural coral growth [@noaa-coral-restoration].
 
 Reef restoration is a young field confronting an enormous mismatch of scale: the global reef crisis affects ~300,000 km² of reef, while even the most ambitious restoration programs operate at hectare to sub-km² scale. This is not a reason to abandon restoration — it serves critical functions in local reef recovery and in developing the tools for larger-scale interventions. But it requires clear-eyed assessment of what each technique can and cannot achieve.
 

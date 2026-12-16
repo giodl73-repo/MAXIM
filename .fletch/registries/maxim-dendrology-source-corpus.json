@@ -4,7 +4,7 @@
   "registry_id": "maxim-dendrology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.dendrology.source-corpus.pebble",
+      "id": "maxim.dendrology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-dendrology-source-corpus",
+          "to": "maxim.dendrology.ecologist-frame.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-source-corpus.json",
             "module": "dendrology",
+            "guide": "dendrology/00-ECOLOGIST-FRAME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dendrology.overview.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dendrology",
+            "guide": "dendrology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dendrology.tree-anatomy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dendrology",
+            "guide": "dendrology/01-TREE-ANATOMY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dendrology.wood-properties.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dendrology",
+            "guide": "dendrology/02-WOOD-PROPERTIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dendrology.dendrochronology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dendrology",
+            "guide": "dendrology/03-DENDROCHRONOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dendrology.forest-ecology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dendrology",
+            "guide": "dendrology/04-FOREST-ECOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dendrology.temperate-trees.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dendrology",
+            "guide": "dendrology/05-TEMPERATE-TREES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dendrology.tropical-trees.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dendrology",
+            "guide": "dendrology/06-TROPICAL-TREES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dendrology.silviculture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dendrology",
+            "guide": "dendrology/07-SILVICULTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dendrology.forest-economics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dendrology",
+            "guide": "dendrology/08-FOREST-ECONOMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dendrology.conservation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dendrology",
+            "guide": "dendrology/09-CONSERVATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "dendrology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.ecologist-frame.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/00-ECOLOGIST-FRAME.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.ecologist-frame.pebble",
+      "id": "maxim.dendrology.ecologist-frame.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.ecologist-frame.view",
+          "to": "maxim.dendrology.ecologist-frame.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-ecologist-frame.json",
-            "module": "dendrology",
+            "guide": "dendrology/00-ECOLOGIST-FRAME.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-ecologist-frame.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/00-OVERVIEW.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.overview.pebble",
+      "id": "maxim.dendrology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.overview.view",
+          "to": "maxim.dendrology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-overview.json",
-            "module": "dendrology",
+            "guide": "dendrology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.tree-anatomy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/01-TREE-ANATOMY.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.tree-anatomy.pebble",
+      "id": "maxim.dendrology.tree-anatomy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.tree-anatomy.view",
+          "to": "maxim.dendrology.tree-anatomy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-tree-anatomy.json",
-            "module": "dendrology",
+            "guide": "dendrology/01-TREE-ANATOMY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-tree-anatomy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.wood-properties.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/02-WOOD-PROPERTIES.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.wood-properties.pebble",
+      "id": "maxim.dendrology.wood-properties.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.wood-properties.view",
+          "to": "maxim.dendrology.wood-properties.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-wood-properties.json",
-            "module": "dendrology",
+            "guide": "dendrology/02-WOOD-PROPERTIES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-wood-properties.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.dendrochronology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/03-DENDROCHRONOLOGY.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.dendrochronology.pebble",
+      "id": "maxim.dendrology.dendrochronology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.dendrochronology.view",
+          "to": "maxim.dendrology.dendrochronology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-dendrochronology.json",
-            "module": "dendrology",
+            "guide": "dendrology/03-DENDROCHRONOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-dendrochronology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.forest-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/04-FOREST-ECOLOGY.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.forest-ecology.pebble",
+      "id": "maxim.dendrology.forest-ecology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.forest-ecology.view",
+          "to": "maxim.dendrology.forest-ecology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-forest-ecology.json",
-            "module": "dendrology",
+            "guide": "dendrology/04-FOREST-ECOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-forest-ecology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.temperate-trees.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/05-TEMPERATE-TREES.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.temperate-trees.pebble",
+      "id": "maxim.dendrology.temperate-trees.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.temperate-trees.view",
+          "to": "maxim.dendrology.temperate-trees.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-temperate-trees.json",
-            "module": "dendrology",
+            "guide": "dendrology/05-TEMPERATE-TREES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-temperate-trees.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.tropical-trees.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/06-TROPICAL-TREES.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.tropical-trees.pebble",
+      "id": "maxim.dendrology.tropical-trees.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.tropical-trees.view",
+          "to": "maxim.dendrology.tropical-trees.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-tropical-trees.json",
-            "module": "dendrology",
+            "guide": "dendrology/06-TROPICAL-TREES.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-tropical-trees.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.silviculture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/07-SILVICULTURE.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.silviculture.pebble",
+      "id": "maxim.dendrology.silviculture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.silviculture.view",
+          "to": "maxim.dendrology.silviculture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-silviculture.json",
-            "module": "dendrology",
+            "guide": "dendrology/07-SILVICULTURE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-silviculture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.forest-economics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/08-FOREST-ECONOMICS.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.forest-economics.pebble",
+      "id": "maxim.dendrology.forest-economics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.forest-economics.view",
+          "to": "maxim.dendrology.forest-economics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-forest-economics.json",
-            "module": "dendrology",
+            "guide": "dendrology/08-FOREST-ECONOMICS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-forest-economics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.source-corpus.pebble",
+          "to": "maxim.dendrology.conservation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dendrology",
             "guide": "dendrology/09-CONSERVATION.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.dendrology.conservation.pebble",
+      "id": "maxim.dendrology.conservation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dendrology.conservation.view",
+          "to": "maxim.dendrology.conservation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dendrology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dendrology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dendrology-conservation.json",
-            "module": "dendrology",
+            "guide": "dendrology/09-CONSERVATION.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dendrology-conservation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

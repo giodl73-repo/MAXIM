@@ -171,6 +171,8 @@ KEY REGIONAL STONEWARE CLAYS:
 
 ## Porcelain Body
 
+Hard-paste porcelain traditionally combines kaolin with a feldspathic material. Its fired body is typically white and can be translucent in thin sections [@vamCeramicsGlossary].
+
 The pinnacle. Requires the right combination of materials — kaolin (whiteness + structure), feldspar (glass/flux), and silica (glass network).
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-ASYNC-FUTURES-AND-PINNING.md or promote .proof/backfill/sources/rust-language/proof-source/14-ASYNC-FUTURES-AND-PINNING.source.md after review"
 proof_original: "14-ASYNC-FUTURES-AND-PINNING.md"
+proof_repair_command: "proof backfill 14-ASYNC-FUTURES-AND-PINNING.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/14-ASYNC-FUTURES-AND-PINNING.md
 canonical_path: rust-language/14-ASYNC-FUTURES-AND-PINNING.md
-backsource_ids: [proof-backfill:rust-language:14-async-futures-and-pinning]
+backsource_ids: [proof-backfill:rust-language:14-async-futures-and-pinning, git-history:rust-language:14-async-futures-and-pinning]
 concepts: [async, await, futures, poll, executors, wakers, cancellation, Pin, Unpin, Send futures, tokio]
 root_concepts: [async]
 index_roles: [guide, root-concept]
@@ -97,6 +100,8 @@ async fn main() {
 ```
 
 ## The `Future` Trait, Poll, and Wakers
+
+A future returning `Pending` arranges for a wake when it can make progress. If it stores a waker across polls, it should retain the one from the most recent `Context` [@rustStdFuture].
 
 ```rust
 trait Future {

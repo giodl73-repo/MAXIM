@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-QUANTUM-COMMUNICATION.md or promote .proof/backfill/sources/quantum-computing/proof-source/06-QUANTUM-COMMUNICATION.source.md after review"
 proof_original: "06-QUANTUM-COMMUNICATION.md"
+proof_repair_command: "proof backfill 06-QUANTUM-COMMUNICATION.md --output-source .proof/backfill/sources/quantum-computing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Quantum Communication and QKD
 
 ## The Big Picture
+
+The no-cloning theorem rules out a universal operation that perfectly copies an unknown quantum state [@quantum-computing-source-06].
 
 ```
 

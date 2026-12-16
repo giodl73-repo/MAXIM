@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BASH.md or promote .proof/backfill/sources/scripting/proof-source/04-BASH.source.md after review"
 proof_original: "04-BASH.md"
+proof_repair_command: "proof backfill 04-BASH.md --output-source .proof/backfill/sources/scripting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Shell Landscape
+
+A Bash function normally executes in the current shell context without starting a new shell process [@scripting-source-04].
 
 ```
 Shell Family Tree and Deployment Context

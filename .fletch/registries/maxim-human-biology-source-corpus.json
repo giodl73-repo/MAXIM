@@ -4,7 +4,7 @@
   "registry_id": "maxim-human-biology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.human-biology.source-corpus.pebble",
+      "id": "maxim.human-biology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-human-biology-source-corpus",
+          "to": "maxim.human-biology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-source-corpus.json",
             "module": "human-biology",
+            "guide": "human-biology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.human-biology.musculoskeletal.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "human-biology",
+            "guide": "human-biology/01-MUSCULOSKELETAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.human-biology.cardiovascular.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "human-biology",
+            "guide": "human-biology/02-CARDIOVASCULAR.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.human-biology.respiratory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "human-biology",
+            "guide": "human-biology/03-RESPIRATORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.human-biology.nervous-system.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "human-biology",
+            "guide": "human-biology/04-NERVOUS-SYSTEM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.human-biology.endocrine.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "human-biology",
+            "guide": "human-biology/05-ENDOCRINE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.human-biology.immune.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "human-biology",
+            "guide": "human-biology/06-IMMUNE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.human-biology.digestive.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "human-biology",
+            "guide": "human-biology/07-DIGESTIVE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.human-biology.renal.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "human-biology",
+            "guide": "human-biology/08-RENAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.human-biology.reproductive.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "human-biology",
+            "guide": "human-biology/09-REPRODUCTIVE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.human-biology.integumentary.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "human-biology",
+            "guide": "human-biology/10-INTEGUMENTARY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "human-biology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.overview.pebble",
+      "id": "maxim.human-biology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.overview.view",
+          "to": "maxim.human-biology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-overview.json",
-            "module": "human-biology",
+            "guide": "human-biology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.musculoskeletal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/01-MUSCULOSKELETAL.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.musculoskeletal.pebble",
+      "id": "maxim.human-biology.musculoskeletal.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.musculoskeletal.view",
+          "to": "maxim.human-biology.musculoskeletal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-musculoskeletal.json",
-            "module": "human-biology",
+            "guide": "human-biology/01-MUSCULOSKELETAL.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-musculoskeletal.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.cardiovascular.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/02-CARDIOVASCULAR.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.cardiovascular.pebble",
+      "id": "maxim.human-biology.cardiovascular.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.cardiovascular.view",
+          "to": "maxim.human-biology.cardiovascular.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-cardiovascular.json",
-            "module": "human-biology",
+            "guide": "human-biology/02-CARDIOVASCULAR.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-cardiovascular.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.respiratory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/03-RESPIRATORY.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.respiratory.pebble",
+      "id": "maxim.human-biology.respiratory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.respiratory.view",
+          "to": "maxim.human-biology.respiratory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-respiratory.json",
-            "module": "human-biology",
+            "guide": "human-biology/03-RESPIRATORY.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-respiratory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.nervous-system.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/04-NERVOUS-SYSTEM.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.nervous-system.pebble",
+      "id": "maxim.human-biology.nervous-system.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.nervous-system.view",
+          "to": "maxim.human-biology.nervous-system.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-nervous-system.json",
-            "module": "human-biology",
+            "guide": "human-biology/04-NERVOUS-SYSTEM.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-nervous-system.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.endocrine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/05-ENDOCRINE.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.endocrine.pebble",
+      "id": "maxim.human-biology.endocrine.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.endocrine.view",
+          "to": "maxim.human-biology.endocrine.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-endocrine.json",
-            "module": "human-biology",
+            "guide": "human-biology/05-ENDOCRINE.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-endocrine.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.immune.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/06-IMMUNE.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.immune.pebble",
+      "id": "maxim.human-biology.immune.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.immune.view",
+          "to": "maxim.human-biology.immune.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-immune.json",
-            "module": "human-biology",
+            "guide": "human-biology/06-IMMUNE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-immune.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.digestive.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/07-DIGESTIVE.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.digestive.pebble",
+      "id": "maxim.human-biology.digestive.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.digestive.view",
+          "to": "maxim.human-biology.digestive.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-digestive.json",
-            "module": "human-biology",
+            "guide": "human-biology/07-DIGESTIVE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-digestive.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.renal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/08-RENAL.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.renal.pebble",
+      "id": "maxim.human-biology.renal.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.renal.view",
+          "to": "maxim.human-biology.renal.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-renal.json",
-            "module": "human-biology",
+            "guide": "human-biology/08-RENAL.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-renal.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.reproductive.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/09-REPRODUCTIVE.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.reproductive.pebble",
+      "id": "maxim.human-biology.reproductive.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.reproductive.view",
+          "to": "maxim.human-biology.reproductive.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-reproductive.json",
-            "module": "human-biology",
+            "guide": "human-biology/09-REPRODUCTIVE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-reproductive.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.source-corpus.pebble",
+          "to": "maxim.human-biology.integumentary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "human-biology",
             "guide": "human-biology/10-INTEGUMENTARY.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.human-biology.integumentary.pebble",
+      "id": "maxim.human-biology.integumentary.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.human-biology.integumentary.view",
+          "to": "maxim.human-biology.integumentary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "human-biology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.human-biology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-human-biology-integumentary.json",
-            "module": "human-biology",
+            "guide": "human-biology/10-INTEGUMENTARY.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-human-biology-integumentary.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

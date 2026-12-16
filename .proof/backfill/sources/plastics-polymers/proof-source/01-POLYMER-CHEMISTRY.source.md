@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-POLYMER-CHEMISTRY.md or promote .proof/backfill/sources/plastics-polymers/proof-source/01-POLYMER-CHEMISTRY.source.md after review"
 proof_original: "01-POLYMER-CHEMISTRY.md"
+proof_repair_command: "proof backfill 01-POLYMER-CHEMISTRY.md --output-source .proof/backfill/sources/plastics-polymers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ you see in a datasheet.
 ---
 
 ## Polymerization Mechanisms
+
+In chain polymerization, a monomer adds at an active site on a growing chain and the reaction regenerates an active site [@plast-iupac-chain].
 
 ### Addition (Chain-Growth) Polymerization
 

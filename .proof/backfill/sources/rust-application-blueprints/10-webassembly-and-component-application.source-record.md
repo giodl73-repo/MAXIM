@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-application-blueprints/10-webassembly-and-component-application.source-record.md
 canonical_path: .proof/backfill/sources/rust-application-blueprints/10-webassembly-and-component-application.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-application-blueprints:10-webassembly-and-component-application]
 concepts: [webassembly, component model, wasi, browser wasm, host imports, capability security, interface versioning]
 root_concepts: [rust-application-blueprints]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

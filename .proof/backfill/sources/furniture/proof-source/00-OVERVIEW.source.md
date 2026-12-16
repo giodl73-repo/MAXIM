@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/furniture/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/furniture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ Every piece of furniture is an answer to the same question: how do we support an
 ---
 
 ## The Trade Taxonomy
+
+Flat-pack furniture is designed to be transported in pieces and assembled later. IKEA’s museum traces earlier Swedish examples, including the 1944 Triva series [@ikea-flatpack-history].
 
 Furniture has never been one trade. Historically it was four, each with distinct guild standing and skills:
 

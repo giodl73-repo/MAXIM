@@ -60,6 +60,8 @@ of history and interpretation theory.
 
 ## The Problem of Anachronism
 
+A contextual reading asks what an author could have been doing with an argument in the debates and conventions of the author’s own time [@skinner-meaning-understanding].
+
 The central methodological danger in intellectual history:
 
 ```

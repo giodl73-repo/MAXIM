@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+An argument is deductively valid if there is no case in which all its
+premises are true and its conclusion is false. Truth tables and formal
+derivations give different ways to investigate validity
+[@forallxCalgary, Parts I and III–IV].
+
 Logic is the formal study of **valid inference**. The field spans formal systems from Boolean
 algebra all the way to Gödel's incompleteness results that place hard limits on what any
 consistent system can prove.

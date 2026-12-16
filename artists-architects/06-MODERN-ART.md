@@ -21,6 +21,11 @@ updated: null
 
 ## The Modern Art Revolution (1905–1940)
 
+Picasso and Braque developed Cubism together. Their paintings broke with
+fixed-point perspective by bringing multiple views of a subject into a
+single composition.
+[@metCubism].
+
 Modern art was not a single movement but a series of overlapping revolutions that dismantled every assumption of Western painting:
 
 ```

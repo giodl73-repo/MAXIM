@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-MATERIAL-CULTURE.md or promote .proof/backfill/sources/social-history/proof-source/07-MATERIAL-CULTURE.source.md after review"
 proof_original: "07-MATERIAL-CULTURE.md"
+proof_repair_command: "proof backfill 07-MATERIAL-CULTURE.md --output-source .proof/backfill/sources/social-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Material Culture and the History of Things
 
 ## The Big Picture
+
+Jules David Prown treats artifacts as evidence for studying the culture that produced and used them [@social-history-source-07].
 
 Material culture history studies the physical objects, artifacts, environments, and substances
 that humans make, use, and inhabit. Things are not just passive products of society — they shape

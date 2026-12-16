@@ -68,6 +68,8 @@ flexing) and then *floating* structures held by mooring or by the dynamic positi
 
 ## Layer 1: Fixed Structures — Building on the Seabed
 
+Monopiles and jackets are examples of fixed offshore wind foundations that transfer loads to the seabed [@nav-boem-foundation].
+
 In shallow-to-moderate water (to ~400-500 m) you can plant the structure on the seabed and
 treat it as a tall, slender tower standing in moving water. The loads are wind and,
 dominantly, **wave forces on the submerged members**.

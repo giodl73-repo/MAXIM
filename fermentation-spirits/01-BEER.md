@@ -46,6 +46,8 @@ KEY INPUTS AT EACH STAGE:
 
 ## Stage 1: Malting
 
+Steeping hydrates barley and initiates germination. During germination the grain develops enzymes that later help break down starch, and kilning stops growth [@ukmalt-malting].
+
 Malting converts raw barley into a stable enzyme-rich substrate for mashing.
 
 ```

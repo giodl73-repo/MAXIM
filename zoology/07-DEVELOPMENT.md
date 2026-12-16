@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Hox genes help specify the identities of regions along the head-to-tail axis during animal development [@openstaxAnimalDevelopment].
+
 Developmental biology studies how a single fertilized cell becomes a complex multicellular organism with hundreds of cell types in precise spatial arrangements. Evolutionary developmental biology (evo-devo) asks how developmental processes evolve — and reveals that macroevolutionary morphological change is largely driven by modifications to gene regulation, not protein sequence changes. The discovery that ~600 Mya diverged organisms share the same genetic toolkit for development was the major surprise of molecular developmental biology.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/photography/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/photography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -77,14 +80,17 @@ ERA         RECORDING MEDIUM            KEY INNOVATION
 
 ## The Fundamental Exposure Triangle
 
-All photography — film or digital — is governed by three coupled parameters:
+In digital photography, aperture and shutter time control how much light
+reaches the sensor for a given scene. The ISO setting affects how the camera
+maps the resulting signal to image brightness and can influence its exposure
+metering [@nikonIsoControl].
 
 ```
                         EXPOSURE
                        /    |    \
                       /     |     \
              APERTURE    SHUTTER   ISO / FILM SPEED
-             (f-stop)    SPEED     (sensor sensitivity)
+             (f-stop)    SPEED     (film speed / digital gain)
                 │           │             │
                 ▼           ▼             ▼
             Controls     Controls      Controls
@@ -93,15 +99,16 @@ All photography — film or digital — is governed by three coupled parameters:
             depth of     shake         dynamic range
             field
 
-Stop doubling: each full stop doubles the light reaching the sensor
+Opening the aperture one stop or doubling shutter time doubles exposure.
 
   f-stops:  f/1.4  f/2  f/2.8  f/4  f/5.6  f/8  f/11  f/16  f/22
   shutter:  1s  1/2  1/4  1/8  1/15  1/30  1/60  1/125  1/250  1/500  1/1000
   ISO:      50  100  200  400  800  1600  3200  6400  12800  25600
 
-EV (Exposure Value) combines all three:
+EV (Exposure Value) describes the aperture and shutter combination:
   EV = log₂(N²/t)  where N = f-number, t = exposure time
-  ISO 100 is the reference; each ISO doubling = +1 EV of sensitivity
+  ISO 100 is a reference when relating EV to scene brightness.
+  Changing ISO alone does not change N or t.
 ```
 
 ---

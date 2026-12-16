@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 27-DISTRIBUTED-SYSTEMS.md or promote .proof/backfill/sources/computing-software/proof-source/27-DISTRIBUTED-SYSTEMS.source.md after review"
 proof_original: "27-DISTRIBUTED-SYSTEMS.md"
+proof_repair_command: "proof backfill 27-DISTRIBUTED-SYSTEMS.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Distributed Systems — Engineering Reference
 
 ## The Big Picture
+
+Lamport's happened-before relation gives a partial order on events in a distributed system [@computing-source-27].
 
 Distributed systems are fundamentally about **coordinating processes that can fail independently**. Every interesting property you want — consistency, availability, fault tolerance — trades off against something else. Nancy Lynch's "Distributed Algorithms" is the theory bedrock; this guide bridges that theory to Paxos, Raft, CRDTs, and the systems that run at scale today.
 

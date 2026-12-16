@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-DEPOSITION.md or promote .proof/backfill/sources/semiconductor-manufacturing/proof-source/03-DEPOSITION.source.md after review"
 proof_original: "03-DEPOSITION.md"
+proof_repair_command: "proof backfill 03-DEPOSITION.md --output-source .proof/backfill/sources/semiconductor-manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Deposition — A Layered Guide
 
 ## The Big Picture
+
+Deposition adds a film to the wafer for a later process step. In a
+patterning sequence, deposition can supply the layer that lithography
+and etching will shape [@asmlChipManufacturing, Deposition].
 
 Deposition adds material to the wafer with atomic-level control. Every film —
 gate oxide, gate metal, barrier layer, dielectric, copper seed — is deposited

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BODY-PLANS.md or promote .proof/backfill/sources/zoology/proof-source/02-BODY-PLANS.source.md after review"
 proof_original: "02-BODY-PLANS.md"
+proof_repair_command: "proof backfill 02-BODY-PLANS.md --output-source .proof/backfill/sources/zoology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Body Plans: Symmetry, Segmentation, Coelom
 
 ## The Big Picture
+
+A bilateral body plan has a single plane dividing it into left and right halves, while a radial body plan is arranged around a central axis [@zoology-source-02].
 
 Animal body plans are defined by a small number of architectural variables: symmetry type, tissue layers (grade), body cavity type, and segmentation pattern. These are not arbitrary — they represent solutions to the mechanical and physiological problems of being a multicellular heterotroph. The deep convergences (multiple independent origins of eyes, limbs, segmentation) and the constraints (all large aquatic bilaterians need a coelom) reveal the physics of animal design.
 

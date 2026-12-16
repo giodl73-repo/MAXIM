@@ -61,6 +61,8 @@ is where graph theory and matrix analysis become the same subject.
 
 ## The Laplacian — The Central Object
 
+For the unnormalized Laplacian of an undirected graph with positive edge weights, its zero eigenspace consists of vectors constant on each connected component [@spielmanSpectralGraph].
+
 The graph Laplacian **L = D − A** (degree matrix minus adjacency) is the single
 most important matrix in spectral graph theory. Its eigenvalues encode global
 connectivity structure that no local computation reveals.

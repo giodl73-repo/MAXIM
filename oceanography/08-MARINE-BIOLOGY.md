@@ -60,6 +60,8 @@ Marine trophic dynamics map cleanly to information/energy cascades you already k
 
 ## Primary Producers
 
+Primary producers form organic matter using energy from sunlight or chemical reactions. Photosynthesis and chemosynthesis can therefore support food webs under different conditions [@noaaEstuaryGlossary].
+
 ### Phytoplankton — Classification and Function
 
 ```

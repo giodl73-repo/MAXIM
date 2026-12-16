@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MODERN-COMPOSITES.md or promote .proof/backfill/sources/construction-materials/proof-source/08-MODERN-COMPOSITES.source.md after review"
 proof_original: "08-MODERN-COMPOSITES.md"
+proof_repair_command: "proof backfill 08-MODERN-COMPOSITES.md --output-source .proof/backfill/sources/construction-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -182,6 +185,8 @@ FRP ANISOTROPY
 ---
 
 ## FRP in Construction Applications
+
+Bridge-strengthening examples include externally bonded carbon-fiber strips for flexural strengthening and U-jackets for shear strengthening of concrete girders. The reinforcement geometry depends on the load it is intended to carry [@fhwa-bridge-strengthening, section 8.2].
 
 ### Bridge Decks (GFRP)
 

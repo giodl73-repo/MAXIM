@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 133,
+      "line": 135,
       "heading_context": "## The `links` Key and `-sys` Crates",
       "confidence": "candidate",
       "text": "+------------------+       metadata       +-------------------+\n| foo-sys          | -------------------> | higher-level foo  |\n| links = \"foo\"    | DEP_FOO_INCLUDE=...  | safe wrapper      |\n| build.rs probes  |                      | no native probe   |\n+------------------+                      +-------------------+\n          |\n          v\n  one owner of native link decisions in the Cargo graph",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 177,
+      "line": 179,
       "heading_context": "## Native Tool Discovery and Linker Handoff",
       "confidence": "candidate",
       "text": "build.rs(host)\n      |\n      +--> target C compiler / target sysroot / target libraries\n      |\n      +--> cargo::rustc-link-* -> rustc(target) -> platform linker [13]",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 199,
+      "line": 201,
       "heading_context": "## Proc Macros: Host Code Loaded by the Compiler",
       "confidence": "candidate",
       "text": "+--------------------+       host dylib       +----------------------------+\n| proc-macro crate   | ---------------------> | rustc compiling target     |\n| #[proc_macro] fn   |                        | expands tokens in [05]     |\n+--------------------+                        +----------------------------+\n          ^                                                |\n          | stable proc_macro API                          v\n          +-------------------- internal bridge ---------------------------+",

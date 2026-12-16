@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-INCLUSION-EXCLUSION.md or promote .proof/backfill/sources/combinatorics/proof-source/04-INCLUSION-EXCLUSION.source.md after review"
 proof_original: "04-INCLUSION-EXCLUSION.md"
+proof_repair_command: "proof backfill 04-INCLUSION-EXCLUSION.md --output-source .proof/backfill/sources/combinatorics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ these forbidden conditions."
 ---
 
 ## Layer 1 — The Principle, Two Forms
+
+An element lying in k of the sets contributes once for each subset of those k sets in the alternating intersection sum. Its net contribution is one when k is positive [@mitCountingText, ch. 14].
 
 ```
    UNION FORM

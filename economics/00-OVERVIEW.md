@@ -23,6 +23,8 @@ updated: null
 
 ## Big Picture
 
+Scarcity creates trade-offs even when no money changes hands. The opportunity cost of a choice is the value of the best alternative forgone [@openstax-econ-tradeoffs].
+
 ```
 LAYERED STRUCTURE OF ECONOMICS:
 

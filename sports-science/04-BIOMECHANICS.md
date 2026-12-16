@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Torque about a joint depends on the force and the perpendicular distance from its line of action to the axis of rotation [@sports-science-source-04].
+
 Biomechanics applies mechanics (Newtonian physics) to biological systems. In sports, it answers: what forces are acting, what motions result, and how can we optimize the motion for performance or injury prevention?
 
 ```

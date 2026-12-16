@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CANCER.md or promote .proof/backfill/sources/disease/proof-source/04-CANCER.source.md after review"
 proof_original: "04-CANCER.md"
+proof_repair_command: "proof backfill 04-CANCER.md --output-source .proof/backfill/sources/disease/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cancer
 
 ## The Big Picture
+
+Metastasis occurs when cancer spreads from its site of origin to another part of the body [@pathology-source-05].
 
 ```
 Hanahan & Weinberg (2000, updated 2011, 2022)

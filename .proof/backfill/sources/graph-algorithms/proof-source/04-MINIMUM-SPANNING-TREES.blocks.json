@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 113,
+      "line": 115,
       "heading_context": "## Kruskal — Sort, Then Add If No Cycle",
       "confidence": "candidate",
       "text": "  Kruskal:\n    sort edges ascending by weight\n    for each edge (u,v) in order:\n        if find(u) != find(v):     # endpoints in different components?\n            add (u,v) to MST        # YES -> safe (cut property), keep it\n            union(u, v)\n        # else they're already connected -> adding closes a CYCLE -> reject\n                                    #         (cycle property)\n\n  Trace on the example graph:\n    (A,B)1: A,B separate -> ADD,  union -> {A,B}\n    (B,C)2: B,C separate -> ADD,  union -> {A,B,C}\n    (B,D)3: B,D separate -> ADD,  union -> {A,B,C,D}   3 edges, STOP\n    (A,C)4: same set     -> REJECT (would cycle)\n    (C,D)5: same set     -> REJECT",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "diagram_like",
-      "line": 183,
+      "line": 185,
       "heading_context": "## Prim — Grow One Tree From a Seed",
       "confidence": "candidate",
       "text": "  Prim from A (priority queue of frontier edges):\n    tree={A}; push A's edges. cheapest = A-B(1) -> add B. tree={A,B}\n    frontier now: B-C(2), B-D(3), A-C(4). cheapest = B-C(2) -> add C. tree={A,B,C}\n    frontier: B-D(3), C-D(5).             cheapest = B-D(3) -> add D. DONE.\n    MST = {A-B, B-C, B-D}, weight 6.\n\n  Each step picks the min crossing edge of the cut (tree, rest) == CUT PROPERTY.",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 193,
+      "line": 195,
       "heading_context": "## Prim — Grow One Tree From a Seed",
       "confidence": "candidate",
       "text": "   PRIM grows ONE connected blob:        KRUSKAL grows a FOREST that merges:\n\n     (A)        (A)-(B)      (A)-(B)        A  B  C  D   ->  A-B  C  D\n      |   ->     |       ->   | \\           (separate)      then  A-B-C  D\n                              (C) (D)                       then  A-B-C-D",

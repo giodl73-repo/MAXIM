@@ -96,6 +96,8 @@ PRODUCT TOPOLOGY on ∏_{α∈A} Xα:
 
 ## Bases and Sub-bases
 
+A basis determines a topology by taking arbitrary unions of basis elements, including the empty union [@leinsterGeneralTopology, §A7].
+
 ```
 BASIS for topology τ:
   Collection B of open sets such that every open U = union of elements of B.

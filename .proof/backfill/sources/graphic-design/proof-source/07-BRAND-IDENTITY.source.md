@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-BRAND-IDENTITY.md or promote .proof/backfill/sources/graphic-design/proof-source/07-BRAND-IDENTITY.source.md after review"
 proof_original: "07-BRAND-IDENTITY.md"
+proof_repair_command: "proof backfill 07-BRAND-IDENTITY.md --output-source .proof/backfill/sources/graphic-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -302,6 +305,8 @@ VOICE IN UI
 ---
 
 ## Case Studies: Notable Identity Programs
+
+IBM’s Eye-Bee-M is a rebus designed by Paul Rand. IBM documents it as an extension of the visual identity alongside the striped lettermark [@ibmLogoHistory].
 
 ### NASA (1975 and 2020 revival)
 

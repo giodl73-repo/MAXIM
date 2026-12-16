@@ -4,7 +4,7 @@
   "registry_id": "maxim-games-history-source-corpus",
   "fletches": [
     {
-      "id": "maxim.games-history.source-corpus.pebble",
+      "id": "maxim.games-history.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,92 @@
       ],
       "edges": [
         {
-          "to": "maxim-games-history-source-corpus",
+          "to": "maxim.games-history.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-games-history-source-corpus.json",
             "module": "games-history",
+            "guide": "games-history/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.games-history.ancient-games.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "games-history",
+            "guide": "games-history/01-ANCIENT-GAMES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.games-history.chess.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "games-history",
+            "guide": "games-history/02-CHESS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.games-history.card-games.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "games-history",
+            "guide": "games-history/03-CARD-GAMES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.games-history.poker.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "games-history",
+            "guide": "games-history/04-POKER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.games-history.billiards-pool.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "games-history",
+            "guide": "games-history/05-BILLIARDS-POOL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.games-history.dice-gambling.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "games-history",
+            "guide": "games-history/06-DICE-GAMBLING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.games-history.board-games-modern.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "games-history",
+            "guide": "games-history/07-BOARD-GAMES-MODERN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.games-history.video-games.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "games-history",
+            "guide": "games-history/08-VIDEO-GAMES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +115,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "games-history",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +138,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.source-corpus.pebble",
+          "to": "maxim.games-history.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "games-history",
             "guide": "games-history/00-OVERVIEW.md",
@@ -91,7 +172,7 @@
       }
     },
     {
-      "id": "maxim.games-history.overview.pebble",
+      "id": "maxim.games-history.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +182,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.overview.view",
+          "to": "maxim.games-history.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "games-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.games-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-games-history-overview.json",
-            "module": "games-history",
+            "guide": "games-history/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +198,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-games-history-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +359,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.source-corpus.pebble",
+          "to": "maxim.games-history.ancient-games.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "games-history",
             "guide": "games-history/01-ANCIENT-GAMES.md",
@@ -320,7 +393,7 @@
       }
     },
     {
-      "id": "maxim.games-history.ancient-games.pebble",
+      "id": "maxim.games-history.ancient-games.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +403,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.ancient-games.view",
+          "to": "maxim.games-history.ancient-games.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "games-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.games-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-games-history-ancient-games.json",
-            "module": "games-history",
+            "guide": "games-history/01-ANCIENT-GAMES.md",
             "custody": "partial"
           }
         }
@@ -355,13 +419,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-games-history-ancient-games.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +580,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.source-corpus.pebble",
+          "to": "maxim.games-history.chess.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "games-history",
             "guide": "games-history/02-CHESS.md",
@@ -549,7 +614,7 @@
       }
     },
     {
-      "id": "maxim.games-history.chess.pebble",
+      "id": "maxim.games-history.chess.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +624,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.chess.view",
+          "to": "maxim.games-history.chess.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "games-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.games-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-games-history-chess.json",
-            "module": "games-history",
+            "guide": "games-history/02-CHESS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +640,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-games-history-chess.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +801,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.source-corpus.pebble",
+          "to": "maxim.games-history.card-games.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "games-history",
             "guide": "games-history/03-CARD-GAMES.md",
@@ -778,7 +835,7 @@
       }
     },
     {
-      "id": "maxim.games-history.card-games.pebble",
+      "id": "maxim.games-history.card-games.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +845,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.card-games.view",
+          "to": "maxim.games-history.card-games.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "games-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.games-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-games-history-card-games.json",
-            "module": "games-history",
+            "guide": "games-history/03-CARD-GAMES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +861,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-games-history-card-games.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1022,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.source-corpus.pebble",
+          "to": "maxim.games-history.poker.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "games-history",
             "guide": "games-history/04-POKER.md",
@@ -1007,7 +1056,7 @@
       }
     },
     {
-      "id": "maxim.games-history.poker.pebble",
+      "id": "maxim.games-history.poker.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1066,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.poker.view",
+          "to": "maxim.games-history.poker.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "games-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.games-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-games-history-poker.json",
-            "module": "games-history",
+            "guide": "games-history/04-POKER.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1082,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-games-history-poker.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1243,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.source-corpus.pebble",
+          "to": "maxim.games-history.billiards-pool.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "games-history",
             "guide": "games-history/05-BILLIARDS-POOL.md",
@@ -1236,7 +1277,7 @@
       }
     },
     {
-      "id": "maxim.games-history.billiards-pool.pebble",
+      "id": "maxim.games-history.billiards-pool.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1287,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.billiards-pool.view",
+          "to": "maxim.games-history.billiards-pool.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "games-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.games-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-games-history-billiards-pool.json",
-            "module": "games-history",
+            "guide": "games-history/05-BILLIARDS-POOL.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1303,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-games-history-billiards-pool.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1464,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.source-corpus.pebble",
+          "to": "maxim.games-history.dice-gambling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "games-history",
             "guide": "games-history/06-DICE-GAMBLING.md",
@@ -1465,7 +1498,7 @@
       }
     },
     {
-      "id": "maxim.games-history.dice-gambling.pebble",
+      "id": "maxim.games-history.dice-gambling.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1508,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.dice-gambling.view",
+          "to": "maxim.games-history.dice-gambling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "games-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.games-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-games-history-dice-gambling.json",
-            "module": "games-history",
+            "guide": "games-history/06-DICE-GAMBLING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1524,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-games-history-dice-gambling.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1685,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.source-corpus.pebble",
+          "to": "maxim.games-history.board-games-modern.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "games-history",
             "guide": "games-history/07-BOARD-GAMES-MODERN.md",
@@ -1694,7 +1719,7 @@
       }
     },
     {
-      "id": "maxim.games-history.board-games-modern.pebble",
+      "id": "maxim.games-history.board-games-modern.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1729,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.board-games-modern.view",
+          "to": "maxim.games-history.board-games-modern.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "games-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.games-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-games-history-board-games-modern.json",
-            "module": "games-history",
+            "guide": "games-history/07-BOARD-GAMES-MODERN.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1745,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-games-history-board-games-modern.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1906,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.source-corpus.pebble",
+          "to": "maxim.games-history.video-games.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "games-history",
             "guide": "games-history/08-VIDEO-GAMES.md",
@@ -1923,7 +1940,7 @@
       }
     },
     {
-      "id": "maxim.games-history.video-games.pebble",
+      "id": "maxim.games-history.video-games.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1950,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.games-history.video-games.view",
+          "to": "maxim.games-history.video-games.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "games-history",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.games-history.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-games-history-video-games.json",
-            "module": "games-history",
+            "guide": "games-history/08-VIDEO-GAMES.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1966,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-games-history-video-games.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

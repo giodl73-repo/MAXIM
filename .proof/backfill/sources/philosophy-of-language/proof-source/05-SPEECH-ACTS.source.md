@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SPEECH-ACTS.md or promote .proof/backfill/sources/philosophy-of-language/proof-source/05-SPEECH-ACTS.source.md after review"
 proof_original: "05-SPEECH-ACTS.md"
+proof_repair_command: "proof backfill 05-SPEECH-ACTS.md --output-source .proof/backfill/sources/philosophy-of-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Speech act theory answers: what are speakers DOING when they speak? The emphasis
 ---
 
 ## Austin: Performatives and Constatives
+
+Austin used examples such as promising to show that a speaker can perform an act by uttering certain words in suitable circumstances [@phillang-sep-speech-acts].
 
 J.L. Austin (1911–1960), Oxford philosopher. His William James Lectures at Harvard (1955) were published posthumously as "How to Do Things with Words" (1962).
 

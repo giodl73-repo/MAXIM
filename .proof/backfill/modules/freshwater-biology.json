@@ -39,9 +39,10 @@
       "freshwater-biology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-freshwater-biology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-freshwater-biology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-freshwater-biology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-freshwater-biology-source-corpus.mdport.json",
+    "mdport_pack_sections": 171,
     "guide_packs": [
       ".mdport/packs/maxim-freshwater-biology-overview.mdport.json",
       ".mdport/packs/maxim-freshwater-biology-lake-stratification.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-freshwater-biology-conservation.mdport.json",
       ".mdport/packs/maxim-freshwater-biology-water-quality.mdport.json"
     ],
+    "guide_pack_sections": {
+      "freshwater-biology/00-OVERVIEW.md": 19,
+      "freshwater-biology/01-LAKE-STRATIFICATION.md": 16,
+      "freshwater-biology/02-RIVER-ECOLOGY.md": 17,
+      "freshwater-biology/03-WETLANDS.md": 16,
+      "freshwater-biology/04-FRESHWATER-ORGANISMS.md": 21,
+      "freshwater-biology/05-NUTRIENT-CYCLES.md": 15,
+      "freshwater-biology/06-EUTROPHICATION.md": 13,
+      "freshwater-biology/07-AQUATIC-FOOD-WEBS.md": 18,
+      "freshwater-biology/08-CONSERVATION.md": 17,
+      "freshwater-biology/09-WATER-QUALITY.md": 19
+    },
     "fletch_registry": ".fletch/registries/maxim-freshwater-biology-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

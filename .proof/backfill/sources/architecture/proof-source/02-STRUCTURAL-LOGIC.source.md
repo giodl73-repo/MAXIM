@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-STRUCTURAL-LOGIC.md or promote .proof/backfill/sources/architecture/proof-source/02-STRUCTURAL-LOGIC.source.md after review"
 proof_original: "02-STRUCTURAL-LOGIC.md"
+proof_repair_command: "proof backfill 02-STRUCTURAL-LOGIC.md --output-source .proof/backfill/sources/architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Structural Logic in Architecture
 
 ## The Big Picture
+
+For a house, a continuous load path includes the connections that carry
+forces from the upper structure to the foundation. Separate components
+can only transfer loads where the connections support that transfer.
+[@femaContinuousLoadPath].
 
 Every load applied to a building must travel from the point of application through the structure to the ground. This is the load path. The architect does not calculate the load path — the structural engineer does — but the architect must understand it well enough to generate geometry that makes structural sense, avoid designs that require heroic engineering to achieve, and collaborate productively with the SE.
 

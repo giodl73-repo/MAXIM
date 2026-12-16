@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PHYSICAL-GEOGRAPHY.md or promote .proof/backfill/sources/geography/proof-source/01-PHYSICAL-GEOGRAPHY.source.md after review"
 proof_original: "01-PHYSICAL-GEOGRAPHY.md"
+proof_repair_command: "proof backfill 01-PHYSICAL-GEOGRAPHY.md --output-source .proof/backfill/sources/geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,9 +72,15 @@ humans have settled and why.
 
 ## Section 1: Plate Tectonics
 
+The rigid lithosphere includes the crust and uppermost mantle. Its plates
+move over the asthenosphere, where mostly solid rock flows over geologic
+time [@usgsAsthenosphere]. Divergence, convergence, and transform motion
+describe how adjacent plates move relative to one another. Some boundaries
+are broad zones with several types of motion [@usgsPlateMotions].
+
 ```
   MECHANISM:
-  Earth's lithosphere (crust + upper mantle) broken into ~15 major plates
+  Earth's lithosphere consists of rigid plates of different sizes
   Driven by: mantle convection (density-driven circulation) + slab pull
   (dense oceanic lithosphere sinking) + ridge push (thermal expansion)
 
@@ -93,10 +102,9 @@ humans have settled and why.
   │   volcanic arc + trench                                        │
   │   Examples: Andes/Cascades (Subduction of Nazca/Juan de Fuca)  │
   │                                                                │
-  │ Continent-Continent: neither subducts → collision + uplift     │
-  │   → fold mountains; no subduction zone volcanism               │
+  │ Continent-Continent: collision thickens continental crust     │
+  │   → folding, faulting, and mountain building                   │
   │   Examples: Himalayas (India-Eurasia), Alps (Africa-Europe)    │
-  │   Still rising: Himalayas +5mm/year                            │
   │                                                                │
   │ TRANSFORM: plates slide laterally; no creation/destruction     │
   │ Examples: San Andreas Fault (Pacific-N America), North         │
@@ -325,6 +333,11 @@ humans have settled and why.
 ---
 
 ## Section 6: Soils
+
+Climate, organisms, relief, parent material, and time interact to shape
+soil profiles. The [Atlas soil plate](../atlas/03-WORLD-SOILS.md) illustrates
+how common settings differ across selected soil orders
+[@nrcsSoilFormation, Soil Formation].
 
 ```
   SOIL FORMATION FACTORS (Jenny 1941 — CLORPT):

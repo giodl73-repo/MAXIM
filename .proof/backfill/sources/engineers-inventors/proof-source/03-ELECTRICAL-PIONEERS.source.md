@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ELECTRICAL-PIONEERS.md or promote .proof/backfill/sources/engineers-inventors/proof-source/03-ELECTRICAL-PIONEERS.source.md after review"
 proof_original: "03-ELECTRICAL-PIONEERS.md"
+proof_repair_command: "proof backfill 03-ELECTRICAL-PIONEERS.md --output-source .proof/backfill/sources/engineers-inventors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -71,6 +74,8 @@ THE ELECTRICAL AGE: 1820–1920
 ---
 
 ## Michael Faraday (1791–1867)
+
+The Royal Institution preserves Faraday’s 1831 induction ring, with two insulated coils wound on opposite sides of an iron ring [@royal-institution-faraday-ring].
 
 ### Bio Snapshot
 

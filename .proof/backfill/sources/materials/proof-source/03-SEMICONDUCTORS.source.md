@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SEMICONDUCTORS.md or promote .proof/backfill/sources/materials/proof-source/03-SEMICONDUCTORS.source.md after review"
 proof_original: "03-SEMICONDUCTORS.md"
+proof_repair_command: "proof backfill 03-SEMICONDUCTORS.md --output-source .proof/backfill/sources/materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -48,6 +51,8 @@ updated: null
 ---
 
 ## Intrinsic Semiconductors
+
+In an intrinsic semiconductor, excitation of an electron into the conduction band leaves a hole in the valence band, so the two carrier concentrations are equal at equilibrium [@mat-os-semiconductors].
 
 At T=0, valence band (VB) fully filled, conduction band (CB) empty.
 At T>0, thermal excitation across the band gap creates electron-hole pairs.

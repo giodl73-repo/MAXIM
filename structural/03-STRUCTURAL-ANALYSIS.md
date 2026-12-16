@@ -21,6 +21,8 @@ updated: null
 
 ## Matrix Stiffness Method, FEM, Dynamics
 
+In a statically indeterminate structure, equilibrium equations alone are insufficient to determine all reactions, so the analysis also uses deformation compatibility [@structural-source-03].
+
 ```
 EVOLUTION OF STRUCTURAL ANALYSIS
 

@@ -64,6 +64,8 @@ these forbidden conditions."
 
 ## Layer 1 — The Principle, Two Forms
 
+An element lying in k of the sets contributes once for each subset of those k sets in the alternating intersection sum. Its net contribution is one when k is positive [@mitCountingText, ch. 14].
+
 ```
    UNION FORM
    | A_1 u ... u A_n | = SUM_{k=1}^{n} (-1)^{k+1}

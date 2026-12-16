@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MATERIALS-MODERN.md or promote .proof/backfill/sources/furniture/proof-source/06-MATERIALS-MODERN.source.md after review"
 proof_original: "06-MATERIALS-MODERN.md"
+proof_repair_command: "proof backfill 06-MATERIALS-MODERN.md --output-source .proof/backfill/sources/furniture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -47,6 +50,8 @@ CNC-cut solid wood 1990s–2000s        Manufacturing automation   Custom furnit
 ---
 
 ## Plywood Engineering
+
+Cross-laminating veneer restrains moisture-driven movement in both directions across a plywood panel [@fpl-plywood-cross-lamination].
 
 Plywood is the first major material departure from solid wood in furniture. Its properties are a direct consequence of its cross-grain laminate structure.
 

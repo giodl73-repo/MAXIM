@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 14-LATIN-CONSTRUCTED.md or promote .proof/backfill/sources/world-languages/proof-source/14-LATIN-CONSTRUCTED.source.md after review"
 proof_original: "14-LATIN-CONSTRUCTED.md"
+proof_repair_command: "proof backfill 14-LATIN-CONSTRUCTED.md --output-source .proof/backfill/sources/world-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Latin, Esperanto & Language Endangerment
 
 ## Latin
+
+Ludwik Zamenhof published the first book introducing Esperanto in 1887 [@world-languages-source-14].
 
 ### Profile
 

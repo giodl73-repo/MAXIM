@@ -40,9 +40,10 @@
       "jewelry/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-jewelry-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-jewelry-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-jewelry-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-jewelry-source-corpus.mdport.json",
+    "mdport_pack_sections": 176,
     "guide_packs": [
       ".mdport/packs/maxim-jewelry-overview.mdport.json",
       ".mdport/packs/maxim-jewelry-precious-metals.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-jewelry-synthetic-simulants.mdport.json",
       ".mdport/packs/maxim-jewelry-jewelry-trades.mdport.json"
     ],
+    "guide_pack_sections": {
+      "jewelry/00-OVERVIEW.md": 11,
+      "jewelry/01-PRECIOUS-METALS.md": 22,
+      "jewelry/02-GEMSTONES.md": 14,
+      "jewelry/03-CUTTING-FACETING.md": 14,
+      "jewelry/04-METALWORKING-TECHNIQUES.md": 18,
+      "jewelry/05-SETTINGS.md": 19,
+      "jewelry/06-HALLMARKS-STANDARDS.md": 13,
+      "jewelry/07-HISTORICAL-TRADITIONS.md": 20,
+      "jewelry/08-PEARLS.md": 16,
+      "jewelry/09-SYNTHETIC-SIMULANTS.md": 14,
+      "jewelry/10-JEWELRY-TRADES.md": 15
+    },
     "fletch_registry": ".fletch/registries/maxim-jewelry-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

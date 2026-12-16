@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Bahdanau, Cho, and Bengio proposed a neural translation model that learns to attend to relevant parts of the source sentence while generating a translation [@translation-source-08].
+
 ```
 MACHINE TRANSLATION — EVOLUTION
 ════════════════════════════════════════════════════════════════════

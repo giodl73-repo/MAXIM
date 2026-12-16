@@ -57,6 +57,8 @@ COMPOSITIONAL OPERATIONS on movement material:
 
 ## The Motif: Basic Unit of Meaning
 
+A choreographic motif is a recognizable action that helps communicate an artistic intention. Repetition makes it recognizable, and changes in time, space, or energy can develop it [@vcaa-choreographic-motif].
+
 A motif is the smallest movement unit that carries identity across a work -- it recurs in recognizable form, even when varied. Its repetition creates memory and expectation in the audience.
 
 ```

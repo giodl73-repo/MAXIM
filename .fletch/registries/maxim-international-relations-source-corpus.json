@@ -4,7 +4,7 @@
   "registry_id": "maxim-international-relations-source-corpus",
   "fletches": [
     {
-      "id": "maxim.international-relations.source-corpus.pebble",
+      "id": "maxim.international-relations.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-international-relations-source-corpus",
+          "to": "maxim.international-relations.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-source-corpus.json",
             "module": "international-relations",
+            "guide": "international-relations/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.international-relations.realism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "international-relations",
+            "guide": "international-relations/01-REALISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.international-relations.liberalism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "international-relations",
+            "guide": "international-relations/02-LIBERALISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.international-relations.constructivism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "international-relations",
+            "guide": "international-relations/03-CONSTRUCTIVISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.international-relations.nuclear-deterrence.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "international-relations",
+            "guide": "international-relations/04-NUCLEAR-DETERRENCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.international-relations.power-transition.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "international-relations",
+            "guide": "international-relations/05-POWER-TRANSITION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.international-relations.international-institutions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "international-relations",
+            "guide": "international-relations/06-INTERNATIONAL-INSTITUTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.international-relations.global-governance.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "international-relations",
+            "guide": "international-relations/07-GLOBAL-GOVERNANCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.international-relations.foreign-policy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "international-relations",
+            "guide": "international-relations/08-FOREIGN-POLICY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.international-relations.contemporary-ir.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "international-relations",
+            "guide": "international-relations/09-CONTEMPORARY-IR.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "international-relations",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.source-corpus.pebble",
+          "to": "maxim.international-relations.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "international-relations",
             "guide": "international-relations/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.international-relations.overview.pebble",
+      "id": "maxim.international-relations.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.overview.view",
+          "to": "maxim.international-relations.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "international-relations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.international-relations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-overview.json",
-            "module": "international-relations",
+            "guide": "international-relations/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-international-relations-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.source-corpus.pebble",
+          "to": "maxim.international-relations.realism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "international-relations",
             "guide": "international-relations/01-REALISM.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.international-relations.realism.pebble",
+      "id": "maxim.international-relations.realism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.realism.view",
+          "to": "maxim.international-relations.realism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "international-relations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.international-relations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-realism.json",
-            "module": "international-relations",
+            "guide": "international-relations/01-REALISM.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-international-relations-realism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.source-corpus.pebble",
+          "to": "maxim.international-relations.liberalism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "international-relations",
             "guide": "international-relations/02-LIBERALISM.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.international-relations.liberalism.pebble",
+      "id": "maxim.international-relations.liberalism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.liberalism.view",
+          "to": "maxim.international-relations.liberalism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "international-relations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.international-relations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-liberalism.json",
-            "module": "international-relations",
+            "guide": "international-relations/02-LIBERALISM.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-international-relations-liberalism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.source-corpus.pebble",
+          "to": "maxim.international-relations.constructivism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "international-relations",
             "guide": "international-relations/03-CONSTRUCTIVISM.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.international-relations.constructivism.pebble",
+      "id": "maxim.international-relations.constructivism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.constructivism.view",
+          "to": "maxim.international-relations.constructivism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "international-relations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.international-relations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-constructivism.json",
-            "module": "international-relations",
+            "guide": "international-relations/03-CONSTRUCTIVISM.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-international-relations-constructivism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.source-corpus.pebble",
+          "to": "maxim.international-relations.nuclear-deterrence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "international-relations",
             "guide": "international-relations/04-NUCLEAR-DETERRENCE.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.international-relations.nuclear-deterrence.pebble",
+      "id": "maxim.international-relations.nuclear-deterrence.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.nuclear-deterrence.view",
+          "to": "maxim.international-relations.nuclear-deterrence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "international-relations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.international-relations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-nuclear-deterrence.json",
-            "module": "international-relations",
+            "guide": "international-relations/04-NUCLEAR-DETERRENCE.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-international-relations-nuclear-deterrence.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.source-corpus.pebble",
+          "to": "maxim.international-relations.power-transition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "international-relations",
             "guide": "international-relations/05-POWER-TRANSITION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.international-relations.power-transition.pebble",
+      "id": "maxim.international-relations.power-transition.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.power-transition.view",
+          "to": "maxim.international-relations.power-transition.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "international-relations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.international-relations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-power-transition.json",
-            "module": "international-relations",
+            "guide": "international-relations/05-POWER-TRANSITION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-international-relations-power-transition.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.source-corpus.pebble",
+          "to": "maxim.international-relations.international-institutions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "international-relations",
             "guide": "international-relations/06-INTERNATIONAL-INSTITUTIONS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.international-relations.international-institutions.pebble",
+      "id": "maxim.international-relations.international-institutions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.international-institutions.view",
+          "to": "maxim.international-relations.international-institutions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "international-relations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.international-relations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-international-institutions.json",
-            "module": "international-relations",
+            "guide": "international-relations/06-INTERNATIONAL-INSTITUTIONS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-international-relations-international-institutions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.source-corpus.pebble",
+          "to": "maxim.international-relations.global-governance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "international-relations",
             "guide": "international-relations/07-GLOBAL-GOVERNANCE.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.international-relations.global-governance.pebble",
+      "id": "maxim.international-relations.global-governance.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.global-governance.view",
+          "to": "maxim.international-relations.global-governance.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "international-relations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.international-relations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-global-governance.json",
-            "module": "international-relations",
+            "guide": "international-relations/07-GLOBAL-GOVERNANCE.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-international-relations-global-governance.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.source-corpus.pebble",
+          "to": "maxim.international-relations.foreign-policy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "international-relations",
             "guide": "international-relations/08-FOREIGN-POLICY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.international-relations.foreign-policy.pebble",
+      "id": "maxim.international-relations.foreign-policy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.foreign-policy.view",
+          "to": "maxim.international-relations.foreign-policy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "international-relations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.international-relations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-foreign-policy.json",
-            "module": "international-relations",
+            "guide": "international-relations/08-FOREIGN-POLICY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-international-relations-foreign-policy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.source-corpus.pebble",
+          "to": "maxim.international-relations.contemporary-ir.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "international-relations",
             "guide": "international-relations/09-CONTEMPORARY-IR.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.international-relations.contemporary-ir.pebble",
+      "id": "maxim.international-relations.contemporary-ir.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.international-relations.contemporary-ir.view",
+          "to": "maxim.international-relations.contemporary-ir.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "international-relations",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.international-relations.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-international-relations-contemporary-ir.json",
-            "module": "international-relations",
+            "guide": "international-relations/09-CONTEMPORARY-IR.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-international-relations-contemporary-ir.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

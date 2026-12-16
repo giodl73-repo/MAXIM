@@ -52,6 +52,8 @@ electrons are shared between atoms.
 
 ## Four Bonding Types
 
+The metallic bonding model treats valence electrons as delocalized across the solid [@mat-os-solids].
+
 ### 1. Ionic Bonding
 
 Electron transfer from electropositive atom to electronegative atom → electrostatic attraction.

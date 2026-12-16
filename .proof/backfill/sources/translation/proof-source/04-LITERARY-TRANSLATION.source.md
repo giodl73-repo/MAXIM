@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LITERARY-TRANSLATION.md or promote .proof/backfill/sources/translation/proof-source/04-LITERARY-TRANSLATION.source.md after review"
 proof_original: "04-LITERARY-TRANSLATION.md"
+proof_repair_command: "proof backfill 04-LITERARY-TRANSLATION.md --output-source .proof/backfill/sources/translation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Literary Translation: Fidelity and Freedom
 
 ## The Big Picture
+
+Literary translators make choices about voice, form, and style as well as meaning [@translation-source-04].
 
 ```
 LITERARY TRANSLATION — THE CENTRAL TENSIONS

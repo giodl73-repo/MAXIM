@@ -129,7 +129,9 @@ CHOMSKY NORMAL FORM:
 
 ### CYK Algorithm — O(n³)
 
-For a grammar in CNF:
+The CKY chart combines analyses of shorter spans into analyses of longer
+ones. The cubic bound in sentence length assumes a fixed grammar in Chomsky
+normal form [@jurafskyMartinSlp3, “Constituency Parsing”].
 
 ```
 CYK ALGORITHM (Cocke-Younger-Kasami):

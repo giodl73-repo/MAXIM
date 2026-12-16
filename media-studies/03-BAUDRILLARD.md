@@ -53,6 +53,8 @@ Jean Baudrillard (1929-2007) argued that contemporary culture has lost its relat
 
 ## The Orders of Simulacra
 
+Baudrillard’s concept of simulation concerns how models and signs can shape the reality people experience [@media-sep-baudrillard].
+
 Baudrillard traces a historical progression through three (sometimes four) "orders of simulacra" -- phases in how signs relate to reality.
 
 ```

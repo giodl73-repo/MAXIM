@@ -60,6 +60,8 @@ PRINT TRADE ECOSYSTEM (post-1455)
 
 ## The Incunabula Era (1455-1500)
 
+The term *incunabula* conventionally covers European books printed with movable type before 1501 [@print-loc-incunables].
+
 "Incunabula" (Latin: cradle) — books printed before 1501. The term was coined retrospectively by bibliographers.
 
 ```

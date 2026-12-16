@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 18-CONST-STATICS-CFG-FEATURES-AND-EDITIONS.md or promote .proof/backfill/sources/rust-language/proof-source/18-CONST-STATICS-CFG-FEATURES-AND-EDITIONS.source.md after review"
 proof_original: "18-CONST-STATICS-CFG-FEATURES-AND-EDITIONS.md"
+proof_repair_command: "proof backfill 18-CONST-STATICS-CFG-FEATURES-AND-EDITIONS.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/18-CONST-STATICS-CFG-FEATURES-AND-EDITIONS.md
 canonical_path: rust-language/18-CONST-STATICS-CFG-FEATURES-AND-EDITIONS.md
-backsource_ids: [proof-backfill:rust-language:18-const-statics-cfg-features-and-editions]
+backsource_ids: [proof-backfill:rust-language:18-const-statics-cfg-features-and-editions, git-history:rust-language:18-const-statics-cfg-features-and-editions]
 concepts: [const, static, const eval, lazy initialization, cfg, features, target selection, editions, MSRV, rust-version]
 root_concepts: [compile-time configuration]
 index_roles: [guide]
@@ -57,6 +60,8 @@ exists in this build, computed how, for which platform, on which compiler."
 ```
 
 ## `const` vs `static`
+
+A static represents an allocation, and references to that static refer to the same allocation. This matters when shared identity is part of the design [@rustRefStatic].
 
 Both are compile-time-initialized, but they differ in identity:
 

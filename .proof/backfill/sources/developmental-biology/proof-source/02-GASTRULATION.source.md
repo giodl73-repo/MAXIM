@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-GASTRULATION.md or promote .proof/backfill/sources/developmental-biology/proof-source/02-GASTRULATION.source.md after review"
 proof_original: "02-GASTRULATION.md"
+proof_repair_command: "proof backfill 02-GASTRULATION.md --output-source .proof/backfill/sources/developmental-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Gastrulation and Germ Layer Formation
 
 ## The Big Picture
+
+In animals with three germ layers, gastrulation establishes the ectoderm, mesoderm, and endoderm through coordinated cell movements [@openstax-development-organogenesis].
 
 Gastrulation is the most consequential single event in development — Lewis Wolpert famously called it "the most important event in your life." It transforms the radially symmetric blastula into the trilaminar gastrula with all three germ layers (ectoderm, mesoderm, endoderm) and establishes all three body axes.
 

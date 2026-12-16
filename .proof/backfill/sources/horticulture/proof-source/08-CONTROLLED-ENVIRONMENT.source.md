@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CONTROLLED-ENVIRONMENT.md or promote .proof/backfill/sources/horticulture/proof-source/08-CONTROLLED-ENVIRONMENT.source.md after review"
 proof_original: "08-CONTROLLED-ENVIRONMENT.md"
+proof_repair_command: "proof backfill 08-CONTROLLED-ENVIRONMENT.md --output-source .proof/backfill/sources/horticulture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Controlled Environment Agriculture: Greenhouses and Vertical Farms
 
 ## The Big Picture
+
+Light is one input in controlled-environment growing. Temperature, humidity, carbon dioxide, water, and nutrients also affect plant growth [@mu-cea-grow-lights].
 
 Controlled environment agriculture (CEA) is the application of engineering systems to manage all or most of the variables that affect plant growth. It represents the convergence of horticulture, HVAC, electrical engineering, and information systems.
 

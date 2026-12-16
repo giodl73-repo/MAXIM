@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-FERMI-PARADOX.md or promote .proof/backfill/sources/astrobiology/proof-source/06-FERMI-PARADOX.source.md after review"
 proof_original: "06-FERMI-PARADOX.md"
+proof_repair_command: "proof backfill 06-FERMI-PARADOX.md --output-source .proof/backfill/sources/astrobiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # The Fermi Paradox and SETI
 
 ## The Big Picture
+
+A null result depends on where and how a survey looked. The
+cosmic-haystack model treats coverage as multidimensional, including
+factors such as sky position, frequency, and sensitivity.
+[@wrightSetiHaystack].
 
 ```
 +-----------------------------------------------------------------------+

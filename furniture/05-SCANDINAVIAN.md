@@ -54,6 +54,8 @@ THE SCANDINAVIAN DESIGN ARGUMENT:
 
 ## Denmark: The Core Canon
 
+The Danish Chair exhibition places Wegner’s work alongside historic and international chair designs that Danish furniture designers studied for inspiration [@designmuseum-danish-chair].
+
 Denmark produced the densest concentration of great mid-century furniture designers in the world. In a country of 4 million people, multiple internationally recognized masters were working simultaneously.
 
 ### Hans Wegner (1914–2007)

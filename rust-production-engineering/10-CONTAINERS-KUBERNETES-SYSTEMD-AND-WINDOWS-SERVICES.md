@@ -99,6 +99,8 @@ receives the stop signal directly; shell-form entrypoints can interfere.
 
 ## Kubernetes Is a Control-Plane Choice
 
+Kubernetes treats Pods as disposable. A controller can create a replacement after failure, but that replacement has a new identity. Keep durable state outside the individual Pod lifecycle [@kubernetesPodLifecycle].
+
 ```yaml
 apiVersion: apps/v1
 kind: Deployment

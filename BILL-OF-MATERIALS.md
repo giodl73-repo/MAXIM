@@ -7,6 +7,8 @@
 
 ## Summary
 
+Volume totals record the print inventory snapshot. Use the [Guide directory](guides/index.md) for the current online inventory.
+
 | # | Card | Volume | Section | Epithet | Dirs | Files | Lines | Words |
 |---|------|--------|---------|---------|------|-------|-------|-------|
 | 0 | 0 | — | Read This First | Before the journey, before knowing. | 1 | 13 | 5,608 | 27,125 |
@@ -3047,69 +3049,44 @@
 
 **55 files · 13,193 lines · 72,098 words**
 
-**`mathematicians-logicians/`** (19 files · 5,020 lines)
+**`mathematicians-logicians/`** (10 files · 5,162 lines)
 
 - [00-OVERVIEW.md](mathematicians-logicians/00-OVERVIEW.md) — Who Shaped Mathematics and Logic — Landscape and Roster
-- [01-ANCIENT-FOUNDATIONS.md](mathematicians-logicians/01-ANCIENT-FOUNDATIONS.md) — Ancient and Classical Mathematicians: Euclid, Archimedes, Pythagoras, Diophantus
 - [01-ANCIENT-MEDIEVAL.md](mathematicians-logicians/01-ANCIENT-MEDIEVAL.md) — Ancient and Medieval Mathematicians — Euclid, Archimedes, Hypatia, Al-Khwarizmi, Fibonacci
 - [02-EARLY-MODERN.md](mathematicians-logicians/02-EARLY-MODERN.md) — Early Modern Mathematicians — Descartes, Pascal, Newton, Leibniz, Bernoulli Family
-- [02-ISLAMIC-GOLDEN-AGE.md](mathematicians-logicians/02-ISLAMIC-GOLDEN-AGE.md) — Islamic Golden Age: al-Khwarizmi, al-Haytham, Omar Khayyam, al-Tusi
 - [03-18TH-CENTURY.md](mathematicians-logicians/03-18TH-CENTURY.md) — 18th-Century Giants — Euler, Lagrange, Laplace, Gauss
-- [03-EARLY-MODERN.md](mathematicians-logicians/03-EARLY-MODERN.md) — Renaissance and Enlightenment: Descartes, Fermat, Pascal, Leibniz, Newton
 - [04-19TH-CENTURY-ANALYSIS.md](mathematicians-logicians/04-19TH-CENTURY-ANALYSIS.md) — 19th-Century Analysis — Cauchy, Riemann, Weierstrass, Cantor, Dedekind
-- [04-EULER-GAUSS-ERA.md](mathematicians-logicians/04-EULER-GAUSS-ERA.md) — Euler, Gauss, and the Long 18th Century: Lagrange, Laplace, Fourier
 - [05-19TH-CENTURY-ALGEBRA.md](mathematicians-logicians/05-19TH-CENTURY-ALGEBRA.md) — 19th-Century Algebra — Galois, Abel, Cayley, Lie, Noether
-- [05-RIEMANN-CANTOR-ERA.md](mathematicians-logicians/05-RIEMANN-CANTOR-ERA.md) — Riemann, Weierstrass, Cantor, Dedekind — Analysis and Set Theory Forged
 - [06-LOGIC-FOUNDATIONS.md](mathematicians-logicians/06-LOGIC-FOUNDATIONS.md) — Logic and Foundations — Frege, Russell, Hilbert, Gödel, Church
-- [06-LOGIC-REVOLUTION.md](mathematicians-logicians/06-LOGIC-REVOLUTION.md) — Logic Revolution: Boole, Frege, Peano, Russell, Hilbert, Gödel
 - [07-20TH-CENTURY-PURE.md](mathematicians-logicians/07-20TH-CENTURY-PURE.md) — 20th-Century Pure Mathematics — Hardy, Ramanujan, Von Neumann, Bourbaki, Weil, Grothendieck
-- [07-TURING-VON-NEUMANN.md](mathematicians-logicians/07-TURING-VON-NEUMANN.md) — Church, Turing, von Neumann, Shannon — From Logic to Computing
-- [08-NOETHER-RAMANUJAN.md](mathematicians-logicians/08-NOETHER-RAMANUJAN.md) — Emmy Noether, Ramanujan, Hardy — Beauty in Unexpected Places
 - [08-PROBABILITY-STATISTICS.md](mathematicians-logicians/08-PROBABILITY-STATISTICS.md) — Probability and Statistics — Bayes, Gauss, Pearson, Fisher, Kolmogorov, Wald
 - [09-MODERN-APPLIED.md](mathematicians-logicians/09-MODERN-APPLIED.md) — Modern Applied Mathematics — Turing, Shannon, Wiener, Nash, Mandelbrot, Tao
-- [09-MODERN-GIANTS.md](mathematicians-logicians/09-MODERN-GIANTS.md) — Nash, Grothendieck, Wiles, Perelman, Tao, Mirzakhani — Modern Era
 
-**`physicists-astronomers/`** (19 files · 4,035 lines)
+**`physicists-astronomers/`** (10 files · 4,199 lines)
 
 - [00-OVERVIEW.md](physicists-astronomers/00-OVERVIEW.md) — The Architects of Physical Understanding — Landscape and Roster
-- [01-ANCIENT-MEDIEVAL.md](physicists-astronomers/01-ANCIENT-MEDIEVAL.md) — Ancient Sky-Watchers: Aristotle, Ptolemy, Aristarchus, Alhazen
 - [01-ASTRONOMICAL-REVOLUTION.md](physicists-astronomers/01-ASTRONOMICAL-REVOLUTION.md) — The Astronomical Revolution — Copernicus, Tycho, Kepler, Galileo
 - [02-CLASSICAL-MECHANICS.md](physicists-astronomers/02-CLASSICAL-MECHANICS.md) — Classical Mechanics — Newton, Hooke, Huygens, Lagrange, Hamilton
-- [02-SCIENTIFIC-REVOLUTION.md](physicists-astronomers/02-SCIENTIFIC-REVOLUTION.md) — Scientific Revolution: Copernicus, Tycho, Kepler, Galileo
-- [03-NEWTON-AND-AFTERMATH.md](physicists-astronomers/03-NEWTON-AND-AFTERMATH.md) — Newton, Hooke, Huygens, and Classical Mechanics
 - [03-THERMODYNAMICS-STAT-MECH.md](physicists-astronomers/03-THERMODYNAMICS-STAT-MECH.md) — Thermodynamics and Statistical Mechanics — Carnot, Clausius, Kelvin, Boltzmann, Gibbs
-- [04-19TH-CENTURY.md](physicists-astronomers/04-19TH-CENTURY.md) — 19th Century: Faraday, Maxwell, Kelvin, Boltzmann, Hertz
 - [04-ELECTROMAGNETISM.md](physicists-astronomers/04-ELECTROMAGNETISM.md) — Electromagnetism — Faraday, Maxwell, Hertz, Lorentz, Tesla
-- [05-QUANTUM-PIONEERS.md](physicists-astronomers/05-QUANTUM-PIONEERS.md) — Quantum Pioneers: Planck, Bohr, Heisenberg, Schrödinger, Dirac, Pauli
 - [05-RELATIVITY.md](physicists-astronomers/05-RELATIVITY.md) — Relativity — Einstein, Minkowski, Schwarzschild
-- [06-EINSTEIN.md](physicists-astronomers/06-EINSTEIN.md) — Einstein: Special Relativity, General Relativity, Cosmology
 - [06-QUANTUM-PIONEERS.md](physicists-astronomers/06-QUANTUM-PIONEERS.md) — Quantum Pioneers — Planck, Bohr, De Broglie, Heisenberg, Schrödinger, Born, Pauli
-- [07-PARTICLE-PHYSICS.md](physicists-astronomers/07-PARTICLE-PHYSICS.md) — Particle Physics: Fermi, Feynman, Gell-Mann, Weinberg, Higgs
 - [07-QUANTUM-FIELD-THEORY.md](physicists-astronomers/07-QUANTUM-FIELD-THEORY.md) — Quantum Field Theory — Dirac, Feynman, Schwinger, Tomonaga, Yang, Mills
-- [08-ASTROPHYSICS.md](physicists-astronomers/08-ASTROPHYSICS.md) — Astrophysics: Chandrasekhar, Hubble, Hoyle, Penzias and Wilson, Hawking
 - [08-NUCLEAR-PARTICLE.md](physicists-astronomers/08-NUCLEAR-PARTICLE.md) — Nuclear and Particle Physics — Rutherford, Chadwick, Fermi, Lawrence, Gell-Mann, Weinberg
-- [09-CONTEMPORARY.md](physicists-astronomers/09-CONTEMPORARY.md) — Contemporary Physics: CERN Generation, Gravitational Wave Pioneers (LIGO)
 - [09-MODERN-COSMOLOGY.md](physicists-astronomers/09-MODERN-COSMOLOGY.md) — Modern Cosmology and Astrophysics — Hubble, Chandrasekhar, Marie Curie, Hawking, Penrose, Vera Rubin
 
-**`chemists-naturalists/`** (17 files · 4,138 lines)
+**`chemists-naturalists/`** (10 files · 4,290 lines)
 
 - [00-OVERVIEW.md](chemists-naturalists/00-OVERVIEW.md) — Chemists and Naturalists — Landscape and Roster
-- [01-ALCHEMY-ROOTS.md](chemists-naturalists/01-ALCHEMY-ROOTS.md) — Alchemy and Pre-Chemistry: Jabir, Paracelsus, van Helmont, Boyle
 - [01-EARLY-NATURALISTS.md](chemists-naturalists/01-EARLY-NATURALISTS.md) — Early Naturalists — Aristotle, Linnaeus, Buffon, John Ray
 - [02-CHEMICAL-REVOLUTION.md](chemists-naturalists/02-CHEMICAL-REVOLUTION.md) — The Chemical Revolution — Lavoisier, Priestley, Scheele, Cavendish
 - [03-ATOMIC-THEORY.md](chemists-naturalists/03-ATOMIC-THEORY.md) — Atomic Theory — Dalton, Avogadro, Gay-Lussac, Berzelius
-- [04-ELECTROCHEMISTRY.md](chemists-naturalists/04-ELECTROCHEMISTRY.md) — Electrochemistry and Synthesis: Davy, Faraday, Kekulé, Liebig
 - [04-ORGANIC-CHEMISTRY.md](chemists-naturalists/04-ORGANIC-CHEMISTRY.md) — Organic Chemistry — Wöhler, Kekulé, Pasteur, Liebig
-- [05-CURIE-ERA.md](chemists-naturalists/05-CURIE-ERA.md) — Radioactivity and Early 20th Century: the Curies, Rutherford, Hahn, Meitner
 - [05-PERIODIC-TABLE.md](chemists-naturalists/05-PERIODIC-TABLE.md) — The Periodic Table — Mendeleev, Meyer, Moseley, Seaborg
-- [06-PAULING-ERA.md](chemists-naturalists/06-PAULING-ERA.md) — Bonds and Structures: Pauling, Lewis, Langmuir, G.N. Lewis
 - [06-PHYSICAL-CHEMISTRY.md](chemists-naturalists/06-PHYSICAL-CHEMISTRY.md) — Physical Chemistry — Van 't Hoff, Arrhenius, Nernst, Lewis, Pauling
 - [07-EVOLUTION-NATURALISTS.md](chemists-naturalists/07-EVOLUTION-NATURALISTS.md) — Evolution and the Naturalists — Darwin, Wallace, Lamarck, Haeckel, Huxley
-- [07-NATURALISTS.md](chemists-naturalists/07-NATURALISTS.md) — Great Naturalists: Aristotle, Theophrastus, Linnaeus, Buffon, Humboldt
-- [08-DARWIN-WALLACE.md](chemists-naturalists/08-DARWIN-WALLACE.md) — Darwin, Wallace, and the Evolutionary Framework
 - [08-EXPLORATION-NATURALISTS.md](chemists-naturalists/08-EXPLORATION-NATURALISTS.md) — Exploration Naturalists — Humboldt, Banks, Bates, Cook (Scientific), Wallace
 - [09-20TH-CENTURY-CHEMISTRY.md](chemists-naturalists/09-20TH-CENTURY-CHEMISTRY.md) — 20th Century Chemistry — Haber, Bosch, Curie, Hodgkin, Crick+Watson+Franklin
-- [09-MOLECULAR-BIO.md](chemists-naturalists/09-MOLECULAR-BIO.md) — 20th-Century Biology Pioneers: Watson, Crick, Franklin, McClintock, Sanger
 
 ---
 
@@ -3119,71 +3096,45 @@
 
 **57 files · 9,700 lines · 60,603 words**
 
-**`engineers-inventors/`** (19 files · 3,413 lines)
+**`engineers-inventors/`** (10 files · 3,557 lines)
 
 - [00-OVERVIEW.md](engineers-inventors/00-OVERVIEW.md) — Engineers and Inventors — Overview
-- [01-ANCIENT-MEDIEVAL.md](engineers-inventors/01-ANCIENT-MEDIEVAL.md) — Ancient and Medieval Engineers: Archimedes, Hero of Alexandria, Roman Builders, al-Jazari
 - [01-ANCIENT-RENAISSANCE.md](engineers-inventors/01-ANCIENT-RENAISSANCE.md) — Ancient and Renaissance Engineers — Archimedes, Vitruvius, Hero, Leonardo
 - [02-INDUSTRIAL-REVOLUTION.md](engineers-inventors/02-INDUSTRIAL-REVOLUTION.md) — Industrial Revolution Engineers — Newcomen, Watt, Trevithick, Stephenson, Brunel
-- [02-RENAISSANCE.md](engineers-inventors/02-RENAISSANCE.md) — Renaissance Engineers: Leonardo da Vinci, Gutenberg, Verantius
 - [03-ELECTRICAL-PIONEERS.md](engineers-inventors/03-ELECTRICAL-PIONEERS.md) — Electrical Pioneers — Faraday, Edison, Tesla, Westinghouse, Marconi
-- [03-INDUSTRIAL-REVOLUTION.md](engineers-inventors/03-INDUSTRIAL-REVOLUTION.md) — Industrial Revolution: Watt, Boulton, Stephenson, Brunel, Bessemer
-- [04-ELECTRICAL-AGE.md](engineers-inventors/04-ELECTRICAL-AGE.md) — Electrical Age: Edison, Tesla, Westinghouse, Marconi, Heaviside
 - [04-TRANSPORTATION.md](engineers-inventors/04-TRANSPORTATION.md) — Transportation Engineers — Benz, Diesel, Ford, Wright Brothers, Whittle
 - [05-STRUCTURES-MATERIALS.md](engineers-inventors/05-STRUCTURES-MATERIALS.md) — Structures and Materials — Eiffel, Roebling, Bessemer, Goodyear
-- [05-TRANSPORTATION.md](engineers-inventors/05-TRANSPORTATION.md) — Transportation Revolution: Wright Brothers, Benz, Ford, Sikorsky
 - [06-COMPUTING-HARDWARE.md](engineers-inventors/06-COMPUTING-HARDWARE.md) — Computing Hardware Engineers — Babbage, Hollerith, Atanasoff, Von Neumann, Kilby, Noyce
-- [06-STRUCTURAL.md](engineers-inventors/06-STRUCTURAL.md) — Structural Engineers: Eiffel, Roebling, Freyssinet, Maillart, Fuller
 - [07-COMMUNICATIONS.md](engineers-inventors/07-COMMUNICATIONS.md) — Communications Engineers — Morse, Bell, Armstrong, Farnsworth, Shannon
-- [07-ELECTRONICS-ERA.md](engineers-inventors/07-ELECTRONICS-ERA.md) — Electronics Era: Fleming, De Forest, Kilby, Noyce, Shockley
 - [08-AEROSPACE.md](engineers-inventors/08-AEROSPACE.md) — Aerospace Engineers — Tsiolkovsky, Goddard, Von Braun, Korolev, Kelly Johnson
-- [08-SYSTEMS-ENGINEERS.md](engineers-inventors/08-SYSTEMS-ENGINEERS.md) — 20th Century Systems: Bush, Wiener, von Braun, Deming, Conway
 - [09-MODERN-INNOVATORS.md](engineers-inventors/09-MODERN-INNOVATORS.md) — Modern Innovators — Shockley, Noyce, Jobs, Berners-Lee, Musk
-- [09-MODERN.md](engineers-inventors/09-MODERN.md) — Modern Engineer-Visionaries: Musk, Engelbart, Ritchie, Wozniak, Linus Torvalds
 
-**`computing-pioneers/`** (19 files · 3,249 lines)
+**`computing-pioneers/`** (10 files · 3,466 lines)
 
 - [00-OVERVIEW.md](computing-pioneers/00-OVERVIEW.md) — Computing Pioneers — Overview
 - [01-MECHANICAL-ERA.md](computing-pioneers/01-MECHANICAL-ERA.md) — The Mechanical Era — Babbage, Lovelace, Hollerith
-- [01-PRE-DIGITAL.md](computing-pioneers/01-PRE-DIGITAL.md) — Pre-Digital: Babbage, Lovelace, Hollerith, Zuse, Atanasoff
-- [02-FOUNDING-GENERATION.md](computing-pioneers/02-FOUNDING-GENERATION.md) — Founding Generation: Eckert, Mauchly, von Neumann, Wilkes, Williams
 - [02-THEORY-FOUNDATIONS.md](computing-pioneers/02-THEORY-FOUNDATIONS.md) — Theory Foundations — Turing, Church, Post
 - [03-EARLY-COMPUTERS.md](computing-pioneers/03-EARLY-COMPUTERS.md) — Early Computers — Von Neumann, Atanasoff, Eckert+Mauchly, Zuse
-- [03-PROGRAMMING-LANGUAGES.md](computing-pioneers/03-PROGRAMMING-LANGUAGES.md) — Language Designers: Hopper, McCarthy, Backus, Dijkstra, Hoare, Wirth, Knuth
 - [04-INFORMATION-THEORY.md](computing-pioneers/04-INFORMATION-THEORY.md) — Information Theory — Shannon, Nyquist, Hamming
-- [04-THEORY-FOUNDATION.md](computing-pioneers/04-THEORY-FOUNDATION.md) — Theoretical Foundations: Church, Turing, Shannon, Cook, Karp, Blum
 - [05-PROGRAMMING-LANGUAGES.md](computing-pioneers/05-PROGRAMMING-LANGUAGES.md) — Programming Language Pioneers — Hopper, Backus, McCarthy, Wirth
-- [05-SYSTEMS-OS.md](computing-pioneers/05-SYSTEMS-OS.md) — Systems and OS: Ritchie, Thompson, Joy, Kernighan, Pike, Torvalds
 - [06-ALGORITHMS-COMPLEXITY.md](computing-pioneers/06-ALGORITHMS-COMPLEXITY.md) — Algorithms and Complexity — Dijkstra, Knuth, Cook, Karp
-- [06-INTERNET-WEB.md](computing-pioneers/06-INTERNET-WEB.md) — Internet and Web: Cerf, Kahn, Berners-Lee, Postel, Clark
-- [07-PERSONAL-COMPUTING.md](computing-pioneers/07-PERSONAL-COMPUTING.md) — Personal Computing: Engelbart, Kay, Jobs, Wozniak, Gates, Allen
 - [07-SYSTEMS-OS.md](computing-pioneers/07-SYSTEMS-OS.md) — Systems and OS Pioneers — Thompson, Ritchie, Kernighan, Stallman, Torvalds
-- [08-OPEN-SOURCE.md](computing-pioneers/08-OPEN-SOURCE.md) — Open Source Movement: Stallman, Torvalds, Raymond, Wall, Guido van Rossum
 - [08-PERSONAL-COMPUTING.md](computing-pioneers/08-PERSONAL-COMPUTING.md) — Personal Computing — Kay, Engelbart, Jobs, Wozniak
-- [09-AI-PIONEERS.md](computing-pioneers/09-AI-PIONEERS.md) — AI Pioneers: McCulloch, Minsky, McCarthy, Rumelhart, LeCun, Hinton, Bengio
 - [09-INTERNET-WEB.md](computing-pioneers/09-INTERNET-WEB.md) — Internet and Web Pioneers — Cerf, Kahn, Berners-Lee, Andreessen, Page, Brin
 
-**`explorers/`** (19 files · 3,038 lines)
+**`explorers/`** (11 files · 4,353 lines)
 
 - [00-OVERVIEW.md](explorers/00-OVERVIEW.md) — Explorers — Overview
-- [01-ANCIENT-EXPLORERS.md](explorers/01-ANCIENT-EXPLORERS.md) — Ancient Explorers: Pytheas, Hanno, Zhang Qian, Eratosthenes
 - [01-SILK-ROAD-MEDIEVAL.md](explorers/01-SILK-ROAD-MEDIEVAL.md) — Silk Road and Medieval Explorers — Marco Polo, Ibn Battuta, Zheng He, Rabban Sauma
 - [02-AGE-OF-EXPLORATION.md](explorers/02-AGE-OF-EXPLORATION.md) — Age of Exploration — Columbus, da Gama, Cabot, Vespucci
-- [02-SILK-ROAD-ERA.md](explorers/02-SILK-ROAD-ERA.md) — Silk Road and Medieval Travel: Marco Polo, Ibn Battuta, Rabban Sauma
-- [03-CHINESE-EXPANSION.md](explorers/03-CHINESE-EXPANSION.md) — Chinese Expansion: Zheng He and the Treasure Fleets
 - [03-CIRCUMNAVIGATION.md](explorers/03-CIRCUMNAVIGATION.md) — Circumnavigation — Magellan+Elcano, Drake, Anson, Bougainville
 - [04-PACIFIC-EXPLORATION.md](explorers/04-PACIFIC-EXPLORATION.md) — Pacific Exploration — Cook, Vancouver, Tasman, La Perouse
-- [04-PORTUGUESE-AGE.md](explorers/04-PORTUGUESE-AGE.md) — Portuguese Age of Discovery: Henry the Navigator, Dias, da Gama, Cabral
 - [05-ARCTIC-ANTARCTIC.md](explorers/05-ARCTIC-ANTARCTIC.md) — Polar Exploration — Franklin, Nansen, Amundsen, Scott, Shackleton
-- [05-SPANISH-AGE.md](explorers/05-SPANISH-AGE.md) — Spanish Conquest and Circumnavigation: Columbus, Magellan/Elcano, Balboa
-- [06-NORTHERN-EUROPEAN.md](explorers/06-NORTHERN-EUROPEAN.md) — Northern European Expansion: Cabot, Hudson, Baffin, Cook
 - [06-SCIENTIFIC-EXPEDITIONS.md](explorers/06-SCIENTIFIC-EXPEDITIONS.md) — Scientific Expeditions — Humboldt, Darwin, Wallace, Challenger
 - [07-CONTINENTAL-INTERIORS.md](explorers/07-CONTINENTAL-INTERIORS.md) — Continental Interiors — Lewis+Clark, Livingstone+Stanley, Burke+Wills, Younghusband
-- [07-SCIENTIFIC-EXPLORERS.md](explorers/07-SCIENTIFIC-EXPLORERS.md) — Scientific Explorers: Humboldt, Darwin, Wallace, Bates
-- [08-POLAR-EXPLORATION.md](explorers/08-POLAR-EXPLORATION.md) — Polar Exploration: Nansen, Amundsen, Scott, Shackleton, Peary
 - [08-VERTICAL-FRONTIERS.md](explorers/08-VERTICAL-FRONTIERS.md) — Vertical Frontiers — Hillary+Tenzing, Herzog, Messner, Cousteau
 - [09-MODERN-FRONTIERS.md](explorers/09-MODERN-FRONTIERS.md) — Modern Frontiers — Gagarin, Glenn, Armstrong+Aldrin, Piccard, Ballard
-- [09-OCEAN-SPACE.md](explorers/09-OCEAN-SPACE.md) — Ocean and Space Exploration: Cousteau, Piccard, Ballard, Gagarin, Armstrong
+- [10-NAVIGATION-AND-SHIPS.md](explorers/10-NAVIGATION-AND-SHIPS.md) — Navigation and Ships — The Technology of Exploration
 
 ---
 
@@ -3193,68 +3144,44 @@
 
 **54 files · 10,275 lines · 69,109 words**
 
-**`philosophers-thinkers/`** (18 files · 3,516 lines)
+**`philosophers-thinkers/`** (10 files · 3,664 lines)
 
 - [00-OVERVIEW.md](philosophers-thinkers/00-OVERVIEW.md) — Philosophers & Thinkers — Overview
-- [01-ANCIENT-GREECE.md](philosophers-thinkers/01-ANCIENT-GREECE.md) — Ancient Greece: Thales, Socrates, Plato, Aristotle, Heraclitus
 - [01-ANCIENT-GREEK.md](philosophers-thinkers/01-ANCIENT-GREEK.md) — Ancient Greek Philosophy — Pre-Socratics, Socrates, Plato, Aristotle
 - [02-HELLENISTIC-ROMAN.md](philosophers-thinkers/02-HELLENISTIC-ROMAN.md) — Hellenistic and Roman Philosophy — Epicureans, Stoics, Skeptics, Neoplatonists
-- [03-ISLAMIC-PHILOSOPHY.md](philosophers-thinkers/03-ISLAMIC-PHILOSOPHY.md) — Islamic Philosophy: al-Kindi, al-Farabi, Avicenna, al-Ghazali, Averroes
 - [03-MEDIEVAL-ISLAMIC.md](philosophers-thinkers/03-MEDIEVAL-ISLAMIC.md) — Medieval and Islamic Philosophy — Augustine, Avicenna, Averroes, Aquinas, Maimonides
 - [04-RATIONALISTS.md](philosophers-thinkers/04-RATIONALISTS.md) — The Rationalists — Descartes, Spinoza, Leibniz
-- [04-SCHOLASTICS-RENAISSANCE.md](philosophers-thinkers/04-SCHOLASTICS-RENAISSANCE.md) — Scholastics and Renaissance: Aquinas, Occam, Bacon, Descartes, Spinoza
 - [05-EMPIRICISTS-ENLIGHTENMENT.md](philosophers-thinkers/05-EMPIRICISTS-ENLIGHTENMENT.md) — The Empiricists and the Enlightenment — Locke, Berkeley, Hume, Rousseau
-- [05-ENLIGHTENMENT.md](philosophers-thinkers/05-ENLIGHTENMENT.md) — Enlightenment: Locke, Hume, Voltaire, Rousseau, Kant
-- [06-GERMAN-IDEALISM.md](philosophers-thinkers/06-GERMAN-IDEALISM.md) — German Idealism to Marx: Hegel, Schopenhauer, Feuerbach, Nietzsche, Marx
 - [06-KANT-GERMAN-IDEALISM.md](philosophers-thinkers/06-KANT-GERMAN-IDEALISM.md) — Kant and German Idealism — Kant, Fichte, Schelling, Hegel
 - [07-19TH-CENTURY.md](philosophers-thinkers/07-19TH-CENTURY.md) — 19th-Century Philosophy — Schopenhauer, Marx, Kierkegaard, Nietzsche
-- [07-ANALYTIC-TRADITION.md](philosophers-thinkers/07-ANALYTIC-TRADITION.md) — Analytic Philosophy: Frege, Russell, Moore, Wittgenstein, Quine, Carnap
 - [08-ANALYTIC-TRADITION.md](philosophers-thinkers/08-ANALYTIC-TRADITION.md) — The Analytic Tradition — Frege, Russell, Wittgenstein, Quine, Davidson
-- [08-CONTINENTAL-TRADITION.md](philosophers-thinkers/08-CONTINENTAL-TRADITION.md) — Continental Tradition: Husserl, Heidegger, Sartre, Camus, Merleau-Ponty, Foucault
 - [09-20TH-CENTURY-CONTINENTAL.md](philosophers-thinkers/09-20TH-CENTURY-CONTINENTAL.md) — 20th-Century Continental and Political Philosophy
-- [09-CONTEMPORARY.md](philosophers-thinkers/09-CONTEMPORARY.md) — Contemporary: Rawls, Nozick, Parfit, Singer, Chalmers, Dennett
 
-**`artists-architects/`** (18 files · 3,169 lines)
+**`artists-architects/`** (10 files · 3,323 lines)
 
 - [00-OVERVIEW.md](artists-architects/00-OVERVIEW.md) — Artists & Architects — Overview
-- [01-ANCIENT-MEDIEVAL.md](artists-architects/01-ANCIENT-MEDIEVAL.md) — Ancient and Medieval Makers: Greek Sculptors, Byzantine Mosaicists, Gothic Builders
 - [01-RENAISSANCE-MASTERS.md](artists-architects/01-RENAISSANCE-MASTERS.md) — Renaissance Masters — Brunelleschi, Alberti, Leonardo, Michelangelo, Raphael
 - [02-BAROQUE-DUTCH.md](artists-architects/02-BAROQUE-DUTCH.md) — Baroque and Dutch Masters — Caravaggio, Rubens, Rembrandt, Vermeer, Velazquez
-- [02-RENAISSANCE.md](artists-architects/02-RENAISSANCE.md) — Renaissance: Brunelleschi, Ghiberti, Donatello, Leonardo, Michelangelo, Raphael
 - [03-18TH-19TH-CENTURY.md](artists-architects/03-18TH-19TH-CENTURY.md) — 18th and 19th Century — Goya, David, Turner, Constable, Delacroix, Courbet
-- [03-BAROQUE-ROCOCO.md](artists-architects/03-BAROQUE-ROCOCO.md) — Baroque and Rococo: Caravaggio, Bernini, Rembrandt, Vermeer, Rubens, Watteau
 - [04-IMPRESSIONISM.md](artists-architects/04-IMPRESSIONISM.md) — Impressionism — Monet, Manet, Degas, Renoir, Cassatt, Pissarro
-- [04-NEOCLASSICAL-ROMANTIC.md](artists-architects/04-NEOCLASSICAL-ROMANTIC.md) — Neoclassical to Romantic: David, Goya, Turner, Friedrich, Delacroix
-- [05-IMPRESSIONISM.md](artists-architects/05-IMPRESSIONISM.md) — Impressionism and Post-: Monet, Renoir, Cézanne, Van Gogh, Gauguin, Seurat
 - [05-POST-IMPRESSIONISM.md](artists-architects/05-POST-IMPRESSIONISM.md) — Post-Impressionism — Cezanne, Van Gogh, Gauguin, Seurat
 - [06-MODERN-ART.md](artists-architects/06-MODERN-ART.md) — Modern Art — Picasso, Matisse, Duchamp, Kandinsky, Mondrian
-- [06-MODERNISM.md](artists-architects/06-MODERNISM.md) — Modernism: Picasso, Matisse, Duchamp, Mondrian, Kandinsky, Brancusi
-- [07-ARCHITECTURE-MODERN.md](artists-architects/07-ARCHITECTURE-MODERN.md) — Modern Architecture: Palladio, Wren, Sullivan, Wright, Le Corbusier, Mies, Kahn
 - [07-CLASSICAL-ARCHITECTURE.md](artists-architects/07-CLASSICAL-ARCHITECTURE.md) — Classical Architecture — Vitruvius, Palladio, Wren, Vanbrugh, Soane
-- [08-MID-20TH-CENTURY.md](artists-architects/08-MID-20TH-CENTURY.md) — Mid-20th Century: Pollock, Rothko, Warhol, Basquiat, Beuys, Bourgeois
 - [08-MODERN-ARCHITECTURE.md](artists-architects/08-MODERN-ARCHITECTURE.md) — Modern Architecture — Sullivan, Wright, Le Corbusier, Mies van der Rohe
 - [09-CONTEMPORARY.md](artists-architects/09-CONTEMPORARY.md) — Contemporary Art and Architecture — Koolhaas, Hadid, Piano, Foster, Gehry, Warhol, Rothko, Basquiat
 
-**`writers-poets/`** (18 files · 3,590 lines)
+**`writers-poets/`** (10 files · 3,738 lines)
 
 - [00-OVERVIEW.md](writers-poets/00-OVERVIEW.md) — Writers & Poets — Overview
 - [01-ANCIENT-CLASSICAL.md](writers-poets/01-ANCIENT-CLASSICAL.md) — Ancient Classical Literature — Homer, Sappho, Virgil, Ovid, Horace
-- [01-ANCIENT.md](writers-poets/01-ANCIENT.md) — Ancient World: Homer, Sappho, Virgil, Ovid, Horace, Murasaki Shikibu
 - [02-MEDIEVAL.md](writers-poets/02-MEDIEVAL.md) — Medieval Literature — Dante, Chaucer, Petrarch, Boccaccio
-- [03-EARLY-MODERN.md](writers-poets/03-EARLY-MODERN.md) — Early Modern: Cervantes, Shakespeare, Montaigne, Molière, Milton
 - [03-RENAISSANCE-BAROQUE.md](writers-poets/03-RENAISSANCE-BAROQUE.md) — Renaissance and Baroque Literature — Shakespeare, Cervantes, Milton, Montaigne
 - [04-18TH-19TH-NOVELS.md](writers-poets/04-18TH-19TH-NOVELS.md) — 18th and 19th Century Novel — Defoe, Swift, Austen, Dickens, Flaubert, Balzac, Hardy
-- [04-ENLIGHTENMENT-ROMANTIC.md](writers-poets/04-ENLIGHTENMENT-ROMANTIC.md) — Enlightenment to Romantic: Voltaire, Goethe, Austen, Blake, Keats, Shelley, Byron
-- [05-19TH-CENTURY-NOVEL.md](writers-poets/05-19TH-CENTURY-NOVEL.md) — 19th-Century Novel: Dickens, Tolstoy, Flaubert, Dostoyevsky, Eliot, Melville
 - [05-RUSSIAN-LITERATURE.md](writers-poets/05-RUSSIAN-LITERATURE.md) — Russian Literature — Pushkin, Gogol, Turgenev, Dostoevsky, Tolstoy, Chekhov
-- [06-AMERICAN-VOICE.md](writers-poets/06-AMERICAN-VOICE.md) — American Literature: Whitman, Dickinson, Twain, Henry James, Poe
 - [06-MODERNISM.md](writers-poets/06-MODERNISM.md) — Literary Modernism — Joyce, Woolf, Proust, Kafka, Mann, Musil
-- [07-MODERNISM.md](writers-poets/07-MODERNISM.md) — Modernism: Joyce, Woolf, Kafka, Proust, T.S. Eliot, Borges, Faulkner
 - [07-POETRY-TRADITIONS.md](writers-poets/07-POETRY-TRADITIONS.md) — Poetry Traditions — Blake, Keats, Whitman, Dickinson, Yeats, Eliot, Rilke
 - [08-20TH-CENTURY-WORLD.md](writers-poets/08-20TH-CENTURY-WORLD.md) — 20th-Century World Literature — Borges, García Márquez, Camus, Beckett, Nabokov, Sartre
-- [08-MID-20TH.md](writers-poets/08-MID-20TH.md) — Mid-20th Century: Orwell, Camus, Nabokov, García Márquez, Achebe, Morrison
 - [09-CONTEMPORARY.md](writers-poets/09-CONTEMPORARY.md) — Contemporary World Literature — Morrison, Achebe, Rushdie, Gordimer, Coetzee, Pamuk, Munro
-- [09-POETRY-DRAMA.md](writers-poets/09-POETRY-DRAMA.md) — Poetry and Drama: Yeats, Neruda, Akhmatova, Brecht, Beckett, Auden
 
 ---
 
@@ -3264,66 +3191,44 @@
 
 **53 files · 10,971 lines · 71,436 words**
 
-**`political-reformers/`** (19 files · 3,346 lines)
+**`political-reformers/`** (11 files · 3,843 lines)
 
 - [00-OVERVIEW.md](political-reformers/00-OVERVIEW.md) — Political Reformers — Overview
 - [01-ANCIENT-REFORMERS.md](political-reformers/01-ANCIENT-REFORMERS.md) — Ancient Political Reformers: Solon, Cleisthenes, Pericles, Gracchi
-- [01-ANCIENT-STATESMEN.md](political-reformers/01-ANCIENT-STATESMEN.md) — Ancient Statesmen: Solon, Pericles, Alexander, Caesar, Augustus, Ashoka
-- [02-EARLY-MODERN.md](political-reformers/02-EARLY-MODERN.md) — Early Modern: Cromwell, Washington, Jefferson, Hamilton, Robespierre
 - [02-MEDIEVAL-EARLY-MODERN.md](political-reformers/02-MEDIEVAL-EARLY-MODERN.md) — Medieval and Early Modern Reformers: Magna Carta, de Montfort, Luther, Calvin
-- [03-19TH-CENTURY.md](political-reformers/03-19TH-CENTURY.md) — 19th Century: Napoleon, Bismarck, Lincoln, Garibaldi, Atatürk
 - [03-REVOLUTIONARY-ERA.md](political-reformers/03-REVOLUTIONARY-ERA.md) — Revolutionary Era: Cromwell, Washington, Jefferson, Hamilton, Robespierre, Napoleon
 - [04-19TH-CENTURY-LIBERALS.md](political-reformers/04-19TH-CENTURY-LIBERALS.md) — 19th-Century Liberals: Bolivar, Garibaldi, Lincoln, Bismarck, Gladstone
-- [04-INDEPENDENCE-LEADERS.md](political-reformers/04-INDEPENDENCE-LEADERS.md) — Independence and Decolonization: Gandhi, Nehru, Nkrumah, Kenyatta, Ho Chi Minh, Mandela
 - [05-ANTI-COLONIAL.md](political-reformers/05-ANTI-COLONIAL.md) — Anti-Colonial Leaders: Gandhi, Nehru, Ho Chi Minh, Nkrumah, Nyerere
-- [05-DEMOCRATIC-REFORMERS.md](political-reformers/05-DEMOCRATIC-REFORMERS.md) — Democratic Reformers: Roosevelt (FDR), Churchill, Adenauer, de Gaulle
 - [06-CIVIL-RIGHTS.md](political-reformers/06-CIVIL-RIGHTS.md) — Civil Rights: Douglass, Du Bois, MLK, Malcolm X, Rosa Parks, Mandela
-- [06-REVOLUTIONARY-LEADERS.md](political-reformers/06-REVOLUTIONARY-LEADERS.md) — Revolutionary Figures: Lenin, Mao, Castro — Power and Consequence
-- [07-CIVIL-RIGHTS-US.md](political-reformers/07-CIVIL-RIGHTS-US.md) — US Civil Rights: Douglass, Du Bois, King, Parks, Thurgood Marshall, Lewis
 - [07-DEMOCRATIC-REFORMERS.md](political-reformers/07-DEMOCRATIC-REFORMERS.md) — Democratic Reformers: FDR, Attlee, Adenauer, De Gaulle, Lula
 - [08-REVOLUTIONARY-LEADERS.md](political-reformers/08-REVOLUTIONARY-LEADERS.md) — Revolutionary Leaders: Lenin, Mao, Castro, Guevara
-- [08-WOMEN-IN-POLITICS.md](political-reformers/08-WOMEN-IN-POLITICS.md) — Women in Politics: Pankhurst, Perón, Golda Meir, Thatcher, Merkel, Ardern
 - [09-CONTEMPORARY.md](political-reformers/09-CONTEMPORARY.md) — Contemporary Reformers: Walesa, Havel, Gorbachev, Suu Kyi, Zelensky
-- [09-INTERNATIONAL-ORDER.md](political-reformers/09-INTERNATIONAL-ORDER.md) — International Order Builders: Wilson, FDR/Churchill/Stalin, UN Founders, Gorbachev
+- [00-WITNESS-FRAME.md](political-reformers/00-WITNESS-FRAME.md) — The Witness's Frame
 
-**`social-reformers/`** (17 files · 3,386 lines)
+**`social-reformers/`** (10 files · 3,538 lines)
 
 - [00-OVERVIEW.md](social-reformers/00-OVERVIEW.md) — Social Reformers and Humanitarians — Overview
 - [01-ABOLITIONISTS.md](social-reformers/01-ABOLITIONISTS.md) — Abolitionists: Wilberforce, Clarkson, Equiano, Tubman, Douglass, Garrison
-- [02-LABOR-MOVEMENT.md](social-reformers/02-LABOR-MOVEMENT.md) — Labor Movement: Owen, Marx, Engels, Debs, Gompers, Triangle Fire Legacy
 - [02-WOMENS-RIGHTS.md](social-reformers/02-WOMENS-RIGHTS.md) — Women's Rights: Wollstonecraft, Stanton, Anthony, Pankhurst
 - [03-LABOR-MOVEMENT.md](social-reformers/03-LABOR-MOVEMENT.md) — Labor Movement: Owen, Debs, Gompers, Chavez, Walesa
-- [03-WOMENS-RIGHTS.md](social-reformers/03-WOMENS-RIGHTS.md) — Women's Rights: Wollstonecraft, Stanton, Anthony, Pankhurst, Friedan, Steinem
 - [04-PUBLIC-HEALTH-MEDICINE.md](social-reformers/04-PUBLIC-HEALTH-MEDICINE.md) — Public Health Reformers: Nightingale, Semmelweis, Snow, Salk
-- [04-PUBLIC-HEALTH.md](social-reformers/04-PUBLIC-HEALTH.md) — Public Health Reformers: Snow, Nightingale, Semmelweis, Lister, Salk
 - [05-EDUCATION-REFORMERS.md](social-reformers/05-EDUCATION-REFORMERS.md) — Education Reformers: Pestalozzi, Froebel, Montessori, Dewey, Freire
 - [06-CIVIL-LIBERTIES.md](social-reformers/06-CIVIL-LIBERTIES.md) — Civil Liberties: ACLU, Frankfurter, Thurgood Marshall, Ruth Bader Ginsburg
-- [06-CIVIL-RIGHTS-GLOBAL.md](social-reformers/06-CIVIL-RIGHTS-GLOBAL.md) — Global Civil Rights: Mandela, Tutu, Havel, Wiesel, Aung San Suu Kyi
 - [07-ENVIRONMENTAL.md](social-reformers/07-ENVIRONMENTAL.md) — Environmental Reformers: Muir, Pinchot, Carson, Brundtland, Maathai
-- [07-HUMANITARIAN-ORGS.md](social-reformers/07-HUMANITARIAN-ORGS.md) — Founding Humanitarian Organizations: Dunant / Red Cross, UNHCR, Doctors Without Borders
-- [08-ENVIRONMENTAL.md](social-reformers/08-ENVIRONMENTAL.md) — Environmental Advocates: Thoreau, Muir, Leopold, Carson, Wangari Maathai
 - [08-POVERTY-DEVELOPMENT.md](social-reformers/08-POVERTY-DEVELOPMENT.md) — Poverty and Development: Addams, Mother Teresa, Yunus, Sachs vs. Easterly
-- [09-CONTEMPORARY.md](social-reformers/09-CONTEMPORARY.md) — Contemporary Reformers: Malala Yousafzai, Greta Thunberg, Peter Singer, Bryan Stevenson
 - [09-MODERN-MOVEMENTS.md](social-reformers/09-MODERN-MOVEMENTS.md) — Modern Movements: Harvey Milk, Malala Yousafzai, Greta Thunberg
 
-**`visionaries/`** (17 files · 4,239 lines)
+**`visionaries/`** (10 files · 4,391 lines)
 
 - [00-OVERVIEW.md](visionaries/00-OVERVIEW.md) — Visionaries — Overview
 - [01-UTOPIAN-THINKERS.md](visionaries/01-UTOPIAN-THINKERS.md) — Utopian Thinkers: Plato, More, Campanella, Bacon
-- [02-SCIENTIFIC-PROPHETS.md](visionaries/02-SCIENTIFIC-PROPHETS.md) — Scientific Prophets: Verne, Wells, Huxley, Orwell — Fiction as Warning
 - [02-SOCIAL-VISIONARIES.md](visionaries/02-SOCIAL-VISIONARIES.md) — Social Visionaries: Saint-Simon, Fourier, Owen, Marx
 - [03-SCIENTIFIC-VISIONARIES.md](visionaries/03-SCIENTIFIC-VISIONARIES.md) — Scientific Visionaries: Leonardo, Darwin, Faraday, Tesla
-- [03-VANNEVAR-BUSH.md](visionaries/03-VANNEVAR-BUSH.md) — Vannevar Bush and the Memex: The Blueprint for Hypertext and Research
-- [04-CYBERNETICS.md](visionaries/04-CYBERNETICS.md) — Cybernetics Generation: Wiener, Ashby, Beer — Feedback and Control as Metaphor
 - [04-FUTURISTS-EARLY.md](visionaries/04-FUTURISTS-EARLY.md) — Early Futurists: Wells, Verne, Bellamy, Huxley
 - [05-SYSTEMS-THINKERS.md](visionaries/05-SYSTEMS-THINKERS.md) — Systems Thinkers: Wiener, Von Bertalanffy, Forrester, Beer
 - [06-COMMUNICATION-VISIONARIES.md](visionaries/06-COMMUNICATION-VISIONARIES.md) — Communication Visionaries: McLuhan, Innis, Licklider, Negroponte
-- [06-COUNTERCULTURE.md](visionaries/06-COUNTERCULTURE.md) — Counterculture and Alternatives: Thoreau, Illich, Schumacher, Brand (Whole Earth)
-- [07-DIGITAL-VISIONARIES.md](visionaries/07-DIGITAL-VISIONARIES.md) — Digital Visionaries: Licklider, Engelbart, Nelson, Kay, Berners-Lee
 - [07-ECOLOGICAL-COSMIC.md](visionaries/07-ECOLOGICAL-COSMIC.md) — Ecological and Cosmic Visionaries: Teilhard, Vernadsky, Lovelock, Dyson
-- [08-SPACE-LONG-TERM.md](visionaries/08-SPACE-LONG-TERM.md) — Space and Long-Term Thinking: von Braun, Freeman Dyson, O'Neill, Brand, de Grey
 - [08-TECHNOLOGICAL-VISIONARIES.md](visionaries/08-TECHNOLOGICAL-VISIONARIES.md) — Technological Visionaries: Fuller, Feynman, Drexler, Kurzweil, Bostrom
-- [09-EFFECTIVE-ALTRUISM.md](visionaries/09-EFFECTIVE-ALTRUISM.md) — Effective Altruism and X-Risk: Bostrom, MacAskill, Ord, Singer, Toby Ord
 - [09-SPACE-CIVILIZATION.md](visionaries/09-SPACE-CIVILIZATION.md) — Space and Civilization Visionaries: Tsiolkovsky, Sagan, Hawking, Musk
 
 ---

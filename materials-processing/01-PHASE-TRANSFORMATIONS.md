@@ -48,6 +48,8 @@ Hardness:   ~200 HV     ~400 HV           ~600–800 HV
 
 ## The Iron-Carbon System in Detail
 
+Pearlite is a lamellar mixture of ferrite and cementite formed when austenite transforms at the eutectoid composition under sufficiently slow cooling [@mp-doitpoms-steels].
+
 ### Key Temperatures (Equilibrium, 1 atm)
 
 ```

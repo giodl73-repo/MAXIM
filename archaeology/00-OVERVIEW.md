@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Archaeologists interpret artifacts through their location, deposits, and relationships to nearby objects and features. Removing a find without recording its context loses part of that evidence [@npsArchContext].
+
 ```
 +------------------------------------------------------------------+
 |                  ARCHAEOLOGY: THE DISCIPLINE MAP                 |

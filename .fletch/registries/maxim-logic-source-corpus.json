@@ -4,7 +4,7 @@
   "registry_id": "maxim-logic-source-corpus",
   "fletches": [
     {
-      "id": "maxim.logic.source-corpus.pebble",
+      "id": "maxim.logic.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-logic-source-corpus",
+          "to": "maxim.logic.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-logic-source-corpus.json",
             "module": "logic",
+            "guide": "logic/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.logic.propositional.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "logic",
+            "guide": "logic/01-PROPOSITIONAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.logic.predicate.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "logic",
+            "guide": "logic/02-PREDICATE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.logic.proof-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "logic",
+            "guide": "logic/03-PROOF-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.logic.godel.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "logic",
+            "guide": "logic/04-GODEL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.logic.model-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "logic",
+            "guide": "logic/05-MODEL-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.logic.modal-logic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "logic",
+            "guide": "logic/06-MODAL-LOGIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.logic.temporal-logic.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "logic",
+            "guide": "logic/07-TEMPORAL-LOGIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.logic.computability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "logic",
+            "guide": "logic/08-COMPUTABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.logic.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "logic",
+            "guide": "logic/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "logic",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.source-corpus.pebble",
+          "to": "maxim.logic.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "logic",
             "guide": "logic/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.logic.overview.pebble",
+      "id": "maxim.logic.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.overview.view",
+          "to": "maxim.logic.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "logic",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.logic.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-logic-overview.json",
-            "module": "logic",
+            "guide": "logic/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-logic-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.source-corpus.pebble",
+          "to": "maxim.logic.propositional.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "logic",
             "guide": "logic/01-PROPOSITIONAL.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.logic.propositional.pebble",
+      "id": "maxim.logic.propositional.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.propositional.view",
+          "to": "maxim.logic.propositional.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "logic",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.logic.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-logic-propositional.json",
-            "module": "logic",
+            "guide": "logic/01-PROPOSITIONAL.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-logic-propositional.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.source-corpus.pebble",
+          "to": "maxim.logic.predicate.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "logic",
             "guide": "logic/02-PREDICATE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.logic.predicate.pebble",
+      "id": "maxim.logic.predicate.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.predicate.view",
+          "to": "maxim.logic.predicate.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "logic",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.logic.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-logic-predicate.json",
-            "module": "logic",
+            "guide": "logic/02-PREDICATE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-logic-predicate.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.source-corpus.pebble",
+          "to": "maxim.logic.proof-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "logic",
             "guide": "logic/03-PROOF-THEORY.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.logic.proof-theory.pebble",
+      "id": "maxim.logic.proof-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.proof-theory.view",
+          "to": "maxim.logic.proof-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "logic",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.logic.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-logic-proof-theory.json",
-            "module": "logic",
+            "guide": "logic/03-PROOF-THEORY.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-logic-proof-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.source-corpus.pebble",
+          "to": "maxim.logic.godel.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "logic",
             "guide": "logic/04-GODEL.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.logic.godel.pebble",
+      "id": "maxim.logic.godel.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.godel.view",
+          "to": "maxim.logic.godel.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "logic",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.logic.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-logic-godel.json",
-            "module": "logic",
+            "guide": "logic/04-GODEL.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-logic-godel.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.source-corpus.pebble",
+          "to": "maxim.logic.model-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "logic",
             "guide": "logic/05-MODEL-THEORY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.logic.model-theory.pebble",
+      "id": "maxim.logic.model-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.model-theory.view",
+          "to": "maxim.logic.model-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "logic",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.logic.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-logic-model-theory.json",
-            "module": "logic",
+            "guide": "logic/05-MODEL-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-logic-model-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.source-corpus.pebble",
+          "to": "maxim.logic.modal-logic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "logic",
             "guide": "logic/06-MODAL-LOGIC.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.logic.modal-logic.pebble",
+      "id": "maxim.logic.modal-logic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.modal-logic.view",
+          "to": "maxim.logic.modal-logic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "logic",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.logic.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-logic-modal-logic.json",
-            "module": "logic",
+            "guide": "logic/06-MODAL-LOGIC.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-logic-modal-logic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.source-corpus.pebble",
+          "to": "maxim.logic.temporal-logic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "logic",
             "guide": "logic/07-TEMPORAL-LOGIC.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.logic.temporal-logic.pebble",
+      "id": "maxim.logic.temporal-logic.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.temporal-logic.view",
+          "to": "maxim.logic.temporal-logic.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "logic",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.logic.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-logic-temporal-logic.json",
-            "module": "logic",
+            "guide": "logic/07-TEMPORAL-LOGIC.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-logic-temporal-logic.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.source-corpus.pebble",
+          "to": "maxim.logic.computability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "logic",
             "guide": "logic/08-COMPUTABILITY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.logic.computability.pebble",
+      "id": "maxim.logic.computability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.computability.view",
+          "to": "maxim.logic.computability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "logic",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.logic.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-logic-computability.json",
-            "module": "logic",
+            "guide": "logic/08-COMPUTABILITY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-logic-computability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.source-corpus.pebble",
+          "to": "maxim.logic.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "logic",
             "guide": "logic/09-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.logic.applications.pebble",
+      "id": "maxim.logic.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.logic.applications.view",
+          "to": "maxim.logic.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "logic",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.logic.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-logic-applications.json",
-            "module": "logic",
+            "guide": "logic/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-logic-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

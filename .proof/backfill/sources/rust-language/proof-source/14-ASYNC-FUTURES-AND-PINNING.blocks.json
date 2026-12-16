@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 95,
+      "line": 97,
       "heading_context": "## The `Future` Trait, Poll, and Wakers",
       "confidence": "candidate",
       "text": "trait Future {\n    type Output;\n    fn poll(self: Pin<&mut Self>, cx: &mut Context<'_>) -> Poll<Self::Output>;\n}\nenum Poll<T> { Ready(T), Pending }",

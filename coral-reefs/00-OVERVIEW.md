@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Coral reefs provide habitat for marine species, support fisheries, and help buffer coastlines from waves [@noaa-coral-essential].
+
 Coral reefs cover less than 0.1% of the ocean floor yet harbor an estimated 25–35% of all described marine species. They are the ocean's tropical rainforests — built by animals, sustained by symbiotic algae, and now being dismantled by a combination of local and global stressors at a rate that outpaces any natural reef-building process.
 
 ```

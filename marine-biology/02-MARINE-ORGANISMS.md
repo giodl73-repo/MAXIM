@@ -77,6 +77,8 @@ DECOMPOSERS / MICROBIAL LOOP
 
 ## Phytoplankton: Engines of Ocean Carbon
 
+Photosynthetic phytoplankton use sunlight to fix carbon dioxide into organic matter [@marbio-nasa-phyto].
+
 Phytoplankton are unicellular photosynthetic organisms that drift in the photic zone.
 Collectively they fix ~50 Pg C/year — ~50% of global primary production.
 

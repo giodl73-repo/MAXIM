@@ -56,10 +56,12 @@ classification of root systems is equivalent to the classification of semisimple
 
 ## The Cartan Decomposition
 
+For a complex semisimple Lie algebra, the nonzero weights of the Cartan subalgebra acting by the adjoint representation are the roots [@lie-etingof].
+
 Let g be a complex semisimple Lie algebra. A **Cartan subalgebra** h is a maximal abelian
 subalgebra consisting of semisimple (diagonalizable) elements.
 
-For matrix algebras: h is the diagonal matrices.
+For sl(n, C), one choice of h is the trace-zero diagonal matrices.
 
 **Root space decomposition:**
 Since h is abelian and acts on g by the adjoint representation ad: h -> End(g), the

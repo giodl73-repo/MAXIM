@@ -40,9 +40,10 @@
       "paleontology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-paleontology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-paleontology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-paleontology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-paleontology-source-corpus.mdport.json",
+    "mdport_pack_sections": 135,
     "guide_packs": [
       ".mdport/packs/maxim-paleontology-overview.mdport.json",
       ".mdport/packs/maxim-paleontology-stratigraphy.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-paleontology-plant-evolution.mdport.json",
       ".mdport/packs/maxim-paleontology-paleoclimatology.mdport.json"
     ],
+    "guide_pack_sections": {
+      "paleontology/00-OVERVIEW.md": 11,
+      "paleontology/01-STRATIGRAPHY.md": 12,
+      "paleontology/02-FOSSILIZATION.md": 15,
+      "paleontology/03-PRECAMBRIAN.md": 13,
+      "paleontology/04-PALEOZOIC.md": 12,
+      "paleontology/05-MESOZOIC.md": 9,
+      "paleontology/06-CENOZOIC.md": 11,
+      "paleontology/07-MASS-EXTINCTIONS.md": 14,
+      "paleontology/08-VERTEBRATE-EVOLUTION.md": 12,
+      "paleontology/09-PLANT-EVOLUTION.md": 13,
+      "paleontology/10-PALEOCLIMATOLOGY.md": 13
+    },
     "fletch_registry": ".fletch/registries/maxim-paleontology-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

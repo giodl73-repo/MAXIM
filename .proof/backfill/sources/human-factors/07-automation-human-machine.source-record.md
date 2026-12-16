@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-factors/07-automation-human-machine.source-record.md
 canonical_path: .proof/backfill/sources/human-factors/07-automation-human-machine.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-factors:07-automation-human-machine]
 concepts: [levels-of-automation, function-allocation, ironies-of-automation, trust-in-automation, automation-bias, out-of-the-loop, human-autonomy-teaming]
 root_concepts: [automation-human-machine]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `1` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

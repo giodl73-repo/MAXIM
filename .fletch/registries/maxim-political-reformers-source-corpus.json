@@ -4,7 +4,7 @@
   "registry_id": "maxim-political-reformers-source-corpus",
   "fletches": [
     {
-      "id": "maxim.political-reformers.source-corpus.pebble",
+      "id": "maxim.political-reformers.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-political-reformers-source-corpus",
+          "to": "maxim.political-reformers.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-source-corpus.json",
             "module": "political-reformers",
+            "guide": "political-reformers/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-reformers.witness-frame.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-reformers",
+            "guide": "political-reformers/00-WITNESS-FRAME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-reformers.ancient-reformers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-reformers",
+            "guide": "political-reformers/01-ANCIENT-REFORMERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-reformers.medieval-early-modern.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-reformers",
+            "guide": "political-reformers/02-MEDIEVAL-EARLY-MODERN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-reformers.revolutionary-era.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-reformers",
+            "guide": "political-reformers/03-REVOLUTIONARY-ERA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-reformers.19th-century-liberals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-reformers",
+            "guide": "political-reformers/04-19TH-CENTURY-LIBERALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-reformers.anti-colonial.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-reformers",
+            "guide": "political-reformers/05-ANTI-COLONIAL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-reformers.civil-rights.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-reformers",
+            "guide": "political-reformers/06-CIVIL-RIGHTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-reformers.democratic-reformers.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-reformers",
+            "guide": "political-reformers/07-DEMOCRATIC-REFORMERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-reformers.revolutionary-leaders.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-reformers",
+            "guide": "political-reformers/08-REVOLUTIONARY-LEADERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-reformers.contemporary.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-reformers",
+            "guide": "political-reformers/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "political-reformers",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/00-OVERVIEW.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.overview.pebble",
+      "id": "maxim.political-reformers.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.overview.view",
+          "to": "maxim.political-reformers.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-overview.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.witness-frame.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/00-WITNESS-FRAME.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.witness-frame.pebble",
+      "id": "maxim.political-reformers.witness-frame.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.witness-frame.view",
+          "to": "maxim.political-reformers.witness-frame.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-witness-frame.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/00-WITNESS-FRAME.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-witness-frame.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.ancient-reformers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/01-ANCIENT-REFORMERS.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.ancient-reformers.pebble",
+      "id": "maxim.political-reformers.ancient-reformers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.ancient-reformers.view",
+          "to": "maxim.political-reformers.ancient-reformers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-ancient-reformers.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/01-ANCIENT-REFORMERS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-ancient-reformers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.medieval-early-modern.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/02-MEDIEVAL-EARLY-MODERN.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.medieval-early-modern.pebble",
+      "id": "maxim.political-reformers.medieval-early-modern.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.medieval-early-modern.view",
+          "to": "maxim.political-reformers.medieval-early-modern.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-medieval-early-modern.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/02-MEDIEVAL-EARLY-MODERN.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-medieval-early-modern.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.revolutionary-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/03-REVOLUTIONARY-ERA.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.revolutionary-era.pebble",
+      "id": "maxim.political-reformers.revolutionary-era.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.revolutionary-era.view",
+          "to": "maxim.political-reformers.revolutionary-era.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-revolutionary-era.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/03-REVOLUTIONARY-ERA.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-revolutionary-era.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.19th-century-liberals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/04-19TH-CENTURY-LIBERALS.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.19th-century-liberals.pebble",
+      "id": "maxim.political-reformers.19th-century-liberals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.19th-century-liberals.view",
+          "to": "maxim.political-reformers.19th-century-liberals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-19th-century-liberals.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/04-19TH-CENTURY-LIBERALS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-19th-century-liberals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.anti-colonial.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/05-ANTI-COLONIAL.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.anti-colonial.pebble",
+      "id": "maxim.political-reformers.anti-colonial.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.anti-colonial.view",
+          "to": "maxim.political-reformers.anti-colonial.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-anti-colonial.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/05-ANTI-COLONIAL.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-anti-colonial.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.civil-rights.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/06-CIVIL-RIGHTS.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.civil-rights.pebble",
+      "id": "maxim.political-reformers.civil-rights.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.civil-rights.view",
+          "to": "maxim.political-reformers.civil-rights.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-civil-rights.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/06-CIVIL-RIGHTS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-civil-rights.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.democratic-reformers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/07-DEMOCRATIC-REFORMERS.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.democratic-reformers.pebble",
+      "id": "maxim.political-reformers.democratic-reformers.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.democratic-reformers.view",
+          "to": "maxim.political-reformers.democratic-reformers.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-democratic-reformers.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/07-DEMOCRATIC-REFORMERS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-democratic-reformers.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.revolutionary-leaders.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/08-REVOLUTIONARY-LEADERS.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.revolutionary-leaders.pebble",
+      "id": "maxim.political-reformers.revolutionary-leaders.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.revolutionary-leaders.view",
+          "to": "maxim.political-reformers.revolutionary-leaders.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-revolutionary-leaders.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/08-REVOLUTIONARY-LEADERS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-revolutionary-leaders.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.source-corpus.pebble",
+          "to": "maxim.political-reformers.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-reformers",
             "guide": "political-reformers/09-CONTEMPORARY.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.political-reformers.contemporary.pebble",
+      "id": "maxim.political-reformers.contemporary.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-reformers.contemporary.view",
+          "to": "maxim.political-reformers.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-reformers",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-reformers.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-reformers-contemporary.json",
-            "module": "political-reformers",
+            "guide": "political-reformers/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-reformers-contemporary.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

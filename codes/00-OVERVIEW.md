@@ -89,7 +89,9 @@ The pattern: **every code emerges from a bandwidth/fidelity constraint** — tel
 
 ## Relationship to Information Theory
 
-Claude Shannon's 1948 paper provides the mathematical foundation for all of these:
+Shannon’s communication model distinguishes the information source, the transmitter, the channel, the receiver, and the destination. The channel is where noise can alter the transmitted signal [@shannon1948Communication, fig. 1].
+
+A simplified communication model shows where encoding and decoding happen:
 
 ```
 Source → Encoder → Channel → Decoder → Destination
@@ -99,7 +101,7 @@ Source → Encoder → Channel → Decoder → Destination
 
 | Code | Shannon Angle |
 |------|--------------|
-| Morse | Variable-length prefix code — short symbols for frequent letters (like Huffman) |
+| Morse | Variable-length code with timed gaps marking character boundaries |
 | Braille | Fixed 6-bit cell — 64 possible symbols, subsets assigned to grades |
 | QR | Block error-correction code (Reed-Solomon) — redundancy against partial damage |
 | One-time pad | Perfect secrecy — mutual information between ciphertext and plaintext = 0 |
@@ -107,7 +109,7 @@ Source → Encoder → Channel → Decoder → Destination
 | Musical notation | Lossless representation — pitch + duration + dynamics → score |
 | NATO phonetic | Noise-robust substitution — phoneme chosen for cross-accent clarity |
 
-**Key insight from information theory**: the more **structured** the noise channel, the more you can fight it. QR codes survive 30% data loss because they're designed knowing that damage is spatially correlated (physical tearing). Morse is robust to short bursts of noise because each symbol is time-bounded.
+QR codes add error-correction codewords to help recover damaged symbols. Recovery depends on which parts of the symbol are damaged [@denso-qr-error-correction].
 
 Shannon entropy also explains **why Morse code works**: E (.) and T (-) are the shortest symbols because `e` and `t` are the most frequent English letters. Morse approximates a Huffman code for English. Verified: Shannon entropy of English ≈ 1.0–1.5 bits/letter; Morse average length ≈ 2.5 time units/letter (not optimal Huffman but historically derived from same principle).
 

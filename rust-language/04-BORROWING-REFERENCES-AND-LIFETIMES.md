@@ -51,6 +51,10 @@ lifetimes is bookkeeping to enforce that rule across time.
 
 ## Shared vs Exclusive Borrows
 
+Shared borrows may coexist. An active exclusive borrow rules out overlapping
+shared or exclusive access to the same place. The borrow can end after the
+reference's last use, before the end of the enclosing block [@rustBookBorrowing, §4.2].
+
 ```rust
 let s = String::from("hello");
 let r1 = &s;            // shared borrow

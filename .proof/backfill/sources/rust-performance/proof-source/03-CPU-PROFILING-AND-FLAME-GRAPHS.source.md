@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CPU-PROFILING-AND-FLAME-GRAPHS.md or promote .proof/backfill/sources/rust-performance/proof-source/03-CPU-PROFILING-AND-FLAME-GRAPHS.source.md after review"
 proof_original: "03-CPU-PROFILING-AND-FLAME-GRAPHS.md"
+proof_repair_command: "proof backfill 03-CPU-PROFILING-AND-FLAME-GRAPHS.md --output-source .proof/backfill/sources/rust-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-performance/03-CPU-PROFILING-AND-FLAME-GRAPHS.md
 canonical_path: rust-performance/03-CPU-PROFILING-AND-FLAME-GRAPHS.md
-backsource_ids: [proof-backfill:rust-performance:03-cpu-profiling-and-flame-graphs]
+backsource_ids: [proof-backfill:rust-performance:03-cpu-profiling-and-flame-graphs, git-history:rust-performance:03-cpu-profiling-and-flame-graphs]
 concepts: [cpu profiling, flame graphs, sampling, hardware counters, symbols, off-cpu time]
 root_concepts: [cpu profiling]
 index_roles: [guide, root-concept]
@@ -53,6 +56,8 @@ the product.
 ```
 
 ## Sampling, Instrumentation, and Tracing
+
+In a standard CPU flame graph, a frame's width represents its share of sampled stacks. The horizontal order groups stacks by name and does not show when the calls occurred [@greggFlameGraphs].
 
 | Method | Strength | Cost / blind spot |
 |--------|----------|-------------------|

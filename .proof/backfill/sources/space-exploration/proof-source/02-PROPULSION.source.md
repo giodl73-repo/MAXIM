@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PROPULSION.md or promote .proof/backfill/sources/space-exploration/proof-source/02-PROPULSION.source.md after review"
 proof_original: "02-PROPULSION.md"
+proof_repair_command: "proof backfill 02-PROPULSION.md --output-source .proof/backfill/sources/space-exploration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Propulsion Systems: Chemical to Electric
 
 ## The Big Picture
+
+NASA's Dawn mission used ion propulsion to visit and orbit both Vesta and Ceres [@space-exploration-source-02].
 
 All rocket propulsion works by the same principle: expelling mass backward to create thrust (Newton's third law). The systems differ in how energetically they can expel that mass, and this determines Isp (efficiency) and thrust (force). There is always a fundamental tradeoff: high Isp (efficiency) comes with low thrust, and vice versa.
 

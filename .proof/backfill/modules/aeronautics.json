@@ -35,9 +35,10 @@
       "aeronautics/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-aeronautics-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-aeronautics-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-aeronautics-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-aeronautics-source-corpus.mdport.json",
+    "mdport_pack_sections": 98,
     "guide_packs": [
       ".mdport/packs/maxim-aeronautics-overview.mdport.json",
       ".mdport/packs/maxim-aeronautics-aerodynamics.mdport.json",
@@ -46,6 +47,14 @@
       ".mdport/packs/maxim-aeronautics-avionics.mdport.json",
       ".mdport/packs/maxim-aeronautics-structures.mdport.json"
     ],
+    "guide_pack_sections": {
+      "aeronautics/00-OVERVIEW.md": 12,
+      "aeronautics/01-AERODYNAMICS.md": 21,
+      "aeronautics/02-PROPULSION.md": 18,
+      "aeronautics/03-FLIGHT-MECHANICS.md": 15,
+      "aeronautics/04-AVIONICS.md": 16,
+      "aeronautics/05-STRUCTURES.md": 16
+    },
     "fletch_registry": ".fletch/registries/maxim-aeronautics-source-corpus.json"
   },
   "source_custody": {
@@ -54,7 +63,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 6 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 6 guides; Git provenance is recorded for 6 guides and pending for 0.",
+      "All 6 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -125,7 +135,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

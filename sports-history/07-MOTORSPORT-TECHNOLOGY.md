@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Silverstone hosted the first Formula 1 World Championship race on 13 May 1950 [@sports-history-source-07].
+
 ```
 +------------------------------------------------------------------+
 |                    MOTORSPORT LANDSCAPE                          |

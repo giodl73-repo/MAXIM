@@ -61,6 +61,11 @@ The yield ramp follows the same learning curve as software reliability: high ear
 
 ## Yield Models
 
+Fabs measure and inspect wafers at multiple points during production
+[@asmlChipManufacturing, Metrology & inspection]. The yield models below
+estimate how defects affect the share of working dies. A prediction is
+only as useful as its assumptions about how defects are distributed.
+
 ```
 DEFECT DENSITY BASICS
 

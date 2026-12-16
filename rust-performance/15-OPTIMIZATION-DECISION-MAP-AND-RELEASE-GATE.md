@@ -83,6 +83,8 @@ Benchmark [13] -> production canary [14] -> RELEASE GATE
 
 ## Evidence Packet
 
+Record the exact workload and metric used in the before-and-after measurement. Make the decision on the performance measure the release is intended to improve [@perfBookBenchmark].
+
 Every proposed performance release should carry:
 
 | Field | Required content |

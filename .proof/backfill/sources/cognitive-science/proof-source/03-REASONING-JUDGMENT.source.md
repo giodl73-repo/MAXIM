@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-REASONING-JUDGMENT.md or promote .proof/backfill/sources/cognitive-science/proof-source/03-REASONING-JUDGMENT.source.md after review"
 proof_original: "03-REASONING-JUDGMENT.md"
+proof_repair_command: "proof backfill 03-REASONING-JUDGMENT.md --output-source .proof/backfill/sources/cognitive-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -204,6 +207,8 @@ These are mathematically identical. Choice flips based on framing.
 ---
 
 ## Prospect Theory (Kahneman & Tversky 1979)
+
+The original prospect theory models outcomes as gains or losses relative to a reference point and assigns probabilities decision weights. Its value function is generally steeper on the loss side of the reference point [@kahnemanTverskyProspect1979].
 
 Nobel Prize 2002. Replaces expected utility theory as the descriptive model of choice under uncertainty.
 

@@ -65,6 +65,8 @@ The history of development thought is a succession of paradigms, each responding
 
 ## 1. The Founding Moment: Truman Point 4 (1949)
 
+The fourth proposal in Truman’s inaugural address called for sharing scientific advances and industrial knowledge to support development [@truman-1949-inaugural].
+
 Harry Truman's inaugural address January 20, 1949, Point 4:
 
 > "We must embark on a bold new program for making the benefits of our scientific advances and industrial progress available for the improvement and growth of underdeveloped areas."

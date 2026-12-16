@@ -154,6 +154,8 @@ MAJOR FORCING AGENTS (IPCC AR6, 2021):
 
 ## Climate Sensitivity: Translating Forcing to Temperature
 
+The IPCC Sixth Assessment Report estimates that sustained doubling of atmospheric CO₂ would eventually warm the global surface by about 3°C, with a likely range of 2.5–4°C [@ipcc-ar6-wgi-summary, A.4.4].
+
 ```
 EQUILIBRIUM CLIMATE SENSITIVITY (ECS):
   Definition: global mean temperature change at equilibrium

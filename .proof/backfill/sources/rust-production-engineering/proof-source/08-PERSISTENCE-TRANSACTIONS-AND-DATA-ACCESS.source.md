@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PERSISTENCE-TRANSACTIONS-AND-DATA-ACCESS.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/08-PERSISTENCE-TRANSACTIONS-AND-DATA-ACCESS.source.md after review"
 proof_original: "08-PERSISTENCE-TRANSACTIONS-AND-DATA-ACCESS.md"
+proof_repair_command: "proof backfill 08-PERSISTENCE-TRANSACTIONS-AND-DATA-ACCESS.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/08-PERSISTENCE-TRANSACTIONS-AND-DATA-ACCESS.md
 canonical_path: rust-production-engineering/08-PERSISTENCE-TRANSACTIONS-AND-DATA-ACCESS.md
-backsource_ids: [proof-backfill:rust-production-engineering:08-persistence-transactions-data-access]
+backsource_ids: [proof-backfill:rust-production-engineering:08-persistence-transactions-data-access, git-history:rust-production-engineering:08-persistence-transactions-data-access]
 concepts: [persistence, transactions, data access, connection pools, migrations, outbox, idempotency, consistency]
 root_concepts: [persistence]
 index_roles: [guide]
@@ -71,6 +74,8 @@ interface can hide the exact behavior needed to make a correct retry or
 migration decision.
 
 ## Transactions and Isolation
+
+SQLite permits only one writer at a time. In WAL mode a read transaction sees a snapshot, even if a concurrent writer commits changes [@sqliteIsolation].
 
 | Concern | Question |
 |---|---|

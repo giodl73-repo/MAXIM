@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-GEMOLOGY.md or promote .proof/backfill/sources/mineralogy/proof-source/07-GEMOLOGY.source.md after review"
 proof_original: "07-GEMOLOGY.md"
+proof_repair_command: "proof backfill 07-GEMOLOGY.md --output-source .proof/backfill/sources/mineralogy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -47,6 +50,8 @@ updated: null
 ---
 
 ## The 4Cs — Diamond Grading System
+
+The GIA’s four diamond grading factors are color, clarity, cut, and carat weight [@min-gia-4cs].
 
 The Gemological Institute of America (GIA) introduced standardized 4C grading in 1953. Before that, diamond quality had no universal standard.
 

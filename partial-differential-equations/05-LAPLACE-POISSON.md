@@ -55,6 +55,8 @@ elliptic PDEs and appears in electrostatics, gravitation, steady heat, and irrot
 
 ## Harmonic Functions: Core Properties
 
+At the center of any ball whose closure lies in the domain, a harmonic function equals its average over the sphere bounding that ball [@pde-stanford-mean-value].
+
 A function u satisfying ∇²u = 0 in an open set Ω is called **harmonic**.
 
 ### Mean Value Property

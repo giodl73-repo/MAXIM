@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/control-theory/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/control-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ open-loop system into a predictable closed-loop one**.
 ---
 
 ## Core Concepts
+
+A feedback controller uses measurements from the system to adjust its input. This can reduce the effect of disturbances, but performance depends on the dynamics of the complete loop [@astrom-murray-feedback, chapter 1].
 
 ### System Representation
 

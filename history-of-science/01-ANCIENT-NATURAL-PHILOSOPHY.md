@@ -61,6 +61,8 @@ The trajectory from Babylonian astronomical tables to Ptolemy's Almagest spans r
 
 ## Layer 1: Babylonian Astronomy
 
+One surviving example is the Babylonian astronomical diary cataloged as LBAT 1447. The Cuneiform Digital Library Initiative identifies it as an eclipse report containing a lunar eclipse entry for January 67 BCE [@cdliLbat1447].
+
 ### What Made Babylonian Astronomy Distinct
 
 Babylonian astronomy (600-200 BCE) was **arithmetical, not geometrical**. The Greeks asked "what is the geometric model of planetary motion?" The Babylonians asked "what is the numerical pattern that predicts planetary positions?" These are fundamentally different cognitive approaches.

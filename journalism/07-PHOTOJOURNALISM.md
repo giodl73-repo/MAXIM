@@ -51,6 +51,8 @@ PHOTOJOURNALISM: IMAGE INTEGRITY FRAMEWORK
 
 ## Henri Cartier-Bresson and the Decisive Moment
 
+The phrase *The Decisive Moment* appeared as the title of the 1952 American edition of Cartier-Bresson's *Images à la sauvette* [@journalism-fhcb-moment].
+
 ```
 THE DECISIVE MOMENT
 ====================

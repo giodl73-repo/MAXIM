@@ -66,6 +66,8 @@ ANCIENT MAP GENEALOGY
 
 ## The Babylonian World Map (c. 600 BCE)
 
+The clay tablet marks Babylon inside a circular band of water and also names other places, including Assyria and Elam. The British Museum’s record helps distinguish the surviving marks from interpretations of their purpose [@bmBabylonMap].
+
 The Babylonian World Map (Imago Mundi) is a clay tablet discovered at Sippar, now in the British Museum. It is approximately 12 cm × 8 cm. Most of what makes it significant has nothing to do with geographic accuracy.
 
 ```

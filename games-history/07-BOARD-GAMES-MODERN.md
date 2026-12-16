@@ -55,6 +55,8 @@ Warhammer 40K         Taboo, Cranium         Pathfinder
 
 ## Section 1: Monopoly — Corrupted Origins
 
+Elizabeth Magie obtained a patent for The Landlord’s Game in 1904. Its design grew out of her interest in sharing ideas about land ownership and economic rent [@locMagieLandlordGame].
+
 ### The Landlord's Game (1903)
 
 The origin of Monopoly is one of game history's most significant cases of intellectual property erasure:

@@ -109,6 +109,8 @@ In Top: mono = injection (even non-homeomorphisms can be monic).
 
 ## 2. Functors
 
+A covariant functor sends objects and morphisms to a second category and preserves identities and composition. A contravariant functor can be expressed as a covariant functor out of the opposite category [@riehlCategoryTheory].
+
 ### Algebraic Topology: The Canonical Motivation
 
 Before the definition, the canonical example from algebraic topology shows why functors matter: they let you translate hard geometric questions into tractable algebraic ones.

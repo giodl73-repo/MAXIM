@@ -4,7 +4,7 @@
   "registry_id": "maxim-biochemistry-source-corpus",
   "fletches": [
     {
-      "id": "maxim.biochemistry.source-corpus.pebble",
+      "id": "maxim.biochemistry.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-biochemistry-source-corpus",
+          "to": "maxim.biochemistry.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-source-corpus.json",
             "module": "biochemistry",
+            "guide": "biochemistry/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biochemistry.biomolecules.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biochemistry",
+            "guide": "biochemistry/01-BIOMOLECULES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biochemistry.protein-structure.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biochemistry",
+            "guide": "biochemistry/02-PROTEIN-STRUCTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biochemistry.enzymes-and-kinetics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biochemistry",
+            "guide": "biochemistry/03-ENZYMES-AND-KINETICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biochemistry.metabolism-overview.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biochemistry",
+            "guide": "biochemistry/04-METABOLISM-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biochemistry.glycolysis-and-gluconeogenesis.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biochemistry",
+            "guide": "biochemistry/05-GLYCOLYSIS-AND-GLUCONEOGENESIS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biochemistry.tca-and-oxidative-phosphorylation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biochemistry",
+            "guide": "biochemistry/06-TCA-AND-OXIDATIVE-PHOSPHORYLATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biochemistry.lipid-and-amino-acid-metabolism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biochemistry",
+            "guide": "biochemistry/07-LIPID-AND-AMINO-ACID-METABOLISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biochemistry.photosynthesis-and-carbon.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biochemistry",
+            "guide": "biochemistry/08-PHOTOSYNTHESIS-AND-CARBON.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.biochemistry.molecular-and-regulation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "biochemistry",
+            "guide": "biochemistry/09-MOLECULAR-AND-REGULATION.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "biochemistry",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.source-corpus.pebble",
+          "to": "maxim.biochemistry.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biochemistry",
             "guide": "biochemistry/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.biochemistry.overview.pebble",
+      "id": "maxim.biochemistry.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.overview.view",
+          "to": "maxim.biochemistry.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biochemistry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biochemistry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-overview.json",
-            "module": "biochemistry",
+            "guide": "biochemistry/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biochemistry-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.source-corpus.pebble",
+          "to": "maxim.biochemistry.biomolecules.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biochemistry",
             "guide": "biochemistry/01-BIOMOLECULES.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.biochemistry.biomolecules.pebble",
+      "id": "maxim.biochemistry.biomolecules.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.biomolecules.view",
+          "to": "maxim.biochemistry.biomolecules.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biochemistry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biochemistry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-biomolecules.json",
-            "module": "biochemistry",
+            "guide": "biochemistry/01-BIOMOLECULES.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biochemistry-biomolecules.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.source-corpus.pebble",
+          "to": "maxim.biochemistry.protein-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biochemistry",
             "guide": "biochemistry/02-PROTEIN-STRUCTURE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.biochemistry.protein-structure.pebble",
+      "id": "maxim.biochemistry.protein-structure.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.protein-structure.view",
+          "to": "maxim.biochemistry.protein-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biochemistry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biochemistry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-protein-structure.json",
-            "module": "biochemistry",
+            "guide": "biochemistry/02-PROTEIN-STRUCTURE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biochemistry-protein-structure.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.source-corpus.pebble",
+          "to": "maxim.biochemistry.enzymes-and-kinetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biochemistry",
             "guide": "biochemistry/03-ENZYMES-AND-KINETICS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.biochemistry.enzymes-and-kinetics.pebble",
+      "id": "maxim.biochemistry.enzymes-and-kinetics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.enzymes-and-kinetics.view",
+          "to": "maxim.biochemistry.enzymes-and-kinetics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biochemistry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biochemistry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-enzymes-and-kinetics.json",
-            "module": "biochemistry",
+            "guide": "biochemistry/03-ENZYMES-AND-KINETICS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biochemistry-enzymes-and-kinetics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.source-corpus.pebble",
+          "to": "maxim.biochemistry.metabolism-overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biochemistry",
             "guide": "biochemistry/04-METABOLISM-OVERVIEW.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.biochemistry.metabolism-overview.pebble",
+      "id": "maxim.biochemistry.metabolism-overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.metabolism-overview.view",
+          "to": "maxim.biochemistry.metabolism-overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biochemistry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biochemistry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-metabolism-overview.json",
-            "module": "biochemistry",
+            "guide": "biochemistry/04-METABOLISM-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biochemistry-metabolism-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.source-corpus.pebble",
+          "to": "maxim.biochemistry.glycolysis-and-gluconeogenesis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biochemistry",
             "guide": "biochemistry/05-GLYCOLYSIS-AND-GLUCONEOGENESIS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.biochemistry.glycolysis-and-gluconeogenesis.pebble",
+      "id": "maxim.biochemistry.glycolysis-and-gluconeogenesis.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.glycolysis-and-gluconeogenesis.view",
+          "to": "maxim.biochemistry.glycolysis-and-gluconeogenesis.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biochemistry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biochemistry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-glycolysis-and-gluconeogenesis.json",
-            "module": "biochemistry",
+            "guide": "biochemistry/05-GLYCOLYSIS-AND-GLUCONEOGENESIS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biochemistry-glycolysis-and-gluconeogenesis.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.source-corpus.pebble",
+          "to": "maxim.biochemistry.tca-and-oxidative-phosphorylation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biochemistry",
             "guide": "biochemistry/06-TCA-AND-OXIDATIVE-PHOSPHORYLATION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.biochemistry.tca-and-oxidative-phosphorylation.pebble",
+      "id": "maxim.biochemistry.tca-and-oxidative-phosphorylation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.tca-and-oxidative-phosphorylation.view",
+          "to": "maxim.biochemistry.tca-and-oxidative-phosphorylation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biochemistry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biochemistry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-tca-and-oxidative-phosphorylation.json",
-            "module": "biochemistry",
+            "guide": "biochemistry/06-TCA-AND-OXIDATIVE-PHOSPHORYLATION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biochemistry-tca-and-oxidative-phosphorylation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.source-corpus.pebble",
+          "to": "maxim.biochemistry.lipid-and-amino-acid-metabolism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biochemistry",
             "guide": "biochemistry/07-LIPID-AND-AMINO-ACID-METABOLISM.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.biochemistry.lipid-and-amino-acid-metabolism.pebble",
+      "id": "maxim.biochemistry.lipid-and-amino-acid-metabolism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.lipid-and-amino-acid-metabolism.view",
+          "to": "maxim.biochemistry.lipid-and-amino-acid-metabolism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biochemistry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biochemistry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-lipid-and-amino-acid-metabolism.json",
-            "module": "biochemistry",
+            "guide": "biochemistry/07-LIPID-AND-AMINO-ACID-METABOLISM.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biochemistry-lipid-and-amino-acid-metabolism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.source-corpus.pebble",
+          "to": "maxim.biochemistry.photosynthesis-and-carbon.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biochemistry",
             "guide": "biochemistry/08-PHOTOSYNTHESIS-AND-CARBON.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.biochemistry.photosynthesis-and-carbon.pebble",
+      "id": "maxim.biochemistry.photosynthesis-and-carbon.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.photosynthesis-and-carbon.view",
+          "to": "maxim.biochemistry.photosynthesis-and-carbon.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biochemistry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biochemistry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-photosynthesis-and-carbon.json",
-            "module": "biochemistry",
+            "guide": "biochemistry/08-PHOTOSYNTHESIS-AND-CARBON.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biochemistry-photosynthesis-and-carbon.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.source-corpus.pebble",
+          "to": "maxim.biochemistry.molecular-and-regulation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "biochemistry",
             "guide": "biochemistry/09-MOLECULAR-AND-REGULATION.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.biochemistry.molecular-and-regulation.pebble",
+      "id": "maxim.biochemistry.molecular-and-regulation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.biochemistry.molecular-and-regulation.view",
+          "to": "maxim.biochemistry.molecular-and-regulation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "biochemistry",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.biochemistry.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-biochemistry-molecular-and-regulation.json",
-            "module": "biochemistry",
+            "guide": "biochemistry/09-MOLECULAR-AND-REGULATION.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-biochemistry-molecular-and-regulation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -46,6 +46,10 @@ updated: null
 
 ## Internal Sizing: Making Paper Hydrophobic
 
+Internal sizing puts additives into the fiber suspension to make the
+finished sheet resist wetting or penetration by liquids. Surface sizing
+treats a sheet that has already formed [@hubbePaperSizing].
+
 ### Why Sizing Matters
 
 Pure cellulose is hydrophilic — hydroxyl groups absorb water rapidly.

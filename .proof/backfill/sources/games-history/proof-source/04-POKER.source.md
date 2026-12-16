@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-POKER.md or promote .proof/backfill/sources/games-history/proof-source/04-POKER.source.md after review"
 proof_original: "04-POKER.md"
+proof_repair_command: "proof backfill 04-POKER.md --output-source .proof/backfill/sources/games-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -247,6 +250,8 @@ POSITIONAL ADVANTAGE IN PRACTICE:
 ---
 
 ## Section 3: The Poker Boom — Moneymaker Effect
+
+The tournament organizer’s results identify Christopher Moneymaker as the 2003 Main Event winner and list his first prize as $2.5 million [@wsop2003Results].
 
 ### WSOP Before the Boom (1970–2002)
 

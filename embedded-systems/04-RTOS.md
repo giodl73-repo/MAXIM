@@ -114,6 +114,8 @@ CPU — the whole point of an RTOS over a polling super-loop.
 
 ## The Scheduler — Fixed-Priority Preemptive
 
+Under the default FreeRTOS single-core policy, a higher-priority task that becomes ready preempts the running lower-priority task [@freertos-task-scheduling].
+
 The dominant RTOS scheduling policy. Two rules: (1) always run the
 highest-priority READY task; (2) the instant a higher-priority task becomes
 READY (an ISR gives it a semaphore, a delay expires), preempt the current task.

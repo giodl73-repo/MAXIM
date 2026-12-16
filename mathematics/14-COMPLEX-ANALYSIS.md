@@ -97,6 +97,8 @@ the rotations/reflections of the Riemann sphere — a beautiful geometric fact.
 
 ## Holomorphic Functions: The Central Concept
 
+Holomorphicity requires complex differentiability on an open set. When the real and imaginary parts have continuous first partial derivatives there, the Cauchy–Riemann equations are sufficient for holomorphicity [@dlmfComplexVariables, §1.10].
+
 ### Complex Differentiability
 
 f: U → ℂ (U ⊂ ℂ open) is **holomorphic** at z₀ if the limit

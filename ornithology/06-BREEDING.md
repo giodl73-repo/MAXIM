@@ -59,6 +59,7 @@ BROOD PARASITISM (outlier — no parental investment by parasite):
   Parasite lays in host nest; host raises parasite chick
 ```
 
+```
 BREEDING SYSTEM OVERVIEW
 ==========================
 
@@ -93,6 +94,10 @@ WHY ~90% MONOGAMY IN BIRDS (vs ~5% in mammals)?
 ---
 
 ## Extra-Pair Copulation: The Hidden Dimension
+
+Social pairing describes behavior, while genetic parentage identifies which
+adults produced offspring. A comparative review found substantial variation
+in extra-pair paternity across species [@griffith2002Paternity].
 
 ```
 EXTRA-PAIR PATERNITY (EPP)

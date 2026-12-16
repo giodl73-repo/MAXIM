@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-MOOCS-DIGITAL.md or promote .proof/backfill/sources/education/proof-source/07-MOOCS-DIGITAL.source.md after review"
 proof_original: "07-MOOCS-DIGITAL.md"
+proof_repair_command: "proof backfill 07-MOOCS-DIGITAL.md --output-source .proof/backfill/sources/education/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -141,6 +144,8 @@ The Massive Open Online Course (MOOC) revolution (2012) promised to democratize 
 ---
 
 ## The Completion Crisis
+
+Reich and Ruipérez-Valiente found that low completion rates persisted in Harvard and MIT courses on edX over the six years they studied. That finding is specific to their course sample and time period [@reich-ruiperez-mooc-pivot].
 
 ### The Numbers
 

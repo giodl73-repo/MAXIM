@@ -4,7 +4,7 @@
   "registry_id": "maxim-virology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.virology.source-corpus.pebble",
+      "id": "maxim.virology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-virology-source-corpus",
+          "to": "maxim.virology.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-virology-source-corpus.json",
             "module": "virology",
+            "guide": "virology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.virology.virus-structure.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "virology",
+            "guide": "virology/01-VIRUS-STRUCTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.virology.baltimore-classification.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "virology",
+            "guide": "virology/02-BALTIMORE-CLASSIFICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.virology.replication-cycles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "virology",
+            "guide": "virology/03-REPLICATION-CYCLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.virology.host-interactions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "virology",
+            "guide": "virology/04-HOST-INTERACTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.virology.immune-evasion.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "virology",
+            "guide": "virology/05-IMMUNE-EVASION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.virology.quasispecies.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "virology",
+            "guide": "virology/06-QUASISPECIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.virology.antiviral-strategies.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "virology",
+            "guide": "virology/07-ANTIVIRAL-STRATEGIES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.virology.pandemic-biology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "virology",
+            "guide": "virology/08-PANDEMIC-BIOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.virology.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "virology",
+            "guide": "virology/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "virology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.source-corpus.pebble",
+          "to": "maxim.virology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "virology",
             "guide": "virology/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.virology.overview.pebble",
+      "id": "maxim.virology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.overview.view",
+          "to": "maxim.virology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "virology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.virology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-virology-overview.json",
-            "module": "virology",
+            "guide": "virology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-virology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.source-corpus.pebble",
+          "to": "maxim.virology.virus-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "virology",
             "guide": "virology/01-VIRUS-STRUCTURE.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.virology.virus-structure.pebble",
+      "id": "maxim.virology.virus-structure.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.virus-structure.view",
+          "to": "maxim.virology.virus-structure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "virology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.virology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-virology-virus-structure.json",
-            "module": "virology",
+            "guide": "virology/01-VIRUS-STRUCTURE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-virology-virus-structure.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.source-corpus.pebble",
+          "to": "maxim.virology.baltimore-classification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "virology",
             "guide": "virology/02-BALTIMORE-CLASSIFICATION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.virology.baltimore-classification.pebble",
+      "id": "maxim.virology.baltimore-classification.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.baltimore-classification.view",
+          "to": "maxim.virology.baltimore-classification.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "virology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.virology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-virology-baltimore-classification.json",
-            "module": "virology",
+            "guide": "virology/02-BALTIMORE-CLASSIFICATION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-virology-baltimore-classification.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.source-corpus.pebble",
+          "to": "maxim.virology.replication-cycles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "virology",
             "guide": "virology/03-REPLICATION-CYCLES.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.virology.replication-cycles.pebble",
+      "id": "maxim.virology.replication-cycles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.replication-cycles.view",
+          "to": "maxim.virology.replication-cycles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "virology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.virology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-virology-replication-cycles.json",
-            "module": "virology",
+            "guide": "virology/03-REPLICATION-CYCLES.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-virology-replication-cycles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.source-corpus.pebble",
+          "to": "maxim.virology.host-interactions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "virology",
             "guide": "virology/04-HOST-INTERACTIONS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.virology.host-interactions.pebble",
+      "id": "maxim.virology.host-interactions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.host-interactions.view",
+          "to": "maxim.virology.host-interactions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "virology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.virology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-virology-host-interactions.json",
-            "module": "virology",
+            "guide": "virology/04-HOST-INTERACTIONS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-virology-host-interactions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.source-corpus.pebble",
+          "to": "maxim.virology.immune-evasion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "virology",
             "guide": "virology/05-IMMUNE-EVASION.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.virology.immune-evasion.pebble",
+      "id": "maxim.virology.immune-evasion.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.immune-evasion.view",
+          "to": "maxim.virology.immune-evasion.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "virology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.virology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-virology-immune-evasion.json",
-            "module": "virology",
+            "guide": "virology/05-IMMUNE-EVASION.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-virology-immune-evasion.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.source-corpus.pebble",
+          "to": "maxim.virology.quasispecies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "virology",
             "guide": "virology/06-QUASISPECIES.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.virology.quasispecies.pebble",
+      "id": "maxim.virology.quasispecies.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.quasispecies.view",
+          "to": "maxim.virology.quasispecies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "virology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.virology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-virology-quasispecies.json",
-            "module": "virology",
+            "guide": "virology/06-QUASISPECIES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-virology-quasispecies.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.source-corpus.pebble",
+          "to": "maxim.virology.antiviral-strategies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "virology",
             "guide": "virology/07-ANTIVIRAL-STRATEGIES.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.virology.antiviral-strategies.pebble",
+      "id": "maxim.virology.antiviral-strategies.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.antiviral-strategies.view",
+          "to": "maxim.virology.antiviral-strategies.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "virology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.virology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-virology-antiviral-strategies.json",
-            "module": "virology",
+            "guide": "virology/07-ANTIVIRAL-STRATEGIES.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-virology-antiviral-strategies.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.source-corpus.pebble",
+          "to": "maxim.virology.pandemic-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "virology",
             "guide": "virology/08-PANDEMIC-BIOLOGY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.virology.pandemic-biology.pebble",
+      "id": "maxim.virology.pandemic-biology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.pandemic-biology.view",
+          "to": "maxim.virology.pandemic-biology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "virology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.virology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-virology-pandemic-biology.json",
-            "module": "virology",
+            "guide": "virology/08-PANDEMIC-BIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-virology-pandemic-biology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.source-corpus.pebble",
+          "to": "maxim.virology.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "virology",
             "guide": "virology/09-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.virology.applications.pebble",
+      "id": "maxim.virology.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.virology.applications.view",
+          "to": "maxim.virology.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "virology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.virology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-virology-applications.json",
-            "module": "virology",
+            "guide": "virology/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-virology-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -58,6 +58,8 @@ Earth's plate tectonics are all poorly understood from first principles.
 
 ## Internal Structure
 
+Mercury has a metallic core that occupies an unusually large fraction of its radius compared with the other terrestrial planets [@planet-nasa-mercury].
+
 All terrestrial planets differentiated: heavy metals sank to form an iron core; silicate mantle surrounds it; thin crust on top.
 
 ```

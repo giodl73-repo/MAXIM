@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-LAPLACE.md or promote .proof/backfill/sources/mathematics/proof-source/13-LAPLACE.source.md after review"
 proof_original: "13-LAPLACE.md"
+proof_repair_command: "proof backfill 13-LAPLACE.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ LAPLACE LANDSCAPE
 ---
 
 ## 1. Definition and Region of Convergence
+
+For the one-sided transform, piecewise continuity on finite intervals and an exponential-order bound at infinity are sufficient for convergence in a right half-plane. The bound gives a guaranteed region and may leave out other points where the integral converges [@leblDiffyQs, §6.1].
 
 ### Bilateral Laplace Transform and the Fourier Bridge
 

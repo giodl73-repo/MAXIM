@@ -96,6 +96,8 @@ everyone falls back to.)
 
 ## SPI — Fast, Full-Duplex, Master-Driven
 
+SPI configuration includes clock rate, polarity, phase, and bit order. Zephyr also represents duplex mode and chip-select behavior in its controller configuration [@zephyr-spi-config].
+
 SPI (Serial Peripheral Interface) is synchronous (shared clock), full-duplex
 (send and receive simultaneously), and the fastest common bus. The master
 drives the clock; each slave gets its own chip-select line.

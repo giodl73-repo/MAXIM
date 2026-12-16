@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-INDIGENOUS.md or promote .proof/backfill/sources/religious-studies/proof-source/04-INDIGENOUS.source.md after review"
 proof_original: "04-INDIGENOUS.md"
+proof_repair_command: "proof backfill 04-INDIGENOUS.md --output-source .proof/backfill/sources/religious-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ Alice Kehoe (shamanism critique, 1990).
 ---
 
 ## Comparative Framework: Four Core Concepts Across Traditions
+
+The museum emphasizes that Indigenous peoples of the Americas have diverse cultures and ways of life. Comparative categories need to be tested against the practices and histories of particular communities [@rs-smithsonian-native].
 
 | Concept | Core claim | Representative traditions | Analytic status |
 |---------|-----------|--------------------------|----------------|

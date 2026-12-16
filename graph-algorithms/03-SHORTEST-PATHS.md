@@ -87,6 +87,8 @@ the lens for all four proofs below.
 
 ## Dijkstra — REQUIRES Non-Negative Weights
 
+The guarantee that an extracted minimum tentative distance is final relies on nonnegative edge weights. A later extension through a negative edge can invalidate that guarantee [@ericksonAlgorithms, Shortest Paths].
+
 Dijkstra grows a set of *finalized* vertices, always finalizing the closest
 unfinalized one, then relaxing its out-edges. With a binary heap it is
 **O((V+E) log V)**; with a Fibonacci heap **O(E + V log V)** (theoretical, rarely

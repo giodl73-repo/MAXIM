@@ -60,6 +60,8 @@ Mesopotamia ("land between the rivers" — Tigris and Euphrates) produced the **
 
 ## The Sumerian Pantheon: The Great Gods
 
+Enlil’s principal cult center was Nippur, where his temple was the Ekur [@myth-oracc-enlil].
+
 The Sumerian cosmos was administered by a divine bureaucracy. Every city had a patron deity; temples (ziggurats) were literally the god's house and administrative center.
 
 ```

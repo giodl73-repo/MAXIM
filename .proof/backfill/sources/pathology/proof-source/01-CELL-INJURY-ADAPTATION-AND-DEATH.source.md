@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CELL-INJURY-ADAPTATION-AND-DEATH.md or promote .proof/backfill/sources/pathology/proof-source/01-CELL-INJURY-ADAPTATION-AND-DEATH.source.md after review"
 proof_original: "01-CELL-INJURY-ADAPTATION-AND-DEATH.md"
+proof_repair_command: "proof backfill 01-CELL-INJURY-ADAPTATION-AND-DEATH.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/01-CELL-INJURY-ADAPTATION-AND-DEATH.md
 canonical_path: pathology/01-CELL-INJURY-ADAPTATION-AND-DEATH.md
-backsource_ids: [proof-backfill:pathology:01-cell-injury-adaptation-and-death]
+backsource_ids: [proof-backfill:pathology:01-cell-injury-adaptation-and-death, git-history:pathology:01-cell-injury-adaptation-and-death]
 concepts: [reversible-irreversible-injury, hypoxia-oxidative-stress, cellular-adaptation, necrosis-apoptosis, accumulations-calcification]
 root_concepts: [cell-injury]
 index_roles: [guide, root-concept]
@@ -58,6 +61,8 @@ entities are named only to illustrate a mechanism; the catalog is `disease/`.*
 ---
 
 ## The Big Picture: The Cell Is a State Machine Under a Stress Budget
+
+Apoptotic cells typically shrink and condense, while cells undergoing necrosis often swell and lose membrane integrity [@pathology-source-01].
 
 The novice mental model is "cells are either alive or dead." The expert model is a **state
 machine with hysteresis**: a cell holds **homeostasis** inside a normal load envelope; when

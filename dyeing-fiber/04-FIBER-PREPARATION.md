@@ -182,6 +182,8 @@ COMBING
 
 ## Plant Fiber Preparation
 
+Retting loosens flax fibers from the woody stem. Scutching removes woody fragments, and hackling combs the fibers for spinning [@dutch-heritage-flax].
+
 ### Flax to Linen
 
 Flax (Linum usitatissimum) is a bast fiber: strong fibers run along the outside of the stem in discrete bundles, cemented together by pectin and surrounded by woody core (shiv/hurds):

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-RADIO-GOLDEN-AGE.md or promote .proof/backfill/sources/radio-television/proof-source/04-RADIO-GOLDEN-AGE.source.md after review"
 proof_original: "04-RADIO-GOLDEN-AGE.md"
+proof_repair_command: "proof backfill 04-RADIO-GOLDEN-AGE.md --output-source .proof/backfill/sources/radio-television/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -79,6 +82,8 @@ RADIO'S GOLDEN AGE TIMELINE
 ---
 
 ## The Network Business Model
+
+Network radio variety programs could be sponsored by advertisers, as illustrated by Bob Hope’s *Pepsodent Show* [@rtv-loc-variety].
 
 ```
 NETWORK RADIO MODEL: HOW IT WORKED

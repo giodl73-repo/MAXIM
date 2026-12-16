@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-COM-WINRT-AND-WINDOWS-NATIVE-BOUNDARIES.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/09-COM-WINRT-AND-WINDOWS-NATIVE-BOUNDARIES.source.md after review"
 proof_original: "09-COM-WINRT-AND-WINDOWS-NATIVE-BOUNDARIES.md"
+proof_repair_command: "proof backfill 09-COM-WINRT-AND-WINDOWS-NATIVE-BOUNDARIES.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/09-COM-WINRT-AND-WINDOWS-NATIVE-BOUNDARIES.md
 canonical_path: rust-interop-migration/09-COM-WINRT-AND-WINDOWS-NATIVE-BOUNDARIES.md
-backsource_ids: [proof-backfill:rust-interop-migration:09-com-winrt-windows-native-boundaries]
+backsource_ids: [proof-backfill:rust-interop-migration:09-com-winrt-windows-native-boundaries, git-history:rust-interop-migration:09-com-winrt-windows-native-boundaries]
 concepts: [COM, WinRT, Windows API, windows crate, HRESULT, IUnknown, apartment threading, HSTRING, Windows packaging]
 root_concepts: [Windows-native interop]
 index_roles: [guide, root-concept]
@@ -120,6 +123,8 @@ data/vtable flavor, Rust trait-object layout and ABI are not stable. Use a
 proper generated or explicitly defined COM implementation.
 
 ## Apartments, Marshaling, and Callbacks
+
+A single-threaded COM apartment has one thread, and COM marshals calls between apartments as required. Treat the apartment as part of the contract before passing an interface to another thread [@windowsComApartments].
 
 COM threading is not merely "thread-safe or not." An STA object is associated
 with an apartment and often relies on message dispatch; an MTA object may be

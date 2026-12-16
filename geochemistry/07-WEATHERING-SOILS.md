@@ -50,6 +50,8 @@ Weathering is the chemical and physical breakdown of rocks at or near the Earth'
 
 ## Chemical Weathering Reactions
 
+Chemical weathering can transform primary minerals into clays. The products depend on the parent material and the conditions in which it weathers [@usgs-clay-mineral-deposits].
+
 ### Primary Mineral Weathering
 
 ```

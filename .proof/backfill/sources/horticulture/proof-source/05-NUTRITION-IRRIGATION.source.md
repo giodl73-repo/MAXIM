@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-NUTRITION-IRRIGATION.md or promote .proof/backfill/sources/horticulture/proof-source/05-NUTRITION-IRRIGATION.source.md after review"
 proof_original: "05-NUTRITION-IRRIGATION.md"
+proof_repair_command: "proof backfill 05-NUTRITION-IRRIGATION.md --output-source .proof/backfill/sources/horticulture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Plant Nutrition and Irrigation
 
 ## The Big Picture
+
+Root-zone soil moisture and a water budget are both useful for scheduling irrigation. They help account for changes in the water available to the crop [@umn-vegetable-irrigation].
 
 Plant nutrition and irrigation are two aspects of the same system: water moves through the plant, and the nutrients dissolved in that water move with it. Managing one without understanding the other produces poor results.
 

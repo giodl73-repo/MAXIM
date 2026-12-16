@@ -80,6 +80,8 @@ EXAMPLES:
 
 ## Fixed Fields and the Galois Correspondence
 
+For a finite Galois extension, intermediate fields and subgroups of its Galois group correspond with inclusion reversed. Normal subgroups correspond to intermediate fields that are Galois over the base [@judsonAbstractAlgebra, §23.2].
+
 ### Fixed Field
 
 ```

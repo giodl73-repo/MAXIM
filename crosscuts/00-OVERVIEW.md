@@ -2,6 +2,8 @@
 
 ## The Big Picture
 
+Interdisciplinary research integrates knowledge and methods from more than one field to address a shared question [@crosscuts-wave-00].
+
 The Crosscut Atlas is a separate synthesis layer over the 13-section MAXIM
 library. The regular sections answer "what field am I in?" The crosscuts answer
 "what pattern am I seeing across fields?"

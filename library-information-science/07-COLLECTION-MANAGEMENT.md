@@ -87,6 +87,8 @@ and risk in ways that map directly onto cloud/SaaS purchasing.
 
 ## Deselection (Weeding) — Pruning the Asset
 
+The ALA treats weeding as part of routine collection maintenance and recommends documenting deselection criteria in the collection policy [@lis-ala-weeding].
+
 The counterintuitive professional discipline: a good collection is *weeded*. Removing
 low-value items (deselection, or "weeding") keeps the collection relevant, navigable,
 and within space — the same reason you deprecate dead code, prune stale feature flags,

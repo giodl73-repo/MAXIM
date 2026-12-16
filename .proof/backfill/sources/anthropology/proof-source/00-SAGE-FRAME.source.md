@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-SAGE-FRAME.md or promote .proof/backfill/sources/anthropology/proof-source/00-SAGE-FRAME.source.md after review"
 proof_original: "00-SAGE-FRAME.md"
+proof_repair_command: "proof backfill 00-SAGE-FRAME.md --output-source .proof/backfill/sources/anthropology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Volume 6 Diamond — History & Ideas II
 
 ## The Sage's Frame
+
+Anthropology can approach a question about human life through material
+remains, human biology, cultural practices, or language. Its four-field
+tradition gives readers a way to compare those perspectives
+[@openstaxAnthroFourFields, §1.2].
 
 *Before the tool came the story, the question, the ritual.*
 

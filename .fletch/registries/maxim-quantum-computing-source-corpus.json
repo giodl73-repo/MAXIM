@@ -4,7 +4,7 @@
   "registry_id": "maxim-quantum-computing-source-corpus",
   "fletches": [
     {
-      "id": "maxim.quantum-computing.source-corpus.pebble",
+      "id": "maxim.quantum-computing.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-quantum-computing-source-corpus",
+          "to": "maxim.quantum-computing.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-source-corpus.json",
             "module": "quantum-computing",
+            "guide": "quantum-computing/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.quantum-computing.qubits-circuits.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "quantum-computing",
+            "guide": "quantum-computing/01-QUBITS-CIRCUITS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.quantum-computing.algorithms.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "quantum-computing",
+            "guide": "quantum-computing/02-ALGORITHMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.quantum-computing.error-correction.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "quantum-computing",
+            "guide": "quantum-computing/03-ERROR-CORRECTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.quantum-computing.hardware-complexity.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "quantum-computing",
+            "guide": "quantum-computing/04-HARDWARE-COMPLEXITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.quantum-computing.variational-algorithms.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "quantum-computing",
+            "guide": "quantum-computing/05-VARIATIONAL-ALGORITHMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.quantum-computing.quantum-communication.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "quantum-computing",
+            "guide": "quantum-computing/06-QUANTUM-COMMUNICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.quantum-computing.nisq-applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "quantum-computing",
+            "guide": "quantum-computing/07-NISQ-APPLICATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.quantum-computing.quantum-software.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "quantum-computing",
+            "guide": "quantum-computing/08-QUANTUM-SOFTWARE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.quantum-computing.quantum-ml.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "quantum-computing",
+            "guide": "quantum-computing/09-QUANTUM-ML.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "quantum-computing",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
+          "to": "maxim.quantum-computing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "quantum-computing",
             "guide": "quantum-computing/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.quantum-computing.overview.pebble",
+      "id": "maxim.quantum-computing.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.overview.view",
+          "to": "maxim.quantum-computing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "quantum-computing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-overview.json",
-            "module": "quantum-computing",
+            "guide": "quantum-computing/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-quantum-computing-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
+          "to": "maxim.quantum-computing.qubits-circuits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "quantum-computing",
             "guide": "quantum-computing/01-QUBITS-CIRCUITS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.quantum-computing.qubits-circuits.pebble",
+      "id": "maxim.quantum-computing.qubits-circuits.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.qubits-circuits.view",
+          "to": "maxim.quantum-computing.qubits-circuits.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "quantum-computing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-qubits-circuits.json",
-            "module": "quantum-computing",
+            "guide": "quantum-computing/01-QUBITS-CIRCUITS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-quantum-computing-qubits-circuits.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
+          "to": "maxim.quantum-computing.algorithms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "quantum-computing",
             "guide": "quantum-computing/02-ALGORITHMS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.quantum-computing.algorithms.pebble",
+      "id": "maxim.quantum-computing.algorithms.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.algorithms.view",
+          "to": "maxim.quantum-computing.algorithms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "quantum-computing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-algorithms.json",
-            "module": "quantum-computing",
+            "guide": "quantum-computing/02-ALGORITHMS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-quantum-computing-algorithms.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
+          "to": "maxim.quantum-computing.error-correction.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "quantum-computing",
             "guide": "quantum-computing/03-ERROR-CORRECTION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.quantum-computing.error-correction.pebble",
+      "id": "maxim.quantum-computing.error-correction.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.error-correction.view",
+          "to": "maxim.quantum-computing.error-correction.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "quantum-computing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-error-correction.json",
-            "module": "quantum-computing",
+            "guide": "quantum-computing/03-ERROR-CORRECTION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-quantum-computing-error-correction.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
+          "to": "maxim.quantum-computing.hardware-complexity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "quantum-computing",
             "guide": "quantum-computing/04-HARDWARE-COMPLEXITY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.quantum-computing.hardware-complexity.pebble",
+      "id": "maxim.quantum-computing.hardware-complexity.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.hardware-complexity.view",
+          "to": "maxim.quantum-computing.hardware-complexity.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "quantum-computing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-hardware-complexity.json",
-            "module": "quantum-computing",
+            "guide": "quantum-computing/04-HARDWARE-COMPLEXITY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-quantum-computing-hardware-complexity.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
+          "to": "maxim.quantum-computing.variational-algorithms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "quantum-computing",
             "guide": "quantum-computing/05-VARIATIONAL-ALGORITHMS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.quantum-computing.variational-algorithms.pebble",
+      "id": "maxim.quantum-computing.variational-algorithms.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.variational-algorithms.view",
+          "to": "maxim.quantum-computing.variational-algorithms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "quantum-computing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-variational-algorithms.json",
-            "module": "quantum-computing",
+            "guide": "quantum-computing/05-VARIATIONAL-ALGORITHMS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-quantum-computing-variational-algorithms.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
+          "to": "maxim.quantum-computing.quantum-communication.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "quantum-computing",
             "guide": "quantum-computing/06-QUANTUM-COMMUNICATION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.quantum-computing.quantum-communication.pebble",
+      "id": "maxim.quantum-computing.quantum-communication.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.quantum-communication.view",
+          "to": "maxim.quantum-computing.quantum-communication.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "quantum-computing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-quantum-communication.json",
-            "module": "quantum-computing",
+            "guide": "quantum-computing/06-QUANTUM-COMMUNICATION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-quantum-computing-quantum-communication.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
+          "to": "maxim.quantum-computing.nisq-applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "quantum-computing",
             "guide": "quantum-computing/07-NISQ-APPLICATIONS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.quantum-computing.nisq-applications.pebble",
+      "id": "maxim.quantum-computing.nisq-applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.nisq-applications.view",
+          "to": "maxim.quantum-computing.nisq-applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "quantum-computing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-nisq-applications.json",
-            "module": "quantum-computing",
+            "guide": "quantum-computing/07-NISQ-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-quantum-computing-nisq-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
+          "to": "maxim.quantum-computing.quantum-software.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "quantum-computing",
             "guide": "quantum-computing/08-QUANTUM-SOFTWARE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.quantum-computing.quantum-software.pebble",
+      "id": "maxim.quantum-computing.quantum-software.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.quantum-software.view",
+          "to": "maxim.quantum-computing.quantum-software.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "quantum-computing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-quantum-software.json",
-            "module": "quantum-computing",
+            "guide": "quantum-computing/08-QUANTUM-SOFTWARE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-quantum-computing-quantum-software.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
+          "to": "maxim.quantum-computing.quantum-ml.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "quantum-computing",
             "guide": "quantum-computing/09-QUANTUM-ML.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.quantum-computing.quantum-ml.pebble",
+      "id": "maxim.quantum-computing.quantum-ml.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.quantum-computing.quantum-ml.view",
+          "to": "maxim.quantum-computing.quantum-ml.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "quantum-computing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.quantum-computing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-quantum-computing-quantum-ml.json",
-            "module": "quantum-computing",
+            "guide": "quantum-computing/09-QUANTUM-ML.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-quantum-computing-quantum-ml.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

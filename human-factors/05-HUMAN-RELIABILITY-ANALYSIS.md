@@ -56,6 +56,8 @@ method-bounded interval*, not a point.*
 
 ## The Big Picture: A HEP Is a Model Output, Not a Measurement
 
+The NRC’s ATHEANA method examines human actions in the context of the conditions that can make errors more likely [@nrc-atheana].
+
 HRA answers a narrow question — *given this task under these conditions, what is the modeled
 probability the required human action fails?* — so the answer can enter a risk model beside
 hardware failure rates. The universal shape of every method is the same: a **nominal

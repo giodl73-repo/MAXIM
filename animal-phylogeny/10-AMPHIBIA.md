@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Living amphibians include frogs and toads, salamanders, and caecilians. Many
+amphibians have aquatic larvae followed by metamorphosis, with variation
+across the group [@openstaxVertebratesSummary, §29.3].
+
 ```
 THE TETRAPOD TRANSITION
 

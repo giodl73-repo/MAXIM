@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Pharmacogenomics studies how differences in a person's DNA can affect their response to medicines [@genomics-source-09].
+
 ```
 PERSONALIZED MEDICINE: GENOMICS IN THE CLINIC
 ===============================================

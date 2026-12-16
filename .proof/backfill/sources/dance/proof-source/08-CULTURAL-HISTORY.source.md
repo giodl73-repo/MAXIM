@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-CULTURAL-HISTORY.md or promote .proof/backfill/sources/dance/proof-source/08-CULTURAL-HISTORY.source.md after review"
 proof_original: "08-CULTURAL-HISTORY.md"
+proof_repair_command: "proof backfill 08-CULTURAL-HISTORY.md --output-source .proof/backfill/sources/dance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -210,6 +213,8 @@ EXAMPLE: BREAKDANCING / B-BOY
 ---
 
 ## Ballroom Culture and Voguing
+
+The Smithsonian’s National Museum of African American History and Culture traces voguing to Black and Latino LGBTQ ballroom communities in Harlem. Houses provided both competitive affiliation and chosen family [@nmaahc-voguing-history].
 
 ```
 BALLROOM CULTURE (1960s-present)

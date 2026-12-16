@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Firewalls enforce policies that govern which traffic can pass between networks or hosts [@security-engineering-source-06].
+
 Network security controls the flow of traffic between systems, enforcing who can talk to what, how, and under what conditions. The evolution: from perimeter-only (firewall at the edge) to zero trust (authenticate and authorize every flow, everywhere).
 
 ```

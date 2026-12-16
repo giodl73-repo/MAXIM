@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CRATES-IO-ALTERNATE-REGISTRIES-SOURCE-REPLACEMENT-AND-VENDORING.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/07-CRATES-IO-ALTERNATE-REGISTRIES-SOURCE-REPLACEMENT-AND-VENDORING.source.md after review"
 proof_original: "07-CRATES-IO-ALTERNATE-REGISTRIES-SOURCE-REPLACEMENT-AND-VENDORING.md"
+proof_repair_command: "proof backfill 07-CRATES-IO-ALTERNATE-REGISTRIES-SOURCE-REPLACEMENT-AND-VENDORING.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/07-CRATES-IO-ALTERNATE-REGISTRIES-SOURCE-REPLACEMENT-AND-VENDORING.md
 canonical_path: rust-crate-ecosystem/07-CRATES-IO-ALTERNATE-REGISTRIES-SOURCE-REPLACEMENT-AND-VENDORING.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:07-registries-source-replacement-vendoring]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:07-registries-source-replacement-vendoring, git-history:rust-crate-ecosystem:07-registries-source-replacement-vendoring]
 concepts: [crates.io, alternate registry, source replacement, cargo vendor, registry policy]
 root_concepts: [cargo registries]
 index_roles: [guide, root-concept]
@@ -101,6 +104,8 @@ validate the target registry and every dependency that remains in the published
 manifest.
 
 ## Source Replacement
+
+Cargo expects a replacement source to provide the same package contents as the original source. Use a patch when the point is to substitute a modified package [@cargoSourceReplacement].
 
 Source replacement redirects one source to another expected to contain the same
 package set, such as an internal mirror or vendor directory.

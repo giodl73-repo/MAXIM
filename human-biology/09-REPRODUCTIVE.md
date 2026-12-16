@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Meiosis reduces chromosome number during the production of gametes. A typical mature human gamete carries one set of 23 chromosomes [@openstax-ap-27-1-anatomy-and-physiology-of-the-testicular-reproductive-system].
+
 ```
 REPRODUCTIVE SYSTEM: Gametogenesis + Hormonal signaling + Fertilization + Development
 

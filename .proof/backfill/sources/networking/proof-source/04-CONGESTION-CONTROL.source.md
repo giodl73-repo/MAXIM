@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CONGESTION-CONTROL.md or promote .proof/backfill/sources/networking/proof-source/04-CONGESTION-CONTROL.source.md after review"
 proof_original: "04-CONGESTION-CONTROL.md"
+proof_repair_command: "proof backfill 04-CONGESTION-CONTROL.md --output-source .proof/backfill/sources/networking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ is `min(rwnd, cwnd)`; this guide is about the `cwnd` half.
 ---
 
 ## Flow Control vs. Congestion Control (Recap)
+
+TCP limits outstanding data using the smaller of the sender’s congestion window and the receiver’s advertised window [@net-rfc5681].
 
 Worth restating because it is *the* prerequisite distinction (see 03):
 

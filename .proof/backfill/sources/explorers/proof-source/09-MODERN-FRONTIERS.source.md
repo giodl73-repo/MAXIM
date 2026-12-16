@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MODERN-FRONTIERS.md or promote .proof/backfill/sources/explorers/proof-source/09-MODERN-FRONTIERS.source.md after review"
 proof_original: "09-MODERN-FRONTIERS.md"
+proof_repair_command: "proof backfill 09-MODERN-FRONTIERS.md --output-source .proof/backfill/sources/explorers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ THE NEW FRONTIERS: 1930–PRESENT
 ---
 
 ## Auguste Piccard (1884–1962) and Jean Piccard (1884–1963)
+
+A contemporary report identifies Charles Kipfer as Auguste Piccard’s companion on the 1931 balloon flight into the stratosphere [@jama-piccard-kipfer].
 
 ### Bio Snapshot
 

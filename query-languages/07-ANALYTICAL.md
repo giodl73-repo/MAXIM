@@ -25,6 +25,8 @@ Cloud data warehouses replaced on-prem Hadoop clusters and SQL Server Analysis S
 
 ## 1. BIG PICTURE — The Cloud DW Landscape
 
+A qualifying filter on a BigQuery partitioning column can let the engine skip partitions and reduce the bytes scanned [@ql-bigquery-partitions].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │                         Data Warehouse Evolution                             │

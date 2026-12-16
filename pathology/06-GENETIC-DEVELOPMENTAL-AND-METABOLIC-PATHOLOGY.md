@@ -56,6 +56,8 @@ mechanism; the catalog is `disease/` and the gene mechanism is `genomics/`.*
 
 ## The Big Picture: A Lesion Is a Genotype (or a Developmental Error) Compiled Into Tissue
 
+Phenylalanine hydroxylase helps metabolize phenylalanine, and reduced enzyme activity can cause phenylketonuria [@pathology-source-06].
+
 The novice mental model is "genetic disease = a bad gene → a sick person." The expert model is
 a **causal compilation**: a change in the genome (or an error during development) alters a
 **protein or a pathway**, which produces a **cellular consequence**, which propagates up into a

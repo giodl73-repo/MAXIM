@@ -55,6 +55,8 @@ KEY: Tanning agents form COVALENT or COORDINATE bonds
 
 ## Vegetable Tanning
 
+Vegetable tannins bind to collagen, and the type of tannin can influence the finished leather's susceptibility to degradation [@leather-cci-tannins].
+
 The ancient method; still preferred for quality tooling leather, saddlery, and heritage goods.
 
 ```

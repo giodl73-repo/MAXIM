@@ -52,6 +52,8 @@ The United States incarcerates at a rate 5-10x higher than comparable democratic
 
 ## The Historical Arc
 
+The National Academies attributes much of the U.S. increase in incarceration to policy choices that expanded prison use for lesser offenses, increased time served, and intensified punishment for drug offenses [@nas-growth-incarceration].
+
 ```
   US INCARCERATION RATE (per 100,000)
   ====================================

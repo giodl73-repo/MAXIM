@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-BLEU-NMT.md or promote .proof/backfill/sources/translation/proof-source/09-BLEU-NMT.source.md after review"
 proof_original: "09-BLEU-NMT.md"
+proof_repair_command: "proof backfill 09-BLEU-NMT.md --output-source .proof/backfill/sources/translation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Neural MT Evaluation and What BLEU Misses
 
 ## The Big Picture
+
+BLEU compares a candidate translation's word sequences with references and penalizes outputs that are too short [@translation-source-09].
 
 ```
 MT EVALUATION — THE QUALITY MEASUREMENT PROBLEM

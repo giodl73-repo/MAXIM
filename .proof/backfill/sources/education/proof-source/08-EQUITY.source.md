@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-EQUITY.md or promote .proof/backfill/sources/education/proof-source/08-EQUITY.source.md after review"
 proof_original: "08-EQUITY.md"
+proof_repair_command: "proof backfill 08-EQUITY.md --output-source .proof/backfill/sources/education/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -243,6 +246,8 @@ Pierre Bourdieu's framework is the most influential sociological account of educ
 ---
 
 ## School Funding Inequality
+
+Using changes in school spending induced by U.S. school finance reforms, Jackson and colleagues estimated gains in educational attainment and adult earnings, with larger gains for children from low-income families in their sample [@jackson-school-spending].
 
 ```
   SCHOOL FUNDING STRUCTURE (US)

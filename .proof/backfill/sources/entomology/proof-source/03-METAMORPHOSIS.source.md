@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-METAMORPHOSIS.md or promote .proof/backfill/sources/entomology/proof-source/03-METAMORPHOSIS.source.md after review"
 proof_original: "03-METAMORPHOSIS.md"
+proof_repair_command: "proof backfill 03-METAMORPHOSIS.md --output-source .proof/backfill/sources/entomology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ METAMORPHOSIS STRATEGIES IN INSECTS
 ---
 
 ## Hemimetabolous Development
+
+In hemimetabolous development, nymphs acquire adult features across successive molts without a pupal stage [@ncsu-insect-morphogenesis].
 
 ### The Nymph Series
 

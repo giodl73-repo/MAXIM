@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SEQUENCING-TECH.md or promote .proof/backfill/sources/genomics/proof-source/01-SEQUENCING-TECH.source.md after review"
 proof_original: "01-SEQUENCING-TECH.md"
+proof_repair_command: "proof backfill 01-SEQUENCING-TECH.md --output-source .proof/backfill/sources/genomics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -127,6 +130,11 @@ Illumina holds ~80% of the global sequencing market. Understanding its chemistry
 ```
 
 ---
+
+A Phred-style quality score estimates the probability that one base call is
+wrong. Q30 corresponds to a predicted error probability of 0.001 per base.
+The percentage of bases at Q30 or above is a different measure from the
+percentage of reads that are error-free. [@illuminaQualityScores]
 
 ## Oxford Nanopore: Electrical Sequencing
 

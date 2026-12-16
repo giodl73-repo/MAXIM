@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PERIODIC-TABLE.md or promote .proof/backfill/sources/chemists-naturalists/proof-source/05-PERIODIC-TABLE.source.md after review"
 proof_original: "05-PERIODIC-TABLE.md"
+proof_repair_command: "proof backfill 05-PERIODIC-TABLE.md --output-source .proof/backfill/sources/chemists-naturalists/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Periodic Table — Mendeleev, Meyer, Moseley, Seaborg
 
 ## The Problem: Organizing 60+ Elements
+
+Mendeleev used recurring chemical properties to organize known elements and left gaps where the pattern suggested an undiscovered element [@rsc-periodic-table-development].
 
 By 1860 (after Cannizzaro's Karlsruhe lecture settled atomic weights),
 chemists had a list of ~60 elements with reasonably accurate atomic masses

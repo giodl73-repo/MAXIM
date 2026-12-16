@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-STRUCTS-ENUMS-PATTERNS-AND-MATCH.md or promote .proof/backfill/sources/rust-language/proof-source/05-STRUCTS-ENUMS-PATTERNS-AND-MATCH.source.md after review"
 proof_original: "05-STRUCTS-ENUMS-PATTERNS-AND-MATCH.md"
+proof_repair_command: "proof backfill 05-STRUCTS-ENUMS-PATTERNS-AND-MATCH.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/05-STRUCTS-ENUMS-PATTERNS-AND-MATCH.md
 canonical_path: rust-language/05-STRUCTS-ENUMS-PATTERNS-AND-MATCH.md
-backsource_ids: [proof-backfill:rust-language:05-structs-enums-patterns-and-match]
+backsource_ids: [proof-backfill:rust-language:05-structs-enums-patterns-and-match, git-history:rust-language:05-structs-enums-patterns-and-match]
 concepts: [structs, enums, algebraic data types, destructuring, match, guards, exhaustiveness, let-else, if let, while let]
 root_concepts: [algebraic data types]
 index_roles: [guide, root-concept]
@@ -108,7 +111,7 @@ disconnected — the type forbids it.
 
 ## Match: Exhaustive by Construction
 
-`match` requires that the arms cover *every* possible value; omit a case and the
+`match` requires that the arms cover *every* possible value [@rustBookMatch, §6.2]. Omit a case and the
 program does not compile. This is the feature that turns "did I handle the new
 enum variant?" from a runtime surprise into a compile error — invaluable when a
 shared enum grows a variant.

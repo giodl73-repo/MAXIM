@@ -60,6 +60,8 @@ Mesoamerica — the culture zone running from central Mexico through Guatemala a
 
 ## Aztec Mythology: The Five Suns
 
+The Aztec Sun Stone depicts signs associated with four previous world eras around the sign of the present sun [@myth-nga-aztec].
+
 The central Aztec cosmological myth explains the current world as the fifth and final attempt at creation — and the reason why human sacrifice was not optional:
 
 ```

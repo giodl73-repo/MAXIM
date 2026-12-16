@@ -57,6 +57,8 @@ MAJOR ANTHROPOGENIC STRESSORS ON MARINE SYSTEMS
 
 ## Overfishing: The Tragedy of the Commons
 
+NOAA Fisheries distinguishes overfishing, which concerns the rate of fishing mortality, from an overfished stock, which has fallen below a population threshold [@marbio-noaa-stock].
+
 ```
 FISHERIES ECONOMICS — OPEN-ACCESS TRAGEDY
 ==========================================

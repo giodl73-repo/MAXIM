@@ -128,6 +128,8 @@ than being the only evidence path.
 
 ## Panic Policy
 
+`catch_unwind` can catch unwinding panics. A build configured to abort on panic exits instead, so a catch boundary cannot serve as a portable recovery guarantee [@rustCatchUnwind].
+
 `panic = "unwind"` unwinds Rust frames where unwinding is supported and runs
 destructors for those frames. `panic = "abort"` terminates without unwinding and
 usually reduces binary/unwind overhead. Neither setting turns a panic into a

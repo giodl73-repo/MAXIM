@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A Fourier series represents a periodic signal using harmonics of its fundamental frequency [@signal-processing-source-01].
+
 Fourier analysis decomposes a signal into sinusoidal components. The framework has four variants —
 choose based on whether your signal is continuous/discrete and periodic/aperiodic.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-TARGET-PLATFORM-COMPATIBILITY-AND-NO-STD.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/11-TARGET-PLATFORM-COMPATIBILITY-AND-NO-STD.source.md after review"
 proof_original: "11-TARGET-PLATFORM-COMPATIBILITY-AND-NO-STD.md"
+proof_repair_command: "proof backfill 11-TARGET-PLATFORM-COMPATIBILITY-AND-NO-STD.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/11-TARGET-PLATFORM-COMPATIBILITY-AND-NO-STD.md
 canonical_path: rust-crate-ecosystem/11-TARGET-PLATFORM-COMPATIBILITY-AND-NO-STD.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:11-target-platform-compatibility-no-std]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:11-target-platform-compatibility-no-std, git-history:rust-crate-ecosystem:11-target-platform-compatibility-no-std]
 concepts: [rust targets, platform compatibility, no_std, alloc, target-specific dependencies]
 root_concepts: [rust target support]
 index_roles: [guide, root-concept]
@@ -92,6 +95,8 @@ Some `alloc` APIs have additional target requirements: for example,
 available on every `alloc` target.
 
 ## Target-Specific Dependencies
+
+Cargo supports dependency tables keyed by a target triple or a target condition such as `cfg(windows)`. Test the package on each supported target because the dependency graph can change with that choice [@cargoSpecifyingDeps].
 
 ```toml
 [target.'cfg(unix)'.dependencies]

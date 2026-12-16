@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-OBSERVABILITY.md or promote .proof/backfill/sources/distributed-systems/proof-source/09-OBSERVABILITY.source.md after review"
 proof_original: "09-OBSERVABILITY.md"
+proof_repair_command: "proof backfill 09-OBSERVABILITY.md --output-source .proof/backfill/sources/distributed-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -173,7 +176,7 @@ AZURE MONITOR METRICS (push model):
 
 ## Distributed Tracing
 
-Traces show the complete journey of a single request through multiple services.
+A distributed trace links the spans captured for a request. W3C Trace Context defines `traceparent` and `tracestate` headers for propagating trace context across HTTP service boundaries [@w3c2021tracecontext, §3].
 
 ### Trace Anatomy
 

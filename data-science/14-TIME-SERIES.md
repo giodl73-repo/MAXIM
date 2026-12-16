@@ -44,6 +44,8 @@ TIME SERIES TAXONOMY
 
 ## 1. Stationarity
 
+Differencing can remove some changes in the level of a time series. For a seasonal pattern, seasonal differencing compares each observation with the one a full season earlier [@hyndman-arima, section 9.1].
+
 **Strict stationarity**: the joint distribution of (x_t, ..., x_{t+k}) is the same for all t and k.
 
 **Weak (covariance) stationarity**:

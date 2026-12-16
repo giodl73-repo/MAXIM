@@ -4,7 +4,7 @@
   "registry_id": "maxim-semiotics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.semiotics.source-corpus.pebble",
+      "id": "maxim.semiotics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-semiotics-source-corpus",
+          "to": "maxim.semiotics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-source-corpus.json",
             "module": "semiotics",
+            "guide": "semiotics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiotics.saussure.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiotics",
+            "guide": "semiotics/01-SAUSSURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiotics.peirce.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiotics",
+            "guide": "semiotics/02-PEIRCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiotics.structuralism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiotics",
+            "guide": "semiotics/03-STRUCTURALISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiotics.barthes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiotics",
+            "guide": "semiotics/04-BARTHES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiotics.post-structuralism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiotics",
+            "guide": "semiotics/05-POST-STRUCTURALISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiotics.narrative-semiotics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiotics",
+            "guide": "semiotics/06-NARRATIVE-SEMIOTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiotics.visual-semiotics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiotics",
+            "guide": "semiotics/07-VISUAL-SEMIOTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiotics.cultural-semiotics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiotics",
+            "guide": "semiotics/08-CULTURAL-SEMIOTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.semiotics.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "semiotics",
+            "guide": "semiotics/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "semiotics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.source-corpus.pebble",
+          "to": "maxim.semiotics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiotics",
             "guide": "semiotics/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.semiotics.overview.pebble",
+      "id": "maxim.semiotics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.overview.view",
+          "to": "maxim.semiotics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-overview.json",
-            "module": "semiotics",
+            "guide": "semiotics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiotics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.source-corpus.pebble",
+          "to": "maxim.semiotics.saussure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiotics",
             "guide": "semiotics/01-SAUSSURE.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.semiotics.saussure.pebble",
+      "id": "maxim.semiotics.saussure.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.saussure.view",
+          "to": "maxim.semiotics.saussure.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-saussure.json",
-            "module": "semiotics",
+            "guide": "semiotics/01-SAUSSURE.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiotics-saussure.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.source-corpus.pebble",
+          "to": "maxim.semiotics.peirce.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiotics",
             "guide": "semiotics/02-PEIRCE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.semiotics.peirce.pebble",
+      "id": "maxim.semiotics.peirce.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.peirce.view",
+          "to": "maxim.semiotics.peirce.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-peirce.json",
-            "module": "semiotics",
+            "guide": "semiotics/02-PEIRCE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiotics-peirce.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.source-corpus.pebble",
+          "to": "maxim.semiotics.structuralism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiotics",
             "guide": "semiotics/03-STRUCTURALISM.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.semiotics.structuralism.pebble",
+      "id": "maxim.semiotics.structuralism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.structuralism.view",
+          "to": "maxim.semiotics.structuralism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-structuralism.json",
-            "module": "semiotics",
+            "guide": "semiotics/03-STRUCTURALISM.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiotics-structuralism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.source-corpus.pebble",
+          "to": "maxim.semiotics.barthes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiotics",
             "guide": "semiotics/04-BARTHES.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.semiotics.barthes.pebble",
+      "id": "maxim.semiotics.barthes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.barthes.view",
+          "to": "maxim.semiotics.barthes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-barthes.json",
-            "module": "semiotics",
+            "guide": "semiotics/04-BARTHES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiotics-barthes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.source-corpus.pebble",
+          "to": "maxim.semiotics.post-structuralism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiotics",
             "guide": "semiotics/05-POST-STRUCTURALISM.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.semiotics.post-structuralism.pebble",
+      "id": "maxim.semiotics.post-structuralism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.post-structuralism.view",
+          "to": "maxim.semiotics.post-structuralism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-post-structuralism.json",
-            "module": "semiotics",
+            "guide": "semiotics/05-POST-STRUCTURALISM.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiotics-post-structuralism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.source-corpus.pebble",
+          "to": "maxim.semiotics.narrative-semiotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiotics",
             "guide": "semiotics/06-NARRATIVE-SEMIOTICS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.semiotics.narrative-semiotics.pebble",
+      "id": "maxim.semiotics.narrative-semiotics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.narrative-semiotics.view",
+          "to": "maxim.semiotics.narrative-semiotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-narrative-semiotics.json",
-            "module": "semiotics",
+            "guide": "semiotics/06-NARRATIVE-SEMIOTICS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiotics-narrative-semiotics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.source-corpus.pebble",
+          "to": "maxim.semiotics.visual-semiotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiotics",
             "guide": "semiotics/07-VISUAL-SEMIOTICS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.semiotics.visual-semiotics.pebble",
+      "id": "maxim.semiotics.visual-semiotics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.visual-semiotics.view",
+          "to": "maxim.semiotics.visual-semiotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-visual-semiotics.json",
-            "module": "semiotics",
+            "guide": "semiotics/07-VISUAL-SEMIOTICS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiotics-visual-semiotics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.source-corpus.pebble",
+          "to": "maxim.semiotics.cultural-semiotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiotics",
             "guide": "semiotics/08-CULTURAL-SEMIOTICS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.semiotics.cultural-semiotics.pebble",
+      "id": "maxim.semiotics.cultural-semiotics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.cultural-semiotics.view",
+          "to": "maxim.semiotics.cultural-semiotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-cultural-semiotics.json",
-            "module": "semiotics",
+            "guide": "semiotics/08-CULTURAL-SEMIOTICS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiotics-cultural-semiotics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.source-corpus.pebble",
+          "to": "maxim.semiotics.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "semiotics",
             "guide": "semiotics/09-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.semiotics.applications.pebble",
+      "id": "maxim.semiotics.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.semiotics.applications.view",
+          "to": "maxim.semiotics.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "semiotics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.semiotics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-semiotics-applications.json",
-            "module": "semiotics",
+            "guide": "semiotics/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-semiotics-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

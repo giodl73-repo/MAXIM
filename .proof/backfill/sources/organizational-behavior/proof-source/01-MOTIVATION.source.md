@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MOTIVATION.md or promote .proof/backfill/sources/organizational-behavior/proof-source/01-MOTIVATION.source.md after review"
 proof_original: "01-MOTIVATION.md"
+proof_repair_command: "proof backfill 01-MOTIVATION.md --output-source .proof/backfill/sources/organizational-behavior/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -73,6 +76,8 @@ EVIDENCE STRENGTH:
 ---
 
 ## Self-Determination Theory (Deci & Ryan)
+
+Self-determination theory identifies autonomy, competence, and relatedness as basic psychological needs [@ob-ryan-deci].
 
 ```
 SDT — THE CURRENT BEST FRAMEWORK

@@ -103,6 +103,8 @@ EID → layout → the HCI seam, then a worked case and the reader aids.
 
 ## 1. Compatibility — Making the Right Action Obvious
 
+FAA guidance treats controls, displays, system behavior, and integration as related parts of flightcrew interface design and evaluation [@faa-flightcrew-installed-systems].
+
 **Compatibility** is the degree to which the relationship between a display (or a control)
 and its effect matches the operator's expectation. High compatibility means faster, more
 accurate action and — crucially — **fewer errors under stress**, because the operator falls

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CHANNELS-AND-DISTRIBUTION.md or promote .proof/backfill/sources/marketing/proof-source/06-CHANNELS-AND-DISTRIBUTION.source.md after review"
 proof_original: "06-CHANNELS-AND-DISTRIBUTION.md"
+proof_repair_command: "proof backfill 06-CHANNELS-AND-DISTRIBUTION.md --output-source .proof/backfill/sources/marketing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ the middleware to own the client relationship.
 ---
 
 ## What Channels Actually Do (Channel Functions)
+
+Channel intermediaries can perform transactional functions such as buying and selling and logistical functions such as storage and physical distribution [@mkt-os-channels].
 
 Intermediaries are not just markup — they perform functions someone must do.
 Removing an intermediary does not remove its *work*; it transfers the work to you

@@ -45,6 +45,8 @@ you see in a datasheet.
 
 ## Polymerization Mechanisms
 
+In chain polymerization, a monomer adds at an active site on a growing chain and the reaction regenerates an active site [@plast-iupac-chain].
+
 ### Addition (Chain-Growth) Polymerization
 
 Monomer adds to a growing chain end one unit at a time. No small-molecule

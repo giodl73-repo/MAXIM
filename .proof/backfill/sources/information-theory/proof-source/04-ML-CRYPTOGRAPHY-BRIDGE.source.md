@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ML-CRYPTOGRAPHY-BRIDGE.md or promote .proof/backfill/sources/information-theory/proof-source/04-ML-CRYPTOGRAPHY-BRIDGE.source.md after review"
 proof_original: "04-ML-CRYPTOGRAPHY-BRIDGE.md"
+proof_repair_command: "proof backfill 04-ML-CRYPTOGRAPHY-BRIDGE.md --output-source .proof/backfill/sources/information-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ INFORMATION THEORY
 ---
 
 ## Information Theory → Machine Learning
+
+With a fixed target distribution, cross-entropy differs from KL divergence by the target’s entropy. Minimizing either over model distributions therefore gives the same objective [@d2l-entropy-cross-entropy].
 
 ### Cross-Entropy Loss = Optimal Code Length
 

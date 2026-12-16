@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SINGLE-MOLECULE.md or promote .proof/backfill/sources/biophysics/proof-source/07-SINGLE-MOLECULE.source.md after review"
 proof_original: "07-SINGLE-MOLECULE.md"
+proof_repair_command: "proof backfill 07-SINGLE-MOLECULE.md --output-source .proof/backfill/sources/biophysics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Single-Molecule Techniques — Optical Tweezers, AFM, FRET, Magnetic Tweezers
 
 ## The Big Picture
+
+Single-molecule measurements can reveal events that averaging would smooth out. In a classic optical trapping study, individual kinesin steps were visible in the displacement record [@svoboda-kinesin-stepping].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

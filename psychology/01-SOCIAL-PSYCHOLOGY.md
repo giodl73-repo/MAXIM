@@ -49,6 +49,8 @@ The core lesson: never underestimate context.
 
 ## Section 1: Conformity
 
+In Asch’s line-judgment experiments, participants sometimes agreed with an incorrect unanimous majority even though the task had a clear correct answer [@psych-asch-conformity].
+
 ### Asch's Line Studies (1951)
 
 ```

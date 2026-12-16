@@ -56,6 +56,8 @@ updated: null
 
 ## Bioethics: Beauchamp-Childress Principlism
 
+Beauchamp and Childress organize the framework around respect for autonomy, nonmaleficence, beneficence, and justice [@oup-biomedical-ethics].
+
 ```
 BEAUCHAMP AND CHILDRESS: PRINCIPLES OF BIOMEDICAL ETHICS
 (1st ed. 1979, now 9th ed. 2019)

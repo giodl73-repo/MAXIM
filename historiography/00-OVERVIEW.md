@@ -46,6 +46,8 @@ THE DUAL STRUCTURE OF HISTORIOGRAPHY
 
 ## The Central Methodological Debates
 
+Historians can explain an event by tracing causes or by interpreting the reasons actors gave for their choices. These approaches answer different questions about the same evidence [@sep-history].
+
 Three debates structure the field and recur in every period:
 
 ```

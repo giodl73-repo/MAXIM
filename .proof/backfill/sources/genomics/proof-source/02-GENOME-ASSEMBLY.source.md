@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-GENOME-ASSEMBLY.md or promote .proof/backfill/sources/genomics/proof-source/02-GENOME-ASSEMBLY.source.md after review"
 proof_original: "02-GENOME-ASSEMBLY.md"
+proof_repair_command: "proof backfill 02-GENOME-ASSEMBLY.md --output-source .proof/backfill/sources/genomics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Genome Assembly
 
 ## The Big Picture
+
+A genome assembly represents a genome as a set of sequences, which can include chromosomes, unplaced sequences, and alternate loci [@genomics-source-02].
 
 ```
 GENOME ASSEMBLY AS A GRAPH PROBLEM

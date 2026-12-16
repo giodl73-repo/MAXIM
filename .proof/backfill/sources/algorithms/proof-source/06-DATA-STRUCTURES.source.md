@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-DATA-STRUCTURES.md or promote .proof/backfill/sources/algorithms/proof-source/06-DATA-STRUCTURES.source.md after review"
 proof_original: "06-DATA-STRUCTURES.md"
+proof_repair_command: "proof backfill 06-DATA-STRUCTURES.md --output-source .proof/backfill/sources/algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -74,6 +77,10 @@ min/max → heap. The right structure is the one whose contract matches your que
 ---
 
 ## Layer 1: Heaps (the priority-queue engine)
+
+A binary min-heap orders each parent before its children by key. The minimum
+is at the root, even though keys in different branches need not be sorted
+relative to each other [@mitIntroAlgorithms, Lecture 8].
 
 A binary heap is a complete binary tree (stored in an array) with the heap property:
 parent ≤ children (min-heap). It is the standard priority queue.

@@ -84,6 +84,8 @@ EXAMPLE: Glacial retreat (Glacier Bay, Alaska — studied since 1800s)
 
 ## Secondary Succession — Rebuilding from Disruption
 
+Secondary succession can begin where a disturbance leaves soil in place. That starting condition differs from primary succession on a newly exposed substrate without developed soil [@openstaxEcoCommunity].
+
 When soil remains but vegetation is removed (fire, farming, logging, flood):
 
 ```

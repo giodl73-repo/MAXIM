@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MULTIMORBIDITY-AND-GERIATRICS.md or promote .proof/backfill/sources/clinical-medicine/proof-source/06-MULTIMORBIDITY-AND-GERIATRICS.source.md after review"
 proof_original: "06-MULTIMORBIDITY-AND-GERIATRICS.md"
+proof_repair_command: "proof backfill 06-MULTIMORBIDITY-AND-GERIATRICS.md --output-source .proof/backfill/sources/clinical-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: clinical-medicine/06-MULTIMORBIDITY-AND-GERIATRICS.md
 canonical_path: clinical-medicine/06-MULTIMORBIDITY-AND-GERIATRICS.md
-backsource_ids: [proof-backfill:clinical-medicine:06-multimorbidity-and-geriatrics]
+backsource_ids: [proof-backfill:clinical-medicine:06-multimorbidity-and-geriatrics, git-history:clinical-medicine:06-multimorbidity-and-geriatrics]
 concepts: [multimorbidity, competing-risks, treatment-burden, prescribing-cascade, deprescribing, time-to-benefit]
 root_concepts: [care-architecture]
 index_roles: [guide, root-concept]
@@ -55,6 +58,8 @@ attributed.*
 ---
 
 ## The Big Picture: Single-Disease Logic Does Not Compose
+
+NICE recommends assessing treatment burden and taking the person's priorities and goals into account when planning care for multimorbidity [@clinical-medicine-source-06].
 
 The novice model treats a patient with five conditions as five separate problems, each managed
 by its own guideline. The expert model recognizes that **the conditions and their treatments

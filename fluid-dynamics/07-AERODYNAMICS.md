@@ -51,6 +51,8 @@ AERODYNAMIC FORCES — CLASSIFICATION
 
 ## Airfoil Geometry and Notation
 
+Lift coefficient is lift divided by dynamic pressure times the chosen reference area. It depends on the airfoil shape, inclination, and flow conditions [@nasa-lift-coefficient].
+
 ```
 AIRFOIL GEOMETRY:
      chord line ──────────────────────────────────────────

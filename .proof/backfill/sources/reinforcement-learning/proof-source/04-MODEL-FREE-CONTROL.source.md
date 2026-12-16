@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MODEL-FREE-CONTROL.md or promote .proof/backfill/sources/reinforcement-learning/proof-source/04-MODEL-FREE-CONTROL.source.md after review"
 proof_original: "04-MODEL-FREE-CONTROL.md"
+proof_repair_command: "proof backfill 04-MODEL-FREE-CONTROL.md --output-source .proof/backfill/sources/reinforcement-learning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ of difference, two different fixed points.
 ---
 
 ## The Exploration-Exploitation Dilemma
+
+Watkins and Dayan’s tabular convergence result requires repeated sampling of state–action pairs under the theorem’s other conditions [@rl-source-04].
 
 To act greedily you must know `q` — but to learn `q` you must try actions that
 look suboptimal. If you only ever take the current-best action you never discover

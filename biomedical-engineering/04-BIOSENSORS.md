@@ -57,6 +57,8 @@ is always three layers: bioreceptor (specificity) + transducer (conversion) + si
 
 ## Transduction Mechanisms
 
+A biosensor combines a biological recognition component with a transducer that converts the biological response into a measurable signal [@iupac-biosensor].
+
 ### Electrochemical — Amperometric
 
 Apply fixed potential, measure current. Current is proportional to analyte concentration.

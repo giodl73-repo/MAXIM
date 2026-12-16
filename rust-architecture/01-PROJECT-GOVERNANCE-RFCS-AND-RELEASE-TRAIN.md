@@ -98,6 +98,8 @@ The Reference and edition/RFC process are the public language authority. `rustc`
 
 ## RFCs, Feature Gates, and Stabilization
 
+Rust's RFC process records community review of substantial proposed changes. An accepted RFC can guide implementation while the feature's implementation and release status must be checked separately [@rustRfcProcess].
+
 The Rust RFC process is a funnel, not a queue of guaranteed work. A substantial design starts as a pull request against `rust-lang/rfcs`, receives public discussion, and enters a **final comment period** when the owning team believes the disposition is clear. Team sign-off and "disposition merge" merge the RFC text. That still means: accepted direction, not shipped feature.
 
 ```

@@ -51,6 +51,8 @@ Global media studies examines how media products, formats, and industries cross 
 
 ## The Cultural Imperialism Thesis
 
+The cultural imperialism tradition examines how unequal economic and political power shapes cross-border communication [@media-oup-imperialism].
+
 Herbert Schiller, *Mass Communications and American Empire* (1969):
 
 ```

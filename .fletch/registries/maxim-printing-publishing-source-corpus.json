@@ -4,7 +4,7 @@
   "registry_id": "maxim-printing-publishing-source-corpus",
   "fletches": [
     {
-      "id": "maxim.printing-publishing.source-corpus.pebble",
+      "id": "maxim.printing-publishing.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-printing-publishing-source-corpus",
+          "to": "maxim.printing-publishing.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-source-corpus.json",
             "module": "printing-publishing",
+            "guide": "printing-publishing/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.printing-publishing.ancient-writing-materials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "printing-publishing",
+            "guide": "printing-publishing/01-ANCIENT-WRITING-MATERIALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.printing-publishing.paper-technology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "printing-publishing",
+            "guide": "printing-publishing/02-PAPER-TECHNOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.printing-publishing.movable-type-east-asia.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "printing-publishing",
+            "guide": "printing-publishing/03-MOVABLE-TYPE-EAST-ASIA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.printing-publishing.gutenberg-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "printing-publishing",
+            "guide": "printing-publishing/04-GUTENBERG-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.printing-publishing.print-trade-spread.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "printing-publishing",
+            "guide": "printing-publishing/05-PRINT-TRADE-SPREAD.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.printing-publishing.newspapers-periodicals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "printing-publishing",
+            "guide": "printing-publishing/06-NEWSPAPERS-PERIODICALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.printing-publishing.industrial-printing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "printing-publishing",
+            "guide": "printing-publishing/07-INDUSTRIAL-PRINTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.printing-publishing.book-trade-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "printing-publishing",
+            "guide": "printing-publishing/08-BOOK-TRADE-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.printing-publishing.digital-publishing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "printing-publishing",
+            "guide": "printing-publishing/09-DIGITAL-PUBLISHING.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "printing-publishing",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
+          "to": "maxim.printing-publishing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "printing-publishing",
             "guide": "printing-publishing/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.printing-publishing.overview.pebble",
+      "id": "maxim.printing-publishing.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.overview.view",
+          "to": "maxim.printing-publishing.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "printing-publishing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-overview.json",
-            "module": "printing-publishing",
+            "guide": "printing-publishing/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-printing-publishing-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
+          "to": "maxim.printing-publishing.ancient-writing-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "printing-publishing",
             "guide": "printing-publishing/01-ANCIENT-WRITING-MATERIALS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.printing-publishing.ancient-writing-materials.pebble",
+      "id": "maxim.printing-publishing.ancient-writing-materials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.ancient-writing-materials.view",
+          "to": "maxim.printing-publishing.ancient-writing-materials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "printing-publishing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-ancient-writing-materials.json",
-            "module": "printing-publishing",
+            "guide": "printing-publishing/01-ANCIENT-WRITING-MATERIALS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-printing-publishing-ancient-writing-materials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
+          "to": "maxim.printing-publishing.paper-technology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "printing-publishing",
             "guide": "printing-publishing/02-PAPER-TECHNOLOGY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.printing-publishing.paper-technology.pebble",
+      "id": "maxim.printing-publishing.paper-technology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.paper-technology.view",
+          "to": "maxim.printing-publishing.paper-technology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "printing-publishing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-paper-technology.json",
-            "module": "printing-publishing",
+            "guide": "printing-publishing/02-PAPER-TECHNOLOGY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-printing-publishing-paper-technology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
+          "to": "maxim.printing-publishing.movable-type-east-asia.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "printing-publishing",
             "guide": "printing-publishing/03-MOVABLE-TYPE-EAST-ASIA.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.printing-publishing.movable-type-east-asia.pebble",
+      "id": "maxim.printing-publishing.movable-type-east-asia.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.movable-type-east-asia.view",
+          "to": "maxim.printing-publishing.movable-type-east-asia.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "printing-publishing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-movable-type-east-asia.json",
-            "module": "printing-publishing",
+            "guide": "printing-publishing/03-MOVABLE-TYPE-EAST-ASIA.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-printing-publishing-movable-type-east-asia.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
+          "to": "maxim.printing-publishing.gutenberg-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "printing-publishing",
             "guide": "printing-publishing/04-GUTENBERG-REVOLUTION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.printing-publishing.gutenberg-revolution.pebble",
+      "id": "maxim.printing-publishing.gutenberg-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.gutenberg-revolution.view",
+          "to": "maxim.printing-publishing.gutenberg-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "printing-publishing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-gutenberg-revolution.json",
-            "module": "printing-publishing",
+            "guide": "printing-publishing/04-GUTENBERG-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-printing-publishing-gutenberg-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
+          "to": "maxim.printing-publishing.print-trade-spread.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "printing-publishing",
             "guide": "printing-publishing/05-PRINT-TRADE-SPREAD.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.printing-publishing.print-trade-spread.pebble",
+      "id": "maxim.printing-publishing.print-trade-spread.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.print-trade-spread.view",
+          "to": "maxim.printing-publishing.print-trade-spread.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "printing-publishing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-print-trade-spread.json",
-            "module": "printing-publishing",
+            "guide": "printing-publishing/05-PRINT-TRADE-SPREAD.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-printing-publishing-print-trade-spread.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
+          "to": "maxim.printing-publishing.newspapers-periodicals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "printing-publishing",
             "guide": "printing-publishing/06-NEWSPAPERS-PERIODICALS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.printing-publishing.newspapers-periodicals.pebble",
+      "id": "maxim.printing-publishing.newspapers-periodicals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.newspapers-periodicals.view",
+          "to": "maxim.printing-publishing.newspapers-periodicals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "printing-publishing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-newspapers-periodicals.json",
-            "module": "printing-publishing",
+            "guide": "printing-publishing/06-NEWSPAPERS-PERIODICALS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-printing-publishing-newspapers-periodicals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
+          "to": "maxim.printing-publishing.industrial-printing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "printing-publishing",
             "guide": "printing-publishing/07-INDUSTRIAL-PRINTING.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.printing-publishing.industrial-printing.pebble",
+      "id": "maxim.printing-publishing.industrial-printing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.industrial-printing.view",
+          "to": "maxim.printing-publishing.industrial-printing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "printing-publishing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-industrial-printing.json",
-            "module": "printing-publishing",
+            "guide": "printing-publishing/07-INDUSTRIAL-PRINTING.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-printing-publishing-industrial-printing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
+          "to": "maxim.printing-publishing.book-trade-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "printing-publishing",
             "guide": "printing-publishing/08-BOOK-TRADE-HISTORY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.printing-publishing.book-trade-history.pebble",
+      "id": "maxim.printing-publishing.book-trade-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.book-trade-history.view",
+          "to": "maxim.printing-publishing.book-trade-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "printing-publishing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-book-trade-history.json",
-            "module": "printing-publishing",
+            "guide": "printing-publishing/08-BOOK-TRADE-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-printing-publishing-book-trade-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
+          "to": "maxim.printing-publishing.digital-publishing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "printing-publishing",
             "guide": "printing-publishing/09-DIGITAL-PUBLISHING.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.printing-publishing.digital-publishing.pebble",
+      "id": "maxim.printing-publishing.digital-publishing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.printing-publishing.digital-publishing.view",
+          "to": "maxim.printing-publishing.digital-publishing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "printing-publishing",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.printing-publishing.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-printing-publishing-digital-publishing.json",
-            "module": "printing-publishing",
+            "guide": "printing-publishing/09-DIGITAL-PUBLISHING.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-printing-publishing-digital-publishing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

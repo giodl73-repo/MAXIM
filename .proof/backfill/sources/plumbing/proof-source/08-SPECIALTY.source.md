@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SPECIALTY.md or promote .proof/backfill/sources/plumbing/proof-source/08-SPECIALTY.source.md after review"
 proof_original: "08-SPECIALTY.md"
+proof_repair_command: "proof backfill 08-SPECIALTY.md --output-source .proof/backfill/sources/plumbing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Specialty Systems
 
 ## Gas Lines, Hydronic Heating, Radiant Floor, Fire Suppression, Medical Gas
+
+A demand-initiated hot-water recirculation system runs when hot water is requested and can reduce water sent down the drain while waiting for it [@plumbing-source-08].
 
 ## The Big Picture
 

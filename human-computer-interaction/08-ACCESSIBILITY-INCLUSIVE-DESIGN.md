@@ -356,6 +356,8 @@ AT that mediates, and the interface's responsibility.
 
 ## 5. WCAG 2.2 — What the Standard Is, Dated and Bounded
 
+WCAG 2.2 defines testable success criteria and three conformance levels. A conformance claim applies to full pages and, for a multi-page process, covers every page in the process [@w3cWcag22Design].
+
 The **Web Content Accessibility Guidelines** are the dominant technical standard.
 Versions and dates matter and must be cited:
 

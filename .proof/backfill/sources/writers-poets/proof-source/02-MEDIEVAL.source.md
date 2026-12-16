@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MEDIEVAL.md or promote .proof/backfill/sources/writers-poets/proof-source/02-MEDIEVAL.source.md after review"
 proof_original: "02-MEDIEVAL.md"
+proof_repair_command: "proof backfill 02-MEDIEVAL.md --output-source .proof/backfill/sources/writers-poets/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Medieval Literature — Dante, Chaucer, Petrarch, Boccaccio
 
 ## The Medieval Literary Context
+
+Chaucer frames *The Canterbury Tales* as a storytelling contest among pilgrims traveling to Canterbury [@writers-poets-source-02].
 
 Medieval literature is not a single tradition — it spans roughly 1000 years, multiple languages, and radically different cultural contexts. The key move from ancient to medieval: literature becomes primarily religious in organization and purpose, and then — in the 12th–14th centuries — the vernacular languages (Italian, French, English, German) assert themselves against Latin.
 

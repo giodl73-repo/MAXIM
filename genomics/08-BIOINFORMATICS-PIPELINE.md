@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+SAM and BAM represent sequence alignments, with BAM carrying the alignment records in a binary format [@genomics-source-08].
+
 ```
 BIOINFORMATICS AS SOFTWARE ENGINEERING
 ========================================

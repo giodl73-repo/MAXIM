@@ -4,7 +4,7 @@
   "registry_id": "maxim-computer-graphics-source-corpus",
   "fletches": [
     {
-      "id": "maxim.computer-graphics.source-corpus.pebble",
+      "id": "maxim.computer-graphics.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-computer-graphics-source-corpus",
+          "to": "maxim.computer-graphics.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-source-corpus.json",
             "module": "computer-graphics",
+            "guide": "computer-graphics/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-graphics.transforms-and-projection.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-graphics",
+            "guide": "computer-graphics/01-TRANSFORMS-AND-PROJECTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-graphics.rasterization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-graphics",
+            "guide": "computer-graphics/02-RASTERIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-graphics.ray-tracing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-graphics",
+            "guide": "computer-graphics/03-RAY-TRACING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-graphics.shading-and-lighting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-graphics",
+            "guide": "computer-graphics/04-SHADING-AND-LIGHTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-graphics.texturing-and-sampling.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-graphics",
+            "guide": "computer-graphics/05-TEXTURING-AND-SAMPLING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-graphics.gpu-and-shaders.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-graphics",
+            "guide": "computer-graphics/06-GPU-AND-SHADERS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-graphics.geometry-and-meshes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-graphics",
+            "guide": "computer-graphics/07-GEOMETRY-AND-MESHES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-graphics.color-and-perception.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-graphics",
+            "guide": "computer-graphics/08-COLOR-AND-PERCEPTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.computer-graphics.real-time-pipelines.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "computer-graphics",
+            "guide": "computer-graphics/09-REAL-TIME-PIPELINES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "computer-graphics",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
+          "to": "maxim.computer-graphics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-graphics",
             "guide": "computer-graphics/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.computer-graphics.overview.pebble",
+      "id": "maxim.computer-graphics.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.overview.view",
+          "to": "maxim.computer-graphics.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-graphics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-overview.json",
-            "module": "computer-graphics",
+            "guide": "computer-graphics/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-graphics-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
+          "to": "maxim.computer-graphics.transforms-and-projection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-graphics",
             "guide": "computer-graphics/01-TRANSFORMS-AND-PROJECTION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.computer-graphics.transforms-and-projection.pebble",
+      "id": "maxim.computer-graphics.transforms-and-projection.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.transforms-and-projection.view",
+          "to": "maxim.computer-graphics.transforms-and-projection.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-graphics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-transforms-and-projection.json",
-            "module": "computer-graphics",
+            "guide": "computer-graphics/01-TRANSFORMS-AND-PROJECTION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-graphics-transforms-and-projection.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
+          "to": "maxim.computer-graphics.rasterization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-graphics",
             "guide": "computer-graphics/02-RASTERIZATION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.computer-graphics.rasterization.pebble",
+      "id": "maxim.computer-graphics.rasterization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.rasterization.view",
+          "to": "maxim.computer-graphics.rasterization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-graphics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-rasterization.json",
-            "module": "computer-graphics",
+            "guide": "computer-graphics/02-RASTERIZATION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-graphics-rasterization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
+          "to": "maxim.computer-graphics.ray-tracing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-graphics",
             "guide": "computer-graphics/03-RAY-TRACING.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.computer-graphics.ray-tracing.pebble",
+      "id": "maxim.computer-graphics.ray-tracing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.ray-tracing.view",
+          "to": "maxim.computer-graphics.ray-tracing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-graphics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-ray-tracing.json",
-            "module": "computer-graphics",
+            "guide": "computer-graphics/03-RAY-TRACING.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-graphics-ray-tracing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
+          "to": "maxim.computer-graphics.shading-and-lighting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-graphics",
             "guide": "computer-graphics/04-SHADING-AND-LIGHTING.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.computer-graphics.shading-and-lighting.pebble",
+      "id": "maxim.computer-graphics.shading-and-lighting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.shading-and-lighting.view",
+          "to": "maxim.computer-graphics.shading-and-lighting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-graphics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-shading-and-lighting.json",
-            "module": "computer-graphics",
+            "guide": "computer-graphics/04-SHADING-AND-LIGHTING.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-graphics-shading-and-lighting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
+          "to": "maxim.computer-graphics.texturing-and-sampling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-graphics",
             "guide": "computer-graphics/05-TEXTURING-AND-SAMPLING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.computer-graphics.texturing-and-sampling.pebble",
+      "id": "maxim.computer-graphics.texturing-and-sampling.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.texturing-and-sampling.view",
+          "to": "maxim.computer-graphics.texturing-and-sampling.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-graphics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-texturing-and-sampling.json",
-            "module": "computer-graphics",
+            "guide": "computer-graphics/05-TEXTURING-AND-SAMPLING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-graphics-texturing-and-sampling.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
+          "to": "maxim.computer-graphics.gpu-and-shaders.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-graphics",
             "guide": "computer-graphics/06-GPU-AND-SHADERS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.computer-graphics.gpu-and-shaders.pebble",
+      "id": "maxim.computer-graphics.gpu-and-shaders.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.gpu-and-shaders.view",
+          "to": "maxim.computer-graphics.gpu-and-shaders.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-graphics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-gpu-and-shaders.json",
-            "module": "computer-graphics",
+            "guide": "computer-graphics/06-GPU-AND-SHADERS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-graphics-gpu-and-shaders.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
+          "to": "maxim.computer-graphics.geometry-and-meshes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-graphics",
             "guide": "computer-graphics/07-GEOMETRY-AND-MESHES.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.computer-graphics.geometry-and-meshes.pebble",
+      "id": "maxim.computer-graphics.geometry-and-meshes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.geometry-and-meshes.view",
+          "to": "maxim.computer-graphics.geometry-and-meshes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-graphics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-geometry-and-meshes.json",
-            "module": "computer-graphics",
+            "guide": "computer-graphics/07-GEOMETRY-AND-MESHES.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-graphics-geometry-and-meshes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
+          "to": "maxim.computer-graphics.color-and-perception.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-graphics",
             "guide": "computer-graphics/08-COLOR-AND-PERCEPTION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.computer-graphics.color-and-perception.pebble",
+      "id": "maxim.computer-graphics.color-and-perception.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.color-and-perception.view",
+          "to": "maxim.computer-graphics.color-and-perception.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-graphics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-color-and-perception.json",
-            "module": "computer-graphics",
+            "guide": "computer-graphics/08-COLOR-AND-PERCEPTION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-graphics-color-and-perception.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
+          "to": "maxim.computer-graphics.real-time-pipelines.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "computer-graphics",
             "guide": "computer-graphics/09-REAL-TIME-PIPELINES.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.computer-graphics.real-time-pipelines.pebble",
+      "id": "maxim.computer-graphics.real-time-pipelines.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.computer-graphics.real-time-pipelines.view",
+          "to": "maxim.computer-graphics.real-time-pipelines.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "computer-graphics",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.computer-graphics.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-computer-graphics-real-time-pipelines.json",
-            "module": "computer-graphics",
+            "guide": "computer-graphics/09-REAL-TIME-PIPELINES.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-computer-graphics-real-time-pipelines.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

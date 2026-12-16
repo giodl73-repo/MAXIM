@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Sediment and excess nutrients from land can reach reefs in runoff. Sediment can smother corals, while excess nutrients can favor algal growth [@noaa-coral-land-pollution].
+
 Coral reefs face simultaneous stressors operating at multiple scales — local (overfishing, runoff, physical damage) and global (warming, acidification). The local stressors compound the global ones: a reef with intact herbivore populations can recover from bleaching faster than a heavily fished reef. Management of local stressors is therefore one of the few levers available to buy time for reefs while global emissions are addressed.
 
 ```

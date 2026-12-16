@@ -55,6 +55,8 @@ cost** on the other.
 
 ## C ABI: The Native Lingua Franca
 
+A C calling convention and the layout of the data it carries are distinct contracts. Review the representation of each field that crosses the boundary, including nested types [@rustRefTypeLayout].
+
 A C ABI surface is appropriate when the call rate or data volume makes a
 process hop unjustified and the contract can be reduced to scalars, pointer-plus-
 length views, fixed-layout records, callbacks, and opaque handles.

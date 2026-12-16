@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SUSTAINABILITY.md or promote .proof/backfill/sources/fashion/proof-source/07-SUSTAINABILITY.source.md after review"
 proof_original: "07-SUSTAINABILITY.md"
+proof_repair_command: "proof backfill 07-SUSTAINABILITY.md --output-source .proof/backfill/sources/fashion/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ updated: null
 ---
 
 ## Materials: The Fiber Problem
+
+Fiber choice matters at the end of a garment’s useful life as well as during production. Material composition and condition help determine whether collected textiles can be reused or recycled [@eea-textile-design].
 
 ### Conventional Fibers and Their Issues
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 20-STATISTICS.md or promote .proof/backfill/sources/mathematics/proof-source/20-STATISTICS.source.md after review"
 proof_original: "20-STATISTICS.md"
+proof_repair_command: "proof backfill 20-STATISTICS.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Statistics is the mathematical framework for making inferences from data under u
 ---
 
 ## 1. Point Estimation
+
+The Cramér–Rao bound applies to unbiased estimators under the stated regularity conditions. For independent, identically distributed observations, the sample information is the per-observation information multiplied by the sample size [@vanDeGeerMathStat, §3.3].
 
 ### Framework
 

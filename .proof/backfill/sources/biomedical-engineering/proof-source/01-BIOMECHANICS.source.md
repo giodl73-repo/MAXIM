@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-BIOMECHANICS.md or promote .proof/backfill/sources/biomedical-engineering/proof-source/01-BIOMECHANICS.source.md after review"
 proof_original: "01-BIOMECHANICS.md"
+proof_repair_command: "proof backfill 01-BIOMECHANICS.md --output-source .proof/backfill/sources/biomedical-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ nonlinear, anisotropic, viscoelastic, heterogeneous, and alive (they remodel in 
 ---
 
 ## Bone Mechanics
+
+Trabecular bone’s mechanical contribution depends on location. Near joints it can transfer loads from the articular surface to cortical bone, while in vertebral bodies it supports much of the load [@trabecular-bone-mechanics].
 
 ### Structure
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Hodgkin and Huxley accounted for electrical excitation in the squid axon through time- and voltage-dependent changes in sodium and potassium conductance [@hodgkin-huxley-1952].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │              HODGKIN-HUXLEY MODEL LANDSCAPE                              │

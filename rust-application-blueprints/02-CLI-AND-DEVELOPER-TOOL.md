@@ -91,6 +91,8 @@ but their types should not leak into the application layer.
 
 ## Command and Stream Contracts
 
+Rust can derive the process exit status from the `Termination` implementation of the return type of `main`. When exit codes are part of the CLI contract, specify how each failure class maps to a status [@rustStdTermination].
+
 | Surface | Stable policy |
 |---------|---------------|
 | Arguments | names, defaults, conflicts, deprecations, non-interactive form |

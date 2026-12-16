@@ -54,6 +54,8 @@ protection)   | Flush/|  Bezel |
 
 ## Prong Setting (Claw Setting)
 
+In a prong setting, metal projections rise from the base and bend over the gem's edge to secure it [@jewelry-gia-ring-settings].
+
 The default for solitaire diamonds. Maximizes light exposure, minimizes metal interference.
 
 ```

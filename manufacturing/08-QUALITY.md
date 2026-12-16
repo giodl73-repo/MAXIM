@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Shewhart charts compare a process statistic with control limits. For example, an X-bar chart tracks subgroup means while an s chart tracks subgroup standard deviations [@mfg-nist-spc].
+
 Quality systems span three levels: philosophical frameworks (how you think about quality), statistical methods (tools for analysis and control), and management standards (what you document and audit). They compose, they don't substitute.
 
 ```

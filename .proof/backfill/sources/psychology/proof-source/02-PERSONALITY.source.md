@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PERSONALITY.md or promote .proof/backfill/sources/psychology/proof-source/02-PERSONALITY.source.md after review"
 proof_original: "02-PERSONALITY.md"
+proof_repair_command: "proof backfill 02-PERSONALITY.md --output-source .proof/backfill/sources/psychology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ replicated across cultures, and predictively valid. MBTI is not this.
 ---
 
 ## Section 1: Big Five Origins
+
+Goldberg’s lexical studies recovered a five-factor structure from ratings of personality-descriptive terms [@psych-goldberg-five].
 
 ### The Lexical Hypothesis
 

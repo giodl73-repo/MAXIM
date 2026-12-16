@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-TANNING-PROCESSES.md or promote .proof/backfill/sources/leatherworking/proof-source/02-TANNING-PROCESSES.source.md after review"
 proof_original: "02-TANNING-PROCESSES.md"
+proof_repair_command: "proof backfill 02-TANNING-PROCESSES.md --output-source .proof/backfill/sources/leatherworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ KEY: Tanning agents form COVALENT or COORDINATE bonds
 ---
 
 ## Vegetable Tanning
+
+Vegetable tannins bind to collagen, and the type of tannin can influence the finished leather's susceptibility to degradation [@leather-cci-tannins].
 
 The ancient method; still preferred for quality tooling leather, saddlery, and heritage goods.
 

@@ -65,6 +65,8 @@ MOST DANGEROUS INFRASTRUCTURE TARGETS (by consequence):
 
 ## ICS/SCADA Architecture
 
+Operational technology security decisions must account for the performance, reliability, and safety requirements of the physical process [@nist-ot-security-guide].
+
 ### The Purdue Model
 
 ```

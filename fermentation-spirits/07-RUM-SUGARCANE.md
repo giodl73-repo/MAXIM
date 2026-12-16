@@ -51,6 +51,8 @@ updated: null
 
 ## Sugarcane: The Raw Material
 
+The U.S. standard recognizes fermented sugarcane juice, syrup, molasses, and other cane by-products as possible sources for rum [@cfr-rum-definition].
+
 ### Origin and Spread
 
 ```

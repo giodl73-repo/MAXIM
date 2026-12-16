@@ -25,6 +25,11 @@ updated: null
 
 ## Big Picture: The Aeronautics Stack
 
+Lift, weight, thrust, and drag describe the main forces used in a
+basic flight model. Their directions matter when resolving the force
+balance for a particular flight condition
+[@faaPilotHandbook25c, Chapter 5].
+
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                       AERONAUTICS FRAMEWORK                              │

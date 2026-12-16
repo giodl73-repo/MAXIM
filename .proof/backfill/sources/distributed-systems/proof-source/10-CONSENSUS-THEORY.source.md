@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-CONSENSUS-THEORY.md or promote .proof/backfill/sources/distributed-systems/proof-source/10-CONSENSUS-THEORY.source.md after review"
 proof_original: "10-CONSENSUS-THEORY.md"
+proof_repair_command: "proof backfill 10-CONSENSUS-THEORY.md --output-source .proof/backfill/sources/distributed-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -86,6 +89,8 @@ CONSENSUS THEORY — THE CONSTRAINT STACK
 ## Part I: Impossibility Results
 
 ### FLP Impossibility (Fischer, Lynch, Paterson — 1985)
+
+The result says that every deterministic consensus protocol in the paper’s asynchronous model permits an admissible execution that never decides, even with at most one process crash [@fischer1985flp, §3].
 
 The FLP result is arguably the most important negative result in distributed computing. It stands in the same tradition as the Halting Problem (Turing 1936) and Goedel's incompleteness theorems --- a proof that a seemingly natural goal is provably unachievable under stated assumptions.
 

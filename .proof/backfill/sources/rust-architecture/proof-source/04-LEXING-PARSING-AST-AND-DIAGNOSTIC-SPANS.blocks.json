@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 122,
+      "line": 124,
       "heading_context": "## Two-Stage Lexing and Symbol Interning",
       "confidence": "candidate",
       "text": "+---------------------+       +-----------------------+       +----------------------+\n| bytes               | ----> | rustc_lexer           | ----> | rustc_parse tokens   |\n| UTF-8 source text   |       | raw token kinds       |       | spans + interned ids |\n+---------------------+       +-----------------------+       +----------------------+\n                                                                   |\n                                                                   v\n                                                         +----------------------+\n                                                         | Symbol interner      |\n                                                         | identifier strings   |\n                                                         | compact comparison   |\n                                                         +----------------------+",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 162,
+      "line": 164,
       "heading_context": "## Token Trees and the Macro Boundary",
       "confidence": "candidate",
       "text": "macro invocation source\n        |\n        v\n+-------------------+      grouped as       +----------------------+\n| tokens with spans | --------------------> | token trees          |\n+-------------------+                       | ( ... ), { ... }, [] |\n        |                                   +----------------------+\n        |                                           |\n        v                                           v\n parser sees ordinary syntax                 proc macro sees TokenStream\n when not in macro position                  not rustc_ast nodes",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 209,
+      "line": 211,
       "heading_context": "## Concrete Trace: AST Dumps, Expansion Dumps, and Spans",
       "confidence": "candidate",
       "text": "// src/main.rs\nmacro_rules! wrap {\n    ($e:expr) => {{ Some($e) }};\n}\n\nfn main() {\n    let x = wrap!(1 + 2);\n    let y: i32 = \"not an int\";\n}",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 221,
+      "line": 223,
       "heading_context": "## Concrete Trace: AST Dumps, Expansion Dumps, and Spans",
       "confidence": "candidate",
       "text": "# Nightly/unstable: AST before macro expansion is fully lowered.\nrustc +nightly -Z unpretty=ast-tree src/main.rs\n\n# Nightly/unstable: expanded source-like view after macro expansion.\nrustc +nightly -Z unpretty=expanded src/main.rs\n\n# Stable: normal diagnostics carry spans.\nrustc src/main.rs\nerror[E0308]: mismatched types\n --> src/main.rs:7:18\n  |\n7 |     let y: i32 = \"not an int\";\n  |            ---   ^^^^^^^^^^^^ expected `i32`, found `&str`\n  |            |\n  |            expected due to this",

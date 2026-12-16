@@ -399,6 +399,8 @@ THE PROLATE/OBLATE CONTROVERSY — RESOLUTION
 
 ## Vertical Datums and Height Systems
 
+An ellipsoidal height and an orthometric height use different reference surfaces. With a compatible geoid model, subtract the geoid height from the ellipsoidal height to estimate the orthometric height [@ngsGpsHeight].
+
 ```
 HEIGHT SYSTEMS — THE VERTICAL DATUM PROBLEM
 ══════════════════════════════════════════════════════════════════════

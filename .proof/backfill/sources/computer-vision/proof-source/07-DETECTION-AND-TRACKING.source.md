@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DETECTION-AND-TRACKING.md or promote .proof/backfill/sources/computer-vision/proof-source/07-DETECTION-AND-TRACKING.source.md after review"
 proof_original: "07-DETECTION-AND-TRACKING.md"
+proof_repair_command: "proof backfill 07-DETECTION-AND-TRACKING.md --output-source .proof/backfill/sources/computer-vision/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -104,6 +107,8 @@ tuning knob: too low merges distinct nearby objects; too high leaves duplicates.
 ---
 
 ## Layer 3: mAP — The Detection Scoreboard
+
+The COCO reference evaluator averages its headline detection AP over ten intersection-over-union thresholds from 0.50 to 0.95. AP at 0.50 is a separate statistic [@coco-evaluator, Params.setDetParams and COCOeval.summarize].
 
 **Mean Average Precision** is the headline detection metric. Build it up:
 precision-recall → average precision (area under the PR curve) per class → mean over

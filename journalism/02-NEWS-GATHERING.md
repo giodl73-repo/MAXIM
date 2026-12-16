@@ -50,6 +50,8 @@ NEWS GATHERING WORKFLOW
 
 ## The Beat System
 
+A beat gives a reporter an ongoing area of coverage, with recurring sources of news such as meetings and published reports [@journalism-potter-handbook].
+
 A beat is a geographic area or topic area assigned to a reporter as their primary coverage responsibility. The beat creates systematic knowledge but also systematic risks.
 
 ```

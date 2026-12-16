@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-EPIDEMIOLOGY.md or promote .proof/backfill/sources/disease/proof-source/10-EPIDEMIOLOGY.source.md after review"
 proof_original: "10-EPIDEMIOLOGY.md"
+proof_repair_command: "proof backfill 10-EPIDEMIOLOGY.md --output-source .proof/backfill/sources/disease/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 10 — Epidemiology & Public Health
 
 ## Study Design, Transmission, R₀, Outbreak Investigation, Screening, Global Burden
+
+Epidemiology examines how health outcomes are distributed across populations, what influences them, and how that evidence can guide public health action [@disease-source-10].
 
 ---
 

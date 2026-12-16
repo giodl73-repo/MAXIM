@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-OPEN-PROBLEMS.md or promote .proof/backfill/sources/machine-learning-theory/proof-source/09-OPEN-PROBLEMS.source.md after review"
 proof_original: "09-OPEN-PROBLEMS.md"
+proof_repair_command: "proof backfill 09-OPEN-PROBLEMS.md --output-source .proof/backfill/sources/machine-learning-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ ML theory has made enormous progress, yet a chasm remains between what theory ca
 ---
 
 ## Open Problem 1: Generalization of Deep Networks
+
+Zhang and colleagues showed that the convolutional networks in their experiments could fit randomly assigned training labels, illustrating the gap between fitting capacity and generalization [@mlt-zhang-generalization].
 
 ```
 THE PROBLEM

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DEEP-RL.md or promote .proof/backfill/sources/reinforcement-learning/proof-source/07-DEEP-RL.source.md after review"
 proof_original: "07-DEEP-RL.md"
+proof_repair_command: "proof backfill 07-DEEP-RL.md --output-source .proof/backfill/sources/reinforcement-learning/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -114,6 +117,8 @@ implement.
 ---
 
 ## PPO: The Clipped Objective
+
+PPO’s clipped surrogate limits the objective’s incentive to move the new policy’s action probabilities too far from those of the sampling policy [@rl-source-07].
 
 PPO (Schulman et al., 2017) keeps TRPO's "stay close to the old policy" intent but
 replaces the hard KL constraint with a *clipped* surrogate — first-order, trivial

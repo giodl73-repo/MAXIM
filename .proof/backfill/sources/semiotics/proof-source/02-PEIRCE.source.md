@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PEIRCE.md or promote .proof/backfill/sources/semiotics/proof-source/02-PEIRCE.source.md after review"
 proof_original: "02-PEIRCE.md"
+proof_repair_command: "proof backfill 02-PEIRCE.md --output-source .proof/backfill/sources/semiotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Peirce: Icon, Index, Symbol
 
 ## Why Peirce Matters
+
+For Peirce, a sign can combine iconic, indexical, and symbolic features [@semiotics-source-02].
 
 Charles Sanders Peirce (1839–1914) is America's greatest philosopher and the founder of pragmatism. He developed his semiotic theory independently of Saussure, from a basis in logic and phenomenology. His sign theory is more analytically powerful than Saussure's because it types the relation between sign and object, accommodating all sign types in a unified framework.
 

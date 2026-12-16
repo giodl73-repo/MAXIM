@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-PRAGMATICS.md or promote .proof/backfill/sources/philosophy-of-language/proof-source/08-PRAGMATICS.source.md after review"
 proof_original: "08-PRAGMATICS.md"
+proof_repair_command: "proof backfill 08-PRAGMATICS.md --output-source .proof/backfill/sources/philosophy-of-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ H.P. Grice (1913–1988) laid the foundations by identifying the inferential mec
 ---
 
 ## Grice's Cooperative Principle
+
+Grice explains conversational implicatures through inferences about a speaker’s utterance, the conversational context, and expectations of cooperation [@sepImplicature].
 
 Paul Grice's 1967 William James Lectures (published 1975 as "Logic and Conversation") introduced the framework.
 

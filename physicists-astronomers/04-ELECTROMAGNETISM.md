@@ -132,6 +132,8 @@ Maxwell formalized Faraday's intuitive field picture into mathematical equations
 
 ## James Clerk Maxwell (1831–1879)
 
+In Part VI of his published field theory, Maxwell compared the predicted propagation speed of electromagnetic disturbances with the measured speed of light and used the agreement to argue that light is electromagnetic [@maxwell1865Field].
+
 ### Who He Was
 
 Scottish physicist. Cambridge-educated. Published the Maxwell equations in 1865

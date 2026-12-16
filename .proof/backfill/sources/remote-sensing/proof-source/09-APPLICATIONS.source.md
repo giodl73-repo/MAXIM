@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-APPLICATIONS.md or promote .proof/backfill/sources/remote-sensing/proof-source/09-APPLICATIONS.source.md after review"
 proof_original: "09-APPLICATIONS.md"
+proof_repair_command: "proof backfill 09-APPLICATIONS.md --output-source .proof/backfill/sources/remote-sensing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Remote Sensing Applications: Agriculture, Forestry, Urban, Disaster, Cryosphere, Ocean
 
 ## The Big Picture
+
+NASA FIRMS distributes active-fire detections from MODIS and VIIRS observations [@remote-sensing-09].
 
 Remote sensing translates physical measurements (reflectance, backscatter, elevation, temperature) into actionable information about Earth systems. Each application domain uses a specific combination of sensor types, wavelengths, and processing algorithms tailored to the physical processes involved.
 

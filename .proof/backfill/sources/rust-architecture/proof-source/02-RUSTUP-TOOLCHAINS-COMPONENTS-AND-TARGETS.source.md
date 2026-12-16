@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-RUSTUP-TOOLCHAINS-COMPONENTS-AND-TARGETS.md or promote .proof/backfill/sources/rust-architecture/proof-source/02-RUSTUP-TOOLCHAINS-COMPONENTS-AND-TARGETS.source.md after review"
 proof_original: "02-RUSTUP-TOOLCHAINS-COMPONENTS-AND-TARGETS.md"
+proof_repair_command: "proof backfill 02-RUSTUP-TOOLCHAINS-COMPONENTS-AND-TARGETS.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/02-RUSTUP-TOOLCHAINS-COMPONENTS-AND-TARGETS.md
 canonical_path: rust-architecture/02-RUSTUP-TOOLCHAINS-COMPONENTS-AND-TARGETS.md
-backsource_ids: [proof-backfill:rust-architecture:02-rustup-toolchains-targets]
+backsource_ids: [proof-backfill:rust-architecture:02-rustup-toolchains-targets, git-history:rust-architecture:02-rustup-toolchains-targets]
 concepts: [rustup, toolchains, proxies, components, targets, channel manifests, overrides]
 root_concepts: [rustup]
 index_roles: [guide, root-concept]
@@ -96,6 +99,8 @@ The `+toolchain` syntax is implemented by the proxies, not by Cargo as a build-s
 ---
 
 ## Toolchain Names and Selection
+
+Rustup components are installable parts of a toolchain. Check availability for the toolchain you selected, since some components may be unavailable for a given channel or platform [@rustupComponents].
 
 A toolchain name identifies a channel or release, optionally a date, and optionally a host triple. Examples: `stable-x86_64-pc-windows-msvc`, `nightly-2024-01-01`, `1.75.0`, `beta-aarch64-apple-darwin`.
 

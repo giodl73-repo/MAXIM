@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-EVO-DEVO.md or promote .proof/backfill/sources/evolutionary-biology/proof-source/06-EVO-DEVO.source.md after review"
 proof_original: "06-EVO-DEVO.md"
+proof_repair_command: "proof backfill 06-EVO-DEVO.md --output-source .proof/backfill/sources/evolutionary-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Evolutionary Developmental Biology (Evo-Devo)
 
 ## The Big Picture
+
+Homeotic genes help specify identities of body regions during animal development. Hox genes are one group of these developmental regulators [@openstaxAnimalDevelopment].
 
 Evo-Devo studies how changes in developmental programs cause morphological evolution.
 It bridges genetics, developmental biology, and evolutionary biology — and explains

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-POLITICAL-RHETORIC.md or promote .proof/backfill/sources/rhetoric/proof-source/06-POLITICAL-RHETORIC.source.md after review"
 proof_original: "06-POLITICAL-RHETORIC.md"
+proof_repair_command: "proof backfill 06-POLITICAL-RHETORIC.md --output-source .proof/backfill/sources/rhetoric/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Political Rhetoric
 
 ## The Big Picture
+
+In Aristotle’s classification, deliberative rhetoric concerns choices about future action [@rhetoric-source-00].
 
 Political rhetoric is the deliberative genre in practice at scale — the use of language to shape public belief, mobilize constituencies, and exercise or contest power. It encompasses speechwriting craft, framing theory, propaganda analysis, and the mechanics of coded language. The most important modern theoretical contribution is George Lakoff's cognitive framing theory, which explains why political argument often operates through metaphor and association rather than explicit logic.
 

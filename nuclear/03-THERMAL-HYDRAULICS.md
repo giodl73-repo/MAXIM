@@ -21,6 +21,8 @@ updated: null
 
 ## Heat Generation, Coolant Flow, DNB, Reactivity Feedback
 
+Heat continues to be produced after reactor shutdown as radioactive fission products decay [@nuclear-wave-03].
+
 ```
 TEMPERATURE GRADIENT: FUEL CENTER → COOLANT BULK
 

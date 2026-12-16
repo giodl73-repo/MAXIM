@@ -54,6 +54,8 @@ The discipline has **two faces**: an empirical science (acoustics, psychoacousti
 
 ## The Frequency Foundation
 
+An octave corresponds to a 2:1 frequency ratio [@music-um-frequency].
+
 ### Octave and the Harmonic Series
 
 Every vibrating body produces a **fundamental** and **overtones** at integer multiples:

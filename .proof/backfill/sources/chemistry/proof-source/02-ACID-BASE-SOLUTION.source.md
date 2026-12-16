@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-ACID-BASE-SOLUTION.md or promote .proof/backfill/sources/chemistry/proof-source/02-ACID-BASE-SOLUTION.source.md after review"
 proof_original: "02-ACID-BASE-SOLUTION.md"
+proof_repair_command: "proof backfill 02-ACID-BASE-SOLUTION.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -88,6 +91,8 @@ periodic table of aqueous cations.
 ---
 
 ## Weak-Acid Equilibria, Buffers, and Capacity
+
+At fixed volume, buffers with the same weak-acid-to-conjugate-base ratio can have similar pH and different capacities. Increasing both concentrations gives the solution more acid or base to consume an added reagent [@openstaxChemBuffers].
 
 For a weak acid, the working equation is **Henderson-Hasselbalch**:
 

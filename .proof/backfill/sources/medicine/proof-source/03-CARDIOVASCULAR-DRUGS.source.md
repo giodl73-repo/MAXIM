@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CARDIOVASCULAR-DRUGS.md or promote .proof/backfill/sources/medicine/proof-source/03-CARDIOVASCULAR-DRUGS.source.md after review"
 proof_original: "03-CARDIOVASCULAR-DRUGS.md"
+proof_repair_command: "proof backfill 03-CARDIOVASCULAR-DRUGS.md --output-source .proof/backfill/sources/medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 03 — Cardiovascular Drugs
 
 ## Lipid-Lowering, Antihypertensives, Anticoagulants, Antiarrhythmics, Heart Failure
+
+ACE inhibitors and angiotensin receptor blockers help lower blood pressure by limiting the narrowing of blood vessels [@medicine-source-03].
 
 ---
 

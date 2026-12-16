@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-architecture/15-diagnostics-error-codes.source-record.md
 canonical_path: .proof/backfill/sources/rust-architecture/15-diagnostics-error-codes.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-architecture:15-diagnostics-error-codes]
 concepts: [diagnostics, error codes, suggestions, lints, json diagnostics, ui tests]
 root_concepts: [diagnostics]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `13` markdown tables, `4` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

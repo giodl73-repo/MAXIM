@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Jules Verne published *From the Earth to the Moon* in 1865, using a fictional lunar voyage as the premise for the novel [@visionaries-source-04].
+
 ```
   FICTION AS PREDICTION: THE RECORD
   ====================================

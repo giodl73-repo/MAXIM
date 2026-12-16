@@ -53,9 +53,10 @@ thing is choreographed over an explicit modern API.
 
 ## Layer 1: Forward vs Deferred Shading
 
-The central architecture decision. *Forward* shades each object against all lights as it
-rasterizes. *Deferred* first writes surface data to a **G-buffer**, then shades once per
-pixel in a separate pass.
+Forward shading computes lighting as geometry is rendered. Deferred
+shading first writes surface data such as normals, albedo, and depth to
+a G-buffer. A later lighting pass reads that data
+[@khronosVulkanSubpasses, Overview].
 
 ```
   FORWARD                                DEFERRED

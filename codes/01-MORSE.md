@@ -21,7 +21,7 @@ updated: null
 
 ## The Big Picture
 
-Morse code is a **variable-length prefix code** that maps each letter, digit, and symbol to a sequence of two elements: dot (·) and dash (—). Invented jointly by Samuel Morse and Alfred Vail in 1838, it dominated telegraphy for a century and remains in active use by amateur radio operators today.
+Morse code is a **variable-length code with timed separators** that maps each letter, digit, and symbol to a sequence of two elements: dot (·) and dash (—). Invented jointly by Samuel Morse and Alfred Vail in 1838, it dominated telegraphy for a century and remains in active use by amateur radio operators today.
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
@@ -47,6 +47,8 @@ Morse code is a **variable-length prefix code** that maps each letter, digit, an
 ---
 
 ## Timing Rules (the Signal Grammar)
+
+ITU-R M.1677-1 defines a dash as three dot durations. Gaps are one dot duration inside a character, three between characters, and seven between words [@itu-international-morse, annex 1 section 2].
 
 Morse is a **time-based** code. The relationships between durations are everything:
 
@@ -254,7 +256,7 @@ The Koch method (Ludwig Koch, 1930s) is the modern standard for learning Morse:
 
 ---
 
-## Frequency of Letters — Why Morse is Nearly Huffman-Optimal
+## Frequency of Letters and Signal Length
 
 ```
 English letter frequency → Morse code length:
@@ -274,7 +276,7 @@ Z  (0.1%)  →  ——··       9 units
 X  (0.2%)  →  —··—       9 units
 ```
 
-Not a perfect Huffman code (developed empirically, not mathematically), but closely approximates one for English. International Morse (1865) differed from American Morse (1844) precisely because international standardizers wanted better frequency optimization.
+Comparing written dots and dashes alone misses two parts of transmission time. Dashes last longer than dots, and gaps mark where characters end. For example, the single dot for E is also the first element of I and S [@itu-international-morse, annex 1 sections 1–2].
 
 ---
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PREHISTORIC-ANCIENT.md or promote .proof/backfill/sources/art-history/proof-source/01-PREHISTORIC-ANCIENT.source.md after review"
 proof_original: "01-PREHISTORIC-ANCIENT.md"
+proof_repair_command: "proof backfill 01-PREHISTORIC-ANCIENT.md --output-source .proof/backfill/sources/art-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -206,6 +209,8 @@ landscape scale preceding any urban environment.
 ---
 
 ## Ancient Egypt
+
+The Met catalogs a faience wedjat eye as an amulet from a bracelet and dates it to the New Kingdom. The record identifies a specific object, medium, and period for comparison with other examples [@metWedjatBracelet].
 
 ### The Egyptian Convention System
 

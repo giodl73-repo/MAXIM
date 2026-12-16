@@ -53,6 +53,8 @@ entities are named only to illustrate a mechanism; the catalog is `disease/`.*
 
 ## The Big Picture: The Cell Is a State Machine Under a Stress Budget
 
+Apoptotic cells typically shrink and condense, while cells undergoing necrosis often swell and lose membrane integrity [@pathology-source-01].
+
 The novice mental model is "cells are either alive or dead." The expert model is a **state
 machine with hysteresis**: a cell holds **homeostasis** inside a normal load envelope; when
 demand or stress changes persistently it shifts to a new **adapted** steady state; when stress

@@ -88,6 +88,8 @@ and the borrow checker rejects it.
 
 ## The Three Traits and Why They Form a Hierarchy
 
+Every closure implements `FnOnce`. A closure that neither moves out of nor mutates its captures can also implement `Fn`, including when the closure acquired those captures through `move` [@rustRefClosures].
+
 - **`Fn`** — callable through `&self`; the call does not require moving out of
   or exclusively borrowing the closure environment. It may still perform side
   effects or mutate through `Cell`, atomics, or other interior mutability.

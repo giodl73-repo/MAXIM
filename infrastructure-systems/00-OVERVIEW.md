@@ -63,6 +63,8 @@ LIFECYCLE:
 
 ## The System-of-Systems Problem
 
+Infrastructure sectors depend on services from one another. A disruption can therefore affect the delivery of services outside the sector where it began [@cisa-infrastructure-resilience-toolkit].
+
 ```
 INFRASTRUCTURE INTERDEPENDENCY MAP
 ====================================

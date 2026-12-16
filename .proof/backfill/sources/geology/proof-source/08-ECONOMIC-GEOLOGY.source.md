@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ECONOMIC-GEOLOGY.md or promote .proof/backfill/sources/geology/proof-source/08-ECONOMIC-GEOLOGY.source.md after review"
 proof_original: "08-ECONOMIC-GEOLOGY.md"
+proof_repair_command: "proof backfill 08-ECONOMIC-GEOLOGY.md --output-source .proof/backfill/sources/geology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ Economic geology connects geologic processes to resource extraction. The core co
 ---
 
 ## Ore Deposit Classification
+
+The USGS porphyry copper model describes features such as host intrusions, alteration, and mineralization for resource assessment. Use these characteristics together when comparing an occurrence with the model [@usgsPorphyryCopper].
 
 ### Magmatic Deposits — Crystallization from Magma
 

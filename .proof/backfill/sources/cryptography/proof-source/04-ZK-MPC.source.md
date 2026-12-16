@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ZK-MPC.md or promote .proof/backfill/sources/cryptography/proof-source/04-ZK-MPC.source.md after review"
 proof_original: "04-ZK-MPC.md"
+proof_repair_command: "proof backfill 04-ZK-MPC.md --output-source .proof/backfill/sources/cryptography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 04 — Zero-Knowledge Proofs & Multi-Party Computation
 
 ## Interactive Proofs, Schnorr, SNARKs/STARKs, Garbled Circuits, Secret Sharing
+
+Zero-knowledge proofs and secure multiparty computation are among the techniques studied under privacy-enhancing cryptography [@cryptography-source-04].
 
 ---
 

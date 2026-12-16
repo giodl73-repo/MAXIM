@@ -66,6 +66,8 @@ OS-LEVEL DIVERGENCE LANDSCAPE
 
 ## OS-Level Portability — Where Code Breaks Across Platforms
 
+POSIX specifies operating-system interfaces, a shell, and common utilities to support application portability at the source-code level [@os-ieee-posix].
+
 ### Filesystem Path Differences
 
 ```

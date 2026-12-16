@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Written translation and conference interpreting involve different working conditions, including how much time practitioners have to revise their choices [@translation-source-00].
+
 ```
 TRANSLATION STUDIES — FIELD MAP
 ════════════════════════════════════════════════════════════════════

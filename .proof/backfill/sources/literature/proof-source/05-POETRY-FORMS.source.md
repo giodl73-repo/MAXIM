@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-POETRY-FORMS.md or promote .proof/backfill/sources/literature/proof-source/05-POETRY-FORMS.source.md after review"
 proof_original: "05-POETRY-FORMS.md"
+proof_repair_command: "proof backfill 05-POETRY-FORMS.md --output-source .proof/backfill/sources/literature/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Poetry Forms and Prosody
 
 ## The Big Picture
+
+In English accentual-syllabic verse, an iamb pairs an unstressed syllable with a stressed syllable [@literature-wave-05].
 
 Prosody is the formal study of poetic meter, rhythm, and sound. Poetry is language organized by formal constraints on sound — constraints that may be quantitative (duration), accentual (stress), syllabic (count), or tonal (pitch). Different languages use different prosodic systems because their phonological structure differs.
 
@@ -65,6 +70,8 @@ Prosody is the formal study of poetic meter, rhythm, and sound. Poetry is langua
 ---
 
 ## Layer 1: English Meter — Accentual-Syllabic System
+
+English accentual-syllabic meter organizes stressed and unstressed syllables into recurring patterns [@lit-poetry-foundation-meter].
 
 ### The Foot
 

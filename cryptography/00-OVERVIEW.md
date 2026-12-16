@@ -21,6 +21,8 @@ updated: null
 
 ## Security Definitions, Computational Assumptions, Cryptographic Primitives
 
+Cryptography provides techniques for protecting information, including confidentiality, integrity, and authentication [@cryptography-source-00].
+
 ---
 
 ## Big Picture: The Cryptographic Stack

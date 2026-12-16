@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-DRYING-FIRING.md or promote .proof/backfill/sources/ceramics/proof-source/03-DRYING-FIRING.source.md after review"
 proof_original: "03-DRYING-FIRING.md"
+proof_repair_command: "proof backfill 03-DRYING-FIRING.md --output-source .proof/backfill/sources/ceramics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -75,6 +78,8 @@ FIRING SEQUENCE: TEMPERATURE VS TRANSFORMATION
 ---
 
 ## The Cone System
+
+Pyrometric cones respond to heatwork, which depends on both temperature and time. The same cone can bend at different peak temperatures under different firing schedules [@ortonConeFaq].
 
 ```
 ORTON PYROMETRIC CONES

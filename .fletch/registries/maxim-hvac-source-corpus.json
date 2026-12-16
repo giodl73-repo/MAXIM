@@ -4,7 +4,7 @@
   "registry_id": "maxim-hvac-source-corpus",
   "fletches": [
     {
-      "id": "maxim.hvac.source-corpus.pebble",
+      "id": "maxim.hvac.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-hvac-source-corpus",
+          "to": "maxim.hvac.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-source-corpus.json",
             "module": "hvac",
+            "guide": "hvac/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hvac.thermodynamics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hvac",
+            "guide": "hvac/01-THERMODYNAMICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hvac.refrigeration-cycle.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hvac",
+            "guide": "hvac/02-REFRIGERATION-CYCLE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hvac.refrigerants.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hvac",
+            "guide": "hvac/03-REFRIGERANTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hvac.heating-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hvac",
+            "guide": "hvac/04-HEATING-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hvac.heat-pumps.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hvac",
+            "guide": "hvac/05-HEAT-PUMPS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hvac.ventilation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hvac",
+            "guide": "hvac/06-VENTILATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hvac.ductwork.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hvac",
+            "guide": "hvac/07-DUCTWORK.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hvac.controls.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hvac",
+            "guide": "hvac/08-CONTROLS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.hvac.efficiency-codes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "hvac",
+            "guide": "hvac/09-EFFICIENCY-CODES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "hvac",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.source-corpus.pebble",
+          "to": "maxim.hvac.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hvac",
             "guide": "hvac/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.hvac.overview.pebble",
+      "id": "maxim.hvac.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.overview.view",
+          "to": "maxim.hvac.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hvac",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hvac.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-overview.json",
-            "module": "hvac",
+            "guide": "hvac/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hvac-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.source-corpus.pebble",
+          "to": "maxim.hvac.thermodynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hvac",
             "guide": "hvac/01-THERMODYNAMICS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.hvac.thermodynamics.pebble",
+      "id": "maxim.hvac.thermodynamics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.thermodynamics.view",
+          "to": "maxim.hvac.thermodynamics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hvac",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hvac.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-thermodynamics.json",
-            "module": "hvac",
+            "guide": "hvac/01-THERMODYNAMICS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hvac-thermodynamics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.source-corpus.pebble",
+          "to": "maxim.hvac.refrigeration-cycle.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hvac",
             "guide": "hvac/02-REFRIGERATION-CYCLE.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.hvac.refrigeration-cycle.pebble",
+      "id": "maxim.hvac.refrigeration-cycle.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.refrigeration-cycle.view",
+          "to": "maxim.hvac.refrigeration-cycle.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hvac",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hvac.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-refrigeration-cycle.json",
-            "module": "hvac",
+            "guide": "hvac/02-REFRIGERATION-CYCLE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hvac-refrigeration-cycle.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.source-corpus.pebble",
+          "to": "maxim.hvac.refrigerants.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hvac",
             "guide": "hvac/03-REFRIGERANTS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.hvac.refrigerants.pebble",
+      "id": "maxim.hvac.refrigerants.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.refrigerants.view",
+          "to": "maxim.hvac.refrigerants.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hvac",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hvac.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-refrigerants.json",
-            "module": "hvac",
+            "guide": "hvac/03-REFRIGERANTS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hvac-refrigerants.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.source-corpus.pebble",
+          "to": "maxim.hvac.heating-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hvac",
             "guide": "hvac/04-HEATING-SYSTEMS.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.hvac.heating-systems.pebble",
+      "id": "maxim.hvac.heating-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.heating-systems.view",
+          "to": "maxim.hvac.heating-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hvac",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hvac.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-heating-systems.json",
-            "module": "hvac",
+            "guide": "hvac/04-HEATING-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hvac-heating-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.source-corpus.pebble",
+          "to": "maxim.hvac.heat-pumps.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hvac",
             "guide": "hvac/05-HEAT-PUMPS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.hvac.heat-pumps.pebble",
+      "id": "maxim.hvac.heat-pumps.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.heat-pumps.view",
+          "to": "maxim.hvac.heat-pumps.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hvac",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hvac.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-heat-pumps.json",
-            "module": "hvac",
+            "guide": "hvac/05-HEAT-PUMPS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hvac-heat-pumps.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.source-corpus.pebble",
+          "to": "maxim.hvac.ventilation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hvac",
             "guide": "hvac/06-VENTILATION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.hvac.ventilation.pebble",
+      "id": "maxim.hvac.ventilation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.ventilation.view",
+          "to": "maxim.hvac.ventilation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hvac",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hvac.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-ventilation.json",
-            "module": "hvac",
+            "guide": "hvac/06-VENTILATION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hvac-ventilation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.source-corpus.pebble",
+          "to": "maxim.hvac.ductwork.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hvac",
             "guide": "hvac/07-DUCTWORK.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.hvac.ductwork.pebble",
+      "id": "maxim.hvac.ductwork.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.ductwork.view",
+          "to": "maxim.hvac.ductwork.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hvac",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hvac.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-ductwork.json",
-            "module": "hvac",
+            "guide": "hvac/07-DUCTWORK.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hvac-ductwork.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.source-corpus.pebble",
+          "to": "maxim.hvac.controls.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hvac",
             "guide": "hvac/08-CONTROLS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.hvac.controls.pebble",
+      "id": "maxim.hvac.controls.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.controls.view",
+          "to": "maxim.hvac.controls.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hvac",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hvac.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-controls.json",
-            "module": "hvac",
+            "guide": "hvac/08-CONTROLS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hvac-controls.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.source-corpus.pebble",
+          "to": "maxim.hvac.efficiency-codes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "hvac",
             "guide": "hvac/09-EFFICIENCY-CODES.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.hvac.efficiency-codes.pebble",
+      "id": "maxim.hvac.efficiency-codes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.hvac.efficiency-codes.view",
+          "to": "maxim.hvac.efficiency-codes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "hvac",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.hvac.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-hvac-efficiency-codes.json",
-            "module": "hvac",
+            "guide": "hvac/09-EFFICIENCY-CODES.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-hvac-efficiency-codes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

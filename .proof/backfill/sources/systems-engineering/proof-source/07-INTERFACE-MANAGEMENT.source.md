@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INTERFACE-MANAGEMENT.md or promote .proof/backfill/sources/systems-engineering/proof-source/07-INTERFACE-MANAGEMENT.source.md after review"
 proof_original: "07-INTERFACE-MANAGEMENT.md"
+proof_repair_command: "proof backfill 07-INTERFACE-MANAGEMENT.md --output-source .proof/backfill/sources/systems-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Interface Management and Integration
 
 ## The Big Picture
+
+Interface management tracks both internal and external interfaces so separately developed products can be integrated [@systems-engineering-source-07].
 
 Interfaces are where systems fail. The internal design of each subsystem may be fully correct, yet the system fails because subsystems make different assumptions about what crosses the boundary. Interface management is the discipline of defining, controlling, and verifying all inter-element connections to prevent integration surprises.
 

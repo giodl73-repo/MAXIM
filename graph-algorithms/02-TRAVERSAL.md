@@ -78,6 +78,8 @@ skeleton plus one array.
 
 ## BFS — Layer by Layer
 
+With a FIFO queue, breadth-first search discovers reachable vertices in order of nondecreasing distance measured in edges [@ericksonAlgorithms, Basic Graph Algorithms].
+
 BFS dequeues a vertex, enqueues its undiscovered neighbors, and never revisits.
 Because the queue is FIFO, vertices come out in non-decreasing distance from the
 source — so the first time you reach a vertex is via a fewest-edges path.

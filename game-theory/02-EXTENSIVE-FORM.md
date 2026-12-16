@@ -168,6 +168,8 @@ yields a subgame perfect equilibrium (not necessarily unique when there are ties
 
 ## Subgame Perfect Equilibrium
 
+A subgame-perfect equilibrium must induce a Nash equilibrium in every subgame, including subgames the proposed play never reaches [@osborneRubinsteinGameTheory, ch. 6].
+
 ### Subgame Definition
 
 A **subgame** of an extensive form game is a subtree that:

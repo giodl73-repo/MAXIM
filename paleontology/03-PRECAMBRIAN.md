@@ -46,7 +46,9 @@ updated: null
 
 ---
 
-## The Hadean Eon (4600–4000 Ma)
+## The Hadean Eon (about 4600–4000 Ma)
+
+The December 2024 international chart dates the Hadean from about 4,567 Ma to 4,031 ± 3 Ma [@icsChart202412].
 
 ```
 PHYSICAL ENVIRONMENT:

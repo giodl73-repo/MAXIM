@@ -83,6 +83,11 @@ suffices. Nobody actually writes proofs in them.
 
 ## Natural Deduction (Gentzen 1935)
 
+In a Fitch-style proof, a subproof records the scope of a temporary
+assumption. For conditional introduction, derive the consequent inside
+a subproof that assumes the antecedent, then discharge that assumption
+to conclude the conditional [@forallxCalgary, chapters 16–17].
+
 Designed to match how mathematicians actually reason. Each connective has introduction
 (how to prove it) and elimination (how to use it) rules.
 

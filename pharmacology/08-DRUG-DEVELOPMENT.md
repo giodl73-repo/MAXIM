@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In the United States, drug development includes preclinical research and clinical studies before FDA review, followed by safety monitoring after approval [@pharmacology-source-08].
+
 Drug development is a 10-15 year, $2-3 billion process from identifying a target to a marketed drug. Failure rates are staggering: ~90% of drugs that enter clinical trials never reach approval. Understanding the pipeline architecture clarifies why drugs cost what they do and why failures are economically catastrophic.
 
 ```

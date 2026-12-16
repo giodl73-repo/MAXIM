@@ -112,6 +112,8 @@ A second proxy variable: the maximum X-ray density of the latewood zone. MXD is 
 
 ## Section 2 — Cross-Dating: The Core Method
 
+Cross-dating matches patterns of ring widths across samples to assign calendar years. A missing ring can be detected when the pattern otherwise fails to align [@arizonaTreeCrossdating].
+
 Cross-dating is the matching of ring-width patterns (or other ring characteristics) from multiple trees to establish absolute calendar dates. It is the methodological foundation without which dendrochronology cannot function.
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Natural selection can change a population when heritable differences affect reproductive success. The direction of selection can change with the environment [@openstaxEvolutionMechanisms].
+
 Natural selection is the only known mechanism that systematically produces adaptation.
 Every other evolutionary force (drift, mutation, gene flow) is directionless with
 respect to function. Selection alone links environment to heritable change.

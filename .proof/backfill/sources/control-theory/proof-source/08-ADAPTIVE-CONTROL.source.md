@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ADAPTIVE-CONTROL.md or promote .proof/backfill/sources/control-theory/proof-source/08-ADAPTIVE-CONTROL.source.md after review"
 proof_original: "08-ADAPTIVE-CONTROL.md"
+proof_repair_command: "proof backfill 08-ADAPTIVE-CONTROL.md --output-source .proof/backfill/sources/control-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ updated: null
 ---
 
 ## Model Reference Adaptive Control (MRAC)
+
+Model reference adaptive control specifies the desired response through a reference model. The adaptation law uses the tracking error between the plant and reference model to update controller parameters [@mit-mrac].
 
 ### Setup
 

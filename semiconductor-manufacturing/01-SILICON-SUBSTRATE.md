@@ -54,6 +54,11 @@ Polished production wafer: surface roughness <0.15 nm RMS
 
 ## Czochralski Process
 
+Czochralski growth produces a single-crystal ingot. Wafer production
+then slices the ingot into discs and processes their surfaces. SUMCO's
+process diagram shows where polishing fits between crystal growth and
+final inspection [@sumcoWaferProduction].
+
 ```
 CZOCHRALSKI (CZ) CRYSTAL GROWTH
 

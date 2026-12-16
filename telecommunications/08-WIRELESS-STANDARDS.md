@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The IEEE 802.11 family specifies wireless LAN behavior at the medium access control and physical layers [@telecommunications-source-08].
+
 Short-range wireless standards cover the space from Bluetooth earbuds to LoRa covering
 entire cities. Each standard occupies a distinct niche defined by range, power, and data rate.
 

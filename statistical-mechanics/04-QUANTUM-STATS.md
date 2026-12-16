@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Identical fermions cannot share a single-particle state, while multiple bosons can occupy the same state [@statistical-mechanics-source-04].
+
 Classical particles are distinguishable; quantum particles are not. Swapping two identical
 quantum particles either multiplies the wavefunction by +1 (bosons) or −1 (fermions) — and
 this single sign difference produces two entirely different statistics. Fermions obey the

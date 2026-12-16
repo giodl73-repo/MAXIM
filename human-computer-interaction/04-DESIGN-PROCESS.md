@@ -90,6 +90,8 @@ because it compiles and demos** — it's done when it passes the test. Here the 
 
 ## 1. Human-Centred Design — The Standards-Grade Loop
 
+The standard calls for user-centred evaluation to guide and refine the design. Feedback can change both proposed solutions and the team’s understanding of what users need [@iso-hcd-9241-210-preview].
+
 ISO 9241-210 codifies four iterative activities and six principles. The activities are the loop
 above; the principles are the guardrails:
 

@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 58,
+      "line": 60,
       "heading_context": "## Monte Carlo Prediction",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------+\n|  MONTE CARLO PREDICTION                                          |\n|                                                                  |\n|  run an episode under pi:  S0,A0,R1,S1,...,S_T  (terminal)       |\n|  for each state S_t visited, compute the realized return:        |\n|     G_t = R_{t+1} + gamma R_{t+2} + ... + gamma^{T-t-1} R_T      |\n|  update toward it:                                               |\n|     V(S_t)  <-  V(S_t) + alpha [ G_t - V(S_t) ]                  |\n+------------------------------------------------------------------+",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 89,
+      "line": 91,
       "heading_context": "## Temporal Difference: TD(0)",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------+\n|  TD(0) PREDICTION                                                |\n|                                                                  |\n|  on each step  S_t, R_{t+1}, S_{t+1}:                            |\n|     delta_t = R_{t+1} + gamma V(S_{t+1}) - V(S_t)   <- TD ERROR  |\n|     V(S_t)  <-  V(S_t) + alpha * delta_t                         |\n+------------------------------------------------------------------+",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 120,
+      "line": 122,
       "heading_context": "## The Bias-Variance Trade-Off",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------+\n|                MONTE CARLO          vs          TD(0)            |\n|                ----------------                 -------          |\n|  Target        G_t (true return)    R_{t+1} + gamma V(S_{t+1})   |\n|  Bias          ZERO (unbiased)      BIASED (uses estimate V)     |\n|  Variance      HIGH (whole traj.)   LOW (one transition)         |\n|  Bootstraps?   no                   yes                          |\n|  Needs model?  no                   no                           |\n|  Episodes?     complete only        online, incomplete ok        |\n|  Markov?       works either way     exploits Markov structure    |\n+------------------------------------------------------------------+",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 165,
+      "line": 167,
       "heading_context": "## n-Step Returns: Bridging MC and TD",
       "confidence": "candidate",
       "text": "  G_t^{(n)} = R_{t+1} + gamma R_{t+2} + ... + gamma^{n-1} R_{t+n}\n              + gamma^n V(S_{t+n})",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 170,
+      "line": 172,
       "heading_context": "## n-Step Returns: Bridging MC and TD",
       "confidence": "candidate",
       "text": "  n = 1   ->  TD(0)         (bootstrap immediately)\n  n = inf ->  Monte Carlo   (never bootstrap; full return)\n  1<n<inf ->  intermediate; often best in practice (n ~ 4..8 common)",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 186,
+      "line": 188,
       "heading_context": "## TD(lambda) and Eligibility Traces",
       "confidence": "candidate",
       "text": "  G_t^lambda = (1 - lambda) sum_{n=1}^{inf} lambda^{n-1} G_t^{(n)}\n\n  lambda = 0  ->  TD(0)        (all weight on the 1-step return)\n  lambda = 1  ->  Monte Carlo  (all weight on the full return)",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "ascii_table_candidate",
-      "line": 204,
+      "line": 206,
       "heading_context": "## TD(lambda) and Eligibility Traces",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------+\n|  BACKWARD VIEW: TD(lambda) WITH ELIGIBILITY TRACES               |\n|                                                                  |\n|  eligibility trace per state (accumulating):                     |\n|     e(s) <- gamma * lambda * e(s)   for all s                    |\n|     e(S_t) <- e(S_t) + 1            (the just-visited state)     |\n|                                                                  |\n|  one TD error updates EVERY state by its eligibility:            |\n|     delta_t = R_{t+1} + gamma V(S_{t+1}) - V(S_t)                |\n|     V(s) <- V(s) + alpha * delta_t * e(s)   for all s            |\n+------------------------------------------------------------------+",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 246,
+      "line": 248,
       "heading_context": "## Monte Carlo and TD Control (preview)",
       "confidence": "candidate",
       "text": "  MC control:   episode -> q estimates -> epsilon-greedy -> repeat\n  TD control:   step    -> q bootstrap  -> epsilon-greedy -> repeat   (ch 04)",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "ascii_table_candidate",
-      "line": 265,
+      "line": 267,
       "heading_context": "## Worked Example: MC vs TD on a Short Chain",
       "confidence": "candidate",
       "text": "  MONTE CARLO (uses full returns G):\n    V(A) <- 0 + 0.5*(1 - 0) = 0.5\n    V(B) <- 0 + 0.5*(1 - 0) = 0.5\n\n  TD(0) (bootstraps off the NEXT state's value):\n    at A: delta = 0 + 1*V(B) - V(A) = 0 + 0 - 0 = 0  -> V(A) stays 0\n    at B: delta = 1 + 1*V(term=0) - V(B) = 1 - 0 = 1 -> V(B) <- 0.5",

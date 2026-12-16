@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CHEMOTHERAPY.md or promote .proof/backfill/sources/pharmacology/proof-source/07-CHEMOTHERAPY.source.md after review"
 proof_original: "07-CHEMOTHERAPY.md"
+proof_repair_command: "proof backfill 07-CHEMOTHERAPY.md --output-source .proof/backfill/sources/pharmacology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cancer Pharmacology and Chemotherapy
 
 ## The Big Picture
+
+Testing tumor biomarkers can help identify whether a cancer is a candidate for a particular targeted therapy [@pharmacology-source-07].
 
 Cancer pharmacology kills tumor cells by exploiting differences between tumor and normal cells — a progressively smaller differential the more targeted the therapy. Traditional chemotherapy exploits rapid proliferation; targeted therapy exploits specific oncogenic mutations; immunotherapy activates the immune system.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Dual-Circuit Pump
 
+The right ventricle sends blood to the lungs through the pulmonary circuit. The left ventricle sends blood through the systemic circuit to the rest of the body [@openstax-ap-20-5-circulatory-pathways].
+
 ```
 PULMONARY CIRCUIT                    SYSTEMIC CIRCUIT
 (right heart)                        (left heart)

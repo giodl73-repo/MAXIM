@@ -72,6 +72,8 @@ TERRESTRIAL (rare):
 
 ## Chemistry: The Luciferin-Luciferase Reaction
 
+In many bioluminescent organisms, a luciferase catalyzes a reaction involving luciferin that produces light [@marbio-noaa-light].
+
 Bioluminescence always requires the same basic components despite independent evolution:
 
 ```

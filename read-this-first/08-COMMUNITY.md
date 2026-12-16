@@ -23,6 +23,8 @@
 
 ## Why community matters
 
+Community Emergency Response Teams train volunteers to work together and assist professional responders when requested [@read-this-first-source-08].
+
 One person, alone, must do everything themselves.
 They must find water, make fire, build shelter, find food, stay
 healthy, and make tools — all at the same time, every day.

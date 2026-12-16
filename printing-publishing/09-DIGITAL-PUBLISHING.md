@@ -78,6 +78,8 @@ PRE-1985: Professional prepress workflow
 
 ## PostScript: A Programming Language for Pages
 
+PostScript represents a page as instructions that a compatible interpreter can execute to render text and graphics [@print-adobe-postscript].
+
 PostScript (Adobe Systems, 1984) is the technological foundation of desktop publishing. It is not a file format — it is a programming language.
 
 ```

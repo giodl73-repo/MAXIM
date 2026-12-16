@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Heat stress can cause corals to lose their symbiotic algae and become pale. Some bleached corals recover if the stress subsides [@noaa-coral-bleaching].
+
 Bleaching is the visible symptom of symbiosis breakdown under thermal stress. The Degree Heating Week (DHW) metric translates cumulative heat exposure into a predictive bleaching signal — the closest thing reef science has to a thermometer for coral stress.
 
 ```

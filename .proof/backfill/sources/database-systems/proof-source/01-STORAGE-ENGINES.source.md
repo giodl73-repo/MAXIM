@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-STORAGE-ENGINES.md or promote .proof/backfill/sources/database-systems/proof-source/01-STORAGE-ENGINES.source.md after review"
 proof_original: "01-STORAGE-ENGINES.md"
+proof_repair_command: "proof backfill 01-STORAGE-ENGINES.md --output-source .proof/backfill/sources/database-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -158,16 +161,14 @@ clustered on its primary key. This is a real, observable difference between engi
 ```
                          B+TREE (order shown small for clarity)
 
-                              +-------------------+
-                              |    [ 30 | 70 ]    |   <- internal node: keys + child ptrs
-                              +----+----+----+----+
-                            <30 |    |30-70|   |>=70
-                                v         v        v
-                  +----------+      +----------+      +----------+
-                  | [10|20]  |      | [40|55]  |      | [80|95]  |   <- internal
-                  +--+--+--+-+      +--+--+--+-+      +--+--+--+-+
-                     ...                ...               ...
-                  +----+----+----+   leaf level (all keys live here, sorted)
+                    [30, 70]  internal node with separator keys
+                /       |        \
+         k < 30    30 ≤ k < 70     k ≥ 70
+            v           v             v
+        [10, 20]    [40, 55]      [80, 95]  internal nodes
+            ...         ...           ...
+
+   Leaf level (all data keys are stored in sorted order):
    ... <-LEAF[10|15]<->LEAF[20|25]<->LEAF[40|50]<->LEAF[55|60]<->LEAF[80|90]-> ...
             ^------ leaves are LINKED -> a range scan walks the linked list ------^
 ```
@@ -231,12 +232,18 @@ Two structures make LSM reads survivable:
 Until then a delete can *increase* space — a real operational gotcha in Cassandra/RocksDB.
 
 > Where LSMs live: **RocksDB** and **LevelDB** are libraries — they are the storage engine
-> *inside* other systems (CockroachDB's Mdport is a RocksDB-family engine; MyRocks is InnoDB
+> *inside* other systems (CockroachDB's Pebble is a RocksDB-family engine; MyRocks is InnoDB
 > swapped for RocksDB under MySQL). **Cassandra** and **ScyllaDB** are LSM-native databases.
 
 ---
 
 ## The Amplification Triangle — the universal trade-off
+
+Treat the trade-offs below as properties to measure under a particular
+workload and compaction policy. For example, RocksDB's leveled and universal
+compaction policies balance rewrite cost, read work, and space differently.
+An engine name alone gives no workload-independent amplification factor.
+[@rocksdbCompaction]
 
 Every storage engine pays in three currencies. You cannot minimize all three; you pick a corner.
 

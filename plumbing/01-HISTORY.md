@@ -21,6 +21,8 @@ updated: null
 
 ## Lead Pipes to PEX: 4,000 Years of Water Management
 
+Frontinus recorded how ancient Rome distributed water from several aqueducts through the city [@plumbing-source-01].
+
 ```
 PLUMBING TIMELINE
 =================

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-COLOR-NAMING.md or promote .proof/backfill/sources/colors/proof-source/04-COLOR-NAMING.source.md after review"
 proof_original: "04-COLOR-NAMING.md"
+proof_repair_command: "proof backfill 04-COLOR-NAMING.md --output-source .proof/backfill/sources/colors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -138,6 +141,8 @@ MODERN CONSENSUS (supported by neuroscience):
 ---
 
 ## Linguistic Relativity and Color (Sapir-Whorf)
+
+The Russian blue study measured response times in a color-matching task. Participants who spoke Russian had an advantage when the colors crossed a lexical boundary, and verbal interference eliminated that advantage under the study conditions [@winawer-russian-blues].
 
 ```
 SAPIR-WHORF HYPOTHESIS:

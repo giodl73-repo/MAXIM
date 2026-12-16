@@ -52,6 +52,8 @@ SURFACE TREATMENT TAXONOMY
 
 ## PVD (Physical Vapor Deposition)
 
+Physical vapor deposition methods such as evaporation and sputtering transfer material from a source to a substrate to form a coating [@mp-twi-pvd].
+
 PVD is the same physical process used in semiconductor fabrication for metallization layers, gate electrode deposition (TiN), and interconnect barrier layers. The physics is identical — sputtering or evaporation in vacuum, vapor transport, condensation on substrate. Tools differ in scale and purity requirements, but any engineer who knows TSMC sputter-deposits tungsten or TiN already understands PVD physics. Here it is applied to hard coatings on cutting tools and wear surfaces.
 
 ### PVD Process Overview

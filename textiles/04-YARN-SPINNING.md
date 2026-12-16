@@ -21,6 +21,8 @@ updated: null
 
 ## Drop Spindle to Ring Frame — Twist, Count, and the Spinning Revolution
 
+In spun staple yarn, twist helps hold short fibers together through friction [@textiles-source-04].
+
 ## The Big Picture: What Spinning Does
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## IRC, IPC, UPC, Permits, Sizing Tables
 
+The International Plumbing Code is a model code that jurisdictions can adopt and amend to reflect local requirements [@plumbing-source-00].
+
 ## The Big Picture
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Deep mixing can raise the strength and lower the compressibility of soft soils that support embankments or foundations [@fhwa-ground-modification-vol2].
+
 When the natural ground is inadequate for the proposed structure, you can either: (a) avoid it (deep foundations), (b) improve it in place, or (c) replace it. Ground improvement covers option (b) — densifying, strengthening, or modifying the in-situ soil to make it suitable for shallow foundations, embankments, or other uses.
 
 ```

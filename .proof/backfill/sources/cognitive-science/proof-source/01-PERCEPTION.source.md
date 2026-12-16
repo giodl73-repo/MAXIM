@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PERCEPTION.md or promote .proof/backfill/sources/cognitive-science/proof-source/01-PERCEPTION.source.md after review"
 proof_original: "01-PERCEPTION.md"
+proof_repair_command: "proof backfill 01-PERCEPTION.md --output-source .proof/backfill/sources/cognitive-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -239,6 +242,8 @@ The brain constantly combines signals from different senses. The result is not j
 ---
 
 ## Change Blindness and Inattentional Blindness
+
+In Simons and Chabris’s experiments, observers tracking basketball passes sometimes missed an unexpected person crossing the scene. Detection varied with the difficulty of the task and how much the unexpected person resembled the objects observers were tracking [@simons-chabris-gorillas].
 
 **Change blindness** (Rensink, O'Regan, Clark 1997; Simons 2000):
 - During saccades, blinks, cuts, or flickers, large scene changes go undetected

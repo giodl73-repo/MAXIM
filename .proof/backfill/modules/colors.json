@@ -39,9 +39,10 @@
       "colors/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-colors-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-colors-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-colors-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-colors-source-corpus.mdport.json",
+    "mdport_pack_sections": 127,
     "guide_packs": [
       ".mdport/packs/maxim-colors-overview.mdport.json",
       ".mdport/packs/maxim-colors-color-physics.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-colors-color-in-nature.mdport.json",
       ".mdport/packs/maxim-colors-digital-color.mdport.json"
     ],
+    "guide_pack_sections": {
+      "colors/00-OVERVIEW.md": 10,
+      "colors/01-COLOR-PHYSICS.md": 13,
+      "colors/02-VISION-PERCEPTION.md": 12,
+      "colors/03-COLOR-SYSTEMS.md": 18,
+      "colors/04-COLOR-NAMING.md": 12,
+      "colors/05-HISTORICAL-SHADES.md": 13,
+      "colors/06-MIXING-THEORY.md": 12,
+      "colors/07-PSYCHOLOGY-CULTURE.md": 13,
+      "colors/08-COLOR-IN-NATURE.md": 11,
+      "colors/09-DIGITAL-COLOR.md": 13
+    },
     "fletch_registry": ".fletch/registries/maxim-colors-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

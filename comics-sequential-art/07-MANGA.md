@@ -82,6 +82,8 @@ OSAMU TEZUKA (1928-1989)
 
 ## The Serialization System
 
+Magazine serialization is a major publication format for Japanese manga. The British Museum’s 2019 exhibition placed this publishing tradition alongside manga’s wider circulation as books and its connections to animation and games [@british-museum-review-manga, exhibitions].
+
 ### How Manga Is Made and Distributed
 
 ```

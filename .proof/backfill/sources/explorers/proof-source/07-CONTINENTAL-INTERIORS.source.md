@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CONTINENTAL-INTERIORS.md or promote .proof/backfill/sources/explorers/proof-source/07-CONTINENTAL-INTERIORS.source.md after review"
 proof_original: "07-CONTINENTAL-INTERIORS.md"
+proof_repair_command: "proof backfill 07-CONTINENTAL-INTERIORS.md --output-source .proof/backfill/sources/explorers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ EXPLORING THE CONTINENTAL INTERIORS: 1800–1880
 ---
 
 ## Meriwether Lewis (1774–1809) and William Clark (1770–1838)
+
+Sacagawea spoke Shoshone and Hidatsa. Charbonneau could translate between Hidatsa and French, making their combined language skills valuable to the expedition [@nps-hiring-sacagawea].
 
 ### Bio Snapshot
 

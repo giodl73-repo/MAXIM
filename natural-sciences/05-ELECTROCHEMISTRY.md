@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+In a galvanic cell, oxidation occurs at the anode and reduction occurs at the cathode [@ns-os-galvanic].
+
 ```
 ┌───────────────────────────────────────────────────────────────────┐
 │                       ELECTROCHEMISTRY                            │

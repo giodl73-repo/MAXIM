@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-IMAGING-SYSTEMS.md or promote .proof/backfill/sources/optics/proof-source/06-IMAGING-SYSTEMS.source.md after review"
 proof_original: "06-IMAGING-SYSTEMS.md"
+proof_repair_command: "proof backfill 06-IMAGING-SYSTEMS.md --output-source .proof/backfill/sources/optics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -115,6 +118,11 @@ The key mental model: **every imaging system is a low-pass filter**. Objects wit
 ---
 
 ## Resolution Limits
+
+The Rayleigh estimate applies to the lateral separation of two point images
+with diffraction-limited Airy patterns. The 0.61 factor refers to the
+first dark ring. Aberrations, contrast, and sampling can worsen practical
+resolution [@nikonMicroscopyResolution].
 
 ```
   CRITERION          FORMULA           INTERPRETATION

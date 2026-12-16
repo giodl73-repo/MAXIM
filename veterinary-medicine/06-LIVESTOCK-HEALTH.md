@@ -56,6 +56,8 @@ Cross-references: `agriculture/` for the production context, `public-health/` an
 
 ## The Production Species and Their Output
 
+In dairy herds, nutrition and management around calving can help reduce the risk of milk fever [@veterinary-medicine-source-06].
+
 ```
 +------------------------------------------------------------------------------+
 |                    PRODUCTION SPECIES MATRIX                                 |

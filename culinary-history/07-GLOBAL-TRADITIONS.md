@@ -108,6 +108,8 @@ Restaurant-vs-home gap:
 
 ## Japanese Cuisine: Umami, Dashi, and Aesthetic Precision
 
+Japan’s agriculture ministry describes several dried ingredients used for dashi, including kombu, cured bonito shavings, dried sardines, and dried shiitake. Kombu and bonito are a classic combination in washoku [@maff-washoku, Dashi stock].
+
 ### The Discovery of Umami
 
 Kikunae Ikeda (池田 菊苗), Professor of Chemistry at Tokyo Imperial University, identified the fifth taste in 1908.

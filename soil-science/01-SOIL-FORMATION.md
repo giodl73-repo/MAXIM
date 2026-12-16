@@ -190,6 +190,10 @@ Weathering is the breakdown of rock and primary minerals into smaller particles 
 
 ## Section 3 — CLORPT in Detail
 
+The five factors interact. For example, two soils can develop differently
+from similar parent material if they form under different climates
+[@nrcsSoilFormation, Soil Formation].
+
 ### Climate Effects on Soil Development
 
 ```

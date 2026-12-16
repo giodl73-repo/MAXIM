@@ -216,6 +216,8 @@ SUBGROUPS OF S_n:
 
 ## Lagrange's Theorem and Cosets
 
+In a finite group, every left coset of a subgroup has the same size as the subgroup. Since the cosets partition the group, the subgroup order divides the group order [@judsonAbstractAlgebra, ch. 6].
+
 ```
 LEFT COSET of H in G: aH = {ah : h ∈ H}.
   Two left cosets are either EQUAL or DISJOINT.

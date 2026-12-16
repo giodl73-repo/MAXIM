@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-LOGISTICS.md or promote .proof/backfill/sources/transportation/proof-source/05-LOGISTICS.source.md after review"
 proof_original: "05-LOGISTICS.md"
+proof_repair_command: "proof backfill 05-LOGISTICS.md --output-source .proof/backfill/sources/transportation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Logistics and Supply Chain
 
 ## The Big Picture
+
+Intermodal containers allow freight to change transport modes without unloading the goods inside [@transportation-source-05].
 
 Logistics is the discipline of moving the right thing to the right place at the right time at the right cost. Supply chain management adds the upstream dimension: design the entire network of suppliers, manufacturers, distributors, and customers so that products flow efficiently. The 2020-2022 disruptions demonstrated that supply chains optimized purely for efficiency are fragile — resilience requires redundancy, which costs money.
 

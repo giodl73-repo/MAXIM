@@ -45,6 +45,8 @@ PROBABILITY LANDSCAPE
 
 ## 1. Kolmogorov Axioms — The Foundation
 
+Countable additivity applies to a countable sequence of pairwise disjoint events in the chosen sigma-algebra [@hajekProbability, §1].
+
 ### Measure-Theoretic Grounding
 
 Probability theory is a branch of measure theory. The triple (Ω, ℱ, P) is a

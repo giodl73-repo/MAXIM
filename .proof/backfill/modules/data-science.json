@@ -46,9 +46,10 @@
       "data-science/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-data-science-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-data-science-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-data-science-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-data-science-source-corpus.mdport.json",
+    "mdport_pack_sections": 765,
     "guide_packs": [
       ".mdport/packs/maxim-data-science-numpy.mdport.json",
       ".mdport/packs/maxim-data-science-pandas.mdport.json",
@@ -68,6 +69,25 @@
       ".mdport/packs/maxim-data-science-nlp-foundations.mdport.json",
       ".mdport/packs/maxim-data-science-graph-ml.mdport.json"
     ],
+    "guide_pack_sections": {
+      "data-science/01-NUMPY.md": 71,
+      "data-science/02-PANDAS.md": 105,
+      "data-science/03-SKLEARN.md": 109,
+      "data-science/04-PYTORCH.md": 87,
+      "data-science/05-MLOPS.md": 59,
+      "data-science/06-AZURE-ML.md": 93,
+      "data-science/07-STATISTICAL-LEARNING.md": 15,
+      "data-science/08-PROBABILISTIC-ML.md": 18,
+      "data-science/09-INFORMATION-THEORY.md": 13,
+      "data-science/10-OPTIMIZATION-THEORY.md": 24,
+      "data-science/11-DEEP-LEARNING-THEORY.md": 21,
+      "data-science/12-REINFORCEMENT-LEARNING.md": 17,
+      "data-science/13-CAUSAL-INFERENCE.md": 26,
+      "data-science/14-TIME-SERIES.md": 20,
+      "data-science/15-COMPUTER-VISION.md": 17,
+      "data-science/16-NLP-FOUNDATIONS.md": 22,
+      "data-science/17-GRAPH-ML.md": 48
+    },
     "fletch_registry": ".fletch/registries/maxim-data-science-source-corpus.json"
   },
   "source_custody": {
@@ -76,7 +96,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 17 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 17 guides; Git provenance is recorded for 17 guides and pending for 0.",
+      "All 17 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -257,7 +278,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

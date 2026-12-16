@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-REFRIGERATION-CYCLE.md or promote .proof/backfill/sources/hvac/proof-source/02-REFRIGERATION-CYCLE.source.md after review"
 proof_original: "02-REFRIGERATION-CYCLE.md"
+proof_repair_command: "proof backfill 02-REFRIGERATION-CYCLE.md --output-source .proof/backfill/sources/hvac/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Refrigeration Cycle
 
 ## The Big Picture
+
+In the vapor-compression cycle, the refrigerant absorbs heat in the evaporator and releases heat in the condenser. Compression and expansion establish the pressure difference between those stages [@bccampus-vapor-compression].
 
 Refrigeration doesn't create cold — it moves heat from where you don't want it
 to where you don't mind it. This distinction is fundamental: you're not removing

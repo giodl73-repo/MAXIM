@@ -53,6 +53,10 @@ OPTICS LANDSCAPE
 
 ## The EM Spectrum — Where Optics Lives
 
+Frequency and vacuum wavelength describe the same spectral coordinate,
+related by `c = fλ`. Band labels give approximate ranges, with the visible
+range depending on how its limits are defined [@openstaxEmSpectrum, §16.5].
+
 ```
 Frequency (Hz):
 1e4      1e8      1e12     1e14 1e15     1e18     1e22

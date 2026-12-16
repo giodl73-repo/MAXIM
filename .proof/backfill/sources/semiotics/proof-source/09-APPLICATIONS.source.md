@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-APPLICATIONS.md or promote .proof/backfill/sources/semiotics/proof-source/09-APPLICATIONS.source.md after review"
 proof_original: "09-APPLICATIONS.md"
+proof_repair_command: "proof backfill 09-APPLICATIONS.md --output-source .proof/backfill/sources/semiotics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Semiotic Applications: Advertising, Architecture, Code
 
 ## Overview
+
+Umberto Eco examines how architectural forms can communicate their intended functions [@semiotics-source-09].
 
 Semiotics is not just a theoretical framework — it is an analytical tool applicable to any domain where meaning is produced and interpreted. This guide covers three major applied domains: advertising (the designed manipulation of sign systems for commercial ends), architecture (built space as sign system), and code (programming languages as semiotic objects).
 

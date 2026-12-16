@@ -137,6 +137,8 @@ PRE-FLOAT COMPARISON:
 
 ## Float Process Details
 
+In the float process, a glass ribbon forms on a bath of molten tin. The ribbon then passes through controlled cooling in an annealing lehr [@pilkingtonFloatProcess].
+
 ```
 THE TIN BATH — PHYSICS
 ========================

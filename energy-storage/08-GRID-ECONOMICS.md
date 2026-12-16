@@ -57,6 +57,8 @@ This is the battery equivalent of LCOE (levelized cost of electricity) for gener
 
 ## Levelized Cost of Storage (LCOS)
 
+PNNL expresses LCOS per unit of electricity discharged and adjusts the charging cost for round-trip losses. Its calculation also accounts for capital spending and fixed operation and maintenance costs [@pnnl-lcos-methodology].
+
 ### Formula Deep Dive
 
 ```

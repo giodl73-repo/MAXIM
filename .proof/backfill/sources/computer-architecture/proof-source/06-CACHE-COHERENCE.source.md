@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-CACHE-COHERENCE.md or promote .proof/backfill/sources/computer-architecture/proof-source/06-CACHE-COHERENCE.source.md after review"
 proof_original: "06-CACHE-COHERENCE.md"
+proof_repair_command: "proof backfill 06-CACHE-COHERENCE.md --output-source .proof/backfill/sources/computer-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -100,6 +103,8 @@ The standard cache coherence protocol. Each cache line is in one of four states.
 ---
 
 ## MOESI: Adding the Owned State
+
+In AMD’s description of MOESI, an Owned line holds the latest value and can coexist with Shared copies in other caches. The owner remains responsible for supplying the data while memory may hold an older value [@amd-amd64-system-programming, Cache Coherency].
 
 ```
   MOESI extends MESI with:

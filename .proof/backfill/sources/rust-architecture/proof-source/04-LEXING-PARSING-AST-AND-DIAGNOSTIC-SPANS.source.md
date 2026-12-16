@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-LEXING-PARSING-AST-AND-DIAGNOSTIC-SPANS.md or promote .proof/backfill/sources/rust-architecture/proof-source/04-LEXING-PARSING-AST-AND-DIAGNOSTIC-SPANS.source.md after review"
 proof_original: "04-LEXING-PARSING-AST-AND-DIAGNOSTIC-SPANS.md"
+proof_repair_command: "proof backfill 04-LEXING-PARSING-AST-AND-DIAGNOSTIC-SPANS.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/04-LEXING-PARSING-AST-AND-DIAGNOSTIC-SPANS.md
 canonical_path: rust-architecture/04-LEXING-PARSING-AST-AND-DIAGNOSTIC-SPANS.md
-backsource_ids: [proof-backfill:rust-architecture:04-lexing-parsing-ast-spans]
+backsource_ids: [proof-backfill:rust-architecture:04-lexing-parsing-ast-spans, git-history:rust-architecture:04-lexing-parsing-ast-spans]
 concepts: [lexer, parser, abstract syntax tree, source map, spans, error recovery, token stream]
 root_concepts: [rust parsing]
 index_roles: [guide, root-concept]
@@ -119,6 +122,8 @@ their own compatibility burden.
 ---
 
 ## Two-Stage Lexing and Symbol Interning
+
+The compiler separates low-level tokenization in `rustc_lexer` from the higher-level lexer that supplies tokens to the parser [@rustcParser].
 
 Rustc separates raw lexical recognition from the richer parser token stream.
 `rustc_lexer` identifies low-level token kinds without owning the full compiler

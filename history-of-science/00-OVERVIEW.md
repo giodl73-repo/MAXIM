@@ -197,7 +197,11 @@ Kuhn's **paradigm** = the constellation of shared beliefs, values, exemplary pro
 
 ### The Incommensurability Problem
 
-Kuhn's most controversial claim: paradigms are **incommensurable** — no neutral language exists in which both can be evaluated. The Newtonian "mass" and the relativistic "mass" are different concepts with the same word.
+Kuhn used **incommensurability** to describe difficulties in comparing theories
+when a scientific community's concepts, methods, or standards change. His
+later account focused on terms whose meanings are interdependent and resist
+direct translation. Comparison can still proceed when historians or scientists
+learn how each theory uses its terms. [@sepIncommensurability, §2]
 
 ```
 Ptolemaic astronomer says: "The Sun moves around the Earth"
@@ -210,7 +214,9 @@ Copernican "Earth" = one planet among several
 Same word, different conceptual framework — incommensurable.
 ```
 
-**Consequences**: If incommensurability is real, theory choice involves non-rational elements (values, aesthetics, sociology). Kuhn never said science was irrational — just that paradigm changes are not purely algorithmic.
+**Consequences**: Scientists can weigh shared values such as accuracy and
+scope differently when comparing theories. Those values can guide judgment
+without mechanically determining a decision. [@sepIncommensurability, §2]
 
 ---
 

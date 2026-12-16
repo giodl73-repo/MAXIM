@@ -30,11 +30,20 @@ test('real WASM searches guides under a project prefix', async ({ page }) => {
 
 test('mobile search is usable and has no horizontal overflow', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('/MAXIM/explore/');
+  await page.goto('/MAXIM/');
+  await page.locator('header label[for="__drawer"]').click();
+  await page.locator('.md-nav--primary').getByRole('link', { name: 'Explore', exact: true }).click();
+  await expect(page).toHaveURL(/\/MAXIM\/explore\/$/);
   await expect(page.locator('#submit')).toBeEnabled({ timeout: 90_000 });
   await page.getByRole('button', { name: 'Entropy', exact: true }).click();
   await expect(page.locator('.result').first()).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
+  const target = page.locator('.result h3 a').first();
+  const href = await target.getAttribute('href');
+  expect(new URL(href).pathname).toMatch(/^\/MAXIM\//);
+  await target.click();
+  await expect(page).toHaveURL(href);
+  await expect(page.locator('article h1').first()).toBeVisible();
 });
 
 test('failed index download offers a readable recovery route', async ({ page }) => {

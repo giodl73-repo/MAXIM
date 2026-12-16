@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Terraform configuration declares the intended state of infrastructure that Terraform manages through providers [@computing-source-14].
+
 ```
 The Problem IaC Solves
 =======================

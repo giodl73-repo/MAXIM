@@ -51,6 +51,8 @@ The central claim: language can express what is the case (facts about the world)
 
 ## The Picture Theory of Meaning
 
+In the *Tractatus*, a proposition can represent a possible state of affairs because it shares a logical form with what it depicts [@phillang-sep-wittgenstein].
+
 The core of the Tractatus. A proposition is a picture of a possible state of affairs.
 
 ### How Pictures Work

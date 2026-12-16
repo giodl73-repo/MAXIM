@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Air-source heat pumps transfer heat between a building and the outdoor air. Ductless mini-splits can deliver that heating and cooling without a central duct system [@doe-heat-pump-savings].
+
 A heat pump is a refrigeration system with a reversing valve. In cooling mode it's an
 air conditioner. In heating mode it runs the refrigerant cycle backwards — extracting
 heat from outdoor air and delivering it indoors. The critical insight: you're not

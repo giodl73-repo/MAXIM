@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SQL-CORE.md or promote .proof/backfill/sources/query-languages/proof-source/01-SQL-CORE.source.md after review"
 proof_original: "01-SQL-CORE.md"
+proof_repair_command: "proof backfill 01-SQL-CORE.md --output-source .proof/backfill/sources/query-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -82,6 +85,8 @@ QUERY EXECUTION PIPELINE (what happens after you press F5 / submit the query):
 ---
 
 ## 1. SQL in 2024 vs SQL in 2000
+
+A window function can compute over related rows while retaining an output row for each input row [@ql-postgres-window].
 
 ```
 SQL Server 2000 era (your baseline)          What was added since

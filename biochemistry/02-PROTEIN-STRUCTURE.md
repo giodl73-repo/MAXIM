@@ -73,6 +73,8 @@ fold is the deterministic output of running it.**
 
 ## Level 1: Primary Structure — The Sequence
 
+Primary structure is the order of amino acids in a polypeptide. Secondary structure refers to local patterns such as alpha helices and beta sheets [@openstax-bio2e-3-4-proteins].
+
 The primary structure is the linear order of amino acids, written N-terminus to
 C-terminus (the free amino end to the free carboxyl end). It is held by **peptide
 bonds** — strong covalent bonds, the only covalent bonds in the backbone.

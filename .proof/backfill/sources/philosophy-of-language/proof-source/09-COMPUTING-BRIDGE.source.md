@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-COMPUTING-BRIDGE.md or promote .proof/backfill/sources/philosophy-of-language/proof-source/09-COMPUTING-BRIDGE.source.md after review"
 proof_original: "09-COMPUTING-BRIDGE.md"
+proof_repair_command: "proof backfill 09-COMPUTING-BRIDGE.md --output-source .proof/backfill/sources/philosophy-of-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ Philosophy of language and computer science share a common conceptual infrastruc
 ---
 
 ## The Lambda Calculus Connection
+
+In Montague semantics, lambda abstraction provides a way to express functions that combine with other meanings during semantic composition [@phillang-sep-montague-semantics].
 
 Church's λ-calculus (1936) is the foundation of functional programming, type theory, and Montague's semantic metalanguage. All three use the same underlying formalism.
 

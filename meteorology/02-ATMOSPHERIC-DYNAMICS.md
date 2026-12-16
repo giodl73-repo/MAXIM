@@ -87,6 +87,8 @@ Where: Ω = Earth's rotation rate (7.27×10⁻⁵ rad/s)
 
 ## Geostrophic Balance — The Dominant Synoptic Balance
 
+When the horizontal pressure gradient and Coriolis terms balance, the geostrophic wind runs parallel to the isobars. Near the surface, friction can turn the wind across isobars [@nwsPrevailingWinds].
+
 When PGF and Coriolis exactly balance, the result is **geostrophic flow** — air moves parallel to isobars (not toward low pressure):
 
 ```

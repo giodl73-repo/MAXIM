@@ -62,6 +62,8 @@ coupling.
 
 ## A `cxx` Bridge
 
+CXX generates both sides of shared structs from declarations in its bridge module. The permitted field types still follow CXX's supported type mappings [@cxxSharedTypes].
+
 `cxx` defines a shared, checked bridge language and generates glue for both
 sides. It supports a deliberate subset rather than pretending arbitrary C++ and
 Rust types are layout-compatible.

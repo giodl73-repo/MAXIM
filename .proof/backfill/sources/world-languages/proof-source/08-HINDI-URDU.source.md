@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-HINDI-URDU.md or promote .proof/backfill/sources/world-languages/proof-source/08-HINDI-URDU.source.md after review"
 proof_original: "08-HINDI-URDU.md"
+proof_repair_command: "proof backfill 08-HINDI-URDU.md --output-source .proof/backfill/sources/world-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Hindi–Urdu — Language Reference
 
 ## Profile at a Glance
+
+Standard Hindi is generally written in Devanagari, while Urdu uses a Perso-Arabic script [@world-languages-source-08].
 
 ```
 +--------------------------------------------------------------------+

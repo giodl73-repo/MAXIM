@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Maize was domesticated from teosinte in Mexico. Researchers used microscopic plant remains from the Central Balsas region to document its early cultivation history [@smithsonianMaizeOrigins].
+
 Economic botany is the study of plants used by humans. Before the 20th century, plants were the primary source of materials, medicines, fuels, and dyes. Industrial chemistry replaced many botanical sources, but key commodities (natural rubber, cotton, plant-derived pharmaceuticals, timber) remain irreplaceable or competitively superior to synthetic alternatives.
 
 ```

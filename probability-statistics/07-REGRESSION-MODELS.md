@@ -62,7 +62,12 @@ Regression models the relationship between a response Y and predictors X. The fa
 
 ## Ordinary Least Squares
 
-**Setup**: Y = X beta + epsilon, where X is n x p, epsilon ~ Normal(0, sigma^2 I).
+OLS minimizes the residual sum of squares. Full column rank of the design
+matrix gives a unique coefficient vector. A QR factorization solves the
+full-rank problem without forming the normal equations, which square the
+condition number of the design matrix [@illinoisLeastSquares].
+For the likelihood interpretation below, assume independent Gaussian errors
+with mean zero and common variance.
 
 ```
   OLS estimator: beta_hat = argmin ||Y - X beta||^2

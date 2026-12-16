@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/probability-statistics/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/probability-statistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -100,7 +103,9 @@ This is the most important conceptual fork in the field. Both schools are mathem
 
 ## The Measure-Theoretic Foundation
 
-Before 1933 (Kolmogorov's axiomatization), probability was informal. Kolmogorov grounded it in measure theory — the same framework used for Lebesgue integration.
+Probability had a mathematical literature long before 1933. Kolmogorov's
+axiomatization gave the field the measure-theoretic framework now used to
+define probability spaces [@hajekProbability, §1].
 
 ```
   MEASURE THEORY                    PROBABILITY THEORY

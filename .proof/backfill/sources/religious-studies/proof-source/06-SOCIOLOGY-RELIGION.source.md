@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SOCIOLOGY-RELIGION.md or promote .proof/backfill/sources/religious-studies/proof-source/06-SOCIOLOGY-RELIGION.source.md after review"
 proof_original: "06-SOCIOLOGY-RELIGION.md"
+proof_repair_command: "proof backfill 06-SOCIOLOGY-RELIGION.md --output-source .proof/backfill/sources/religious-studies/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ a different social function and generated different research programs.
 ---
 
 ## Durkheim — The Elementary Forms
+
+Durkheim uses the distinction between sacred and profane to analyze how practices and beliefs unite a moral community [@rs-durkheim-forms].
 
 "Les Formes Elementaires de la Vie Religieuse" (1912) is the foundational text
 of the sociology of religion.

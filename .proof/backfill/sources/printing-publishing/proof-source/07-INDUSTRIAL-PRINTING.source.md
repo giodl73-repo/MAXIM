@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-INDUSTRIAL-PRINTING.md or promote .proof/backfill/sources/printing-publishing/proof-source/07-INDUSTRIAL-PRINTING.source.md after review"
 proof_original: "07-INDUSTRIAL-PRINTING.md"
+proof_repair_command: "proof backfill 07-INDUSTRIAL-PRINTING.md --output-source .proof/backfill/sources/printing-publishing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ ORDERS OF MAGNITUDE:
 ---
 
 ## Koenig Steam Press (1814)
+
+In 1814, *The Times* used Koenig and Bauer’s steam-powered cylinder presses to print its newspaper [@print-smg-koenig].
 
 The first application of steam power to printing — the enabling technology for the penny press and mass newspapers.
 

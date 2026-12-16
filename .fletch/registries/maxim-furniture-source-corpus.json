@@ -4,7 +4,7 @@
   "registry_id": "maxim-furniture-source-corpus",
   "fletches": [
     {
-      "id": "maxim.furniture.source-corpus.pebble",
+      "id": "maxim.furniture.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-furniture-source-corpus",
+          "to": "maxim.furniture.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-source-corpus.json",
             "module": "furniture",
+            "guide": "furniture/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.furniture.wood-joinery.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "furniture",
+            "guide": "furniture/01-WOOD-JOINERY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.furniture.history-styles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "furniture",
+            "guide": "furniture/02-HISTORY-STYLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.furniture.bauhaus-modernism.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "furniture",
+            "guide": "furniture/03-BAUHAUS-MODERNISM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.furniture.eames-engineering.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "furniture",
+            "guide": "furniture/04-EAMES-ENGINEERING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.furniture.scandinavian.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "furniture",
+            "guide": "furniture/05-SCANDINAVIAN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.furniture.materials-modern.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "furniture",
+            "guide": "furniture/06-MATERIALS-MODERN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.furniture.ikea-model.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "furniture",
+            "guide": "furniture/07-IKEA-MODEL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.furniture.ergonomics-seating.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "furniture",
+            "guide": "furniture/08-ERGONOMICS-SEATING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.furniture.contemporary.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "furniture",
+            "guide": "furniture/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "furniture",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.source-corpus.pebble",
+          "to": "maxim.furniture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "furniture",
             "guide": "furniture/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.furniture.overview.pebble",
+      "id": "maxim.furniture.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.overview.view",
+          "to": "maxim.furniture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "furniture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.furniture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-overview.json",
-            "module": "furniture",
+            "guide": "furniture/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-furniture-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.source-corpus.pebble",
+          "to": "maxim.furniture.wood-joinery.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "furniture",
             "guide": "furniture/01-WOOD-JOINERY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.furniture.wood-joinery.pebble",
+      "id": "maxim.furniture.wood-joinery.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.wood-joinery.view",
+          "to": "maxim.furniture.wood-joinery.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "furniture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.furniture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-wood-joinery.json",
-            "module": "furniture",
+            "guide": "furniture/01-WOOD-JOINERY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-furniture-wood-joinery.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.source-corpus.pebble",
+          "to": "maxim.furniture.history-styles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "furniture",
             "guide": "furniture/02-HISTORY-STYLES.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.furniture.history-styles.pebble",
+      "id": "maxim.furniture.history-styles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.history-styles.view",
+          "to": "maxim.furniture.history-styles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "furniture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.furniture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-history-styles.json",
-            "module": "furniture",
+            "guide": "furniture/02-HISTORY-STYLES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-furniture-history-styles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.source-corpus.pebble",
+          "to": "maxim.furniture.bauhaus-modernism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "furniture",
             "guide": "furniture/03-BAUHAUS-MODERNISM.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.furniture.bauhaus-modernism.pebble",
+      "id": "maxim.furniture.bauhaus-modernism.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.bauhaus-modernism.view",
+          "to": "maxim.furniture.bauhaus-modernism.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "furniture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.furniture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-bauhaus-modernism.json",
-            "module": "furniture",
+            "guide": "furniture/03-BAUHAUS-MODERNISM.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-furniture-bauhaus-modernism.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.source-corpus.pebble",
+          "to": "maxim.furniture.eames-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "furniture",
             "guide": "furniture/04-EAMES-ENGINEERING.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.furniture.eames-engineering.pebble",
+      "id": "maxim.furniture.eames-engineering.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.eames-engineering.view",
+          "to": "maxim.furniture.eames-engineering.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "furniture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.furniture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-eames-engineering.json",
-            "module": "furniture",
+            "guide": "furniture/04-EAMES-ENGINEERING.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-furniture-eames-engineering.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.source-corpus.pebble",
+          "to": "maxim.furniture.scandinavian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "furniture",
             "guide": "furniture/05-SCANDINAVIAN.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.furniture.scandinavian.pebble",
+      "id": "maxim.furniture.scandinavian.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.scandinavian.view",
+          "to": "maxim.furniture.scandinavian.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "furniture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.furniture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-scandinavian.json",
-            "module": "furniture",
+            "guide": "furniture/05-SCANDINAVIAN.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-furniture-scandinavian.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.source-corpus.pebble",
+          "to": "maxim.furniture.materials-modern.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "furniture",
             "guide": "furniture/06-MATERIALS-MODERN.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.furniture.materials-modern.pebble",
+      "id": "maxim.furniture.materials-modern.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.materials-modern.view",
+          "to": "maxim.furniture.materials-modern.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "furniture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.furniture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-materials-modern.json",
-            "module": "furniture",
+            "guide": "furniture/06-MATERIALS-MODERN.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-furniture-materials-modern.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.source-corpus.pebble",
+          "to": "maxim.furniture.ikea-model.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "furniture",
             "guide": "furniture/07-IKEA-MODEL.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.furniture.ikea-model.pebble",
+      "id": "maxim.furniture.ikea-model.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.ikea-model.view",
+          "to": "maxim.furniture.ikea-model.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "furniture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.furniture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-ikea-model.json",
-            "module": "furniture",
+            "guide": "furniture/07-IKEA-MODEL.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-furniture-ikea-model.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.source-corpus.pebble",
+          "to": "maxim.furniture.ergonomics-seating.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "furniture",
             "guide": "furniture/08-ERGONOMICS-SEATING.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.furniture.ergonomics-seating.pebble",
+      "id": "maxim.furniture.ergonomics-seating.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.ergonomics-seating.view",
+          "to": "maxim.furniture.ergonomics-seating.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "furniture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.furniture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-ergonomics-seating.json",
-            "module": "furniture",
+            "guide": "furniture/08-ERGONOMICS-SEATING.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-furniture-ergonomics-seating.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.source-corpus.pebble",
+          "to": "maxim.furniture.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "furniture",
             "guide": "furniture/09-CONTEMPORARY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.furniture.contemporary.pebble",
+      "id": "maxim.furniture.contemporary.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.furniture.contemporary.view",
+          "to": "maxim.furniture.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "furniture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.furniture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-furniture-contemporary.json",
-            "module": "furniture",
+            "guide": "furniture/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-furniture-contemporary.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

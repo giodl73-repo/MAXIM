@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-MODEL-THEORY.md or promote .proof/backfill/sources/logic/proof-source/05-MODEL-THEORY.source.md after review"
 proof_original: "05-MODEL-THEORY.md"
+proof_repair_command: "proof backfill 05-MODEL-THEORY.md --output-source .proof/backfill/sources/logic/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -89,6 +92,10 @@ ultraproducts — that have applications across mathematics.
 ---
 
 ## Structures and Theories
+
+An interpretation supplies a domain and meanings for the nonlogical
+symbols. It is a model of a theory when every sentence of the theory
+comes out true in that interpretation [@forallxCalgary, chapters 30–32].
 
 ### Structures (Review)
 

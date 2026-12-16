@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-UNTRANSLATABILITY.md or promote .proof/backfill/sources/translation/proof-source/06-UNTRANSLATABILITY.source.md after review"
 proof_original: "06-UNTRANSLATABILITY.md"
+proof_repair_command: "proof backfill 06-UNTRANSLATABILITY.md --output-source .proof/backfill/sources/translation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Untranslatability and the Limits of Language
 
 ## The Big Picture
+
+Jakobson notes that languages differ in what their grammar requires speakers to specify. Translators may need to make implicit information explicit [@translation-source-06].
 
 ```
 UNTRANSLATABILITY — CONCEPTUAL MAP

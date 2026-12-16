@@ -27,6 +27,8 @@ updated: null
 
 ## Landscape
 
+The quantum-mechanical description of an electron uses an orbital to represent its spatial probability distribution [@ns-os-quantum].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
 │                  ATOMIC STRUCTURE & QUANTUM CHEMISTRY               │

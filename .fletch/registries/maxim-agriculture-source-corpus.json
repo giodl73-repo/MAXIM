@@ -4,7 +4,7 @@
   "registry_id": "maxim-agriculture-source-corpus",
   "fletches": [
     {
-      "id": "maxim.agriculture.source-corpus.pebble",
+      "id": "maxim.agriculture.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-agriculture-source-corpus",
+          "to": "maxim.agriculture.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-source-corpus.json",
             "module": "agriculture",
+            "guide": "agriculture/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.agriculture.soils-fertility.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "agriculture",
+            "guide": "agriculture/01-SOILS-FERTILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.agriculture.crop-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "agriculture",
+            "guide": "agriculture/02-CROP-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.agriculture.irrigation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "agriculture",
+            "guide": "agriculture/03-IRRIGATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.agriculture.mechanization-history.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "agriculture",
+            "guide": "agriculture/04-MECHANIZATION-HISTORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.agriculture.fertilizers-pesticides.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "agriculture",
+            "guide": "agriculture/05-FERTILIZERS-PESTICIDES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.agriculture.green-revolution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "agriculture",
+            "guide": "agriculture/06-GREEN-REVOLUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.agriculture.livestock-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "agriculture",
+            "guide": "agriculture/07-LIVESTOCK-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.agriculture.aquaculture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "agriculture",
+            "guide": "agriculture/08-AQUACULTURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.agriculture.future-agriculture.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "agriculture",
+            "guide": "agriculture/09-FUTURE-AGRICULTURE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "agriculture",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.source-corpus.pebble",
+          "to": "maxim.agriculture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "agriculture",
             "guide": "agriculture/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.agriculture.overview.pebble",
+      "id": "maxim.agriculture.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.overview.view",
+          "to": "maxim.agriculture.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "agriculture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.agriculture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-overview.json",
-            "module": "agriculture",
+            "guide": "agriculture/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-agriculture-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.source-corpus.pebble",
+          "to": "maxim.agriculture.soils-fertility.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "agriculture",
             "guide": "agriculture/01-SOILS-FERTILITY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.agriculture.soils-fertility.pebble",
+      "id": "maxim.agriculture.soils-fertility.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.soils-fertility.view",
+          "to": "maxim.agriculture.soils-fertility.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "agriculture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.agriculture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-soils-fertility.json",
-            "module": "agriculture",
+            "guide": "agriculture/01-SOILS-FERTILITY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-agriculture-soils-fertility.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,12 +590,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.source-corpus.pebble",
+          "to": "maxim.agriculture.crop-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "agriculture",
-            "guide": "agriculture/02-MDCROP-SYSTEMS.md",
+            "guide": "agriculture/02-CROP-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -544,12 +619,12 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "agriculture",
-        "guide": "agriculture/02-MDCROP-SYSTEMS.md",
+        "guide": "agriculture/02-CROP-SYSTEMS.md",
         "publication_state": "partial-source-custody"
       }
     },
     {
-      "id": "maxim.agriculture.crop-systems.pebble",
+      "id": "maxim.agriculture.crop-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.crop-systems.view",
+          "to": "maxim.agriculture.crop-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "agriculture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.agriculture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-crop-systems.json",
-            "module": "agriculture",
+            "guide": "agriculture/02-CROP-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -584,20 +650,21 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-agriculture-crop-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "agriculture",
-        "guide": "agriculture/02-MDCROP-SYSTEMS.md",
+        "guide": "agriculture/02-CROP-SYSTEMS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -607,7 +674,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/agriculture/proof-source/02-MDCROP-SYSTEMS.source.md"
+          "url": ".proof/backfill/sources/agriculture/proof-source/02-CROP-SYSTEMS.source.md"
         }
       ],
       "edges": [
@@ -617,7 +684,7 @@
           "label": "Literal PROOF source for guide view",
           "metadata": {
             "module": "agriculture",
-            "guide": "agriculture/02-MDCROP-SYSTEMS.md",
+            "guide": "agriculture/02-CROP-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -629,7 +696,7 @@
         "container": null,
         "schema": "proof.source.literal_markdown.v1",
         "record_shape": "literal-source",
-        "preferred_local": ".proof/backfill/sources/agriculture/proof-source/02-MDCROP-SYSTEMS.source.md"
+        "preferred_local": ".proof/backfill/sources/agriculture/proof-source/02-CROP-SYSTEMS.source.md"
       },
       "tags": [
         "source-corpus",
@@ -641,7 +708,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "agriculture",
-        "guide": "agriculture/02-MDCROP-SYSTEMS.md",
+        "guide": "agriculture/02-CROP-SYSTEMS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -651,7 +718,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/agriculture/proof-source/02-MDCROP-SYSTEMS.tables.json"
+          "url": ".proof/backfill/sources/agriculture/proof-source/02-CROP-SYSTEMS.tables.json"
         }
       ],
       "edges": [
@@ -661,7 +728,7 @@
           "label": "PROOF markdown table sidecar",
           "metadata": {
             "module": "agriculture",
-            "guide": "agriculture/02-MDCROP-SYSTEMS.md",
+            "guide": "agriculture/02-CROP-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -673,7 +740,7 @@
         "container": null,
         "schema": "proof.backfill.tables.v1",
         "record_shape": "table-sidecar",
-        "preferred_local": ".proof/backfill/sources/agriculture/proof-source/02-MDCROP-SYSTEMS.tables.json"
+        "preferred_local": ".proof/backfill/sources/agriculture/proof-source/02-CROP-SYSTEMS.tables.json"
       },
       "tags": [
         "source-corpus",
@@ -685,7 +752,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "agriculture",
-        "guide": "agriculture/02-MDCROP-SYSTEMS.md",
+        "guide": "agriculture/02-CROP-SYSTEMS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -695,7 +762,7 @@
       "shafts": [
         {
           "kind": "file",
-          "url": ".proof/backfill/sources/agriculture/proof-source/02-MDCROP-SYSTEMS.blocks.json"
+          "url": ".proof/backfill/sources/agriculture/proof-source/02-CROP-SYSTEMS.blocks.json"
         }
       ],
       "edges": [
@@ -705,7 +772,7 @@
           "label": "PROOF structured block sidecar",
           "metadata": {
             "module": "agriculture",
-            "guide": "agriculture/02-MDCROP-SYSTEMS.md",
+            "guide": "agriculture/02-CROP-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -717,7 +784,7 @@
         "container": null,
         "schema": "proof.backfill.blocks.v1",
         "record_shape": "structured-block-sidecar",
-        "preferred_local": ".proof/backfill/sources/agriculture/proof-source/02-MDCROP-SYSTEMS.blocks.json"
+        "preferred_local": ".proof/backfill/sources/agriculture/proof-source/02-CROP-SYSTEMS.blocks.json"
       },
       "tags": [
         "source-corpus",
@@ -729,7 +796,7 @@
       "metadata": {
         "source_repo": "MAXIM",
         "module": "agriculture",
-        "guide": "agriculture/02-MDCROP-SYSTEMS.md",
+        "guide": "agriculture/02-CROP-SYSTEMS.md",
         "publication_state": "partial-source-custody"
       }
     },
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.source-corpus.pebble",
+          "to": "maxim.agriculture.irrigation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "agriculture",
             "guide": "agriculture/03-IRRIGATION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.agriculture.irrigation.pebble",
+      "id": "maxim.agriculture.irrigation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.irrigation.view",
+          "to": "maxim.agriculture.irrigation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "agriculture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.agriculture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-irrigation.json",
-            "module": "agriculture",
+            "guide": "agriculture/03-IRRIGATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-agriculture-irrigation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.source-corpus.pebble",
+          "to": "maxim.agriculture.mechanization-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "agriculture",
             "guide": "agriculture/04-MECHANIZATION-HISTORY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.agriculture.mechanization-history.pebble",
+      "id": "maxim.agriculture.mechanization-history.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.mechanization-history.view",
+          "to": "maxim.agriculture.mechanization-history.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "agriculture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.agriculture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-mechanization-history.json",
-            "module": "agriculture",
+            "guide": "agriculture/04-MECHANIZATION-HISTORY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-agriculture-mechanization-history.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.source-corpus.pebble",
+          "to": "maxim.agriculture.fertilizers-pesticides.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "agriculture",
             "guide": "agriculture/05-FERTILIZERS-PESTICIDES.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.agriculture.fertilizers-pesticides.pebble",
+      "id": "maxim.agriculture.fertilizers-pesticides.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.fertilizers-pesticides.view",
+          "to": "maxim.agriculture.fertilizers-pesticides.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "agriculture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.agriculture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-fertilizers-pesticides.json",
-            "module": "agriculture",
+            "guide": "agriculture/05-FERTILIZERS-PESTICIDES.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-agriculture-fertilizers-pesticides.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.source-corpus.pebble",
+          "to": "maxim.agriculture.green-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "agriculture",
             "guide": "agriculture/06-GREEN-REVOLUTION.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.agriculture.green-revolution.pebble",
+      "id": "maxim.agriculture.green-revolution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.green-revolution.view",
+          "to": "maxim.agriculture.green-revolution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "agriculture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.agriculture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-green-revolution.json",
-            "module": "agriculture",
+            "guide": "agriculture/06-GREEN-REVOLUTION.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-agriculture-green-revolution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.source-corpus.pebble",
+          "to": "maxim.agriculture.livestock-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "agriculture",
             "guide": "agriculture/07-LIVESTOCK-SYSTEMS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.agriculture.livestock-systems.pebble",
+      "id": "maxim.agriculture.livestock-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.livestock-systems.view",
+          "to": "maxim.agriculture.livestock-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "agriculture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.agriculture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-livestock-systems.json",
-            "module": "agriculture",
+            "guide": "agriculture/07-LIVESTOCK-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-agriculture-livestock-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.source-corpus.pebble",
+          "to": "maxim.agriculture.aquaculture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "agriculture",
             "guide": "agriculture/08-AQUACULTURE.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.agriculture.aquaculture.pebble",
+      "id": "maxim.agriculture.aquaculture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.aquaculture.view",
+          "to": "maxim.agriculture.aquaculture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "agriculture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.agriculture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-aquaculture.json",
-            "module": "agriculture",
+            "guide": "agriculture/08-AQUACULTURE.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-agriculture-aquaculture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.source-corpus.pebble",
+          "to": "maxim.agriculture.future-agriculture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "agriculture",
             "guide": "agriculture/09-FUTURE-AGRICULTURE.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.agriculture.future-agriculture.pebble",
+      "id": "maxim.agriculture.future-agriculture.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.agriculture.future-agriculture.view",
+          "to": "maxim.agriculture.future-agriculture.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "agriculture",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.agriculture.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-agriculture-future-agriculture.json",
-            "module": "agriculture",
+            "guide": "agriculture/09-FUTURE-AGRICULTURE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-agriculture-future-agriculture.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

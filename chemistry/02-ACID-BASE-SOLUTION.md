@@ -83,6 +83,8 @@ periodic table of aqueous cations.
 
 ## Weak-Acid Equilibria, Buffers, and Capacity
 
+At fixed volume, buffers with the same weak-acid-to-conjugate-base ratio can have similar pH and different capacities. Increasing both concentrations gives the solution more acid or base to consume an added reagent [@openstaxChemBuffers].
+
 For a weak acid, the working equation is **Henderson-Hasselbalch**:
 
 ```

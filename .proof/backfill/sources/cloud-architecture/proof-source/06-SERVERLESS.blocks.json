@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 174,
+      "line": 176,
       "heading_context": "#### Fan-Out / Fan-In",
       "confidence": "candidate",
       "text": "[Orchestrator] → [Activity1A] → |\n               → [Activity1B] → +→ [Aggregate] → result\n               → [Activity1C] → |\n\n// Process 100 items in parallel, wait for all:\nconst tasks = items.map(item => context.callActivity(\"Process\", item));\nconst results = yield context.Task.all(tasks);\nconst aggregate = results.reduce(...);",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 187,
+      "line": 189,
       "heading_context": "#### Async HTTP API (Long-Running Polling)",
       "confidence": "candidate",
       "text": "POST /start-job\n  → Creates orchestration instance\n  → Returns HTTP 202 with status endpoint URL\n\nGET /status/{instanceId}\n  → Returns: Running / Completed / Failed + output\n  → Caller polls until done\n  → No timeouts: orchestration can run for days/months\n\nUSE: Long-running operations that exceed HTTP timeout\n     Client polls for status (or use webhooks/Event Grid to notify)",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 203,
+      "line": 205,
       "heading_context": "#### Human Interaction (Approval Workflow)",
       "confidence": "candidate",
       "text": "[Orchestrator]\n  → Send approval email (activity)\n  → Wait for external event with timeout:\n       event = yield context.waitForExternalEvent(\"Approved\", timeout=3days)\n  → If event received: continue\n  → If timeout: escalate\n\nEXTERNAL EVENT SENT BY:\n  Approval API endpoint (someone clicks \"Approve\" in email link)\n  → POST /runtime/webhooks/durabletask/instances/{id}/raiseEvent/Approved\n  → Orchestrator resumes\n\nUSE: Approval workflows, human-in-the-loop processes",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "diagram_like",
-      "line": 221,
+      "line": 223,
       "heading_context": "### Durable Functions Internals",
       "confidence": "candidate",
       "text": "HOW DURABLE FUNCTIONS MAINTAINS STATE:\n\nTask Hub = Azure Storage Account:\n  + Orchestration instances table\n  + History table (event log per instance)\n  + Work item queue (pending activities)\n  + Control queue (orchestrator coordination)\n\nREPLAY MECHANISM:\n  Orchestrator function is replayed from scratch on each wakeup\n  Uses event history to \"fast-forward\" past completed activities\n  → Second invocation \"calls\" Activity1 → sees it's complete in history\n    → returns cached result immediately (no actual call)\n  → Continues to next yield\n\nCONSTRAINT: Orchestrator code must be deterministic\n  NO: DateTime.Now, Random, Guid.NewGuid() inside orchestrator\n      (these give different values on replay)\n  YES: context.currentUtcDateTime, context.newGuid()\n  → Side effects (calls to external services, I/O) belong in activities",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 250,
+      "line": 252,
       "heading_context": "## State Management in Stateless Functions",
       "confidence": "candidate",
       "text": "STATE MANAGEMENT PATTERNS\n\nSESSION/USER STATE:\n  Azure Cache for Redis → per-user session data\n  Cosmos DB → user profile, preferences\n  → Look up by user ID on each invocation\n\nDISTRIBUTED LOCKS:\n  Redis SETNX + TTL → lock acquisition/release\n  Azure Blob leases → leader election, distributed lock\n  Use: prevent concurrent processing of same item\n\nIDEMPOTENCY:\n  Store processed message IDs in Redis / Cosmos DB\n  Before processing: check if ID already processed\n  After processing: record ID\n  → Safe to deliver at-least-once, process exactly-once\n\nAGGREGATION STATE (event sourcing):\n  Store events in Cosmos DB / Table Storage\n  Compute aggregate on read (or maintain projection)\n  Event store is the source of truth\n\nDURABLE ENTITIES (new pattern):\n  Stateful \"actors\" managed by Durable Functions\n  Each entity has its own state in Task Hub\n  Operations are serialized (no concurrent calls to same entity)\n  Use: virtual actor model, counters, aggregates",

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-IMPERIALISM.md or promote .proof/backfill/sources/political-history/proof-source/02-IMPERIALISM.source.md after review"
 proof_original: "02-IMPERIALISM.md"
+proof_repair_command: "proof backfill 02-IMPERIALISM.md --output-source .proof/backfill/sources/political-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ IMPERIALISM — THEORETICAL LANDSCAPE
 ---
 
 ## Economic Theories of Imperialism
+
+Hobson argued that unequal income distribution and limited domestic consumption encouraged investors to seek profitable outlets abroad [@phist-hobson-imperialism].
 
 ### Hobson: Finance Capital and Underconsumption
 

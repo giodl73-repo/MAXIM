@@ -21,6 +21,8 @@ updated: null
 
 ## Profile at a Glance
 
+French developed from the varieties of spoken Latin used in Roman Gaul [@world-languages-source-04].
+
 ```
 +--------------------------------------------------------------------+
 | FRENCH (Français)                                                  |

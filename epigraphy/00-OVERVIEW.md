@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A digital edition can distinguish letters visible on the object from text supplied by an editor. EpiDoc represents missing and restored text separately [@epidocGuidelines].
+
 ```
 EPIGRAPHY AND RELATED DISCIPLINES
 ===================================

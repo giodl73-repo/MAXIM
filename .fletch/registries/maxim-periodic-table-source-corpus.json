@@ -4,7 +4,7 @@
   "registry_id": "maxim-periodic-table-source-corpus",
   "fletches": [
     {
-      "id": "maxim.periodic-table.source-corpus.pebble",
+      "id": "maxim.periodic-table.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,122 @@
       ],
       "edges": [
         {
-          "to": "maxim-periodic-table-source-corpus",
+          "to": "maxim.periodic-table.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-source-corpus.json",
             "module": "periodic-table",
+            "guide": "periodic-table/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.hydrogen.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/01-HYDROGEN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.noble-gases.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/02-NOBLE-GASES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.alkali-metals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/03-ALKALI-METALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.alkaline-earth.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/04-ALKALINE-EARTH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.halogens.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/05-HALOGENS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.life-nonmetals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/06-LIFE-NONMETALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.p-block.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/07-P-BLOCK.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.transition-3d.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/08-TRANSITION-3D.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.transition-4d5d.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/09-TRANSITION-4D5D.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.lanthanides.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/10-LANTHANIDES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.periodic-table.actinides.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "periodic-table",
+            "guide": "periodic-table/11-ACTINIDES.md",
             "custody": "partial"
           }
         }
@@ -35,14 +145,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "periodic-table",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +168,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/00-OVERVIEW.md",
@@ -91,7 +202,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.overview.pebble",
+      "id": "maxim.periodic-table.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +212,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.overview.view",
+          "to": "maxim.periodic-table.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-overview.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +228,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +389,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.hydrogen.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/01-HYDROGEN.md",
@@ -320,7 +423,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.hydrogen.pebble",
+      "id": "maxim.periodic-table.hydrogen.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +433,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.hydrogen.view",
+          "to": "maxim.periodic-table.hydrogen.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-hydrogen.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/01-HYDROGEN.md",
             "custody": "partial"
           }
         }
@@ -355,13 +449,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-hydrogen.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +610,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.noble-gases.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/02-NOBLE-GASES.md",
@@ -549,7 +644,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.noble-gases.pebble",
+      "id": "maxim.periodic-table.noble-gases.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +654,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.noble-gases.view",
+          "to": "maxim.periodic-table.noble-gases.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-noble-gases.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/02-NOBLE-GASES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +670,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-noble-gases.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +831,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.alkali-metals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/03-ALKALI-METALS.md",
@@ -778,7 +865,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.alkali-metals.pebble",
+      "id": "maxim.periodic-table.alkali-metals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +875,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.alkali-metals.view",
+          "to": "maxim.periodic-table.alkali-metals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-alkali-metals.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/03-ALKALI-METALS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +891,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-alkali-metals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1052,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.alkaline-earth.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/04-ALKALINE-EARTH.md",
@@ -1007,7 +1086,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.alkaline-earth.pebble",
+      "id": "maxim.periodic-table.alkaline-earth.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1096,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.alkaline-earth.view",
+          "to": "maxim.periodic-table.alkaline-earth.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-alkaline-earth.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/04-ALKALINE-EARTH.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1112,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-alkaline-earth.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1273,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.halogens.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/05-HALOGENS.md",
@@ -1236,7 +1307,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.halogens.pebble",
+      "id": "maxim.periodic-table.halogens.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1317,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.halogens.view",
+          "to": "maxim.periodic-table.halogens.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-halogens.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/05-HALOGENS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1333,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-halogens.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1494,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.life-nonmetals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/06-LIFE-NONMETALS.md",
@@ -1465,7 +1528,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.life-nonmetals.pebble",
+      "id": "maxim.periodic-table.life-nonmetals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1538,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.life-nonmetals.view",
+          "to": "maxim.periodic-table.life-nonmetals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-life-nonmetals.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/06-LIFE-NONMETALS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1554,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-life-nonmetals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1715,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.p-block.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/07-P-BLOCK.md",
@@ -1694,7 +1749,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.p-block.pebble",
+      "id": "maxim.periodic-table.p-block.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1759,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.p-block.view",
+          "to": "maxim.periodic-table.p-block.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-p-block.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/07-P-BLOCK.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1775,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-p-block.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1936,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.transition-3d.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/08-TRANSITION-3D.md",
@@ -1923,7 +1970,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.transition-3d.pebble",
+      "id": "maxim.periodic-table.transition-3d.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1980,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.transition-3d.view",
+          "to": "maxim.periodic-table.transition-3d.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-transition-3d.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/08-TRANSITION-3D.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1996,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-transition-3d.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2157,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.transition-4d5d.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/09-TRANSITION-4D5D.md",
@@ -2152,7 +2191,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.transition-4d5d.pebble",
+      "id": "maxim.periodic-table.transition-4d5d.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2201,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.transition-4d5d.view",
+          "to": "maxim.periodic-table.transition-4d5d.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-transition-4d5d.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/09-TRANSITION-4D5D.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2217,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-transition-4d5d.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2378,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.lanthanides.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/10-LANTHANIDES.md",
@@ -2381,7 +2412,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.lanthanides.pebble",
+      "id": "maxim.periodic-table.lanthanides.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2422,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.lanthanides.view",
+          "to": "maxim.periodic-table.lanthanides.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-lanthanides.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/10-LANTHANIDES.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2438,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-lanthanides.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2576,9 +2599,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.source-corpus.pebble",
+          "to": "maxim.periodic-table.actinides.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "periodic-table",
             "guide": "periodic-table/11-ACTINIDES.md",
@@ -2610,7 +2633,7 @@
       }
     },
     {
-      "id": "maxim.periodic-table.actinides.pebble",
+      "id": "maxim.periodic-table.actinides.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2620,21 +2643,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.periodic-table.actinides.view",
+          "to": "maxim.periodic-table.actinides.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "periodic-table",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.periodic-table.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-periodic-table-actinides.json",
-            "module": "periodic-table",
+            "guide": "periodic-table/11-ACTINIDES.md",
             "custody": "partial"
           }
         }
@@ -2645,13 +2659,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-periodic-table-actinides.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

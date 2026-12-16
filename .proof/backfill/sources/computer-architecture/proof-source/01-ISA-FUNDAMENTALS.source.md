@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ISA-FUNDAMENTALS.md or promote .proof/backfill/sources/computer-architecture/proof-source/01-ISA-FUNDAMENTALS.source.md after review"
 proof_original: "01-ISA-FUNDAMENTALS.md"
+proof_repair_command: "proof backfill 01-ISA-FUNDAMENTALS.md --output-source .proof/backfill/sources/computer-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # ISA Fundamentals: RISC vs CISC
 
 ## What an ISA Is
+
+An ISA specifies behavior visible to software. RV32I, for example, defines the integer register state and makes reads of register `x0` return zero. A processor designer can choose how to implement that rule internally [@riscv-rv32i, Programmers’ Model].
 
 The Instruction Set Architecture is the contract between software and hardware. It specifies:
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-MODULAR-ARITHMETIC.md or promote .proof/backfill/sources/number-theory/proof-source/02-MODULAR-ARITHMETIC.source.md after review"
 proof_original: "02-MODULAR-ARITHMETIC.md"
+proof_repair_command: "proof backfill 02-MODULAR-ARITHMETIC.md --output-source .proof/backfill/sources/number-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -103,6 +106,8 @@ Special case: a·x ≡ 1 (mod n) — the modular inverse
 ---
 
 ## Chinese Remainder Theorem (CRT)
+
+For pairwise coprime moduli, each tuple of residue classes determines exactly one residue class modulo the product [@steinElementaryNumberTheory].
 
 ```
 THEOREM: If n = n₁·n₂·...·nₖ with nᵢ pairwise coprime, then:

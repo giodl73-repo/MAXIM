@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Landsat Collection 2 organizes imagery from successive Landsat missions into a consistently processed archive [@remote-sensing-08].
+
 The EO platform landscape divides cleanly into free/government and commercial tiers, and within each tier by resolution and capability. The 2008 Landsat free data policy — and ESA's matching it with Sentinel in 2014 — transformed the field by enabling global-scale science that was previously cost-prohibitive.
 
 ```

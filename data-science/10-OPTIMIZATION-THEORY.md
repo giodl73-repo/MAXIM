@@ -95,6 +95,8 @@ the stochasticity are new.
 
 ## 1. Convex Analysis — The Foundations
 
+For a differentiable convex function on a convex domain, the first-order Taylor approximation at any point is a global affine lower bound on the function [@boyd-convex-optimization, First-order condition].
+
 **Convex set**: C is convex if ∀ x,y ∈ C, λ ∈ [0,1]: λx + (1-λ)y ∈ C
 
 **Convex function**: f is convex if:

@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Variational problems optimize a functional over admissible curves or
+functions. A first-variation equation identifies candidates. Existence
+of a minimizer and its optimality require additional arguments
+[@liberzonVariationalControl, §§2.3 and 2.6].
+
 Variational calculus asks: among all functions satisfying given constraints, which one
 **extremizes a given functional** (a real number assigned to each function)?
 

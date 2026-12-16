@@ -65,6 +65,8 @@ ERA 5: REGULATORY + FUNCTIONAL (~1990 to present)
 
 ## Prehistoric: First Pigments, First Binders
 
+At Blombos Cave in South Africa, excavators found an ochre-rich mixture prepared and stored in two abalone shells roughly 100,000 years ago. The find provides evidence of deliberate pigment preparation, with the mixture’s intended use uncertain [@henshilwood-blombos-ochre].
+
 ### Blombos Cave (75,000 BCE)
 
 ```

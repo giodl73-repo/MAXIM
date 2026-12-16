@@ -48,6 +48,8 @@ Elements          Method of         Commentary,     Kitab al-      Liber Abaci
 
 ## Euclid of Alexandria (~300 BCE)
 
+Euclid’s *Elements* assembles results in geometry and number theory into thirteen books [@mathbio-euclid].
+
 ### Who He Was
 
 Almost nothing is known about Euclid's life. He worked in Alexandria, probably during

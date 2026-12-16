@@ -54,6 +54,8 @@ triggers.*
 
 ## The Big Picture: Medicine Is a Distributed System of Services
 
+A referral should convey the reason for the request and the information the receiving clinician needs to take over the relevant part of care [@clinical-medicine-source-08].
+
 A single clinician cannot hold the whole of medicine at expert depth, so the
 discipline is **partitioned into services** with defined responsibilities and
 **interfaces** between them. The generalist is a broad, always-on front door and

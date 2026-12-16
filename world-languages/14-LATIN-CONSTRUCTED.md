@@ -21,6 +21,8 @@ updated: null
 
 ## Latin
 
+Ludwik Zamenhof published the first book introducing Esperanto in 1887 [@world-languages-source-14].
+
 ### Profile
 
 ```

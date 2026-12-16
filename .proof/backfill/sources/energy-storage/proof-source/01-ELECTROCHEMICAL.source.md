@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ELECTROCHEMICAL.md or promote .proof/backfill/sources/energy-storage/proof-source/01-ELECTROCHEMICAL.source.md after review"
 proof_original: "01-ELECTROCHEMICAL.md"
+proof_repair_command: "proof backfill 01-ELECTROCHEMICAL.md --output-source .proof/backfill/sources/energy-storage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ TERMINOLOGY:
 ---
 
 ## Thermodynamics: Nernst Equation
+
+The Nernst equation relates the equilibrium cell potential to the standard cell potential and the reaction quotient at the specified temperature [@openstax-nernst].
 
 ### Electrode Potentials
 

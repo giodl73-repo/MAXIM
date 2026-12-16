@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-LAUNCH-VEHICLES.md or promote .proof/backfill/sources/space-exploration/proof-source/03-LAUNCH-VEHICLES.source.md after review"
 proof_original: "03-LAUNCH-VEHICLES.md"
+proof_repair_command: "proof backfill 03-LAUNCH-VEHICLES.md --output-source .proof/backfill/sources/space-exploration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Launch Vehicles: Evolution and Architecture
 
 ## The Big Picture
+
+Saturn V first carried a crew on Apollo 8 and later launched the Apollo missions that landed astronauts on the Moon [@space-exploration-source-03].
 
 A launch vehicle is a rocket system that delivers a payload from Earth's surface to orbit. The architecture choices — staging, propellants, staging ratios, engine count — determine payload capacity, cost, and reliability. The economics have been transformed by reusability.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-POWERSHELL.md or promote .proof/backfill/sources/scripting/proof-source/03-POWERSHELL.source.md after review"
 proof_original: "03-POWERSHELL.md"
+proof_repair_command: "proof backfill 03-POWERSHELL.md --output-source .proof/backfill/sources/scripting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -78,6 +81,8 @@ Scope precedence:
 ---
 
 ## Language Snapshot
+
+PowerShell objects expose properties for data and methods for operations [@scripting-source-03].
 
 | Attribute | Value |
 |-----------|-------|

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-AIR-MASSES-FRONTS.md or promote .proof/backfill/sources/meteorology/proof-source/03-AIR-MASSES-FRONTS.source.md after review"
 proof_original: "03-AIR-MASSES-FRONTS.md"
+proof_repair_command: "proof backfill 03-AIR-MASSES-FRONTS.md --output-source .proof/backfill/sources/meteorology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Air Masses and Fronts — Classification, Frontal Theory, Norwegian Cyclone Model
 
 ## The Big Picture
+
+A cold front marks advancing cooler air replacing warmer air. A warm front marks advancing warmer air replacing cooler air [@nwsFrontGlossary].
 
 An air mass is a large body of air with horizontally uniform temperature and humidity, acquired by sitting over a source region. Fronts are the narrow boundaries between contrasting air masses. The Norwegian cyclone model (Bjerknes et al., 1918–1920) describes how extratropical cyclones develop along the polar front — still the conceptual foundation of synoptic forecasting.
 

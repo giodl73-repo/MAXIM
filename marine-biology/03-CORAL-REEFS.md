@@ -78,6 +78,8 @@ ENERGY FLOW:
 
 ## Coral Biology: The Polyp
 
+Reef-building coral polyps secrete calcium carbonate skeletons that contribute to the reef framework [@marbio-noaa-coral].
+
 A coral "colony" is millions of genetically identical clonal polyps, each a tiny
 animal related to sea anemones.
 

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Contribution margin is sales revenue less variable costs. The remainder first
+covers fixed costs and then contributes to operating profit
+[@openstaxContributionMargin, §3.1].
+
 Cost accounting is the **internal measurement layer** (managerial side, no GAAP/IFRS rules)
 that answers: *what does a unit actually cost, and how does total cost behave as volume
 changes?* Every pricing, make-or-buy, keep-or-drop, and break-even decision rests on

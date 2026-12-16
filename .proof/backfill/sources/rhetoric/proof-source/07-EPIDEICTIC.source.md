@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-EPIDEICTIC.md or promote .proof/backfill/sources/rhetoric/proof-source/07-EPIDEICTIC.source.md after review"
 proof_original: "07-EPIDEICTIC.md"
+proof_repair_command: "proof backfill 07-EPIDEICTIC.md --output-source .proof/backfill/sources/rhetoric/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Epideictic Rhetoric
 
 ## The Big Picture
+
+Aristotle associates epideictic rhetoric with praise and blame [@rhetoric-source-00].
 
 Epideictic rhetoric is the genre of praise and blame — the rhetoric of ceremonies, memorials, commemorations, and celebrations. It was the least studied of the three classical genres (Aristotle devoted less space to it than to deliberative or forensic) but it is the most frequent genre in professional and civic life. Every eulogy, commencement address, award presentation, team celebration, and organizational All-Hands operates in the epideictic mode.
 

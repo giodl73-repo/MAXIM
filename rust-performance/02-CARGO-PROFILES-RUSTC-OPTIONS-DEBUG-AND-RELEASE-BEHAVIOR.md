@@ -44,6 +44,8 @@ The profile name is not itself a performance guarantee.
 
 ## Dev and Release Are Policy Bundles
 
+Cargo's built-in release profile enables optimization and disables overflow checks by default. Override the relevant setting explicitly when the shipped binary needs different behavior [@cargoProfiles].
+
 Cargo's built-in profiles choose different trade-offs. Exact defaults are
 documented by Cargo and can evolve, so inspect effective policy rather than
 memorizing folklore.

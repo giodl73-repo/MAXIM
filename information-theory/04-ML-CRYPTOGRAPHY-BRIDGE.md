@@ -49,6 +49,8 @@ INFORMATION THEORY
 
 ## Information Theory → Machine Learning
 
+With a fixed target distribution, cross-entropy differs from KL divergence by the target’s entropy. Minimizing either over model distributions therefore gives the same objective [@d2l-entropy-cross-entropy].
+
 ### Cross-Entropy Loss = Optimal Code Length
 
 ```

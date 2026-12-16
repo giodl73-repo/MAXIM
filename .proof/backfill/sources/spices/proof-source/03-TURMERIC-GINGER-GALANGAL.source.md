@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-TURMERIC-GINGER-GALANGAL.md or promote .proof/backfill/sources/spices/proof-source/03-TURMERIC-GINGER-GALANGAL.source.md after review"
 proof_original: "03-TURMERIC-GINGER-GALANGAL.md"
+proof_repair_command: "proof backfill 03-TURMERIC-GINGER-GALANGAL.md --output-source .proof/backfill/sources/spices/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Turmeric, Ginger & Galangal — The Zingiberaceae Family
 
 ## The Big Picture
+
+The part of ginger used as a spice is its rhizome, an underground stem [@spices-source-03].
 
 ```
 +------------------------------------------------------------------+

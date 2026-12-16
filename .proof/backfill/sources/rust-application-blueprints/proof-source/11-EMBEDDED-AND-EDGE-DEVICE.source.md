@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-EMBEDDED-AND-EDGE-DEVICE.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/11-EMBEDDED-AND-EDGE-DEVICE.source.md after review"
 proof_original: "11-EMBEDDED-AND-EDGE-DEVICE.md"
+proof_repair_command: "proof backfill 11-EMBEDDED-AND-EDGE-DEVICE.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/11-EMBEDDED-AND-EDGE-DEVICE.md
 canonical_path: rust-application-blueprints/11-EMBEDDED-AND-EDGE-DEVICE.md
-backsource_ids: [proof-backfill:rust-application-blueprints:11-embedded-and-edge-device]
+backsource_ids: [proof-backfill:rust-application-blueprints:11-embedded-and-edge-device, git-history:rust-application-blueprints:11-embedded-and-edge-device]
 concepts: [embedded rust, edge device, no_std, hal, interrupt, firmware update, hardware in loop]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -115,6 +118,8 @@ system uses a polling loop, interrupt-driven executor, RTOS, or async embedded
 runtime is secondary to who owns each peripheral and when preemption can occur.
 
 ## Memory, Time, Power, and Faults
+
+A bare-metal `no_std` build uses `core` without linking `std`. If the application uses heap allocation, establish how the target supplies an allocator and where its memory comes from [@embeddedNoStd].
 
 | Resource | Contract |
 |----------|----------|

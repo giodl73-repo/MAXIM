@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-MEMORY-TECHNIQUES.md or promote .proof/backfill/sources/oral-tradition/proof-source/03-MEMORY-TECHNIQUES.source.md after review"
 proof_original: "03-MEMORY-TECHNIQUES.md"
+proof_repair_command: "proof backfill 03-MEMORY-TECHNIQUES.md --output-source .proof/backfill/sources/oral-tradition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ COGNITIVE CONSEQUENCE DEBATE:
 ---
 
 ## Method of Loci (Memory Palace)
+
+The method of loci associates items with distinct places on a familiar route so that mentally revisiting the route cues recall [@oral-dresler-loci].
 
 ### Origin and Classical Elaboration
 

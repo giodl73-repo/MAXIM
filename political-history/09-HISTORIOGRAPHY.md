@@ -64,6 +64,8 @@ HISTORIOGRAPHY — HOW HISTORIANS KNOW WHAT THEY KNOW
 
 ## The Rankean Tradition
 
+Ranke’s historical practice depended on documentary research and on judgments about which records counted as historical evidence [@muir-ranke-library].
+
 Leopold von Ranke (1795-1886) established professional historiography's methodological foundations:
 
 **Core commitments**:

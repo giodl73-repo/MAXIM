@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-CRYPTOGRAPHY-CONNECTIONS.md or promote .proof/backfill/sources/number-theory/proof-source/10-CRYPTOGRAPHY-CONNECTIONS.source.md after review"
 proof_original: "10-CRYPTOGRAPHY-CONNECTIONS.md"
+proof_repair_command: "proof backfill 10-CRYPTOGRAPHY-CONNECTIONS.md --output-source .proof/backfill/sources/number-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ This file covers the number-theoretic foundations and hardness reductions.
 ---
 
 ## RSA — The Full Picture
+
+PKCS #1 specifies the RSA mathematical primitives separately from encryption schemes such as RSAES-OAEP, which uses a randomized encoding before the public-key operation [@rfc8017Rsa, §§5 and 7.1].
 
 ### Setup and Correctness
 

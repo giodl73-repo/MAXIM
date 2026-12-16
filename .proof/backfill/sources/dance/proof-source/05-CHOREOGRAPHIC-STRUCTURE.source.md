@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CHOREOGRAPHIC-STRUCTURE.md or promote .proof/backfill/sources/dance/proof-source/05-CHOREOGRAPHIC-STRUCTURE.source.md after review"
 proof_original: "05-CHOREOGRAPHIC-STRUCTURE.md"
+proof_repair_command: "proof backfill 05-CHOREOGRAPHIC-STRUCTURE.md --output-source .proof/backfill/sources/dance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ COMPOSITIONAL OPERATIONS on movement material:
 ---
 
 ## The Motif: Basic Unit of Meaning
+
+A choreographic motif is a recognizable action that helps communicate an artistic intention. Repetition makes it recognizable, and changes in time, space, or energy can develop it [@vcaa-choreographic-motif].
 
 A motif is the smallest movement unit that carries identity across a work -- it recurs in recognizable form, even when varied. Its repetition creates memory and expectation in the audience.
 

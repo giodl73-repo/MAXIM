@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/colors/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/colors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -154,6 +157,8 @@ OTHER SPECIES:
 ---
 
 ## Color Science Architecture
+
+Standard colorimetry uses three color-matching functions to convert a spectral distribution into three tristimulus values for a specified observer. Many different spectra can produce the same three values [@nist-cie-color-measurements, Tristimulus Value].
 
 ```
 COLORIMETRY (measurement and specification):

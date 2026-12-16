@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-COLUMBIAN-EXCHANGE.md or promote .proof/backfill/sources/culinary-history/proof-source/04-COLUMBIAN-EXCHANGE.source.md after review"
 proof_original: "04-COLUMBIAN-EXCHANGE.md"
+proof_repair_command: "proof backfill 04-COLUMBIAN-EXCHANGE.md --output-source .proof/backfill/sources/culinary-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ THE COLUMBIAN EXCHANGE: SCALE AND SCOPE
 ---
 
 ## New World → Old World: The Transformations
+
+The movement of American crops after 1492 changed what could be grown and eaten elsewhere. Nunn and Qian distinguish the movement of crops such as potatoes and maize from their gradual adoption in different places [@nunn-qian-columbian].
 
 ### Potato → European Population Explosion
 

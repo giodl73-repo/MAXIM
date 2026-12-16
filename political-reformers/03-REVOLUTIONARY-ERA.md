@@ -63,6 +63,8 @@ updated: null
 
 ## Oliver Cromwell (1599–1658)
 
+Cromwell became Lord Protector in 1653 under the Instrument of Government [@reform-uk-protectorate].
+
 ### What He Did
 
 Cromwell led Parliament's New Model Army against Charles I in the English Civil War (1642–51). His specific contributions:

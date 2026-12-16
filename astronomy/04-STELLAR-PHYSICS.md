@@ -142,6 +142,8 @@ A star in spherical hydrostatic equilibrium is described by four coupled ODEs:
 
 ## 3. The Hertzsprung-Russell Diagram
 
+A stellar evolutionary track on the diagram follows the luminosity and surface temperature of one modeled star as it changes over time. The observed distribution of stars on the diagram contains objects of different masses and ages [@openstaxStellarEvolution].
+
 ### 3.1 Axes and Regions
 
 ```

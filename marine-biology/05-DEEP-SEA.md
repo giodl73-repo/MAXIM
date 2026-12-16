@@ -58,6 +58,8 @@ EXPLORATION BOTTLENECK:
 
 ## Physical Environment: Pressure and Cold
 
+Seawater pressure increases by about one atmosphere for every 10 meters of depth [@marbio-noaa-pressure].
+
 ```
 PRESSURE PHYSICS IN THE DEEP SEA
 ==================================

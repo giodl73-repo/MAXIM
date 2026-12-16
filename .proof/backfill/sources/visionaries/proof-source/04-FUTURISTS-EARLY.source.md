@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-FUTURISTS-EARLY.md or promote .proof/backfill/sources/visionaries/proof-source/04-FUTURISTS-EARLY.source.md after review"
 proof_original: "04-FUTURISTS-EARLY.md"
+proof_repair_command: "proof backfill 04-FUTURISTS-EARLY.md --output-source .proof/backfill/sources/visionaries/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Early Futurists: Wells, Verne, Bellamy, Huxley
 
 ## The Big Picture
+
+Jules Verne published *From the Earth to the Moon* in 1865, using a fictional lunar voyage as the premise for the novel [@visionaries-source-04].
 
 ```
   FICTION AS PREDICTION: THE RECORD

@@ -43,6 +43,8 @@ updated: null
 
 ## Intrinsic Semiconductors
 
+In an intrinsic semiconductor, excitation of an electron into the conduction band leaves a hole in the valence band, so the two carrier concentrations are equal at equilibrium [@mat-os-semiconductors].
+
 At T=0, valence band (VB) fully filled, conduction band (CB) empty.
 At T>0, thermal excitation across the band gap creates electron-hole pairs.
 

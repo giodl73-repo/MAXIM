@@ -21,6 +21,12 @@ updated: null
 
 ## The Big Picture
 
+Fehr and Schmidt model inequity aversion by allowing payoffs to depend
+partly on differences between a person's outcome and others' outcomes.
+It is one way to explain why choices can differ from predictions based
+only on own payoff.
+[@fehrSchmidtFairness1999].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    SOCIAL PREFERENCES LANDSCAPE                             │

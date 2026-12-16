@@ -48,6 +48,8 @@ headers, compiler/linker, ABI, license, advisories, and deployment model.
 
 ## `build.rs` as Executed Code
 
+Cargo compiles and runs a build script before building its package. Cross-compiling code in the script should consult target environment variables because `cfg!` in the script describes the host build [@cargoBuildScripts].
+
 A build script is compiled for the host and runs before the package's target
 units. It communicates with Cargo through stdout directives.
 

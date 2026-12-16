@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Transportation systems move people and freight by multiple modes, including road, rail, air, and water [@transportation-source-00].
+
 Five modes move all people and freight on Earth. Each has distinct physics, economics, and geography. They compete on some corridors and complement on others.
 
 ```

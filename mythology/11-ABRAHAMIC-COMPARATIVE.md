@@ -58,6 +58,8 @@ The Abrahamic traditions (Judaism, Christianity, Islam) are not usually framed a
 
 ## Genesis: Two Creation Accounts
 
+The chapter’s commentary identifies Genesis 2:4 onward as a second creation account, with a focus on the human and the garden [@myth-usccb-genesis].
+
 The book of Genesis contains TWO distinct creation accounts, written at different times and with different theological concerns:
 
 ```

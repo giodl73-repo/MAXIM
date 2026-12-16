@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONTEMPORARY-SCIENCE.md or promote .proof/backfill/sources/history-of-science/proof-source/09-CONTEMPORARY-SCIENCE.source.md after review"
 proof_original: "09-CONTEMPORARY-SCIENCE.md"
+proof_repair_command: "proof backfill 09-CONTEMPORARY-SCIENCE.md --output-source .proof/backfill/sources/history-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Science in the 21st century faces structural problems that have always existed b
 ---
 
 ## Layer 1: The Statistical Foundation of the Problem
+
+The Open Science Collaboration reported 100 replication attempts involving studies from three psychology journals. Its 36% replication significance figure is one outcome measure for that sample and study design [@osc2015Reproducibility].
 
 ### Ioannidis (2005) — The Mathematical Argument
 

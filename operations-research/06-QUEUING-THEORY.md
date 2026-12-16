@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The first three fields in Kendall notation describe the arrival process, service-time distribution, and number of servers [@or-mit-queue].
+
 Queuing theory predicts **waiting** in systems where work arrives randomly and is served at finite rate. Its power is that a few parameters — arrival rate $\lambda$, service rate $\mu$, number of servers $c$ — determine the entire steady-state behavior, and one law (**Little's Law**) holds with *almost no assumptions*. The defining lesson: as utilization $\rho \to 1$, delay does not grow linearly — it **explodes hyperbolically**.
 
 ```

@@ -39,9 +39,10 @@
       "botany/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-botany-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-botany-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-botany-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-botany-source-corpus.mdport.json",
+    "mdport_pack_sections": 155,
     "guide_packs": [
       ".mdport/packs/maxim-botany-overview.mdport.json",
       ".mdport/packs/maxim-botany-plant-cell-physiology.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-botany-plant-defenses.mdport.json",
       ".mdport/packs/maxim-botany-economic-botany.mdport.json"
     ],
+    "guide_pack_sections": {
+      "botany/00-OVERVIEW.md": 10,
+      "botany/01-PLANT-CELL-PHYSIOLOGY.md": 18,
+      "botany/02-ROOTS-SOILS.md": 18,
+      "botany/03-STEMS-WOOD.md": 17,
+      "botany/04-LEAVES-PHOTOSYNTHESIS.md": 16,
+      "botany/05-FLOWERS-REPRODUCTION.md": 12,
+      "botany/06-TREES-FORESTS.md": 16,
+      "botany/07-BIOMES.md": 15,
+      "botany/08-PLANT-DEFENSES.md": 15,
+      "botany/09-ECONOMIC-BOTANY.md": 18
+    },
     "fletch_registry": ".fletch/registries/maxim-botany-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

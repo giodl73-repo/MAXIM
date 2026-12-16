@@ -62,6 +62,8 @@ optimized simultaneously.
 
 ## Scaffolds
 
+In tissue engineering, scaffolds can provide physical support while cells and biological signals contribute to tissue formation [@nibib-tissue-engineering-fact-sheet].
+
 ### Design Principles
 
 ```

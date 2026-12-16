@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-SEMAPHORE.md or promote .proof/backfill/sources/codes/proof-source/03-SEMAPHORE.source.md after review"
 proof_original: "03-SEMAPHORE.md"
+proof_repair_command: "proof backfill 03-SEMAPHORE.md --output-source .proof/backfill/sources/codes/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -189,6 +192,8 @@ End of message Both arms crossed overhead
 ---
 
 ## Chappe Optical Telegraph (1793)
+
+The Musée des Arts et Métiers records that Chappe presented the system to France’s National Convention in 1792 and that the Paris–Lille line was operational in 1794 [@arts-metiers-chappe].
 
 Claude Chappe built the first telecommunications network in history — not electric, but mechanical:
 

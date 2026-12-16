@@ -57,6 +57,8 @@ the two levers — and the second usually matters more.
 
 ## Sleep Modes — The Power/Wake-Time Trade
 
+Zephyr records the minimum time to spend in a power state and the worst-case time needed to exit it as separate properties [@zephyr-power-state].
+
 MCUs offer a ladder of low-power modes. Deeper sleep = lower current but more
 state lost and *longer* to wake. The art is matching the mode to how long you'll
 be idle and what you must remember.

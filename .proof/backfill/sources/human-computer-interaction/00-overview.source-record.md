@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-computer-interaction/00-overview.source-record.md
 canonical_path: .proof/backfill/sources/human-computer-interaction/00-overview.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-computer-interaction:00-overview]
 concepts: [human-computer-interaction, discipline-map, design-evaluate-loop, ownership-boundaries, safety-ethics-contract]
 root_concepts: [human-computer-interaction]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PHOTOTYPESETTING.md or promote .proof/backfill/sources/typography/proof-source/06-PHOTOTYPESETTING.source.md after review"
 proof_original: "06-PHOTOTYPESETTING.md"
+proof_repair_command: "proof backfill 06-PHOTOTYPESETTING.md --output-source .proof/backfill/sources/typography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ DIGITAL FRONT-END (1980s): Transition to PostScript
 ---
 
 ## Generation 1: Mechanical Phototypesetting (1950s)
+
+The Photon used negative images of letters stored on a glass disc. The disc was a reusable source for photographic exposure in place of a supply of cast sorts [@photonDisc].
 
 ### Why Phototypesetting at All?
 

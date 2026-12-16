@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-TIME-SERIES.md or promote .proof/backfill/sources/probability-statistics/proof-source/08-TIME-SERIES.source.md after review"
 proof_original: "08-TIME-SERIES.md"
+proof_repair_command: "proof backfill 08-TIME-SERIES.md --output-source .proof/backfill/sources/probability-statistics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,7 +66,10 @@ Time series analysis handles data where observations are ordered in time and may
 
 ## Stationarity
 
-**Strict stationarity**: The joint distribution of (Y_t, Y_{t+1}, ..., Y_{t+k}) is the same for all t and all k.
+Strict stationarity means that every finite joint distribution is invariant
+under a common shift of its time indices. Weak stationarity concerns only
+the first two moments and requires finite second moments
+[@mitTimeSeries2024, pp. 6–7].
 
 **Weak (covariance) stationarity**:
 

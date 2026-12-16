@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Sound intensity level uses a logarithmic scale. Doubling intensity raises the
+level by about 3 dB when the reference intensity stays fixed
+[@openstaxSoundIntensity, §17.3].
+
 Noise and vibration control is the engineering of unwanted mechanical energy.
 The source-path-receiver model is the universal framework: treat at source, block the path,
 protect the receiver — in that priority order.

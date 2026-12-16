@@ -54,6 +54,8 @@ Greek mythology is the most extensively documented polytheistic tradition in the
 
 ## The Twelve Olympians
 
+In Greek tradition, the major gods were associated with Mount Olympus, and Zeus was their ruler [@myth-met-greek].
+
 The canonical twelve (though lists varied by source and city-state):
 
 ```

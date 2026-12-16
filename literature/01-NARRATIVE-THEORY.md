@@ -57,6 +57,8 @@ Narrative theory (narratology) is the formal study of how stories are structured
 
 ## Layer 1: The Fabula/Syuzhet Distinction
 
+The Russian Formalist distinction separates the events of a story in chronological order from the way a work arranges and presents them [@lit-wiley-fabula].
+
 This is the foundational cut in narrative theory, introduced by the Russian Formalists (Shklovsky, Tomashevsky, Eikhenbaum) in the 1910s–20s.
 
 ```

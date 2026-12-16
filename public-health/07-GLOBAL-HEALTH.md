@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Universal health coverage combines access to needed quality health services with protection against financial hardship [@public-health-source-07].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                      GLOBAL HEALTH GOVERNANCE ECOSYSTEM                     │

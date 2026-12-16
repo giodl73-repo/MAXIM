@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-DISTILLATION.md or promote .proof/backfill/sources/fermentation-spirits/proof-source/03-DISTILLATION.source.md after review"
 proof_original: "03-DISTILLATION.md"
+proof_repair_command: "proof backfill 03-DISTILLATION.md --output-source .proof/backfill/sources/fermentation-spirits/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ updated: null
 ---
 
 ## Vapor-Liquid Equilibrium (VLE)
+
+For a mixture at vapor–liquid equilibrium, the coexisting phases can have different compositions. That difference is what distillation uses to separate components [@chetl-phase-equilibrium].
 
 The physics that makes distillation work.
 

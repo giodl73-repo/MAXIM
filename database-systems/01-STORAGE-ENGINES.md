@@ -152,16 +152,14 @@ clustered on its primary key. This is a real, observable difference between engi
 ```
                          B+TREE (order shown small for clarity)
 
-                              +-------------------+
-                              |    [ 30 | 70 ]    |   <- internal node: keys + child ptrs
-                              +----+----+----+----+
-                            <30 |    |30-70|   |>=70
-                                v         v        v
-                  +----------+      +----------+      +----------+
-                  | [10|20]  |      | [40|55]  |      | [80|95]  |   <- internal
-                  +--+--+--+-+      +--+--+--+-+      +--+--+--+-+
-                     ...                ...               ...
-                  +----+----+----+   leaf level (all keys live here, sorted)
+                    [30, 70]  internal node with separator keys
+                /       |        \
+         k < 30    30 ≤ k < 70     k ≥ 70
+            v           v             v
+        [10, 20]    [40, 55]      [80, 95]  internal nodes
+            ...         ...           ...
+
+   Leaf level (all data keys are stored in sorted order):
    ... <-LEAF[10|15]<->LEAF[20|25]<->LEAF[40|50]<->LEAF[55|60]<->LEAF[80|90]-> ...
             ^------ leaves are LINKED -> a range scan walks the linked list ------^
 ```
@@ -231,6 +229,12 @@ Until then a delete can *increase* space — a real operational gotcha in Cassan
 ---
 
 ## The Amplification Triangle — the universal trade-off
+
+Treat the trade-offs below as properties to measure under a particular
+workload and compaction policy. For example, RocksDB's leveled and universal
+compaction policies balance rewrite cost, read work, and space differently.
+An engine name alone gives no workload-independent amplification factor.
+[@rocksdbCompaction]
 
 Every storage engine pays in three currencies. You cannot minimize all three; you pick a corner.
 

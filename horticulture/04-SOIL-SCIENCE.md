@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Soil texture describes the relative proportions of sand, silt, and clay in the fraction smaller than two millimeters [@nrcs-irrigation-guide-soils].
+
 Soil is a three-phase system — solid (minerals + organic matter), liquid (soil water + dissolved nutrients), and gas (air) — inhabited by a community of organisms. Horticultural practice is fundamentally about managing these phases to optimize plant growth.
 
 ```

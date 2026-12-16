@@ -52,6 +52,8 @@ updated: null
 
 ## Entropy H(X): Axiomatics and Properties
 
+For a finite alphabet, entropy is largest for a uniform distribution. With base-two logarithms, the result is measured in bits [@mit-information-theory-2016].
+
 ### Shannon's Uniqueness Theorem
 
 Shannon (1948): H(X) = -Σ p_i log p_i is the UNIQUE function satisfying continuity, symmetry, expansibility, maximum at uniform, and recursion/additivity (five axioms). Choosing log base 2 gives bits; base e gives nats.

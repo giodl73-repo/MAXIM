@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-METAMORPHIC-ROCKS.md or promote .proof/backfill/sources/geology/proof-source/04-METAMORPHIC-ROCKS.source.md after review"
 proof_original: "04-METAMORPHIC-ROCKS.md"
+proof_repair_command: "proof backfill 04-METAMORPHIC-ROCKS.md --output-source .proof/backfill/sources/geology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -86,6 +89,8 @@ Subduction slab: colder (cold oceanic crust descends fast → ~10°C/km)
 ---
 
 ## Metamorphic Facies — Mineral Assemblage Stability Fields
+
+A metamorphic facies groups assemblages compatible with a range of pressures and temperatures. Rocks with different starting compositions can contain different minerals within the same facies [@bcMetamorphicFacies].
 
 A **facies** = characteristic mineral assemblage that is stable at a specific P-T range. Facies named for their indicator rock type or mineral:
 

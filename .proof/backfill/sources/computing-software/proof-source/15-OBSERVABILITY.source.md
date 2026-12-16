@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-OBSERVABILITY.md or promote .proof/backfill/sources/computing-software/proof-source/15-OBSERVABILITY.source.md after review"
 proof_original: "15-OBSERVABILITY.md"
+proof_repair_command: "proof backfill 15-OBSERVABILITY.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 15 — Observability
 
 ## The Big Picture
+
+OpenTelemetry treats traces, metrics, and logs as different signals that describe a system's activity [@computing-source-15].
 
 ```
 Monitoring vs Observability

@@ -21,6 +21,8 @@ updated: null
 
 ## The Landscape
 
+The periodic table developed through several attempts to organize elements. Mendeleev’s decision to leave gaps made the arrangement a way to predict properties of elements still unknown [@rsc-periodic-table-development].
+
 Chemistry and natural history share a family resemblance: both are about
 cataloging and understanding the diversity of matter and life. The figures here
 range from the classifiers (Linnaeus giving order to biological chaos) through

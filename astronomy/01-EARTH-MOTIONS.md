@@ -111,6 +111,8 @@ Every rotational anomaly traces back to one fact: **Earth is not a sphere**.
 
 ## 3. Axial Precession — The 25,772-Year Great Year
 
+Axial precession describes the changing direction of Earth’s spin axis over roughly 26,000 years. The seasonal cycle relative to perihelion also depends on the orientation of the orbit [@nasaMilankovitch].
+
 ### 3.1 The Torque Mechanism
 
 The Moon and Sun pull harder on the near side of the equatorial bulge than the far side. This differential pull (tidal torque) creates a net torque perpendicular to Earth's angular momentum vector.

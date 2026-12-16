@@ -56,6 +56,8 @@ INTERNATIONAL INSTITUTIONS — THE SYSTEM
 
 ## United Nations System
 
+Articles 24 and 25 assign the Security Council primary responsibility for maintaining international peace and security and establish members' obligation to carry out its decisions in accordance with the Charter [@ir-un-charter].
+
 ### Charter and Structure
 
 The UN Charter (signed June 26, 1945; entered force October 24, 1945) established the fundamental framework. The Charter's drafters deliberately tried to correct the failures of the League of Nations: the League lacked US participation and had no enforcement mechanism.

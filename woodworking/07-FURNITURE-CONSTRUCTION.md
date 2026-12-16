@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A solid-wood tabletop needs an attachment that secures it while allowing seasonal expansion and contraction [@woodworking-source-07].
+
 Furniture construction is applied structural engineering with wood movement as the governing constraint. Every construction method is fundamentally a strategy for accommodating wood movement: either by making the structure rigid enough to resist it (which eventually fails) or by designing for it explicitly (which lasts).
 
 ```

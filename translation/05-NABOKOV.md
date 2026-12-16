@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In his English *Eugene Onegin*, Nabokov prioritized the contextual meaning of the Russian text and provided extensive commentary [@translation-source-05].
+
 ```
 NABOKOV'S TRANSLATION PARADOX
 ════════════════════════════════════════════════════════════════════

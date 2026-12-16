@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-RELIABILITY-SPC.md or promote .proof/backfill/sources/statistics-applied/proof-source/05-RELIABILITY-SPC.source.md after review"
 proof_original: "05-RELIABILITY-SPC.md"
+proof_repair_command: "proof backfill 05-RELIABILITY-SPC.md --output-source .proof/backfill/sources/statistics-applied/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -122,10 +125,16 @@ SOFTWARE NOTE:
 
 ## Weibull Distribution
 
+For the two-parameter Weibull lifetime model, the shape determines whether
+the hazard decreases, stays constant, or increases. A fitted shape is a
+description of the failure-time pattern. Use inspection, operating conditions,
+or other evidence to distinguish possible failure mechanisms.
+[@nistWeibull, §8.1.6.2]
+
 ```
 WEIBULL PDF:
   f(t) = (β/η) × (t/η)^(β−1) × exp(−(t/η)^β)
-  β = shape parameter (determines phase: <1, =1, >1)
+  β = shape parameter (determines hazard trend: <1, =1, >1)
   η = scale parameter (characteristic life = time at which 63.2% have failed)
 
   Verification: F(η) = 1 − exp(−(η/η)^β) = 1 − exp(−1) ≈ 0.632 ✓
@@ -449,7 +458,7 @@ LIMITATIONS:
 
 | Question | Answer |
 |----------|--------|
-| What does Weibull β < 1 indicate? | Infant mortality — decreasing failure rate. Fix: burn-in testing before shipping. β=1: exponential (random failures). β>1: wear-out (increasing failure rate). |
+| What does Weibull β < 1 indicate? | A decreasing fitted hazard. Check whether early defects, population heterogeneity, or another mechanism explains the pattern before choosing an intervention. |
 | What is η in Weibull? | Scale parameter (characteristic life) = time at which 63.2% of units have failed (since F(η) = 1 − e⁻¹ ≈ 0.632 regardless of β). |
 | What is Cpk = 1.33 in practical terms? | 4σ between mean and each spec limit. Defect rate ≈ 64 PPM (if centered). Minimum acceptable for most industrial manufacturing. Below 1.0: process is barely fitting spec. |
 | What does SPC distinguish? | Common cause variation (inherent, stable, do not tamper) vs special cause variation (assignable event → investigate and eliminate). |

@@ -62,6 +62,8 @@ pollutants with ambient standards based on human health) and hazardous air pollu
 
 ## Criteria Pollutants and NAAQS
 
+The National Ambient Air Quality Standards apply to six criteria pollutants. The applicable averaging time depends on the pollutant and the standard [@epa-naaqs-table].
+
 The six criteria pollutants have both primary (health) and secondary (welfare/visibility)
 NAAQS. Standards are reviewed every 5 years under the CAA.
 

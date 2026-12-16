@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PHASE-TRANSFORMATIONS.md or promote .proof/backfill/sources/materials-processing/proof-source/01-PHASE-TRANSFORMATIONS.source.md after review"
 proof_original: "01-PHASE-TRANSFORMATIONS.md"
+proof_repair_command: "proof backfill 01-PHASE-TRANSFORMATIONS.md --output-source .proof/backfill/sources/materials-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ Hardness:   ~200 HV     ~400 HV           ~600–800 HV
 ---
 
 ## The Iron-Carbon System in Detail
+
+Pearlite is a lamellar mixture of ferrite and cementite formed when austenite transforms at the eutectoid composition under sufficiently slow cooling [@mp-doitpoms-steels].
 
 ### Key Temperatures (Equilibrium, 1 atm)
 

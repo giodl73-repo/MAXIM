@@ -25,6 +25,10 @@ updated: null
 
 ## The Big Picture
 
+Homeostasis keeps internal conditions within a workable range.
+Negative feedback counteracts a change, as when rising body temperature
+prompts cooling responses such as sweating [@openstaxBioHomeostasis, Negative Feedback].
+
 ```
 PHYSIOLOGY: How the body's organs work individually and together
             to maintain a stable internal environment (homeostasis)

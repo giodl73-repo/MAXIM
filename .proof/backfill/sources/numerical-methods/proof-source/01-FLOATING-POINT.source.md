@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-FLOATING-POINT.md or promote .proof/backfill/sources/numerical-methods/proof-source/01-FLOATING-POINT.source.md after review"
 proof_original: "01-FLOATING-POINT.md"
+proof_repair_command: "proof backfill 01-FLOATING-POINT.md --output-source .proof/backfill/sources/numerical-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -232,6 +235,8 @@ The most important source of catastrophic accuracy loss:
 ---
 
 ## Backward Error Analysis
+
+When two nearby rounded operands are subtracted, rounding already present in the operands can dominate the small result, even if the subtraction itself is exact [@goldberg1991FloatingPoint].
 
 Backward error analysis (Wilkinson 1960s) is the standard framework for analyzing numerical algorithms:
 

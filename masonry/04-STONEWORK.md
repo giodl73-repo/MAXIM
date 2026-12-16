@@ -56,6 +56,8 @@ STONE MASONRY CLASSIFICATION
 
 ## Ashlar Masonry
 
+Ashlar masonry uses accurately dressed stone blocks, usually with thin and regular joints [@mas-scotland-stone].
+
 Ashlar means stone cut and dressed to specified dimensions. The face is smooth (sawn or tooled), the bed and joints are flat (true plane contact), allowing tight joints and predictable structural behavior.
 
 ```

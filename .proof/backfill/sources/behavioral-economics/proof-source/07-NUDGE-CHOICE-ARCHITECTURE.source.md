@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-NUDGE-CHOICE-ARCHITECTURE.md or promote .proof/backfill/sources/behavioral-economics/proof-source/07-NUDGE-CHOICE-ARCHITECTURE.source.md after review"
 proof_original: "07-NUDGE-CHOICE-ARCHITECTURE.md"
+proof_repair_command: "proof backfill 07-NUDGE-CHOICE-ARCHITECTURE.md --output-source .proof/backfill/sources/behavioral-economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Nudge and Choice Architecture
 
 ## The Big Picture
+
+In the employer plan that Madrian and Shea studied, automatic enrollment
+increased participation and many employees retained the default
+contribution rate and fund allocation.
+[@madrianSheaSuggestion2000].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

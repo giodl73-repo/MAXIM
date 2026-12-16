@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CONTINUUM-MECHANICS.md or promote .proof/backfill/sources/fluid-dynamics/proof-source/01-CONTINUUM-MECHANICS.source.md after review"
 proof_original: "01-CONTINUUM-MECHANICS.md"
+proof_repair_command: "proof backfill 01-CONTINUUM-MECHANICS.md --output-source .proof/backfill/sources/fluid-dynamics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,8 @@ CONTINUUM MECHANICS — STRUCTURE
 ---
 
 ## Eulerian vs Lagrangian Descriptions
+
+The material derivative gives the rate of change seen by a moving fluid parcel. It combines the local change with the change the parcel encounters as it moves through the field [@mit-material-derivative].
 
 **Eulerian** (field-based): Fix a point x in space; observe what passes through.
 **Lagrangian** (particle-based): Follow a specific fluid parcel as it moves.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DISPATCH-TRAIT-OBJECTS-AND-IMPL-TRAIT.md or promote .proof/backfill/sources/rust-language/proof-source/07-DISPATCH-TRAIT-OBJECTS-AND-IMPL-TRAIT.source.md after review"
 proof_original: "07-DISPATCH-TRAIT-OBJECTS-AND-IMPL-TRAIT.md"
+proof_repair_command: "proof backfill 07-DISPATCH-TRAIT-OBJECTS-AND-IMPL-TRAIT.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/07-DISPATCH-TRAIT-OBJECTS-AND-IMPL-TRAIT.md
 canonical_path: rust-language/07-DISPATCH-TRAIT-OBJECTS-AND-IMPL-TRAIT.md
-backsource_ids: [proof-backfill:rust-language:07-dispatch-trait-objects-and-impl-trait]
+backsource_ids: [proof-backfill:rust-language:07-dispatch-trait-objects-and-impl-trait, git-history:rust-language:07-dispatch-trait-objects-and-impl-trait]
 concepts: [monomorphization, static dispatch, dynamic dispatch, trait objects, dyn, object safety, dyn compatibility, impl Trait, RPIT, RPITIT, TAIT]
 root_concepts: [dispatch]
 index_roles: [guide]
@@ -87,6 +90,8 @@ maximal speed — the optimizer sees through the abstraction. This is the defaul
 == `fn f<T: Display>(x: T)`).
 
 ## Dynamic Dispatch: Trait Objects (`dyn`)
+
+A pointer to a trait object carries a pointer to the underlying value and a vtable used for dynamic method dispatch [@rustRefTraitObjects].
 
 A **trait object** `dyn Trait` erases the concrete type and dispatches through
 vtable metadata at runtime. Because the value's size is not known at compile

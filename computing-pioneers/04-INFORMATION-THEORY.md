@@ -56,6 +56,10 @@ INFORMATION THEORY: 1924–1960
 
 ## Claude Shannon (1906–2001)
 
+Shannon's 1948 paper develops a mathematical treatment of communication
+through noiseless and noisy channels. Channel capacity is defined for a
+specified channel model [@shannon1948Communication].
+
 ### Bio Snapshot
 
 MIT undergraduate (electrical engineering + mathematics), MIT master's, Bell Labs 1941–1956, MIT professor 1957–1978. Known for riding unicycles down Bell Labs hallways while juggling. Became a reclusive investor in his later years (early tech stocks). Died of Alzheimer's.
@@ -141,7 +145,8 @@ SOURCE CODING THEOREM (Shannon, 1948)
 CHANNEL CAPACITY — SHANNON-HARTLEY THEOREM
 ============================================
 
-  For a channel with bandwidth B (Hz) and signal-to-noise ratio S/N:
+  For the band-limited additive white Gaussian noise model,
+  with bandwidth B (Hz) and signal-to-noise ratio S/N:
 
   C = B · log₂(1 + S/N)   [bits/second]
 
@@ -151,7 +156,7 @@ CHANNEL CAPACITY — SHANNON-HARTLEY THEOREM
   EXAMPLES:
     Phone line: B = 3400 Hz, SNR ≈ 1000 (30 dB)
     C = 3400 · log₂(1001) ≈ 33,900 bits/second ≈ 34 Kbps
-    (This is why 56K modems were the theoretical ceiling on phone lines)
+    (This estimate depends on the assumed bandwidth and SNR.)
 
     WiFi 802.11n: B = 20 MHz, SNR ≈ 1000
     C = 20×10⁶ · log₂(1001) ≈ 200 Mbps (per stream, theoretical max)

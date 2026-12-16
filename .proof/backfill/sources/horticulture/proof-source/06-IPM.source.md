@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-IPM.md or promote .proof/backfill/sources/horticulture/proof-source/06-IPM.source.md after review"
 proof_original: "06-IPM.md"
+proof_repair_command: "proof backfill 06-IPM.md --output-source .proof/backfill/sources/horticulture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Integrated Pest Management (IPM)
 
 ## The Big Picture
+
+Integrated pest management combines monitoring and identification with prevention and targeted responses suited to the pest and site [@uc-ipm-definition].
 
 IPM is a decision-making framework for pest control that uses ecological principles to minimize economic damage while reducing reliance on chemical controls. The underlying logic is systems thinking: pests exist in ecosystems, and managing those ecosystems is more durable than individual interventions.
 

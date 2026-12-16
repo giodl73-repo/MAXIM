@@ -64,6 +64,8 @@ Finishing:
 
 ## Sintering Theory
 
+In liquid-phase sintering, a liquid coexists with solid particles and can assist densification through particle rearrangement and mass transport [@mp-german-sintering].
+
 ### Driving Force and Mechanisms
 
 ```

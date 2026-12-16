@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-MODERN-DRAMA.md or promote .proof/backfill/sources/theater-performance/proof-source/04-MODERN-DRAMA.source.md after review"
 proof_original: "04-MODERN-DRAMA.md"
+proof_repair_command: "proof backfill 04-MODERN-DRAMA.md --output-source .proof/backfill/sources/theater-performance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Modern Drama
 
 ## The Big Picture
+
+Ibsen's 1879 play *A Doll's House* centers on Nora's struggle for independence within her marriage [@theater-performance-source-04].
 
 Modern drama (roughly 1870–1960) is defined by successive rejections: naturalism rejected romantic melodrama; expressionism rejected naturalism; Brecht rejected Aristotelian empathy; the Absurdists rejected logical plot progression. Each new form is a response to the failure of the previous one to capture "the truth" of human experience in a world after Darwin, Freud, Marx, and two World Wars.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-COMMUNICATION-VISIONARIES.md or promote .proof/backfill/sources/visionaries/proof-source/06-COMMUNICATION-VISIONARIES.source.md after review"
 proof_original: "06-COMMUNICATION-VISIONARIES.md"
+proof_repair_command: "proof backfill 06-COMMUNICATION-VISIONARIES.md --output-source .proof/backfill/sources/visionaries/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Communication Visionaries: McLuhan, Innis, Licklider, Negroponte
 
 ## The Big Picture
+
+In his 1960 paper *Man-Computer Symbiosis*, J. C. R. Licklider proposed close cooperation between people and computers in problem solving [@visionaries-source-06].
 
 ```
   THE INTELLECTUAL LINEAGE: HOW MEDIA SHAPES THOUGHT

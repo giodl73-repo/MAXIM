@@ -89,6 +89,8 @@ laptop.
 
 ## 1. Controlled Experiments for HCI — Strong Cause, Weak Context
 
+The task chosen for a controlled experiment affects both what participants do and how broadly the resulting performance measures can be interpreted [@mackenzie-hci-experiments].
+
 The experiment isolates cause by **manipulating an independent variable** and measuring a
 **dependent variable** while controlling the rest.
 

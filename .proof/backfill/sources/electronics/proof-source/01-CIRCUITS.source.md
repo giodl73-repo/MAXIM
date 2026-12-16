@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-CIRCUITS.md or promote .proof/backfill/sources/electronics/proof-source/01-CIRCUITS.source.md after review"
 proof_original: "01-CIRCUITS.md"
+proof_repair_command: "proof backfill 01-CIRCUITS.md --output-source .proof/backfill/sources/electronics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ CIRCUIT ANALYSIS LANDSCAPE
 ---
 
 ## 1. Kirchhoff's Laws
+
+In lumped circuit analysis, Kirchhoff’s current law balances the currents at a node, and Kirchhoff’s voltage law balances the signed voltages around a loop [@mit-circuits-lecture-notes].
 
 ### KVL — Kirchhoff's Voltage Law
 

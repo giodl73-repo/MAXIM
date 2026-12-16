@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Coriander seeds sold as a spice are botanically dried fruits, while the fresh leaves are used as an herb [@spices-source-07].
+
 ```
 +------------------------------------------------------------------+
 |              THE APIACEAE (CARROT/PARSLEY) FAMILY                |

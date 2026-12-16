@@ -85,6 +85,8 @@ FOR CONSERVATION:
 
 ## IUCN Red List — Extinction Risk Categories
 
+The Red List groups Vulnerable, Endangered, and Critically Endangered as threatened. Data Deficient indicates insufficient evidence to assess extinction risk directly or indirectly [@iucnExtinctionRisk].
+
 ```
 IUCN CATEGORIES (for species assessment):
 

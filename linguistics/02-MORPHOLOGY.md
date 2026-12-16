@@ -49,7 +49,9 @@ Morphology is the study of word structure — how morphemes combine to form word
 
 ## Part I: Morphemes
 
-**Morpheme**: the minimal unit of meaning or grammatical function.
+A morpheme is a minimal pairing of form with meaning or grammatical
+function. Look for a recurring contribution across words when proposing
+a segmentation [@andersonEssentialsLinguistics, §5.1].
 
 ```
 "antidisestablishmentarianism"

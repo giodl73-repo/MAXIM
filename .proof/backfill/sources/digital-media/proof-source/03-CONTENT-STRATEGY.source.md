@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CONTENT-STRATEGY.md or promote .proof/backfill/sources/digital-media/proof-source/03-CONTENT-STRATEGY.source.md after review"
 proof_original: "03-CONTENT-STRATEGY.md"
+proof_repair_command: "proof backfill 03-CONTENT-STRATEGY.md --output-source .proof/backfill/sources/digital-media/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ CONTENT STRATEGY SCOPE
 ---
 
 ## Halvorson's Content Strategy Framework
+
+Halvorson treats content strategy as planning for how useful content is created, published, and governed. The work includes decisions about whether existing content needs revision, continued maintenance, or removal [@halvorson-content-strategy].
 
 Kristina Halvorson's *Content Strategy for the Web* (2008, 2nd ed. 2012) is the foundational text of the discipline:
 

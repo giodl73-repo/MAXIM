@@ -4,7 +4,7 @@
   "registry_id": "maxim-dyeing-fiber-source-corpus",
   "fletches": [
     {
-      "id": "maxim.dyeing-fiber.source-corpus.pebble",
+      "id": "maxim.dyeing-fiber.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-dyeing-fiber-source-corpus",
+          "to": "maxim.dyeing-fiber.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-source-corpus.json",
             "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dyeing-fiber.natural-dye-sources.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/01-NATURAL-DYE-SOURCES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dyeing-fiber.mordanting.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/02-MORDANTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dyeing-fiber.dye-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/03-DYE-CHEMISTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dyeing-fiber.fiber-preparation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/04-FIBER-PREPARATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dyeing-fiber.spinning.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/05-SPINNING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dyeing-fiber.weaving.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/06-WEAVING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dyeing-fiber.historic-traditions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/07-HISTORIC-TRADITIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dyeing-fiber.synthetic-dyes.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/08-SYNTHETIC-DYES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dyeing-fiber.contemporary.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "dyeing-fiber",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
+          "to": "maxim.dyeing-fiber.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dyeing-fiber",
             "guide": "dyeing-fiber/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.dyeing-fiber.overview.pebble",
+      "id": "maxim.dyeing-fiber.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.overview.view",
+          "to": "maxim.dyeing-fiber.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dyeing-fiber",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-overview.json",
-            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dyeing-fiber-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
+          "to": "maxim.dyeing-fiber.natural-dye-sources.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dyeing-fiber",
             "guide": "dyeing-fiber/01-NATURAL-DYE-SOURCES.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.dyeing-fiber.natural-dye-sources.pebble",
+      "id": "maxim.dyeing-fiber.natural-dye-sources.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.natural-dye-sources.view",
+          "to": "maxim.dyeing-fiber.natural-dye-sources.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dyeing-fiber",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-natural-dye-sources.json",
-            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/01-NATURAL-DYE-SOURCES.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dyeing-fiber-natural-dye-sources.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
+          "to": "maxim.dyeing-fiber.mordanting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dyeing-fiber",
             "guide": "dyeing-fiber/02-MORDANTING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.dyeing-fiber.mordanting.pebble",
+      "id": "maxim.dyeing-fiber.mordanting.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.mordanting.view",
+          "to": "maxim.dyeing-fiber.mordanting.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dyeing-fiber",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-mordanting.json",
-            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/02-MORDANTING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dyeing-fiber-mordanting.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
+          "to": "maxim.dyeing-fiber.dye-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dyeing-fiber",
             "guide": "dyeing-fiber/03-DYE-CHEMISTRY.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.dyeing-fiber.dye-chemistry.pebble",
+      "id": "maxim.dyeing-fiber.dye-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.dye-chemistry.view",
+          "to": "maxim.dyeing-fiber.dye-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dyeing-fiber",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-dye-chemistry.json",
-            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/03-DYE-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dyeing-fiber-dye-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
+          "to": "maxim.dyeing-fiber.fiber-preparation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dyeing-fiber",
             "guide": "dyeing-fiber/04-FIBER-PREPARATION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.dyeing-fiber.fiber-preparation.pebble",
+      "id": "maxim.dyeing-fiber.fiber-preparation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.fiber-preparation.view",
+          "to": "maxim.dyeing-fiber.fiber-preparation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dyeing-fiber",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-fiber-preparation.json",
-            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/04-FIBER-PREPARATION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dyeing-fiber-fiber-preparation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
+          "to": "maxim.dyeing-fiber.spinning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dyeing-fiber",
             "guide": "dyeing-fiber/05-SPINNING.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.dyeing-fiber.spinning.pebble",
+      "id": "maxim.dyeing-fiber.spinning.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.spinning.view",
+          "to": "maxim.dyeing-fiber.spinning.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dyeing-fiber",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-spinning.json",
-            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/05-SPINNING.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dyeing-fiber-spinning.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
+          "to": "maxim.dyeing-fiber.weaving.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dyeing-fiber",
             "guide": "dyeing-fiber/06-WEAVING.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.dyeing-fiber.weaving.pebble",
+      "id": "maxim.dyeing-fiber.weaving.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.weaving.view",
+          "to": "maxim.dyeing-fiber.weaving.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dyeing-fiber",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-weaving.json",
-            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/06-WEAVING.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dyeing-fiber-weaving.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
+          "to": "maxim.dyeing-fiber.historic-traditions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dyeing-fiber",
             "guide": "dyeing-fiber/07-HISTORIC-TRADITIONS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.dyeing-fiber.historic-traditions.pebble",
+      "id": "maxim.dyeing-fiber.historic-traditions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.historic-traditions.view",
+          "to": "maxim.dyeing-fiber.historic-traditions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dyeing-fiber",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-historic-traditions.json",
-            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/07-HISTORIC-TRADITIONS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dyeing-fiber-historic-traditions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
+          "to": "maxim.dyeing-fiber.synthetic-dyes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dyeing-fiber",
             "guide": "dyeing-fiber/08-SYNTHETIC-DYES.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.dyeing-fiber.synthetic-dyes.pebble",
+      "id": "maxim.dyeing-fiber.synthetic-dyes.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.synthetic-dyes.view",
+          "to": "maxim.dyeing-fiber.synthetic-dyes.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dyeing-fiber",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-synthetic-dyes.json",
-            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/08-SYNTHETIC-DYES.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dyeing-fiber-synthetic-dyes.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
+          "to": "maxim.dyeing-fiber.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dyeing-fiber",
             "guide": "dyeing-fiber/09-CONTEMPORARY.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.dyeing-fiber.contemporary.pebble",
+      "id": "maxim.dyeing-fiber.contemporary.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dyeing-fiber.contemporary.view",
+          "to": "maxim.dyeing-fiber.contemporary.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dyeing-fiber",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dyeing-fiber.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dyeing-fiber-contemporary.json",
-            "module": "dyeing-fiber",
+            "guide": "dyeing-fiber/09-CONTEMPORARY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dyeing-fiber-contemporary.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

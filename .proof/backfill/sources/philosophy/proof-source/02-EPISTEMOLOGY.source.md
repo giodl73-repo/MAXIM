@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-EPISTEMOLOGY.md or promote .proof/backfill/sources/philosophy/proof-source/02-EPISTEMOLOGY.source.md after review"
 proof_original: "02-EPISTEMOLOGY.md"
+proof_repair_command: "proof backfill 02-EPISTEMOLOGY.md --output-source .proof/backfill/sources/philosophy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ updated: null
 ---
 
 ## Big Picture: Epistemology Landscape
+
+Gettier’s examples challenge the sufficiency of justified true belief for knowledge by showing how a belief can be justified and true through luck [@phil-gettier-knowledge].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

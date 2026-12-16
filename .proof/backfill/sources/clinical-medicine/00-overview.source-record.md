@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/clinical-medicine/00-overview.source-record.md
 canonical_path: .proof/backfill/sources/clinical-medicine/00-overview.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:clinical-medicine:00-overview]
 concepts: [clinical-medicine, clinical-reasoning, care-architecture, competency-frameworks, non-advice-contract]
 root_concepts: [clinical-medicine]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `6` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

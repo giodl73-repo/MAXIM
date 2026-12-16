@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+During a public health emergency, timely information in languages and channels people trust helps them make informed decisions [@public-health-source-09].
+
 Pandemics emerge when a virus from an animal reservoir acquires the ability to
 spread efficiently in a naive human population. The mathematical epidemiology
 framework — built on the basic reproduction number R₀ — predicts transmission

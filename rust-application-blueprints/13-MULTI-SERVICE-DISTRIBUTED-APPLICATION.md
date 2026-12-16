@@ -103,6 +103,8 @@ copies are acceptable only with explicit lag and mutation restrictions.
 
 ## Failure, Consistency, and Coordination
 
+Retries at several layers can multiply requests to an overloaded dependency. Assign responsibility for retries at a specific boundary and check it against the request's end-to-end deadline [@brooker2019retries].
+
 | Mechanism | Use | Constraint |
 |-----------|-----|------------|
 | Deadline | bound end-to-end waiting | propagate remaining budget |

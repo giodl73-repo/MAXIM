@@ -67,6 +67,8 @@ KEY CONTRIBUTORS:
 
 ## Norman's Framework: The Foundation
 
+Users need to see which actions are available and interpret what happens after they act. The execution and evaluation gulfs describe these two parts of the interaction [@nng-two-ux-gulfs].
+
 Don Norman's conceptual framework, introduced in "The Design of Everyday Things," is the vocabulary for all subsequent interaction design work.
 
 ### The Seven Stages of Action

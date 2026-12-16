@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Semiotics studies signs and the systems through which they produce meaning [@semiotics-source-00].
+
 Semiotics is the study of signs and sign systems — how meaning is produced, transmitted, and interpreted. It is broader than linguistics: any systematic process of meaning-making is semiotic. This includes visual design, architecture, film, music, ritual, and — crucially — programming languages, APIs, and user interfaces.
 
 ```

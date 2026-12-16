@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CARE-MAINTENANCE.md or promote .proof/backfill/sources/leatherworking/proof-source/09-CARE-MAINTENANCE.source.md after review"
 proof_original: "09-CARE-MAINTENANCE.md"
+proof_repair_command: "proof backfill 09-CARE-MAINTENANCE.md --output-source .proof/backfill/sources/leatherworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -27,7 +30,7 @@ updated: null
 
 ## The Big Picture
 
-Leather is a protein-based material that responds to its environment over its entire life. The care decisions made after a piece is finished determine whether it lasts 20 years or 200. The fundamental requirements: keep the collagen fibers lubricated (conditioning), prevent mold (dryness and airflow), and protect from surface degradation (cleaning and finishing). A well-cared-for vegetable-tanned piece improves with age; a neglected one deteriorates to the point of no return.
+Leather responds to moisture, light, handling, and storage throughout its life. Care for working goods depends on the tannage, finish, and use. Museum objects call for conservation guidance.
 
 ```
 LEATHER AGING PATHS
@@ -61,6 +64,8 @@ CHROME-TAN LEATHER:
 ---
 
 ## Conditioning — Frequency and Product Selection
+
+For museum objects, the Canadian Conservation Institute generally advises against treating leather with dressings or saddle soap and emphasizes support and careful handling [@leather-cci-care].
 
 ```
 CONDITIONING DECISION MATRIX

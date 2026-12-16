@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SELF-ASSEMBLY.md or promote .proof/backfill/sources/nanotechnology/proof-source/06-SELF-ASSEMBLY.source.md after review"
 proof_original: "06-SELF-ASSEMBLY.md"
+proof_repair_command: "proof backfill 06-SELF-ASSEMBLY.md --output-source .proof/backfill/sources/nanotechnology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Self-Assembly: DNA Origami, Block Copolymers, Colloidal Assembly
 
 ## The Big Picture
+
+In block copolymer blends, microphase separation can produce ordered domains whose shape depends on the polymers and processing conditions [@nanotechnology-source-07].
 
 Self-assembly is the spontaneous organization of components into ordered structures
 driven by thermodynamic forces, without external direction at each step. This is

@@ -49,6 +49,8 @@ production creates a new artifact with different evidence.
 
 ## Artifact Set
 
+`cargo build --locked` fails if Cargo needs to create or update the lockfile. Record the compiler, target, profile, and inputs separately to identify the artifact you produced [@cargoBuildCommand].
+
 | Artifact | Purpose |
 |---|---|
 | Executable/library | runnable product |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MODAL-LOGIC.md or promote .proof/backfill/sources/logic/proof-source/06-MODAL-LOGIC.source.md after review"
 proof_original: "06-MODAL-LOGIC.md"
+proof_repair_command: "proof backfill 06-MODAL-LOGIC.md --output-source .proof/backfill/sources/logic/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -90,6 +93,10 @@ Defined connective:
 ---
 
 ## Kripke Semantics
+
+In the standard relational semantics, a formula is necessary at a
+world when it holds at every world accessible from it. It is possible
+when it holds at some accessible world [@forallxCalgary, chapter 44].
 
 ### Kripke Frames and Models
 

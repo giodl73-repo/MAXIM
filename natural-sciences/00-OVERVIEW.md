@@ -27,6 +27,8 @@ updated: null
 
 ## The Scale Hierarchy
 
+The SI prefixes nano-, micro-, and milli- indicate factors of 10⁻⁹, 10⁻⁶, and 10⁻³, respectively [@ns-nist-prefix].
+
 Everything in natural science is an inquiry at a particular scale.
 Understanding *which scale* determines which tools, approximations, and languages apply.
 

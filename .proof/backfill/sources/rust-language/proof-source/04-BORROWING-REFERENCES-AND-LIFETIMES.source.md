@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BORROWING-REFERENCES-AND-LIFETIMES.md or promote .proof/backfill/sources/rust-language/proof-source/04-BORROWING-REFERENCES-AND-LIFETIMES.source.md after review"
 proof_original: "04-BORROWING-REFERENCES-AND-LIFETIMES.md"
+proof_repair_command: "proof backfill 04-BORROWING-REFERENCES-AND-LIFETIMES.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/04-BORROWING-REFERENCES-AND-LIFETIMES.md
 canonical_path: rust-language/04-BORROWING-REFERENCES-AND-LIFETIMES.md
-backsource_ids: [proof-backfill:rust-language:04-borrowing-references-and-lifetimes]
+backsource_ids: [proof-backfill:rust-language:04-borrowing-references-and-lifetimes, git-history:rust-language:04-borrowing-references-and-lifetimes]
 concepts: [borrowing, shared references, exclusive references, non-lexical lifetimes, lifetime elision, explicit lifetimes, reborrowing, variance]
 root_concepts: [borrowing]
 index_roles: [guide, root-concept]
@@ -56,6 +59,10 @@ lifetimes is bookkeeping to enforce that rule across time.
 ```
 
 ## Shared vs Exclusive Borrows
+
+Shared borrows may coexist. An active exclusive borrow rules out overlapping
+shared or exclusive access to the same place. The borrow can end after the
+reference's last use, before the end of the enclosing block [@rustBookBorrowing, §4.2].
 
 ```rust
 let s = String::from("hello");

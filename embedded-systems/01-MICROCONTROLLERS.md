@@ -99,6 +99,8 @@ most dangerous fact about MCU programming.
 
 ## The ARM Cortex-M Family
 
+The Cortex-M core integrates support for exceptions such as SysTick alongside the interrupts raised by peripherals [@arm-cortex-m-latency].
+
 ARM dominates 32-bit MCUs. The Cortex-M line is the embedded profile (the "M"
 profile of the ARM architecture), distinct from the Cortex-A application
 profile you'd find in a phone. Knowing the rungs of this ladder lets you read

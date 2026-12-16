@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "diagram_like",
-      "line": 247,
+      "line": 249,
       "heading_context": "## Hindley-Milner Inference, Worked",
       "confidence": "candidate",
       "text": "  Step 1 -- fresh vars and constraints for \\x -> x :\n     x : a            (fresh)\n     body x : a\n     so  \\x -> x : a -> a\n\n  Step 2 -- generalize at the `let`:\n     id : forall a. a -> a       (a is not free in the environment -> bind it)\n\n  Step 3 -- use `id id`. INSTANTIATE id twice with fresh vars:\n     left  id : b -> b\n     right id : c -> c\n     application (left right): require (b -> b) = (c -> c)'s argument type\n        unify  b   with  (c -> c)        =>  b := (c -> c)\n        result type:  b  = (c -> c)\n     so  id id : c -> c            (a function, the identity again)\n\n  Generalize:  id id : forall c. c -> c",
@@ -93,7 +93,7 @@
     {
       "id": "block-9",
       "kind": "diagram_like",
-      "line": 272,
+      "line": 274,
       "heading_context": "### Unification — the engine",
       "confidence": "candidate",
       "text": "  unify(t1, t2):\n    if t1, t2 are the same type var          -> ok, no-op\n    if t1 is a var a                          -> bind a := t2  (OCCURS CHECK first!)\n    if t2 is a var a                          -> bind a := t1  (OCCURS CHECK first!)\n    if t1 = f(s1..sn), t2 = f(u1..un)         -> unify si with ui pairwise\n    if constructors differ (Int vs Bool, ->)  -> TYPE ERROR\n\n  OCCURS CHECK:  refusing to bind  a := (a -> a)  would create an infinite\n                 type. The occurs check rejects it -> \"cannot construct\n                 infinite type\" -- the error you see for  \\x -> x x.",
@@ -104,7 +104,7 @@
     {
       "id": "block-10",
       "kind": "diagram_like",
-      "line": 285,
+      "line": 287,
       "heading_context": "### Unification — the engine",
       "confidence": "candidate",
       "text": "  Example unify( (a -> Int),  (Bool -> b) ):\n     match the -> constructor, recurse:\n       unify(a, Bool)  -> a := Bool\n       unify(Int, b)   -> b := Int\n     result substitution: { a := Bool, b := Int }\n     both sides become  Bool -> Int.   Consistent.",
@@ -115,7 +115,7 @@
     {
       "id": "block-11",
       "kind": "diagram_like",
-      "line": 350,
+      "line": 352,
       "heading_context": "## Where the Errors Come From",
       "confidence": "candidate",
       "text": "  Lexical error:    bad character          (guide 01)\n  Syntax error:     ill-formed structure   (guide 02)\n  ----------------------------------------------------------------\n  SEMANTIC errors (this guide):\n     undeclared name             -> name resolution\n     duplicate declaration       -> symbol table insert\n     type mismatch               -> checking / failed unification\n     \"cannot infer type\"         -> ambiguous, under-constrained inference\n     \"cannot construct infinite type\" -> occurs check failure\n     wrong arity / bad overload  -> checking call sites\n     use before initialization   -> a dataflow check (borders on guide 05)",

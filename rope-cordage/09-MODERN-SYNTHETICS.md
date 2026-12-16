@@ -21,6 +21,8 @@ updated: null
 
 ## The High-Performance Landscape
 
+High-modulus polyethylene fibers have much lower elastic elongation than nylon fibers [@rope-cordage-source-09].
+
 High-performance synthetic fibers represent a 10–100× improvement over natural fibers and 5–15× over commodity synthetics. The performance comes from polymer chain orientation: in UHMWPE, crystalline regions of highly oriented molecular chains approach theoretical tensile efficiency. The tradeoffs are UV degradation, thermal sensitivity, or bending fatigue — a different limitation for each fiber family.
 
 ```

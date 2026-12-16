@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ABOLITIONISTS.md or promote .proof/backfill/sources/social-reformers/proof-source/01-ABOLITIONISTS.source.md after review"
 proof_original: "01-ABOLITIONISTS.md"
+proof_repair_command: "proof backfill 01-ABOLITIONISTS.md --output-source .proof/backfill/sources/social-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Abolitionists: Wilberforce, Clarkson, Equiano, Tubman, Douglass, Garrison
 
 ## The Big Picture
+
+Frederick Douglass spoke at abolitionist meetings and published his first autobiography in 1845 [@social-reformers-source-01].
 
 ```
   THE ABOLITION CAMPAIGNS: TWO PATHS, DIFFERENT TIMELINES

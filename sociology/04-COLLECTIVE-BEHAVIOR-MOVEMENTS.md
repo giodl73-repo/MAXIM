@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Resource mobilization theory examines how movements recruit people and acquire resources to pursue their goals [@sociology-source-04].
+
 Collective behavior is **group action outside of institutionalized, routine channels** — from spontaneous crowd behavior to organized social movements. Understanding the conditions under which people act collectively, how movements sustain themselves, and what makes them succeed or fail is central to understanding social change.
 
 ```

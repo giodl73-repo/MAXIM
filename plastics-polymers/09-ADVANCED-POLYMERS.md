@@ -44,6 +44,8 @@ updated: null
 
 ## PEEK (Polyether Ether Ketone)
 
+PEEK is a semicrystalline thermoplastic, and published properties should be tied to a specific grade and test method [@plast-victrex-peek].
+
 The benchmark high-performance thermoplastic. Continuous service to 250°C;
 short-term to 300°C. Can be melt-processed (Tm = 343°C).
 

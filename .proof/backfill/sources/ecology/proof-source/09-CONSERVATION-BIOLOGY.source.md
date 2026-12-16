@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONSERVATION-BIOLOGY.md or promote .proof/backfill/sources/ecology/proof-source/09-CONSERVATION-BIOLOGY.source.md after review"
 proof_original: "09-CONSERVATION-BIOLOGY.md"
+proof_repair_command: "proof backfill 09-CONSERVATION-BIOLOGY.md --output-source .proof/backfill/sources/ecology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -90,6 +93,8 @@ FOR CONSERVATION:
 ---
 
 ## IUCN Red List — Extinction Risk Categories
+
+The Red List groups Vulnerable, Endangered, and Critically Endangered as threatened. Data Deficient indicates insufficient evidence to assess extinction risk directly or indirectly [@iucnExtinctionRisk].
 
 ```
 IUCN CATEGORIES (for species assessment):

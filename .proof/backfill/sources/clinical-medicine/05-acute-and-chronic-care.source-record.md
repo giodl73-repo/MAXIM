@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/clinical-medicine/05-acute-and-chronic-care.source-record.md
 canonical_path: .proof/backfill/sources/clinical-medicine/05-acute-and-chronic-care.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:clinical-medicine:05-acute-and-chronic-care]
 concepts: [acute-care, chronic-care, illness-trajectory, chronic-care-model, triage-prioritization]
 root_concepts: [care-architecture]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `3` markdown tables, `5` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

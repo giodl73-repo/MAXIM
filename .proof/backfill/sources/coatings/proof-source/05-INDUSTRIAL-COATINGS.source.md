@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-INDUSTRIAL-COATINGS.md or promote .proof/backfill/sources/coatings/proof-source/05-INDUSTRIAL-COATINGS.source.md after review"
 proof_original: "05-INDUSTRIAL-COATINGS.md"
+proof_repair_command: "proof backfill 05-INDUSTRIAL-COATINGS.md --output-source .proof/backfill/sources/coatings/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -277,6 +280,8 @@ INDUSTRIAL SURFACE TREATMENT HIERARCHY:
 ---
 
 ## Hot-Dip Galvanizing
+
+In batch hot-dip galvanizing, zinc reacts with iron in the steel to form alloy layers bonded to the substrate. A zinc-rich outer layer typically covers them [@aga-hot-dip-coating].
 
 ```
   PROCESS:

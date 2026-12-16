@@ -38,6 +38,8 @@ updated: null
 
 ## SQL Execution Pipeline & Relational Model Landscape
 
+PostgreSQL’s chapter on queries documents table expressions, select lists, sorting, and limits [@languages-postgres-query].
+
 ```
 QUERY EXECUTION PIPELINE
 ─────────────────────────────────────────────────────────────────────────

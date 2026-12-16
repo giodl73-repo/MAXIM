@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-GUNPOWDER-REVOLUTION.md or promote .proof/backfill/sources/military-history/proof-source/03-GUNPOWDER-REVOLUTION.source.md after review"
 proof_original: "03-GUNPOWDER-REVOLUTION.md"
+proof_repair_command: "proof backfill 03-GUNPOWDER-REVOLUTION.md --output-source .proof/backfill/sources/military-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Gunpowder Revolution: Cannon, Fortification, and the Drill Revolution
 
 ## The Big Picture: Gunpowder's Cascading Effects
+
+In 1539, Henry VIII's government began a program of building artillery forts on England's south coast [@military-history-source-03].
 
 ```
 +------------------------------------------------------------------+

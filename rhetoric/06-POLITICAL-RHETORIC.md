@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In Aristotle’s classification, deliberative rhetoric concerns choices about future action [@rhetoric-source-00].
+
 Political rhetoric is the deliberative genre in practice at scale — the use of language to shape public belief, mobilize constituencies, and exercise or contest power. It encompasses speechwriting craft, framing theory, propaganda analysis, and the mechanics of coded language. The most important modern theoretical contribution is George Lakoff's cognitive framing theory, which explains why political argument often operates through metaphor and association rather than explicit logic.
 
 ```

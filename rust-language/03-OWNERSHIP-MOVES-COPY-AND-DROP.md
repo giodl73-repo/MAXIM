@@ -73,8 +73,9 @@ retains responsibility for the destructor.
 
 ## Copy: The Opt-Out for Plain Data
 
-Types that are cheap to duplicate bit-for-bit implement the `Copy` marker trait.
-For them, `let y = x` *copies* and leaves `x` valid — the C-like behavior.
+For a value whose type implements `Copy`, `let y = x` implicitly copies the
+value and leaves `x` usable. A type can implement `Copy` only if all of its
+components implement it and the type has no `Drop` implementation [@rustStdCopy].
 
 ```rust
 let x = 5;         // i32 is Copy

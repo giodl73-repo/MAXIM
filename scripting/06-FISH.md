@@ -23,6 +23,8 @@ updated: null
 
 ## The Shell Landscape
 
+Fish provides interactive autosuggestions and tab completion as distinct features [@scripting-source-06].
+
 ```
 Shell Space: POSIX Compatibility vs Interactive UX Quality
 

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+A mixed crop–livestock farm illustrates how one activity's by-products can
+become another's inputs: crop residues can feed animals, and manure can
+return nutrients to cropland [@faoMixedCropLivestock].
+
 Agriculture is humanity's single largest transformation of the biosphere — covering ~50% of habitable land, using ~70% of freshwater withdrawals, responsible for ~25% of greenhouse gas emissions, and feeding 8 billion people. It is also the most consequential applied science: the Neolithic revolution enabled civilization; the Green Revolution prevented a Malthusian catastrophe in the 20th century. The next transformation must feed 10 billion by 2050 with a fraction of the environmental footprint.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-NOISE-VIBRATION.md or promote .proof/backfill/sources/acoustics/proof-source/09-NOISE-VIBRATION.source.md after review"
 proof_original: "09-NOISE-VIBRATION.md"
+proof_repair_command: "proof backfill 09-NOISE-VIBRATION.md --output-source .proof/backfill/sources/acoustics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Noise and Vibration — A Layered Guide
 
 ## The Big Picture
+
+Sound intensity level uses a logarithmic scale. Doubling intensity raises the
+level by about 3 dB when the reference intensity stays fixed
+[@openstaxSoundIntensity, §17.3].
 
 Noise and vibration control is the engineering of unwanted mechanical energy.
 The source-path-receiver model is the universal framework: treat at source, block the path,

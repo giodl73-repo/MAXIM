@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BRAUN-RAMS.md or promote .proof/backfill/sources/industrial-design/proof-source/02-BRAUN-RAMS.source.md after review"
 proof_original: "02-BRAUN-RAMS.md"
+proof_repair_command: "proof backfill 02-BRAUN-RAMS.md --output-source .proof/backfill/sources/industrial-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ The Braun-Rams design vocabulary (1955-1995) is the most influential body of ind
 ---
 
 ## Braun: The Company and Its Design Program
+
+MoMA credits both Dieter Rams and Hans Gugelot for the SK 4/10 radio-phonograph, manufactured by Braun in 1956 [@moma-braun-sk4].
 
 ### History
 

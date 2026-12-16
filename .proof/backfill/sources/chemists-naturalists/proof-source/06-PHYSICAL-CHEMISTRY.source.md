@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PHYSICAL-CHEMISTRY.md or promote .proof/backfill/sources/chemists-naturalists/proof-source/06-PHYSICAL-CHEMISTRY.source.md after review"
 proof_original: "06-PHYSICAL-CHEMISTRY.md"
+proof_repair_command: "proof backfill 06-PHYSICAL-CHEMISTRY.md --output-source .proof/backfill/sources/chemists-naturalists/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Physical Chemistry — Van 't Hoff, Arrhenius, Nernst, Lewis, Pauling
 
 ## The Program: Quantitative Laws for Chemical Systems
+
+In his 1901 Nobel lecture, van ’t Hoff related osmotic pressure to chemical equilibrium and discussed the analogy between dilute solutions and gases [@nobel-van-t-hoff-osmotic-pressure].
 
 Physical chemistry emerged ~1880–1920 as the bridge between chemistry and
 physics: thermodynamics applied to solutions, equilibria, and rates; quantum

@@ -231,6 +231,8 @@ WHAT HAPPENS ON DRYING:
 
 ## Critical PVC Concept: Pigment Volume Concentration
 
+Pigment volume concentration expresses pigment as a fraction of the dry coating volume. Changing it can affect gloss and permeability, and properties may change abruptly near the critical concentration for a given pigment–binder combination [@pigment-coating-properties].
+
 ```
   PVC = (Volume of pigment + extenders) / (Total dry film volume)
   CPVC = Critical PVC (the threshold)

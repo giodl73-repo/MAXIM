@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-FRACTURE-MECHANICS.md or promote .proof/backfill/sources/materials-processing/proof-source/05-FRACTURE-MECHANICS.source.md after review"
 proof_original: "05-FRACTURE-MECHANICS.md"
+proof_repair_command: "proof backfill 05-FRACTURE-MECHANICS.md --output-source .proof/backfill/sources/materials-processing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ Answer: real structures ALWAYS have cracks.
 ---
 
 ## Linear Elastic Fracture Mechanics (LEFM)
+
+In linear elastic fracture mechanics, the stress intensity factor characterizes the near-tip stress field for a given loading mode [@mp-nasa-lefm].
 
 ### The Stress Intensity Factor K
 

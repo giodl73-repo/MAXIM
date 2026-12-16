@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-MONGOL-EMPIRE.md or promote .proof/backfill/sources/historical-geography/proof-source/11-MONGOL-EMPIRE.source.md after review"
 proof_original: "11-MONGOL-EMPIRE.md"
+proof_repair_command: "proof backfill 11-MONGOL-EMPIRE.md --output-source .proof/backfill/sources/historical-geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # The Mongol Empire — Unification, Conquest, Divergence
 
 ## The Big Picture
+
+In 1206, the Mongols proclaimed Temujin Chinggis Khan, a name also rendered Genghis Khan [@historical-geography-source-11].
 
 ```
 MONGOL EMPIRE — STEPPE HEARTLAND AND CONQUEST VECTORS

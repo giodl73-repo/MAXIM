@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Rachel Carson's 1962 book *Silent Spring* warned about the ecological effects of indiscriminate insecticide use [@social-reformers-source-07].
+
 ```
   ENVIRONMENTAL REFORM: THREE PHILOSOPHICAL TRADITIONS
   ======================================================

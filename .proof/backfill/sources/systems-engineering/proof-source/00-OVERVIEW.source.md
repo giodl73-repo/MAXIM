@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/systems-engineering/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/systems-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Systems Engineering — Landscape and Taxonomy
 
 ## The Big Picture
+
+NASA's systems engineering handbook groups technical processes into system design, product realization, and crosscutting technical management [@systems-engineering-source-00].
 
 Systems engineering (SE) is the interdisciplinary field that orchestrates the design, integration, and management of complex engineered systems over their entire lifecycle. It exists because no single engineering discipline can own the interactions between disciplines — and those interactions are where systems fail.
 

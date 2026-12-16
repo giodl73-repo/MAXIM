@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-RAIL.md or promote .proof/backfill/sources/transportation/proof-source/01-RAIL.source.md after review"
 proof_original: "01-RAIL.md"
+proof_repair_command: "proof backfill 01-RAIL.md --output-source .proof/backfill/sources/transportation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Rail Systems
 
 ## The Big Picture
+
+Amtrak runs some passenger services on tracks owned by host railroads, including freight railroads [@transportation-source-01].
 
 Rail is the oldest large-scale transportation technology still dominant in its niches. It wins on energy efficiency (steel wheel on steel rail rolling resistance is ~10x lower than rubber on asphalt), capacity (one track lane moves far more people or freight than one road lane), and safety. It loses on flexibility, capital cost, and the chicken-and-egg demand problem.
 

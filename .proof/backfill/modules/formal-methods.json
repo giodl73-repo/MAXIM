@@ -36,9 +36,10 @@
       "formal-methods/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-formal-methods-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-formal-methods-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-formal-methods-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-formal-methods-source-corpus.mdport.json",
+    "mdport_pack_sections": 186,
     "guide_packs": [
       ".mdport/packs/maxim-formal-methods-overview.mdport.json",
       ".mdport/packs/maxim-formal-methods-logic-foundations.mdport.json",
@@ -48,6 +49,15 @@
       ".mdport/packs/maxim-formal-methods-specification.mdport.json",
       ".mdport/packs/maxim-formal-methods-program-analysis.mdport.json"
     ],
+    "guide_pack_sections": {
+      "formal-methods/00-OVERVIEW.md": 19,
+      "formal-methods/01-LOGIC-FOUNDATIONS.md": 34,
+      "formal-methods/02-MODEL-CHECKING.md": 26,
+      "formal-methods/03-THEOREM-PROVING.md": 27,
+      "formal-methods/04-TYPE-THEORY.md": 29,
+      "formal-methods/05-SPECIFICATION.md": 22,
+      "formal-methods/06-PROGRAM-ANALYSIS.md": 29
+    },
     "fletch_registry": ".fletch/registries/maxim-formal-methods-source-corpus.json"
   },
   "source_custody": {
@@ -56,7 +66,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 7 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 7 guides; Git provenance is recorded for 7 guides and pending for 0.",
+      "All 7 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -137,7 +148,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

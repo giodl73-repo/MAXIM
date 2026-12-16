@@ -21,6 +21,8 @@ updated: null
 
 ## The Post-Colonial and Global Turn
 
+Toni Morrison published *Beloved* in 1987 and received the Nobel Prize in Literature in 1993 [@writers-poets-source-09].
+
 The second half of the 20th century sees literary authority distributed globally. The canonical tradition — European, male, modernist — is not rejected but is appropriated, argued with, and transformed by writers from formerly colonized cultures, women, and writers working in English from the outside.
 
 ```

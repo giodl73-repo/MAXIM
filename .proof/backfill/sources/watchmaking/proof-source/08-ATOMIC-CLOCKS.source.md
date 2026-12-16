@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ATOMIC-CLOCKS.md or promote .proof/backfill/sources/watchmaking/proof-source/08-ATOMIC-CLOCKS.source.md after review"
 proof_original: "08-ATOMIC-CLOCKS.md"
+proof_repair_command: "proof backfill 08-ATOMIC-CLOCKS.md --output-source .proof/backfill/sources/watchmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -25,6 +28,8 @@ updated: null
 ---
 # Watchmaking — 08 Atomic Clocks
 ## The Cesium-133 Hyperfine Transition, Timescales, GPS, and Optical Lattice Frontiers
+
+The SI second is defined by fixing the unperturbed cesium-133 ground-state hyperfine transition frequency at exactly 9,192,631,770 hertz [@watchmaking-source-08].
 
 ---
 

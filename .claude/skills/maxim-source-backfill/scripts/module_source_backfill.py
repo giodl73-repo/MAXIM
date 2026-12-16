@@ -650,7 +650,11 @@ been attached.
     write_text(registry_path, json.dumps(registry, indent=2, ensure_ascii=False) + "\n")
 
     if args.validate:
-        run(["cargo", "run", "--manifest-path", args.proof_manifest, "--quiet", "--", "check", *guide_paths])
+        config = module_dir / "proof.toml"
+        if not config.is_file():
+            config = Path("proof.toml")
+        config_args = ["--config", str(config)] if config.is_file() else []
+        run(["cargo", "run", "--manifest-path", args.proof_manifest, "--quiet", "--", "check", *config_args, *guide_paths])
         # Inspect only this module's views — full-library .mdcrop/views is multi-minute
         # and floods logs during incremental backfills.
         # Views use roots like ../../<module>; keep the temp dir at the same depth as
@@ -671,6 +675,8 @@ been attached.
                     "run",
                     "--manifest-path",
                     args.mdcrop_manifest,
+                    "--bin",
+                    "mdcrop",
                     "--quiet",
                     "--",
                     "view",

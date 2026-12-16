@@ -104,6 +104,8 @@ SIGNALS & SYSTEMS LANDSCAPE
 
 ## 3. Convolution
 
+Convolving the input with the impulse response gives the output of a linear time-invariant system. In discrete time the operation is a sum, while in continuous time it is an integral [@mit-signals-convolution].
+
 ### Continuous-Time
 
 ```

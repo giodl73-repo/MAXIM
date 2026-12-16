@@ -45,6 +45,8 @@ build process unless the environment restricts them.
 
 ## Procedural Macros
 
+Procedural macros run during compilation and can access resources available to the compiler, including the filesystem. Include them when reviewing build-time dependencies [@rustRefProcMacros].
+
 A proc-macro package compiles for the host and exports compiler-loaded macro
 entry points.
 

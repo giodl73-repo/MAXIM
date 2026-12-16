@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PLUGIN-AND-EXTENSION-HOST.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/09-PLUGIN-AND-EXTENSION-HOST.source.md after review"
 proof_original: "09-PLUGIN-AND-EXTENSION-HOST.md"
+proof_repair_command: "proof backfill 09-PLUGIN-AND-EXTENSION-HOST.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/09-PLUGIN-AND-EXTENSION-HOST.md
 canonical_path: rust-application-blueprints/09-PLUGIN-AND-EXTENSION-HOST.md
-backsource_ids: [proof-backfill:rust-application-blueprints:09-plugin-and-extension-host]
+backsource_ids: [proof-backfill:rust-application-blueprints:09-plugin-and-extension-host, git-history:rust-application-blueprints:09-plugin-and-extension-host]
 concepts: [plugin host, extension api, abi, capability boundary, process isolation, compatibility matrix]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -97,6 +100,8 @@ durable cross-version contract. Use one coordinated build, a deliberately
 designed C-compatible ABI, a process protocol, or a Wasm boundary.
 
 ## Capability and Lifecycle Contract
+
+A WebAssembly component world declares the interfaces or functions the component imports and exports. Use that declaration to review what the host provides to a plugin and what the host can call [@wasmWit].
 
 ```
 discover candidate

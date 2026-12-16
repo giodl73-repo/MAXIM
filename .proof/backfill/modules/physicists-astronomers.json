@@ -39,9 +39,10 @@
       "physicists-astronomers/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-physicists-astronomers-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-physicists-astronomers-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-physicists-astronomers-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-physicists-astronomers-source-corpus.mdport.json",
+    "mdport_pack_sections": 186,
     "guide_packs": [
       ".mdport/packs/maxim-physicists-astronomers-overview.mdport.json",
       ".mdport/packs/maxim-physicists-astronomers-astronomical-revolution.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-physicists-astronomers-nuclear-particle.mdport.json",
       ".mdport/packs/maxim-physicists-astronomers-modern-cosmology.mdport.json"
     ],
+    "guide_pack_sections": {
+      "physicists-astronomers/00-OVERVIEW.md": 6,
+      "physicists-astronomers/01-ASTRONOMICAL-REVOLUTION.md": 17,
+      "physicists-astronomers/02-CLASSICAL-MECHANICS.md": 20,
+      "physicists-astronomers/03-THERMODYNAMICS-STAT-MECH.md": 20,
+      "physicists-astronomers/04-ELECTROMAGNETISM.md": 20,
+      "physicists-astronomers/05-RELATIVITY.md": 15,
+      "physicists-astronomers/06-QUANTUM-PIONEERS.md": 26,
+      "physicists-astronomers/07-QUANTUM-FIELD-THEORY.md": 16,
+      "physicists-astronomers/08-NUCLEAR-PARTICLE.md": 23,
+      "physicists-astronomers/09-MODERN-COSMOLOGY.md": 23
+    },
     "fletch_registry": ".fletch/registries/maxim-physicists-astronomers-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

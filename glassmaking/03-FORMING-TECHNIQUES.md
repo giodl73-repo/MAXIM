@@ -45,6 +45,8 @@ Pâte de verre     ~Sintering temp      Studio         Small cast objects
 
 ## Glass Blowing — Offhand and Mold
 
+Blown glass starts with an inflated gather on a blowpipe. A mold can constrain the outer form, while free-blown work develops the form without that mold [@cmogBlowing].
+
 ```
 OFFHAND GLASSBLOWING (FREE BLOWN)
 ==================================

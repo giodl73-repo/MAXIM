@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Kepler's second law says that a line from the Sun to an orbiting planet sweeps out equal areas in equal times [@space-exploration-source-01].
+
 Orbital mechanics is the application of Newtonian gravity and classical mechanics to spacecraft trajectories. The Tsiolkovsky rocket equation is the fundamental constraint; Kepler's laws govern orbits; the Hohmann transfer is the minimum-energy path between orbits.
 
 ```

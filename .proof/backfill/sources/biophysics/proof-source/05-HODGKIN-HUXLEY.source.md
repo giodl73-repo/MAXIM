@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-HODGKIN-HUXLEY.md or promote .proof/backfill/sources/biophysics/proof-source/05-HODGKIN-HUXLEY.source.md after review"
 proof_original: "05-HODGKIN-HUXLEY.md"
+proof_repair_command: "proof backfill 05-HODGKIN-HUXLEY.md --output-source .proof/backfill/sources/biophysics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Hodgkin-Huxley Model — Action Potential from Gated Conductances
 
 ## The Big Picture
+
+Hodgkin and Huxley accounted for electrical excitation in the squid axon through time- and voltage-dependent changes in sodium and potassium conductance [@hodgkin-huxley-1952].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

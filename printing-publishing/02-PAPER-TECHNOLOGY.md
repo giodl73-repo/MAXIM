@@ -64,6 +64,8 @@ Bottleneck: trade secrecy, not technical complexity
 
 ## The Papermaking Process
 
+Hand papermaking forms a sheet from fibers suspended in water. A screen collects the fibers as the water drains [@print-gatech-paper].
+
 ```
 TRADITIONAL PAPERMAKING (Cai Lun era through 19th century)
 

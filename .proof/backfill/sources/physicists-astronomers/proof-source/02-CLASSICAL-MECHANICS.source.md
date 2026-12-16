@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CLASSICAL-MECHANICS.md or promote .proof/backfill/sources/physicists-astronomers/proof-source/02-CLASSICAL-MECHANICS.source.md after review"
 proof_original: "02-CLASSICAL-MECHANICS.md"
+proof_repair_command: "proof backfill 02-CLASSICAL-MECHANICS.md --output-source .proof/backfill/sources/physicists-astronomers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ FLOW:
 ---
 
 ## Isaac Newton (1643–1727) — The Physics
+
+Newton set out the laws of motion in the opening of the 1687 Principia. Book III applies the framework to the system of the world [@locNewton1687].
 
 Newton's mathematics is covered in File 03 of mathematicians-logicians.
 Here the focus is his physical contributions and their implications.

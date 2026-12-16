@@ -54,6 +54,8 @@ Every piece of furniture is an answer to the same question: how do we support an
 
 ## The Trade Taxonomy
 
+Flat-pack furniture is designed to be transported in pieces and assembled later. IKEA’s museum traces earlier Swedish examples, including the 1944 Triva series [@ikea-flatpack-history].
+
 Furniture has never been one trade. Historically it was four, each with distinct guild standing and skills:
 
 ```

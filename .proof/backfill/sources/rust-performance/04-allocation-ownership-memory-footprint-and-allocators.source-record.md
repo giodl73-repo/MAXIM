@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-performance/04-allocation-ownership-memory-footprint-and-allocators.source-record.md
 canonical_path: .proof/backfill/sources/rust-performance/04-allocation-ownership-memory-footprint-and-allocators.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-performance:04-allocation-ownership-memory-footprint-and-allocators]
 concepts: [allocation, ownership, memory footprint, allocators, collections, cloning, reference counting]
 root_concepts: [memory performance]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `6` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

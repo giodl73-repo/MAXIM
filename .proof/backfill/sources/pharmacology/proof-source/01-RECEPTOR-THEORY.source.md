@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-RECEPTOR-THEORY.md or promote .proof/backfill/sources/pharmacology/proof-source/01-RECEPTOR-THEORY.source.md after review"
 proof_original: "01-RECEPTOR-THEORY.md"
+proof_repair_command: "proof backfill 01-RECEPTOR-THEORY.md --output-source .proof/backfill/sources/pharmacology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Receptor Theory: Agonists, Antagonists, Affinity
 
 ## The Big Picture
+
+Affinity describes how readily a drug binds a receptor, while intrinsic efficacy describes how strongly the bound drug activates it [@pharmacology-source-01].
 
 Receptor theory is the mathematical and mechanistic framework for how drugs interact with their molecular targets. It predicts drug effect from concentration and provides the language for comparing drugs.
 

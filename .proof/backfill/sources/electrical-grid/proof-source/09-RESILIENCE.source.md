@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-RESILIENCE.md or promote .proof/backfill/sources/electrical-grid/proof-source/09-RESILIENCE.source.md after review"
 proof_original: "09-RESILIENCE.md"
+proof_repair_command: "proof backfill 09-RESILIENCE.md --output-source .proof/backfill/sources/electrical-grid/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -29,6 +32,8 @@ updated: null
 ---
 
 ## The Big Picture: Resilience Layers
+
+After a widespread outage, black start resources can help establish small electrically isolated areas that operators expand as restoration proceeds [@nerc-emerging-large-loads].
 
 ```
 RESILIENCE ARCHITECTURE (defense in depth):

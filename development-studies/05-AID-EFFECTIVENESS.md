@@ -258,6 +258,8 @@ SELF-TARGETING:
 
 ## 6. Aid Modalities
 
+The 2005 Paris Declaration calls for partner countries to lead their development strategies, donors to align with those strategies and coordinate their work, and both sides to account for results [@oecd-paris-aid-effectiveness].
+
 Not all aid is alike:
 
 ```

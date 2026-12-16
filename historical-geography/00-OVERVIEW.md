@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: What a Medieval Map Actually Shows
 
+Susan Reynolds argues that later legal categories can obscure how property and political obligations actually worked in medieval Europe [@historical-geography-source-00].
+
 Modern maps show **states** — sovereign territories with fixed borders, administered uniformly.
 Medieval maps show **claims** — overlapping webs of personal obligation, dynastic accident, and contested right.
 

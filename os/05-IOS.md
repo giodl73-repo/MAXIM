@@ -64,6 +64,8 @@ updated: null
 
 ## 1. iOS Architecture
 
+Third-party iOS apps run in a sandbox that restricts access to other apps’ files and to system resources [@os-apple-sandbox].
+
 ### XNU on iOS: Key Differences from macOS
 
 | Feature | macOS | iOS |

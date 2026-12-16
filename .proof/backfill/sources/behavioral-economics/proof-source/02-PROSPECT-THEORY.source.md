@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PROSPECT-THEORY.md or promote .proof/backfill/sources/behavioral-economics/proof-source/02-PROSPECT-THEORY.source.md after review"
 proof_original: "02-PROSPECT-THEORY.md"
+proof_repair_command: "proof backfill 02-PROSPECT-THEORY.md --output-source .proof/backfill/sources/behavioral-economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Prospect Theory
 
 ## The Big Picture
+
+Prospect theory evaluates gains and losses relative to a reference point
+and uses decision weights to represent the effect of probabilities on
+choices.
+[@kahnemanTverskyProspect1979].
 
 Kahneman & Tversky (1979), "Prospect Theory: An Analysis of Decision under Risk," *Econometrica* 47(2): 263-291.
 

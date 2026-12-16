@@ -48,6 +48,8 @@ Dance science applies exercise physiology, biomechanics, anatomy, nutrition, and
 
 ## Energy Systems: What Powers Dance
 
+A review of physiological studies describes dance as often intermittent, with demand varying across genres, repertoire, class, rehearsal, and performance. That variability matters when interpreting averages or comparing studies [@dance-energy-demand-review].
+
 Dance simultaneously demands aerobic and anaerobic energy across a single performance:
 
 ```

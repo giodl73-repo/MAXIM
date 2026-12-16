@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-COMPLIANCE.md or promote .proof/backfill/sources/security-engineering/proof-source/09-COMPLIANCE.source.md after review"
 proof_original: "09-COMPLIANCE.md"
+proof_repair_command: "proof backfill 09-COMPLIANCE.md --output-source .proof/backfill/sources/security-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Security Compliance: SOC 2, ISO 27001, FedRAMP, GDPR, PCI DSS
 
 ## The Big Picture
+
+ISO/IEC 27001 specifies requirements for an information security management system that addresses an organization's risks [@security-engineering-source-09].
 
 Security compliance frameworks define minimum standards that organizations must meet to operate in regulated markets, handle sensitive data, or sell to certain customers. Understanding the difference between compliance (meeting the standard) and security (actually being hard to compromise) is essential.
 

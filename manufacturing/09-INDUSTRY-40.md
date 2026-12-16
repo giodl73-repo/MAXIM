@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Standardized interfaces and reference models help digital twins exchange information across manufacturing systems [@mfg-nist-twins].
+
 Industry 4.0 is the integration of digital systems with physical manufacturing — creating cyber-physical systems (CPS) where machines, products, and processes generate data, communicate, and adapt autonomously. It's not a single technology but a convergence of multiple enabling layers.
 
 ```

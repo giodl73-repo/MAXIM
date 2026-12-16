@@ -21,6 +21,8 @@ updated: null
 
 ## The Vital Force and Its Death
 
+Wöhler’s preparation of urea in 1828 showed that a substance associated with living organisms could be made from materials then classified as inorganic [@shi-liebig-wohler].
+
 Before 1828, organic compounds (carbon-based compounds from living things) were
 thought to require a special "vital force" — the energy of life — to synthesize
 them. Inorganic chemistry (minerals, salts) obeyed different rules than organic

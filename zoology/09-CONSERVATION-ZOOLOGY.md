@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The IPBES global assessment identified land-use change as the largest direct driver of biodiversity change in terrestrial and freshwater ecosystems [@zoology-source-09].
+
 Conservation zoology applies the full toolkit of zoological science — systematics, ecology, behavioral ecology, physiology, genetics — to the problem of biodiversity loss. The field has undergone a conceptual shift since the 1990s: from species-centered rescue operations to ecosystem-level thinking, from static preservation to dynamic process restoration. The central empirical reality is defaunation: the systematic loss of animal biomass, abundance, and diversity from ecosystems at all scales, with cascading functional consequences that extend far beyond the species lost.
 
 ```

@@ -166,6 +166,8 @@ THE METAFICTIONAL CHAPTER (Vol 2, Chapter 2)
 
 ## The Pulitzer and What It Meant
 
+The Pulitzer Prizes record lists Art Spiegelman’s 1992 award for *Maus* under Special Citations and Awards [@pulitzer-spiegelman].
+
 ```
 1992 PULITZER PRIZE SPECIAL CITATION
   First time a comic received a Pulitzer

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ARCHITECTURAL-ACOUSTICS.md or promote .proof/backfill/sources/acoustics/proof-source/04-ARCHITECTURAL-ACOUSTICS.source.md after review"
 proof_original: "04-ARCHITECTURAL-ACOUSTICS.md"
+proof_repair_command: "proof backfill 04-ARCHITECTURAL-ACOUSTICS.md --output-source .proof/backfill/sources/acoustics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Architectural Acoustics — A Layered Guide
 
 ## The Big Picture
+
+Absorption reduces reflected sound within a room. Isolation concerns how much
+sound is transmitted into an adjacent room. The two address different paths
+that acoustic energy can take [@oregonAcousticsIntro].
 
 Architectural acoustics is the discipline of designing built spaces to achieve specific
 acoustic performance goals — whether for orchestral richness, speech intelligibility,

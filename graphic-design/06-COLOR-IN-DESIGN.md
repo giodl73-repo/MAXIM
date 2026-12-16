@@ -295,6 +295,8 @@ Apple         Depends on era  Original rainbow: inclusivity, creativity
 
 ## Color Contrast and Accessibility
 
+WCAG 2.2 Level AA generally requires text contrast of at least 4.5:1 and permits 3:1 for large text. Its exceptions include logos and incidental text [@w3cWcag22Design, SC 1.4.3].
+
 ```
 WCAG 2.1 CONTRAST REQUIREMENTS
 --------------------------------

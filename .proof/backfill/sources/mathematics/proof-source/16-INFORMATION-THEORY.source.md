@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 16-INFORMATION-THEORY.md or promote .proof/backfill/sources/mathematics/proof-source/16-INFORMATION-THEORY.source.md after review"
 proof_original: "16-INFORMATION-THEORY.md"
+proof_repair_command: "proof backfill 16-INFORMATION-THEORY.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ needed to describe outcomes — rather than semantically. Information is surpris
 ---
 
 ## Shannon Entropy
+
+For a finite discrete distribution, Shannon entropy uses probability-weighted logarithms. Base two gives entropy in bits, and zero-probability terms contribute zero by continuity [@shannon1948Communication].
 
 ### Definition
 

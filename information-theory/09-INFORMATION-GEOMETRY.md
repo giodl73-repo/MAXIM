@@ -49,6 +49,8 @@ The natural notion of distance is KL divergence.
 
 ## 1. Fisher Information Metric
 
+The Fisher information matrix defines a local metric for regular statistical models, expressing how readily nearby parameter values can be distinguished from observations [@nielsen-information-geometry].
+
 The Fisher information matrix measures how fast the likelihood changes as θ changes:
 
 ```

@@ -94,6 +94,11 @@ Epigenetics = feature flags + runtime configuration layered over source code
 
 ## Mendelian Genetics
 
+The law of segregation explains how the two alleles of a gene separate
+during gamete formation. Independent assortment applies to unlinked
+genes. Genes that are close together on the same chromosome often
+travel together through meiosis [@openstaxBioInheritance, Independent Assortment].
+
 ```
 MENDEL'S LAWS (rediscovered 1900; pea experiments 1856-1863)
 

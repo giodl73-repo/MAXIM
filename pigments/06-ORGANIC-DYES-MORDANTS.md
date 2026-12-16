@@ -52,6 +52,8 @@ updated: null
 
 ## Indigo — The Blue That Ran the World
 
+Indigotin is the main blue colorant in natural indigo [@mfa-indigo].
+
 ### The Indigo Molecule
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: Cooking as Technology
 
+Written recipes provide one kind of evidence about past cooking. Yale’s Babylonian collection preserves clay tablets with recipes that researchers can translate and compare with modern reconstructions [@yale-babylonian-food].
+
 Food technology is humanity's oldest engineering discipline. Every major threshold in civilization correlates with a food technology leap.
 
 ```

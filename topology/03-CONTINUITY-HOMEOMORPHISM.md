@@ -71,6 +71,8 @@ PASTING LEMMA: If X = A∪B with A,B closed, and f: A→Y, g: B→Y continuous w
 
 ## Homeomorphisms
 
+A continuous bijection has a continuous inverse when its domain is compact and its codomain is Hausdorff [@leinsterGeneralTopology, Lemma B6.7].
+
 ```
 DEFINITION: f: X → Y is a homeomorphism if:
   1. f is bijective.

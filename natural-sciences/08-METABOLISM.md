@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+Glycolysis takes place in the cytosol and converts one glucose molecule into two pyruvate molecules [@openstax-bio2e-7-2-glycolysis].
+
 ```
 FUEL INPUTS
   Glucose ──────────────────────────────────────────┐

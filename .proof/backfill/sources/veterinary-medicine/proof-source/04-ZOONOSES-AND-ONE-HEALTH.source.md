@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ZOONOSES-AND-ONE-HEALTH.md or promote .proof/backfill/sources/veterinary-medicine/proof-source/04-ZOONOSES-AND-ONE-HEALTH.source.md after review"
 proof_original: "04-ZOONOSES-AND-ONE-HEALTH.md"
+proof_repair_command: "proof backfill 04-ZOONOSES-AND-ONE-HEALTH.md --output-source .proof/backfill/sources/veterinary-medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ This file connects `03-INFECTIOUS-DISEASE.md` (the agents), `disease/` and `publ
 ---
 
 ## The Quantitative Backbone
+
+One Health recognizes the connections among the health of people, animals, and their shared environment [@veterinary-medicine-source-04].
 
 Two figures anchor the field:
 

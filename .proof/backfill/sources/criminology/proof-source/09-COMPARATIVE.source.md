@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-COMPARATIVE.md or promote .proof/backfill/sources/criminology/proof-source/09-COMPARATIVE.source.md after review"
 proof_original: "09-COMPARATIVE.md"
+proof_repair_command: "proof backfill 09-COMPARATIVE.md --output-source .proof/backfill/sources/criminology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ Comparative criminology examines crime and justice across nations to separate un
 ---
 
 ## Incarceration Rates in Comparative Perspective
+
+Prison population totals and rates answer different questions. World Prison Brief reports both absolute counts and rates per 100,000 people in the national population [@world-prison-brief-about].
 
 ```
   PRISON RATES PER 100,000 POPULATION (approx. 2022-2023)

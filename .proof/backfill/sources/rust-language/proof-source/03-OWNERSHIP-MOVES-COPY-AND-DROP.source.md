@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-OWNERSHIP-MOVES-COPY-AND-DROP.md or promote .proof/backfill/sources/rust-language/proof-source/03-OWNERSHIP-MOVES-COPY-AND-DROP.source.md after review"
 proof_original: "03-OWNERSHIP-MOVES-COPY-AND-DROP.md"
+proof_repair_command: "proof backfill 03-OWNERSHIP-MOVES-COPY-AND-DROP.md --output-source .proof/backfill/sources/rust-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-language/03-OWNERSHIP-MOVES-COPY-AND-DROP.md
 canonical_path: rust-language/03-OWNERSHIP-MOVES-COPY-AND-DROP.md
-backsource_ids: [proof-backfill:rust-language:03-ownership-moves-copy-and-drop]
+backsource_ids: [proof-backfill:rust-language:03-ownership-moves-copy-and-drop, git-history:rust-language:03-ownership-moves-copy-and-drop]
 concepts: [ownership, affine types, moves, Copy, Clone, Drop, RAII, destructors, partial moves]
 root_concepts: [ownership]
 index_roles: [guide, root-concept]
@@ -79,8 +82,9 @@ retains responsibility for the destructor.
 
 ## Copy: The Opt-Out for Plain Data
 
-Types that are cheap to duplicate bit-for-bit implement the `Copy` marker trait.
-For them, `let y = x` *copies* and leaves `x` valid — the C-like behavior.
+For a value whose type implements `Copy`, `let y = x` implicitly copies the
+value and leaves `x` usable. A type can implement `Copy` only if all of its
+components implement it and the type has no `Drop` implementation [@rustStdCopy].
 
 ```rust
 let x = 5;         // i32 is Copy

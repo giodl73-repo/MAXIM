@@ -50,6 +50,10 @@ The tangent bundle TM packages all tangent spaces into one smooth manifold. Sect
 
 ## Tangent Bundle TM
 
+The tangent bundle collects the tangent spaces into one space. Its
+projection sends each tangent vector to its base point, and its fiber
+over that point is the tangent space [@leeSmoothManifolds, Tangent Vectors].
+
 **Definition**: TM = Union_{p in M} T_p M (disjoint union of all tangent spaces).
 
 ```

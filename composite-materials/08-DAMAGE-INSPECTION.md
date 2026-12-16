@@ -45,6 +45,8 @@ updated: null
 
 ## Damage Mechanisms in Composites
 
+FAA guidance describes barely visible impact damage in relation to the threshold of reliable detection for a selected visual inspection procedure. It calls for considering local structural details and how accessible the impact location is for inspection [@faa-ac20-107b, paragraph 7.f].
+
 ### Impact Damage — Primary Concern
 
 ```

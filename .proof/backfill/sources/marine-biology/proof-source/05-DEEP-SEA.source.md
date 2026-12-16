@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-DEEP-SEA.md or promote .proof/backfill/sources/marine-biology/proof-source/05-DEEP-SEA.source.md after review"
 proof_original: "05-DEEP-SEA.md"
+proof_repair_command: "proof backfill 05-DEEP-SEA.md --output-source .proof/backfill/sources/marine-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ EXPLORATION BOTTLENECK:
 ---
 
 ## Physical Environment: Pressure and Cold
+
+Seawater pressure increases by about one atmosphere for every 10 meters of depth [@marbio-noaa-pressure].
 
 ```
 PRESSURE PHYSICS IN THE DEEP SEA

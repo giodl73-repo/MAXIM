@@ -134,6 +134,8 @@ Result: Proportional harmony. Nothing is arbitrary.
 
 ## Helvetica: The Typeface as Ideology
 
+MoMA’s collection includes a 36-point Helvetica Bold set in lead, dated 1956–1957 and credited to Max Miedinger and Edouard Hoffmann [@momaHelveticaBold].
+
 Helvetica (1957, Max Miedinger + Eduard Hoffmann, Haas Type Foundry, Switzerland)
 was not just a typeface -- it was a thesis made visible.
 

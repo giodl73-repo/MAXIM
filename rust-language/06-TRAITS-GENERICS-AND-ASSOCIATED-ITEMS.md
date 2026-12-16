@@ -111,6 +111,8 @@ for `where` once bounds get long or involve associated types.
 
 ## Associated Types vs Generic Parameters
 
+An implementation supplies the associated types required by its trait. Generic parameters on the trait instead form part of the trait being implemented [@rustRefTraits].
+
 This is the distinction that separates people who "know traits" from people who
 have used them. An **associated type** is an output type the *implementer* fixes;
 a **generic parameter** is an input the *caller* chooses.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-NEURONS-SIGNALS.md or promote .proof/backfill/sources/neuroscience/proof-source/01-NEURONS-SIGNALS.source.md after review"
 proof_original: "01-NEURONS-SIGNALS.md"
+proof_repair_command: "proof backfill 01-NEURONS-SIGNALS.md --output-source .proof/backfill/sources/neuroscience/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ updated: null
 ---
 
 ## Ion Gradients and Electrochemical Equilibrium
+
+At an ion’s equilibrium potential, the electrical force and concentration gradient balance, producing no net movement of that ion through open channels [@neuro-purves-potentials].
 
 ### Ion Concentration Gradients
 

@@ -59,6 +59,8 @@ H2 COLOR TAXONOMY:
 
 ## Electrolysis
 
+An electrolyzer uses electricity to split water into hydrogen and oxygen. Its electrolyte determines which ions move between electrodes [@doe-hydrogen-electrolysis].
+
 ### Alkaline Electrolysis (AEL)
 
 ```

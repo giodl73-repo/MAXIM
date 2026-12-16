@@ -121,7 +121,7 @@ HEADER-BASED ROUTING:
 
 ## Circuit Breaker Pattern
 
-Prevents cascading failures by stopping calls to a service that is failing.
+A circuit breaker can reduce load on a failing dependency by temporarily rejecting calls. For retries, set an attempt limit and prefer one layer to retry. Independent retries at several layers can multiply load on an already overloaded dependency [@brooker2019retries].
 
 ### Circuit States
 

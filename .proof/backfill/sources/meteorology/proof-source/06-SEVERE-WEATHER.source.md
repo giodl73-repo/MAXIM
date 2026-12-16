@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SEVERE-WEATHER.md or promote .proof/backfill/sources/meteorology/proof-source/06-SEVERE-WEATHER.source.md after review"
 proof_original: "06-SEVERE-WEATHER.md"
+proof_repair_command: "proof backfill 06-SEVERE-WEATHER.md --output-source .proof/backfill/sources/meteorology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Severe Weather — Supercells, Tornadoes, Tropical Cyclones
 
 ## The Big Picture
+
+A rotating updraft defines a supercell. Other visible storm features can vary, so their absence by itself does not rule out a supercell [@nwsSupercellUpdraft].
 
 Severe weather requires three ingredients: instability (CAPE), moisture, and wind shear. The wind shear component — both speed shear and directional shear — is what separates ordinary thunderstorms from organized, long-lived severe weather systems.
 

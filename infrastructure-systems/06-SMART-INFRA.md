@@ -79,6 +79,8 @@ SMART INFRASTRUCTURE TECHNOLOGY STACK
 
 ## Digital Twins
 
+A digital twin architecture specifies how a digital representation stays synchronized with the entity it represents [@iso-iec-digital-twin-reference].
+
 ### Definition and Architecture
 
 ```

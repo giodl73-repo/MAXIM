@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-ZERO-POINT-ENERGY.md or promote .proof/backfill/sources/physics/proof-source/09-ZERO-POINT-ENERGY.source.md after review"
 proof_original: "09-ZERO-POINT-ENERGY.md"
+proof_repair_command: "proof backfill 09-ZERO-POINT-ENERGY.md --output-source .proof/backfill/sources/physics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ This module asks: is any of this real, does it matter, and what does it imply?
 ---
 
 ## Zero-Point Energy — From First Principles
+
+The quantum harmonic oscillator has ground-state energy ℏω/2 relative to the minimum of its quadratic potential. The spacing between successive energy levels is ℏω [@openstaxQuantumOscillator].
 
 The quantum harmonic oscillator:
 

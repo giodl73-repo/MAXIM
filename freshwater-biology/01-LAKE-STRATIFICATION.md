@@ -47,6 +47,8 @@ LAKE VERTICAL STRUCTURE — SUMMER STRATIFICATION
 
 ## Section 1 — Water Density Physics
 
+Temperature differences can create density gradients that limit vertical mixing. In a stratified lake, surface and bottom measurements can therefore represent different conditions [@usgs-lake-stratification].
+
 The nonlinear density-temperature relationship of freshwater is the physical foundation of everything that follows.
 
 ```

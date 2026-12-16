@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-VARIATIONAL-WEAK.md or promote .proof/backfill/sources/partial-differential-equations/proof-source/08-VARIATIONAL-WEAK.source.md after review"
 proof_original: "08-VARIATIONAL-WEAK.md"
+proof_repair_command: "proof backfill 08-VARIATIONAL-WEAK.md --output-source .proof/backfill/sources/partial-differential-equations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ theoretical foundation of the Finite Element Method (FEM).
 ---
 
 ## Sobolev Spaces
+
+The Sobolev space H¹ consists of square-integrable functions whose first weak derivatives are also square-integrable [@pde-mit-sobolev].
 
 To make weak formulations rigorous, we need function spaces that track both function
 values and derivatives in L².

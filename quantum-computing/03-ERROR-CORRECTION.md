@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Quantum error correction encodes quantum information in a larger state space to protect it against a specified set of errors [@quantum-computing-source-03].
+
 ```
 +------------------------------------------------------------------+
 |               QUANTUM ERROR CORRECTION LANDSCAPE                 |

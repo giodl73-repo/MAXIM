@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SCIENTIFIC-EXPEDITIONS.md or promote .proof/backfill/sources/explorers/proof-source/06-SCIENTIFIC-EXPEDITIONS.source.md after review"
 proof_original: "06-SCIENTIFIC-EXPEDITIONS.md"
+proof_repair_command: "proof backfill 06-SCIENTIFIC-EXPEDITIONS.md --output-source .proof/backfill/sources/explorers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ SCIENCE AT THE FRONTIER: 1799–1876
 ---
 
 ## Alexander von Humboldt (1769–1859)
+
+The Smithsonian holds Helen Maria Williams’s English translation of Humboldt’s account of his travels with Aimé Bonpland from 1799 to 1804 [@smithsonian-humboldt-bonpland].
 
 ### Bio Snapshot
 

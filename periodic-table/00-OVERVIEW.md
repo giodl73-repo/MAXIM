@@ -56,6 +56,8 @@ so that **every column shares a chemical personality** and **every row shares a 
 
 ## Periodic Law
 
+The modern periodic table orders elements by atomic number and groups elements with recurring chemical properties [@pt-iupac-table].
+
 **Original (Mendeleev, 1869):** Properties of elements are a periodic function of their atomic weight.
 **Modern:** Properties are a periodic function of their **atomic number** (proton count).
 

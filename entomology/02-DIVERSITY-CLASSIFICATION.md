@@ -69,6 +69,8 @@ INSECT ORDERS BY SIZE AND POSITION IN TREE
 
 ## Order Profiles: Palaeoptera
 
+Mayflies and odonates lack the ability to fold their wings flat over the abdomen in the way neopteran insects can [@ncsu-winged-insects].
+
 ### Odonata — Dragonflies and Damselflies
 
 ```

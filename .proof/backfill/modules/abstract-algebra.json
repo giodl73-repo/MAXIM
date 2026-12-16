@@ -40,9 +40,10 @@
       "abstract-algebra/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-abstract-algebra-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-abstract-algebra-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-abstract-algebra-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-abstract-algebra-source-corpus.mdport.json",
+    "mdport_pack_sections": 161,
     "guide_packs": [
       ".mdport/packs/maxim-abstract-algebra-overview.mdport.json",
       ".mdport/packs/maxim-abstract-algebra-groups.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-abstract-algebra-category-theory.mdport.json",
       ".mdport/packs/maxim-abstract-algebra-applications.mdport.json"
     ],
+    "guide_pack_sections": {
+      "abstract-algebra/00-OVERVIEW.md": 12,
+      "abstract-algebra/01-GROUPS.md": 15,
+      "abstract-algebra/02-SUBGROUPS-QUOTIENTS.md": 16,
+      "abstract-algebra/03-PERMUTATION-GROUPS.md": 13,
+      "abstract-algebra/04-RINGS-IDEALS.md": 17,
+      "abstract-algebra/05-POLYNOMIALS-FIELDS.md": 14,
+      "abstract-algebra/06-GALOIS-THEORY.md": 18,
+      "abstract-algebra/07-REPRESENTATION-THEORY.md": 13,
+      "abstract-algebra/08-MODULES-LINEAR-ALGEBRA.md": 14,
+      "abstract-algebra/09-CATEGORY-THEORY.md": 13,
+      "abstract-algebra/10-APPLICATIONS.md": 16
+    },
     "fletch_registry": ".fletch/registries/maxim-abstract-algebra-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

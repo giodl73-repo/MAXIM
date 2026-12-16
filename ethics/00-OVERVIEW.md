@@ -45,6 +45,8 @@ updated: null
 
 ## The Fundamental Distinction: Is vs. Ought
 
+In the Treatise, Hume calls attention to arguments that move from claims about what is the case to conclusions about what ought to be done, and asks how that transition is justified [@sep-hume-moral].
+
 ```
 HUME'S GUILLOTINE (1739)
 ==========================

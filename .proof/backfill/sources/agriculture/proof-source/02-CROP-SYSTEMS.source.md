@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-CROP-SYSTEMS.md or promote .proof/backfill/sources/agriculture/proof-source/02-CROP-SYSTEMS.source.md after review"
 proof_original: "02-CROP-SYSTEMS.md"
+proof_repair_command: "proof backfill 02-CROP-SYSTEMS.md --output-source .proof/backfill/sources/agriculture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Crop Systems — Monoculture, Rotation, Cover Crops, Agroforestry
 
 ## The Big Picture
+
+Planting and harvest windows depend on the crop and local growing conditions.
+The FAO Crop Calendar organizes them by crop and agroecological zone
+[@faoCropCalendar].
 
 How crops are arranged in space and time determines pest pressure, nutrient cycling, water use, soil health, and resilience. Industrial agriculture converged on monoculture because it maximizes mechanization efficiency. The cost: ecosystem services lost, external inputs required, vulnerability to pests and climate. The trend is toward diversified systems that recover those services without sacrificing productivity.
 

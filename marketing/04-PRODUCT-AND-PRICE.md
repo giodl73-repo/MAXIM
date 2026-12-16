@@ -66,6 +66,8 @@ cut, because it flows straight to the bottom line. This guide draws on
 
 ## Product: The Levels of an Offering
 
+The three-level product model distinguishes the underlying benefit, the offering itself, and supporting extras such as service or a warranty [@mkt-os-product].
+
 A "product" is more than the physical thing. Kotler's **three (or five) levels**
 model unpacks what the customer actually buys.
 

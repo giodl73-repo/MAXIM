@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ANCIENT-CIVILIZATIONS.md or promote .proof/backfill/sources/archaeology/proof-source/05-ANCIENT-CIVILIZATIONS.source.md after review"
 proof_original: "05-ANCIENT-CIVILIZATIONS.md"
+proof_repair_command: "proof backfill 05-ANCIENT-CIVILIZATIONS.md --output-source .proof/backfill/sources/archaeology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -88,6 +91,8 @@ MODELS OF STATE FORMATION:
 ---
 
 ## Mesopotamia: City-States to Empire
+
+A surviving cuneiform tablet recording quantities of malt and barley groats gives a concrete example of writing used in Mesopotamian administration [@metCuneiformBarley].
 
 ```
 TIMELINE:

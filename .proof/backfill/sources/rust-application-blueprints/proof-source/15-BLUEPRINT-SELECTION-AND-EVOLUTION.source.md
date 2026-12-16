@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-BLUEPRINT-SELECTION-AND-EVOLUTION.md or promote .proof/backfill/sources/rust-application-blueprints/proof-source/15-BLUEPRINT-SELECTION-AND-EVOLUTION.source.md after review"
 proof_original: "15-BLUEPRINT-SELECTION-AND-EVOLUTION.md"
+proof_repair_command: "proof backfill 15-BLUEPRINT-SELECTION-AND-EVOLUTION.md --output-source .proof/backfill/sources/rust-application-blueprints/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-application-blueprints/15-BLUEPRINT-SELECTION-AND-EVOLUTION.md
 canonical_path: rust-application-blueprints/15-BLUEPRINT-SELECTION-AND-EVOLUTION.md
-backsource_ids: [proof-backfill:rust-application-blueprints:15-blueprint-selection-and-evolution]
+backsource_ids: [proof-backfill:rust-application-blueprints:15-blueprint-selection-and-evolution, git-history:rust-application-blueprints:15-blueprint-selection-and-evolution]
 concepts: [architecture selection, blueprint evolution, exit criteria, modular monolith, migration, rollback, decision record]
 root_concepts: [rust-application-blueprints]
 index_roles: [guide]
@@ -113,6 +116,8 @@ dependency, release, and API surface; split them only when the seam earns that
 cost.
 
 ## Evolution Paths
+
+Use `cargo metadata --format-version 1` to inspect workspace members and the resolved dependency graph before and after splitting a package. The explicit format version makes the JSON contract clear to consumers [@cargoMetadata].
 
 | From | Pressure | Evolution | Preserve |
 |------|----------|-----------|----------|

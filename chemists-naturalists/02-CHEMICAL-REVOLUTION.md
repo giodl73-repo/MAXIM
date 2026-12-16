@@ -21,6 +21,8 @@ updated: null
 
 ## The Revolution: Overthrowing Phlogiston
 
+Lavoisier explained combustion in terms of combination with oxygen and helped introduce a chemical nomenclature that reflected the new account [@shi-lavoisier].
+
 Chemistry before 1770 was organized around **phlogiston** — a hypothetical substance
 released during combustion. When something burned, it "lost" phlogiston. This explained
 why metals form calxes (oxides) when heated and why charcoal burns away completely.

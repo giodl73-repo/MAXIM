@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-COLOR-SYSTEMS.md or promote .proof/backfill/sources/colors/proof-source/03-COLOR-SYSTEMS.source.md after review"
 proof_original: "03-COLOR-SYSTEMS.md"
+proof_repair_command: "proof backfill 03-COLOR-SYSTEMS.md --output-source .proof/backfill/sources/colors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -122,6 +125,8 @@ MUNSELL vs OTHER SYSTEMS:
 ---
 
 ## CIE 1931 Standard Observer
+
+The CIE publishes the 2-degree standard observer’s three color-matching functions at 1 nm wavelength intervals [@cie-1931-observer-data]. In the Munsell system, a surface-color sample is instead described by hue, value, and chroma [@iccrom-colour-handbook, Munsell Book of Color].
 
 ### The Color Matching Experiment
 

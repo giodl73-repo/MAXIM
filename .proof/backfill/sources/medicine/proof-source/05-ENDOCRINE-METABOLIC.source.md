@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-ENDOCRINE-METABOLIC.md or promote .proof/backfill/sources/medicine/proof-source/05-ENDOCRINE-METABOLIC.source.md after review"
 proof_original: "05-ENDOCRINE-METABOLIC.md"
+proof_repair_command: "proof backfill 05-ENDOCRINE-METABOLIC.md --output-source .proof/backfill/sources/medicine/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 05 — Endocrine & Metabolic Drugs
 
 ## Insulin, Oral Antidiabetics, Thyroid, Corticosteroids, Osteoporosis, Uric Acid
+
+People with type 1 diabetes need insulin because their bodies make little or none [@medicine-source-05].
 
 ---
 

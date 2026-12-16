@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-COST-ACCOUNTING.md or promote .proof/backfill/sources/accounting/proof-source/06-COST-ACCOUNTING.source.md after review"
 proof_original: "06-COST-ACCOUNTING.md"
+proof_repair_command: "proof backfill 06-COST-ACCOUNTING.md --output-source .proof/backfill/sources/accounting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Cost Accounting — The Cost Measurement Engine
 
 ## The Big Picture
+
+Contribution margin is sales revenue less variable costs. The remainder first
+covers fixed costs and then contributes to operating profit
+[@openstaxContributionMargin, §3.1].
 
 Cost accounting is the **internal measurement layer** (managerial side, no GAAP/IFRS rules)
 that answers: *what does a unit actually cost, and how does total cost behave as volume

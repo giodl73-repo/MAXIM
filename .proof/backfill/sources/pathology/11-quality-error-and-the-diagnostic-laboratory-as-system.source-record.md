@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/pathology/11-quality-error-and-the-diagnostic-laboratory-as-system.source-record.md
 canonical_path: .proof/backfill/sources/pathology/11-quality-error-and-the-diagnostic-laboratory-as-system.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:pathology:11-quality-error-and-the-diagnostic-laboratory-as-system]
 concepts: [total-testing-process-governance, quality-control, quality-assurance, external-quality-assessment, accreditation-and-competence, document-and-change-control, validation-verification-governance, error-taxonomy, incident-and-amendment-loops, turnaround-and-traceability, laboratory-resilience]
 root_concepts: [diagnostic-laboratory-as-system]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `7` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

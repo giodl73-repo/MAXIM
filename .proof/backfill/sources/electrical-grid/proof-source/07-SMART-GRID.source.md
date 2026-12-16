@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SMART-GRID.md or promote .proof/backfill/sources/electrical-grid/proof-source/07-SMART-GRID.source.md after review"
 proof_original: "07-SMART-GRID.md"
+proof_repair_command: "proof backfill 07-SMART-GRID.md --output-source .proof/backfill/sources/electrical-grid/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -29,6 +32,8 @@ updated: null
 ---
 
 ## The Big Picture: Intelligence Layered on the Physical Grid
+
+A virtual power plant coordinates devices such as batteries and flexible EV chargers so their combined changes in production or demand can provide grid services [@doe-resource-adequacy].
 
 ```
 SMART GRID STACK:

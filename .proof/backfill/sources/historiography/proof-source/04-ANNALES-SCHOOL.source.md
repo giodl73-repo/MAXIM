@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ANNALES-SCHOOL.md or promote .proof/backfill/sources/historiography/proof-source/04-ANNALES-SCHOOL.source.md after review"
 proof_original: "04-ANNALES-SCHOOL.md"
+proof_repair_command: "proof backfill 04-ANNALES-SCHOOL.md --output-source .proof/backfill/sources/historiography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ ANNALES: THREE GENERATIONS
 ---
 
 ## Marc Bloch (1886-1944): Method and Feudal Society
+
+In The Historian’s Craft, Bloch examines how historians observe the past through evidence and test what their sources can tell them [@bloch-historians-craft].
 
 Bloch was arguably the more methodologically innovative of the two founders. His arrest and execution by the Gestapo in 1944 cut short the most influential practitioner of early Annales method:
 

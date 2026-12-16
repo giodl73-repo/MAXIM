@@ -48,6 +48,8 @@ ALTITUDE AND DEPTH: 1920–1990
 
 ## Maurice Herzog (1919–2012) and Louis Lachenal (1921–1955)
 
+In his account for The Alpine Journal, Herzog identifies Lachenal as his partner on the final climb to the summit [@alpine-journal-herzog-annapurna].
+
 ### Bio Snapshot
 
 **Herzog**: French alpinist. Led the 1950 French Annapurna expedition.

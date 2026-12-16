@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-ANCIENT-MEDIEVAL.md or promote .proof/backfill/sources/historiography/proof-source/01-ANCIENT-MEDIEVAL.source.md after review"
 proof_original: "01-ANCIENT-MEDIEVAL.md"
+proof_repair_command: "proof backfill 01-ANCIENT-MEDIEVAL.md --output-source .proof/backfill/sources/historiography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ HISTORIOGRAPHICAL SPECTRUM IN ANTIQUITY
 ---
 
 ## Herodotus (c.484-425 BCE)
+
+Herodotus opens by setting out two aims for his inquiry: to preserve the deeds of Greeks and non-Greeks and to explain why they went to war [@herodotus-histories-proem].
 
 The Histories (Gk: historiai, inquiries) is the first major work of prose history in Western tradition. Its subject is the Persian Wars (490 and 480-479 BCE), but it opens outward into ethnographic surveys of Egypt, Scythia, Persia, Lydia, and the world as Herodotus encountered it in his travels.
 

@@ -63,6 +63,8 @@ REPAIR DECISION FRAMEWORK
 
 ## Repointing Procedure
 
+For historic masonry, the National Park Service recommends a repair mortar softer and more vapor permeable than the masonry units and at least as soft and permeable as the historic mortar [@mas-nps-repointing].
+
 Repointing is the most common masonry repair — removing deteriorated mortar from joints and replacing with new mortar. Done wrong, it's one of the most damaging interventions possible.
 
 ```

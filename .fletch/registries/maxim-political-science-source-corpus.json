@@ -4,7 +4,7 @@
   "registry_id": "maxim-political-science-source-corpus",
   "fletches": [
     {
-      "id": "maxim.political-science.source-corpus.pebble",
+      "id": "maxim.political-science.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,72 @@
       ],
       "edges": [
         {
-          "to": "maxim-political-science-source-corpus",
+          "to": "maxim.political-science.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-political-science-source-corpus.json",
             "module": "political-science",
+            "guide": "political-science/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-science.ir-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-science",
+            "guide": "political-science/01-IR-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-science.nuclear-deterrence.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-science",
+            "guide": "political-science/02-NUCLEAR-DETERRENCE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-science.geopolitics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-science",
+            "guide": "political-science/03-GEOPOLITICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-science.comparative-politics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-science",
+            "guide": "political-science/04-COMPARATIVE-POLITICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-science.institutions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-science",
+            "guide": "political-science/05-INSTITUTIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.political-science.political-economy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "political-science",
+            "guide": "political-science/06-POLITICAL-ECONOMY.md",
             "custody": "partial"
           }
         }
@@ -35,14 +95,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "political-science",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +118,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.source-corpus.pebble",
+          "to": "maxim.political-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-science",
             "guide": "political-science/00-OVERVIEW.md",
@@ -91,7 +152,7 @@
       }
     },
     {
-      "id": "maxim.political-science.overview.pebble",
+      "id": "maxim.political-science.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +162,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.overview.view",
+          "to": "maxim.political-science.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-science-overview.json",
-            "module": "political-science",
+            "guide": "political-science/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +178,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-science-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +339,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.source-corpus.pebble",
+          "to": "maxim.political-science.ir-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-science",
             "guide": "political-science/01-IR-THEORY.md",
@@ -320,7 +373,7 @@
       }
     },
     {
-      "id": "maxim.political-science.ir-theory.pebble",
+      "id": "maxim.political-science.ir-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +383,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.ir-theory.view",
+          "to": "maxim.political-science.ir-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-science-ir-theory.json",
-            "module": "political-science",
+            "guide": "political-science/01-IR-THEORY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +399,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-science-ir-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +560,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.source-corpus.pebble",
+          "to": "maxim.political-science.nuclear-deterrence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-science",
             "guide": "political-science/02-NUCLEAR-DETERRENCE.md",
@@ -549,7 +594,7 @@
       }
     },
     {
-      "id": "maxim.political-science.nuclear-deterrence.pebble",
+      "id": "maxim.political-science.nuclear-deterrence.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +604,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.nuclear-deterrence.view",
+          "to": "maxim.political-science.nuclear-deterrence.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-science-nuclear-deterrence.json",
-            "module": "political-science",
+            "guide": "political-science/02-NUCLEAR-DETERRENCE.md",
             "custody": "partial"
           }
         }
@@ -584,13 +620,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-science-nuclear-deterrence.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +781,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.source-corpus.pebble",
+          "to": "maxim.political-science.geopolitics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-science",
             "guide": "political-science/03-GEOPOLITICS.md",
@@ -778,7 +815,7 @@
       }
     },
     {
-      "id": "maxim.political-science.geopolitics.pebble",
+      "id": "maxim.political-science.geopolitics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +825,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.geopolitics.view",
+          "to": "maxim.political-science.geopolitics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-science-geopolitics.json",
-            "module": "political-science",
+            "guide": "political-science/03-GEOPOLITICS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +841,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-science-geopolitics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1002,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.source-corpus.pebble",
+          "to": "maxim.political-science.comparative-politics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-science",
             "guide": "political-science/04-COMPARATIVE-POLITICS.md",
@@ -1007,7 +1036,7 @@
       }
     },
     {
-      "id": "maxim.political-science.comparative-politics.pebble",
+      "id": "maxim.political-science.comparative-politics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1046,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.comparative-politics.view",
+          "to": "maxim.political-science.comparative-politics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-science-comparative-politics.json",
-            "module": "political-science",
+            "guide": "political-science/04-COMPARATIVE-POLITICS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1062,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-science-comparative-politics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1223,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.source-corpus.pebble",
+          "to": "maxim.political-science.institutions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-science",
             "guide": "political-science/05-INSTITUTIONS.md",
@@ -1236,7 +1257,7 @@
       }
     },
     {
-      "id": "maxim.political-science.institutions.pebble",
+      "id": "maxim.political-science.institutions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1267,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.institutions.view",
+          "to": "maxim.political-science.institutions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-science-institutions.json",
-            "module": "political-science",
+            "guide": "political-science/05-INSTITUTIONS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1283,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-science-institutions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1444,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.source-corpus.pebble",
+          "to": "maxim.political-science.political-economy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "political-science",
             "guide": "political-science/06-POLITICAL-ECONOMY.md",
@@ -1465,7 +1478,7 @@
       }
     },
     {
-      "id": "maxim.political-science.political-economy.pebble",
+      "id": "maxim.political-science.political-economy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1488,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.political-science.political-economy.view",
+          "to": "maxim.political-science.political-economy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "political-science",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.political-science.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-political-science-political-economy.json",
-            "module": "political-science",
+            "guide": "political-science/06-POLITICAL-ECONOMY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1504,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-political-science-political-economy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

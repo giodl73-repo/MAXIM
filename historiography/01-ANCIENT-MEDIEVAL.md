@@ -48,6 +48,8 @@ HISTORIOGRAPHICAL SPECTRUM IN ANTIQUITY
 
 ## Herodotus (c.484-425 BCE)
 
+Herodotus opens by setting out two aims for his inquiry: to preserve the deeds of Greeks and non-Greeks and to explain why they went to war [@herodotus-histories-proem].
+
 The Histories (Gk: historiai, inquiries) is the first major work of prose history in Western tradition. Its subject is the Persian Wars (490 and 480-479 BCE), but it opens outward into ethnographic surveys of Egypt, Scythia, Persia, Lydia, and the world as Herodotus encountered it in his travels.
 
 ```

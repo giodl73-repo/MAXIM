@@ -53,6 +53,8 @@ THE LANDSCAPE
 
 ## 1. The Taylor Series Formula
 
+Derivatives at the expansion point determine the coefficients, but a smooth function need not equal its Taylor series. Taylor's theorem gives a way to check equality by showing that the remainder tends to zero [@openstaxTaylorSeries, §6.3].
+
 ### 1.1 Derivation — Assume the Form, Solve for Coefficients
 
 If f(x) equals a power series near x = a:
@@ -595,7 +597,7 @@ in the step size h — the foundation of finite-difference analysis. But Taylor
 series centered at real points are not the best polynomial approximations: the
 Chebyshev expansion gives O(ρ⁻ⁿ) convergence (geometric in n) for analytic
 functions, far better than Taylor (see 03-TRIG.md §11). Padé approximants
-[m/n](x) = polynomial/polynomial match more Taylor coefficients than a
+`[m/n](x)` = polynomial/polynomial match more Taylor coefficients than a
 pure polynomial of the same degree and extend the approximation past the
 radius of convergence in some directions. scipy.interpolate.Pade computes them.
 

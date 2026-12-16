@@ -49,6 +49,11 @@ of the Hessian matrix.
 
 ## Computing the Second Variation
 
+The second variation tests the curvature of the functional along
+admissible perturbations. At a smooth weak minimum it must be
+nonnegative for every admissible direction
+[@liberzonVariationalControl, §2.6].
+
 For J[u] = ∫ₐᵇ F(x, u, u') dx:
 
 ```

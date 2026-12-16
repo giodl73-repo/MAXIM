@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Athens hosted the first modern Olympic Games in 1896 [@sports-history-source-00].
+
 ```
 :------------------------------------------------------------------:
 |              MODERN OLYMPIC HISTORY (1896-present)               |

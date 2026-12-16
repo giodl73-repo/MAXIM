@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ASYNC-RUNTIME-CONCURRENCY-AND-CAPACITY.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/06-ASYNC-RUNTIME-CONCURRENCY-AND-CAPACITY.source.md after review"
 proof_original: "06-ASYNC-RUNTIME-CONCURRENCY-AND-CAPACITY.md"
+proof_repair_command: "proof backfill 06-ASYNC-RUNTIME-CONCURRENCY-AND-CAPACITY.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/06-ASYNC-RUNTIME-CONCURRENCY-AND-CAPACITY.md
 canonical_path: rust-production-engineering/06-ASYNC-RUNTIME-CONCURRENCY-AND-CAPACITY.md
-backsource_ids: [proof-backfill:rust-production-engineering:06-async-runtime-concurrency-capacity]
+backsource_ids: [proof-backfill:rust-production-engineering:06-async-runtime-concurrency-capacity, git-history:rust-production-engineering:06-async-runtime-concurrency-capacity]
 concepts: [async runtime, concurrency, capacity, executors, threads, bounded queues, admission control, saturation]
 root_concepts: [concurrency]
 index_roles: [guide]
@@ -64,6 +67,8 @@ Do not migrate blocking work into `async fn` and assume it became non-blocking.
 An executor worker blocked in a system call cannot poll unrelated tasks.
 
 ## Capacity Model
+
+Tokio's bounded `mpsc` channel applies backpressure by making asynchronous sends wait when there is no capacity. That bound covers queued items. Cap active work separately if receivers spawn tasks [@tokioMpsc].
 
 Little's Law gives a useful first-order check:
 

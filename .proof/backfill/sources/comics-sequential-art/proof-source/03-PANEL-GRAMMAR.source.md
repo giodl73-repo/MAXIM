@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PANEL-GRAMMAR.md or promote .proof/backfill/sources/comics-sequential-art/proof-source/03-PANEL-GRAMMAR.source.md after review"
 proof_original: "03-PANEL-GRAMMAR.md"
+proof_repair_command: "proof backfill 03-PANEL-GRAMMAR.md --output-source .proof/backfill/sources/comics-sequential-art/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -215,6 +218,8 @@ WEBTOON (top to bottom)
 ---
 
 ## Page Layout: The Page as Unit
+
+Neil Cohn asked participants to number panels on pages with empty frames. Certain panel arrangements led readers to depart from the default left-to-right, top-to-bottom sequence even without story content [@cohn-navigating-comics].
 
 The layout of a full page is itself a composition.
 

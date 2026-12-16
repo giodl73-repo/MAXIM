@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Building systems interact. The envelope can reduce or increase demands
+on heating, cooling, and lighting, so coordinate the systems with the
+architectural design.
+[@wbdgSystemsIntegration].
+
 MEP (Mechanical, Electrical, Plumbing) is typically 40–60% of a commercial building's construction cost and is where most of the complexity lives. The architect does not design MEP — but the architect allocates space for it, coordinates it with structure, and must understand it well enough to resolve conflicts before they become field problems.
 
 ```

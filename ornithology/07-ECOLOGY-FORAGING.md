@@ -138,6 +138,11 @@ GROUND FORAGERS:
 
 ## MacArthur's Warbler Study: Resource Partitioning
 
+MacArthur compared where and how several warbler species foraged in
+northeastern coniferous forests. Differences in foraging position and
+behavior supported a resource-partitioning interpretation in those study
+sites [@macarthur1958Warblers].
+
 ```
 MACARTHUR'S WARBLER STUDY (1958)
 ===================================

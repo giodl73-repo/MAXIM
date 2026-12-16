@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-MEDIEVAL.md or promote .proof/backfill/sources/epigraphy/proof-source/08-MEDIEVAL.source.md after review"
 proof_original: "08-MEDIEVAL.md"
+proof_repair_command: "proof backfill 08-MEDIEVAL.md --output-source .proof/backfill/sources/epigraphy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -341,6 +344,8 @@ IDENTIFICATION:
 ---
 
 ## Graffiti in Cathedrals: Medieval Prayer and Pilgrimage
+
+The survey of St Oswald’s church tower at Filey illustrates how recording the location and form of graffiti supports interpretation of the marks [@historicEnglandFileyGraffiti].
 
 ```
 MEDIEVAL CATHEDRAL GRAFFITI

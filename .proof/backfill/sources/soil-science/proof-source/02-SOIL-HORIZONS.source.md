@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SOIL-HORIZONS.md or promote .proof/backfill/sources/soil-science/proof-source/02-SOIL-HORIZONS.source.md after review"
 proof_original: "02-SOIL-HORIZONS.md"
+proof_repair_command: "proof backfill 02-SOIL-HORIZONS.md --output-source .proof/backfill/sources/soil-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -237,6 +240,9 @@ A catena is a regular sequence of soils that differ from each other in their cha
 ---
 
 ## Section 4 — USDA Soil Taxonomy: 12 Orders
+
+The USDA reference pairs descriptions of the twelve orders with profile
+photos and distribution maps [@nrcsSoilOrders].
 
 The 12-order classification system by the USDA Soil Survey Staff. Orders are defined by diagnostic horizons and other diagnostic criteria.
 

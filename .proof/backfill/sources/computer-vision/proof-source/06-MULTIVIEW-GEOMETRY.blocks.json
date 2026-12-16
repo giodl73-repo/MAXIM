@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "chart_like",
-      "line": 116,
+      "line": 118,
       "heading_context": "## Layer 2: The Fundamental Matrix F",
       "confidence": "candidate",
       "text": "### The 8-point algorithm",
@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "ascii_table_candidate",
-      "line": 121,
+      "line": 123,
       "heading_context": "### The 8-point algorithm",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------------------+\n|                  NORMALIZED 8-POINT ALGORITHM (estimate F)                   |\n|                                                                              |\n|  1. NORMALIZE   translate/scale points so they are centered, ~unit spread    |\n|                 (Hartley normalization -- essential for numerical stability) |\n|  2. BUILD A     each match -> one row of A from x2^T F x1 = 0; stack >= 8    |\n|  3. SVD of A    F = the singular vector for the smallest singular value      |\n|                 (least-squares null space)                                   |\n|  4. ENFORCE     SVD F = U S V^T; zero the smallest singular value; recompose |\n|     RANK 2      -> guarantees det F = 0 (valid epipolar geometry)            |\n|  5. DENORMALIZE undo the step-1 transform                                    |\n+------------------------------------------------------------------------------+",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 166,
+      "line": 168,
       "heading_context": "## Layer 3: The Essential Matrix E — When the Cameras Are Calibrated",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------------------+\n|              FUNDAMENTAL vs ESSENTIAL  (uncalibrated vs calibrated)          |\n|                                                                              |\n|  FUNDAMENTAL F                         ESSENTIAL E                           |\n|  -------------                         -----------                           |\n|  pixel coordinates                     normalized (calibrated) coords        |\n|  x2^T F x1 = 0                          x2_hat^T E x1_hat = 0                |\n|  encodes intrinsics + pose             encodes ONLY relative pose            |\n|  7 DOF, rank 2                          5 DOF, rank 2, equal singular values |\n|  no metric meaning                      decomposes to R, t (up to scale)     |\n|                                                                              |\n|  E = K2^T F K1    (calibration is the bridge between them)                   |\n+------------------------------------------------------------------------------+",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "ascii_table_candidate",
-      "line": 221,
+      "line": 223,
       "heading_context": "## Layer 5: Stereo and Rectification",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------------------+\n|                    STEREO PIPELINE  (rectified rig -> depth map)             |\n|                                                                              |\n|  1. CALIBRATE     intrinsics + extrinsics of both cameras                    |\n|  2. RECTIFY       warp so epipolar lines are horizontal & row-aligned        |\n|  3. MATCH         for each pixel, scan the same row in the other image;      |\n|                   cost = SAD/SSD/census/NCC over a window                    |\n|  4. DISPARITY     disparity map d(x,y) = horizontal shift of best match      |\n|  5. DEPTH         Z = f*b/d  -> depth map / 3D point cloud                   |\n|                                                                              |\n|   Global methods (semi-global matching SGM, graph cuts) enforce smoothness   |\n|   across the whole map; local window methods are fast but noisy.             |\n+------------------------------------------------------------------------------+",
@@ -71,7 +71,7 @@
     {
       "id": "block-7",
       "kind": "ascii_table_candidate",
-      "line": 284,
+      "line": 286,
       "heading_context": "## Layer 7: RANSAC — Robustness to Wrong Matches",
       "confidence": "candidate",
       "text": "+------------------------------------------------------------------------------+\n|                         RANSAC  (robust model fitting)                       |\n|                                                                              |\n|  REPEAT N times:                                                             |\n|    1. SAMPLE   pick the MINIMAL set at random (8 for F, 4 for H)             |\n|    2. FIT      estimate the model from just those points                     |\n|    3. SCORE    count INLIERS: matches with error < threshold t               |\n|  KEEP the model with the most inliers; REFIT using all its inliers.          |\n|                                                                              |\n|   data with outliers:    o o o   X (outlier)                                 |\n|                         o o o o        X                                     |\n|       best line  -------o-o-o-o-o-------   ignores the X's                   |\n|                                                                              |\n|   #iterations N for success prob p, inlier ratio w, sample size s:           |\n|       N = log(1 - p) / log(1 - w^s)                                          |\n+------------------------------------------------------------------------------+",
@@ -82,7 +82,7 @@
     {
       "id": "block-8",
       "kind": "chart_like",
-      "line": 352,
+      "line": 354,
       "heading_context": "### \"Fundamental vs essential — when do I use which?\"",
       "confidence": "candidate",
       "text": "### \"Why does F have rank 2 — and why force it?\"",

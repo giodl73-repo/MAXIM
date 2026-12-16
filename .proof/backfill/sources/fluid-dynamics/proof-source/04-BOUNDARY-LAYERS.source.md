@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BOUNDARY-LAYERS.md or promote .proof/backfill/sources/fluid-dynamics/proof-source/04-BOUNDARY-LAYERS.source.md after review"
 proof_original: "04-BOUNDARY-LAYERS.md"
+proof_repair_command: "proof backfill 04-BOUNDARY-LAYERS.md --output-source .proof/backfill/sources/fluid-dynamics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ BOUNDARY LAYER STRUCTURE
 ---
 
 ## Prandtl's Boundary Layer Equations
+
+Near a stationary wall, the fluid speed goes from zero at the surface toward the external flow speed. Viscosity is important across this thin region [@nasa-boundary-layer].
 
 **Physical argument for simplification**:
 

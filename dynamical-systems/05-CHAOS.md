@@ -114,6 +114,8 @@ bifurcation) repeated at every scale. Each doubling looks like the previous one 
 
 ## Feigenbaum Universality (the crown jewel)
 
+Feigenbaum’s period-doubling scaling concerns a class of maps with the same critical-point order. The familiar parameter-scaling constant near 4.669 is associated with the quadratic case [@feigenbaum1978-universality].
+
 Let `r_n` be the parameter value where the period jumps from `2^{n-1}` to `2^n`. The gaps shrink
 geometrically, and the ratio converges to a **universal constant**:
 

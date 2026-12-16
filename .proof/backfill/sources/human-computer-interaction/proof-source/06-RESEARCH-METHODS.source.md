@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-RESEARCH-METHODS.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/06-RESEARCH-METHODS.source.md after review"
 proof_original: "06-RESEARCH-METHODS.md"
+proof_repair_command: "proof backfill 06-RESEARCH-METHODS.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/06-RESEARCH-METHODS.md
 canonical_path: human-computer-interaction/06-RESEARCH-METHODS.md
-backsource_ids: [proof-backfill:human-computer-interaction:06-research-methods]
+backsource_ids: [proof-backfill:human-computer-interaction:06-research-methods, git-history:human-computer-interaction:06-research-methods]
 concepts: [research-methods, field-studies, interviews, surveys, diary-esm, ethnography, experiment-design, mixed-methods, research-ethics]
 root_concepts: [research-methods]
 index_roles: [guide, root-concept]
@@ -94,6 +97,8 @@ laptop.
 ---
 
 ## 1. Controlled Experiments for HCI — Strong Cause, Weak Context
+
+The task chosen for a controlled experiment affects both what participants do and how broadly the resulting performance measures can be interpreted [@mackenzie-hci-experiments].
 
 The experiment isolates cause by **manipulating an independent variable** and measuring a
 **dependent variable** while controlling the rest.

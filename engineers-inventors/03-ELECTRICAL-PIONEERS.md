@@ -66,6 +66,8 @@ THE ELECTRICAL AGE: 1820–1920
 
 ## Michael Faraday (1791–1867)
 
+The Royal Institution preserves Faraday’s 1831 induction ring, with two insulated coils wound on opposite sides of an iron ring [@royal-institution-faraday-ring].
+
 ### Bio Snapshot
 
 English physicist and chemist. Born to a poor blacksmith family. No formal education — apprenticed as a bookbinder. Read the books he bound. Attended lectures at the Royal Institution and wrote to Humphry Davy asking for a job. Appointed Davy's assistant 1813. Became one of the greatest experimental scientists in history. Refused knighthood and burial at Westminster Abbey — religious modesty (Sandemanian sect).

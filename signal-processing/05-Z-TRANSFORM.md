@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+When the region of convergence contains the unit circle, evaluating the system's z-transform there gives its frequency response [@signal-processing-source-04].
+
 The Z-transform is to discrete-time systems what the Laplace transform is to continuous-time.
 It converts difference equations into polynomial algebra, and maps system behavior onto the complex plane.
 

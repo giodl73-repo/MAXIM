@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-DISEASE-SURVEILLANCE.md or promote .proof/backfill/sources/public-health/proof-source/02-DISEASE-SURVEILLANCE.source.md after review"
 proof_original: "02-DISEASE-SURVEILLANCE.md"
+proof_repair_command: "proof backfill 02-DISEASE-SURVEILLANCE.md --output-source .proof/backfill/sources/public-health/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Disease Surveillance
 
 ## The Big Picture
+
+Ongoing analysis of surveillance data helps public health teams identify unusual changes and monitor trends over time [@public-health-source-02].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

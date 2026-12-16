@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A Kubernetes Deployment manages Pods through ReplicaSets and reconciles them toward a declared state [@computing-source-12].
+
 ```
 The Problem Docker Alone Doesn't Solve
 ========================================

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PROTOCOLS.md or promote .proof/backfill/sources/cryptography/proof-source/03-PROTOCOLS.source.md after review"
 proof_original: "03-PROTOCOLS.md"
+proof_repair_command: "proof backfill 03-PROTOCOLS.md --output-source .proof/backfill/sources/cryptography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 03 — Cryptographic Protocols
 
 ## TLS 1.3, SSH, Signal Protocol, Noise Framework, Key Management
+
+TLS 1.3 provides server authentication and protects application traffic for confidentiality and integrity [@net-rfc8446].
 
 ---
 

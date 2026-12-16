@@ -48,6 +48,8 @@ updated: null
 
 ## Lithostratigraphy
 
+Lithostratigraphic units are defined by observable rock characteristics and stratigraphic relationships [@paleo-ics-litho].
+
 ```
 STRATIGRAPHIC HIERARCHY AS CONTAINMENT SCHEMA:
 

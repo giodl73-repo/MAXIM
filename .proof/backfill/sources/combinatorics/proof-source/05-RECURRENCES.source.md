@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-RECURRENCES.md or promote .proof/backfill/sources/combinatorics/proof-source/05-RECURRENCES.source.md after review"
 proof_original: "05-RECURRENCES.md"
+proof_repair_command: "proof backfill 05-RECURRENCES.md --output-source .proof/backfill/sources/combinatorics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -118,6 +121,8 @@ undetermined coefficients for ODEs.
 ---
 
 ## Layer 2 — Worked Example: Fibonacci and Tilings
+
+A board covered by unit squares and dominoes ends in exactly one of those two tiles. Removing the last tile leaves a board shorter by one or two, which gives the Fibonacci recurrence [@mitCountingText, ch. 15].
 
 ```
    PROBLEM: # of ways to tile a 1xn strip with 1x1 squares and 1x2 dominoes.

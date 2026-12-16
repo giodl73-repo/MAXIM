@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-PHOTONIC-DEVICES.md or promote .proof/backfill/sources/optics/proof-source/05-PHOTONIC-DEVICES.source.md after review"
 proof_original: "05-PHOTONIC-DEVICES.md"
+proof_repair_command: "proof backfill 05-PHOTONIC-DEVICES.md --output-source .proof/backfill/sources/optics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,11 @@ Photonic devices are the optics equivalent of electronic components: converters 
 ---
 
 ## Photodetectors
+
+Photodiode responsivity relates the generated photocurrent to optical power.
+Specify the wavelength and the power measurement convention, such as incident
+power at the detector, and use the ratio within the detector's linear
+response range [@paschottaResponsivity].
 
 ### PIN Photodiode
 

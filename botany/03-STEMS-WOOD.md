@@ -78,6 +78,8 @@ MONOCOT STEM: vascular bundles scattered throughout (no ring)
 
 ## Secondary Growth: Building Wood
 
+The vascular cambium adds secondary xylem on its inner side and secondary phloem on its outer side. The accumulating secondary xylem forms wood [@openstaxPlantStems].
+
 Secondary growth is what makes a tree. The vascular cambium (a one-cell-thick lateral meristem) divides repeatedly, pushing new cells inward (→ wood) and outward (→ phloem).
 
 ```

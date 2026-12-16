@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ROPE-PROPERTIES.md or promote .proof/backfill/sources/rope-cordage/proof-source/04-ROPE-PROPERTIES.source.md after review"
 proof_original: "04-ROPE-PROPERTIES.md"
+proof_repair_command: "proof backfill 04-ROPE-PROPERTIES.md --output-source .proof/backfill/sources/rope-cordage/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Rope Properties: Strength, Elongation, Abrasion, UV, Creep
 
 ## The Performance Framework
+
+Creep is a gradual increase in rope length under sustained load [@rope-cordage-source-04].
 
 Rope performance is multidimensional. A rope optimized for strength may fail on UV exposure; a rope optimized for shock absorption may creep unacceptably under sustained load. The correct specification requires knowing which properties govern the application.
 

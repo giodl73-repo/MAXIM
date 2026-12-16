@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-SCIENTIFIC-COMPUTING.md or promote .proof/backfill/sources/numerical-methods/proof-source/09-SCIENTIFIC-COMPUTING.source.md after review"
 proof_original: "09-SCIENTIFIC-COMPUTING.md"
+proof_repair_command: "proof backfill 09-SCIENTIFIC-COMPUTING.md --output-source .proof/backfill/sources/numerical-methods/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -840,6 +843,8 @@ NUMBA — JIT for Python loops:
 ---
 
 ## Putting It Together: A Scientific Computing Workflow
+
+Track scripts and configuration in version control and keep the workflow that regenerates results. Recording those inputs makes it possible to connect a numerical result to the revision that produced it [@wilsonScientificComputing].
 
 ```
 PROBLEM: Solve 2D Poisson equation on irregular domain (FEM, module 07)

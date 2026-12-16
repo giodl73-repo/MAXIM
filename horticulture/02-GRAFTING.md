@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Grafting joins a scion to a rootstock. Contact between their cambial tissues helps the graft form a union [@missouri-grafting].
+
 Grafting is the union of two plants so that they grow as one. It is the foundational technique for fruit tree production and an increasingly standard practice in vegetables. The underlying biology is cellular: the graft works only when vascular tissues from both partners reconnect.
 
 ```

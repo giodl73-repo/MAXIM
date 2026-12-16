@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/05-structs-enums-patterns-and-match.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/05-structs-enums-patterns-and-match.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:05-structs-enums-patterns-and-match]
 concepts: [structs, enums, algebraic data types, destructuring, match, guards, exhaustiveness, let-else, if let, while let]
 root_concepts: [algebraic data types]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `4` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

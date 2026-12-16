@@ -69,6 +69,8 @@ logic matters more than the diagramming syntax.
 
 ## Map Rust Evidence to Control Intent
 
+Map each control claim to a specific practice and name the artifact or activity that supports it. Keep residual findings open when the collected evidence only covers part of the practice [@nistSsdf11].
+
 | Engineering artifact | Can support control intent for | Must not be claimed as |
 |----------------------|-------------------------------|------------------------|
 | Threat model | risk assessment, secure design, change review | complete vulnerability inventory |

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A mortise-and-tenon joint fits a projection from one piece into a matching recess in another [@woodworking-source-04].
+
 Joinery is the engineering core of woodworking. Each joint type solves a specific mechanical problem with a specific combination of strength axes, glue surface area, and wood movement accommodation. Choosing the wrong joint is a structural engineering mistake, not just an aesthetic one.
 
 ```

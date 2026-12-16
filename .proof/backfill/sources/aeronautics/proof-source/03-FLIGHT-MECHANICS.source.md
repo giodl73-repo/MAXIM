@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-FLIGHT-MECHANICS.md or promote .proof/backfill/sources/aeronautics/proof-source/03-FLIGHT-MECHANICS.source.md after review"
 proof_original: "03-FLIGHT-MECHANICS.md"
+proof_repair_command: "proof backfill 03-FLIGHT-MECHANICS.md --output-source .proof/backfill/sources/aeronautics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,10 @@ updated: null
 ---
 
 ## Big Picture: Flight Mechanics Stack
+
+Static stability concerns the initial tendency after a disturbance.
+Dynamic stability describes how the subsequent motion evolves over
+time [@faaPilotHandbook25c, Chapter 5].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

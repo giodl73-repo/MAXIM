@@ -46,6 +46,8 @@ updated: null
 
 ## Chemical Bonding in Minerals
 
+Ionic bonding involves attraction between oppositely charged ions, while covalent bonding involves shared electrons [@min-bc-bonding].
+
 The four bonding types produce drastically different mineral properties:
 
 ```

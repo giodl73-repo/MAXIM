@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-FLOAT-GLASS.md or promote .proof/backfill/sources/glassmaking/proof-source/04-FLOAT-GLASS.source.md after review"
 proof_original: "04-FLOAT-GLASS.md"
+proof_repair_command: "proof backfill 04-FLOAT-GLASS.md --output-source .proof/backfill/sources/glassmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -142,6 +145,8 @@ PRE-FLOAT COMPARISON:
 ---
 
 ## Float Process Details
+
+In the float process, a glass ribbon forms on a bath of molten tin. The ribbon then passes through controlled cooling in an annealing lehr [@pilkingtonFloatProcess].
 
 ```
 THE TIN BATH — PHYSICS

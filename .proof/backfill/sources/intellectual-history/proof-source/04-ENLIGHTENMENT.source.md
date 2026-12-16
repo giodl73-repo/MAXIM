@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-ENLIGHTENMENT.md or promote .proof/backfill/sources/intellectual-history/proof-source/04-ENLIGHTENMENT.source.md after review"
 proof_original: "04-ENLIGHTENMENT.md"
+proof_repair_command: "proof backfill 04-ENLIGHTENMENT.md --output-source .proof/backfill/sources/intellectual-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ postcolonial and feminist scholarship.
 ---
 
 ## Core Enlightenment Ideas
+
+Enlightenment thought included both rationalist and empiricist approaches. Its thinkers differed over how reason and experience justify claims about the world [@sep-enlightenment].
 
 ### The Centrality of Reason
 

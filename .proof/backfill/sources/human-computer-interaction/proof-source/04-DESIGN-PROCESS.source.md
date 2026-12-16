@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-DESIGN-PROCESS.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/04-DESIGN-PROCESS.source.md after review"
 proof_original: "04-DESIGN-PROCESS.md"
+proof_repair_command: "proof backfill 04-DESIGN-PROCESS.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/04-DESIGN-PROCESS.md
 canonical_path: human-computer-interaction/04-DESIGN-PROCESS.md
-backsource_ids: [proof-backfill:human-computer-interaction:04-design-process]
+backsource_ids: [proof-backfill:human-computer-interaction:04-design-process, git-history:human-computer-interaction:04-design-process]
 concepts: [user-centered-design, double-diamond, design-thinking, personas, scenarios, prototyping-fidelity, design-systems]
 root_concepts: [design-process]
 index_roles: [guide, root-concept]
@@ -95,6 +98,8 @@ because it compiles and demos** — it's done when it passes the test. Here the 
 ---
 
 ## 1. Human-Centred Design — The Standards-Grade Loop
+
+The standard calls for user-centred evaluation to guide and refine the design. Feedback can change both proposed solutions and the team’s understanding of what users need [@iso-hcd-9241-210-preview].
 
 ISO 9241-210 codifies four iterative activities and six principles. The activities are the loop
 above; the principles are the guardrails:

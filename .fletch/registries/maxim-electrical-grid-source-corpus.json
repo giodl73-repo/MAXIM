@@ -4,7 +4,7 @@
   "registry_id": "maxim-electrical-grid-source-corpus",
   "fletches": [
     {
-      "id": "maxim.electrical-grid.source-corpus.pebble",
+      "id": "maxim.electrical-grid.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-electrical-grid-source-corpus",
+          "to": "maxim.electrical-grid.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-source-corpus.json",
             "module": "electrical-grid",
+            "guide": "electrical-grid/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electrical-grid.generation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electrical-grid",
+            "guide": "electrical-grid/01-GENERATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electrical-grid.renewables.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electrical-grid",
+            "guide": "electrical-grid/02-RENEWABLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electrical-grid.transmission.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electrical-grid",
+            "guide": "electrical-grid/03-TRANSMISSION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electrical-grid.distribution.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electrical-grid",
+            "guide": "electrical-grid/04-DISTRIBUTION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electrical-grid.grid-stability.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electrical-grid",
+            "guide": "electrical-grid/05-GRID-STABILITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electrical-grid.energy-storage.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electrical-grid",
+            "guide": "electrical-grid/06-ENERGY-STORAGE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electrical-grid.smart-grid.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electrical-grid",
+            "guide": "electrical-grid/07-SMART-GRID.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electrical-grid.markets.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electrical-grid",
+            "guide": "electrical-grid/08-MARKETS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.electrical-grid.resilience.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "electrical-grid",
+            "guide": "electrical-grid/09-RESILIENCE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "electrical-grid",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
+          "to": "maxim.electrical-grid.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electrical-grid",
             "guide": "electrical-grid/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.electrical-grid.overview.pebble",
+      "id": "maxim.electrical-grid.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.overview.view",
+          "to": "maxim.electrical-grid.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electrical-grid",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-overview.json",
-            "module": "electrical-grid",
+            "guide": "electrical-grid/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electrical-grid-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
+          "to": "maxim.electrical-grid.generation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electrical-grid",
             "guide": "electrical-grid/01-GENERATION.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.electrical-grid.generation.pebble",
+      "id": "maxim.electrical-grid.generation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.generation.view",
+          "to": "maxim.electrical-grid.generation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electrical-grid",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-generation.json",
-            "module": "electrical-grid",
+            "guide": "electrical-grid/01-GENERATION.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electrical-grid-generation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
+          "to": "maxim.electrical-grid.renewables.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electrical-grid",
             "guide": "electrical-grid/02-RENEWABLES.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.electrical-grid.renewables.pebble",
+      "id": "maxim.electrical-grid.renewables.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.renewables.view",
+          "to": "maxim.electrical-grid.renewables.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electrical-grid",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-renewables.json",
-            "module": "electrical-grid",
+            "guide": "electrical-grid/02-RENEWABLES.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electrical-grid-renewables.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
+          "to": "maxim.electrical-grid.transmission.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electrical-grid",
             "guide": "electrical-grid/03-TRANSMISSION.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.electrical-grid.transmission.pebble",
+      "id": "maxim.electrical-grid.transmission.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.transmission.view",
+          "to": "maxim.electrical-grid.transmission.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electrical-grid",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-transmission.json",
-            "module": "electrical-grid",
+            "guide": "electrical-grid/03-TRANSMISSION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electrical-grid-transmission.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
+          "to": "maxim.electrical-grid.distribution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electrical-grid",
             "guide": "electrical-grid/04-DISTRIBUTION.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.electrical-grid.distribution.pebble",
+      "id": "maxim.electrical-grid.distribution.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.distribution.view",
+          "to": "maxim.electrical-grid.distribution.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electrical-grid",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-distribution.json",
-            "module": "electrical-grid",
+            "guide": "electrical-grid/04-DISTRIBUTION.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electrical-grid-distribution.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
+          "to": "maxim.electrical-grid.grid-stability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electrical-grid",
             "guide": "electrical-grid/05-GRID-STABILITY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.electrical-grid.grid-stability.pebble",
+      "id": "maxim.electrical-grid.grid-stability.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.grid-stability.view",
+          "to": "maxim.electrical-grid.grid-stability.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electrical-grid",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-grid-stability.json",
-            "module": "electrical-grid",
+            "guide": "electrical-grid/05-GRID-STABILITY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electrical-grid-grid-stability.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
+          "to": "maxim.electrical-grid.energy-storage.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electrical-grid",
             "guide": "electrical-grid/06-ENERGY-STORAGE.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.electrical-grid.energy-storage.pebble",
+      "id": "maxim.electrical-grid.energy-storage.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.energy-storage.view",
+          "to": "maxim.electrical-grid.energy-storage.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electrical-grid",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-energy-storage.json",
-            "module": "electrical-grid",
+            "guide": "electrical-grid/06-ENERGY-STORAGE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electrical-grid-energy-storage.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
+          "to": "maxim.electrical-grid.smart-grid.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electrical-grid",
             "guide": "electrical-grid/07-SMART-GRID.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.electrical-grid.smart-grid.pebble",
+      "id": "maxim.electrical-grid.smart-grid.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.smart-grid.view",
+          "to": "maxim.electrical-grid.smart-grid.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electrical-grid",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-smart-grid.json",
-            "module": "electrical-grid",
+            "guide": "electrical-grid/07-SMART-GRID.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electrical-grid-smart-grid.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
+          "to": "maxim.electrical-grid.markets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electrical-grid",
             "guide": "electrical-grid/08-MARKETS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.electrical-grid.markets.pebble",
+      "id": "maxim.electrical-grid.markets.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.markets.view",
+          "to": "maxim.electrical-grid.markets.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electrical-grid",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-markets.json",
-            "module": "electrical-grid",
+            "guide": "electrical-grid/08-MARKETS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electrical-grid-markets.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
+          "to": "maxim.electrical-grid.resilience.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "electrical-grid",
             "guide": "electrical-grid/09-RESILIENCE.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.electrical-grid.resilience.pebble",
+      "id": "maxim.electrical-grid.resilience.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.electrical-grid.resilience.view",
+          "to": "maxim.electrical-grid.resilience.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "electrical-grid",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.electrical-grid.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-electrical-grid-resilience.json",
-            "module": "electrical-grid",
+            "guide": "electrical-grid/09-RESILIENCE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-electrical-grid-resilience.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

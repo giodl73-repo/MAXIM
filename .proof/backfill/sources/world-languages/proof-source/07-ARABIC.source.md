@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-ARABIC.md or promote .proof/backfill/sources/world-languages/proof-source/07-ARABIC.source.md after review"
 proof_original: "07-ARABIC.md"
+proof_repair_command: "proof backfill 07-ARABIC.md --output-source .proof/backfill/sources/world-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Arabic — Language Reference
 
 ## Profile at a Glance
+
+Modern Standard Arabic is used in formal writing and news, while speakers commonly use regional varieties in everyday conversation [@world-languages-source-07].
 
 ```
 +--------------------------------------------------------------------+

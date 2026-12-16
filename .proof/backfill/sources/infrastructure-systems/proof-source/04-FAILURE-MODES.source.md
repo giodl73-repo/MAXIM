@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-FAILURE-MODES.md or promote .proof/backfill/sources/infrastructure-systems/proof-source/04-FAILURE-MODES.source.md after review"
 proof_original: "04-FAILURE-MODES.md"
+proof_repair_command: "proof backfill 04-FAILURE-MODES.md --output-source .proof/backfill/sources/infrastructure-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ INFRASTRUCTURE FAILURE TAXONOMY
 ---
 
 ## Physical Failure Modes
+
+The Fern Hollow Bridge investigation found that corrosion and loss of steel section contributed to the failure of a nonredundant member. It also linked the deterioration to failures to act on maintenance recommendations [@ntsb-fern-hollow].
 
 ### Corrosion
 

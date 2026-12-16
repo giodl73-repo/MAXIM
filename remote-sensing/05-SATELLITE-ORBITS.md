@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A sun-synchronous orbit crosses a given latitude at approximately the same local solar time on each pass in the same direction [@remote-sensing-05].
+
 The orbit a satellite occupies determines what it can see, when, and how often. Remote sensing missions are mostly in Low Earth Orbit (LEO), with a subset in Geosynchronous (GEO). The dominant LEO design for Earth observation is the **Sun-Synchronous Orbit (SSO)**: a near-polar orbit whose precession exactly compensates for Earth's revolution around the Sun, ensuring the satellite always crosses the equator at the same local solar time.
 
 ```

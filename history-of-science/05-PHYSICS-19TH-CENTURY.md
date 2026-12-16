@@ -258,6 +258,8 @@ radioactivity. Correct physics + wrong physical model = wrong result.
 
 ## Layer 2: Electromagnetism — Fields and the Unification of Light
 
+Maxwell's 1865 paper connected electromagnetic theory with light by comparing the calculated propagation speed of electromagnetic disturbances with measured values for light. The equations in modern vector form are a later presentation [@maxwell1865Field].
+
 ### Faraday — The Field Concept
 
 Michael Faraday (1791-1867) had no formal mathematical education but developed the **field concept** — perhaps the most important conceptual advance in 19th-century physics.

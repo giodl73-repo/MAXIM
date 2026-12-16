@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-HISTORY-SCIENCE-IDEAS.md or promote .proof/backfill/sources/intellectual-history/proof-source/08-HISTORY-SCIENCE-IDEAS.source.md after review"
 proof_original: "08-HISTORY-SCIENCE-IDEAS.md"
+proof_repair_command: "proof backfill 08-HISTORY-SCIENCE-IDEAS.md --output-source .proof/backfill/sources/intellectual-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -70,6 +73,8 @@ through internalist-externalist debates, to contextual, sociological, and postco
 ---
 
 ## The Major Historiographical Debates
+
+Calling a change a scientific revolution raises questions about its scale and timing, and about which practices or concepts were retained through the change [@sep-scientific-revolutions].
 
 ### The Internalist-Externalist Debate
 

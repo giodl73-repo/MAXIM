@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CORAL-REEFS.md or promote .proof/backfill/sources/marine-biology/proof-source/03-CORAL-REEFS.source.md after review"
 proof_original: "03-CORAL-REEFS.md"
+proof_repair_command: "proof backfill 03-CORAL-REEFS.md --output-source .proof/backfill/sources/marine-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -83,6 +86,8 @@ ENERGY FLOW:
 ---
 
 ## Coral Biology: The Polyp
+
+Reef-building coral polyps secrete calcium carbonate skeletons that contribute to the reef framework [@marbio-noaa-coral].
 
 A coral "colony" is millions of genetically identical clonal polyps, each a tiny
 animal related to sea anemones.

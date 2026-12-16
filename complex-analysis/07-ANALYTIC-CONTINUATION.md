@@ -55,6 +55,8 @@ ANALYTIC CONTINUATION — PROCESS
 
 ## Identity Theorem — Proof and Implications
 
+If two holomorphic functions on a connected domain agree on a set with an accumulation point inside the domain, they agree throughout it [@dlmfComplexVariables].
+
 **Theorem**: If f: Ω → ℂ is holomorphic on a connected domain Ω and the zero set Z(f) = {z ∈ Ω: f(z) = 0} has an accumulation point in Ω, then f ≡ 0.
 
 **Proof**: Let Z̊ = interior of Z(f) and Z' = Ω \ Z̊. Both are open (Z̊ by definition; Z' because if z₀ ∈ Z' is not a zero, by continuity f ≠ 0 in a neighborhood; if z₀ is an isolated zero, the neighborhood minus z₀ has no zeros). Since Ω is connected and Ω = Z̊ ∪ Z', either Z̊ = ∅ or Z' = ∅.

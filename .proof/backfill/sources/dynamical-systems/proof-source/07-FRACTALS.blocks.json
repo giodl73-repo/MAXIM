@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 103,
+      "line": 105,
       "heading_context": "## Iterated Function Systems: Fractals as Fixed Points",
       "confidence": "candidate",
       "text": "   An IFS is a finite set of CONTRACTION maps {w1, ..., wk} on R^n\n   (each shrinks distances: |wi(x) - wi(y)| <= s|x-y|, s < 1).\n\n   Define the HUTCHINSON OPERATOR on sets:\n        W(S) = w1(S) U w2(S) U ... U wk(S)    (apply all, union the images)\n\n   THEOREM (Hutchinson): W is a contraction in the Hausdorff metric on\n   compact sets. By Banach's fixed-point theorem it has a UNIQUE fixed set\n   A* (the ATTRACTOR of the IFS) with W(A*) = A*, and W^n(S0) -> A* from\n   ANY starting set S0.\n\n   SIERPINSKI TRIANGLE as an IFS (3 maps, each scale 1/2 to a corner):\n        w1: shrink toward bottom-left    Start with ANY S0:\n        w2: shrink toward bottom-right        []  ->   /\\  ->  /\\/\\  -> ...\n        w3: shrink toward top                          --      ----\n                                          converges to the Sierpinski gasket\n                                          regardless of S0.",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "diagram_like",
-      "line": 172,
+      "line": 174,
       "heading_context": "## Multifractals: When One Dimension Isn't Enough",
       "confidence": "candidate",
       "text": "   GENERALIZED (RENYI) DIMENSIONS D_q weight boxes by visitation\n   probability p_i raised to the q:\n\n                1        ln SUM p_i^q\n        D_q = ----- lim  ------------         D_q is NON-INCREASING in q.\n              q-1  eps->0   ln eps\n\n        D_0 = box-counting (geometry only; ignores p_i)\n        D_1 = information dimension (entropy scaling; L'Hopital limit)\n        D_2 = correlation dimension (pair counting; Ch. 06)\n\n   MONOFRACTAL:  D_q = const for all q (uniform measure).\n   MULTIFRACTAL: D_q strictly decreasing -> a whole SPECTRUM f(alpha) of\n                 interwoven fractal subsets of differing local density.",

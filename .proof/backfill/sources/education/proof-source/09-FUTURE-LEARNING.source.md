@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-FUTURE-LEARNING.md or promote .proof/backfill/sources/education/proof-source/09-FUTURE-LEARNING.source.md after review"
 proof_original: "09-FUTURE-LEARNING.md"
+proof_repair_command: "proof backfill 09-FUTURE-LEARNING.md --output-source .proof/backfill/sources/education/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ AI is expanding the tools available for teaching and learning -- intelligent tut
 ---
 
 ## Bloom's 2 Sigma Problem (1984)
+
+Bloom reported that the average student in the tutoring condition scored about two standard deviations above the conventional-class mean in the studies he summarized. The comparison used the control class’s standard deviation and reflected the particular tutoring and mastery-learning arrangements studied [@bloom-two-sigma, p. 4].
 
 Benjamin Bloom's research is the theoretical foundation for the AI tutoring promise:
 

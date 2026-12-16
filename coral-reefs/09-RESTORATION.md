@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Reef restoration can include returning nursery-grown colonies to damaged sites and improving habitat conditions for natural coral growth [@noaa-coral-restoration].
+
 Reef restoration is a young field confronting an enormous mismatch of scale: the global reef crisis affects ~300,000 km² of reef, while even the most ambitious restoration programs operate at hectare to sub-km² scale. This is not a reason to abandon restoration — it serves critical functions in local reef recovery and in developing the tools for larger-scale interventions. But it requires clear-eyed assessment of what each technique can and cannot achieve.
 
 ```

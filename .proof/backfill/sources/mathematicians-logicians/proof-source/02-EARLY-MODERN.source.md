@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-EARLY-MODERN.md or promote .proof/backfill/sources/mathematicians-logicians/proof-source/02-EARLY-MODERN.source.md after review"
 proof_original: "02-EARLY-MODERN.md"
+proof_repair_command: "proof backfill 02-EARLY-MODERN.md --output-source .proof/backfill/sources/mathematicians-logicians/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ KEY INTELLECTUAL CONNECTIONS:
 ---
 
 ## René Descartes (1596–1650)
+
+Descartes published *La Géométrie* as an appendix to the *Discourse on Method*, using algebra to treat geometric problems [@mathbio-descartes].
 
 ### Who He Was
 

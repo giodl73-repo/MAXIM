@@ -62,6 +62,8 @@ THE AGE OF EUROPEAN EXPLORATION: 1415–1522
 
 ## Vasco da Gama (1460–1524)
 
+Da Gama left Lisbon in 1497 and reached the Indian port of Calicut in 1498 after sailing around Africa [@ignca-da-gama-calicut].
+
 ### Bio Snapshot
 
 Portuguese nobleman and navigator. Commissioned by King Manuel I to complete what Bartolomeu Dias had proven possible — round Africa and reach India. Three voyages (1497–99, 1502–03, 1524). Died in India on his third voyage. His route opened a maritime trade monopoly that made Portugal temporarily the wealthiest country in Europe.

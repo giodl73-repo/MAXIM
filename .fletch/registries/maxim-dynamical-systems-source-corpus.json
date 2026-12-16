@@ -4,7 +4,7 @@
   "registry_id": "maxim-dynamical-systems-source-corpus",
   "fletches": [
     {
-      "id": "maxim.dynamical-systems.source-corpus.pebble",
+      "id": "maxim.dynamical-systems.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-dynamical-systems-source-corpus",
+          "to": "maxim.dynamical-systems.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-source-corpus.json",
             "module": "dynamical-systems",
+            "guide": "dynamical-systems/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dynamical-systems.flows-and-fixed-points.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dynamical-systems",
+            "guide": "dynamical-systems/01-FLOWS-AND-FIXED-POINTS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dynamical-systems.stability-and-linearization.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dynamical-systems",
+            "guide": "dynamical-systems/02-STABILITY-AND-LINEARIZATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dynamical-systems.bifurcations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dynamical-systems",
+            "guide": "dynamical-systems/03-BIFURCATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dynamical-systems.limit-cycles.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dynamical-systems",
+            "guide": "dynamical-systems/04-LIMIT-CYCLES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dynamical-systems.chaos.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dynamical-systems",
+            "guide": "dynamical-systems/05-CHAOS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dynamical-systems.strange-attractors.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dynamical-systems",
+            "guide": "dynamical-systems/06-STRANGE-ATTRACTORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dynamical-systems.fractals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dynamical-systems",
+            "guide": "dynamical-systems/07-FRACTALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dynamical-systems.discrete-maps.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dynamical-systems",
+            "guide": "dynamical-systems/08-DISCRETE-MAPS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.dynamical-systems.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "dynamical-systems",
+            "guide": "dynamical-systems/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "dynamical-systems",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
+          "to": "maxim.dynamical-systems.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dynamical-systems",
             "guide": "dynamical-systems/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.dynamical-systems.overview.pebble",
+      "id": "maxim.dynamical-systems.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.overview.view",
+          "to": "maxim.dynamical-systems.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dynamical-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-overview.json",
-            "module": "dynamical-systems",
+            "guide": "dynamical-systems/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dynamical-systems-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
+          "to": "maxim.dynamical-systems.flows-and-fixed-points.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dynamical-systems",
             "guide": "dynamical-systems/01-FLOWS-AND-FIXED-POINTS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.dynamical-systems.flows-and-fixed-points.pebble",
+      "id": "maxim.dynamical-systems.flows-and-fixed-points.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.flows-and-fixed-points.view",
+          "to": "maxim.dynamical-systems.flows-and-fixed-points.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dynamical-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-flows-and-fixed-points.json",
-            "module": "dynamical-systems",
+            "guide": "dynamical-systems/01-FLOWS-AND-FIXED-POINTS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dynamical-systems-flows-and-fixed-points.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
+          "to": "maxim.dynamical-systems.stability-and-linearization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dynamical-systems",
             "guide": "dynamical-systems/02-STABILITY-AND-LINEARIZATION.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.dynamical-systems.stability-and-linearization.pebble",
+      "id": "maxim.dynamical-systems.stability-and-linearization.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.stability-and-linearization.view",
+          "to": "maxim.dynamical-systems.stability-and-linearization.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dynamical-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-stability-and-linearization.json",
-            "module": "dynamical-systems",
+            "guide": "dynamical-systems/02-STABILITY-AND-LINEARIZATION.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dynamical-systems-stability-and-linearization.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
+          "to": "maxim.dynamical-systems.bifurcations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dynamical-systems",
             "guide": "dynamical-systems/03-BIFURCATIONS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.dynamical-systems.bifurcations.pebble",
+      "id": "maxim.dynamical-systems.bifurcations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.bifurcations.view",
+          "to": "maxim.dynamical-systems.bifurcations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dynamical-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-bifurcations.json",
-            "module": "dynamical-systems",
+            "guide": "dynamical-systems/03-BIFURCATIONS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dynamical-systems-bifurcations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
+          "to": "maxim.dynamical-systems.limit-cycles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dynamical-systems",
             "guide": "dynamical-systems/04-LIMIT-CYCLES.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.dynamical-systems.limit-cycles.pebble",
+      "id": "maxim.dynamical-systems.limit-cycles.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.limit-cycles.view",
+          "to": "maxim.dynamical-systems.limit-cycles.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dynamical-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-limit-cycles.json",
-            "module": "dynamical-systems",
+            "guide": "dynamical-systems/04-LIMIT-CYCLES.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dynamical-systems-limit-cycles.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
+          "to": "maxim.dynamical-systems.chaos.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dynamical-systems",
             "guide": "dynamical-systems/05-CHAOS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.dynamical-systems.chaos.pebble",
+      "id": "maxim.dynamical-systems.chaos.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.chaos.view",
+          "to": "maxim.dynamical-systems.chaos.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dynamical-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-chaos.json",
-            "module": "dynamical-systems",
+            "guide": "dynamical-systems/05-CHAOS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dynamical-systems-chaos.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
+          "to": "maxim.dynamical-systems.strange-attractors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dynamical-systems",
             "guide": "dynamical-systems/06-STRANGE-ATTRACTORS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.dynamical-systems.strange-attractors.pebble",
+      "id": "maxim.dynamical-systems.strange-attractors.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.strange-attractors.view",
+          "to": "maxim.dynamical-systems.strange-attractors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dynamical-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-strange-attractors.json",
-            "module": "dynamical-systems",
+            "guide": "dynamical-systems/06-STRANGE-ATTRACTORS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dynamical-systems-strange-attractors.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
+          "to": "maxim.dynamical-systems.fractals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dynamical-systems",
             "guide": "dynamical-systems/07-FRACTALS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.dynamical-systems.fractals.pebble",
+      "id": "maxim.dynamical-systems.fractals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.fractals.view",
+          "to": "maxim.dynamical-systems.fractals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dynamical-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-fractals.json",
-            "module": "dynamical-systems",
+            "guide": "dynamical-systems/07-FRACTALS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dynamical-systems-fractals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
+          "to": "maxim.dynamical-systems.discrete-maps.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dynamical-systems",
             "guide": "dynamical-systems/08-DISCRETE-MAPS.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.dynamical-systems.discrete-maps.pebble",
+      "id": "maxim.dynamical-systems.discrete-maps.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.discrete-maps.view",
+          "to": "maxim.dynamical-systems.discrete-maps.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dynamical-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-discrete-maps.json",
-            "module": "dynamical-systems",
+            "guide": "dynamical-systems/08-DISCRETE-MAPS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dynamical-systems-discrete-maps.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
+          "to": "maxim.dynamical-systems.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "dynamical-systems",
             "guide": "dynamical-systems/09-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.dynamical-systems.applications.pebble",
+      "id": "maxim.dynamical-systems.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.dynamical-systems.applications.view",
+          "to": "maxim.dynamical-systems.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "dynamical-systems",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.dynamical-systems.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-dynamical-systems-applications.json",
-            "module": "dynamical-systems",
+            "guide": "dynamical-systems/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-dynamical-systems-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-INDUSTRIAL-METALS.md or promote .proof/backfill/sources/construction-materials/proof-source/04-INDUSTRIAL-METALS.source.md after review"
 proof_original: "04-INDUSTRIAL-METALS.md"
+proof_repair_command: "proof backfill 04-INDUSTRIAL-METALS.md --output-source .proof/backfill/sources/construction-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -196,6 +199,8 @@ WROUGHT IRON PUDDLING PROCESS
 ---
 
 ## Bessemer Converter: Mass Production of Structural Steel
+
+The Bessemer process blew air through molten iron, allowing oxygen to react with carbon and lower the melt’s carbon content. The Science Museum Group’s pilot converter was used at the Barrow Haematite Ironworks to refine the process [@smg-bessemer-converter].
 
 ```
 BESSEMER CONVERTER PROCESS (1856)

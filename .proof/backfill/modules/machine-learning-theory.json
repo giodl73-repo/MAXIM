@@ -39,9 +39,10 @@
       "machine-learning-theory/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-machine-learning-theory-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-machine-learning-theory-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-machine-learning-theory-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-machine-learning-theory-source-corpus.mdport.json",
+    "mdport_pack_sections": 140,
     "guide_packs": [
       ".mdport/packs/maxim-machine-learning-theory-overview.mdport.json",
       ".mdport/packs/maxim-machine-learning-theory-pac-learning.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-machine-learning-theory-information-theoretic.mdport.json",
       ".mdport/packs/maxim-machine-learning-theory-open-problems.mdport.json"
     ],
+    "guide_pack_sections": {
+      "machine-learning-theory/00-OVERVIEW.md": 14,
+      "machine-learning-theory/01-PAC-LEARNING.md": 15,
+      "machine-learning-theory/02-VC-DIMENSION.md": 13,
+      "machine-learning-theory/03-RADEMACHER.md": 15,
+      "machine-learning-theory/04-BIAS-VARIANCE.md": 14,
+      "machine-learning-theory/05-KERNEL-METHODS.md": 14,
+      "machine-learning-theory/06-NEURAL-TANGENT.md": 14,
+      "machine-learning-theory/07-DOUBLE-DESCENT.md": 13,
+      "machine-learning-theory/08-INFORMATION-THEORETIC.md": 14,
+      "machine-learning-theory/09-OPEN-PROBLEMS.md": 14
+    },
     "fletch_registry": ".fletch/registries/maxim-machine-learning-theory-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

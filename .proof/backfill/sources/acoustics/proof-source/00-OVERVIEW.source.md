@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/acoustics/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/acoustics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Acoustics — Overview
 
 ## The Big Picture
+
+In air and other fluids, a sound wave carries pressure variations through the
+medium. The fluid particles oscillate locally while the disturbance travels
+[@openstaxSoundWaves, §17.1].
 
 Acoustics is the physics and engineering of mechanical waves in elastic media.
 Sound is a longitudinal pressure wave: molecules oscillate parallel to the direction of propagation.

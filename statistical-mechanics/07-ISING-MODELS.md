@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The nearest-neighbor Ising model places two-valued spins on a lattice and couples adjacent spins [@statistical-mechanics-source-05].
+
 The Ising model is the hydrogen atom of statistical mechanics. Simple enough to admit exact
 solutions in 1D and 2D, rich enough to capture the essential physics of phase transitions,
 and general enough that it maps to dozens of other problems. The 1D solution is a warm-up;

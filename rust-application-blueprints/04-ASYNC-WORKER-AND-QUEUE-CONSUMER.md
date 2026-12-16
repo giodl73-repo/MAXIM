@@ -77,6 +77,8 @@ attempt/deadline information, and payload.
 
 ## Delivery Semantics
 
+Kafka consumers that record their offset after processing can process the same record again when a crash occurs between processing and the offset update. If processing writes to another system, coordinate the output and progress record at that boundary [@apacheKafkaDesign].
+
 | Strategy | Completion point | Cost |
 |----------|------------------|------|
 | Ack before work | broker forgets before effects | loss on crash; rarely acceptable |

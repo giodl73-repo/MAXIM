@@ -49,6 +49,8 @@ updated: null
 
 ## Iron Oxides
 
+Hematite and magnetite are iron oxides with different compositions: Fe₂O₃ and Fe₃O₄, respectively [@min-ou-oxides].
+
 Iron is the most abundant metal in Earth and the foundation of the steel economy.
 
 ```

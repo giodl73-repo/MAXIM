@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: computing/03-JS-TS.md
 canonical_path: computing/03-JS-TS.md
-backsource_ids: [proof-backfill:computing-software:03-js-ts, git-history:computing-software:03-js-ts]
+backsource_ids: [proof-backfill:computing-software:03-javascript-typescript, git-history:computing-software:03-javascript-typescript]
 concepts: [javascript, typescript, ecmascript, module systems, commonjs, esm, tsconfig, runtime environments]
 root_concepts: [javascript, typescript]
 index_roles: [guide, root-concept]
@@ -20,6 +20,8 @@ updated: null
 # JavaScript & TypeScript — A Layered Guide
 
 ## The Big Picture
+
+TypeScript checks types in JavaScript programs before the code runs [@computing-source-03].
 
 JavaScript is a runtime language. TypeScript is a compile-time layer on top of it. They are not alternatives — TypeScript *becomes* JavaScript.
 

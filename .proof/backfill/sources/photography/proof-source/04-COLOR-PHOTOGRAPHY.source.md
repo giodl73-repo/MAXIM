@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-COLOR-PHOTOGRAPHY.md or promote .proof/backfill/sources/photography/proof-source/04-COLOR-PHOTOGRAPHY.source.md after review"
 proof_original: "04-COLOR-PHOTOGRAPHY.md"
+proof_repair_command: "proof backfill 04-COLOR-PHOTOGRAPHY.md --output-source .proof/backfill/sources/photography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -91,6 +94,10 @@ DIGITAL SENSOR AS ADDITIVE SYSTEM:
 ---
 
 ## Subtractive Color: How Color Film Works
+
+In the color-negative example documented by Kodak, the blue-sensitive layer
+forms yellow dye, the green-sensitive layer forms magenta, and the
+red-sensitive layer forms cyan [@kodakMotionPictureColor].
 
 ### Subtractive Primary Geometry
 

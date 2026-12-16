@@ -60,6 +60,8 @@ THE SEATING PROBLEM:
 
 ## Anthropometry
 
+Workstation seating needs to fit the user. OSHA’s guide calls for a seat that supports the thighs while leaving the feet supported, with a footrest when needed [@osha-workstation-chairs].
+
 **Anthropometry** = measurement of the human body for design purposes. The classic problem:
 
 ```

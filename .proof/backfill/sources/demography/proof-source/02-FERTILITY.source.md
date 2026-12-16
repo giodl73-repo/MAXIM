@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-FERTILITY.md or promote .proof/backfill/sources/demography/proof-source/02-FERTILITY.source.md after review"
 proof_original: "02-FERTILITY.md"
+proof_repair_command: "proof backfill 02-FERTILITY.md --output-source .proof/backfill/sources/demography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,11 @@ updated: null
 ```
 
 ## Key Period Fertility Measures
+
+Period total fertility applies one period's age-specific rates to a
+hypothetical cohort. It summarizes the rates at that time rather than
+counting the births a real cohort eventually has
+[@unWpp2024Methodology, Glossary].
 
 ```
 AGE-SPECIFIC FERTILITY RATE (ASFR):

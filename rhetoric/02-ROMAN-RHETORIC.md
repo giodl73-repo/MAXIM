@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Quintilian reviews competing definitions of rhetoric before defending its connection to speaking well [@rhetoric-source-02].
+
 Roman rhetoric is Greek rhetoric institutionalized, expanded, and systematized for a society in which public speaking was the path to political power. Cicero and Quintilian are not just important figures in rhetorical history — they are the defining voices of Western humanist education for 1,500 years.
 
 ```

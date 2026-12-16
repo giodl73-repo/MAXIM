@@ -84,6 +84,8 @@ A CONTRACT WITH GOD (Eisner, 1978, Baronet Press)
 
 ## Eisner's Influence as Theorist
 
+Eisner’s *Comics and Sequential Art* developed from his teaching and presents framing, timing, lettering, and other decisions as techniques creators can study and practice [@eisner-sequential-art].
+
 ```
 "COMICS AND SEQUENTIAL ART" (EISNER, 1985)
   First serious theoretical account of the medium

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-NISQ-APPLICATIONS.md or promote .proof/backfill/sources/quantum-computing/proof-source/07-NISQ-APPLICATIONS.source.md after review"
 proof_original: "07-NISQ-APPLICATIONS.md"
+proof_repair_command: "proof backfill 07-NISQ-APPLICATIONS.md --output-source .proof/backfill/sources/quantum-computing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # NISQ — Near-Term Quantum Devices
 
 ## Big Picture: The NISQ Landscape
+
+Without fault-tolerant error correction, accumulated gate noise limits the size of circuits that a device can execute reliably [@quantum-computing-source-07].
 
 ```
 

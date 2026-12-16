@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-COHOMOLOGY.md or promote .proof/backfill/sources/topology/proof-source/08-COHOMOLOGY.source.md after review"
 proof_original: "08-COHOMOLOGY.md"
+proof_repair_command: "proof backfill 08-COHOMOLOGY.md --output-source .proof/backfill/sources/topology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -92,6 +95,8 @@ UNIVERSAL COEFFICIENT THEOREM:
 ---
 
 ## The Cup Product
+
+The cup product of classes in degrees p and q gives a class in degree p + q. This multiplication supplies information about the cohomology ring beyond its individual groups [@hatcherAlgebraicTopology, §3.2].
 
 ### Construction
 

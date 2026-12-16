@@ -21,6 +21,8 @@ updated: null
 
 ## The Frame
 
+Finite automata recognize regular languages, which can also be described by regular expressions [@computing-source-21].
+
 You know the theory. DFA, NFA, PDA, Turing machine, Rice's theorem, the undecidability of the halting problem — all of that is assumed. The question this guide answers is:
 
 **Where does this machinery actually live in the systems you work with every day?**

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 21-MEASURE-THEORY.md or promote .proof/backfill/sources/mathematics/proof-source/21-MEASURE-THEORY.source.md after review"
 proof_original: "21-MEASURE-THEORY.md"
+proof_repair_command: "proof backfill 21-MEASURE-THEORY.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -128,6 +131,8 @@ arbitrary intersection of σ-algebras is a σ-algebra.
 ---
 
 ## 2. Measures
+
+Countable additivity gives continuity from below for increasing sequences of measurable sets. The corresponding continuity from above for decreasing sequences requires the first set to have finite measure [@taoMeasureTheory].
 
 ### Measure Definition
 

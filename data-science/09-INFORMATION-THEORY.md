@@ -41,6 +41,8 @@ THE INFORMATION THEORY MAP
 
 ## 1. Shannon Entropy
 
+For a discrete source, Shannon entropy weights each outcome’s information content by its probability. Choosing logarithms base two expresses entropy in bits [@shannon1948Communication, section 6].
+
 **Definition**: expected surprise (in bits if log₂, nats if ln):
 ```
 H(X) = -Σ_x p(x) log p(x) = E_p[-log p(X)]

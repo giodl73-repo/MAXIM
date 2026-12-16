@@ -117,6 +117,8 @@ EDUCATION SYSTEM: CAUSAL RELATIONSHIPS
 
 ## Major Frameworks
 
+The National Academies’ synthesis treats social and cultural context as part of learning itself. A learning activity brings together what the learner already knows, the practices of the setting, and the opportunities to participate [@nasem-how-people-learn-ii, chapter 2].
+
 | Framework | Core Claim | Level of Analysis | Policy Implication |
 |-----------|-----------|-------------------|--------------------|
 | **Behaviorism** | Learning = behavior change through reinforcement | Individual | Structured reinforcement, direct instruction |

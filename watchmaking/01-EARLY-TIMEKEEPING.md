@@ -20,6 +20,8 @@ updated: null
 # Watchmaking — 01 Early Timekeeping
 ## Before the Escapement: Sundials, Water Clocks, and Astronomical Time
 
+Early clocks measured time through observable changes such as a moving shadow or the flow of water [@watchmaking-source-01].
+
 ---
 
 ## The Big Picture

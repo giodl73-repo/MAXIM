@@ -87,6 +87,8 @@ All caches use Static RAM (SRAM), which holds a bit stably as long as power is a
 
 ## Cache Organization
 
+In a set-associative cache, the index selects a set, the tag identifies the matching line within that set, and the block offset selects the desired bytes [@cornell-cs3410-cache, Set-Associative Caches].
+
 ### Cache Line
 
 ```

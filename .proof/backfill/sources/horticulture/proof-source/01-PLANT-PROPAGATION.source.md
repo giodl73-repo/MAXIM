@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PLANT-PROPAGATION.md or promote .proof/backfill/sources/horticulture/proof-source/01-PLANT-PROPAGATION.source.md after review"
 proof_original: "01-PLANT-PROPAGATION.md"
+proof_repair_command: "proof backfill 01-PLANT-PROPAGATION.md --output-source .proof/backfill/sources/horticulture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Plant Propagation: Seeds, Cuttings, Division
 
 ## The Big Picture
+
+Cuttings begin as detached plant material. In layering, the shoot develops roots while it is still attached to the parent [@ncsu-plant-propagation].
 
 Plant propagation is the process of creating new plants from existing ones. Every method involves a fundamental trade-off between genetic diversity and clonal fidelity:
 

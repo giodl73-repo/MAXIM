@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-REACTIVE.md or promote .proof/backfill/sources/electronics/proof-source/02-REACTIVE.source.md after review"
 proof_original: "02-REACTIVE.md"
+proof_repair_command: "proof backfill 02-REACTIVE.md --output-source .proof/backfill/sources/electronics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -64,6 +67,8 @@ REACTIVE LANDSCAPE
 ---
 
 ## 1. Capacitors
+
+For an ideal capacitor with constant capacitance, current is proportional to the rate of change of voltage. The first-order RC model follows from combining that relation with the resistor and circuit equations [@mit-circuits-lecture-notes].
 
 ### Basic Relations
 

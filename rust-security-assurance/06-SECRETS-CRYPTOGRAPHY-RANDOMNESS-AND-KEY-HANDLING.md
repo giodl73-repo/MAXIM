@@ -60,6 +60,8 @@ standard and named protocol version, and record a migration path.
 
 ## Randomness: Distinguish Simulation from Security
 
+`getrandom` obtains random bytes from system sources. If the source fails, propagate the error for operations requiring secure randomness instead of substituting a predictable seed [@getrandomDocs].
+
 ```
 deterministic PRNG seed ----> reproducible tests/simulations
 

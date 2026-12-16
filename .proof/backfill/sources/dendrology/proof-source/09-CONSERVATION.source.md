@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-CONSERVATION.md or promote .proof/backfill/sources/dendrology/proof-source/09-CONSERVATION.source.md after review"
 proof_original: "09-CONSERVATION.md"
+proof_repair_command: "proof backfill 09-CONSERVATION.md --output-source .proof/backfill/sources/dendrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -228,6 +231,8 @@ A 200-ha square patch (~450 m side) has essentially **no interior habitat** if i
 ---
 
 ## Section 4 — Reforestation vs. Afforestation
+
+FAO distinguishes re-establishing forest on land classified as forest from establishing forest on land previously classified under a different use [@faoForestDefinitions].
 
 These terms are distinct and the distinction matters for carbon accounting and ecological outcomes.
 

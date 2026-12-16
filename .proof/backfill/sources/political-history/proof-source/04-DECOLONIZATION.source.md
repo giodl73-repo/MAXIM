@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-DECOLONIZATION.md or promote .proof/backfill/sources/political-history/proof-source/04-DECOLONIZATION.source.md after review"
 proof_original: "04-DECOLONIZATION.md"
+proof_repair_command: "proof backfill 04-DECOLONIZATION.md --output-source .proof/backfill/sources/political-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ DECOLONIZATION — GLOBAL MAP AND TIMELINE
 ---
 
 ## Why Decolonization Happened: Causation Debate
+
+In 1960, the UN General Assembly affirmed the right of peoples to self-determination in its declaration on colonial independence [@phist-un-decolonization].
 
 ### Metropolitan vs. Peripheral Causation
 

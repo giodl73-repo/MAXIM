@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Mansa Musa, ruler of Mali, passed through Cairo on his pilgrimage to Mecca in 1324 [@historical-geography-source-13].
+
 ```
 AFRICA — TRADE AXES AND KINGDOMS c. 700–1600 CE
 =================================================

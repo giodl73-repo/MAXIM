@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Cleavage increases cell number, gastrulation organizes germ layers, and organogenesis builds structures from those layers [@openstax-development-organogenesis].
+
 Developmental biology is the science of how a single cell — a fertilized egg — transforms into a complete organism with hundreds of cell types, complex three-dimensional architecture, and functional organ systems. It is fundamentally a study of controlled information expression in space and time.
 
 ```

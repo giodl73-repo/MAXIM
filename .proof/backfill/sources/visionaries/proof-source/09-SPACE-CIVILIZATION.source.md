@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-SPACE-CIVILIZATION.md or promote .proof/backfill/sources/visionaries/proof-source/09-SPACE-CIVILIZATION.source.md after review"
 proof_original: "09-SPACE-CIVILIZATION.md"
+proof_repair_command: "proof backfill 09-SPACE-CIVILIZATION.md --output-source .proof/backfill/sources/visionaries/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Space and Civilization Visionaries: Tsiolkovsky, Sagan, Hawking, Musk
 
 ## The Big Picture
+
+Carl Sagan chaired the committee that selected the sounds and images for the Voyager Golden Records [@visionaries-source-09].
 
 ```
   SPACE CIVILIZATION VISIONARIES: THE SPECTRUM

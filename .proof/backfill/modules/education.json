@@ -39,9 +39,10 @@
       "education/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-education-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-education-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-education-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-education-source-corpus.mdport.json",
+    "mdport_pack_sections": 160,
     "guide_packs": [
       ".mdport/packs/maxim-education-overview.mdport.json",
       ".mdport/packs/maxim-education-learning-theory.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-education-equity.mdport.json",
       ".mdport/packs/maxim-education-future-learning.mdport.json"
     ],
+    "guide_pack_sections": {
+      "education/00-OVERVIEW.md": 9,
+      "education/01-LEARNING-THEORY.md": 18,
+      "education/02-PIAGET-VYGOTSKY.md": 18,
+      "education/03-COGNITIVE-SCIENCE-EDU.md": 19,
+      "education/04-CURRICULUM.md": 18,
+      "education/05-ASSESSMENT.md": 18,
+      "education/06-HIGHER-EDUCATION.md": 13,
+      "education/07-MOOCS-DIGITAL.md": 16,
+      "education/08-EQUITY.md": 16,
+      "education/09-FUTURE-LEARNING.md": 15
+    },
     "fletch_registry": ".fletch/registries/maxim-education-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

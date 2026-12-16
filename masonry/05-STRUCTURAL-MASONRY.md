@@ -53,6 +53,8 @@ STRUCTURAL MASONRY DESIGN DECISION TREE
 
 ## Load Paths in Masonry
 
+A loadbearing concrete masonry wall can carry vertical loads from floors or roofs while also resisting lateral loads such as wind [@mas-cmha-design].
+
 ```
 VERTICAL LOAD PATH
 ==================

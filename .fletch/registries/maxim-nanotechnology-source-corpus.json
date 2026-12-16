@@ -4,7 +4,7 @@
   "registry_id": "maxim-nanotechnology-source-corpus",
   "fletches": [
     {
-      "id": "maxim.nanotechnology.source-corpus.pebble",
+      "id": "maxim.nanotechnology.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,112 @@
       ],
       "edges": [
         {
-          "to": "maxim-nanotechnology-source-corpus",
+          "to": "maxim.nanotechnology.operator-frame.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-source-corpus.json",
             "module": "nanotechnology",
+            "guide": "nanotechnology/00-OPERATOR-FRAME.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nanotechnology.overview.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nanotechnology",
+            "guide": "nanotechnology/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nanotechnology.nanoscale-physics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nanotechnology",
+            "guide": "nanotechnology/01-NANOSCALE-PHYSICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nanotechnology.nanofabrication.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nanotechnology",
+            "guide": "nanotechnology/02-NANOFABRICATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nanotechnology.mems-nems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nanotechnology",
+            "guide": "nanotechnology/03-MEMS-NEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nanotechnology.nanomaterials.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nanotechnology",
+            "guide": "nanotechnology/04-NANOMATERIALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nanotechnology.carbon-nanostructures.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nanotechnology",
+            "guide": "nanotechnology/05-CARBON-NANOSTRUCTURES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nanotechnology.self-assembly.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nanotechnology",
+            "guide": "nanotechnology/06-SELF-ASSEMBLY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nanotechnology.nanoelectronics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nanotechnology",
+            "guide": "nanotechnology/07-NANOELECTRONICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nanotechnology.bionanotechnology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nanotechnology",
+            "guide": "nanotechnology/08-BIONANOTECHNOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.nanotechnology.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "nanotechnology",
+            "guide": "nanotechnology/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +135,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "nanotechnology",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +158,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.operator-frame.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/00-OPERATOR-FRAME.md",
@@ -91,7 +192,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.operator-frame.pebble",
+      "id": "maxim.nanotechnology.operator-frame.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +202,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.operator-frame.view",
+          "to": "maxim.nanotechnology.operator-frame.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-operator-frame.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/00-OPERATOR-FRAME.md",
             "custody": "partial"
           }
         }
@@ -126,13 +218,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-operator-frame.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +379,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/00-OVERVIEW.md",
@@ -320,7 +413,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.overview.pebble",
+      "id": "maxim.nanotechnology.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +423,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.overview.view",
+          "to": "maxim.nanotechnology.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-overview.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -355,13 +439,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +600,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.nanoscale-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/01-NANOSCALE-PHYSICS.md",
@@ -549,7 +634,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.nanoscale-physics.pebble",
+      "id": "maxim.nanotechnology.nanoscale-physics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +644,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.nanoscale-physics.view",
+          "to": "maxim.nanotechnology.nanoscale-physics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-nanoscale-physics.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/01-NANOSCALE-PHYSICS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +660,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-nanoscale-physics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +821,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.nanofabrication.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/02-NANOFABRICATION.md",
@@ -778,7 +855,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.nanofabrication.pebble",
+      "id": "maxim.nanotechnology.nanofabrication.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +865,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.nanofabrication.view",
+          "to": "maxim.nanotechnology.nanofabrication.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-nanofabrication.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/02-NANOFABRICATION.md",
             "custody": "partial"
           }
         }
@@ -813,13 +881,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-nanofabrication.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1042,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.mems-nems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/03-MEMS-NEMS.md",
@@ -1007,7 +1076,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.mems-nems.pebble",
+      "id": "maxim.nanotechnology.mems-nems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1086,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.mems-nems.view",
+          "to": "maxim.nanotechnology.mems-nems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-mems-nems.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/03-MEMS-NEMS.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1102,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-mems-nems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1263,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.nanomaterials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/04-NANOMATERIALS.md",
@@ -1236,7 +1297,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.nanomaterials.pebble",
+      "id": "maxim.nanotechnology.nanomaterials.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1307,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.nanomaterials.view",
+          "to": "maxim.nanotechnology.nanomaterials.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-nanomaterials.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/04-NANOMATERIALS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1323,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-nanomaterials.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1484,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.carbon-nanostructures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/05-CARBON-NANOSTRUCTURES.md",
@@ -1465,7 +1518,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.carbon-nanostructures.pebble",
+      "id": "maxim.nanotechnology.carbon-nanostructures.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1528,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.carbon-nanostructures.view",
+          "to": "maxim.nanotechnology.carbon-nanostructures.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-carbon-nanostructures.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/05-CARBON-NANOSTRUCTURES.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1544,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-carbon-nanostructures.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1705,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.self-assembly.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/06-SELF-ASSEMBLY.md",
@@ -1694,7 +1739,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.self-assembly.pebble",
+      "id": "maxim.nanotechnology.self-assembly.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1749,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.self-assembly.view",
+          "to": "maxim.nanotechnology.self-assembly.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-self-assembly.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/06-SELF-ASSEMBLY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1765,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-self-assembly.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1926,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.nanoelectronics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/07-NANOELECTRONICS.md",
@@ -1923,7 +1960,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.nanoelectronics.pebble",
+      "id": "maxim.nanotechnology.nanoelectronics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1970,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.nanoelectronics.view",
+          "to": "maxim.nanotechnology.nanoelectronics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-nanoelectronics.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/07-NANOELECTRONICS.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1986,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-nanoelectronics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2147,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.bionanotechnology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/08-BIONANOTECHNOLOGY.md",
@@ -2152,7 +2181,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.bionanotechnology.pebble",
+      "id": "maxim.nanotechnology.bionanotechnology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2191,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.bionanotechnology.view",
+          "to": "maxim.nanotechnology.bionanotechnology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-bionanotechnology.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/08-BIONANOTECHNOLOGY.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2207,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-bionanotechnology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2347,9 +2368,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
+          "to": "maxim.nanotechnology.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "nanotechnology",
             "guide": "nanotechnology/09-APPLICATIONS.md",
@@ -2381,7 +2402,7 @@
       }
     },
     {
-      "id": "maxim.nanotechnology.applications.pebble",
+      "id": "maxim.nanotechnology.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2391,21 +2412,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.nanotechnology.applications.view",
+          "to": "maxim.nanotechnology.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "nanotechnology",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.nanotechnology.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-nanotechnology-applications.json",
-            "module": "nanotechnology",
+            "guide": "nanotechnology/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2416,13 +2428,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-nanotechnology-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

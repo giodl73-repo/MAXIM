@@ -58,6 +58,8 @@ PROGRAMMING SCHEDULE:
 
 ## The Big Three Networks
 
+The FCC’s Prime Time Access Rule limited how much network programming affiliates in major U.S. markets could air during prime time [@rtv-mbc-prime].
+
 ```
 ABC, CBS, NBC: COMPARATIVE HISTORY
 

@@ -48,6 +48,8 @@ CRITICAL BRANCH POINT: White vs Red vs Rosé
 
 ## Viticulture
 
+The OIV definition of viticultural terroir connects the physical and biological environment with the practices people apply in a particular place [@oiv-wine-terroir].
+
 ### Vitis vinifera: The Wine Grape Species
 
 ```

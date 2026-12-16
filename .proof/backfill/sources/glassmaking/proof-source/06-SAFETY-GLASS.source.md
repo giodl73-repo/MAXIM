@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SAFETY-GLASS.md or promote .proof/backfill/sources/glassmaking/proof-source/06-SAFETY-GLASS.source.md after review"
 proof_original: "06-SAFETY-GLASS.md"
+proof_repair_command: "proof backfill 06-SAFETY-GLASS.md --output-source .proof/backfill/sources/glassmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -55,6 +58,8 @@ ANNEALED (baseline):
 ---
 
 ## Tempered (Toughened) Glass
+
+Tempered describes a treatment. For glazing in a covered U.S. architectural product, verify the applicable impact-test requirements and the product's evidence of conformity [@cfrGlazingImpact].
 
 ```
 THERMAL TEMPERING PROCESS
@@ -286,6 +291,11 @@ BALLISTIC GLASS AT SCALE:
 
 ## Standards and Codes
 
+Check the product and installation scope of each standard. The U.S. federal
+glazing rule lists the architectural products it covers [@cfrGlazingImpact, §1201.1].
+BS EN 14179-1:2016 describes heat-soaked thermally toughened soda-lime-silicate
+safety glass [@bsi14179HeatSoak].
+
 ```
 SAFETY GLAZING STANDARDS
 ==========================
@@ -293,14 +303,14 @@ SAFETY GLAZING STANDARDS
 US STANDARDS:
  ANSI Z97.1: Safety Glazing Material Used in Buildings — test standard
   Impact test: ball drop or pendulum impact
-  CPSC 16 CFR Part 1201: mandatory for hazardous locations
-  Locations requiring safety glazing: doors/sidelights, shower enclosures,
-  pool fencing, low-level glazing (<18" above floor in traffic areas)
+  CPSC 16 CFR Part 1201: covers specified architectural products,
+  including certain doors and bathtub and shower enclosures.
+  Check the applicable building code for requirements by installation location.
 
 EU STANDARDS:
  EN 12150-1: Tempered glass specification (composition, dimensions, flatness)
  EN 12600: Glass in building — impact pendulum test
-  EN 14179: Thermally toughened and heat-soaked borosilicate
+  EN 14179-1: Heat-soaked thermally toughened soda-lime-silicate safety glass
  EN 14449: Laminated safety glass
 
 UK:

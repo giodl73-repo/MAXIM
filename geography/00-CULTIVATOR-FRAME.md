@@ -64,10 +64,11 @@ THE CULTIVATOR'S FOUR GROUNDS
 A cultivator is not just a farmer. A cultivator is anyone who reads a surface
 and understands its history, its composition, and its capacity.
 
-**Soil is a living factory.** A handful of healthy topsoil contains more
-microorganisms than there are humans on Earth. It has structure (aggregates,
-pore space, water-holding capacity), chemistry (pH, CEC, NPK balance), and
-biology (mycorrhizal networks, bacterial nitrogen fixers, detritivores). The
+**Soil is a living system.** Organisms help build soil alongside climate,
+relief, parent material, and time [@nrcsSoilFormation, Soil Formation].
+Soil has structure (aggregates, pore space, water-holding capacity),
+chemistry (pH, CEC, NPK balance), and biology (mycorrhizal networks,
+bacterial nitrogen fixers, detritivores). The
 agricultural scientist manages this factory the way a systems engineer manages
 a production pipeline: inputs, throughput, feedback, degradation, recovery.
 

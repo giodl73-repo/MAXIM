@@ -4,7 +4,7 @@
   "registry_id": "maxim-literature-source-corpus",
   "fletches": [
     {
-      "id": "maxim.literature.source-corpus.pebble",
+      "id": "maxim.literature.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-literature-source-corpus",
+          "to": "maxim.literature.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-literature-source-corpus.json",
             "module": "literature",
+            "guide": "literature/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.literature.narrative-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "literature",
+            "guide": "literature/01-NARRATIVE-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.literature.epic-and-lyric.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "literature",
+            "guide": "literature/02-EPIC-AND-LYRIC.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.literature.drama.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "literature",
+            "guide": "literature/03-DRAMA.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.literature.the-novel.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "literature",
+            "guide": "literature/04-THE-NOVEL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.literature.poetry-forms.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "literature",
+            "guide": "literature/05-POETRY-FORMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.literature.world-literature.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "literature",
+            "guide": "literature/06-WORLD-LITERATURE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.literature.critical-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "literature",
+            "guide": "literature/07-CRITICAL-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.literature.translation.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "literature",
+            "guide": "literature/08-TRANSLATION.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.literature.canon-institutions.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "literature",
+            "guide": "literature/09-CANON-INSTITUTIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "literature",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.source-corpus.pebble",
+          "to": "maxim.literature.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "literature",
             "guide": "literature/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.literature.overview.pebble",
+      "id": "maxim.literature.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.overview.view",
+          "to": "maxim.literature.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "literature",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.literature.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-literature-overview.json",
-            "module": "literature",
+            "guide": "literature/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-literature-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.source-corpus.pebble",
+          "to": "maxim.literature.narrative-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "literature",
             "guide": "literature/01-NARRATIVE-THEORY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.literature.narrative-theory.pebble",
+      "id": "maxim.literature.narrative-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.narrative-theory.view",
+          "to": "maxim.literature.narrative-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "literature",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.literature.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-literature-narrative-theory.json",
-            "module": "literature",
+            "guide": "literature/01-NARRATIVE-THEORY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-literature-narrative-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.source-corpus.pebble",
+          "to": "maxim.literature.epic-and-lyric.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "literature",
             "guide": "literature/02-EPIC-AND-LYRIC.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.literature.epic-and-lyric.pebble",
+      "id": "maxim.literature.epic-and-lyric.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.epic-and-lyric.view",
+          "to": "maxim.literature.epic-and-lyric.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "literature",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.literature.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-literature-epic-and-lyric.json",
-            "module": "literature",
+            "guide": "literature/02-EPIC-AND-LYRIC.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-literature-epic-and-lyric.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.source-corpus.pebble",
+          "to": "maxim.literature.drama.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "literature",
             "guide": "literature/03-DRAMA.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.literature.drama.pebble",
+      "id": "maxim.literature.drama.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.drama.view",
+          "to": "maxim.literature.drama.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "literature",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.literature.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-literature-drama.json",
-            "module": "literature",
+            "guide": "literature/03-DRAMA.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-literature-drama.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.source-corpus.pebble",
+          "to": "maxim.literature.the-novel.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "literature",
             "guide": "literature/04-THE-NOVEL.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.literature.the-novel.pebble",
+      "id": "maxim.literature.the-novel.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.the-novel.view",
+          "to": "maxim.literature.the-novel.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "literature",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.literature.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-literature-the-novel.json",
-            "module": "literature",
+            "guide": "literature/04-THE-NOVEL.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-literature-the-novel.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.source-corpus.pebble",
+          "to": "maxim.literature.poetry-forms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "literature",
             "guide": "literature/05-POETRY-FORMS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.literature.poetry-forms.pebble",
+      "id": "maxim.literature.poetry-forms.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.poetry-forms.view",
+          "to": "maxim.literature.poetry-forms.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "literature",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.literature.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-literature-poetry-forms.json",
-            "module": "literature",
+            "guide": "literature/05-POETRY-FORMS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-literature-poetry-forms.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.source-corpus.pebble",
+          "to": "maxim.literature.world-literature.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "literature",
             "guide": "literature/06-WORLD-LITERATURE.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.literature.world-literature.pebble",
+      "id": "maxim.literature.world-literature.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.world-literature.view",
+          "to": "maxim.literature.world-literature.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "literature",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.literature.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-literature-world-literature.json",
-            "module": "literature",
+            "guide": "literature/06-WORLD-LITERATURE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-literature-world-literature.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.source-corpus.pebble",
+          "to": "maxim.literature.critical-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "literature",
             "guide": "literature/07-CRITICAL-THEORY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.literature.critical-theory.pebble",
+      "id": "maxim.literature.critical-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.critical-theory.view",
+          "to": "maxim.literature.critical-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "literature",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.literature.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-literature-critical-theory.json",
-            "module": "literature",
+            "guide": "literature/07-CRITICAL-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-literature-critical-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.source-corpus.pebble",
+          "to": "maxim.literature.translation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "literature",
             "guide": "literature/08-TRANSLATION.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.literature.translation.pebble",
+      "id": "maxim.literature.translation.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.translation.view",
+          "to": "maxim.literature.translation.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "literature",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.literature.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-literature-translation.json",
-            "module": "literature",
+            "guide": "literature/08-TRANSLATION.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-literature-translation.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.source-corpus.pebble",
+          "to": "maxim.literature.canon-institutions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "literature",
             "guide": "literature/09-CANON-INSTITUTIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.literature.canon-institutions.pebble",
+      "id": "maxim.literature.canon-institutions.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.literature.canon-institutions.view",
+          "to": "maxim.literature.canon-institutions.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "literature",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.literature.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-literature-canon-institutions.json",
-            "module": "literature",
+            "guide": "literature/09-CANON-INSTITUTIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-literature-canon-institutions.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

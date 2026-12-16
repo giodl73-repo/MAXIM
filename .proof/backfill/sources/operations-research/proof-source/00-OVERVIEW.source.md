@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/operations-research/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/operations-research/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Operations Research — Landscape Overview
 
 ## The Big Picture
+
+An optimization model specifies decision variables, constraints, and an objective that ranks feasible decisions [@or-google-mathopt].
 
 Operations research (OR) is the discipline of making **optimal decisions** about real systems by reducing them to mathematics. The pipeline is always the same: take a messy decision (route trucks, staff a call center, schedule jobs, allocate capital), write it as a **model** (variables, objective, constraints), **solve** the model with an algorithm whose properties you understand, and then **interpret** the solution — including how it shifts when the world changes.
 
@@ -85,29 +90,7 @@ The library splits OR into three strata, which this directory's files traverse i
 
 The single most important classification in OR is the **shape of the feasible region and objective**, because that — not the application domain — determines tractability.
 
-```
-                        OPTIMIZATION PROBLEMS
-                        =====================
-                                |
-            +-------------------+-------------------+
-            |                                       |
-       CONTINUOUS vars                         DISCRETE vars
-       (x in R^n)                              (x in Z^n)
-            |                                       |
-     +------+------+                         +------+------+
-     |             |                         |             |
-   LINEAR      NONLINEAR                  INTEGER       COMBINATORIAL
-   obj+constr  obj or constr              LP (ILP)      (TSP, matching)
-     |             |                         |             |
-   "LP"        +---+---+                  "IP / MIP"    structure
-   poly-time   |       |                  NP-hard       sometimes
-   (Khachiyan  CONVEX  NONCONVEX          in general    poly (flows,
-    1979)      |       |                                 matching)
-               KKT     local optima
-               poly    hard (NP-hard
-               (int-pt  in general)
-                methods)
-```
+Continuous models include linear programs and nonlinear programs. Discrete models include integer programs and combinatorial problems such as matching and routing.
 
 | Class | Variables | Objective / Constraints | Tractability | File |
 |-------|-----------|-------------------------|--------------|------|
@@ -232,25 +215,7 @@ The mental shift: in software you usually *implement* a heuristic. In OR you *pr
 
 ## Layer 5: Deterministic vs. Stochastic — The Other Axis
 
-```
-                    IS THE DATA KNOWN?
-                    ==================
-                          |
-          +---------------+----------------+
-          |                                |
-       KNOWN EXACTLY                  RANDOM / UNCERTAIN
-       (deterministic)               (stochastic)
-          |                                |
-   +------+------+               +---------+---------+
-   |             |               |                   |
-  STATIC      DYNAMIC          STATIC              DYNAMIC
-  one shot    over time        one shot            over time
-   |             |               |                   |
-   LP/IP      multi-stage     stochastic          MDP, stochastic
-   (01-05)    DP (det.)       programming          control,
-                              (09): here-and-now   queuing (06),
-                              + recourse            simulation (08)
-```
+A model can be deterministic or stochastic, depending on how it treats uncertainty. Either type can be static, with a single decision, or dynamic, with decisions over time.
 
 | Axis | Deterministic | Stochastic |
 |------|---------------|------------|
@@ -263,34 +228,10 @@ The mental shift: in software you usually *implement* a heuristic. In OR you *pr
 
 ## How the Files Connect
 
-```
-        01 LINEAR PROGRAMMING  <----geometry, simplex
-              |
-              | every LP has a...
-              v
-        02 DUALITY  <----shadow prices, complementary slackness, KKT seed
-              |
-        +-----+----------------------------+
-        |                                  |
-        v                                  v
-   03 INTEGER PROG                   04 NETWORK FLOWS
-   (LP relaxation = bound)           (LP with integral optima;
-   branch & bound, cuts               max-flow/min-cut = duality;
-        |                             cross-ref graph-algorithms/)
-        |
-        v
-   05 NONLINEAR / CONVEX  <----KKT generalizes LP duality; bridge to ML
-        |
-   = = = = = = = = = = = = = = = = = = = = = = = = = = = =  (uncertainty wall)
-        |
-        v
-   06 QUEUING  --07 SCHEDULING-- 08 SIMULATION
-        |              |              |
-        +--------------+--------------+
-                       |
-                       v
-              09 STOCHASTIC & DYNAMIC (DP / MDP / stochastic programming)
-```
+1. Linear programming introduces feasible regions and simplex. Duality adds objective bounds and shadow prices.
+2. Integer programming uses LP relaxations to bound discrete problems. Network flows show where an LP can directly produce an integer solution.
+3. Nonlinear and convex optimization generalize the optimality conditions used in LP.
+4. Queueing, scheduling, and simulation model service, timing, and uncertainty. Dynamic programming and stochastic optimization model decisions that unfold over time.
 
 ---
 

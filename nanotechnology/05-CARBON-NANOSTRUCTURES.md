@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Graphene is a single atomic layer of carbon [@nanotechnology-source-06].
+
 Carbon forms multiple nanoscale allotropes with radically different properties.
 All are built from sp2-hybridized carbon (graphene-like bonding) but differ in
 topology: flat, cylindrical, spherical. The electronics, mechanics, and chemistry

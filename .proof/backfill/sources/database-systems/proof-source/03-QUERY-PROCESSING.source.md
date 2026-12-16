@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-QUERY-PROCESSING.md or promote .proof/backfill/sources/database-systems/proof-source/03-QUERY-PROCESSING.source.md after review"
 proof_original: "03-QUERY-PROCESSING.md"
+proof_repair_command: "proof backfill 03-QUERY-PROCESSING.md --output-source .proof/backfill/sources/database-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -134,6 +137,12 @@ because the plan space explodes super-exponentially.
 ---
 
 ## Statistics and Cardinality Estimation
+
+When diagnosing PostgreSQL 18 plans, compare estimated rows with actual rows
+and loop counts at each operator. Plain `EXPLAIN` shows the estimated plan.
+`EXPLAIN ANALYZE` executes the statement, including its side effects. Use
+a read-only example or an isolated scratch database when measuring a
+statement that writes. [@postgres18Explain]
 
 The optimizer never looks at the data during planning — it looks at **statistics**: compact
 summaries of column distributions, refreshed periodically or on a row-change threshold.

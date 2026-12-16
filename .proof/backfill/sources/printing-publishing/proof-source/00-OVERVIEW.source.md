@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/printing-publishing/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/printing-publishing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ Each order-of-magnitude cost drop: new medium, new gatekeepers, new disruption
 ---
 
 ## Technology Tree
+
+The surviving volume of *Jikji* was printed in Korea in 1377 using movable metal type [@bnfJikji].
 
 ```
 RECORDING SUBSTRATE EVOLUTION

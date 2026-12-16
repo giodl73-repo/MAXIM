@@ -91,6 +91,8 @@ The `+toolchain` syntax is implemented by the proxies, not by Cargo as a build-s
 
 ## Toolchain Names and Selection
 
+Rustup components are installable parts of a toolchain. Check availability for the toolchain you selected, since some components may be unavailable for a given channel or platform [@rustupComponents].
+
 A toolchain name identifies a channel or release, optionally a date, and optionally a host triple. Examples: `stable-x86_64-pc-windows-msvc`, `nightly-2024-01-01`, `1.75.0`, `beta-aarch64-apple-darwin`.
 
 | Piece | Example | Meaning |

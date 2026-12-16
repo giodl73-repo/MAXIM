@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-NUCLEAR-DETERRENCE.md or promote .proof/backfill/sources/international-relations/proof-source/04-NUCLEAR-DETERRENCE.source.md after review"
 proof_original: "04-NUCLEAR-DETERRENCE.md"
+proof_repair_command: "proof backfill 04-NUCLEAR-DETERRENCE.md --output-source .proof/backfill/sources/international-relations/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ NUCLEAR DETERRENCE — CONCEPTUAL MAP
 ---
 
 ## Origins: Hiroshima and the Strategic Revolution
+
+The International Committee of the Red Cross describes the long-term health consequences for survivors of the Hiroshima and Nagasaki bombings [@ir-icrc-hiroshima].
 
 The Manhattan Project (1939-45) produced the first nuclear weapons. The decision to drop atomic bombs on Hiroshima (August 6, 1945) and Nagasaki (August 9, 1945) is one of the most debated in modern history.
 

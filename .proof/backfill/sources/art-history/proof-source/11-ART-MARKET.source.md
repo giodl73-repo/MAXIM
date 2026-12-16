@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 11-ART-MARKET.md or promote .proof/backfill/sources/art-history/proof-source/11-ART-MARKET.source.md after review"
 proof_original: "11-ART-MARKET.md"
+proof_repair_command: "proof backfill 11-ART-MARKET.md --output-source .proof/backfill/sources/art-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,14 +57,12 @@ THE ART MARKET: STRUCTURAL OVERVIEW
                   Auction (back to market)
                   Donation (tax write-off)
 
-  MARKET SIZE (~2023):
-  Global art market: ~$65 billion per year
-  US: ~44% share
-  China: ~18%
-  UK: ~17%
-  Top 10 artists: account for ~40% of auction turnover
-  (extreme concentration at the top)
 ```
+
+The 2024 Art Basel and UBS report estimated 2023 global art sales at
+US$65 billion. It put the United States at 42% of sales by value, China
+including mainland China and Hong Kong at 19%, and the United Kingdom at
+17% [@mcandrew2024ArtMarket, §1].
 
 ---
 
@@ -249,6 +250,8 @@ MUSEUM DEVELOPMENT
 ---
 
 ## Auction Houses: How the Market Works
+
+A sale catalog can document an offered lot without resolving the full history of ownership. Record the dated event and identify any gaps before using a provenance claim to assess the work [@gettyOwnershipHistory].
 
 Christie's (est. 1766, James Christie, London) and Sotheby's (est. 1744, Samuel Baker,
 London) are the two dominant global auction houses:

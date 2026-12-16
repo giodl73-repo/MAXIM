@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-INVISCID-FLOW.md or promote .proof/backfill/sources/fluid-dynamics/proof-source/02-INVISCID-FLOW.source.md after review"
 proof_original: "02-INVISCID-FLOW.md"
+proof_repair_command: "proof backfill 02-INVISCID-FLOW.md --output-source .proof/backfill/sources/fluid-dynamics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ INVISCID FLOW — CONCEPTUAL STRUCTURE
 ---
 
 ## Euler Equations
+
+The Euler equations omit viscous effects while retaining the continuity and momentum equations. They still describe acceleration caused by pressure gradients [@nasa-euler-equations].
 
 **Incompressible inviscid** (μ = 0):
 

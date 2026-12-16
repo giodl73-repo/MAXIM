@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-SOCIAL-PLATFORMS.md or promote .proof/backfill/sources/digital-media/proof-source/02-SOCIAL-PLATFORMS.source.md after review"
 proof_original: "02-SOCIAL-PLATFORMS.md"
+proof_repair_command: "proof backfill 02-SOCIAL-PLATFORMS.md --output-source .proof/backfill/sources/digital-media/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ HYBRID: Most platforms combine these
 ---
 
 ## Feed Algorithm Anatomy
+
+Meta’s 2021 description of Facebook News Feed uses a set of eligible posts, predictions about several possible actions, and scores based on those predictions. It describes one implementation at a particular time [@meta-feed-ranking].
 
 The feed algorithm is the central mechanism of every social platform. It determines what content users see and in what order.
 

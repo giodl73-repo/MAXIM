@@ -52,6 +52,8 @@ of difference, two different fixed points.
 
 ## The Exploration-Exploitation Dilemma
 
+Watkins and Dayan’s tabular convergence result requires repeated sampling of state–action pairs under the theorem’s other conditions [@rl-source-04].
+
 To act greedily you must know `q` — but to learn `q` you must try actions that
 look suboptimal. If you only ever take the current-best action you never discover
 a better one. This is the exploration-exploitation trade-off, and it has no

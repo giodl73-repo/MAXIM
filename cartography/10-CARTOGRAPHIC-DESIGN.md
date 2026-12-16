@@ -101,6 +101,8 @@ The principle: data at every level should be legible but should not compete with
 
 ## Color in Maps
 
+Use sequential lightness for values ordered from low to high, a diverging palette around a meaningful midpoint, and qualitative hues for categories without a natural order [@colorBrewerSchemes].
+
 Color is the most powerful and most misused visual variable in cartography. The three dimensions of color — hue (red vs blue vs yellow), value/lightness (light vs dark), and saturation/chroma (vivid vs muted) — serve different purposes.
 
 ```

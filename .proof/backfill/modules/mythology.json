@@ -41,9 +41,10 @@
       "mythology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-mythology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-mythology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-mythology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-mythology-source-corpus.mdport.json",
+    "mdport_pack_sections": 160,
     "guide_packs": [
       ".mdport/packs/maxim-mythology-overview.mdport.json",
       ".mdport/packs/maxim-mythology-greek-roman.mdport.json",
@@ -58,6 +59,20 @@
       ".mdport/packs/maxim-mythology-african-oceanian.mdport.json",
       ".mdport/packs/maxim-mythology-abrahamic-comparative.mdport.json"
     ],
+    "guide_pack_sections": {
+      "mythology/00-OVERVIEW.md": 17,
+      "mythology/01-GREEK-ROMAN.md": 15,
+      "mythology/02-NORSE.md": 14,
+      "mythology/03-CELTIC-ARTHURIAN.md": 15,
+      "mythology/04-SLAVIC.md": 13,
+      "mythology/05-EGYPTIAN.md": 13,
+      "mythology/06-MESOPOTAMIAN.md": 12,
+      "mythology/07-HINDU.md": 11,
+      "mythology/08-EAST-ASIAN.md": 15,
+      "mythology/09-MESOAMERICAN.md": 10,
+      "mythology/10-AFRICAN-OCEANIAN.md": 14,
+      "mythology/11-ABRAHAMIC-COMPARATIVE.md": 11
+    },
     "fletch_registry": ".fletch/registries/maxim-mythology-source-corpus.json"
   },
   "source_custody": {
@@ -66,7 +81,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 12 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 12 guides; Git provenance is recorded for 12 guides and pending for 0.",
+      "All 12 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -197,7 +213,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -47,6 +47,8 @@ updated: null
 
 ## Prussian Blue (1704) — The Accident That Changed Everything
 
+Prussian blue entered artists’ palettes in the early eighteenth century, and historical reports already recorded changes in its color [@pig-ng-prussian].
+
 ```
 FULL STORY: see 04-BLUE-RARITY.md for full blue-pigment context.
 This section focuses on what was distinctive about 18th-century adoption patterns.

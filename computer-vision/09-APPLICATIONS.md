@@ -47,6 +47,8 @@ application is a recipe that selects and chains components from earlier guides.
 
 ## Application 1: OCR — Reading Text in Images
 
+The 2007 Tesseract design extracted connected components, grouped them into text lines and words, then performed recognition in two passes so the adaptive classifier could use earlier results [@smith2007-tesseract, section 2].
+
 Optical Character Recognition turns pixels of text into character strings. Modern OCR is a
 two-stage pipeline — *detect* where text is, then *recognize* what it says — and the
 recognition stage is a sequence model, because characters form ordered strings.

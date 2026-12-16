@@ -51,6 +51,8 @@ The current frontiers of type theory are about extending static guarantees to mo
 
 ## 1. Gradual Typing
 
+Gradual typing allows precise and less precise type annotations within one language, with runtime checks where static information is insufficient [@plt-siek-taha].
+
 Siek and Taha (2006) — the foundational paper for mixing static and dynamic types:
 
 **The core idea**:

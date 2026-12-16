@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-INDUSTRY-ECONOMICS.md or promote .proof/backfill/sources/cinema-film/proof-source/09-INDUSTRY-ECONOMICS.source.md after review"
 proof_original: "09-INDUSTRY-ECONOMICS.md"
+proof_repair_command: "proof backfill 09-INDUSTRY-ECONOMICS.md --output-source .proof/backfill/sources/cinema-film/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -143,6 +146,8 @@ THE 2,500 SCREEN RULE:
 ---
 
 ## Distribution Windows
+
+A release window specifies when a film can appear in a particular channel, such as theaters, video-on-demand, or television. European practice varies by territory and may be shaped by legislation, funding conditions, industry agreements, or individual contracts [@eao-release-windows].
 
 ```
 DISTRIBUTION WINDOWS: PRICE DISCRIMINATION OVER TIME

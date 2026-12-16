@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Antimicrobial resistance occurs when microorganisms become less susceptible to medicines used to treat them [@microbiology-source-07].
+
 ```
 ANTIMICROBIAL RESISTANCE: THE EVOLUTION CRISIS
 ================================================

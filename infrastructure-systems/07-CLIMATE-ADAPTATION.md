@@ -73,6 +73,8 @@ NOTE: Infrastructure planning horizon (50-100 years for bridges, dams, water mai
 
 ## Sea Level Rise
 
+Local sea-level scenarios account for vertical land motion because changes in land elevation affect water levels relative to infrastructure [@us-sea-level-2022-report].
+
 ```
 SEA LEVEL RISE: MECHANISMS AND PROJECTIONS
 ============================================

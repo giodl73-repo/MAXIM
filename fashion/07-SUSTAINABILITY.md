@@ -49,6 +49,8 @@ updated: null
 
 ## Materials: The Fiber Problem
 
+Fiber choice matters at the end of a garment’s useful life as well as during production. Material composition and condition help determine whether collected textiles can be reused or recycled [@eea-textile-design].
+
 ### Conventional Fibers and Their Issues
 
 ```

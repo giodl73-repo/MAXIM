@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-UNION-FIND-AMORTIZED.md or promote .proof/backfill/sources/algorithms/proof-source/07-UNION-FIND-AMORTIZED.source.md after review"
 proof_original: "07-UNION-FIND-AMORTIZED.md"
+proof_repair_command: "proof backfill 07-UNION-FIND-AMORTIZED.md --output-source .proof/backfill/sources/algorithms/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,11 @@ sequence is what's guaranteed" structure.
 ---
 
 ## Layer 1: The Naive Structure and Why It's Slow
+
+Combining union by rank with path compression bounds the total cost of a
+sequence of union and find operations by a near-linear function. The
+amortized bound describes the sequence's cost per operation
+[@princetonUnionFind].
 
 ```
    NAIVE: union by just pointing one root at the other, no heuristic.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-NATURAL-DYE-SOURCES.md or promote .proof/backfill/sources/dyeing-fiber/proof-source/01-NATURAL-DYE-SOURCES.source.md after review"
 proof_original: "01-NATURAL-DYE-SOURCES.md"
+proof_repair_command: "proof backfill 01-NATURAL-DYE-SOURCES.md --output-source .proof/backfill/sources/dyeing-fiber/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ NATURAL DYE SOURCE TAXONOMY
 ---
 
 ## The Indigoid Dyes: Blue Chemistry
+
+Indigofera and woad both provide precursors that can be oxidized to form indigotin, the water-insoluble blue colorant [@mfa-indigo].
 
 ### Woad (Isatis tinctoria)
 

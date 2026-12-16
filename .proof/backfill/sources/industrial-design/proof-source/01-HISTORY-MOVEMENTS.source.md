@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-HISTORY-MOVEMENTS.md or promote .proof/backfill/sources/industrial-design/proof-source/01-HISTORY-MOVEMENTS.source.md after review"
 proof_original: "01-HISTORY-MOVEMENTS.md"
+proof_repair_command: "proof backfill 01-HISTORY-MOVEMENTS.md --output-source .proof/backfill/sources/industrial-design/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -57,6 +60,8 @@ Industrial design as a named discipline is roughly 100 years old, though its con
 ---
 
 ## The Pre-Industrial Problem: Why Design Emerged
+
+The Arts and Crafts movement responded both to the effects of industrialization and to the lower status accorded to decorative arts [@vam-arts-crafts].
 
 Before the Industrial Revolution, objects were designed and made by the same person or guild. The craftsman understood material, process, and use simultaneously. Industrialization severed this:
 

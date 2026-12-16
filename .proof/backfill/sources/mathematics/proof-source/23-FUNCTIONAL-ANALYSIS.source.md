@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 23-FUNCTIONAL-ANALYSIS.md or promote .proof/backfill/sources/mathematics/proof-source/23-FUNCTIONAL-ANALYSIS.source.md after review"
 proof_original: "23-FUNCTIONAL-ANALYSIS.md"
+proof_repair_command: "proof backfill 23-FUNCTIONAL-ANALYSIS.md --output-source .proof/backfill/sources/mathematics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -128,6 +131,8 @@ Separability important for: Schauder bases (countable basis), second-countabilit
 ---
 
 ## 2. Hilbert Spaces
+
+A Hilbert space is an inner-product space that is complete in the norm induced by its inner product. Completeness is what lets limits of norm-Cauchy sequences remain in the space [@mitFunctionalAnalysis].
 
 ### Inner Product Spaces
 

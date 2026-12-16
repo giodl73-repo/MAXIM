@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/human-computer-interaction/02-interaction-models.source-record.md
 canonical_path: .proof/backfill/sources/human-computer-interaction/02-interaction-models.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:human-computer-interaction:02-interaction-models]
 concepts: [interaction-models, gulfs-of-execution-evaluation, direct-manipulation, modes, instrumental-interaction, distributed-cognition, activity-theory]
 root_concepts: [interaction-models]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `3` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `0a189c79` |
 
 ## Custody note
 

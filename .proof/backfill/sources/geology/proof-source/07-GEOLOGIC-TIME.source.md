@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-GEOLOGIC-TIME.md or promote .proof/backfill/sources/geology/proof-source/07-GEOLOGIC-TIME.source.md after review"
 proof_original: "07-GEOLOGIC-TIME.md"
+proof_repair_command: "proof backfill 07-GEOLOGIC-TIME.md --output-source .proof/backfill/sources/geology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -147,6 +150,8 @@ The power of U-Pb dating: two independent clocks (²³⁸U/²⁰⁶Pb and ²³�
 ---
 
 ## The Geologic Time Scale — Calibrated
+
+The December 2024 chart puts the base of the Cambrian at about 538.8 Ma. For the Phanerozoic and Ediacaran, designated stratigraphic reference points define unit boundaries while the numerical ages can be recalibrated [@icsChart202412].
 
 Full eon→era→period→epoch hierarchy:
 

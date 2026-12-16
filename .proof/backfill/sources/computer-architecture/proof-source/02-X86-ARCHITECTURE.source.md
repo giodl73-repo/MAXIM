@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-X86-ARCHITECTURE.md or promote .proof/backfill/sources/computer-architecture/proof-source/02-X86-ARCHITECTURE.source.md after review"
 proof_original: "02-X86-ARCHITECTURE.md"
+proof_repair_command: "proof backfill 02-X86-ARCHITECTURE.md --output-source .proof/backfill/sources/computer-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -159,6 +162,8 @@ Understanding calling conventions is essential for interop and for reading JIT o
 ---
 
 ## Instruction Encoding
+
+Intel’s instruction format allows a variable number of bytes for prefixes, opcode, operand encoding, displacement, and immediate data, subject to a 15-byte total instruction limit [@intel-sdm-instruction-format, chapter 2].
 
 x86-64 instructions are 1 to 15 bytes. The encoding is a legacy format evolved from 8086 through 486 through x86-64.
 

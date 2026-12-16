@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A configuration-space obstacle consists of robot configurations that would cause a collision [@robotics-source-05].
+
 Planning is a hierarchy: abstract goals get refined into geometry, then into time-parameterized
 trajectories, then into control references.
 

@@ -56,6 +56,8 @@ updated: null
 
 ## Film Formation: The Core Chemistry
 
+In a typical latex coating, water evaporation concentrates dispersed polymer particles. If conditions allow, the particles deform and coalesce into a continuous film [@latex-film-coalescence].
+
 All liquid coatings start wet and cure to solid film. The mechanism determines:
 - Can you recoat after full cure?
 - Is it reversible (strippable)?

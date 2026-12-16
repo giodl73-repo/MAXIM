@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-NATURAL-FIBERS-PLANT.md or promote .proof/backfill/sources/textiles/proof-source/01-NATURAL-FIBERS-PLANT.source.md after review"
 proof_original: "01-NATURAL-FIBERS-PLANT.md"
+proof_repair_command: "proof backfill 01-NATURAL-FIBERS-PLANT.md --output-source .proof/backfill/sources/textiles/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Natural Fibers — Plant (Cellulosic)
 
 ## The Big Picture: Cellulose as the Common Thread
+
+Cotton and flax are both rich in cellulose, but flax also contains other constituents such as lignin and pectin [@textiles-source-01].
 
 ```
 ALL PLANT FIBERS = CELLULOSE POLYMER

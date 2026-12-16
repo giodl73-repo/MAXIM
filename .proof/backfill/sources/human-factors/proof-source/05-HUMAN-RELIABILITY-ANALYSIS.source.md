@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-HUMAN-RELIABILITY-ANALYSIS.md or promote .proof/backfill/sources/human-factors/proof-source/05-HUMAN-RELIABILITY-ANALYSIS.source.md after review"
 proof_original: "05-HUMAN-RELIABILITY-ANALYSIS.md"
+proof_repair_command: "proof backfill 05-HUMAN-RELIABILITY-ANALYSIS.md --output-source .proof/backfill/sources/human-factors/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-factors/05-HUMAN-RELIABILITY-ANALYSIS.md
 canonical_path: human-factors/05-HUMAN-RELIABILITY-ANALYSIS.md
-backsource_ids: [proof-backfill:human-factors:05-human-reliability-analysis]
+backsource_ids: [proof-backfill:human-factors:05-human-reliability-analysis, git-history:human-factors:05-human-reliability-analysis]
 concepts: [human-reliability-analysis, human-error-probability, performance-shaping-factors, therp, heart, spar-h, cream, hra-uncertainty]
 root_concepts: [human-reliability-analysis]
 index_roles: [guide, root-concept]
@@ -61,6 +64,8 @@ method-bounded interval*, not a point.*
 ---
 
 ## The Big Picture: A HEP Is a Model Output, Not a Measurement
+
+The NRC’s ATHEANA method examines human actions in the context of the conditions that can make errors more likely [@nrc-atheana].
 
 HRA answers a narrow question — *given this task under these conditions, what is the modeled
 probability the required human action fails?* — so the answer can enter a risk model beside

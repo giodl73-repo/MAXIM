@@ -62,6 +62,8 @@ global analyses and vice versa.
 
 ## Local Optimizations
 
+LLVM’s `instcombine` rewrites instruction patterns into simpler forms while preserving the control-flow graph. The documented `aggressive-instcombine` pass can also modify the graph [@llvm-passes, instcombine and aggressive-instcombine].
+
 Within a single basic block, control flow is trivial (straight line), so these need
 no dataflow — just a forward scan.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-IKEA-MODEL.md or promote .proof/backfill/sources/furniture/proof-source/07-IKEA-MODEL.source.md after review"
 proof_original: "07-IKEA-MODEL.md"
+proof_repair_command: "proof backfill 07-IKEA-MODEL.md --output-source .proof/backfill/sources/furniture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ THE IKEA SYSTEM:
 ---
 
 ## Ingvar Kamprad and the IKEA Origin
+
+IKEA first advertised furniture in 1948 and opened its first showroom in Älmhult in 1953 [@ikea-maybe-furniture].
 
 ```
 KAMPRAD'S BIOGRAPHY:

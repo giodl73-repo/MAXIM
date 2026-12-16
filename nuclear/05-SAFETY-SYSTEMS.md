@@ -21,6 +21,8 @@ updated: null
 
 ## Defense in Depth, LOCA, Passive Safety, Accident Lessons
 
+Defense in depth uses multiple protective layers so that a single failure does not defeat all protection [@nrc-defense-in-depth].
+
 ```
 DEFENSE IN DEPTH — FIVE BARRIERS TO FISSION PRODUCT RELEASE
 

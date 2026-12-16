@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-BEHAVIORAL-ECOLOGY.md or promote .proof/backfill/sources/zoology/proof-source/05-BEHAVIORAL-ECOLOGY.source.md after review"
 proof_original: "05-BEHAVIORAL-ECOLOGY.md"
+proof_repair_command: "proof backfill 05-BEHAVIORAL-ECOLOGY.md --output-source .proof/backfill/sources/zoology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Behavioral Ecology and Sociobiology
 
 ## The Big Picture
+
+Hamilton's inclusive fitness framework accounts for effects on relatives' reproduction as well as an individual's own reproductive success [@hamilton-social-behaviour].
 
 Behavioral ecology applies evolutionary theory to animal behavior, asking why natural selection produced the observed behavioral strategies. It emerged from the synthesis of ethology and ecology in the 1960s-70s (Hamilton, Trivers, Maynard Smith, Wilson) and treats behavior as an evolved phenotype subject to the same optimization logic as any other trait. The central concepts — kin selection, reciprocal altruism, honest signaling, ESS — form a rigorous mathematical framework.
 

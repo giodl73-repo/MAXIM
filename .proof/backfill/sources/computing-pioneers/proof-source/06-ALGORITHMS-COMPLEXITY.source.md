@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-ALGORITHMS-COMPLEXITY.md or promote .proof/backfill/sources/computing-pioneers/proof-source/06-ALGORITHMS-COMPLEXITY.source.md after review"
 proof_original: "06-ALGORITHMS-COMPLEXITY.md"
+proof_repair_command: "proof backfill 06-ALGORITHMS-COMPLEXITY.md --output-source .proof/backfill/sources/computing-pioneers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,11 @@ ALGORITHMS AS A SCIENCE: 1950–1975
 ---
 
 ## Edsger Dijkstra (1930–2002)
+
+Dijkstra's 1959 paper describes two graph problems. The minimum spanning
+tree and the minimum-length path between two vertices are separate
+problems, although both solutions maintain a growing set of selected
+vertices or edges [@dijkstra1959Graphs].
 
 ### Bio Snapshot
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Cliometrics applies economic theory and quantitative methods to questions about historical change [@social-history-source-04].
+
 Quantitative history applies statistical and econometric methods to historical questions.
 "Cliometrics" (from Clio, the muse of history + metrics) uses formal economic models.
 It flourished from the late 1950s through the 1980s, produced Nobel Prize-winning work,

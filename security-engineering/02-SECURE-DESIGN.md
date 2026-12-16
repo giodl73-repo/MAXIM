@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Least privilege limits each user or program to the permissions needed for its work [@computing-source-25].
+
 Secure design principles are the axioms that should guide architecture and engineering decisions. They are not rules about specific technologies — they are principles that apply across all layers of a system.
 
 ```
@@ -301,6 +303,10 @@ SUPPLY CHAIN ATTACKS IN THE WILD:
 ---
 
 ## Secure Defaults vs. Opt-In Security
+
+The [data governance walkthrough](../docs/data-governance-walkthrough.md#map-what-the-report-uses)
+shows how an internal analytics system limits what it collects and assigns
+access for each copy of the data.
 
 ```
 OPT-IN SECURITY (wrong approach):

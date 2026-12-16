@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-HIR-LOWERING-AND-MIDDLE-LEVEL-IDENTITY.md or promote .proof/backfill/sources/rust-architecture/proof-source/06-HIR-LOWERING-AND-MIDDLE-LEVEL-IDENTITY.source.md after review"
 proof_original: "06-HIR-LOWERING-AND-MIDDLE-LEVEL-IDENTITY.md"
+proof_repair_command: "proof backfill 06-HIR-LOWERING-AND-MIDDLE-LEVEL-IDENTITY.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/06-HIR-LOWERING-AND-MIDDLE-LEVEL-IDENTITY.md
 canonical_path: rust-architecture/06-HIR-LOWERING-AND-MIDDLE-LEVEL-IDENTITY.md
-backsource_ids: [proof-backfill:rust-architecture:06-hir-lowering-identity]
+backsource_ids: [proof-backfill:rust-architecture:06-hir-lowering-identity, git-history:rust-architecture:06-hir-lowering-identity]
 concepts: [hir, lowering, desugaring, defid, hirid, crate metadata]
 root_concepts: [hir lowering]
 index_roles: [guide, root-concept]
@@ -102,6 +105,8 @@ LLVM and other backends are not in the picture yet.
 ---
 
 ## Lowering as Controlled Desugaring
+
+HIR is built from the parsed, expanded program. Its lowering removes some syntactic conveniences, such as the source-level `for` loop form [@rustcHir].
 
 Lowering removes many surface conveniences before type checking, but not by
 inventing new language semantics. It realizes the Reference's semantics in a form

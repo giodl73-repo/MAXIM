@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-SILICON-SUBSTRATE.md or promote .proof/backfill/sources/semiconductor-manufacturing/proof-source/01-SILICON-SUBSTRATE.source.md after review"
 proof_original: "01-SILICON-SUBSTRATE.md"
+proof_repair_command: "proof backfill 01-SILICON-SUBSTRATE.md --output-source .proof/backfill/sources/semiconductor-manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,11 @@ Polished production wafer: surface roughness <0.15 nm RMS
 ---
 
 ## Czochralski Process
+
+Czochralski growth produces a single-crystal ingot. Wafer production
+then slices the ingot into discs and processes their surfaces. SUMCO's
+process diagram shows where polishing fits between crystal growth and
+final inspection [@sumcoWaferProduction].
 
 ```
 CZOCHRALSKI (CZ) CRYSTAL GROWTH

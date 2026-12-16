@@ -38,7 +38,7 @@
     {
       "id": "block-4",
       "kind": "diagram_like",
-      "line": 135,
+      "line": 141,
       "heading_context": "## Statistics and Cardinality Estimation",
       "confidence": "candidate",
       "text": "   PER-COLUMN STATISTICS (typical)\n   - row count, number of distinct values (NDV)\n   - a HISTOGRAM of value distribution (equi-height/equi-depth buckets)\n   - most-common-values (MCV) list + their frequencies\n   - null fraction, average column width\n\n   HISTOGRAM (equi-depth): each bucket holds ~the same NUMBER of rows\n   value:   0----10----50----200----1000\n   rows:    [ 25% ][ 25% ][  25% ][  25% ]\n   => estimate rows for WHERE x BETWEEN 10 AND 50 by interpolation within buckets",
@@ -49,7 +49,7 @@
     {
       "id": "block-5",
       "kind": "ascii_table_candidate",
-      "line": 167,
+      "line": 173,
       "heading_context": "## Stage 5: Join Algorithms — the heart of the physical plan",
       "confidence": "candidate",
       "text": "+--------------------+   +---------------------+   +-------------------------+\n|  NESTED LOOP JOIN  |   |  HASH JOIN          |   |  MERGE (SORT-MERGE) JOIN|\n+--------------------+   +---------------------+   +-------------------------+\n| for r in outer:    |   | build hash table on |   | sort BOTH inputs on the |\n|   for s in inner:  |   |  the smaller input  |   |  join key, then walk     |\n|     if match emit  |   | probe it with the   |   |  them in lockstep        |\n|                    |   |  larger input       |   |  (merge step)            |\n+--------------------+   +---------------------+   +-------------------------+\n| O(M * N) naive;    |   | O(M + N) after build|   | O(M log M + N log N) to  |\n| O(M * log N) if    |   | (build is O(small)) |   | sort, then O(M+N) merge; |\n| inner is INDEXED   |   |                     |   | free if already sorted   |\n| (index nested loop)|   |                     |   | (e.g. from an index)     |\n+--------------------+   +---------------------+   +-------------------------+\n| BEST: small outer, |   | BEST: large, no     |   | BEST: both inputs sorted |\n| indexed inner;     |   | useful index, equi- |   | on key (clustered idx),  |\n| selective queries  |   | join, plenty of RAM |   | or need sorted output    |\n| OLTP point reads   |   | for the hash table  |   | merge of two sorted runs |\n+--------------------+   +---------------------+   +-------------------------+\n| equality OR range  |   | EQUALITY join only  |   | equality (and some       |\n| or any predicate   |   | (it hashes the key) |   | inequality) on sort key  |\n+--------------------+   +---------------------+   +-------------------------+",
@@ -60,7 +60,7 @@
     {
       "id": "block-6",
       "kind": "diagram_like",
-      "line": 208,
+      "line": 214,
       "heading_context": "## Aggregation and Sort operators",
       "confidence": "candidate",
       "text": "   HASH AGGREGATE      build a hash table keyed on GROUP BY columns; accumulate per group.\n                       No ordering required on input. Default for GROUP BY on unsorted data.\n\n   STREAM/SORT         input sorted on GROUP BY key -> aggregate in one pass, emit per group\n   AGGREGATE           as the key changes. Free if an index already provides the order.\n\n   TOP-N SORT          ORDER BY ... LIMIT k -> keep a bounded heap of k, don't sort everything.",

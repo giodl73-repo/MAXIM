@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PHARMACODYNAMICS.md or promote .proof/backfill/sources/pharmacology/proof-source/03-PHARMACODYNAMICS.source.md after review"
 proof_original: "03-PHARMACODYNAMICS.md"
+proof_repair_command: "proof backfill 03-PHARMACODYNAMICS.md --output-source .proof/backfill/sources/pharmacology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Pharmacodynamics: Dose-Response and EC50
 
 ## The Big Picture
+
+For a given concentration-response curve, EC50 is the concentration associated with half the maximal effect [@pharmacology-source-03].
 
 Pharmacodynamics (PD) describes the relationship between drug concentration and the effect it produces. The dose-response curve is the central tool. It encodes potency, efficacy, and the therapeutic window in a single diagram.
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Microorganisms occur across all three domains of cellular life: Bacteria, Archaea, and Eukarya [@microbiology-source-00].
+
 ```
 THE MICROBIAL WORLD
 ====================

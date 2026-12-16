@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-OPTIMIZATION-THEORY.md or promote .proof/backfill/sources/data-science/proof-source/10-OPTIMIZATION-THEORY.source.md after review"
 proof_original: "10-OPTIMIZATION-THEORY.md"
+proof_repair_command: "proof backfill 10-OPTIMIZATION-THEORY.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -100,6 +103,8 @@ the stochasticity are new.
 ---
 
 ## 1. Convex Analysis — The Foundations
+
+For a differentiable convex function on a convex domain, the first-order Taylor approximation at any point is a global affine lower bound on the function [@boyd-convex-optimization, First-order condition].
 
 **Convex set**: C is convex if ∀ x,y ∈ C, λ ∈ [0,1]: λx + (1-λ)y ∈ C
 

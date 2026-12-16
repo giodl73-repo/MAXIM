@@ -138,6 +138,8 @@ DFA for the language.
 
 ## Maximal Munch — The Rule That Makes Lexing Work
 
+In Flex, the longest match wins, with ties resolved by rule order. A rule with trailing context counts that context toward the match length before returning it to the input [@flex-matching].
+
 A DFA recognizes *a* lexeme. A lexer must repeatedly carve the **longest** valid
 lexeme from the remaining input. That is the **maximal-munch** (longest-match) rule,
 and it is the central engineering decision of every lexer.

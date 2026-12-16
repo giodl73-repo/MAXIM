@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-20TH-CENTURY-JAZZ.md or promote .proof/backfill/sources/music-theory/proof-source/09-20TH-CENTURY-JAZZ.source.md after review"
 proof_original: "09-20TH-CENTURY-JAZZ.md"
+proof_repair_command: "proof backfill 09-20TH-CENTURY-JAZZ.md --output-source .proof/backfill/sources/music-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ TIMELINE OF HARMONIC DISSOLUTION AND RECONSTRUCTION:
 ---
 
 ## Free Atonality (1908–1921)
+
+Pitch-class set analysis compares recurring groups of pitches and their transformations in post-tonal music [@music-omt-post-tonal].
 
 **Emancipation of dissonance:** Schoenberg, Webern, Berg declared dissonances no longer needed resolution.
 

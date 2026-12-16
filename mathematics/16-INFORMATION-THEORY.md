@@ -59,6 +59,8 @@ needed to describe outcomes — rather than semantically. Information is surpris
 
 ## Shannon Entropy
 
+For a finite discrete distribution, Shannon entropy uses probability-weighted logarithms. Base two gives entropy in bits, and zero-probability terms contribute zero by continuity [@shannon1948Communication].
+
 ### Definition
 
 For a discrete random variable X with distribution P(X = xᵢ) = pᵢ:

@@ -56,6 +56,8 @@ you've seen much of this; this module refreshes it with the crypto angle promine
 
 ## 1. Divisibility and the Integers
 
+For positive integers, replacing a pair by the smaller entry and the division remainder preserves the common divisors. The last nonzero remainder is the greatest common divisor [@mitDivisibility].
+
 ### 1.1 Divisibility
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## Soil Mechanics, Foundations, Slopes, Earth Pressure
 
+Geotechnical site investigation combines field observations and testing with laboratory data to characterize the soil and rock used in design [@fhwa-subsurface-investigation].
+
 ```
 THE GEOTECHNICAL PROBLEM
 

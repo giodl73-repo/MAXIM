@@ -4,7 +4,7 @@
   "registry_id": "maxim-lie-groups-source-corpus",
   "fletches": [
     {
-      "id": "maxim.lie-groups.source-corpus.pebble",
+      "id": "maxim.lie-groups.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-lie-groups-source-corpus",
+          "to": "maxim.lie-groups.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-source-corpus.json",
             "module": "lie-groups",
+            "guide": "lie-groups/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.lie-groups.matrix-groups.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "lie-groups",
+            "guide": "lie-groups/01-MATRIX-GROUPS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.lie-groups.lie-algebras.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "lie-groups",
+            "guide": "lie-groups/02-LIE-ALGEBRAS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.lie-groups.representations.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "lie-groups",
+            "guide": "lie-groups/03-REPRESENTATIONS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.lie-groups.su2-so3.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "lie-groups",
+            "guide": "lie-groups/04-SU2-SO3.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.lie-groups.root-systems.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "lie-groups",
+            "guide": "lie-groups/05-ROOT-SYSTEMS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.lie-groups.semisimple.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "lie-groups",
+            "guide": "lie-groups/06-SEMISIMPLE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.lie-groups.gauge-theory.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "lie-groups",
+            "guide": "lie-groups/07-GAUGE-THEORY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.lie-groups.differential-geometry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "lie-groups",
+            "guide": "lie-groups/08-DIFFERENTIAL-GEOMETRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.lie-groups.applications.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "lie-groups",
+            "guide": "lie-groups/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "lie-groups",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.source-corpus.pebble",
+          "to": "maxim.lie-groups.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "lie-groups",
             "guide": "lie-groups/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.lie-groups.overview.pebble",
+      "id": "maxim.lie-groups.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.overview.view",
+          "to": "maxim.lie-groups.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "lie-groups",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.lie-groups.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-overview.json",
-            "module": "lie-groups",
+            "guide": "lie-groups/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-lie-groups-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.source-corpus.pebble",
+          "to": "maxim.lie-groups.matrix-groups.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "lie-groups",
             "guide": "lie-groups/01-MATRIX-GROUPS.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.lie-groups.matrix-groups.pebble",
+      "id": "maxim.lie-groups.matrix-groups.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.matrix-groups.view",
+          "to": "maxim.lie-groups.matrix-groups.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "lie-groups",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.lie-groups.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-matrix-groups.json",
-            "module": "lie-groups",
+            "guide": "lie-groups/01-MATRIX-GROUPS.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-lie-groups-matrix-groups.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.source-corpus.pebble",
+          "to": "maxim.lie-groups.lie-algebras.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "lie-groups",
             "guide": "lie-groups/02-LIE-ALGEBRAS.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.lie-groups.lie-algebras.pebble",
+      "id": "maxim.lie-groups.lie-algebras.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.lie-algebras.view",
+          "to": "maxim.lie-groups.lie-algebras.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "lie-groups",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.lie-groups.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-lie-algebras.json",
-            "module": "lie-groups",
+            "guide": "lie-groups/02-LIE-ALGEBRAS.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-lie-groups-lie-algebras.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.source-corpus.pebble",
+          "to": "maxim.lie-groups.representations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "lie-groups",
             "guide": "lie-groups/03-REPRESENTATIONS.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.lie-groups.representations.pebble",
+      "id": "maxim.lie-groups.representations.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.representations.view",
+          "to": "maxim.lie-groups.representations.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "lie-groups",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.lie-groups.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-representations.json",
-            "module": "lie-groups",
+            "guide": "lie-groups/03-REPRESENTATIONS.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-lie-groups-representations.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.source-corpus.pebble",
+          "to": "maxim.lie-groups.su2-so3.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "lie-groups",
             "guide": "lie-groups/04-SU2-SO3.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.lie-groups.su2-so3.pebble",
+      "id": "maxim.lie-groups.su2-so3.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.su2-so3.view",
+          "to": "maxim.lie-groups.su2-so3.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "lie-groups",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.lie-groups.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-su2-so3.json",
-            "module": "lie-groups",
+            "guide": "lie-groups/04-SU2-SO3.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-lie-groups-su2-so3.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.source-corpus.pebble",
+          "to": "maxim.lie-groups.root-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "lie-groups",
             "guide": "lie-groups/05-ROOT-SYSTEMS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.lie-groups.root-systems.pebble",
+      "id": "maxim.lie-groups.root-systems.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.root-systems.view",
+          "to": "maxim.lie-groups.root-systems.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "lie-groups",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.lie-groups.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-root-systems.json",
-            "module": "lie-groups",
+            "guide": "lie-groups/05-ROOT-SYSTEMS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-lie-groups-root-systems.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.source-corpus.pebble",
+          "to": "maxim.lie-groups.semisimple.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "lie-groups",
             "guide": "lie-groups/06-SEMISIMPLE.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.lie-groups.semisimple.pebble",
+      "id": "maxim.lie-groups.semisimple.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.semisimple.view",
+          "to": "maxim.lie-groups.semisimple.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "lie-groups",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.lie-groups.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-semisimple.json",
-            "module": "lie-groups",
+            "guide": "lie-groups/06-SEMISIMPLE.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-lie-groups-semisimple.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.source-corpus.pebble",
+          "to": "maxim.lie-groups.gauge-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "lie-groups",
             "guide": "lie-groups/07-GAUGE-THEORY.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.lie-groups.gauge-theory.pebble",
+      "id": "maxim.lie-groups.gauge-theory.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.gauge-theory.view",
+          "to": "maxim.lie-groups.gauge-theory.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "lie-groups",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.lie-groups.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-gauge-theory.json",
-            "module": "lie-groups",
+            "guide": "lie-groups/07-GAUGE-THEORY.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-lie-groups-gauge-theory.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.source-corpus.pebble",
+          "to": "maxim.lie-groups.differential-geometry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "lie-groups",
             "guide": "lie-groups/08-DIFFERENTIAL-GEOMETRY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.lie-groups.differential-geometry.pebble",
+      "id": "maxim.lie-groups.differential-geometry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.differential-geometry.view",
+          "to": "maxim.lie-groups.differential-geometry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "lie-groups",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.lie-groups.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-differential-geometry.json",
-            "module": "lie-groups",
+            "guide": "lie-groups/08-DIFFERENTIAL-GEOMETRY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-lie-groups-differential-geometry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.source-corpus.pebble",
+          "to": "maxim.lie-groups.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "lie-groups",
             "guide": "lie-groups/09-APPLICATIONS.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.lie-groups.applications.pebble",
+      "id": "maxim.lie-groups.applications.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.lie-groups.applications.view",
+          "to": "maxim.lie-groups.applications.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "lie-groups",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.lie-groups.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-lie-groups-applications.json",
-            "module": "lie-groups",
+            "guide": "lie-groups/09-APPLICATIONS.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-lie-groups-applications.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

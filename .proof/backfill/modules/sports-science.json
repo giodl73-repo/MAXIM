@@ -40,9 +40,10 @@
       "sports-science/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-sports-science-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-sports-science-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-sports-science-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-sports-science-source-corpus.mdport.json",
+    "mdport_pack_sections": 186,
     "guide_packs": [
       ".mdport/packs/maxim-sports-science-overview.mdport.json",
       ".mdport/packs/maxim-sports-science-exercise-physiology.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-sports-science-rehabilitation.mdport.json",
       ".mdport/packs/maxim-sports-science-performance-engineering.mdport.json"
     ],
+    "guide_pack_sections": {
+      "sports-science/00-OVERVIEW.md": 17,
+      "sports-science/01-EXERCISE-PHYSIOLOGY.md": 16,
+      "sports-science/02-VO2MAX.md": 17,
+      "sports-science/03-STRENGTH-POWER.md": 15,
+      "sports-science/04-BIOMECHANICS.md": 18,
+      "sports-science/05-TRAINING-PERIODIZATION.md": 18,
+      "sports-science/06-NUTRITION-PERFORMANCE.md": 14,
+      "sports-science/07-DOPING.md": 16,
+      "sports-science/08-SPORTS-PSYCHOLOGY.md": 23,
+      "sports-science/09-REHABILITATION.md": 12,
+      "sports-science/10-PERFORMANCE-ENGINEERING.md": 20
+    },
     "fletch_registry": ".fletch/registries/maxim-sports-science-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

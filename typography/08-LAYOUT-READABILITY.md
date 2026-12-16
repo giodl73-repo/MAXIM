@@ -99,6 +99,8 @@ PASSWORD FIELD EXAMPLE:
 
 ## Measure: The Most Important Layout Parameter
 
+Distinguish print layout heuristics from accessible web presentation. At Level AAA, WCAG 2.2 criterion 1.4.8 calls for a way to limit blocks of text to 80 characters or glyphs per line, or 40 for CJK [@wcagVisualPresentation].
+
 The **measure** is the line length — the horizontal width of a column of text. It is the single most consequential typographic layout decision.
 
 ```

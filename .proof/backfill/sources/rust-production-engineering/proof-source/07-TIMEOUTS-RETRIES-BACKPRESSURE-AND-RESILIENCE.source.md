@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-TIMEOUTS-RETRIES-BACKPRESSURE-AND-RESILIENCE.md or promote .proof/backfill/sources/rust-production-engineering/proof-source/07-TIMEOUTS-RETRIES-BACKPRESSURE-AND-RESILIENCE.source.md after review"
 proof_original: "07-TIMEOUTS-RETRIES-BACKPRESSURE-AND-RESILIENCE.md"
+proof_repair_command: "proof backfill 07-TIMEOUTS-RETRIES-BACKPRESSURE-AND-RESILIENCE.md --output-source .proof/backfill/sources/rust-production-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-production-engineering/07-TIMEOUTS-RETRIES-BACKPRESSURE-AND-RESILIENCE.md
 canonical_path: rust-production-engineering/07-TIMEOUTS-RETRIES-BACKPRESSURE-AND-RESILIENCE.md
-backsource_ids: [proof-backfill:rust-production-engineering:07-timeouts-retries-backpressure-resilience]
+backsource_ids: [proof-backfill:rust-production-engineering:07-timeouts-retries-backpressure-resilience, git-history:rust-production-engineering:07-timeouts-retries-backpressure-resilience]
 concepts: [timeouts, deadlines, retries, backpressure, circuit breakers, bulkheads, idempotency, resilience]
 root_concepts: [resilience]
 index_roles: [guide]
@@ -75,6 +78,8 @@ total budget: 1,000 ms
 ```
 
 ## Retry Preconditions
+
+A timeout leaves the result of a side-effecting operation uncertain. Retry only when its contract makes repetition safe, for example through an idempotency token honored by the server [@brooker2019retries].
 
 Retry only when all are true:
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A programmable thermostat can apply different temperature settings when occupants are home, asleep, or away [@doe-efficiency-matters].
+
 Controls sit between the occupant's comfort preference and the mechanical equipment.
 The interface has evolved from a bimetal spring to machine-learning algorithms. But the
 underlying control architecture — 24VAC signaling in residential, BAS/DDC in commercial —

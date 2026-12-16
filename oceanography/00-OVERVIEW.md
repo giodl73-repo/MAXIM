@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Wind, density differences, and tides can all drive ocean currents. Which mechanism dominates depends on the location and type of current [@noaaOceanCurrent].
+
 ```
 +==============================================================================+
 |                        EARTH'S OCEAN SYSTEM                                  |

@@ -716,6 +716,8 @@ that will need any of those properties, start with LangGraph.
 
 ### The "No Framework" Option
 
+For a fixed workflow, direct model calls and ordinary application code can be enough. Start with the simplest implementation and add orchestration when the evaluation shows you need capabilities such as branching or state management [@anthropicEffectiveAgents].
+
 For many production systems, the right answer is the Anthropic SDK directly:
 
 ```python

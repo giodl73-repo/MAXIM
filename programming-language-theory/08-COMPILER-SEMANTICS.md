@@ -59,6 +59,8 @@ Compiler semantics is about what it means for a compiler to be *correct* — and
 
 ## 1. CompCert: The Verified C Compiler
 
+CompCert’s semantic preservation theorem relates the observable behavior of successfully compiled target code to that of the source program, with guarantees qualified by the source semantics [@plt-compcert-manual].
+
 Xavier Leroy et al. (INRIA), formalized in Coq:
 
 **The semantic preservation theorem**:

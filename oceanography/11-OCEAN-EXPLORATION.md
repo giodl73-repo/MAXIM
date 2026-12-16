@@ -227,6 +227,8 @@ WAVE GLIDER (Liquid Robotics):
 
 ## Argo Float Program
 
+Core Argo profiles temperature and salinity with pressure. Biogeochemical floats add sensors for variables such as oxygen and pH [@argoObservationsFaq].
+
 ```
 ARGO CONCEPT:
   Autonomous profiling floats, drift freely with ocean currents

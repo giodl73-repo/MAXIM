@@ -21,6 +21,8 @@ updated: null
 
 ## Roland Barthes and His Project
 
+In Barthes's account of myth, a sign from an existing system becomes the signifier in a second system [@semiotics-source-04].
+
 Roland Barthes (1915–1980) is the most readable and influential figure in French semiotics. His project across several decades: apply Saussure's structural linguistics to cultural phenomena — mass media, fashion, food, wrestling, photography — to show how ideology works through sign systems, and later to show how texts exceed any single interpretation.
 
 His work can be divided into two phases:

@@ -52,6 +52,8 @@ Algorithmic media is media whose curation, recommendation, and distribution is g
 
 ## How Recommendation Systems Work
 
+A common recommendation pipeline generates candidates, scores them, and then re-ranks the results to account for additional constraints or objectives [@media-google-recommendation].
+
 ### Technical Architecture
 
 ```

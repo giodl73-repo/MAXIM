@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CARDIOVASCULAR-DISEASE.md or promote .proof/backfill/sources/disease/proof-source/05-CARDIOVASCULAR-DISEASE.source.md after review"
 proof_original: "05-CARDIOVASCULAR-DISEASE.md"
+proof_repair_command: "proof backfill 05-CARDIOVASCULAR-DISEASE.md --output-source .proof/backfill/sources/disease/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Cardiovascular Disease
 
 ## The Big Picture
+
+Cardiovascular disease includes disorders of the heart and blood vessels, such as coronary heart disease and cerebrovascular disease [@disease-source-05].
 
 ```
 CVD is the leading cause of death globally (~18M/year)

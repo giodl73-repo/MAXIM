@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-OXIDES-SULFIDES.md or promote .proof/backfill/sources/mineralogy/proof-source/04-OXIDES-SULFIDES.source.md after review"
 proof_original: "04-OXIDES-SULFIDES.md"
+proof_repair_command: "proof backfill 04-OXIDES-SULFIDES.md --output-source .proof/backfill/sources/mineralogy/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ updated: null
 ---
 
 ## Iron Oxides
+
+Hematite and magnetite are iron oxides with different compositions: Fe₂O₃ and Fe₃O₄, respectively [@min-ou-oxides].
 
 Iron is the most abundant metal in Earth and the foundation of the steel economy.
 

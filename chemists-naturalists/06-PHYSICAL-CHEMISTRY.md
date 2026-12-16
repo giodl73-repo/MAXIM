@@ -21,6 +21,8 @@ updated: null
 
 ## The Program: Quantitative Laws for Chemical Systems
 
+In his 1901 Nobel lecture, van ’t Hoff related osmotic pressure to chemical equilibrium and discussed the analogy between dilute solutions and gases [@nobel-van-t-hoff-osmotic-pressure].
+
 Physical chemistry emerged ~1880–1920 as the bridge between chemistry and
 physics: thermodynamics applied to solutions, equilibria, and rates; quantum
 mechanics applied to chemical bonds.

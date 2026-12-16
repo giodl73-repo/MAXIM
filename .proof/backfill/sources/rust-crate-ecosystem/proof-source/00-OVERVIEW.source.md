@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/rust-crate-ecosystem/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/rust-crate-ecosystem/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-crate-ecosystem/00-OVERVIEW.md
 canonical_path: rust-crate-ecosystem/00-OVERVIEW.md
-backsource_ids: [proof-backfill:rust-crate-ecosystem:00-overview]
+backsource_ids: [proof-backfill:rust-crate-ecosystem:00-overview, git-history:rust-crate-ecosystem:00-overview]
 concepts: [rust crates, cargo, dependency governance, package ecosystem, reading paths]
 root_concepts: [rust-crate-ecosystem]
 index_roles: [guide, root-concept]
@@ -53,6 +56,8 @@ Windows targets, advisory policy X, reviewed every six months." The final guide
 turns that idea into an operating record.
 
 ## Four Systems, Not One
+
+Cargo's metadata output identifies workspace packages and resolved dependencies. Use it to inspect the graph your project actually resolves [@cargoMetadata].
 
 The ecosystem becomes easier to reason about when its authorities are kept
 separate.

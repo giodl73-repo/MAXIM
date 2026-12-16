@@ -61,6 +61,8 @@ IMPRESSIONISM AND POST-IMPRESSIONISM
 
 ## Technical Innovations of Impressionism
 
+The independent Paris exhibition of 1874 helps explain the name Impressionism. The works in the exhibition reflected varied approaches, even where artists shared interests in modern life or the effects of light [@metImpressionismModernity].
+
 ### Broken Brushwork and Painting Light
 
 The central technical claim: Impressionists paint light falling on objects, not the

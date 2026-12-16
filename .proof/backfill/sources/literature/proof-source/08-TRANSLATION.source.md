@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-TRANSLATION.md or promote .proof/backfill/sources/literature/proof-source/08-TRANSLATION.source.md after review"
 proof_original: "08-TRANSLATION.md"
+proof_repair_command: "proof backfill 08-TRANSLATION.md --output-source .proof/backfill/sources/literature/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -60,6 +63,8 @@ Translation is the transfer of a text from one language (source) to another (tar
 ---
 
 ## Layer 1: The Core Dichotomy — Foreignization vs. Domestication
+
+Lawrence Venuti uses domestication and foreignization to examine how translation can smooth over or retain features that register cultural and linguistic difference [@lit-venuti].
 
 ### The Historical Argument
 

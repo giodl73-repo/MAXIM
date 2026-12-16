@@ -64,6 +64,8 @@ ROAS, attribution math) lives in `09`.
 
 ## Search: SEO vs SEM
 
+SEO aims to help search engines understand content and help people discover it through search results [@mkt-google-seo].
+
 Search captures *intent* — the buyer is already looking. Two ways to appear:
 **SEO** (earn the rank) and **SEM/paid search** (buy the placement).
 

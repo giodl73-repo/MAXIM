@@ -212,6 +212,8 @@ ITALIAN/FRENCH "FAIENCE" (completely different):
 
 ## Tin-Glazed Earthenware: The Family
 
+Tin oxide can make a glaze opaque and white. On earthenware, this produces a light surface for painted decoration [@vamCeramicsGlossary].
+
 One technological lineage: Islamic potters applying tin oxide to create a white opaque glaze, spreading through trade and conquest across the Mediterranean.
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-VIDEO-GAMES.md or promote .proof/backfill/sources/games-history/proof-source/08-VIDEO-GAMES.source.md after review"
 proof_original: "08-VIDEO-GAMES.md"
+proof_repair_command: "proof backfill 08-VIDEO-GAMES.md --output-source .proof/backfill/sources/games-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -61,6 +64,8 @@ NETWORK     None       None       None      None       None       BBs/serial Non
 ---
 
 ## Section 1: Origins — The Hacker Culture Incubator
+
+Spacewar! was conceived in 1961 and implemented on the PDP-1 at MIT. The Computer History Museum makes the 1962 code available to run through an emulator [@chmSpacewarOriginal].
 
 ### Spacewar! (1962) — MIT, PDP-1, Steve Russell
 

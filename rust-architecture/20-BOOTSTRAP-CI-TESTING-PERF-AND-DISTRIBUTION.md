@@ -91,6 +91,8 @@ same release funnel but answer different questions.
 
 ## Bootstrap Stages: What Is Built By What
 
+The prebuilt stage0 compiler and stage0 standard library are used to build the in-tree stage1 compiler. The stage labels describe which compiler built an artifact [@rustcBootstrap].
+
 `rustc` is written in Rust. That is the chicken-and-egg problem: to build rustc,
 you already need a Rust compiler. Rust solves it the conventional self-hosting
 way: start from a previously released compiler, then rebuild inward.

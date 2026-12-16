@@ -412,6 +412,8 @@ FLYING BUTTRESS FORCE TRANSFER
 
 ## Timber Roof Trusses: Structural Types
 
+Medieval timber roof forms included centrally braced crown-post roofs and, from the fourteenth century, hammerbeam roofs used over wider spaces [@looking-at-buildings-timber-roofs].
+
 ### King Post Truss
 
 Simplest timber roof truss — a tie beam suspended by a central king post.

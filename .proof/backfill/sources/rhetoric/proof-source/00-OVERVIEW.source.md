@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/rhetoric/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/rhetoric/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Rhetoric — Overview and Landscape
 
 ## The Big Picture
+
+Aristotle defines rhetoric as the capacity to discern the available means of persuasion in a given case [@rhetoric-source-00].
 
 Rhetoric is the art and science of persuasion through language. It is distinct from logic (which studies validity regardless of audience), linguistics (which studies language structure), and literature (which studies aesthetic uses of language). Rhetoric is practical — it asks: how do you move a specific audience to a specific belief or action using language?
 

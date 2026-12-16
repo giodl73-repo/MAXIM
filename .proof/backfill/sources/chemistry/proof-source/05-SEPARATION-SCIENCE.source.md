@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SEPARATION-SCIENCE.md or promote .proof/backfill/sources/chemistry/proof-source/05-SEPARATION-SCIENCE.source.md after review"
 proof_original: "05-SEPARATION-SCIENCE.md"
+proof_repair_command: "proof backfill 05-SEPARATION-SCIENCE.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ ALL CHROMATOGRAPHY IS DIFFERENTIAL MIGRATION
 ---
 
 ## Plate Theory and the van Deemter Equation
+
+In the van Deemter model, longitudinal diffusion contributes most at low mobile-phase velocity, while finite mass transfer contributes more at high velocity. The optimum velocity for plate height depends on the column and operating conditions [@harveyChromatographicOptimization].
 
 Peaks broaden as they travel. **Plate number N** measures efficiency (equivalent
 theoretical plates), **plate height H = L/N** measures broadening per unit length:

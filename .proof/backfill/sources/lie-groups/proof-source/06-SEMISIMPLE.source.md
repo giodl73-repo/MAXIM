@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SEMISIMPLE.md or promote .proof/backfill/sources/lie-groups/proof-source/06-SEMISIMPLE.source.md after review"
 proof_original: "06-SEMISIMPLE.md"
+proof_repair_command: "proof backfill 06-SEMISIMPLE.md --output-source .proof/backfill/sources/lie-groups/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -63,6 +66,8 @@ combinatorial bridge.
 ---
 
 ## The Killing Form and Semisimplicity
+
+Cartan’s criterion applies to finite-dimensional Lie algebras over fields of characteristic zero [@lie-etingof].
 
 **Definition:** The Killing form on a Lie algebra g is:
 ```

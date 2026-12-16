@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-INTERMEDIATE-REPRESENTATION.md or promote .proof/backfill/sources/compilers/proof-source/04-INTERMEDIATE-REPRESENTATION.source.md after review"
 proof_original: "04-INTERMEDIATE-REPRESENTATION.md"
+proof_repair_command: "proof backfill 04-INTERMEDIATE-REPRESENTATION.md --output-source .proof/backfill/sources/compilers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -179,6 +182,8 @@ span its edges.
 ---
 
 ## SSA — Static Single Assignment
+
+In LLVM IR, a `phi` pairs each incoming value with a predecessor block. It takes the value associated with the predecessor through which execution entered the current block [@llvm-phi].
 
 In SSA, **every variable is assigned exactly once**. Reassignments become fresh
 versioned names, and where control-flow paths merge, a **φ (phi) function** selects

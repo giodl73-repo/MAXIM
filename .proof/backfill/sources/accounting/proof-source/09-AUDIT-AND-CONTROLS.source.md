@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-AUDIT-AND-CONTROLS.md or promote .proof/backfill/sources/accounting/proof-source/09-AUDIT-AND-CONTROLS.source.md after review"
 proof_original: "09-AUDIT-AND-CONTROLS.md"
+proof_repair_command: "proof backfill 09-AUDIT-AND-CONTROLS.md --output-source .proof/backfill/sources/accounting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Audit and Controls — Trust, SOX, GAAP vs IFRS
 
 ## The Big Picture
+
+For a U.S. integrated audit under PCAOB AS 2201, the auditor seeks reasonable
+assurance about whether material weaknesses exist in internal control over
+financial reporting [@pcaobIntegratedAudit, §.03].
 
 The financial statements are produced by the people they evaluate — an obvious incentive
 problem. The trust infrastructure that makes external accounting credible has three layers:

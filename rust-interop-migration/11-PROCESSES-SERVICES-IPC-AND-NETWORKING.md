@@ -93,6 +93,8 @@ transforms overload into cascading failure.
 
 ## Child Process Example
 
+Dropping a Rust `Child` handle does not wait for the process. The parent should define how it waits for or reaps the child during normal completion and shutdown [@rustStdChild].
+
 ```rust
 use std::{
     io::{self, BufRead, BufReader, Read, Write},

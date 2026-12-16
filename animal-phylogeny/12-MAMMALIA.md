@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Mammary glands and hair are characteristic mammalian traits. Egg-laying
+monotremes are mammals alongside marsupials and placentals
+[@openstaxVertebratesSummary, §29.6].
+
 ```
 MAMMAL PHYLOGENY:
   AMNIOTA

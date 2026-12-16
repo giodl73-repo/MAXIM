@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Viking ships traveled west to Greenland and North America and east to Constantinople and the Abbasid caliphate [@historical-geography-source-05].
+
 ```
 NORSE WORLD AT ITS EXTENT (c. 900–1100 CE):
 

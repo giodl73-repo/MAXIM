@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The American Association of Woodturners recommends wearing a full face shield whenever a lathe is running [@woodworking-source-08].
+
 Turning and carving are the sculptural disciplines of woodworking — the intersection of craft and three-dimensional form. Turning creates radially symmetric objects by rotating stock against a stationary tool; carving removes material from a static blank to create three-dimensional relief or sculpture. Both require understanding grain direction in three dimensions, not just two.
 
 ```

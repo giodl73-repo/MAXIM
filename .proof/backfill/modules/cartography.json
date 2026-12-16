@@ -40,9 +40,10 @@
       "cartography/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-cartography-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-cartography-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-cartography-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-cartography-source-corpus.mdport.json",
+    "mdport_pack_sections": 152,
     "guide_packs": [
       ".mdport/packs/maxim-cartography-overview.mdport.json",
       ".mdport/packs/maxim-cartography-ancient-maps.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-cartography-gps-digital.mdport.json",
       ".mdport/packs/maxim-cartography-cartographic-design.mdport.json"
     ],
+    "guide_pack_sections": {
+      "cartography/00-OVERVIEW.md": 11,
+      "cartography/01-ANCIENT-MAPS.md": 13,
+      "cartography/02-PORTOLAN-CHARTS.md": 12,
+      "cartography/03-AGE-OF-EXPLORATION.md": 12,
+      "cartography/04-PROJECTIONS.md": 15,
+      "cartography/05-TRIANGULATION-GEODESY.md": 14,
+      "cartography/06-THEMATIC-MAPS.md": 16,
+      "cartography/07-AERIAL-REMOTE-SENSING.md": 16,
+      "cartography/08-GIS.md": 13,
+      "cartography/09-GPS-DIGITAL.md": 15,
+      "cartography/10-CARTOGRAPHIC-DESIGN.md": 15
+    },
     "fletch_registry": ".fletch/registries/maxim-cartography-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

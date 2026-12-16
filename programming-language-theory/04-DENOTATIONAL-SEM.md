@@ -55,6 +55,8 @@ Denotational semantics assigns mathematical objects to programs — independentl
 
 ## 1. Scott Domains
 
+Domain-theoretic semantics uses least fixed points to give meaning to recursive definitions [@plt-cam-denotational].
+
 Dana Scott (1969–70) — invented to give semantics to λ-calculus (which can apply functions to themselves, requiring D ≅ D → D).
 
 **Partial order with bottom**:

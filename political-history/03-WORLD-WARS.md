@@ -51,6 +51,8 @@ THE WORLD WARS AS HISTORICAL RUPTURE
 
 ## WWI: Causation Debates
 
+The July Crisis involved a sequence of political decisions after the assassination at Sarajevo, through which a regional crisis became a wider European war [@phist-july-crisis].
+
 ### The July Crisis as Complexity Problem
 
 The July Crisis (June 28 – August 4, 1914) is the most studied diplomatic failure in history. It is also, from a systems perspective, a cascade failure in a tightly coupled system with multiple positive feedback loops.

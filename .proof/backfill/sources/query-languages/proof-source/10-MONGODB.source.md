@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-MONGODB.md or promote .proof/backfill/sources/query-languages/proof-source/10-MONGODB.source.md after review"
 proof_original: "10-MONGODB.md"
+proof_repair_command: "proof backfill 10-MONGODB.md --output-source .proof/backfill/sources/query-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -30,6 +33,8 @@ MongoDB is the dominant document database. The query language is not SQL — it'
 ---
 
 ## 1. Relational → Document Mapping
+
+MongoDB can represent relationships by embedding related data in a document or storing references to separate documents [@ql-mongodb-modeling].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-EXTREMOPHILES.md or promote .proof/backfill/sources/astrobiology/proof-source/02-EXTREMOPHILES.source.md after review"
 proof_original: "02-EXTREMOPHILES.md"
+proof_repair_command: "proof backfill 02-EXTREMOPHILES.md --output-source .proof/backfill/sources/astrobiology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Extremophiles and the Limits of Life
 
 ## The Big Picture
+
+Life on Earth occupies environments that vary widely in temperature,
+acidity, and salinity. Those examples help researchers think about which
+environments elsewhere might merit study.
+[@nasaConditionsLifeSurvives].
 
 ```
 +-----------------------------------------------------------------------+

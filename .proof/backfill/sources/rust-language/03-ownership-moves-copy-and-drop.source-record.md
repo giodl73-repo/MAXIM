@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-language/03-ownership-moves-copy-and-drop.source-record.md
 canonical_path: .proof/backfill/sources/rust-language/03-ownership-moves-copy-and-drop.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-language:03-ownership-moves-copy-and-drop]
 concepts: [ownership, affine types, moves, Copy, Clone, Drop, RAII, destructors, partial moves]
 root_concepts: [ownership]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `2` markdown tables, `4` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SEXUAL-SELECTION.md or promote .proof/backfill/sources/evolutionary-biology/proof-source/07-SEXUAL-SELECTION.source.md after review"
 proof_original: "07-SEXUAL-SELECTION.md"
+proof_repair_command: "proof backfill 07-SEXUAL-SELECTION.md --output-source .proof/backfill/sources/evolutionary-biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Sexual Selection and Life History Theory
 
 ## The Big Picture
+
+Sexual selection can favor traits that improve access to mates or mating success. Competition and mate choice can both contribute [@openstaxAdaptiveEvolution].
 
 Sexual selection is selection arising from differential mating success, not differential
 survival. It drives the evolution of ornaments, weapons, and mate preferences — often

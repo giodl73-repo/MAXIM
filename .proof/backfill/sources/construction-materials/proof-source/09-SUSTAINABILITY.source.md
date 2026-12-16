@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-SUSTAINABILITY.md or promote .proof/backfill/sources/construction-materials/proof-source/09-SUSTAINABILITY.source.md after review"
 proof_original: "09-SUSTAINABILITY.md"
+proof_repair_command: "proof backfill 09-SUSTAINABILITY.md --output-source .proof/backfill/sources/construction-materials/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -106,6 +109,8 @@ PASSIVHAUS ENERGY BALANCE PRINCIPLE
 ---
 
 ## Embodied Carbon: Life Cycle Assessment
+
+In the RICS framework, A1–A3 cover the product stage and A4–A5 cover transport to site and construction. The assessment also reports relevant in-use and end-of-life emissions and identifies operating energy under B6 [@rics-whole-life-carbon, section 2].
 
 ### LCA Framework
 

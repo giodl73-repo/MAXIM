@@ -50,6 +50,8 @@ Chalmers' 1995 paper "Facing Up to the Problem of Consciousness" named a distinc
 
 ## The Easy Problems in Detail
 
+Chalmers distinguishes explaining cognitive functions from explaining why their operation is accompanied by subjective experience [@philmind-sep-consciousness].
+
 ```
 WHAT THE "EASY PROBLEMS" ASK
 ===============================

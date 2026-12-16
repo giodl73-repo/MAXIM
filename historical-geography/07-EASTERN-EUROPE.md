@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture (c. 1000–1600 CE)
 
+The Union of Lublin in 1569 established a commonwealth joining Poland and Lithuania [@historical-geography-source-07].
+
 ```
 EASTERN EUROPE c. 1300:
 

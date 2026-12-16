@@ -43,6 +43,8 @@ updated: null
 
 ## Settlement Archaeology
 
+At Wharram Percy, earthworks mark former houses and other parts of the settlement. Excavation and survey help establish how the village changed over time [@englishHeritageWharram].
+
 ### Villages and Rural Settlement
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PROTEINS.md or promote .proof/backfill/sources/nutrition/proof-source/02-PROTEINS.source.md after review"
 proof_original: "02-PROTEINS.md"
+proof_repair_command: "proof backfill 02-PROTEINS.md --output-source .proof/backfill/sources/nutrition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -105,6 +108,8 @@ NITROGEN BALANCE:
 ---
 
 ## The 20 Amino Acids
+
+Nine amino acids are considered essential in human nutrition because the body must obtain them from food [@nut-medline-amino].
 
 ```
 AMINO ACID CLASSIFICATION:

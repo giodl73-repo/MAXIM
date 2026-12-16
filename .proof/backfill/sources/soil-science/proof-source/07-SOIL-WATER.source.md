@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-SOIL-WATER.md or promote .proof/backfill/sources/soil-science/proof-source/07-SOIL-WATER.source.md after review"
 proof_original: "07-SOIL-WATER.md"
+proof_repair_command: "proof backfill 07-SOIL-WATER.md --output-source .proof/backfill/sources/soil-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -160,6 +163,11 @@ Field capacity is the water content of a well-drained soil after gravitational d
 ```
 
 ### Plant Available Water Capacity (PAWC)
+
+Available water capacity is the difference between the water content at
+field capacity and the water content at permanent wilting point. A soil
+can hold more water at field capacity and still supply less to plants if
+it also holds more at the wilting point [@nrcsAvailableWaterCapacity, Figure 1].
 
 ```
   PLANT AVAILABLE WATER CAPACITY:

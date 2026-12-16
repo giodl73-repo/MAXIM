@@ -57,6 +57,8 @@ RISK FRAMING:
 
 ## Sea Level Rise
 
+Ocean warming expands seawater, and loss of land ice adds water to the ocean. Both have contributed to the observed rise in global mean sea level [@ipcc-ar6-wgi-summary, A.4.3].
+
 ```
   TWO COMPONENTS:
 

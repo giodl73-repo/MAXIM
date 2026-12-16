@@ -63,6 +63,8 @@ updated: null
 
 ## 1. Neuron: Hodgkin-Huxley vs Artificial (ReLU) Neuron
 
+The Hodgkin–Huxley model represents membrane voltage alongside time-dependent sodium and potassium conductances to explain the squid giant axon’s action potential [@neuro-hodgkin-huxley-1952].
+
 ```
     BIOLOGICAL H-H NEURON:
     ──────────────────────

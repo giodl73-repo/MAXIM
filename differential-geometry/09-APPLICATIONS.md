@@ -72,6 +72,9 @@ DG APPLICATIONS - 6 DOMAINS WITH SOURCE MODULES
 
 ## General Relativity
 
+In the idealized free-fall model, a massive test body follows a timelike
+geodesic in spacetime [@posselGravityCurvature].
+
 **The manifold setup**: Spacetime is a 4-dimensional smooth manifold M with a **Lorentzian metric** g of signature (-,+,+,+):
 
 ```

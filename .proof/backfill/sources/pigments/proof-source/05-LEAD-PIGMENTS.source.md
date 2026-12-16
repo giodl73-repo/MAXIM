@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-LEAD-PIGMENTS.md or promote .proof/backfill/sources/pigments/proof-source/05-LEAD-PIGMENTS.source.md after review"
 proof_original: "05-LEAD-PIGMENTS.md"
+proof_repair_command: "proof backfill 05-LEAD-PIGMENTS.md --output-source .proof/backfill/sources/pigments/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ updated: null
 ---
 
 ## Lead White — The Master White
+
+Traditional lead white is a basic lead carbonate pigment [@pig-mfa-lead-white].
 
 ### Chemical Identity
 

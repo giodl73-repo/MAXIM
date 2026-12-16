@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-EUSOCIALITY.md or promote .proof/backfill/sources/entomology/proof-source/04-EUSOCIALITY.source.md after review"
 proof_original: "04-EUSOCIALITY.md"
+proof_repair_command: "proof backfill 04-EUSOCIALITY.md --output-source .proof/backfill/sources/entomology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ EUSOCIAL INSECTS:
 ---
 
 ## Hamilton's Kin Selection: The Evolutionary Engine
+
+Hamilton’s inclusive fitness framework accounts for an individual’s effects on relatives’ reproduction, weighted by relatedness [@hamilton-social-behaviour].
 
 ```
 HAMILTON'S RULE

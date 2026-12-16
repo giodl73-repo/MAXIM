@@ -54,6 +54,8 @@ KEY THEME: "Pure" math that physics needed
 
 ## G.H. Hardy (1877–1947)
 
+Hardy’s long collaboration with J. E. Littlewood included work in analytic number theory [@mathbio-hardy].
+
 ### Who He Was
 
 British mathematician, Cambridge and Oxford. Legendary figure in analytic number

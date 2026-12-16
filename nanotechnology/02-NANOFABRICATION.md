@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Photolithography transfers a pattern from a mask to a photosensitive layer on a wafer using light and projection optics [@nanotechnology-source-03].
+
 Nanofabrication is the set of processes that create structures at 1-100 nm. Top-down
 methods start with bulk material and remove or pattern it. Bottom-up methods build
 from atoms and molecules. Production semiconductor manufacturing is almost entirely

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-EXPERIMENTAL-DESIGN.md or promote .proof/backfill/sources/statistics-applied/proof-source/01-EXPERIMENTAL-DESIGN.source.md after review"
 proof_original: "01-EXPERIMENTAL-DESIGN.md"
+proof_repair_command: "proof backfill 01-EXPERIMENTAL-DESIGN.md --output-source .proof/backfill/sources/statistics-applied/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -90,6 +93,12 @@ STABLE UNIT TREATMENT VALUE ASSUMPTION (SUTVA):
 
 ## Power Analysis
 
+For two independent groups of equal size and common outcome variance
+σ², the standard error of the difference in sample means is √(2σ²/n).
+The planning formula below uses a two-sided normal approximation. Round
+up the result per group. Use a test-specific power calculation when small
+samples, clustering, or unequal allocation matter. [@dalgaardPower, §9.1.2]
+
 ```
 THE FOUR QUANTITIES (fix any three → determines the fourth):
 
@@ -105,17 +114,17 @@ THE FOUR QUANTITIES (fix any three → determines the fourth):
 
 δ = MDE (Minimum Detectable Effect)
   → The smallest effect size worth detecting
-  → NOT "the effect we expect" — smaller than true effect = underpowered
-  → NOT "the effect that would be statistically significant"
-  → The business/scientific minimum worth acting on
+  → Given sample size and variance, the effect detectable at the target power
+  → For sample-size planning, set it to the smallest useful effect
+  → Choosing a smaller target effect increases the required sample size
 
 n = sample size per group (for two-group comparison)
 
-SAMPLE SIZE FORMULA (two-sample t-test, two-sided):
-  n = (z_{α/2} + z_β)² × 2σ² / δ²
+SAMPLE SIZE FORMULA (two-sided normal approximation):
+  n ≈ (z_{1−α/2} + z_{1−β})² × 2σ² / δ²
 
-  z_{α/2}: critical value for significance level (α=0.05: z = 1.96)
-  z_β: critical value for power (80%: z = 0.84; 90%: z = 1.28)
+  z_{1−α/2}: normal quantile for significance level (α=0.05: z = 1.96)
+  z_{1−β}: normal quantile for power (80%: z = 0.84; 90%: z = 1.28)
   σ²: outcome variance (estimate from pilot/historical data)
   δ: MDE
 
@@ -124,10 +133,10 @@ SAMPLE SIZE FORMULA (two-sample t-test, two-sided):
   α=0.05, 90% power: n = (1.96 + 1.28)² × 2σ² / δ² = 21.0 × σ²/δ²
 
 STANDARDIZED FORM (using Cohen's d = δ/σ):
-  n ≈ 2 × (z_{α/2} + z_β)² / d²
-  d = 0.2 (small): n ≈ 394 per group (at 80% power, α=0.05)
-  d = 0.5 (medium): n ≈ 64 per group
-  d = 0.8 (large): n ≈ 26 per group
+  n ≈ 2 × (z_{1−α/2} + z_{1−β})² / d²
+  d = 0.2: 393 per group (at 80% power, α=0.05, rounded up)
+  d = 0.5:  63 per group
+  d = 0.8:  25 per group
 
 EFFECT SIZE CONVENTIONS (Cohen, 1988):
   d = |μ₁ - μ₂| / σ_pooled

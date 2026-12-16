@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/manufacturing/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/manufacturing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -51,6 +54,8 @@ RAW MATERIAL ──────────────────────�
 ---
 
 ## The Four Primary Process Families
+
+Additive manufacturing builds a part in layers, whereas cutting processes remove material from a workpiece [@mfg-nist-additive-faq].
 
 ### Family 1 — Subtractive Manufacturing
 

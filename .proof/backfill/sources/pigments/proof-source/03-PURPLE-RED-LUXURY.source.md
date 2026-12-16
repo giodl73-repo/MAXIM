@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PURPLE-RED-LUXURY.md or promote .proof/backfill/sources/pigments/proof-source/03-PURPLE-RED-LUXURY.source.md after review"
 proof_original: "03-PURPLE-RED-LUXURY.md"
+proof_repair_command: "proof backfill 03-PURPLE-RED-LUXURY.md --output-source .proof/backfill/sources/pigments/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,7 +55,9 @@ updated: null
 
 ---
 
-## Tyrian Purple — The Most Expensive Colorant in History
+## Tyrian Purple — A Luxury Colorant
+
+Historical Tyrian purple came from marine snails, and 6,6′-dibromoindigo is a characteristic component [@pig-mfa-tyrian].
 
 ### The Murex Biology
 

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In type 2 diabetes, glucose can build up in the blood because the body uses insulin poorly or produces too little of it [@disease-source-06].
+
 ```
 METABOLIC/ENDOCRINE DISEASE = dysregulation of feedback control systems
 

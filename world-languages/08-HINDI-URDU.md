@@ -21,6 +21,8 @@ updated: null
 
 ## Profile at a Glance
 
+Standard Hindi is generally written in Devanagari, while Urdu uses a Perso-Arabic script [@world-languages-source-08].
+
 ```
 +--------------------------------------------------------------------+
 | HINDI / URDU (हिन्दी / اردو) — Hindustani                           |

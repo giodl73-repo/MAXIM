@@ -484,6 +484,8 @@ STRUCTURAL PARALLEL — RAILROAD REBATES → IE BUNDLING:
 
 ## The Federal Reserve: Creation
 
+The Panic of 1907 helped motivate U.S. banking reform. Congress passed the Federal Reserve Act and President Woodrow Wilson signed it on December 23, 1913 [@senate-federal-reserve-act].
+
 ### Why the US Had No Central Bank in 1907
 
 The US had eliminated its central bank (Second Bank of the United States) in 1836 when Andrew Jackson refused to renew its charter. For 77 years, the US had no lender of last resort.

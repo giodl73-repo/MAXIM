@@ -25,6 +25,8 @@ updated: null
 
 ## Big Picture: Philosophy of Science
 
+Debates about scientific method include whether different sciences share one method and what roles observation, experimentation, and inference play [@philsci-sep-method].
+
 ```
 +------------------------------------------------------------------------+
 |  PHILOSOPHY OF SCIENCE                                                 |

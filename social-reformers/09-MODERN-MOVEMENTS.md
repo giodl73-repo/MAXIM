@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Malala Yousafzai and Kailash Satyarthi shared the 2014 Nobel Peace Prize for their work for children's rights, including the right to education [@social-reformers-source-09].
+
 ```
   MODERN ADVOCACY: PERSONAL WITNESS AS POLITICAL STRATEGY
   =========================================================

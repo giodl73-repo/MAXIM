@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-COMPUTABILITY.md or promote .proof/backfill/sources/logic/proof-source/08-COMPUTABILITY.source.md after review"
 proof_original: "08-COMPUTABILITY.md"
+proof_repair_command: "proof backfill 08-COMPUTABILITY.md --output-source .proof/backfill/sources/logic/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -80,6 +83,11 @@ The foundational identification:
 ---
 
 ## The Halting Problem
+
+The problem asks for a single algorithm that takes a machine and its
+input and always decides whether that machine will eventually stop.
+The undecidability result concerns this general decision problem
+[@sepComputabilityComplexity].
 
 ```
   HALTING PROBLEM:

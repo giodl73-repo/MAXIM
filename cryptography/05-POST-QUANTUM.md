@@ -21,6 +21,8 @@ updated: null
 
 ## Quantum Threat, Lattice Problems, NIST PQC Standards, Migration
 
+The first three finalized NIST post-quantum standards cover a key-encapsulation mechanism and two digital signature schemes [@cryptography-source-05].
+
 ---
 
 ## Big Picture: Quantum Threat and PQC Landscape

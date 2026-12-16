@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 12-OWNERSHIP-ALLOCATION-ERRORS-AND-UNWINDING-ACROSS-BOUNDARIES.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/12-OWNERSHIP-ALLOCATION-ERRORS-AND-UNWINDING-ACROSS-BOUNDARIES.source.md after review"
 proof_original: "12-OWNERSHIP-ALLOCATION-ERRORS-AND-UNWINDING-ACROSS-BOUNDARIES.md"
+proof_repair_command: "proof backfill 12-OWNERSHIP-ALLOCATION-ERRORS-AND-UNWINDING-ACROSS-BOUNDARIES.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/12-OWNERSHIP-ALLOCATION-ERRORS-AND-UNWINDING-ACROSS-BOUNDARIES.md
 canonical_path: rust-interop-migration/12-OWNERSHIP-ALLOCATION-ERRORS-AND-UNWINDING-ACROSS-BOUNDARIES.md
-backsource_ids: [proof-backfill:rust-interop-migration:12-ownership-allocation-errors-unwinding-across-boundaries]
+backsource_ids: [proof-backfill:rust-interop-migration:12-ownership-allocation-errors-unwinding-across-boundaries, git-history:rust-interop-migration:12-ownership-allocation-errors-unwinding-across-boundaries]
 concepts: [FFI ownership, allocator boundary, opaque handle, borrowed buffer, error mapping, panic containment, unwinding]
 root_concepts: [boundary ownership]
 index_roles: [guide, root-concept]
@@ -55,6 +58,8 @@ Make the state machine explicit at the API.
 ```
 
 ## Four Ownership Patterns
+
+When a native object has a library-specific allocation and release pair, preserve that pair across language bindings. Expose the release operation alongside the acquisition API so each caller knows which side owns cleanup [@rustNomiconFfi].
 
 | Pattern | Contract | Best use |
 |---------|----------|----------|

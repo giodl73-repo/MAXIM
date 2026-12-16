@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-security-assurance/07-parsing-deserialization-input-validation-and-protocol-abuse.source-record.md
 canonical_path: .proof/backfill/sources/rust-security-assurance/07-parsing-deserialization-input-validation-and-protocol-abuse.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-security-assurance:07-parsing-deserialization-input-validation-and-protocol-abuse]
 concepts: [parsing, deserialization, input validation, serde, protocol security]
 root_concepts: [input validation]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `5` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

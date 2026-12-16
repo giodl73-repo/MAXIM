@@ -4,7 +4,7 @@
   "registry_id": "maxim-networking-source-corpus",
   "fletches": [
     {
-      "id": "maxim.networking.source-corpus.pebble",
+      "id": "maxim.networking.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-networking-source-corpus",
+          "to": "maxim.networking.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-networking-source-corpus.json",
             "module": "networking",
+            "guide": "networking/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.networking.link-layer.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "networking",
+            "guide": "networking/01-LINK-LAYER.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.networking.ip-routing.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "networking",
+            "guide": "networking/02-IP-ROUTING.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.networking.transport.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "networking",
+            "guide": "networking/03-TRANSPORT.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.networking.congestion-control.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "networking",
+            "guide": "networking/04-CONGESTION-CONTROL.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.networking.dns.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "networking",
+            "guide": "networking/05-DNS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.networking.tls-and-security.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "networking",
+            "guide": "networking/06-TLS-AND-SECURITY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.networking.nat-and-firewalls.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "networking",
+            "guide": "networking/07-NAT-AND-FIREWALLS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.networking.load-balancing-cdn.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "networking",
+            "guide": "networking/08-LOAD-BALANCING-CDN.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.networking.datacenter-networking.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "networking",
+            "guide": "networking/09-DATACENTER-NETWORKING.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "networking",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.source-corpus.pebble",
+          "to": "maxim.networking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "networking",
             "guide": "networking/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.networking.overview.pebble",
+      "id": "maxim.networking.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.overview.view",
+          "to": "maxim.networking.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "networking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.networking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-networking-overview.json",
-            "module": "networking",
+            "guide": "networking/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-networking-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.source-corpus.pebble",
+          "to": "maxim.networking.link-layer.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "networking",
             "guide": "networking/01-LINK-LAYER.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.networking.link-layer.pebble",
+      "id": "maxim.networking.link-layer.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.link-layer.view",
+          "to": "maxim.networking.link-layer.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "networking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.networking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-networking-link-layer.json",
-            "module": "networking",
+            "guide": "networking/01-LINK-LAYER.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-networking-link-layer.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.source-corpus.pebble",
+          "to": "maxim.networking.ip-routing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "networking",
             "guide": "networking/02-IP-ROUTING.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.networking.ip-routing.pebble",
+      "id": "maxim.networking.ip-routing.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.ip-routing.view",
+          "to": "maxim.networking.ip-routing.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "networking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.networking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-networking-ip-routing.json",
-            "module": "networking",
+            "guide": "networking/02-IP-ROUTING.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-networking-ip-routing.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.source-corpus.pebble",
+          "to": "maxim.networking.transport.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "networking",
             "guide": "networking/03-TRANSPORT.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.networking.transport.pebble",
+      "id": "maxim.networking.transport.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.transport.view",
+          "to": "maxim.networking.transport.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "networking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.networking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-networking-transport.json",
-            "module": "networking",
+            "guide": "networking/03-TRANSPORT.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-networking-transport.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.source-corpus.pebble",
+          "to": "maxim.networking.congestion-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "networking",
             "guide": "networking/04-CONGESTION-CONTROL.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.networking.congestion-control.pebble",
+      "id": "maxim.networking.congestion-control.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.congestion-control.view",
+          "to": "maxim.networking.congestion-control.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "networking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.networking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-networking-congestion-control.json",
-            "module": "networking",
+            "guide": "networking/04-CONGESTION-CONTROL.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-networking-congestion-control.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.source-corpus.pebble",
+          "to": "maxim.networking.dns.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "networking",
             "guide": "networking/05-DNS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.networking.dns.pebble",
+      "id": "maxim.networking.dns.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.dns.view",
+          "to": "maxim.networking.dns.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "networking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.networking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-networking-dns.json",
-            "module": "networking",
+            "guide": "networking/05-DNS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-networking-dns.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.source-corpus.pebble",
+          "to": "maxim.networking.tls-and-security.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "networking",
             "guide": "networking/06-TLS-AND-SECURITY.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.networking.tls-and-security.pebble",
+      "id": "maxim.networking.tls-and-security.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.tls-and-security.view",
+          "to": "maxim.networking.tls-and-security.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "networking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.networking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-networking-tls-and-security.json",
-            "module": "networking",
+            "guide": "networking/06-TLS-AND-SECURITY.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-networking-tls-and-security.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.source-corpus.pebble",
+          "to": "maxim.networking.nat-and-firewalls.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "networking",
             "guide": "networking/07-NAT-AND-FIREWALLS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.networking.nat-and-firewalls.pebble",
+      "id": "maxim.networking.nat-and-firewalls.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.nat-and-firewalls.view",
+          "to": "maxim.networking.nat-and-firewalls.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "networking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.networking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-networking-nat-and-firewalls.json",
-            "module": "networking",
+            "guide": "networking/07-NAT-AND-FIREWALLS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-networking-nat-and-firewalls.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.source-corpus.pebble",
+          "to": "maxim.networking.load-balancing-cdn.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "networking",
             "guide": "networking/08-LOAD-BALANCING-CDN.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.networking.load-balancing-cdn.pebble",
+      "id": "maxim.networking.load-balancing-cdn.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.load-balancing-cdn.view",
+          "to": "maxim.networking.load-balancing-cdn.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "networking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.networking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-networking-load-balancing-cdn.json",
-            "module": "networking",
+            "guide": "networking/08-LOAD-BALANCING-CDN.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-networking-load-balancing-cdn.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.source-corpus.pebble",
+          "to": "maxim.networking.datacenter-networking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "networking",
             "guide": "networking/09-DATACENTER-NETWORKING.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.networking.datacenter-networking.pebble",
+      "id": "maxim.networking.datacenter-networking.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.networking.datacenter-networking.view",
+          "to": "maxim.networking.datacenter-networking.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "networking",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.networking.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-networking-datacenter-networking.json",
-            "module": "networking",
+            "guide": "networking/09-DATACENTER-NETWORKING.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-networking-datacenter-networking.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-HISTORY-TRANSLATION.md or promote .proof/backfill/sources/translation/proof-source/02-HISTORY-TRANSLATION.source.md after review"
 proof_original: "02-HISTORY-TRANSLATION.md"
+proof_repair_command: "proof backfill 02-HISTORY-TRANSLATION.md --output-source .proof/backfill/sources/translation/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # History of Translation: Cicero to Jerome to Luther
 
 ## The Big Picture
+
+In Letter 57, Jerome defends translating by sense and makes an exception for the particular demands of scripture [@translation-source-02].
 
 ```
 TRANSLATION HISTORY — TIMELINE

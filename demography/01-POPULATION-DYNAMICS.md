@@ -21,6 +21,10 @@ updated: null
 
 ## The Balancing Equation as a Dynamical System
 
+Apply the population balance to a common boundary and time interval.
+Natural increase is births minus deaths. Net migration is arrivals
+minus departures [@censusPopulationEstimates, Components of Population Change].
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    POPULATION CHANGE MECHANICS                              │

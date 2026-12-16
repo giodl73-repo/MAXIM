@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-IMAGE-FORMATION.md or promote .proof/backfill/sources/computer-vision/proof-source/01-IMAGE-FORMATION.source.md after review"
 proof_original: "01-IMAGE-FORMATION.md"
+proof_repair_command: "proof backfill 01-IMAGE-FORMATION.md --output-source .proof/backfill/sources/computer-vision/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -98,6 +101,8 @@ render; vision inverts it. The homogeneous-coordinate trick (below) is the same.
 ---
 
 ## Layer 2: Intrinsics — The Calibration Matrix K
+
+Zhang’s calibration method estimates camera parameters using images of a planar target viewed at several orientations. The procedure uses an initial closed-form solution followed by nonlinear refinement [@zhang-planar-calibration].
 
 `K` converts the projected point (in metric units on the image plane) into **pixel
 coordinates**. It packages five parameters that describe the camera's internal optics

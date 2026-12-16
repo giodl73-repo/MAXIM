@@ -46,6 +46,8 @@ FILTER LANDSCAPE
 
 ## 1. Filter Specifications
 
+Practical filters specify how much variation the passband can tolerate, how much attenuation the stopband requires, and how much frequency space is available for the transition [@adi-analog-filters].
+
 ```
   ┌─────────────────────────────────────────────────────────────────────┐
   │          |H(jω)| (dB)                                               │

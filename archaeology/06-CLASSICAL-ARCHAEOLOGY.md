@@ -82,6 +82,8 @@ POTTERY CHRONOLOGY:
 
 ## Roman Urban Form
 
+The 79 CE eruption buried buildings in Pompeii, but archaeological evidence also records activity after the eruption. Interpreting a find requires distinguishing those later traces from the eruption deposits [@pompeiiAfterEruption].
+
 ```
 ROMAN CITY PLANNING (standardized grid):
   CARDO MAXIMUS: N-S main street

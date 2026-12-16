@@ -48,6 +48,8 @@ Teleconnections are statistical relationships between climate anomalies in geogr
 
 ## ENSO — El Niño-Southern Oscillation
 
+The Oceanic Niño Index tracks sea-surface temperature anomalies in a region of the tropical Pacific. Diagnosing ENSO conditions also involves looking for a corresponding atmospheric response [@noaaOceanicNinoIndex].
+
 The dominant mode of interannual climate variability. Ocean-atmosphere coupling in the tropical Pacific that modulates global weather on 3–7 year cycles.
 
 ### Normal Conditions (La Niña-neutral)

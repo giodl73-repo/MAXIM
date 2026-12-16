@@ -53,6 +53,8 @@ updated: null
 
 ## Simón Bolívar (1783–1830)
 
+Bolívar addressed the Venezuelan Congress at Angostura on February 15, 1819 [@reform-csic-angostura].
+
 ### Context
 
 Spain's Latin American colonies had been restive since the 1790s. Napoleon's invasion of Spain (1808) and the captivity of Ferdinand VII created a power vacuum: if the legitimate king was absent, to whom did loyalty flow? The Creole elite — Spanish-descended landowners born in the Americas — saw their opportunity.

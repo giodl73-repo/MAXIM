@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Jane Addams and Ellen Gates Starr established Hull-House in Chicago in 1889 [@social-reformers-source-08].
+
 ```
   APPROACHES TO POVERTY: A SPECTRUM
   ====================================

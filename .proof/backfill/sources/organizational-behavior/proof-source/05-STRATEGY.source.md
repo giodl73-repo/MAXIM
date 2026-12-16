@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-STRATEGY.md or promote .proof/backfill/sources/organizational-behavior/proof-source/05-STRATEGY.source.md after review"
 proof_original: "05-STRATEGY.md"
+proof_repair_command: "proof backfill 05-STRATEGY.md --output-source .proof/backfill/sources/organizational-behavior/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ EXECUTION ≠ STRATEGY:
 ---
 
 ## Porter's Five Forces
+
+Porter’s framework considers rivalry, entry, substitutes, and the bargaining power of buyers and suppliers when analyzing industry profitability [@ob-porter-forces].
 
 ```
 PORTER'S FIVE FORCES (Michael Porter, 1979/1980)

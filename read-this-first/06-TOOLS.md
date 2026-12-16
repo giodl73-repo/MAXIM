@@ -9,11 +9,11 @@
     knot · rope · pot · blade · needle
 
     ┌────────────────────────────────┐
-    │   cord wrapped around post    │   ← knot
-    │   twisted plant fibers        │   ← rope
-    │   clay coiled and fired       │   ← pot
-    │   stone struck at an angle    │   ← blade
-    │   bone shaped to a point      │   ← needle
+    │ Knot: cord around a post       │
+    │ Rope: twisted plant fibers     │
+    │ Pot: clay coiled and fired     │
+    │ Blade: stone struck at an angle │
+    │ Needle: bone shaped to a point │
     └────────────────────────────────┘
 
   Tools multiply what one person can do.
@@ -23,6 +23,8 @@
 ---
 
 ## Knots
+
+Early stone toolkits included hammerstones, cores, and flakes with cutting edges [@read-this-first-source-06].
 
 Learn these five knots. Practice until you can tie them without
 looking. They will serve you for the rest of your life.

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 23-PL-THEORY.md or promote .proof/backfill/sources/computing-software/proof-source/23-PL-THEORY.source.md after review"
 proof_original: "23-PL-THEORY.md"
+proof_repair_command: "proof backfill 23-PL-THEORY.md --output-source .proof/backfill/sources/computing-software/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # 23 — Programming Language Theory in Modern Systems
 
 ## The Frame
+
+In a standard type-safety proof, progress says a well-typed closed term is a value or can take a step, and preservation says the step retains its type [@computing-source-23].
 
 The theory lives in the textbooks. This guide maps it to the production languages you interact with and the design decisions embedded in their type systems. Lambda calculus, the Curry-Howard correspondence, Hindley-Milner, subtyping, linear types — all of it is assumed known. The question is: where does it appear, what does it explain, and what does it predict?
 

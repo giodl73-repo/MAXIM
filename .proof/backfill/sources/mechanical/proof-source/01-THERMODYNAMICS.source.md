@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-THERMODYNAMICS.md or promote .proof/backfill/sources/mechanical/proof-source/01-THERMODYNAMICS.source.md after review"
 proof_original: "01-THERMODYNAMICS.md"
+proof_repair_command: "proof backfill 01-THERMODYNAMICS.md --output-source .proof/backfill/sources/mechanical/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,10 +72,12 @@ Transitivity of thermal equilibrium: A~B and B~C implies A~C. This equivalence r
 
 ### First Law — Energy Conservation
 
-**Closed system** (fixed mass, piston-cylinder):
+**Closed system** (fixed mass, negligible changes in bulk kinetic and potential energy).
+This convention counts heat into the system and work done by the system as
+positive [@openstaxFirstLawThermo, Table 3.1].
 ```
 dU = δQ − δW
-where δW = p dV  (boundary work, PdV work)
+For a quasistatic piston with only pressure–volume work, δW = p dV.
 ```
 
 **Open system** (steady-state, control volume — turbine, pump, heat exchanger):

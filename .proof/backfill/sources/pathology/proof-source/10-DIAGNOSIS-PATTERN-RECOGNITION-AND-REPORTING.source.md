@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-DIAGNOSIS-PATTERN-RECOGNITION-AND-REPORTING.md or promote .proof/backfill/sources/pathology/proof-source/10-DIAGNOSIS-PATTERN-RECOGNITION-AND-REPORTING.source.md after review"
 proof_original: "10-DIAGNOSIS-PATTERN-RECOGNITION-AND-REPORTING.md"
+proof_repair_command: "proof backfill 10-DIAGNOSIS-PATTERN-RECOGNITION-AND-REPORTING.md --output-source .proof/backfill/sources/pathology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: pathology/10-DIAGNOSIS-PATTERN-RECOGNITION-AND-REPORTING.md
 canonical_path: pathology/10-DIAGNOSIS-PATTERN-RECOGNITION-AND-REPORTING.md
-backsource_ids: [proof-backfill:pathology:10-diagnosis-pattern-recognition-and-reporting]
+backsource_ids: [proof-backfill:pathology:10-diagnosis-pattern-recognition-and-reporting, git-history:pathology:10-diagnosis-pattern-recognition-and-reporting]
 concepts: [pattern-recognition, differential-pattern-classes, ancillary-testing, diagnostic-certainty, grading-staging-margins, synoptic-reporting]
 root_concepts: [diagnostic-pathology]
 index_roles: [guide, root-concept]
@@ -76,6 +79,8 @@ reusable method; the disease catalog is `disease/`.*
 ---
 
 ## The Big Picture: Diagnosis Is an Inference Pipeline, Not a Lookup
+
+A synoptic cancer report presents required data elements in a structured format so readers can locate them consistently [@pathology-source-10].
 
 The novice mental model is "the pathologist looks down the microscope and *recognizes the
 disease*." The expert model is a **staged inference pipeline** that starts from a

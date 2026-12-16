@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-MANIFOLDS.md or promote .proof/backfill/sources/differential-geometry/proof-source/01-MANIFOLDS.source.md after review"
 proof_original: "01-MANIFOLDS.md"
+proof_repair_command: "proof backfill 01-MANIFOLDS.md --output-source .proof/backfill/sources/differential-geometry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -59,6 +62,11 @@ A smooth manifold is a topological space that locally looks like R^n, with compa
 ---
 
 ## Formal Definition (Quick Reference)
+
+On overlapping chart domains, smooth compatibility is a condition on the
+coordinate transition maps. Their smoothness makes the notion of a smooth
+function independent of which compatible chart is used
+[@leeSmoothManifolds, Smooth Manifolds].
 
 The standard construction (Hausdorff + second-countable + smooth atlas with C^inf transition maps). The key subtleties worth flagging:
 

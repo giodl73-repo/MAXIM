@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Ranajit Guha argues that accounts of Indian nationalism centered on colonial or nationalist elites understate the political activity of ordinary people [@social-history-source-06].
+
 Postcolonial history examines the history, legacy, and ongoing effects of European colonialism.
 It encompasses the Subaltern Studies project (recovering colonial subjects' perspectives),
 Said's critique of Orientalism, and efforts to de-center European historical frameworks. The

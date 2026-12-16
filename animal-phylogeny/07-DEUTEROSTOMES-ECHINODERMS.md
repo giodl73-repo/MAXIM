@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Adult echinoderms typically show five-part radial symmetry, while their
+larvae are bilateral. The contrast matters when using body symmetry to
+compare relatives [@openstaxInvertebratesSummary, §28.7].
+
 ```
 DEUTEROSTOMIA — the superphylum containing YOU
 

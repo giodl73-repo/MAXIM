@@ -27,6 +27,8 @@ updated: null
 
 ## The Big Picture
 
+Enzymes speed reactions by lowering the activation energy [@openstaxBioEnzymes].
+
 ```
 ┌────────────────────────────────────────────────────────────────────┐
 │                        ENZYMOLOGY                                  │

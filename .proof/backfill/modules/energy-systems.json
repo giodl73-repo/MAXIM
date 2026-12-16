@@ -40,9 +40,10 @@
       "energy-systems/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-energy-systems-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-energy-systems-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-energy-systems-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-energy-systems-source-corpus.mdport.json",
+    "mdport_pack_sections": 237,
     "guide_packs": [
       ".mdport/packs/maxim-energy-systems-overview.mdport.json",
       ".mdport/packs/maxim-energy-systems-solar-pv.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-energy-systems-hydropower.mdport.json",
       ".mdport/packs/maxim-energy-systems-grid-dispatch.mdport.json"
     ],
+    "guide_pack_sections": {
+      "energy-systems/00-OVERVIEW.md": 23,
+      "energy-systems/01-SOLAR-PV.md": 26,
+      "energy-systems/02-WIND-POWER.md": 23,
+      "energy-systems/03-ENERGY-STORAGE.md": 21,
+      "energy-systems/04-HYDROGEN.md": 18,
+      "energy-systems/05-GRID-INTEGRATION.md": 20,
+      "energy-systems/06-NUCLEAR-SYSTEMS.md": 19,
+      "energy-systems/07-FOSSIL-TRANSITION.md": 19,
+      "energy-systems/08-THERMAL-CYCLES.md": 29,
+      "energy-systems/09-HYDROPOWER.md": 21,
+      "energy-systems/10-GRID-DISPATCH.md": 18
+    },
     "fletch_registry": ".fletch/registries/maxim-energy-systems-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

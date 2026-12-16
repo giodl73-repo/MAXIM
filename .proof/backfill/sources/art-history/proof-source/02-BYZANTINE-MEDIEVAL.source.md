@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-BYZANTINE-MEDIEVAL.md or promote .proof/backfill/sources/art-history/proof-source/02-BYZANTINE-MEDIEVAL.source.md after review"
 proof_original: "02-BYZANTINE-MEDIEVAL.md"
+proof_repair_command: "proof backfill 02-BYZANTINE-MEDIEVAL.md --output-source .proof/backfill/sources/art-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ BYZANTINE AND MEDIEVAL VISUAL CULTURE
 ---
 
 ## Byzantine Art
+
+Burial and commemoration offer a route into medieval Byzantine art. The Met's essay brings together funerary objects and practices, allowing comparison with the church interiors discussed elsewhere in this guide [@metByzantineDeath].
 
 ### Gold Ground and What It Does
 

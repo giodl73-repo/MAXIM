@@ -21,6 +21,8 @@ updated: null
 
 ## The Foundation of Western Literature
 
+The *Odyssey* follows Odysseus on his journey home after the Trojan War [@writers-poets-source-01].
+
 Ancient Greek and Latin literature established the forms and conventions that Western literature has been responding to ever since:
 
 ```

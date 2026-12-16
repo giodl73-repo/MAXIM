@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+UN-Habitat's planning guidelines connect land-use and infrastructure decisions with goals for accessibility, social inclusion, and climate resilience [@urban-planning-source-00].
+
 Urban planning is the discipline of managing complex adaptive systems where thousands of independent decisions aggregate into city-scale outcomes. It sits at the intersection of law, economics, engineering, politics, and design.
 
 ```

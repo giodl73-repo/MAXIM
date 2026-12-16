@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-FOREST-ECOLOGY.md or promote .proof/backfill/sources/dendrology/proof-source/04-FOREST-ECOLOGY.source.md after review"
 proof_original: "04-FOREST-ECOLOGY.md"
+proof_repair_command: "proof backfill 04-FOREST-ECOLOGY.md --output-source .proof/backfill/sources/dendrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -80,6 +83,8 @@ FOREST ECOLOGY — ORGANIZING FRAMEWORKS
 ---
 
 ## Section 1 — Succession Theory
+
+After disturbance, remaining soil and survivors can influence secondary succession. The starting conditions differ from those on newly exposed surfaces without developed soil [@openstaxEcoCommunity].
 
 ### Clementsian vs. Gleasonian Succession
 

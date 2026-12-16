@@ -45,6 +45,8 @@ MACHINING LANDSCAPE:
 
 ## Cutting Mechanics
 
+The simple orthogonal cutting model idealizes chip formation as shear along a plane ahead of the cutting edge [@metal-mit-cutting].
+
 ### The Metal Cutting Zone
 
 ```

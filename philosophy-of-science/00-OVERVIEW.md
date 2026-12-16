@@ -59,6 +59,8 @@ Philosophy of science sits at the intersection of epistemology, metaphysics, and
 
 ## Major Traditions
 
+The question of whether sciences share a distinctive method is itself contested, in part because methods vary across fields and historical periods [@philsci-sep-method].
+
 The field developed in roughly three phases:
 
 ```

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-APPLICATIONS-POLICY.md or promote .proof/backfill/sources/behavioral-economics/proof-source/09-APPLICATIONS-POLICY.source.md after review"
 proof_original: "09-APPLICATIONS-POLICY.md"
+proof_repair_command: "proof backfill 09-APPLICATIONS-POLICY.md --output-source .proof/backfill/sources/behavioral-economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Behavioral Economics in Policy
 
 ## Government Behavioral Insight Teams
+
+The OECD toolkit starts with identifying the target behavior and its
+context, then calls for testing interventions before drawing conclusions
+about their effects.
+[@oecdBasicToolkit].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

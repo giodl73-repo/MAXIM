@@ -58,6 +58,8 @@ ORIGINAL PERFORMANCE (t=0)
 
 ## Version vs. Variant: The Distinction
 
+Albert Lord describes how South Slavic singers compose in performance, drawing on traditional material while varying the telling [@oral-lord-singer].
+
 ```
 TERMINOLOGY
 ============

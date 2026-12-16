@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/glassmaking/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/glassmaking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -73,6 +76,8 @@ GLASSMAKING SUPPLY CHAIN
 ---
 
 ## Three Main Glass Families
+
+Commercial glass is grouped by composition for a purpose, such as comparing manufacturing processes. Soda-lime, borosilicate, and fused silica are common examples, rather than an exhaustive classification [@epaGlassManufacturing].
 
 The composition determines nearly everything about the material properties.
 

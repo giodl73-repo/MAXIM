@@ -61,6 +61,8 @@ This guide covers the two dominant academic models — **Keller's CBBE** and
 
 ## Why Brand Equity Has Economic Value
 
+Keller defines customer-based brand equity through the change in a customer's response to marketing that comes from what the customer knows about the brand [@mkt-keller-equity].
+
 Brand equity is not a soft concept; it shows up in the financials in four ways.
 
 | Equity benefit | Economic mechanism | Connects to |

@@ -104,6 +104,8 @@ mysterious "vital processes"       Development = differential gene expression
 
 ## Layer 2: Darwin and Wallace — Natural Selection
 
+The Linnean Society presentation on 1 July 1858 brought together Wallace's essay and material Darwin had written earlier. Darwin's *On the Origin of Species* followed as a separate publication in 1859 [@linneanDarwinWallace1858].
+
 ### The Priority Problem
 
 Charles Darwin (1809-1882) had the theory of natural selection by 1838-1842 but did not publish. His delay was caused by:

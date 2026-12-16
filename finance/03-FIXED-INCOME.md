@@ -51,6 +51,8 @@ is the central object: the market's consensus on discount rates across maturitie
 
 ## Bond Mechanics
 
+When market yields rise, a comparable outstanding fixed-rate bond typically trades at a lower price because its coupon payments stay fixed [@sec-fixed-rate-bond-prices].
+
 ### Cash Flow Structure
 
 ```

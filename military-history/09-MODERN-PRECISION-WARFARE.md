@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture: The Modern Precision Warfare Landscape
 
+Iraq's 1990 invasion of Kuwait prompted United Nations sanctions and a U.S.-led coalition war in 1991 [@military-history-source-09].
+
 ```
 +------------------------------------------------------------------+
 |               MODERN PRECISION WARFARE ARCHITECTURE              |

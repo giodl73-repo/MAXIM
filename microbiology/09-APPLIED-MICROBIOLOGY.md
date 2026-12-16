@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In yogurt fermentation, bacteria convert lactose in milk to lactic acid [@microbiology-source-09].
+
 ```
 APPLIED MICROBIOLOGY: MICROBES AS INDUSTRIAL ASSETS
 =====================================================

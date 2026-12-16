@@ -98,6 +98,8 @@ Special case: a·x ≡ 1 (mod n) — the modular inverse
 
 ## Chinese Remainder Theorem (CRT)
 
+For pairwise coprime moduli, each tuple of residue classes determines exactly one residue class modulo the product [@steinElementaryNumberTheory].
+
 ```
 THEOREM: If n = n₁·n₂·...·nₖ with nᵢ pairwise coprime, then:
   Z/nZ ≅ Z/n₁Z × Z/n₂Z × ... × Z/nₖZ

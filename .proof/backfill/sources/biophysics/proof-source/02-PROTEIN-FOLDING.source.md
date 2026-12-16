@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PROTEIN-FOLDING.md or promote .proof/backfill/sources/biophysics/proof-source/02-PROTEIN-FOLDING.source.md after review"
 proof_original: "02-PROTEIN-FOLDING.md"
+proof_repair_command: "proof backfill 02-PROTEIN-FOLDING.md --output-source .proof/backfill/sources/biophysics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Protein Folding — Energy Landscapes, Chaperones, and the AlphaFold Boundary
 
 ## The Big Picture
+
+Anfinsen’s ribonuclease experiments showed that, under suitable conditions, a protein could regain its active conformation after unfolding [@anfinsen-nobel-lecture].
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐

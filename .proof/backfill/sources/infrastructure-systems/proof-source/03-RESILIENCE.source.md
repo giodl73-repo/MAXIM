@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RESILIENCE.md or promote .proof/backfill/sources/infrastructure-systems/proof-source/03-RESILIENCE.source.md after review"
 proof_original: "03-RESILIENCE.md"
+proof_repair_command: "proof backfill 03-RESILIENCE.md --output-source .proof/backfill/sources/infrastructure-systems/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ RELATIONSHIP:
 ---
 
 ## The Resilience Triangle
+
+Plotting service performance over time captures both the initial drop after a disruption and the duration of recovery. The area of lost performance summarizes their combined effect [@bruneau-seismic-resilience].
 
 ```
 RESILIENCE TRIANGLE (Bruneau et al., 2003)

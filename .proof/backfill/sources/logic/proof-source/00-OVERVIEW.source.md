@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/logic/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/logic/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Logic — Landscape and Taxonomy
 
 ## The Big Picture
+
+An argument is deductively valid if there is no case in which all its
+premises are true and its conclusion is false. Truth tables and formal
+derivations give different ways to investigate validity
+[@forallxCalgary, Parts I and III–IV].
 
 Logic is the formal study of **valid inference**. The field spans formal systems from Boolean
 algebra all the way to Gödel's incompleteness results that place hard limits on what any

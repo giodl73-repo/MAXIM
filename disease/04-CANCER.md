@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Metastasis occurs when cancer spreads from its site of origin to another part of the body [@pathology-source-05].
+
 ```
 Hanahan & Weinberg (2000, updated 2011, 2022)
 Ten Hallmarks + Two Enabling Characteristics:

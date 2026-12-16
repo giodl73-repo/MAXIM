@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-CABLE-SATELLITE.md or promote .proof/backfill/sources/radio-television/proof-source/07-CABLE-SATELLITE.source.md after review"
 proof_original: "07-CABLE-SATELLITE.md"
+proof_repair_command: "proof backfill 07-CABLE-SATELLITE.md --output-source .proof/backfill/sources/radio-television/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ EFFECTS ON NETWORK TV:
 ---
 
 ## CATV Origins — Community Antenna Television
+
+Early community antenna systems used a shared antenna to receive broadcast signals and distributed them by cable to subscribers in areas with poor reception [@rtv-fcc-catv].
 
 ```
 CATV (COMMUNITY ANTENNA TELEVISION) ORIGINS

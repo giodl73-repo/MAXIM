@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+In ancient Athens, the festival honoring Dionysus included competitions for playwrights [@theater-performance-source-01].
+
 Greek theater is the origin point of Western theatrical tradition and of formal dramatic theory. The physical structure (orchestra, skene, theatron), the formal structural principles (the five-part structure of tragedy), and the philosophical framework (Aristotle's Poetics) all emerged from the Athenian dramatic festivals of the 5th century BCE and have shaped theater ever since.
 
 ```

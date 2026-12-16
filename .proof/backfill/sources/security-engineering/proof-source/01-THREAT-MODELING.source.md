@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-THREAT-MODELING.md or promote .proof/backfill/sources/security-engineering/proof-source/01-THREAT-MODELING.source.md after review"
 proof_original: "01-THREAT-MODELING.md"
+proof_repair_command: "proof backfill 01-THREAT-MODELING.md --output-source .proof/backfill/sources/security-engineering/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Threat Modeling: STRIDE, DREAD, Attack Trees, PASTA
 
 ## The Big Picture
+
+Threat modeling gives teams a way to agree on what they are protecting, identify what could go wrong, and assess whether their mitigations address those risks [@security-engineering-source-01].
 
 Threat modeling is the structured process of identifying, enumerating, and prioritizing threats to a system. Done at design time, it surfaces the threats you need to address before they become vulnerabilities in production.
 

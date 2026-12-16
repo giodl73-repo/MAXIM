@@ -127,6 +127,8 @@ EXPRESSROUTE:
 
 ## Hub-Spoke Network Topology
 
+In Azure’s hub-and-spoke pattern, the hub hosts shared networking services while spoke virtual networks host individual workloads [@azure-hub-spoke].
+
 The standard enterprise pattern for Azure networking:
 
 ```

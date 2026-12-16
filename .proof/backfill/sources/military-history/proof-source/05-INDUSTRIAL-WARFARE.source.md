@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-INDUSTRIAL-WARFARE.md or promote .proof/backfill/sources/military-history/proof-source/05-INDUSTRIAL-WARFARE.source.md after review"
 proof_original: "05-INDUSTRIAL-WARFARE.md"
+proof_repair_command: "proof backfill 05-INDUSTRIAL-WARFARE.md --output-source .proof/backfill/sources/military-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Industrial Warfare: Rifles, Railways, Ironclads, and the Machine Gun Deadlock
 
 ## The Big Picture: The Industrial Military Revolution
+
+Railways and river transport helped move people, equipment, and supplies during the American Civil War [@military-history-source-05].
 
 ```
 +------------------------------------------------------------------+

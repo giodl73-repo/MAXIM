@@ -83,6 +83,8 @@ KEY IDENTITY:
 
 ## The Riemann Zeta Function
 
+In the half-plane Re(s) > 1, the zeta series equals the Euler product of reciprocal factors over primes [@dlmfZetaDefinitions, §25.2].
+
 ### Definition and Euler Product
 
 ```

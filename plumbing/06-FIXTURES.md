@@ -21,6 +21,8 @@ updated: null
 
 ## Toilets, Faucets, Showers — Mechanisms, Water Efficiency, Code
 
+EPA's WaterSense specification sets a maximum rated flush volume of 1.28 gallons for qualifying single-flush tank-type toilets [@plumbing-source-06].
+
 ## The Big Picture
 
 ```

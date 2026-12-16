@@ -203,6 +203,11 @@ A different parametric approach: not formal complexity, but diagrammatic logic. 
 
 ### Frei Otto
 
+Frei Otto's studio used physical form-finding models to develop shapes
+for lightweight structures. The models also supplied data for
+computer-based structural analysis.
+[@pritzkerFreiOtto].
+
 Frei Otto (1925–2015) developed physical form-finding experiments that presaged computational form-finding by 40 years.
 
 ```

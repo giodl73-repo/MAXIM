@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-PERL.md or promote .proof/backfill/sources/scripting/proof-source/09-PERL.source.md after review"
 proof_original: "09-PERL.md"
+proof_repair_command: "proof backfill 09-PERL.md --output-source .proof/backfill/sources/scripting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -66,6 +69,8 @@ SCRIPTING LANGUAGE LANDSCAPE
 ---
 
 ## Language Snapshot
+
+In Perl, scalar and list context can change the value an expression returns [@scripting-source-09].
 
 | Attribute | Value |
 |-----------|-------|

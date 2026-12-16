@@ -52,6 +52,8 @@ own estimate (biased by that estimate, low variance). TD(lambda) interpolates.
 
 ## Monte Carlo Prediction
 
+First-visit Monte Carlo prediction averages the returns following the first visit to a state in each sampled episode [@sutton-barto-reinforcement].
+
 Estimate `v_pi(s)` by *averaging actual returns* observed after visiting `s`. No
 model, no bootstrapping — just the law of large numbers.
 

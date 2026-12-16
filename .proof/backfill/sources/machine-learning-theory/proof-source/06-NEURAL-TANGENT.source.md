@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-NEURAL-TANGENT.md or promote .proof/backfill/sources/machine-learning-theory/proof-source/06-NEURAL-TANGENT.source.md after review"
 proof_original: "06-NEURAL-TANGENT.md"
+proof_repair_command: "proof backfill 06-NEURAL-TANGENT.md --output-source .proof/backfill/sources/machine-learning-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -54,6 +57,8 @@ The Neural Tangent Kernel (NTK, Jacot et al. 2018) characterizes the dynamics of
 ---
 
 ## Gradient Descent as Kernel Regression
+
+In the infinite-width limit studied by Jacot and colleagues, the neural tangent kernel approaches a fixed limiting kernel during training [@mlt-jacot-ntk].
 
 **Start with the continuous-time gradient flow** (infinitesimal learning rate):
 

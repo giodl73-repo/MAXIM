@@ -44,6 +44,8 @@ FRESHWATER NUTRIENT SYSTEM
 
 ## Section 1 — Phosphorus: The Primary Limiting Nutrient in Freshwater
 
+In the Lake 227 experiment, phytoplankton biomass remained high when researchers reduced experimental nitrogen inputs while continuing to add phosphorus. This result concerns the conditions of that lake experiment [@schindler-lake-227].
+
 ### Why P Limits Most Freshwater Systems
 
 ```

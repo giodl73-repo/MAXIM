@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Under the assumptions of a fault-tolerance threshold theorem, sufficiently low physical error rates allow quantum error correction to support arbitrarily long computations [@quantum-computing-source-04].
+
 ```
 +------------------------------------------------------------------+
 |         FROM PHYSICS TO COMPUTATION: QC STACK                    |

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-ECOLOGIST-FRAME.md or promote .proof/backfill/sources/dendrology/proof-source/00-ECOLOGIST-FRAME.source.md after review"
 proof_original: "00-ECOLOGIST-FRAME.md"
+proof_repair_command: "proof backfill 00-ECOLOGIST-FRAME.md --output-source .proof/backfill/sources/dendrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -303,6 +306,8 @@ whether the system degrades gracefully or collapses catastrophically.*
 ---
 
 ## Reading This Volume
+
+A trophic budget follows energy through producers and consumers. Matter can cycle through the system while energy is transferred and dissipated [@openstaxEcoEnergy].
 
 Each directory in NW-IV is a different zoom level of the same systems story.
 Read them in any order, but understand what each one foregrounds:

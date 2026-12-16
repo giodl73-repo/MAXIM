@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-SOCIAL-PREFERENCES.md or promote .proof/backfill/sources/behavioral-economics/proof-source/05-SOCIAL-PREFERENCES.source.md after review"
 proof_original: "05-SOCIAL-PREFERENCES.md"
+proof_repair_command: "proof backfill 05-SOCIAL-PREFERENCES.md --output-source .proof/backfill/sources/behavioral-economics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,12 @@ updated: null
 # Social Preferences
 
 ## The Big Picture
+
+Fehr and Schmidt model inequity aversion by allowing payoffs to depend
+partly on differences between a person's outcome and others' outcomes.
+It is one way to explain why choices can differ from predictions based
+only on own payoff.
+[@fehrSchmidtFairness1999].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐

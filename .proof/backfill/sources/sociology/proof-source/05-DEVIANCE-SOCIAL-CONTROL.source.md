@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-DEVIANCE-SOCIAL-CONTROL.md or promote .proof/backfill/sources/sociology/proof-source/05-DEVIANCE-SOCIAL-CONTROL.source.md after review"
 proof_original: "05-DEVIANCE-SOCIAL-CONTROL.md"
+proof_repair_command: "proof backfill 05-DEVIANCE-SOCIAL-CONTROL.md --output-source .proof/backfill/sources/sociology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Deviance and Social Control
 
 ## The Big Picture
+
+A formal sanction enforces a norm through an official process, while an informal sanction arises through everyday interaction [@sociology-source-05].
 
 Deviance is **behavior that violates social norms and is subject to negative social sanctions**. It is not inherent to the act but to the social reaction — the same act can be deviant in one context and normal in another, by one social group and criminal by another. Social control includes all mechanisms — formal and informal — through which societies enforce conformity to norms.
 

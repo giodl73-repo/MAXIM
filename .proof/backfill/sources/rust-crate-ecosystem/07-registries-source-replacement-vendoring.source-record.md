@@ -9,7 +9,7 @@ status: source-custody
 source_custody: partial
 current_path: .proof/backfill/sources/rust-crate-ecosystem/07-registries-source-replacement-vendoring.source-record.md
 canonical_path: .proof/backfill/sources/rust-crate-ecosystem/07-registries-source-replacement-vendoring.source-record.md
-backsource_ids: []
+backsource_ids: [git-history:rust-crate-ecosystem:07-registries-source-replacement-vendoring]
 concepts: [crates.io, alternate registry, source replacement, cargo vendor, registry policy]
 root_concepts: [cargo registries]
 index_roles: [source-map]
@@ -31,7 +31,7 @@ updated: null
 | PROOF confidence | `high` |
 | Round trip | `passed` |
 | Structured extraction | `4` markdown tables, `2` visual/block candidates |
-| Git provenance | pending |
+| Git provenance | `5bd98962`, `a0f20cd8` |
 
 ## Custody note
 

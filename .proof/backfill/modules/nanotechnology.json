@@ -40,9 +40,10 @@
       "nanotechnology/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-nanotechnology-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-nanotechnology-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-nanotechnology-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-nanotechnology-source-corpus.mdport.json",
+    "mdport_pack_sections": 164,
     "guide_packs": [
       ".mdport/packs/maxim-nanotechnology-operator-frame.mdport.json",
       ".mdport/packs/maxim-nanotechnology-overview.mdport.json",
@@ -56,6 +57,19 @@
       ".mdport/packs/maxim-nanotechnology-bionanotechnology.mdport.json",
       ".mdport/packs/maxim-nanotechnology-applications.mdport.json"
     ],
+    "guide_pack_sections": {
+      "nanotechnology/00-OPERATOR-FRAME.md": 10,
+      "nanotechnology/00-OVERVIEW.md": 10,
+      "nanotechnology/01-NANOSCALE-PHYSICS.md": 21,
+      "nanotechnology/02-NANOFABRICATION.md": 14,
+      "nanotechnology/03-MEMS-NEMS.md": 14,
+      "nanotechnology/04-NANOMATERIALS.md": 15,
+      "nanotechnology/05-CARBON-NANOSTRUCTURES.md": 18,
+      "nanotechnology/06-SELF-ASSEMBLY.md": 15,
+      "nanotechnology/07-NANOELECTRONICS.md": 18,
+      "nanotechnology/08-BIONANOTECHNOLOGY.md": 12,
+      "nanotechnology/09-APPLICATIONS.md": 17
+    },
     "fletch_registry": ".fletch/registries/maxim-nanotechnology-source-corpus.json"
   },
   "source_custody": {
@@ -64,7 +78,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 11 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 11 guides; Git provenance is recorded for 11 guides and pending for 0.",
+      "All 11 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -185,7 +200,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

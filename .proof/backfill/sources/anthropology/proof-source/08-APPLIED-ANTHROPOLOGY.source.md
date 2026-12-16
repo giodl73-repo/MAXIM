@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-APPLIED-ANTHROPOLOGY.md or promote .proof/backfill/sources/anthropology/proof-source/08-APPLIED-ANTHROPOLOGY.source.md after review"
 proof_original: "08-APPLIED-ANTHROPOLOGY.md"
+proof_repair_command: "proof backfill 08-APPLIED-ANTHROPOLOGY.md --output-source .proof/backfill/sources/anthropology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,9 @@ updated: null
 # Applied Anthropology
 
 ## The Big Picture
+
+Applied anthropology brings anthropological research and knowledge of human
+behavior to practical problems [@sfaaAppliedAnthropology].
 
 ```
 +------------------------------------------------------------------+

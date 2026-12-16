@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "diagram_like",
-      "line": 86,
+      "line": 88,
       "heading_context": "## Assurance Is a Chain of Scoped Claims",
       "confidence": "candidate",
       "text": "CLAIM\n  \"Untrusted messages cannot cause memory corruption or unbounded work.\"\n    |\n    +--> ASSUMPTIONS\n    |      supported target, sound dependencies, configured limits,\n    |      allocator/runtime/kernel behave within their contracts\n    |\n    +--> ARGUMENT\n    |      safe parser shell + audited unsafe core + bounded state machine\n    |\n    +--> EVIDENCE\n           review, tests, fuzz corpus, Miri job, dependency inventory,\n           release artifact identity, operational limits",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 126,
+      "line": 128,
       "heading_context": "## A Minimal Assurance Loop",
       "confidence": "candidate",
       "text": "inventory -> model -> design -> implement -> challenge -> package -> decide\n    ^                                                            |\n    +---------------- incident/advisory feedback -----------------+",

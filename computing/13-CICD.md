@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A GitHub Actions workflow can run build and test tools in response to a push [@computing-source-13].
+
 This guide covers GitHub Actions and Azure Pipelines YAML syntax. You built VSTS — the concepts are yours. The delta is syntax and ecosystem.
 
 ```

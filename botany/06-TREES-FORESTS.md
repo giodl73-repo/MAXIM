@@ -88,6 +88,8 @@ Spring ephemeral strategy: wildflowers (trout lily, bloodroot, trillium)
 
 ## Forest Succession
 
+Forest succession after a disturbance can start with surviving soil and organisms. This distinguishes secondary succession from colonization of a substrate without developed soil [@openstaxEcoCommunity].
+
 ### Primary Succession (bare rock → forest)
 
 ```

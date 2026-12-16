@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-EVOLUTIONARY-ANTHROPOLOGY.md or promote .proof/backfill/sources/anthropology/proof-source/04-EVOLUTIONARY-ANTHROPOLOGY.source.md after review"
 proof_original: "04-EVOLUTIONARY-ANTHROPOLOGY.md"
+proof_repair_command: "proof backfill 04-EVOLUTIONARY-ANTHROPOLOGY.md --output-source .proof/backfill/sources/anthropology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Evolutionary Anthropology
 
 ## The Big Picture
+
+Evolutionary questions about human locomotion can draw on comparative
+anatomy. Changes in fossil hips and thigh bones give evidence about how
+earlier hominins moved [@smithsonianWalkingUpright].
 
 ```
 +------------------------------------------------------------------+

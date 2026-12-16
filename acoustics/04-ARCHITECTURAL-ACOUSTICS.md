@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Absorption reduces reflected sound within a room. Isolation concerns how much
+sound is transmitted into an adjacent room. The two address different paths
+that acoustic energy can take [@oregonAcousticsIntro].
+
 Architectural acoustics is the discipline of designing built spaces to achieve specific
 acoustic performance goals — whether for orchestral richness, speech intelligibility,
 or workplace privacy.

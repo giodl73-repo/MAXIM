@@ -72,6 +72,8 @@ THERMAL & OPTICAL PROPERTIES LANDSCAPE
 
 ## Part 1: Thermal Properties
 
+Thermal diffusivity equals thermal conductivity divided by volumetric heat capacity [@mat-aalborg-diffusivity].
+
 ### Heat Capacity — From Einstein to Debye
 
 ```

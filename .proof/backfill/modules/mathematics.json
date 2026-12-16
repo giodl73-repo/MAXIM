@@ -54,9 +54,10 @@
       "mathematics/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-mathematics-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-mathematics-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-mathematics-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-mathematics-source-corpus.mdport.json",
+    "mdport_pack_sections": 978,
     "guide_packs": [
       ".mdport/packs/maxim-mathematics-overview.mdport.json",
       ".mdport/packs/maxim-mathematics-vector-calc.mdport.json",
@@ -84,6 +85,33 @@
       ".mdport/packs/maxim-mathematics-functional-analysis.mdport.json",
       ".mdport/packs/maxim-mathematics-representation-theory.mdport.json"
     ],
+    "guide_pack_sections": {
+      "mathematics/00-OVERVIEW.md": 28,
+      "mathematics/01-VECTOR-CALC.md": 16,
+      "mathematics/02-INTEGRAL-THEOREMS.md": 16,
+      "mathematics/03-TRIG.md": 39,
+      "mathematics/04-POWER-SERIES.md": 32,
+      "mathematics/05-GROUPS-SETS-ALGEBRA.md": 33,
+      "mathematics/06-LINEAR-ALGEBRA.md": 39,
+      "mathematics/07-DIFFEQ.md": 30,
+      "mathematics/08-TOPOLOGY.md": 32,
+      "mathematics/09-MANIFOLDS.md": 33,
+      "mathematics/10-DIFFERENTIAL-GEOMETRY.md": 34,
+      "mathematics/11-PROBABILITY.md": 37,
+      "mathematics/12-FOURIER.md": 35,
+      "mathematics/13-LAPLACE.md": 27,
+      "mathematics/14-COMPLEX-ANALYSIS.md": 51,
+      "mathematics/15-OPTIMIZATION.md": 39,
+      "mathematics/16-INFORMATION-THEORY.md": 53,
+      "mathematics/17-COMBINATORICS-GRAPHS.md": 60,
+      "mathematics/18-NUMBER-THEORY.md": 50,
+      "mathematics/19-NUMERICAL-METHODS.md": 72,
+      "mathematics/20-STATISTICS.md": 45,
+      "mathematics/21-MEASURE-THEORY.md": 44,
+      "mathematics/22-CATEGORY-THEORY.md": 42,
+      "mathematics/23-FUNCTIONAL-ANALYSIS.md": 45,
+      "mathematics/24-REPRESENTATION-THEORY.md": 46
+    },
     "fletch_registry": ".fletch/registries/maxim-mathematics-source-corpus.json"
   },
   "source_custody": {
@@ -92,7 +120,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 25 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 25 guides; Git provenance is recorded for 25 guides and pending for 0.",
+      "All 25 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -353,7 +382,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

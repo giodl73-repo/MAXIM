@@ -4,7 +4,7 @@
   "registry_id": "maxim-veterinary-medicine-source-corpus",
   "fletches": [
     {
-      "id": "maxim.veterinary-medicine.source-corpus.pebble",
+      "id": "maxim.veterinary-medicine.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-veterinary-medicine-source-corpus",
+          "to": "maxim.veterinary-medicine.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-source-corpus.json",
             "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.veterinary-medicine.comparative-anatomy.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/01-COMPARATIVE-ANATOMY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.veterinary-medicine.animal-physiology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/02-ANIMAL-PHYSIOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.veterinary-medicine.infectious-disease.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/03-INFECTIOUS-DISEASE.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.veterinary-medicine.zoonoses-and-one-health.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/04-ZOONOSES-AND-ONE-HEALTH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.veterinary-medicine.companion-animals.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/05-COMPANION-ANIMALS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.veterinary-medicine.livestock-health.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/06-LIVESTOCK-HEALTH.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.veterinary-medicine.wildlife-and-exotics.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/07-WILDLIFE-AND-EXOTICS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.veterinary-medicine.pharm-and-surgery.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/08-VETERINARY-PHARM-AND-SURGERY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.veterinary-medicine.public-health-role.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/09-PUBLIC-HEALTH-ROLE.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "veterinary-medicine",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
+          "to": "maxim.veterinary-medicine.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "veterinary-medicine",
             "guide": "veterinary-medicine/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.veterinary-medicine.overview.pebble",
+      "id": "maxim.veterinary-medicine.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.overview.view",
+          "to": "maxim.veterinary-medicine.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "veterinary-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-overview.json",
-            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-veterinary-medicine-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
+          "to": "maxim.veterinary-medicine.comparative-anatomy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "veterinary-medicine",
             "guide": "veterinary-medicine/01-COMPARATIVE-ANATOMY.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.veterinary-medicine.comparative-anatomy.pebble",
+      "id": "maxim.veterinary-medicine.comparative-anatomy.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.comparative-anatomy.view",
+          "to": "maxim.veterinary-medicine.comparative-anatomy.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "veterinary-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-comparative-anatomy.json",
-            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/01-COMPARATIVE-ANATOMY.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-veterinary-medicine-comparative-anatomy.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
+          "to": "maxim.veterinary-medicine.animal-physiology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "veterinary-medicine",
             "guide": "veterinary-medicine/02-ANIMAL-PHYSIOLOGY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.veterinary-medicine.animal-physiology.pebble",
+      "id": "maxim.veterinary-medicine.animal-physiology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.animal-physiology.view",
+          "to": "maxim.veterinary-medicine.animal-physiology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "veterinary-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-animal-physiology.json",
-            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/02-ANIMAL-PHYSIOLOGY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-veterinary-medicine-animal-physiology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
+          "to": "maxim.veterinary-medicine.infectious-disease.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "veterinary-medicine",
             "guide": "veterinary-medicine/03-INFECTIOUS-DISEASE.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.veterinary-medicine.infectious-disease.pebble",
+      "id": "maxim.veterinary-medicine.infectious-disease.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.infectious-disease.view",
+          "to": "maxim.veterinary-medicine.infectious-disease.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "veterinary-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-infectious-disease.json",
-            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/03-INFECTIOUS-DISEASE.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-veterinary-medicine-infectious-disease.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
+          "to": "maxim.veterinary-medicine.zoonoses-and-one-health.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "veterinary-medicine",
             "guide": "veterinary-medicine/04-ZOONOSES-AND-ONE-HEALTH.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.veterinary-medicine.zoonoses-and-one-health.pebble",
+      "id": "maxim.veterinary-medicine.zoonoses-and-one-health.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.zoonoses-and-one-health.view",
+          "to": "maxim.veterinary-medicine.zoonoses-and-one-health.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "veterinary-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-zoonoses-and-one-health.json",
-            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/04-ZOONOSES-AND-ONE-HEALTH.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-veterinary-medicine-zoonoses-and-one-health.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
+          "to": "maxim.veterinary-medicine.companion-animals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "veterinary-medicine",
             "guide": "veterinary-medicine/05-COMPANION-ANIMALS.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.veterinary-medicine.companion-animals.pebble",
+      "id": "maxim.veterinary-medicine.companion-animals.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.companion-animals.view",
+          "to": "maxim.veterinary-medicine.companion-animals.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "veterinary-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-companion-animals.json",
-            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/05-COMPANION-ANIMALS.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-veterinary-medicine-companion-animals.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
+          "to": "maxim.veterinary-medicine.livestock-health.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "veterinary-medicine",
             "guide": "veterinary-medicine/06-LIVESTOCK-HEALTH.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.veterinary-medicine.livestock-health.pebble",
+      "id": "maxim.veterinary-medicine.livestock-health.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.livestock-health.view",
+          "to": "maxim.veterinary-medicine.livestock-health.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "veterinary-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-livestock-health.json",
-            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/06-LIVESTOCK-HEALTH.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-veterinary-medicine-livestock-health.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
+          "to": "maxim.veterinary-medicine.wildlife-and-exotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "veterinary-medicine",
             "guide": "veterinary-medicine/07-WILDLIFE-AND-EXOTICS.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.veterinary-medicine.wildlife-and-exotics.pebble",
+      "id": "maxim.veterinary-medicine.wildlife-and-exotics.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.wildlife-and-exotics.view",
+          "to": "maxim.veterinary-medicine.wildlife-and-exotics.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "veterinary-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-wildlife-and-exotics.json",
-            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/07-WILDLIFE-AND-EXOTICS.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-veterinary-medicine-wildlife-and-exotics.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
+          "to": "maxim.veterinary-medicine.pharm-and-surgery.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "veterinary-medicine",
             "guide": "veterinary-medicine/08-VETERINARY-PHARM-AND-SURGERY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.veterinary-medicine.pharm-and-surgery.pebble",
+      "id": "maxim.veterinary-medicine.pharm-and-surgery.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.pharm-and-surgery.view",
+          "to": "maxim.veterinary-medicine.pharm-and-surgery.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "veterinary-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-pharm-and-surgery.json",
-            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/08-VETERINARY-PHARM-AND-SURGERY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-veterinary-medicine-pharm-and-surgery.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
+          "to": "maxim.veterinary-medicine.public-health-role.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "veterinary-medicine",
             "guide": "veterinary-medicine/09-PUBLIC-HEALTH-ROLE.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.veterinary-medicine.public-health-role.pebble",
+      "id": "maxim.veterinary-medicine.public-health-role.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.veterinary-medicine.public-health-role.view",
+          "to": "maxim.veterinary-medicine.public-health-role.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "veterinary-medicine",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.veterinary-medicine.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-veterinary-medicine-public-health-role.json",
-            "module": "veterinary-medicine",
+            "guide": "veterinary-medicine/09-PUBLIC-HEALTH-ROLE.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-veterinary-medicine-public-health-role.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Deposition adds a film to the wafer for a later process step. In a
+patterning sequence, deposition can supply the layer that lithography
+and etching will shape [@asmlChipManufacturing, Deposition].
+
 Deposition adds material to the wafer with atomic-level control. Every film —
 gate oxide, gate metal, barrier layer, dielectric, copper seed — is deposited
 by one of three fundamental mechanisms: chemical vapor deposition (CVD),

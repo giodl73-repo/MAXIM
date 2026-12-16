@@ -6,7 +6,10 @@
 
 ## The Three-Cell Model
 
-The atmosphere's circulation divides into three convection cells per hemisphere. This is the master pattern — everything else is a variation.
+The three-cell model describes broad circulation patterns in each
+hemisphere: the Hadley, Ferrel, and polar cells. Actual winds and pressure
+systems vary with season and with the distribution of land and ocean
+[@noaaGlobalAtmosphericCirculations].
 
 ```
 THREE-CELL ATMOSPHERIC CIRCULATION — CROSS-SECTION
@@ -426,7 +429,7 @@ MAJOR STORM TRACK CORRIDORS
 ## Cross-References
 
 - **Atmospheric layers** → [meteorology/](../meteorology/00-OVERVIEW.md)
-- **Climate classification** → [atlas/30-CLIMATE-CLASSIFICATION.md](30-CLIMATE-CLASSIFICATION.md) *(planned)*
-- **Ocean currents** → [atlas/18-OCEAN-CURRENTS.md](18-OCEAN-CURRENTS.md) *(planned)*
+- [Climate classification](../geography/02-CLIMATE-ZONES.md)
+- [Wind-driven ocean transport](../oceanography/04-OCEAN-CURRENTS.md#ekman-transport-and-layer)
 - **Celestial navigation** → [atlas/04-CELESTIAL-NAVIGATION.md](04-CELESTIAL-NAVIGATION.md)
 - **Climate science** → [climate-science/](../climate-science/00-OVERVIEW.md)

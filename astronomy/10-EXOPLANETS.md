@@ -52,6 +52,8 @@ updated: null
 
 ## 1. Detection Methods
 
+Transit depth constrains the planet’s size relative to its star. Estimating the planet’s absolute radius from that measurement also requires an estimate of the stellar radius [@nasaExoplanetTransit].
+
 ### Transit Method (Kepler/TESS)
 
 A planet crossing the stellar disk blocks a fraction of starlight:

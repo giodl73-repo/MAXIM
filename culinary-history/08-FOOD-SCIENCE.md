@@ -53,6 +53,8 @@ PRECISION COOKING:
 
 ## The Maillard Reaction
 
+Maillard browning begins when a reducing sugar reacts with an amino group. Subsequent reactions can produce flavor compounds and brown pigments, with the course of the reaction affected by temperature, pH, and the ingredients present [@maillard-mechanisms-review].
+
 ### Discovery and Mechanism
 
 Louis-Camille Maillard (French physician, 1878–1936) reported the reaction in 1912 while studying amino acid-sugar interactions in biological chemistry. He had no idea it was relevant to cooking — that application came decades later.

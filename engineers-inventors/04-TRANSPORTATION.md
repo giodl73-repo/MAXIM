@@ -65,6 +65,8 @@ THE TRANSPORTATION REVOLUTION: 1885–1945
 
 ## Karl Benz (1844–1929)
 
+Benz received German patent 37435 for his motor car in 1886 and presented the vehicle publicly that year [@mercedes-benz-workshop].
+
 ### Bio Snapshot
 
 German mechanical engineer. Mannheim. Founded Benz & Cie (1883). His Patent-Motorwagen (1885) is the first true automobile — a purpose-built vehicle with a gasoline engine. His wife Bertha Benz drove it on the first long-distance road trip (106 km, 1888) without his knowledge, demonstrating its practicality.

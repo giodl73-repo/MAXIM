@@ -59,6 +59,8 @@ DEMOCRATIC BACKSLIDING — CONCEPTUAL MAP
 
 ## Levitsky and Ziblatt: How Democracies Die
 
+Levitsky and Ziblatt argue that elected leaders can erode democratic institutions incrementally while remaining in office [@phist-levitsky-ziblatt].
+
 Steven Levitsky and Daniel Ziblatt (*How Democracies Die*, 2018) is the central text:
 
 ### The Guardrail Concept

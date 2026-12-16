@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-RESEARCH-METHODS.md or promote .proof/backfill/sources/sociology/proof-source/09-RESEARCH-METHODS.source.md after review"
 proof_original: "09-RESEARCH-METHODS.md"
+proof_repair_command: "proof backfill 09-RESEARCH-METHODS.md --output-source .proof/backfill/sources/sociology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Research Methods
 
 ## The Big Picture
+
+Sociologists can collect original data through surveys or observation, or analyze data already collected by others [@sociology-source-09].
 
 Sociological methods are a toolkit for generating systematic knowledge about social life. The fundamental choice is between **quantitative** approaches (measure, correlate, generalize) and **qualitative** approaches (interpret meaning, understand context, generate theory). Each answers different kinds of questions and has different validity concerns. Most sophisticated sociology uses both — not to "triangulate" but because different methods access genuinely different aspects of social reality.
 

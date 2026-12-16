@@ -140,6 +140,10 @@ All else: approximations (boundary layer theory, potential flow) or CFD.
 
 ## Bernoulli Equation
 
+The standard form applies along a streamline for steady, incompressible
+flow when viscous effects are negligible. For a pipe with significant
+friction, include the head loss in the energy balance [@openstaxBernoulli, §14.6].
+
 Derived from Euler equations along a streamline (inviscid, steady, incompressible):
 ```
 p + ½ρv² + ρgz = const  (along streamline)

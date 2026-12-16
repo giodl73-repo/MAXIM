@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-PAPER-TECHNOLOGY.md or promote .proof/backfill/sources/printing-publishing/proof-source/02-PAPER-TECHNOLOGY.source.md after review"
 proof_original: "02-PAPER-TECHNOLOGY.md"
+proof_repair_command: "proof backfill 02-PAPER-TECHNOLOGY.md --output-source .proof/backfill/sources/printing-publishing/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -69,6 +72,8 @@ Bottleneck: trade secrecy, not technical complexity
 ---
 
 ## The Papermaking Process
+
+Hand papermaking forms a sheet from fibers suspended in water. A screen collects the fibers as the water drains [@print-gatech-paper].
 
 ```
 TRADITIONAL PAPERMAKING (Cai Lun era through 19th century)

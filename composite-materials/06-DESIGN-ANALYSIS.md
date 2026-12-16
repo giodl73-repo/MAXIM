@@ -281,6 +281,8 @@ The critical weak point of laminated CFRP.
 
 ## Building Block Approach (Aerospace)
 
+FAA guidance describes building-block substantiation as a combination of analysis and progressively more representative tests. Coupon, element, detail, and subcomponent tests address factors such as material variability, joints, defects, and damage before final component validation [@faa-ac20-107b, paragraph 7.b].
+
 FAA/EASA certification requires systematic experimental evidence at multiple scales.
 
 ```

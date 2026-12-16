@@ -99,6 +99,8 @@ CO₂ SETPOINT:
 
 ## Photosynthesis: Two Stages
 
+The light-dependent reactions supply ATP and NADPH. The Calvin cycle uses them to incorporate carbon from carbon dioxide into organic molecules [@openstaxPhotosynthesis].
+
 ### Stage 1: Light Reactions (thylakoid membrane)
 
 ```

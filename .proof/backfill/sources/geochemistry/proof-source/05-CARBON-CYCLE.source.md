@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CARBON-CYCLE.md or promote .proof/backfill/sources/geochemistry/proof-source/05-CARBON-CYCLE.source.md after review"
 proof_original: "05-CARBON-CYCLE.md"
+proof_repair_command: "proof backfill 05-CARBON-CYCLE.md --output-source .proof/backfill/sources/geochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ The carbon cycle operates on multiple timescales simultaneously. The short cycle
 ---
 
 ## Carbon Reservoirs and δ¹³C
+
+Carbon moves among the atmosphere, ocean, living organisms, and rocks. The fast and slow carbon cycles describe exchanges over different timescales [@nasa-carbon-cycle].
 
 ```
 CARBON RESERVOIR δ¹³C VALUES

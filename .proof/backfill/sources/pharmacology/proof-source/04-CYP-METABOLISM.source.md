@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CYP-METABOLISM.md or promote .proof/backfill/sources/pharmacology/proof-source/04-CYP-METABOLISM.source.md after review"
 proof_original: "04-CYP-METABOLISM.md"
+proof_repair_command: "proof backfill 04-CYP-METABOLISM.md --output-source .proof/backfill/sources/pharmacology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # CYP450 Metabolism and Drug Interactions
 
 ## The Big Picture
+
+Inhibition or induction of CYP enzymes can change exposure to drugs that those enzymes metabolize [@pharmacology-source-04].
 
 The cytochrome P450 (CYP) enzyme family is the primary metabolic system for drugs. CYP enzymes are the source of most clinically significant drug-drug interactions (DDIs) and the target of pharmacogenomic variation that explains why patients respond differently to the same drug.
 

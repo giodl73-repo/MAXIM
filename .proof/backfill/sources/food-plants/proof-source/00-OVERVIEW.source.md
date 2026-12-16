@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/food-plants/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/food-plants/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -82,6 +85,8 @@ The central irony: humanity traded dietary diversity and resilience for caloric 
 ---
 
 ## Vavilov Centers of Origin
+
+A region rich in cultivated varieties is a center of crop diversity. Identifying where domestication began also requires evidence about wild relatives and the history of cultivation [@fao-crop-origin-diversity].
 
 Nikolai Vavilov (1887–1943) identified regions with highest genetic diversity in crop species as centers of origin. Diversity clusters where domestication occurred.
 

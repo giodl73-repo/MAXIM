@@ -199,6 +199,8 @@ These are mathematically identical. Choice flips based on framing.
 
 ## Prospect Theory (Kahneman & Tversky 1979)
 
+The original prospect theory models outcomes as gains or losses relative to a reference point and assigns probabilities decision weights. Its value function is generally steeper on the loss side of the reference point [@kahnemanTverskyProspect1979].
+
 Nobel Prize 2002. Replaces expected utility theory as the descriptive model of choice under uncertainty.
 
 **Four components**:

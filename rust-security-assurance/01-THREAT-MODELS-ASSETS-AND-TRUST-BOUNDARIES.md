@@ -93,6 +93,8 @@ authenticated transport," or "operator can rotate keys within one hour."
 
 ## 3. Draw Trust Boundaries, Including Build Time
 
+A threat model records how the system is structured and identifies where threats arise. Mark crossings on the data flow and state what authority changes at each crossing [@owaspThreatModeling].
+
 | Boundary | Questions |
 |----------|-----------|
 | Network -> parser | Is length bounded before allocation? Are framing and timeouts explicit? |

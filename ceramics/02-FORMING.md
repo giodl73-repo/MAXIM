@@ -232,6 +232,8 @@ Electric wheel: 1940s+ ; variable speed rheostat; consistent
 
 ## Slip Casting
 
+A porous mold draws water from liquid slip, building up a layer of clay against the mold wall. For hollow casting, the excess slip is drained after the wall has formed [@vamCeramicsGlossary].
+
 Enables complex 3D forms impossible on the wheel. Industrial production standard for sanitary ware, figurines, teapots.
 
 ```

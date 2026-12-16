@@ -399,6 +399,8 @@ APPLICATION:
 
 ## Vera Rubin (1928–2016)
 
+Rubin and Ford’s 1970 study used spectra of emission regions to obtain velocities in Andromeda and compared its optical rotation curve with existing 21-centimeter measurements [@rubinFordAndromeda].
+
 ### Who She Was
 
 American astronomer, Carnegie Institution of Washington. Systematically measured

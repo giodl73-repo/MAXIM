@@ -92,6 +92,8 @@ and impossible for many AOT languages without whole-program analysis.
 
 ## Garbage Collection — Finding the Live Set
 
+LLVM supports identifying managed references at safepoints through `gc.statepoint` and the older `llvm.gcroot` mechanism. A language runtime supplies the collector [@llvm-gc].
+
 Every tracing GC answers one question: starting from the **roots** (stack slots,
 registers, globals), which heap objects are reachable? Everything else is garbage.
 

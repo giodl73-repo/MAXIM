@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MODERN-MOVEMENTS.md or promote .proof/backfill/sources/social-reformers/proof-source/09-MODERN-MOVEMENTS.source.md after review"
 proof_original: "09-MODERN-MOVEMENTS.md"
+proof_repair_command: "proof backfill 09-MODERN-MOVEMENTS.md --output-source .proof/backfill/sources/social-reformers/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Modern Movements: Harvey Milk, Malala Yousafzai, Greta Thunberg
 
 ## The Big Picture
+
+Malala Yousafzai and Kailash Satyarthi shared the 2014 Nobel Peace Prize for their work for children's rights, including the right to education [@social-reformers-source-09].
 
 ```
   MODERN ADVOCACY: PERSONAL WITNESS AS POLITICAL STRATEGY

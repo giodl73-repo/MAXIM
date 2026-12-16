@@ -133,6 +133,8 @@ MODERN CONSENSUS (supported by neuroscience):
 
 ## Linguistic Relativity and Color (Sapir-Whorf)
 
+The Russian blue study measured response times in a color-matching task. Participants who spoke Russian had an advantage when the colors crossed a lexical boundary, and verbal interference eliminated that advantage under the study conditions [@winawer-russian-blues].
+
 ```
 SAPIR-WHORF HYPOTHESIS:
   Strong version: Language DETERMINES thought (linguistic determinism)

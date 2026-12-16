@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-DEONTOLOGY.md or promote .proof/backfill/sources/ethics/proof-source/03-DEONTOLOGY.source.md after review"
 proof_original: "03-DEONTOLOGY.md"
+proof_repair_command: "proof backfill 03-DEONTOLOGY.md --output-source .proof/backfill/sources/ethics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -50,6 +53,8 @@ updated: null
 ---
 
 ## Kant's Ethics: The Groundwork
+
+Kant’s universal-law formulation asks whether the maxim behind an action could be willed as a law for everyone [@sep-kant-moral].
 
 ```
 KANT: "GROUNDWORK FOR THE METAPHYSICS OF MORALS" (1785)

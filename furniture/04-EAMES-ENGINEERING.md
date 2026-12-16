@@ -53,6 +53,8 @@ EAMES DESIGN METHOD:
 
 ## Biography and Partnership
 
+MoMA credits both Charles and Ray Eames for the 1946 DCW, one of the early chairs in their plywood furniture series [@moma-eames-dcw].
+
 ```
 CHARLES EAMES (1907–1978):
   Self-trained architect; expelled from Washington University

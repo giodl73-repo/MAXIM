@@ -81,6 +81,8 @@ SOLAR PV STACK — From Photon to Grid
 
 ## The Photovoltaic Effect — Physics
 
+The semiconductor absorbs light and transfers energy to charge carriers. Metal contacts collect the resulting current [@doe-pv-cell-basics].
+
 The p-n junction is the core. For an MIT TCS grad: this is carrier physics in a semiconductor,
 not exotic. The engineering challenge is maximizing photon absorption and minimizing recombination.
 

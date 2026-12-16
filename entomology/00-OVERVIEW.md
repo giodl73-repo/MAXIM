@@ -61,6 +61,8 @@ Scale:  ~1 million described insect species
 
 ## What Defines an Insect
 
+The basic insect body plan has a head, thorax, and abdomen, with three pairs of legs [@smithsonian-insect-illustration].
+
 ```
 INSECT GROUND PLAN — the diagnostic character suite
 +----------------------------------------------------+

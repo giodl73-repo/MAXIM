@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-FORMAL-SEMANTICS.md or promote .proof/backfill/sources/philosophy-of-language/proof-source/07-FORMAL-SEMANTICS.source.md after review"
 proof_original: "07-FORMAL-SEMANTICS.md"
+proof_repair_command: "proof backfill 07-FORMAL-SEMANTICS.md --output-source .proof/backfill/sources/philosophy-of-language/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -53,6 +56,8 @@ For TCS background: Montague grammar IS typed lambda calculus applied to natural
 ---
 
 ## Compositionality
+
+Compositionality holds that the meaning of a complex expression is determined by its structure and the meanings of its parts [@sepCompositionality].
 
 The foundational principle, going back to Frege.
 

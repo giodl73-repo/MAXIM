@@ -56,9 +56,12 @@ extra_css:
   - assets/fonts/fonts.css
 
 hooks:
+  - guide_directory.py
   - portable_routes.py
+  - citations.py
 
 markdown_extensions:
+  - footnotes
   - tables
   - attr_list
   - def_list
@@ -79,6 +82,7 @@ plugins:
 
 nav:
   - Explore: explore/
+  - Guides: guides/index.md
   - Home: index.md
   - Tracker: TRACKER.md
   - Book: book.md
@@ -422,6 +426,7 @@ nav:
   - Arts & Culture:
     - sections/arts-culture.md
     - Art History: art-history/00-OVERVIEW.md
+    - Art History Reading Paths: docs/art-history-reading-paths.md
     - Architecture History: architecture-history/00-OVERVIEW.md
     - Architecture: architecture/00-OVERVIEW.md
     - Music Theory: music-theory/00-OVERVIEW.md
@@ -442,7 +447,7 @@ nav:
   - Computing & Software:
     - sections/computing-software.md
     - Computing: computing/01-PACKAGE.md
-    - AI Engineering: ai-engineering/01-LLM-CONCEPTS.md
+    - AI Engineering: ai-engineering/00-OVERVIEW.md
     - Data Science: data-science/01-NUMPY.md
     - Languages: languages/00-OVERVIEW.md
     - Rust Language:
@@ -609,6 +614,7 @@ nav:
     - Distributed Systems: distributed-systems/00-OVERVIEW.md
     - Security Engineering: security-engineering/00-OVERVIEW.md
     - Cloud Architecture: cloud-architecture/00-OVERVIEW.md
+    - Data Governance Walkthrough: docs/data-governance-walkthrough.md
     - Networking: networking/00-OVERVIEW.md
     - Database Systems: database-systems/00-OVERVIEW.md
     - Graph Algorithms: graph-algorithms/00-OVERVIEW.md

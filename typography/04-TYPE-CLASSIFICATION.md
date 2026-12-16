@@ -52,7 +52,10 @@ SERIF STYLE PROGRESSION:
 ────────────────────────────────────────────────────────────────────────────────
 ```
 
-The Vox-ATypI classification was developed by French typographer Maximilien Vox in 1954 and adopted by the Association Typographique Internationale (ATypI) in 1962. It remains the standard professional reference system.
+The Vox classification was adopted by ATypI in 1962. ATypI withdrew its
+endorsement in 2021, citing limitations that include the treatment of
+writing systems beyond Latin. Read the categories as one historical
+classification [@atypiVoxWithdrawal].
 
 ---
 

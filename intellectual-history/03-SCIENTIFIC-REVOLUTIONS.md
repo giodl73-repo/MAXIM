@@ -62,6 +62,8 @@ Feyerabend, Popper, and Laudan all responded.
 
 ## Kuhn: The Structure of Scientific Revolutions
 
+Kuhn distinguishes periods of normal science, when researchers solve problems using shared exemplars, from episodes in which those commitments are revised [@sep-thomas-kuhn].
+
 ### Paradigms
 
 ```

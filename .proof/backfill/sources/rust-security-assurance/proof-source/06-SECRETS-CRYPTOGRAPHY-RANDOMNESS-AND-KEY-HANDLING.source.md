@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-SECRETS-CRYPTOGRAPHY-RANDOMNESS-AND-KEY-HANDLING.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/06-SECRETS-CRYPTOGRAPHY-RANDOMNESS-AND-KEY-HANDLING.source.md after review"
 proof_original: "06-SECRETS-CRYPTOGRAPHY-RANDOMNESS-AND-KEY-HANDLING.md"
+proof_repair_command: "proof backfill 06-SECRETS-CRYPTOGRAPHY-RANDOMNESS-AND-KEY-HANDLING.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/06-SECRETS-CRYPTOGRAPHY-RANDOMNESS-AND-KEY-HANDLING.md
 canonical_path: rust-security-assurance/06-SECRETS-CRYPTOGRAPHY-RANDOMNESS-AND-KEY-HANDLING.md
-backsource_ids: [proof-backfill:rust-security-assurance:06-secrets-cryptography-randomness-and-key-handling]
+backsource_ids: [proof-backfill:rust-security-assurance:06-secrets-cryptography-randomness-and-key-handling, git-history:rust-security-assurance:06-secrets-cryptography-randomness-and-key-handling]
 concepts: [secrets, cryptography, randomness, key management, zeroization]
 root_concepts: [key management]
 index_roles: [guide, root-concept]
@@ -65,6 +68,8 @@ Algorithm recommendations evolve. Bind choices to an organizational crypto
 standard and named protocol version, and record a migration path.
 
 ## Randomness: Distinguish Simulation from Security
+
+`getrandom` obtains random bytes from system sources. If the source fails, propagate the error for operations requiring secure randomness instead of substituting a predictable seed [@getrandomDocs].
 
 ```
 deterministic PRNG seed ----> reproducible tests/simulations

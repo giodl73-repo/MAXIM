@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-GLOBAL-TRADITIONS.md or promote .proof/backfill/sources/culinary-history/proof-source/07-GLOBAL-TRADITIONS.source.md after review"
 proof_original: "07-GLOBAL-TRADITIONS.md"
+proof_repair_command: "proof backfill 07-GLOBAL-TRADITIONS.md --output-source .proof/backfill/sources/culinary-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -113,6 +116,8 @@ Restaurant-vs-home gap:
 ---
 
 ## Japanese Cuisine: Umami, Dashi, and Aesthetic Precision
+
+Japan’s agriculture ministry describes several dried ingredients used for dashi, including kombu, cured bonito shavings, dried sardines, and dried shiitake. Kombu and bonito are a classic combination in washoku [@maff-washoku, Dashi stock].
 
 ### The Discovery of Umami
 

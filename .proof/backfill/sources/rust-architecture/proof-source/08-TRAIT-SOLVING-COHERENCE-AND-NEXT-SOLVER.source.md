@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-TRAIT-SOLVING-COHERENCE-AND-NEXT-SOLVER.md or promote .proof/backfill/sources/rust-architecture/proof-source/08-TRAIT-SOLVING-COHERENCE-AND-NEXT-SOLVER.source.md after review"
 proof_original: "08-TRAIT-SOLVING-COHERENCE-AND-NEXT-SOLVER.md"
+proof_repair_command: "proof backfill 08-TRAIT-SOLVING-COHERENCE-AND-NEXT-SOLVER.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/08-TRAIT-SOLVING-COHERENCE-AND-NEXT-SOLVER.md
 canonical_path: rust-architecture/08-TRAIT-SOLVING-COHERENCE-AND-NEXT-SOLVER.md
-backsource_ids: [proof-backfill:rust-architecture:08-trait-solving-coherence]
+backsource_ids: [proof-backfill:rust-architecture:08-trait-solving-coherence, git-history:rust-architecture:08-trait-solving-coherence]
 concepts: [trait solving, obligations, canonicalization, selection, coherence, specialization]
 root_concepts: [trait solving]
 index_roles: [guide, root-concept]
@@ -64,6 +67,8 @@ separate compilation across the ecosystem remains decidable.
 ---
 
 ## Goals and Obligations
+
+The next-generation solver represents a goal as a predicate together with the parameter environment in which it must hold [@rustcNextSolver].
 
 An **obligation** is a proof request registered during type checking or another
 compiler phase. A **goal** is the solver-facing form of that request. The names

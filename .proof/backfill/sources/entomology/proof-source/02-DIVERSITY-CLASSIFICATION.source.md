@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-DIVERSITY-CLASSIFICATION.md or promote .proof/backfill/sources/entomology/proof-source/02-DIVERSITY-CLASSIFICATION.source.md after review"
 proof_original: "02-DIVERSITY-CLASSIFICATION.md"
+proof_repair_command: "proof backfill 02-DIVERSITY-CLASSIFICATION.md --output-source .proof/backfill/sources/entomology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -74,6 +77,8 @@ INSECT ORDERS BY SIZE AND POSITION IN TREE
 ---
 
 ## Order Profiles: Palaeoptera
+
+Mayflies and odonates lack the ability to fold their wings flat over the abdomen in the way neopteran insects can [@ncsu-winged-insects].
 
 ### Odonata — Dragonflies and Damselflies
 

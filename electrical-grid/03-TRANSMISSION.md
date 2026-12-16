@@ -51,6 +51,8 @@ WITH 500 kV TRANSMISSION:
 
 ## Why High Voltage: The I²R Mathematics
 
+Grid operators use high voltages to make long-distance transmission more efficient. For a given power transfer and power factor, raising the voltage reduces the current and therefore the resistive loss [@eia-grid-delivery].
+
 The governing equation: **P_loss = I² × R**
 
 For a transmission line of resistance R, carrying current I:

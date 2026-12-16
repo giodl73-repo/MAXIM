@@ -39,9 +39,10 @@
       "composite-materials/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-composite-materials-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-composite-materials-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-composite-materials-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-composite-materials-source-corpus.mdport.json",
+    "mdport_pack_sections": 188,
     "guide_packs": [
       ".mdport/packs/maxim-composite-materials-overview.mdport.json",
       ".mdport/packs/maxim-composite-materials-fundamentals.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-composite-materials-damage-inspection.mdport.json",
       ".mdport/packs/maxim-composite-materials-end-of-life.mdport.json"
     ],
+    "guide_pack_sections": {
+      "composite-materials/00-OVERVIEW.md": 13,
+      "composite-materials/01-FUNDAMENTALS.md": 19,
+      "composite-materials/02-FIBER-TYPES.md": 23,
+      "composite-materials/03-MATRIX-SYSTEMS.md": 17,
+      "composite-materials/04-LAMINATE-THEORY.md": 23,
+      "composite-materials/05-MANUFACTURING.md": 20,
+      "composite-materials/06-DESIGN-ANALYSIS.md": 16,
+      "composite-materials/07-BOEING-787.md": 21,
+      "composite-materials/08-DAMAGE-INSPECTION.md": 18,
+      "composite-materials/09-END-OF-LIFE.md": 18
+    },
     "fletch_registry": ".fletch/registries/maxim-composite-materials-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -173,7 +173,9 @@ The measure-theoretic setup for processes:
 
 ## Poisson Process
 
-The canonical counting process:
+The homogeneous Poisson process has a constant rate and independent counts
+over disjoint time intervals. For a positive rate, successive interarrival
+times are independent exponentials with that rate [@gallagerPoisson, ch. 2].
 
 ```
   N(t) = number of events in [0, t]
@@ -182,7 +184,7 @@ The canonical counting process:
 
   1. INCREMENTS:
      N(0) = 0
-     Independent increments: N(t+s) - N(t) independent of N(t)
+     Independent increments: counts in disjoint time intervals are independent
      Stationary: N(t+s) - N(t) ~ Poisson(lambda s)
 
   2. WAITING TIMES:

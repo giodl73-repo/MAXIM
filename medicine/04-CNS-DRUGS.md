@@ -21,6 +21,8 @@ updated: null
 
 ## Antidepressants, Antipsychotics, Mood Stabilizers, Anxiolytics, Opioids, Anticonvulsants
 
+Antidepressants usually take several weeks to have their full effect, and patients can respond differently to the same medicine [@medicine-source-04].
+
 ---
 
 **Systems Bridge:** Neurotransmitter systems are message-passing architectures, and CNS drugs modulate the message lifecycle at specific stages. The parallel is precise:

@@ -53,6 +53,10 @@ attempts the recursive integral. The equation itself is the spec.
 
 ## Layer 1: The Rendering Equation, Term by Term
 
+For an opaque surface, the outgoing radiance in a direction combines
+emission with reflected incident light. The surface's reflection model
+weights incoming light by direction [@pbrtLightTransport, §13.1].
+
 ```
    Lo(x, wo)  =  Le(x, wo)  +  INTEGRAL over hemisphere Ω of:
                                  f_r(x, wi, wo) · Li(x, wi) · (n · wi) dwi

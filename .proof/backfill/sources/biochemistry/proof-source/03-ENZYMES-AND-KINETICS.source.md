@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-ENZYMES-AND-KINETICS.md or promote .proof/backfill/sources/biochemistry/proof-source/03-ENZYMES-AND-KINETICS.source.md after review"
 proof_original: "03-ENZYMES-AND-KINETICS.md"
+proof_repair_command: "proof backfill 03-ENZYMES-AND-KINETICS.md --output-source .proof/backfill/sources/biochemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -79,6 +82,8 @@ enzyme only accelerates reactions that are already thermodynamically allowed.
 ---
 
 ## How Catalysis Works — The Active Site
+
+An enzyme lowers the activation energy for a reaction. It changes the rate of approach to equilibrium while leaving the equilibrium position unchanged [@openstaxBioEnzymes].
 
 ```
 +------------------------------------------------------------------------+

@@ -16,7 +16,7 @@
     {
       "id": "block-2",
       "kind": "ascii_table_candidate",
-      "line": 115,
+      "line": 117,
       "heading_context": "## Resolution, Lockfiles, and Workspaces",
       "confidence": "candidate",
       "text": "+-------------------+        +-------------------+\n| app               |        | Cargo can resolve |\n| foo = \"1\"         | -----> | foo v1.8.0        |\n| bar = \"2\"         |        | bar v2.1.0        |\n+-------------------+        |   -> foo v2.4.0   |\n                             +-------------------+\n\nSame name, different major versions: separate crate identities, both compile.\nSame SemVer line: resolver tries to unify to one concrete version.",
@@ -27,7 +27,7 @@
     {
       "id": "block-3",
       "kind": "ascii_table_candidate",
-      "line": 219,
+      "line": 221,
       "heading_context": "## Fingerprints and Freshness",
       "confidence": "candidate",
       "text": "+----------------------+        +--------------------------+\n| Cargo fingerprint    | -----> | skip or invoke rustc     |\n| target/.fingerprint/ |        | whole unit freshness     |\n+----------------------+        +--------------------------+\n          |\n          | distinct from\n          v\n+----------------------+        +--------------------------+\n| rustc incremental    | -----> | reuse query/codegen work |\n| target/.../incr.     |        | inside one crate         |\n+----------------------+        +--------------------------+\n          |\n          | distinct from\n          v\n+----------------------+        +--------------------------+\n| sccache/cache tool   | -----> | reuse compiler outputs   |\n| external layer       |        | across invocations       |\n+----------------------+        +--------------------------+",

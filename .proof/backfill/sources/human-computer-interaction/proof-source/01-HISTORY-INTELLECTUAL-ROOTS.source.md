@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-HISTORY-INTELLECTUAL-ROOTS.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/01-HISTORY-INTELLECTUAL-ROOTS.source.md after review"
 proof_original: "01-HISTORY-INTELLECTUAL-ROOTS.md"
+proof_repair_command: "proof backfill 01-HISTORY-INTELLECTUAL-ROOTS.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/01-HISTORY-INTELLECTUAL-ROOTS.md
 canonical_path: human-computer-interaction/01-HISTORY-INTELLECTUAL-ROOTS.md
-backsource_ids: [proof-backfill:human-computer-interaction:01-history-intellectual-roots]
+backsource_ids: [proof-backfill:human-computer-interaction:01-history-intellectual-roots, git-history:human-computer-interaction:01-history-intellectual-roots]
 concepts: [history, intellectual-roots, memex, augmentation, gui-lineage, direct-manipulation-history, ubiquitous-computing]
 root_concepts: [history, intellectual-roots]
 index_roles: [guide, root-concept]
@@ -89,6 +92,8 @@ resolves to *"because of what shipped first and what people already learned."*
 ---
 
 ## 1. The Memex — Association as the Organizing Idea (Bush, 1945)
+
+Bush imagined that a reader could link items into an associative trail, return to the sequence, and share it with another reader [@bush-as-we-may-think].
 
 Vannevar Bush's essay **"As We May Think"** (*The Atlantic*, **July 1945**) described the
 **memex**: a desk-sized device storing a person's books and records on microfilm, navigable by

@@ -259,6 +259,8 @@ POST-PARAMOUNT STAR SYSTEM:
 
 ## Paramount Decree (1948)
 
+The 1948 Supreme Court decision and the resulting consent decrees are distinct stages. The Justice Department’s decree review identifies theater ownership, block booking, circuit dealing, resale price maintenance, and overbroad clearances among the issues the decrees addressed [@doj-paramount-decrees].
+
 ```
 UNITED STATES v. PARAMOUNT PICTURES (1948)
 

@@ -39,9 +39,10 @@
       "lie-groups/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-lie-groups-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-lie-groups-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-lie-groups-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-lie-groups-source-corpus.mdport.json",
+    "mdport_pack_sections": 121,
     "guide_packs": [
       ".mdport/packs/maxim-lie-groups-overview.mdport.json",
       ".mdport/packs/maxim-lie-groups-matrix-groups.mdport.json",
@@ -54,6 +55,18 @@
       ".mdport/packs/maxim-lie-groups-differential-geometry.mdport.json",
       ".mdport/packs/maxim-lie-groups-applications.mdport.json"
     ],
+    "guide_pack_sections": {
+      "lie-groups/00-OVERVIEW.md": 12,
+      "lie-groups/01-MATRIX-GROUPS.md": 14,
+      "lie-groups/02-LIE-ALGEBRAS.md": 14,
+      "lie-groups/03-REPRESENTATIONS.md": 13,
+      "lie-groups/04-SU2-SO3.md": 12,
+      "lie-groups/05-ROOT-SYSTEMS.md": 12,
+      "lie-groups/06-SEMISIMPLE.md": 12,
+      "lie-groups/07-GAUGE-THEORY.md": 10,
+      "lie-groups/08-DIFFERENTIAL-GEOMETRY.md": 11,
+      "lie-groups/09-APPLICATIONS.md": 11
+    },
     "fletch_registry": ".fletch/registries/maxim-lie-groups-source-corpus.json"
   },
   "source_custody": {
@@ -62,7 +75,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 10 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 10 guides; Git provenance is recorded for 10 guides and pending for 0.",
+      "All 10 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -173,7 +187,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

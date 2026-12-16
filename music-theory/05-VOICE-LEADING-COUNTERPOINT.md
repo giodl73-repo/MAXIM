@@ -55,6 +55,8 @@ VOICE SPACING (standard):
 
 ## SATB Chorale Rules
 
+Smooth voice leading often retains common tones and moves other voices by step where practical [@music-omt-voice-leading].
+
 These rules codify 300+ years of common-practice voice leading. They're not arbitrary — each prevents a specific acoustic problem.
 
 SATB harmonization is a constraint satisfaction problem (CSP). The variables are the four voice pitches at each time step. The constraints map directly:

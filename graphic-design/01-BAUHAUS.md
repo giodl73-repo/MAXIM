@@ -200,6 +200,8 @@ Weaving              Gunta Stolzl      1920s  Elevated textiles to art
 
 ## The Three Phases and Their Shift
 
+The school opened in Weimar in 1919, relocated to Dessau in 1925, and spent its final period in Berlin before closing in 1933 [@gettyBauhausHistory].
+
 ```
 WEIMAR (1919-1925)
   Tone: Expressive, arts-and-crafts inflected

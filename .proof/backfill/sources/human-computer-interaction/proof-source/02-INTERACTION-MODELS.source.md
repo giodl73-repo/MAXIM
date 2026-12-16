@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-INTERACTION-MODELS.md or promote .proof/backfill/sources/human-computer-interaction/proof-source/02-INTERACTION-MODELS.source.md after review"
 proof_original: "02-INTERACTION-MODELS.md"
+proof_repair_command: "proof backfill 02-INTERACTION-MODELS.md --output-source .proof/backfill/sources/human-computer-interaction/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: human-computer-interaction/02-INTERACTION-MODELS.md
 canonical_path: human-computer-interaction/02-INTERACTION-MODELS.md
-backsource_ids: [proof-backfill:human-computer-interaction:02-interaction-models]
+backsource_ids: [proof-backfill:human-computer-interaction:02-interaction-models, git-history:human-computer-interaction:02-interaction-models]
 concepts: [interaction-models, gulfs-of-execution-evaluation, direct-manipulation, modes, instrumental-interaction, distributed-cognition, activity-theory]
 root_concepts: [interaction-models]
 index_roles: [guide, root-concept]
@@ -104,6 +107,8 @@ with poor discoverability and poor observability; direct manipulation narrows bo
 ---
 
 ## 1. Norman's Stages and Gulfs, Applied — The Base Instrument
+
+The gulf of execution concerns figuring out what action will achieve a goal. The gulf of evaluation concerns interpreting the system’s response and judging whether the goal was achieved [@nng-two-ux-gulfs].
 
 Applied to computing, the seven stages give the field its **fault-localization grid**. You do not
 ask "is this usable?"; you ask *at which stage* the user's cycle breaks and *in which gulf*.

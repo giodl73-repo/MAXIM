@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-THREAT-MODELS-ASSETS-AND-TRUST-BOUNDARIES.md or promote .proof/backfill/sources/rust-security-assurance/proof-source/01-THREAT-MODELS-ASSETS-AND-TRUST-BOUNDARIES.source.md after review"
 proof_original: "01-THREAT-MODELS-ASSETS-AND-TRUST-BOUNDARIES.md"
+proof_repair_command: "proof backfill 01-THREAT-MODELS-ASSETS-AND-TRUST-BOUNDARIES.md --output-source .proof/backfill/sources/rust-security-assurance/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-security-assurance/01-THREAT-MODELS-ASSETS-AND-TRUST-BOUNDARIES.md
 canonical_path: rust-security-assurance/01-THREAT-MODELS-ASSETS-AND-TRUST-BOUNDARIES.md
-backsource_ids: [proof-backfill:rust-security-assurance:01-threat-models-assets-and-trust-boundaries]
+backsource_ids: [proof-backfill:rust-security-assurance:01-threat-models-assets-and-trust-boundaries, git-history:rust-security-assurance:01-threat-models-assets-and-trust-boundaries]
 concepts: [threat modeling, assets, trust boundaries, abuse cases, attack surface]
 root_concepts: [threat modeling]
 index_roles: [guide, root-concept]
@@ -98,6 +101,8 @@ Record assumptions such as "kernel trusted," "registry index available over
 authenticated transport," or "operator can rotate keys within one hour."
 
 ## 3. Draw Trust Boundaries, Including Build Time
+
+A threat model records how the system is structured and identifies where threats arise. Mark crossings on the data flow and state what authority changes at each crossing [@owaspThreatModeling].
 
 | Boundary | Questions |
 |----------|-----------|

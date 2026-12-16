@@ -21,6 +21,12 @@ updated: null
 
 ## The Big Picture
 
+To connect an artist to a movement, start with a specific exhibition or
+work. The Met’s account of the 1874 independent exhibition gives an
+example of how artists later grouped as Impressionists first exhibited
+together.
+[@metImpressionismModernity].
+
 The history of art and architecture is not primarily a history of taste — it is a history of technical innovation, intellectual programs, and responses to material and social conditions. Every major shift corresponds to something: a new engineering method, a new theory of vision, a political commission, a response to industrialization, a collapse of shared assumptions.
 
 ```

@@ -94,7 +94,9 @@ This is the most important conceptual fork in the field. Both schools are mathem
 
 ## The Measure-Theoretic Foundation
 
-Before 1933 (Kolmogorov's axiomatization), probability was informal. Kolmogorov grounded it in measure theory — the same framework used for Lebesgue integration.
+Probability had a mathematical literature long before 1933. Kolmogorov's
+axiomatization gave the field the measure-theoretic framework now used to
+define probability spaces [@hajekProbability, §1].
 
 ```
   MEASURE THEORY                    PROBABILITY THEORY

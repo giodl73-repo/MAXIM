@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-STITCHING-SEWING.md or promote .proof/backfill/sources/leatherworking/proof-source/07-STITCHING-SEWING.source.md after review"
 proof_original: "07-STITCHING-SEWING.md"
+proof_repair_command: "proof backfill 07-STITCHING-SEWING.md --output-source .proof/backfill/sources/leatherworking/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -67,6 +70,8 @@ CONCLUSION:
 ---
 
 ## Tools for Hand Stitching
+
+A hand saddle stitch uses a pair of harness needles and thread selected for the project [@leather-tandy-needles].
 
 ```
 HAND STITCHING TOOL SET

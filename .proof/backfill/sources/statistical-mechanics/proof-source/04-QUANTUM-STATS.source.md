@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-QUANTUM-STATS.md or promote .proof/backfill/sources/statistical-mechanics/proof-source/04-QUANTUM-STATS.source.md after review"
 proof_original: "04-QUANTUM-STATS.md"
+proof_repair_command: "proof backfill 04-QUANTUM-STATS.md --output-source .proof/backfill/sources/statistical-mechanics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Quantum Statistics: Fermi-Dirac and Bose-Einstein
 
 ## The Big Picture
+
+Identical fermions cannot share a single-particle state, while multiple bosons can occupy the same state [@statistical-mechanics-source-04].
 
 Classical particles are distinguishable; quantum particles are not. Swapping two identical
 quantum particles either multiplies the wavefunction by +1 (bosons) or −1 (fermions) — and

@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Soil fertility depends in part on nutrient supply and retention. USDA's soil
+health framework also emphasizes cover, living roots, biodiversity, and
+reduced disturbance [@nrcsSoilHealthPrinciples, p. 1].
+
 Soil is the living foundation of agriculture — not just dirt but a complex system integrating mineral weathering, organic decomposition, microbial metabolism, and plant-root interactions. Managing fertility means managing all of these simultaneously. The lesson learned from industrial agriculture: treating soil as an inert substrate to add chemicals to eventually degrades the system; treating it as a living ecosystem sustains productivity.
 
 ```

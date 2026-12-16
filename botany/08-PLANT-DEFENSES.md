@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Some plants have epidermal hairs called trichomes that can discourage herbivory. Trichomes can also serve other functions, including reducing water loss [@openstaxPlantStems].
+
 Plants cannot run away. Their defense system is entirely chemical — a library of ~200,000 known secondary metabolites evolved specifically to deter, damage, or manipulate herbivores, pathogens, and competitors. These same compounds are why food is flavorful, why medicine works, and why some plants are toxic.
 
 ```

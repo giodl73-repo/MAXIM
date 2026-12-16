@@ -248,6 +248,8 @@ REDD+ is the UNFCCC-recognized framework for paying developing countries to redu
 
 ## Section 4 — NPV of Rotation Analysis
 
+Land expectation value discounts the expected revenues and costs of repeated rotations to the present. Valuing an existing stand also requires accounting for its current age and remaining cash flows [@ufForestStandValue].
+
 Forest investment analysis requires discounting future cash flows from a multi-decade investment.
 
 ### Basic Rotation NPV

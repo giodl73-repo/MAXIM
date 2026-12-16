@@ -21,6 +21,10 @@ updated: null
 
 ## The Big Picture
 
+Choanoflagellates are close living relatives of animals. Their single-celled
+and colonial forms help frame comparisons with early animal evolution
+[@openstaxProtistGroups, Opisthokonts].
+
 ```
 +---------------------------------------------------------------+
 |                    TREE OF LIFE                               |

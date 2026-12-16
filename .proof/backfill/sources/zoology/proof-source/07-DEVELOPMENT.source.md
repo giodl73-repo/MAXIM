@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 07-DEVELOPMENT.md or promote .proof/backfill/sources/zoology/proof-source/07-DEVELOPMENT.source.md after review"
 proof_original: "07-DEVELOPMENT.md"
+proof_repair_command: "proof backfill 07-DEVELOPMENT.md --output-source .proof/backfill/sources/zoology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Animal Development and Evo-Devo
 
 ## The Big Picture
+
+Hox genes help specify the identities of regions along the head-to-tail axis during animal development [@openstaxAnimalDevelopment].
 
 Developmental biology studies how a single fertilized cell becomes a complex multicellular organism with hundreds of cell types in precise spatial arrangements. Evolutionary developmental biology (evo-devo) asks how developmental processes evolve — and reveals that macroevolutionary morphological change is largely driven by modifications to gene regulation, not protein sequence changes. The discovery that ~600 Mya diverged organisms share the same genetic toolkit for development was the major surprise of molecular developmental biology.
 

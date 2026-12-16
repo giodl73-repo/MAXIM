@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A hand plane removes a shaving with a cutting iron, and a double iron can help curl the shaving away to reduce torn grain [@woodworking-source-02].
+
 Hand tools are not slower versions of power tools — they are precision instruments for specific operations. The learning curve is steep because the tools require setup and tuning, and because technique is inseparable from the tool. A properly tuned bench plane in skilled hands produces surfaces that no power sander can match and does so quietly, with precise control.
 
 ```

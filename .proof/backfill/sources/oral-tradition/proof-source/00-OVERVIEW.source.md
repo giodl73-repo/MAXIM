@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/oral-tradition/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/oral-tradition/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ Formula = metrically useful phrase in a fixed syntactic slot.
 ---
 
 ## Why This Field Exists
+
+UNESCO treats oral traditions as living practices transmitted through performance, with variation from one telling to another [@oral-unesco-expression].
 
 Literate cultures assume text is the primary form of communication — documents are produced, preserved, copied, and read. Oral cultures existed for 300,000 years of Homo sapiens before writing, and most human languages have never been written. The study of oral tradition reconstructs:
 

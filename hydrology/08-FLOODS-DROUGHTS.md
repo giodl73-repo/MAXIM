@@ -46,6 +46,8 @@ updated: null
 
 ## Flood Frequency Analysis
 
+A 100-year flood is a magnitude with an estimated 1% annual exceedance probability under the fitted conditions. Such floods can occur in consecutive years [@usgsHundredYearFlood].
+
 ### Statistical Foundation
 
 ```

@@ -37,9 +37,10 @@
       "religious-studies/STATUS.md"
     ]
   },
-  "crop_view": ".crop/views/maxim-religious-studies-source-corpus.json",
+  "crop_view": ".mdcrop/views/maxim-religious-studies-source-corpus.json",
   "distribution": {
-    "pebble_pack": ".mdport/packs/maxim-religious-studies-source-corpus.mdport.json",
+    "mdport_pack": ".mdport/packs/maxim-religious-studies-source-corpus.mdport.json",
+    "mdport_pack_sections": 178,
     "guide_packs": [
       ".mdport/packs/maxim-religious-studies-overview.mdport.json",
       ".mdport/packs/maxim-religious-studies-abrahamic.mdport.json",
@@ -50,6 +51,16 @@
       ".mdport/packs/maxim-religious-studies-sociology-religion.mdport.json",
       ".mdport/packs/maxim-religious-studies-science-religion.mdport.json"
     ],
+    "guide_pack_sections": {
+      "religious-studies/00-OVERVIEW.md": 16,
+      "religious-studies/01-ABRAHAMIC.md": 24,
+      "religious-studies/02-DHARMIC.md": 25,
+      "religious-studies/03-EAST-ASIAN.md": 22,
+      "religious-studies/04-INDIGENOUS.md": 21,
+      "religious-studies/05-PHILOSOPHY-RELIGION.md": 24,
+      "religious-studies/06-SOCIOLOGY-RELIGION.md": 26,
+      "religious-studies/07-SCIENCE-RELIGION.md": 20
+    },
     "fletch_registry": ".fletch/registries/maxim-religious-studies-source-corpus.json"
   },
   "source_custody": {
@@ -58,7 +69,8 @@
     "notes": [
       "Current MAXIM guide paths are not themselves sufficient backsources.",
       "Backsources can be source notes, cited originals, generated proof artifacts, or reviewed provenance records.",
-      "All 8 guides are partial: PROOF literal backfill and git provenance are recorded, but external/authentic factual backsources are still pending.",
+      "PROOF literal backfill is recorded for all 8 guides; Git provenance is recorded for 8 guides and pending for 0.",
+      "All 8 guides remain partial because external/authentic factual backsources are still pending.",
       "PROOF structured sidecars capture markdown tables plus candidate ASCII tables, charts, and diagrams for quality search/indexing.",
       "Remaps preserve continuity if guide files move after backfill."
     ]
@@ -149,7 +161,8 @@
     "frontmatter-contract-applied",
     "source-custody-partial",
     "proof-module-clean",
-    "crop-pebble-pack-emitted",
+    "crop-views-added",
+    "full-proof-mdport-packs-emitted",
     "fletch-registry-added"
   ]
 }

@@ -55,6 +55,8 @@ GLOBAL GOVERNANCE — THE LANDSCAPE
 
 ## G7 and G20: Informal Governance
 
+The G20 is an informal forum for international economic cooperation [@ir-italy-g20].
+
 The G7 (Group of Seven) and G20 are "club" governance mechanisms — not treaty-based organizations but recurring summits of major economies.
 
 ```

@@ -21,6 +21,8 @@ updated: null
 
 ## Big Picture: Hype vs Reality
 
+Access to training data can let a classical model learn some prediction tasks that would otherwise appear to favor a quantum model [@quantum-computing-source-09].
+
 ```
 
                   QML CLAIMS — CREDIBILITY SPECTRUM

@@ -59,6 +59,8 @@ Merton's institutional sociology of science to Bloor's radical Strong Programme.
 
 ## Marx and the Base-Superstructure Model
 
+In the 1859 preface, Marx connects legal and political forms to the organization of material production and to the social relations that accompany it [@marx-1859-preface].
+
 The founding framework for externalist intellectual history:
 
 ```

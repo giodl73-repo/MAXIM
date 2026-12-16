@@ -271,6 +271,8 @@ while preserving fibers. More selective than thermal.
 
 ## Wind Blade End-of-Life: The Urgent Problem
 
+The U.S. Department of Energy identifies mechanical recycling, thermal decomposition, and repurposing as options already introduced in the United States for retired blades and other composite components. Availability depends on processing capacity and markets for the recovered material [@doe-wind-end-service].
+
 Wind blade disposal has driven regulatory attention:
 
 ```

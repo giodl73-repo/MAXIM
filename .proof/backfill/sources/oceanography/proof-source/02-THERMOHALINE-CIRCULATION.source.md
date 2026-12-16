@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-THERMOHALINE-CIRCULATION.md or promote .proof/backfill/sources/oceanography/proof-source/02-THERMOHALINE-CIRCULATION.source.md after review"
 proof_original: "02-THERMOHALINE-CIRCULATION.md"
+proof_repair_command: "proof backfill 02-THERMOHALINE-CIRCULATION.md --output-source .proof/backfill/sources/oceanography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -131,6 +134,8 @@ AABW PROPERTIES:
 ---
 
 ## AMOC — Atlantic Meridional Overturning Circulation
+
+The Atlantic overturning includes a northward upper-ocean flow and a southward return at depth. The Gulf Stream is only one component of that larger circulation [@noaaAmocFactSheet].
 
 ```
 AMOC STRUCTURE (cross-section at 26°N):

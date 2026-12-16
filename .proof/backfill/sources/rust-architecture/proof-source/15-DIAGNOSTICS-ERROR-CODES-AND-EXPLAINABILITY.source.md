@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 15-DIAGNOSTICS-ERROR-CODES-AND-EXPLAINABILITY.md or promote .proof/backfill/sources/rust-architecture/proof-source/15-DIAGNOSTICS-ERROR-CODES-AND-EXPLAINABILITY.source.md after review"
 proof_original: "15-DIAGNOSTICS-ERROR-CODES-AND-EXPLAINABILITY.md"
+proof_repair_command: "proof backfill 15-DIAGNOSTICS-ERROR-CODES-AND-EXPLAINABILITY.md --output-source .proof/backfill/sources/rust-architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-architecture/15-DIAGNOSTICS-ERROR-CODES-AND-EXPLAINABILITY.md
 canonical_path: rust-architecture/15-DIAGNOSTICS-ERROR-CODES-AND-EXPLAINABILITY.md
-backsource_ids: [proof-backfill:rust-architecture:15-diagnostics-error-codes]
+backsource_ids: [proof-backfill:rust-architecture:15-diagnostics-error-codes, git-history:rust-architecture:15-diagnostics-error-codes]
 concepts: [diagnostics, error codes, suggestions, lints, json diagnostics, ui tests]
 root_concepts: [diagnostics]
 index_roles: [guide, root-concept]
@@ -66,6 +69,8 @@ Read [04](04-LEXING-PARSING-AST-AND-DIAGNOSTIC-SPANS.md) before treating a caret
 ---
 
 ## Diagnostic Anatomy: What Gets Emitted
+
+A diagnostic can carry a primary span, additional span labels, and suggestions. Those fields let tools present context alongside the message [@rustcDiagnostics].
 
 A diagnostic is a structured object before it is text. That is the key architectural fact.
 

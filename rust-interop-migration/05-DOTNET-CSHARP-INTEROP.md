@@ -127,6 +127,8 @@ or another ABI, the managed declaration must match it exactly.
 
 ## Own Native Resources with `SafeHandle`
 
+Microsoft recommends `SafeHandle` for owning unmanaged handles. Pair each native acquisition with the native release operation and keep the resource alive for calls that use it [@dotnetNativeInterop].
+
 ```
   Rust: parser_new -> opaque pointer
                    |

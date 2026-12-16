@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-GENETICS.md or promote .proof/backfill/sources/biology/proof-source/03-GENETICS.source.md after review"
 proof_original: "03-GENETICS.md"
+proof_repair_command: "proof backfill 03-GENETICS.md --output-source .proof/backfill/sources/biology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -99,6 +102,11 @@ Epigenetics = feature flags + runtime configuration layered over source code
 ```
 
 ## Mendelian Genetics
+
+The law of segregation explains how the two alleles of a gene separate
+during gamete formation. Independent assortment applies to unlinked
+genes. Genes that are close together on the same chromosome often
+travel together through meiosis [@openstaxBioInheritance, Independent Assortment].
 
 ```
 MENDEL'S LAWS (rediscovered 1900; pea experiments 1856-1863)

@@ -96,6 +96,8 @@ GRID APPLICATIONS BY DURATION:
 
 ## Storage Technology Categories
 
+Storage technologies differ in what they retain between charging and discharge. Pumped hydro raises water, batteries store energy through chemical changes, and thermal storage retains heat [@doe-storage-basics].
+
 ```
 FIVE CATEGORIES OF GRID STORAGE
 =================================

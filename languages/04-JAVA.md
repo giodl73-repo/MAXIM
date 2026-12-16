@@ -25,6 +25,8 @@ updated: null
 
 ## Type System Snapshot
 
+Java distinguishes primitive and reference types, and values of either kind can be passed as arguments [@languages-jls].
+
 | Axis | Java |
 |------|------|
 | Binding | Late — all instance methods are virtual by default |

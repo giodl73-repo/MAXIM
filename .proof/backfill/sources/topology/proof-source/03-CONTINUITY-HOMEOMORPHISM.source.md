@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-CONTINUITY-HOMEOMORPHISM.md or promote .proof/backfill/sources/topology/proof-source/03-CONTINUITY-HOMEOMORPHISM.source.md after review"
 proof_original: "03-CONTINUITY-HOMEOMORPHISM.md"
+proof_repair_command: "proof backfill 03-CONTINUITY-HOMEOMORPHISM.md --output-source .proof/backfill/sources/topology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -76,6 +79,8 @@ PASTING LEMMA: If X = A∪B with A,B closed, and f: A→Y, g: B→Y continuous w
 ---
 
 ## Homeomorphisms
+
+A continuous bijection has a continuous inverse when its domain is compact and its codomain is Hausdorff [@leinsterGeneralTopology, Lemma B6.7].
 
 ```
 DEFINITION: f: X → Y is a homeomorphism if:

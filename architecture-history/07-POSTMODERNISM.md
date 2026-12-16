@@ -21,6 +21,11 @@ updated: null
 
 ## The Big Picture
 
+Philadelphia's preservation review identifies the Vanna Venturi House as
+a significant Postmodern work by Robert Venturi. The property record
+provides a starting point for studying the house itself.
+[@philaVannaVenturiHouse].
+
 Postmodernism is not one thing. It is a reaction against modernism's universalism —
 and that reaction took at least four distinct forms. What they share is a rejection
 of the idea that there is one correct architecture for the modern world.

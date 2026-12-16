@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-BLEACHING.md or promote .proof/backfill/sources/coral-reefs/proof-source/05-BLEACHING.source.md after review"
 proof_original: "05-BLEACHING.md"
+proof_repair_command: "proof backfill 05-BLEACHING.md --output-source .proof/backfill/sources/coral-reefs/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Bleaching: Thermal Stress, Global Events, Recovery and Mortality
 
 ## The Big Picture
+
+Heat stress can cause corals to lose their symbiotic algae and become pale. Some bleached corals recover if the stress subsides [@noaa-coral-bleaching].
 
 Bleaching is the visible symptom of symbiosis breakdown under thermal stress. The Degree Heating Week (DHW) metric translates cumulative heat exposure into a predictive bleaching signal — the closest thing reef science has to a thermometer for coral stress.
 

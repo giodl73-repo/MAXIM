@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-PRESS-FREEDOM.md or promote .proof/backfill/sources/journalism/proof-source/06-PRESS-FREEDOM.source.md after review"
 proof_original: "06-PRESS-FREEDOM.md"
+proof_repair_command: "proof backfill 06-PRESS-FREEDOM.md --output-source .proof/backfill/sources/journalism/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ PRESS FREEDOM SPECTRUM
 ---
 
 ## First Amendment: Text and Jurisprudence
+
+The First Amendment explicitly protects freedom of the press alongside freedom of speech [@journalism-lii-first-amendment].
 
 ```
 FIRST AMENDMENT TEXT:

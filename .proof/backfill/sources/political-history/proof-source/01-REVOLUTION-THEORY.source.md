@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-REVOLUTION-THEORY.md or promote .proof/backfill/sources/political-history/proof-source/01-REVOLUTION-THEORY.source.md after review"
 proof_original: "01-REVOLUTION-THEORY.md"
+proof_repair_command: "proof backfill 01-REVOLUTION-THEORY.md --output-source .proof/backfill/sources/political-history/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,8 @@ REVOLUTION THEORY — LANDSCAPE
 ---
 
 ## Defining Revolution
+
+Political revolutions seek fundamental changes in political institutions or authority, though accounts differ on how to distinguish them from other forms of change [@phist-sep-revolution].
 
 Not all upheaval is revolution. The scholarly definition requires two things:
 

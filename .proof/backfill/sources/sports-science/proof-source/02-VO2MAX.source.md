@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-VO2MAX.md or promote .proof/backfill/sources/sports-science/proof-source/02-VO2MAX.source.md after review"
 proof_original: "02-VO2MAX.md"
+proof_repair_command: "proof backfill 02-VO2MAX.md --output-source .proof/backfill/sources/sports-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # VO2max, Lactate Threshold, and Aerobic Capacity
 
 ## The Big Picture
+
+Maximal oxygen uptake depends in part on the capacity of the heart and lungs to deliver oxygen to working muscles [@sports-science-source-02].
 
 Three physiological variables predict endurance performance: VO2max (oxygen ceiling), lactate threshold (the fraction of that ceiling you can sustain), and running/cycling economy (efficiency). Understanding what each is, what limits it, and how it's trained is the foundation of endurance sports science.
 

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-ASYNC-THREADING-CALLBACKS-AND-CANCELLATION.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/13-ASYNC-THREADING-CALLBACKS-AND-CANCELLATION.source.md after review"
 proof_original: "13-ASYNC-THREADING-CALLBACKS-AND-CANCELLATION.md"
+proof_repair_command: "proof backfill 13-ASYNC-THREADING-CALLBACKS-AND-CANCELLATION.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/13-ASYNC-THREADING-CALLBACKS-AND-CANCELLATION.md
 canonical_path: rust-interop-migration/13-ASYNC-THREADING-CALLBACKS-AND-CANCELLATION.md
-backsource_ids: [proof-backfill:rust-interop-migration:13-async-threading-callbacks-cancellation]
+backsource_ids: [proof-backfill:rust-interop-migration:13-async-threading-callbacks-cancellation, git-history:rust-interop-migration:13-async-threading-callbacks-cancellation]
 concepts: [async interop, threading, callbacks, cancellation, reentrancy, executor, event loop, thread affinity]
 root_concepts: [async interop]
 index_roles: [guide, root-concept]
@@ -78,6 +81,8 @@ These have different resource and side-effect semantics. Do not label all four
 "cancelled."
 
 ## Callback ABI
+
+When a foreign library invokes callbacks asynchronously, coordinate deregistration with the lifetime of the Rust object used by the callback. Release that object only after the foreign side guarantees callbacks have stopped [@rustNomiconFfi].
 
 ```rust
 use std::ffi::c_void;

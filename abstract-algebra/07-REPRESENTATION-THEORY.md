@@ -50,6 +50,8 @@ updated: null
 
 ## Representations
 
+For a finite group over a field in which the group order is invertible, Maschke's theorem gives an invariant complement to each invariant subspace of a finite-dimensional representation [@etingofRepresentation, §3.1].
+
 ```
 DEFINITION: A representation (ρ, V) of group G over field F:
   V: F-vector space (finite-dimensional).
@@ -96,7 +98,7 @@ NOTE: Over fields with char | |G|, this fails.
   Modular representation theory (char = p) is much harder.
 
 MODULAR REPRESENTATION THEORY (char = p divides |G|):
-  When Maschke fails, representations are no longer fully reducible.
+  Complete reducibility is no longer guaranteed.
   Key concepts:
   - BRAUER CHARACTERS: characters defined on p-regular elements (g with order coprime to p).
     Lift eigenvalues to characteristic 0 via Teichmuller representatives.

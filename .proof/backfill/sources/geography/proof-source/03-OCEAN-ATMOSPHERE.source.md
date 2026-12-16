@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-OCEAN-ATMOSPHERE.md or promote .proof/backfill/sources/geography/proof-source/03-OCEAN-ATMOSPHERE.source.md after review"
 proof_original: "03-OCEAN-ATMOSPHERE.md"
+proof_repair_command: "proof backfill 03-OCEAN-ATMOSPHERE.md --output-source .proof/backfill/sources/geography/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -58,6 +61,13 @@ propagates spatially.
 
 ## Section 1: Ocean Circulation Fundamentals
 
+Wind stress drives a surface current. Friction transfers that motion
+downward, and the current changes speed and direction with depth
+[@noaaEkmanSpiral]. The [idealized Ekman model](../oceanography/04-OCEAN-CURRENTS.md#ekman-transport-and-layer)
+predicts transport at right angles to the wind when summed through the
+whole surface layer. If this transport carries water offshore, deeper
+water can rise near the coast to replace it [@noaaCoastalUpwelling].
+
 ```
   TWO CIRCULATION SYSTEMS:
 
@@ -66,8 +76,8 @@ propagates spatially.
   │ Trade winds (equatorward) + Westerlies (poleward) + polar      │
   │ easterlies drive surface water in characteristic patterns      │
   │                                                                │
-  │ Ekman Transport: Coriolis deflects surface water at 90° to     │
-  │ wind direction (45° per layer → 90° net over Ekman depth)      │
+  │ Idealized Ekman transport: net flow across the layer is 90°   │
+  │ to the wind, on the right in the north and left in the south  │
   │ → Convergence → downwelling (subtropical gyres center)         │
   │ → Divergence → upwelling (eastern boundaries, equator)         │
   │                                                                │

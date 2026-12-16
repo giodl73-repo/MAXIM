@@ -83,6 +83,8 @@ BANKFULL DISCHARGE:
 
 ## Manning Equation
 
+For uniform open-channel flow, the Manning equation relates velocity to hydraulic radius, energy slope, and roughness. The energy slope equals the bed slope under uniform flow [@usbrNormalFlow].
+
 ```
 MANNING'S EQUATION (1889) — steady uniform flow:
   Q = (1/n) × A × R^(2/3) × S^(1/2)

@@ -64,6 +64,8 @@ Judaism does not accept the Christian fulfillment claim or the Islamic supersess
 
 ## Judaism
 
+Rabbinic Judaism distinguishes the Written Torah from the Oral Torah, a tradition of teaching and interpretation associated with texts such as the Mishnah and Talmud [@rs-harvard-judaism].
+
 ### The Textual Architecture
 
 ```

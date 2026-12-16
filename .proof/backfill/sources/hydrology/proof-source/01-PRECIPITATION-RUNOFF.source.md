@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-PRECIPITATION-RUNOFF.md or promote .proof/backfill/sources/hydrology/proof-source/01-PRECIPITATION-RUNOFF.source.md after review"
 proof_original: "01-PRECIPITATION-RUNOFF.md"
+proof_repair_command: "proof backfill 01-PRECIPITATION-RUNOFF.md --output-source .proof/backfill/sources/hydrology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -201,6 +204,8 @@ EXAMPLE:
 ---
 
 ## Unit Hydrograph Theory
+
+A unit hydrograph describes direct runoff from a unit depth of excess precipitation of a specified duration. Scaling and summing responses assumes linearity [@hecUnitHydrograph].
 
 ```
 UNIT HYDROGRAPH (UH) — Sherman (1932)

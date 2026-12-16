@@ -174,6 +174,8 @@ Two competing effects:
 
 ## Magnetic Reynolds Number
 
+The magnetic Reynolds number compares advection of magnetic field to magnetic diffusion at a chosen length and velocity scale. A large value supports neglecting diffusion where those scales describe the flow. Exact flux freezing follows in the smooth ideal limit [@yeatesMhdKinematics, §3].
+
 The ratio of advection to diffusion:
 
 ```

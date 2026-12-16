@@ -43,6 +43,8 @@ Together these 5 elements make up >96% of living cell mass (by atom count, even 
 
 ## Carbon (C, Z=6) — The Framework Element
 
+Carbon can form four covalent bonds and link to other carbon atoms to make chains and rings [@pt-os-carbon].
+
 ### Allotropes
 
 ```

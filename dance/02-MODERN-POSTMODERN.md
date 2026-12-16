@@ -215,6 +215,8 @@ Cunningham developed Event format: works from repertoire presented in any order,
 
 ## Judson Dance Theater (1962-1964): The Demolition
 
+MoMA’s retrospective traces Judson Dance Theater to interdisciplinary workshops at Judson Memorial Church in New York. Participants built performances around familiar gestures, games, and ordinary tasks [@moma-judson-dance].
+
 The Judson Church (Washington Square, NYC) workshop became the most concentrated explosion of dance theory in the 20th century.
 
 ### Key Participants

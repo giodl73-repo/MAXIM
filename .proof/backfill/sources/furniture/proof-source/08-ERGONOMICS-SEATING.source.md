@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-ERGONOMICS-SEATING.md or promote .proof/backfill/sources/furniture/proof-source/08-ERGONOMICS-SEATING.source.md after review"
 proof_original: "08-ERGONOMICS-SEATING.md"
+proof_repair_command: "proof backfill 08-ERGONOMICS-SEATING.md --output-source .proof/backfill/sources/furniture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -65,6 +68,8 @@ THE SEATING PROBLEM:
 ---
 
 ## Anthropometry
+
+Workstation seating needs to fit the user. OSHA’s guide calls for a seat that supports the thighs while leaving the feet supported, with a footrest when needed [@osha-workstation-chairs].
 
 **Anthropometry** = measurement of the human body for design purposes. The classic problem:
 

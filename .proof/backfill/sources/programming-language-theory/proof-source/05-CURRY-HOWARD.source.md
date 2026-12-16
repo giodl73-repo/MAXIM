@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 05-CURRY-HOWARD.md or promote .proof/backfill/sources/programming-language-theory/proof-source/05-CURRY-HOWARD.source.md after review"
 proof_original: "05-CURRY-HOWARD.md"
+proof_repair_command: "proof backfill 05-CURRY-HOWARD.md --output-source .proof/backfill/sources/programming-language-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -62,6 +65,8 @@ The Curry-Howard correspondence is the deepest structural insight in PLT: type s
 ---
 
 ## 1. The Basic Correspondence: STLC ↔ Propositional Logic
+
+Under the propositions-as-types correspondence, implication corresponds to a function type, and a proof of the implication corresponds to a term of that type [@plt-wadler-types].
 
 The simple typed lambda calculus corresponds to propositional intuitionistic logic:
 

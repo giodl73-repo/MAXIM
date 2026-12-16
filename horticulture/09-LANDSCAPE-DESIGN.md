@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A site analysis records existing conditions such as sun exposure and drainage so the design can place plants where they are likely to thrive [@uga-landscape-site-analysis].
+
 Landscape design is the art and science of designing outdoor space to serve human needs while working within ecological constraints. It combines aesthetics, ecology, horticulture, civil engineering, and cultural context.
 
 ```

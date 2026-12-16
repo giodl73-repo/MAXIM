@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-PRIMATOLOGY.md or promote .proof/backfill/sources/anthropology/proof-source/03-PRIMATOLOGY.source.md after review"
 proof_original: "03-PRIMATOLOGY.md"
+proof_repair_command: "proof backfill 03-PRIMATOLOGY.md --output-source .proof/backfill/sources/anthropology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,10 @@ updated: null
 # Primatology
 
 ## The Big Picture
+
+Field observation can reveal behavior that is difficult to study in isolated
+encounters. OpenStax describes how long-term orangutan research in Sumatra
+documented tool use [@openstaxAnthroFourFields, §1.2].
 
 ```
 +--------------------------------------------------------------------+

@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+A penetrating finish soaks into the wood, while a film-forming finish such as varnish builds a layer on the surface [@woodworking-source-06].
+
 Wood finish serves two functions: protection (from moisture, scratches, staining) and appearance (color, sheen, depth). The chemistry of the finish determines how it cures, how it builds, how to repair it, and whether it's compatible with other finishes. Getting the chemistry wrong — applying incompatible products — can prevent curing or cause permanent adhesion failure.
 
 ```

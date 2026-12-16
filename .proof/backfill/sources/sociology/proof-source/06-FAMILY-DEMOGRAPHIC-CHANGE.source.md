@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-FAMILY-DEMOGRAPHIC-CHANGE.md or promote .proof/backfill/sources/sociology/proof-source/06-FAMILY-DEMOGRAPHIC-CHANGE.source.md after review"
 proof_original: "06-FAMILY-DEMOGRAPHIC-CHANGE.md"
+proof_repair_command: "proof backfill 06-FAMILY-DEMOGRAPHIC-CHANGE.md --output-source .proof/backfill/sources/sociology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Family and Demographic Change
 
 ## The Big Picture
+
+The U.S. Census Bureau counts people living alone as households and distinguishes family households from nonfamily households [@sociology-source-06].
 
 Family is the primary institution of reproduction, socialization, and care — but its form is neither universal nor static. Demography provides the quantitative framework: birth rates, death rates, marriage rates, and their long-run trends tell us about structural change in societies. Sociology asks why those numbers shift and what they mean for inequality, care, and the organization of daily life.
 

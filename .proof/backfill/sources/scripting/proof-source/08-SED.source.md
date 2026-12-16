@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-SED.md or promote .proof/backfill/sources/scripting/proof-source/08-SED.source.md after review"
 proof_original: "08-SED.md"
+proof_repair_command: "proof backfill 08-SED.md --output-source .proof/backfill/sources/scripting/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -68,6 +71,8 @@ TEXT-PROCESSING TOOL LANDSCAPE
 ---
 
 ## Language Snapshot
+
+In a normal processing cycle, sed reads a line into pattern space and applies editing commands to it [@scripting-source-08].
 
 | Attribute | Value |
 |-----------|-------|

@@ -65,6 +65,8 @@ Earth's crust                      Earth's crust               Solder alloys
 
 ## Field Taxonomy
 
+Gemologists use microscopy and other analytical tests to identify colored stones and detect treatments [@jewelry-gia-color].
+
 | Domain | What It Covers | Key File |
 |--------|---------------|----------|
 | **Metals** | Au, Ag, Pt, Pd — chemistry, alloys, working properties | 01-PRECIOUS-METALS |

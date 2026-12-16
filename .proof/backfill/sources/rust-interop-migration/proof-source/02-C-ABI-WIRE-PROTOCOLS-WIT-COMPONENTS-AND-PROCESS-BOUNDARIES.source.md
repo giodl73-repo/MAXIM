@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 02-C-ABI-WIRE-PROTOCOLS-WIT-COMPONENTS-AND-PROCESS-BOUNDARIES.md or promote .proof/backfill/sources/rust-interop-migration/proof-source/02-C-ABI-WIRE-PROTOCOLS-WIT-COMPONENTS-AND-PROCESS-BOUNDARIES.source.md after review"
 proof_original: "02-C-ABI-WIRE-PROTOCOLS-WIT-COMPONENTS-AND-PROCESS-BOUNDARIES.md"
+proof_repair_command: "proof backfill 02-C-ABI-WIRE-PROTOCOLS-WIT-COMPONENTS-AND-PROCESS-BOUNDARIES.md --output-source .proof/backfill/sources/rust-interop-migration/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: rust-interop-migration/02-C-ABI-WIRE-PROTOCOLS-WIT-COMPONENTS-AND-PROCESS-BOUNDARIES.md
 canonical_path: rust-interop-migration/02-C-ABI-WIRE-PROTOCOLS-WIT-COMPONENTS-AND-PROCESS-BOUNDARIES.md
-backsource_ids: [proof-backfill:rust-interop-migration:02-c-abi-wire-protocols-wit-components-process-boundaries]
+backsource_ids: [proof-backfill:rust-interop-migration:02-c-abi-wire-protocols-wit-components-process-boundaries, git-history:rust-interop-migration:02-c-abi-wire-protocols-wit-components-process-boundaries]
 concepts: [C ABI, wire protocol, WIT, WebAssembly component model, process boundary, IPC, boundary decision]
 root_concepts: [interop boundary]
 index_roles: [guide, root-concept]
@@ -60,6 +63,8 @@ cost** on the other.
 ```
 
 ## C ABI: The Native Lingua Franca
+
+A C calling convention and the layout of the data it carries are distinct contracts. Review the representation of each field that crosses the boundary, including nested types [@rustRefTypeLayout].
 
 A C ABI surface is appropriate when the call rate or data volume makes a
 process hop unjustified and the contract can be reduced to scalars, pointer-plus-

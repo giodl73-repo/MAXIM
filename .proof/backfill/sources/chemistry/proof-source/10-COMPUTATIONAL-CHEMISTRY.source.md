@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 10-COMPUTATIONAL-CHEMISTRY.md or promote .proof/backfill/sources/chemistry/proof-source/10-COMPUTATIONAL-CHEMISTRY.source.md after review"
 proof_original: "10-COMPUTATIONAL-CHEMISTRY.md"
+proof_repair_command: "proof backfill 10-COMPUTATIONAL-CHEMISTRY.md --output-source .proof/backfill/sources/chemistry/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -56,6 +59,8 @@ THE ACCURACY / COST LADDER (pick your rung per problem)
 ---
 
 ## Ab Initio Quantum Chemistry
+
+The variational Hartree–Fock energy is an upper bound to the exact ground-state energy for the same Hamiltonian. Enlarging the basis can reduce basis-set error while the single-determinant approximation still limits the treatment of correlation [@deprinceHartreeFock].
 
 **Hartree-Fock (HF)** is the reference: each electron moves in the *mean field* of
 the others, giving the **Roothaan equations** (LCAO → a matrix eigenvalue problem

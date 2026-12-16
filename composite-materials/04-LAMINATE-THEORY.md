@@ -105,6 +105,8 @@ When a ply is oriented at angle θ to the laminate x-axis:
 
 ## The ABD Matrix
 
+In classical laminate theory, the A matrix represents extensional stiffness, D represents bending stiffness, and B describes the coupling between extension and bending. For a laminate symmetric about its midplane, B is zero [@nettles1994-laminates, sections IV–V].
+
 The core of CLT. Relates in-plane loads {N} and moments {M} to
 midplane strains {ε⁰} and curvatures {κ}:
 

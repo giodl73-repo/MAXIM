@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 03-RADEMACHER.md or promote .proof/backfill/sources/machine-learning-theory/proof-source/03-RADEMACHER.source.md after review"
 proof_original: "03-RADEMACHER.md"
+proof_repair_command: "proof backfill 03-RADEMACHER.md --output-source .proof/backfill/sources/machine-learning-theory/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -52,6 +55,8 @@ Rademacher complexity is a data-dependent measure of hypothesis class richness t
 ---
 
 ## Intuition via Memorization
+
+Empirical Rademacher complexity measures how well the functions in a class can correlate with independent random signs on a fixed sample [@mlt-bartlett-rademacher].
 
 ```
 THOUGHT EXPERIMENT

@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-BUILDING-SYSTEMS.md or promote .proof/backfill/sources/architecture/proof-source/04-BUILDING-SYSTEMS.source.md after review"
 proof_original: "04-BUILDING-SYSTEMS.md"
+proof_repair_command: "proof backfill 04-BUILDING-SYSTEMS.md --output-source .proof/backfill/sources/architecture/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,11 @@ updated: null
 # Building Systems Integration
 
 ## The Big Picture
+
+Building systems interact. The envelope can reduce or increase demands
+on heating, cooling, and lighting, so coordinate the systems with the
+architectural design.
+[@wbdgSystemsIntegration].
 
 MEP (Mechanical, Electrical, Plumbing) is typically 40–60% of a commercial building's construction cost and is where most of the complexity lives. The architect does not design MEP — but the architect allocates space for it, coordinates it with structure, and must understand it well enough to resolve conflicts before they become field problems.
 

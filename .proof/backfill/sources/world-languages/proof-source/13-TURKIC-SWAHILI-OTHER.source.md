@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-TURKIC-SWAHILI-OTHER.md or promote .proof/backfill/sources/world-languages/proof-source/13-TURKIC-SWAHILI-OTHER.source.md after review"
 proof_original: "13-TURKIC-SWAHILI-OTHER.md"
+proof_repair_command: "proof backfill 13-TURKIC-SWAHILI-OTHER.md --output-source .proof/backfill/sources/world-languages/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Turkish, Persian, Swahili, Polish, Tamil — Language Profiles
 
 ## Overview
+
+Swahili is a Bantu language that serves as a lingua franca across much of East Africa [@world-languages-source-13].
 
 ```
 DIVERSE LANGUAGE PROFILES

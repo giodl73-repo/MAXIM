@@ -53,6 +53,8 @@ PAC learning (Probably Approximately Correct, Valiant 1984) is the foundational 
 
 ## Bridge: Hypothesis Testing and Minimax Estimation → PAC Learning
 
+In the realizable PAC setting, the guarantee requires a learner to attain error at most ε with probability at least 1 − δ over the training sample, given enough independent examples [@mlt-shalev-learning].
+
 PAC learning is minimax estimation with a specific loss structure. The vocabulary translates directly:
 
 ```

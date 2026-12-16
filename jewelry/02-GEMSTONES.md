@@ -64,6 +64,8 @@ ALL GEMSTONES
 
 ## The Seven Crystal Systems
 
+In three dimensions, the International Union of Crystallography distinguishes seven crystal systems, including separate trigonal and hexagonal systems [@jewelry-iucr-crystal].
+
 Crystal system determines: cleavage planes, optical class, and how light behaves inside the stone.
 
 ```

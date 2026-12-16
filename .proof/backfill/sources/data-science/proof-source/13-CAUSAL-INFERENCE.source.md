@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 13-CAUSAL-INFERENCE.md or promote .proof/backfill/sources/data-science/proof-source/13-CAUSAL-INFERENCE.source.md after review"
 proof_original: "13-CAUSAL-INFERENCE.md"
+proof_repair_command: "proof backfill 13-CAUSAL-INFERENCE.md --output-source .proof/backfill/sources/data-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -112,6 +115,8 @@ A DAG G = (V, E) encodes causal structure:
 ---
 
 ## 3. Interventions and the Do-Operator
+
+In a structural causal model, an ideal intervention replaces the equation that normally determines the intervened variable. Conditioning simply selects observations with the given value from the original distribution [@pearl2019causal].
 
 **Observational**: P(Y | X=x) — what Y looks like in the world among those with X=x. Includes selection effects.
 

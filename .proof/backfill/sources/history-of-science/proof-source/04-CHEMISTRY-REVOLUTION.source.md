@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 04-CHEMISTRY-REVOLUTION.md or promote .proof/backfill/sources/history-of-science/proof-source/04-CHEMISTRY-REVOLUTION.source.md after review"
 proof_original: "04-CHEMISTRY-REVOLUTION.md"
+proof_repair_command: "proof backfill 04-CHEMISTRY-REVOLUTION.md --output-source .proof/backfill/sources/history-of-science/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -163,6 +166,8 @@ Priestley's discovery is the clearest example of **theory-laden observation**: h
 ---
 
 ## Layer 3: Lavoisier — The Program of Quantitative Chemistry
+
+Lavoisier's *Traité élémentaire de chimie*, published in Paris in 1789, is a primary source for his presentation of chemical nomenclature and experimental practice [@lavoisier1789Traite].
 
 ### Who Lavoisier Was
 

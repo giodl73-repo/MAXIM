@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Commercial nuclear power stations use reactor heat to make steam that drives turbine generators [@nuclear-wave-00].
+
 Nuclear engineering harnesses the energy released by **rearranging nuclei** — fission releases
 ~200 MeV per event vs ~4 eV for chemical combustion: a factor of 50 million. The engineering
 challenge is not generating heat (that's easy) but **controlling it safely**, removing decay heat

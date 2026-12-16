@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+Literary translators make choices about voice, form, and style as well as meaning [@translation-source-04].
+
 ```
 LITERARY TRANSLATION — THE CENTRAL TENSIONS
 ════════════════════════════════════════════════════════════════════

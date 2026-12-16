@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 06-MODERNISM.md or promote .proof/backfill/sources/writers-poets/proof-source/06-MODERNISM.source.md after review"
 proof_original: "06-MODERNISM.md"
+proof_repair_command: "proof backfill 06-MODERNISM.md --output-source .proof/backfill/sources/writers-poets/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Literary Modernism — Joyce, Woolf, Proust, Kafka, Mann, Musil
 
 ## What Modernism Was
+
+James Joyce's *Ulysses*, published in 1922, takes place on a single day in Dublin, 16 June 1904 [@writers-poets-source-06].
 
 Literary modernism is not a style — it is a response to a crisis of representation. The realist novel had worked by assuming: there is a stable external world; it can be described accurately; language is adequate to that description; and a narrating consciousness can observe it reliably.
 

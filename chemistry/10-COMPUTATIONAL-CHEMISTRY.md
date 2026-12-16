@@ -51,6 +51,8 @@ THE ACCURACY / COST LADDER (pick your rung per problem)
 
 ## Ab Initio Quantum Chemistry
 
+The variational Hartree–Fock energy is an upper bound to the exact ground-state energy for the same Hamiltonian. Enlarging the basis can reduce basis-set error while the single-determinant approximation still limits the treatment of correlation [@deprinceHartreeFock].
+
 **Hartree-Fock (HF)** is the reference: each electron moves in the *mean field* of
 the others, giving the **Roothaan equations** (LCAO → a matrix eigenvalue problem
 solved self-consistently, the SCF cycle). Its defining flaw is **no electron

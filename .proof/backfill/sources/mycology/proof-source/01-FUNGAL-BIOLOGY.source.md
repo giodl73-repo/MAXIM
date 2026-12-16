@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 01-FUNGAL-BIOLOGY.md or promote .proof/backfill/sources/mycology/proof-source/01-FUNGAL-BIOLOGY.source.md after review"
 proof_original: "01-FUNGAL-BIOLOGY.md"
+proof_repair_command: "proof backfill 01-FUNGAL-BIOLOGY.md --output-source .proof/backfill/sources/mycology/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -26,6 +29,8 @@ updated: null
 # Fungal Biology
 
 ## The Big Picture
+
+The walls of fungal cells commonly contain chitin and glucans [@mycology-source-00].
 
 ```
 +------------------------------------------------------------------+

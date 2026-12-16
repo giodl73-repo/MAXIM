@@ -48,6 +48,8 @@ the product.
 
 ## Sampling, Instrumentation, and Tracing
 
+In a standard CPU flame graph, a frame's width represents its share of sampled stacks. The horizontal order groups stacks by name and does not show when the calls occurred [@greggFlameGraphs].
+
 | Method | Strength | Cost / blind spot |
 |--------|----------|-------------------|
 | Statistical sampling | Low overhead, production-compatible, call-stack attribution | Small/rare functions may be undersampled |

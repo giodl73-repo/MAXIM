@@ -71,6 +71,8 @@ BYZANTINE AND MEDIEVAL VISUAL CULTURE
 
 ## Byzantine Art
 
+Burial and commemoration offer a route into medieval Byzantine art. The Met's essay brings together funerary objects and practices, allowing comparison with the church interiors discussed elsewhere in this guide [@metByzantineDeath].
+
 ### Gold Ground and What It Does
 
 The gold ground in Byzantine icons is not decorative. It is theological:

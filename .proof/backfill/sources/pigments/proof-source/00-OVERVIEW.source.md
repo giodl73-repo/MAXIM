@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 00-OVERVIEW.md or promote .proof/backfill/sources/pigments/proof-source/00-OVERVIEW.source.md after review"
 proof_original: "00-OVERVIEW.md"
+proof_repair_command: "proof backfill 00-OVERVIEW.md --output-source .proof/backfill/sources/pigments/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -83,6 +86,8 @@ PHYSICS THREAD: d-d transitions -> charge transfer -> π->π* -> band gap -> qua
 ---
 
 ## Pigment vs Dye — Fundamental Distinction
+
+A pigment is typically dispersed as insoluble particles in its medium, whereas a dye is ordinarily applied in solution [@pig-mfa-definition].
 
 ```
 PIGMENT                          DYE

@@ -4,7 +4,7 @@
   "registry_id": "maxim-photography-source-corpus",
   "fletches": [
     {
-      "id": "maxim.photography.source-corpus.pebble",
+      "id": "maxim.photography.source-corpus.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -14,12 +14,102 @@
       ],
       "edges": [
         {
-          "to": "maxim-photography-source-corpus",
+          "to": "maxim.photography.overview.mdport",
           "kind": "derived-from",
-          "label": "MDCROP view recipe",
+          "label": "Full guide PROOF Mdport",
           "metadata": {
-            "view": ".mdcrop/views/maxim-photography-source-corpus.json",
             "module": "photography",
+            "guide": "photography/00-OVERVIEW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.optics-lenses.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/01-OPTICS-LENSES.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.film-chemistry.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/02-FILM-CHEMISTRY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.darkroom.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/03-DARKROOM.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.color-photography.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/04-COLOR-PHOTOGRAPHY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.camera-technology.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/05-CAMERA-TECHNOLOGY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.digital-sensors.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/06-DIGITAL-SENSORS.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.digital-workflow.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/07-DIGITAL-WORKFLOW.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.computational-photography.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/08-COMPUTATIONAL-PHOTOGRAPHY.md",
+            "custody": "partial"
+          }
+        },
+        {
+          "to": "maxim.photography.history-arc.mdport",
+          "kind": "derived-from",
+          "label": "Full guide PROOF Mdport",
+          "metadata": {
+            "module": "photography",
+            "guide": "photography/09-HISTORY-ARC.md",
             "custody": "partial"
           }
         }
@@ -35,14 +125,15 @@
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-module",
         "partial-custody"
       ],
       "metadata": {
         "source_repo": "MAXIM",
         "module": "photography",
-        "distribution": "FLETCH fetch/cache surface for downstream repos",
+        "distribution": "FLETCH full-module publication surface for downstream repos",
         "publication_state": "partial-source-custody"
       }
     },
@@ -57,9 +148,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.source-corpus.pebble",
+          "to": "maxim.photography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "photography",
             "guide": "photography/00-OVERVIEW.md",
@@ -91,7 +182,7 @@
       }
     },
     {
-      "id": "maxim.photography.overview.pebble",
+      "id": "maxim.photography.overview.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -101,21 +192,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.overview.view",
+          "to": "maxim.photography.overview.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "photography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.photography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-photography-overview.json",
-            "module": "photography",
+            "guide": "photography/00-OVERVIEW.md",
             "custody": "partial"
           }
         }
@@ -126,13 +208,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-photography-overview.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -286,9 +369,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.source-corpus.pebble",
+          "to": "maxim.photography.optics-lenses.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "photography",
             "guide": "photography/01-OPTICS-LENSES.md",
@@ -320,7 +403,7 @@
       }
     },
     {
-      "id": "maxim.photography.optics-lenses.pebble",
+      "id": "maxim.photography.optics-lenses.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -330,21 +413,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.optics-lenses.view",
+          "to": "maxim.photography.optics-lenses.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "photography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.photography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-photography-optics-lenses.json",
-            "module": "photography",
+            "guide": "photography/01-OPTICS-LENSES.md",
             "custody": "partial"
           }
         }
@@ -355,13 +429,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-photography-optics-lenses.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -515,9 +590,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.source-corpus.pebble",
+          "to": "maxim.photography.film-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "photography",
             "guide": "photography/02-FILM-CHEMISTRY.md",
@@ -549,7 +624,7 @@
       }
     },
     {
-      "id": "maxim.photography.film-chemistry.pebble",
+      "id": "maxim.photography.film-chemistry.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -559,21 +634,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.film-chemistry.view",
+          "to": "maxim.photography.film-chemistry.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "photography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.photography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-photography-film-chemistry.json",
-            "module": "photography",
+            "guide": "photography/02-FILM-CHEMISTRY.md",
             "custody": "partial"
           }
         }
@@ -584,13 +650,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-photography-film-chemistry.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -744,9 +811,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.source-corpus.pebble",
+          "to": "maxim.photography.darkroom.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "photography",
             "guide": "photography/03-DARKROOM.md",
@@ -778,7 +845,7 @@
       }
     },
     {
-      "id": "maxim.photography.darkroom.pebble",
+      "id": "maxim.photography.darkroom.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -788,21 +855,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.darkroom.view",
+          "to": "maxim.photography.darkroom.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "photography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.photography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-photography-darkroom.json",
-            "module": "photography",
+            "guide": "photography/03-DARKROOM.md",
             "custody": "partial"
           }
         }
@@ -813,13 +871,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-photography-darkroom.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -973,9 +1032,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.source-corpus.pebble",
+          "to": "maxim.photography.color-photography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "photography",
             "guide": "photography/04-COLOR-PHOTOGRAPHY.md",
@@ -1007,7 +1066,7 @@
       }
     },
     {
-      "id": "maxim.photography.color-photography.pebble",
+      "id": "maxim.photography.color-photography.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1017,21 +1076,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.color-photography.view",
+          "to": "maxim.photography.color-photography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "photography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.photography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-photography-color-photography.json",
-            "module": "photography",
+            "guide": "photography/04-COLOR-PHOTOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -1042,13 +1092,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-photography-color-photography.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1202,9 +1253,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.source-corpus.pebble",
+          "to": "maxim.photography.camera-technology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "photography",
             "guide": "photography/05-CAMERA-TECHNOLOGY.md",
@@ -1236,7 +1287,7 @@
       }
     },
     {
-      "id": "maxim.photography.camera-technology.pebble",
+      "id": "maxim.photography.camera-technology.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1246,21 +1297,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.camera-technology.view",
+          "to": "maxim.photography.camera-technology.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "photography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.photography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-photography-camera-technology.json",
-            "module": "photography",
+            "guide": "photography/05-CAMERA-TECHNOLOGY.md",
             "custody": "partial"
           }
         }
@@ -1271,13 +1313,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-photography-camera-technology.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1431,9 +1474,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.source-corpus.pebble",
+          "to": "maxim.photography.digital-sensors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "photography",
             "guide": "photography/06-DIGITAL-SENSORS.md",
@@ -1465,7 +1508,7 @@
       }
     },
     {
-      "id": "maxim.photography.digital-sensors.pebble",
+      "id": "maxim.photography.digital-sensors.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1475,21 +1518,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.digital-sensors.view",
+          "to": "maxim.photography.digital-sensors.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "photography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.photography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-photography-digital-sensors.json",
-            "module": "photography",
+            "guide": "photography/06-DIGITAL-SENSORS.md",
             "custody": "partial"
           }
         }
@@ -1500,13 +1534,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-photography-digital-sensors.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1660,9 +1695,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.source-corpus.pebble",
+          "to": "maxim.photography.digital-workflow.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "photography",
             "guide": "photography/07-DIGITAL-WORKFLOW.md",
@@ -1694,7 +1729,7 @@
       }
     },
     {
-      "id": "maxim.photography.digital-workflow.pebble",
+      "id": "maxim.photography.digital-workflow.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1704,21 +1739,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.digital-workflow.view",
+          "to": "maxim.photography.digital-workflow.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "photography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.photography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-photography-digital-workflow.json",
-            "module": "photography",
+            "guide": "photography/07-DIGITAL-WORKFLOW.md",
             "custody": "partial"
           }
         }
@@ -1729,13 +1755,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-photography-digital-workflow.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -1889,9 +1916,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.source-corpus.pebble",
+          "to": "maxim.photography.computational-photography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "photography",
             "guide": "photography/08-COMPUTATIONAL-PHOTOGRAPHY.md",
@@ -1923,7 +1950,7 @@
       }
     },
     {
-      "id": "maxim.photography.computational-photography.pebble",
+      "id": "maxim.photography.computational-photography.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -1933,21 +1960,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.computational-photography.view",
+          "to": "maxim.photography.computational-photography.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "photography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.photography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-photography-computational-photography.json",
-            "module": "photography",
+            "guide": "photography/08-COMPUTATIONAL-PHOTOGRAPHY.md",
             "custody": "partial"
           }
         }
@@ -1958,13 +1976,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-photography-computational-photography.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],
@@ -2118,9 +2137,9 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.source-corpus.pebble",
+          "to": "maxim.photography.history-arc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "View over canonical guide source",
           "metadata": {
             "module": "photography",
             "guide": "photography/09-HISTORY-ARC.md",
@@ -2152,7 +2171,7 @@
       }
     },
     {
-      "id": "maxim.photography.history-arc.pebble",
+      "id": "maxim.photography.history-arc.mdport",
       "node_kind": "fletch",
       "shafts": [
         {
@@ -2162,21 +2181,12 @@
       ],
       "edges": [
         {
-          "to": "maxim.photography.history-arc.view",
+          "to": "maxim.photography.history-arc.proof-source",
           "kind": "derived-from",
-          "label": "Guide-level MDCROP view recipe",
+          "label": "Full guide PROOF publication",
           "metadata": {
             "module": "photography",
-            "custody": "partial"
-          }
-        },
-        {
-          "to": "maxim.photography.source-corpus.pebble",
-          "kind": "derived-from",
-          "label": "Guide-level MDCROP view",
-          "metadata": {
-            "view": ".mdcrop/views/maxim-photography-history-arc.json",
-            "module": "photography",
+            "guide": "photography/09-HISTORY-ARC.md",
             "custody": "partial"
           }
         }
@@ -2187,13 +2197,14 @@
         "compression": null,
         "container": null,
         "schema": "mdport.v1",
-        "record_shape": "corpus-slice",
+        "record_shape": "document",
         "preferred_local": ".mdport/packs/maxim-photography-history-arc.mdport.json"
       },
       "tags": [
         "source-corpus",
-        "mdcrop",
-        "pebble",
+        "proof",
+        "mdport",
+        "full-guide",
         "partial-custody",
         "guide"
       ],

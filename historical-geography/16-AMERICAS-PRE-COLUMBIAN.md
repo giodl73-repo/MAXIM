@@ -21,6 +21,8 @@ updated: null
 
 ## The Big Picture
 
+The Inca used the Andean road network, known as the Qhapaq Ñan, for communication, trade, and defense [@historical-geography-source-16].
+
 ```
 AMERICAS — MAJOR CIVILIZATIONS c. 1400 CE:
 

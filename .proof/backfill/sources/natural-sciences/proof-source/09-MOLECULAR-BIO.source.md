@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 09-MOLECULAR-BIO.md or promote .proof/backfill/sources/natural-sciences/proof-source/09-MOLECULAR-BIO.source.md after review"
 proof_original: "09-MOLECULAR-BIO.md"
+proof_repair_command: "proof backfill 09-MOLECULAR-BIO.md --output-source .proof/backfill/sources/natural-sciences/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -32,6 +35,8 @@ updated: null
 ---
 
 ## The Big Picture
+
+Ribosomes translate the sequence of an mRNA into a polypeptide [@ns-os-ribosomes].
 
 ```
               Replication

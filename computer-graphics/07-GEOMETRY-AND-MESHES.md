@@ -53,9 +53,10 @@ tracer.
 
 ## Layer 1: The Triangle Mesh
 
-A mesh is vertices plus connectivity. The minimal modern form is an **indexed mesh**: a
-vertex array (positions + attributes) and an index array (triangles as vertex-index
-triples).
+An indexed triangle mesh stores positions and attributes in a vertex
+array. Each triangle uses three indices into that array, so adjacent
+triangles can share vertices where their attributes agree
+[@pbrtTriangleMeshes, Triangle Mesh Storage].
 
 ```
    VERTEX BUFFER                 INDEX BUFFER

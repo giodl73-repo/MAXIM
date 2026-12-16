@@ -2,7 +2,10 @@
 tags: [backfill]
 ops: [backfill]
 content_tags: [markdown]
+proof_generated_status: generated_candidate
+proof_safe_edit_path: "edit 08-COLOR-AND-PERCEPTION.md or promote .proof/backfill/sources/computer-graphics/proof-source/08-COLOR-AND-PERCEPTION.source.md after review"
 proof_original: "08-COLOR-AND-PERCEPTION.md"
+proof_repair_command: "proof backfill 08-COLOR-AND-PERCEPTION.md --output-source .proof/backfill/sources/computer-graphics/proof-source --literal-first --check-roundtrip"
 ---
 ---
 maxim_schema: maxim.frontmatter.v1
@@ -15,7 +18,7 @@ status: source-custody
 source_custody: partial
 current_path: computer-graphics/08-COLOR-AND-PERCEPTION.md
 canonical_path: computer-graphics/08-COLOR-AND-PERCEPTION.md
-backsource_ids: [proof-backfill:computer-graphics:08-color, git-history:computer-graphics:08-color]
+backsource_ids: [proof-backfill:computer-graphics:08-color-and-perception, git-history:computer-graphics:08-color-and-perception]
 concepts: [color space, gamma, srgb, linear light, hdr, tone mapping, color management]
 root_concepts: [color, perception]
 index_roles: [guide]
@@ -150,6 +153,10 @@ what "out of gamut" means. The full perceptual story is in `colors/02-VISION-PER
 the renderer just needs to know that matching three responses, not spectra, is the whole game.
 
 ## Layer 3: Color Spaces and Gamuts
+
+RGB coordinates describe a color relative to specific primaries and
+a white point. The same triplet can denote different colors in
+different RGB color spaces [@pbrtColor, §4.6.3].
 
 A **color space** is a choice of primaries (which red/green/blue), a white point, and a
 transfer function (gamma curve). Same RGB triple, different space → different physical color.
