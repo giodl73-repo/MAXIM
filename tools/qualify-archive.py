@@ -85,9 +85,9 @@ def main():
     assert not (restored / '.git').exists()
     parity = json.loads((output / 'parity/results/receipt.json').read_bytes()); browser = json.loads((output / 'browser-report.json').read_bytes())
     assert parity['all_exact'] and parity['controls'] == 134 and parity['constructor_controls'] == 7 and parity['boundary_controls'] == 10
-    assert browser['stats']['expected'] == 16 and all(browser['stats'][key] == 0 for key in ['unexpected', 'skipped', 'flaky'])
+    assert browser['stats']['expected'] == 22 and all(browser['stats'][key] == 0 for key in ['unexpected', 'skipped', 'flaky'])
     receipt = dict(source_commit=args.expected_source_head, checked_at=datetime.datetime.now(datetime.timezone.utc).isoformat(), comparison=comparison, parity=parity, browser_stats=browser['stats'], commands=commands, compiled_target=str(target), compiled_cache_reused=bool(args.target_dir), rust_input_before_after_exact=True, python_after=json.loads((output / 'python-after.stdout').read_bytes()), node_prerequisite_version=package['version'], scope='Complete original source restored outside Git; original Rust/Python inputs and a new Python venv/Cargo home restored offline. Full native/site/WASM/index and every published file/manifest match; archived-source browser suite passes. Installed interpreter/pip/toolchain/bindgen/Node/browser prerequisites reused explicitly; Node test package copied from locked installed prerequisite. No default/live or factual certification.')
-    (output / 'receipt.json').write_text(json.dumps(receipt, indent=2)+'\n', encoding='utf-8'); print(json.dumps(dict(qualified=True, source_commit=args.expected_source_head, browser_cases=16, complete_site_byte_exact=True)))
+    (output / 'receipt.json').write_text(json.dumps(receipt, indent=2)+'\n', encoding='utf-8'); print(json.dumps(dict(qualified=True, source_commit=args.expected_source_head, browser_cases=browser['stats']['expected'], complete_site_byte_exact=True)))
 
 
 if __name__ == '__main__':main()
