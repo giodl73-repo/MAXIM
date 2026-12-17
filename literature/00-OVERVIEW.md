@@ -667,3 +667,7 @@ See also [Oral Telling in Patrick Chamoiseau's Texaco](169-ORAL-TELLING-IN-CHAMO
 See also [Comic Persuasion in Machiavelli's Mandragola](170-COMIC-PERSUASION-IN-MANDRAGOLA.md).
 
 See also [Family Idioms in Natalia Ginzburg's Family Lexicon](171-FAMILY-IDIOMS-IN-NATALIA-GINZBURG.md).
+
+See also [Oral Framing in Bécquer's Legends](173-ORAL-FRAMING-IN-BECQUERS-LEGENDS.md).
+
+See also [Household Hierarchy in Rosario Castellanos's Balún Canán](174-HOUSEHOLD-HIERARCHY-IN-BALUN-CANAN.md).
