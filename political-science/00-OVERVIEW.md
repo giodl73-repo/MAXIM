@@ -332,3 +332,5 @@ See also [Compensation in Mixed-Member Elections](COMPENSATION-IN-MIXED-MEMBER-E
 See also [Federalism](FEDERALISM.md).
 
 See also [Unitary states](UNITARY-STATES.md).
+
+See also [Confederations](CONFEDERATIONS.md).

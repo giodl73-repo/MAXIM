@@ -269,3 +269,5 @@ See also [School Textbook Adoption](SCHOOL-TEXTBOOK-ADOPTION.md).
 See also [Adult Education Evening Institutes](ADULT-EDUCATION-EVENING-INSTITUTES.md).
 
 See also [Education systems and pathways](EDUCATION-SYSTEMS-AND-PATHWAYS.md).
+
+See also [Compulsory schooling](COMPULSORY-SCHOOLING.md).

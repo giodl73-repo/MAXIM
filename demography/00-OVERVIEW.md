@@ -210,3 +210,5 @@ TRANSITION:
 See also [Intercensal Population Estimates](16-INTERCENSAL-POPULATION-ESTIMATES.md).
 
 See also [Circular migration](CIRCULAR-MIGRATION.md).
+
+See also [International migration and temporary mobility](INTERNATIONAL-MIGRATION-AND-TEMPORARY-MOBILITY.md).
