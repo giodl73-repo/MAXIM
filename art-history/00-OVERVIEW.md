@@ -452,3 +452,5 @@ See also [Chinese Handscrolls and Narrative Movement](41-CHINESE-HANDSCROLL-VIEW
 See also [Terracotta Portraiture in Ife](42-IFE-TERRACOTTA-PORTRAITURE.md).
 
 See also [Object Grouping in Dutch Still-Life Painting](43-DUTCH-STILL-LIFE-OBJECT-GROUPING.md).
+
+See also [Artists’ Estate Archives](44-ARTIST-ESTATE-ARCHIVES.md).

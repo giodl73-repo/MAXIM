@@ -214,3 +214,5 @@ See also [Dimensional Analysis and Nondimensional Groups](../physics/11-DIMENSIO
 See also [Tolerance Stacks and Assembly Fit](07-TOLERANCE-STACKS-AND-ASSEMBLY-FIT.md).
 
 See also [Vibration Isolation and Resonance](../physics/12-VIBRATION-ISOLATION-AND-RESONANCE.md).
+
+See also [How an Axe Handle Fits Its Head](08-AXE-HANDLE-FIT.md).
