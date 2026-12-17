@@ -116,3 +116,15 @@ The working catalog contains 3,960 unique routes. All 60 delivered slots match t
 - **Reference Integrity Auditor.** Slot 459 distinguishes heat quantity from the temperature and timing needed to put it to use. Slot 460 distinguishes connected pore space from total porosity and grounds that distinction in oil impregnation. In slot 461, distinguish what a panel demonstrates on the wall from the compatibility evidence obtained through materials investigation.
 - **Executable Evidence Auditor.** The last two entries contain conceptual examples without numerical or executable claims. The register check at this checkpoint counted Markdown citation calls. Repeat the rendered backlink, navigation, and search checks on the completed batch.
 - **Learner Advocate.** Introduce slot 461 with two patches that appear similar from a distance and show what a closer inspection of the joint edges, profile, and finish reveals. For the remaining literature and history slots, start from a named passage, record, place, or object before introducing interpretation.
+
+## Batch 05 release review
+
+The working catalog contains 4,000 distinct entries. The five delivery and commissioning registers account for 500 net new routes, preserve every route in the 3,500-entry baseline, and match the full Dewey division budget. The final batch preserves the 3,900-entry catalog and adds exactly the 100 routes in its register.
+
+- **Reader Path Editor.** All 100 final-batch entries have a unique navigation listing and a commissioned inbound article. The commissioning record documents narrower scopes for the repointing mockup, Benin palace relief, Mughal folio, and New Orleans contact sheet. Separate entries on Orsina and Pablos fill slots where the original proposals repeated existing coverage.
+- **Sources and Citations Editor.** The final commissioning register records sources and locators for every slot. Local rendering verified 409 citation backlinks. The two Oceania entries cite the relevant atoll and genealogy accounts, the mine and museum description, and Thio's memorial record.
+- **Reference Integrity Auditor.** The final batch matches the planned Dewey classes and divisions, including its substitutes. The Atafu article distinguishes the archaeological chronology from a later oral account of resettlement. The Thio article attributes the voyage and recruitment evidence to a particular group and date.
+- **Executable Evidence Auditor.** The final Oceania entries contain no runnable examples. The delivery-to-catalog and citation rendering checks passed locally. The release workflow covers the complete built directory, Explore, native and WASM search parity, and browser behavior.
+- **Learner Advocate.** The Atafu article starts with a family whose movements link the three atolls. The Thio article starts with places readers can distinguish on the ground: a mine, administrative offices, and a memorial. Both link to an existing entry that provides a related regional case.
+
+Public acceptance follows production deployment.
