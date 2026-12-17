@@ -21,3 +21,7 @@ A study of logistics between Susa and Persepolis uses terrain and historical evi
 ## Connect movement to administration
 
 To compare two centers, identify the institutions attested at each and the kind of traffic each source describes. A documented court journey can show how royal travel was supported. An account of local exchange would illuminate other uses of the network, even where the lines on a map coincide. [@r35IranicaEmpire] [@r35SusaRoad]
+
+See also [Travel Rations on Achaemenid Roads](TRAVEL-RATIONS-ON-ACHAEMENID-ROADS.md).
+
+See also [Begram Storerooms and Kushan Exchange](BEGRAM-STOREROOMS-AND-KUSHAN-EXCHANGE.md).
