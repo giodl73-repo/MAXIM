@@ -47,3 +47,5 @@ Use the boundary map and admissions rules for the relevant year and grade. Compa
 
 - [Education Equity](08-EQUITY.md) discusses how institutional rules affect educational opportunity.
 - [Internal Migration and Usual Residence Rules](../demography/13-INTERNAL-MIGRATION-USUAL-RESIDENCE.md) explains how addresses are assigned and compared in population statistics.
+
+See also [School District Consolidation and Access](21-DISTRICT-CONSOLIDATION-SCHOOL-ACCESS.md).

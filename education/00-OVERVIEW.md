@@ -245,3 +245,5 @@ What gets measured gets managed. High-stakes standardized testing creates incent
 - [Apprenticeship Systems and Qualifications](11-APPRENTICESHIP-SYSTEMS-QUALIFICATIONS.md)
 
 See also [Teacher Induction and Mentorship](19-TEACHER-INDUCTION-MENTORSHIP.md).
+
+See also [Prior Learning Assessment in Higher Education](20-PRIOR-LEARNING-ASSESSMENT.md).

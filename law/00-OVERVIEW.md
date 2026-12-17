@@ -339,3 +339,7 @@ See also [Collective Bargaining](08-COLLECTIVE-BARGAINING.md).
 See also [Traditional Laws and Customs in the Yorta Yorta Native Title Decision](09-NATIVE-TITLE-EVIDENCE-YORTA-YORTA.md).
 
 See also [Class Actions and Collective Redress](10-CLASS-ACTIONS-COLLECTIVE-REDRESS.md).
+
+See also [Court Interpreters and Procedural Access](11-COURT-INTERPRETERS-PROCEDURAL-ACCESS.md).
+
+See also [Precedent Across Scottish and English Appeals](12-PRECEDENT-ACROSS-SCOTLAND-ENGLAND.md).

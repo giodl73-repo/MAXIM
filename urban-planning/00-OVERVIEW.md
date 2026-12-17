@@ -590,3 +590,5 @@ The boulevards had multiple functions: military (troop movement, cannot be barri
 See also [Land Value Capture and Transit Finance](12-LAND-VALUE-CAPTURE-TRANSIT.md).
 
 See also [Cemetery Landscape Design](13-CEMETERY-LANDSCAPE-DESIGN.md).
+
+See also [Community Land Trusts and Stewardship](14-COMMUNITY-LAND-TRUST-STEWARDSHIP.md).
