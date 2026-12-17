@@ -707,3 +707,5 @@ See also [Restoration Comedy and Marriage Settlements](RESTORATION-COMEDY-AND-MA
 See also [Molière and the Stage Household](MOLIERE-AND-THE-STAGE-HOUSEHOLD.md).
 
 See also [Petrarch’s Canzoniere and Sequence](PETRARCHS-CANZONIERE-AND-SEQUENCE.md).
+
+See also [Homeric Similes and Everyday Labor](HOMERIC-SIMILES-AND-EVERYDAY-LABOR.md).
