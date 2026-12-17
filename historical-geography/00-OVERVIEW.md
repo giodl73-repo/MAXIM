@@ -400,3 +400,17 @@ See also [The Deccan Sultanates and Fortress Capitals](107-DECCAN-FORTRESS-CAPIT
 See also [Konbaung Rule and Frontier Administration](108-KONBAUNG-FRONTIER-ADMINISTRATION.md).
 
 See also [Medieval Mali and Its Regional Centers](109-MEDIEVAL-MALI-REGIONAL-CENTERS.md).
+
+See also [The Sokoto Caliphate and Its Emirates](110-SOKOTO-CALIPHATE-EMIRATES.md).
+
+See also [Zambezi Prazos and Local Power](111-ZAMBEZI-PRAZOS.md).
+
+See also [The Spanish Mission System in Alta California](112-ALTA-CALIFORNIA-MISSION-SYSTEM.md).
+
+See also [Great Plains Homesteading and Land Offices](113-GREAT-PLAINS-HOMESTEAD-LAND-OFFICES.md).
+
+See also [Inca Imperial Provinces and Administrative Centers](114-INCA-PROVINCES-ADMINISTRATIVE-CENTERS.md).
+
+See also [Provincial Government in the Empire of Brazil](115-EMPIRE-BRAZIL-PROVINCIAL-GOVERNMENT.md).
+
+See also [The Hawaiian Kingdom and District Administration](116-HAWAIIAN-KINGDOM-DISTRICTS.md).
