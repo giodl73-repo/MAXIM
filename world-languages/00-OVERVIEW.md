@@ -618,3 +618,5 @@ See also [Akan Tone and Grammatical Marking](AKAN-TONE-AND-GRAMMATICAL-MARKING.m
 See also [Chickasaw Language Immersion and Reclamation](CHICKASAW-LANGUAGE-IMMERSION-AND-RECLAMATION.md).
 
 See also [CHamoru in Public Signage](CHAMORU-IN-PUBLIC-SIGNAGE.md).
+
+See also [Clause-Final Particles in Conversational Japanese](CLAUSE-FINAL-PARTICLES-IN-CONVERSATIONAL-JAPANESE.md).
