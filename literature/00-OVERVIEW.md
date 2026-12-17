@@ -671,3 +671,7 @@ See also [Family Idioms in Natalia Ginzburg's Family Lexicon](171-FAMILY-IDIOMS-
 See also [Oral Framing in Bécquer's Legends](173-ORAL-FRAMING-IN-BECQUERS-LEGENDS.md).
 
 See also [Household Hierarchy in Rosario Castellanos's Balún Canán](174-HOUSEHOLD-HIERARCHY-IN-BALUN-CANAN.md).
+
+See also [Historical Speeches in Sallust's War with Catiline](175-SALLUST-AND-HISTORICAL-SPEECHES.md).
+
+See also [Pliny's Letters as a Curated Collection](176-PLINYS-LETTERS-AS-A-CURATED-COLLECTION.md).
