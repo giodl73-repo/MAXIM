@@ -43,3 +43,7 @@ For another comparison of evidence about a Celtic language, see [Irish Dialects 
 - Identify the population, age range, and reporting method.
 - Keep measures of ability, provision, and use distinct.
 - Use evidence about exposure and timing to assess how children acquired Welsh.
+
+## Further reading in MAXIM
+
+- [Sámi Languages and Cross-Border Education](29-SAMI-LANGUAGES-CROSS-BORDER-EDUCATION.md)

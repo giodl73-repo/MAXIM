@@ -56,3 +56,7 @@ See also [the art history overview](00-OVERVIEW.md).
 - To identify relief printing, ask where the ink sat on the matrix.
 - To explain color boundaries, look at registration and printing order.
 - To compare copies, record the visible features of each impression.
+
+## Further reading in MAXIM
+
+- [Artist Books and Sequence](26-ARTIST-BOOKS-AND-SEQUENCE.md)

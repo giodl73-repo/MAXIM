@@ -84,3 +84,11 @@ Other Indonesian regions had their own organizations and histories.
 See also [Sufism and Devotional Orders](18-SUFISM-DEVOTIONAL-ORDERS.md).
 
 See also [Study and Transmission of Religious Texts](24-RELIGIOUS-TEXTS-TRANSMISSION.md).
+
+## Further reading in MAXIM
+
+- [Sunni Schools of Jurisprudence and Teaching Lineages](45-SUNNI-JURISPRUDENCE-TEACHING-LINEAGES.md)
+- [Twelver Shi‘i Authority and the Hawza](46-TWELVER-SHII-AUTHORITY-HAWZA.md)
+- [Ismaili Traditions and Community Institutions](47-ISMAILI-TRADITIONS-COMMUNITY-INSTITUTIONS.md)
+- [Ibadi Traditions in Oman and North Africa](48-IBADI-TRADITIONS-OMAN-NORTH-AFRICA.md)
+- [Mosque Sermons and Congregational Authority](50-MOSQUE-SERMONS-CONGREGATIONAL-AUTHORITY.md)

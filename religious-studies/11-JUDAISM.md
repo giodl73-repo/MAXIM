@@ -86,3 +86,8 @@ In a separate comparison, ask how Reform, Conservative, and Orthodox institution
 | What does a community do today? | Its local history, institutions, and firsthand descriptions |
 
 See also [Religious Calendars and Observance](21-RELIGIOUS-CALENDARS.md).
+
+## Further reading in MAXIM
+
+- [Rabbinic Commentary and the Printed Talmud Page](40-RABBINIC-COMMENTARY-PRINTED-TALMUD.md)
+- [Sephardi Liturgical Traditions After Iberia](41-SEPHARDI-LITURGICAL-TRADITIONS-AFTER-IBERIA.md)

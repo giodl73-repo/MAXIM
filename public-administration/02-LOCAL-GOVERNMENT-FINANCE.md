@@ -64,3 +64,8 @@ See also [Public Utilities and Tariff Setting](07-PUBLIC-UTILITY-TARIFFS.md).
 - [Municipal Boundary Changes and Service Districts](08-MUNICIPAL-BOUNDARY-CHANGES.md)
 - [Participatory Budgeting and Project Selection](09-PARTICIPATORY-BUDGETING.md)
 - [Federal Grants and Intergovernmental Bargaining](16-FEDERAL-GRANTS-BARGAINING.md)
+
+## Further reading in MAXIM
+
+- [Port Authorities and Terminal Governance](23-PORT-AUTHORITIES-TERMINAL-GOVERNANCE.md)
+- [Postal Networks as Universal Services](25-POSTAL-NETWORKS-UNIVERSAL-SERVICES.md)

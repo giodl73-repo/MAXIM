@@ -24,3 +24,17 @@ Philosophy and psychology, religion, language, and literature account for
 three smallest classes by entry count. Class totals measure breadth at
 the class level. The division catalog and article scopes supply the
 detail needed to judge which individual gaps still need work.
+
+The full local build matched all 2,715 Dewey paths to rendered article
+routes. Its audit found inline citations, directory links, MkDocs search
+coverage, and Explore coverage for all 2,715 articles. The Explore index
+contained 46,247 page and section records. Source-corpus validation passed
+for the 15 modules represented in the first 98 additions in the working
+checkout. The release branch and public deployment are checked separately.
+
+PR #11 merged as `1231d111bed1fa2804d541f5eaaebeb7ba6ec2a0`.
+[Production Pages run 49935550498](https://github.com/giodl73-repo/MAXIM/actions/runs/49935550498)
+passed both build and deployment. Its audit counted 2,715 cited articles in
+the directory, MkDocs search, and Explore. The public build manifest returned
+the merged commit, and the new Java Sea article returned HTTP 200 with its
+expected title and rendered references.

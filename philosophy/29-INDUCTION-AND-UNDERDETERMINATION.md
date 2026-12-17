@@ -1,0 +1,39 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:philosophy:induction-and-underdetermination
+kind: guide
+module: philosophy
+section: philosophy
+title: "Induction and Underdetermination"
+status: in-review
+source_custody: partial
+current_path: philosophy/29-INDUCTION-AND-UNDERDETERMINATION.md
+canonical_path: philosophy/29-INDUCTION-AND-UNDERDETERMINATION.md
+---
+# 29 — Induction and Underdetermination
+
+## The Big Picture
+
+```
+Observed cases -> projection beyond the sample
+       |
+       +-------> compare explanations of the same data
+```
+
+Induction extends conclusions beyond what has been observed. Underdetermination arises when the available evidence supports more than one account of the observations. Hume's problem asks what justifies the move from observed to unobserved cases. The problem of underdetermination asks how evidence bears on a choice among competing theories. [@r3SepInduction] [@r3SepUnderdetermination]
+
+| Question | What is being assessed |
+| --- | --- |
+| Can the pattern be projected? | The inference from observed cases to new cases |
+| Can the evidence distinguish the accounts? | The support for each explanation or model |
+| Would another observation help? | Whether the competing accounts make different predictions |
+
+## Two rules for one sequence
+
+Suppose the observed values are 2, 4, 6, and 8. The rule “add two each time” predicts 10 next. Another rule that adds two for the first four terms and then adds three predicts 11. Both fit the observed values. Having a reason to favor the simpler rule would concern the choice between projections. The observations themselves leave the next value open. [@r3SepInduction] [@r3SepUnderdetermination]
+
+If a new value can be observed, 10 and 11 would distinguish these two rules. This illustrates underdetermination by the evidence available so far. A stronger case would require accounts that agree on every possible observation in the proposed domain. That would give additional data a different role in deciding between them. [@r3SepUnderdetermination, discussion of contrastive underdetermination]
+
+See also [philosophy of science](06-PHILOSOPHY-OF-SCIENCE.md).
+
+[The sorites paradox and vagueness](32-SORITES-PARADOX-VAGUENESS.md) examines a different use of induction in arguments about borderline cases.

@@ -36,3 +36,8 @@ In the eighth canto of *Raghuvaṃśa*, Aja laments the sudden death of Indumat�
 A translation can preserve what happened while making different choices about meter, repetition, and word order. Record the work and canto when comparing versions. Add a verse number when the edition supplies one, so a reader can find the passage even when translations paginate it differently. [@r3RaghuBCU]
 
 See also [poetry in translation and reception](31-TRANSLATION-RECEPTION-POETRY.md).
+
+## Further reading in MAXIM
+
+- [Prakrit Drama and Multilingual Stage Speech](47-PRAKRIT-DRAMA-MULTILINGUAL-STAGE-SPEECH.md)
+- [Classical Tamil Sangam Poetry](48-CLASSICAL-TAMIL-SANGAM-POETRY.md)

@@ -51,3 +51,7 @@ See also [prehistoric and ancient art](01-PREHISTORIC-ANCIENT.md).
 - Identify the object and read the inscription in its stated role.
 - Give the recurring details behind a stylistic comparison.
 - Keep maker attribution and archaeological find history distinct.
+
+## Further reading in MAXIM
+
+- [Indigenous North American Basketry and Museum Attribution](25-INDIGENOUS-BASKETRY-MUSEUM-ATTRIBUTION.md)

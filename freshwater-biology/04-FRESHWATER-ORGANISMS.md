@@ -366,3 +366,7 @@ Diatom blooms deplete dissolved silica (DSi) from the water. Reduced Si availabi
 
 **Amphibian metamorphosis requires specific triggers.**
 Tadpole-to-frog metamorphosis is mediated by thyroid hormones. Environmental endocrine disruptors (atrazine, tributyltin, estrogenic compounds) interfere with metamorphosis timing and sex determination. Intersex frogs from atrazine exposure were documented at agricultural runoff concentrations.
+
+## Further reading in MAXIM
+
+- [Freshwater Mussel Life Histories](10-FRESHWATER-MUSSEL-LIFE-HISTORIES.md)

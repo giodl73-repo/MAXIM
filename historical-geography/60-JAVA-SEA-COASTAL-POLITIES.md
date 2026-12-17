@@ -34,3 +34,8 @@ The Java Sea connected the north coast of Java with shipping routes through the 
 The historian Kenneth R. Hall describes port fees as one source of revenue for the Majapahit court. Research on Demak emphasizes its use of north coast emporia and trading relationships extending to Malacca and Maluku. Together the cases show how an inland court and a polity centered on the coast could both draw power from ports. A trade connection can reach beyond the territory a court administers, so a route map and a map of political authority answer different questions. [@r3JavaHall, chapter 9] [@r3DemakTrade]
 
 See also [Cape Town and the Indian Ocean dispersal routes](53-CAPE-TOWN-INDIAN-OCEAN-DISPERSAL.md) for another example of the difference between a port and the wider networks that passed through it.
+
+## Further reading in MAXIM
+
+- [Ryukyu Island Ports and Tributary Exchange](61-RYUKYU-PORTS-TRIBUTARY-EXCHANGE.md)
+- [The Malacca Strait's Orang Laut Communities](66-MALACCA-STRAIT-ORANG-LAUT.md)

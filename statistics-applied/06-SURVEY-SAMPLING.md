@@ -65,3 +65,7 @@ See also [Disability and Labor-Force Measurement](09-DISABILITY-LABOR-FORCE-MEAS
 See also [How Inflation Indices Are Built](10-HOW-INFLATION-INDICES-ARE-BUILT.md).
 
 See also [Longitudinal Surveys and Panel Attrition](11-LONGITUDINAL-SURVEYS-ATTRITION.md).
+
+## Further reading in MAXIM
+
+- [Household Wealth Surveys and Top-Tail Coverage](13-HOUSEHOLD-WEALTH-TOP-TAIL.md)

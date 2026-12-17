@@ -498,3 +498,7 @@ RELATION TO FOL:
 **Modal logic S4 ≠ S5:** S5 collapses the accessibility relation to an equivalence relation — all worlds see all other worlds. S4 only has transitivity + reflexivity. S5 is the right system for absolute metaphysical necessity; S4 is right for provability. Using the wrong system leads to wrong conclusions about what's necessarily necessary.
 
 See also [Philosophy of Mathematical Proof](11-PHILOSOPHY-MATHEMATICAL-PROOF.md).
+
+## Further reading in MAXIM
+
+- [Necessary and Sufficient Conditions in Argument](33-NECESSARY-SUFFICIENT-CONDITIONS.md)

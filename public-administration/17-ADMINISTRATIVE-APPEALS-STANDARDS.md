@@ -43,3 +43,7 @@ For questions about who can bring a case and how civil court procedures affect a
 - Name the initial decision, reviewer, and governing rule.
 - Identify whether the issue concerns fact, law, procedure, or evidence outside the record.
 - Locate the provision that authorizes intervention and any remedy.
+
+## Further reading in MAXIM
+
+- [Public Program Take-Up and Administrative Burden](27-PROGRAM-TAKE-UP-ADMINISTRATIVE-BURDEN.md)

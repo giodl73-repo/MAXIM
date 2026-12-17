@@ -119,3 +119,7 @@ historical context.
 - [Nāgārjuna on Dependence and Emptiness](23-NAGARJUNA-DEPENDENCE-EMPTINESS.md)
 - [Zhuangzi on Perspective and Skill](24-ZHUANGZI-PERSPECTIVE-AND-SKILL.md)
 - [Xunzi on Ritual and Human Nature](25-XUNZI-RITUAL-HUMAN-NATURE.md)
+
+## Further reading in MAXIM
+
+- [Akan Accounts of Personhood and Community](27-AKAN-PERSONHOOD-AND-COMMUNITY.md)

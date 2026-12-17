@@ -450,3 +450,8 @@ COMMON POOL RESOURCES (TRAGEDY OF THE COMMONS):
 | Aggregate demand, inflation, and growth | [Macroeconomics](04-MACROECONOMICS.md) |
 | Applied finance consequences of risk and information | [Finance](../finance/00-OVERVIEW.md) |
 | Behavioral deviations from rational-agent assumptions | [Behavioral Economics](../behavioral-economics/00-OVERVIEW.md) |
+
+## Further reading in MAXIM
+
+- [Competition Policy and Market Definition](12-COMPETITION-POLICY-MARKET-DEFINITION.md)
+- [Tax Incidence and the Payroll Tax](15-TAX-INCIDENCE-PAYROLL-TAX.md)

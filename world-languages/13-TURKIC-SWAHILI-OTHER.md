@@ -794,3 +794,7 @@ Polish "r" (trilled [r]) vs "rz" ([ʒ] = voiced retroflex fricative).
 "Rz" sounds like the "s" in "measure". Polish also has "ż" with the same
 sound [ʒ]. Historical rz was a trilled r + zh; now merged with ż.
 Polish phonology has more consonant contrasts than Russian.
+
+## Further reading in MAXIM
+
+- [Polish Case and Aspect in Use](31-POLISH-CASE-ASPECT-IN-USE.md)
