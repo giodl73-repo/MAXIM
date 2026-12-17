@@ -50,3 +50,9 @@ The division budget and five-batch schedule are ready for commissioning. This re
 Before commissioning the remaining slots, search existing titles and article text for the proposed topic and its controlling source. If an entry already answers the reader's question, deepen that entry or select a distinct topic in the budgeted division.
 
 Slot 11 now covers serial position in free recall within division 150. The overlapping draft and its duplicate bibliography record were removed. Slot 12 now names the outcomes Gross measured. The 15 delivered articles rendered with 62 citation backlinks and unique navigation entries after these changes.
+
+### First release follow-up
+
+- Slots 1, 5, and 12 now reuse existing bibliography IDs for entries with identical source URLs. The social ontology and intergenerational justice pairs point to different versions of their sources, and the cited versions remain identified separately.
+- Slot 15 now links its account of possession and use to Jaquot Martin’s 1434 inventory in Dijon, with a locator in the published discussion.
+- The delivery register and catalog contain all 100 planned slots, with matching Dewey divisions and verified source links from their commissioned inbound articles. This puts the provisional catalog at 3,600 entries. Full rendered and deployment checks remain part of release acceptance.

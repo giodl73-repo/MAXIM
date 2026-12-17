@@ -6,7 +6,7 @@ A union list of serials shows which libraries hold issues of a journal, newspape
 
 A title record identifies the publication, while a local holdings record describes the pieces available at an institution. Holdings can be expressed with enumeration, such as volume and issue numbers, and chronology, such as years and months. The two help identify a piece when dates and numbering do not line up neatly. MARC 21 provides fields for structured enumeration and chronology as well as textual holdings statements. [@r40MARCEnumeration] [@r40MARCHoldings]
 
-A continuing publication can change its title or numbering. When an issue falls near a change, first identify the title and numbering that applied when it appeared. Then compare that issue with the relevant institution's holdings and any stated gaps. This makes a union list useful for locating a copy or deciding where to request one through interlibrary loan. [@r40MARCGuide]
+A continuing publication can change its title or numbering. When an issue falls near a change, first identify the title and numbering that applied when it appeared. Then compare that issue with the relevant institution's holdings and any stated gaps. This makes a union list useful for locating a copy or deciding where to request one through interlibrary loan. [@lis-loc-marc]
 
 ## See also
 
