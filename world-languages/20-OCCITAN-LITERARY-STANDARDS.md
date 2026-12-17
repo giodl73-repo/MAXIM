@@ -43,3 +43,5 @@ See also [Galician writing and language policy](19-GALICIAN-WRITING-LANGUAGE-POL
 ## Further reading in MAXIM
 
 - [Icelandic Language Planning and Terminology](27-ICELANDIC-LANGUAGE-PLANNING-TERMINOLOGY.md)
+
+See also [Corsican in Bilingual Education](CORSICAN-IN-BILINGUAL-EDUCATION.md).
