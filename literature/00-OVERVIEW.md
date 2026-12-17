@@ -587,3 +587,15 @@ See also [Messenger Speeches in Greek Tragedy](137-GREEK-TRAGEDY-MESSENGER-SPEEC
 See also [Japanese Haibun and Travel Diaries](138-JAPANESE-HAIBUN-TRAVEL.md).
 
 See also [Nahuatl Prose in the Annals of Tlatelolco](139-ANNALS-TLATELOLCO-NAHUATL-PROSE.md).
+
+See also [Parallel Texts in Bilingual Poetry Editions](140-BILINGUAL-POETRY-EDITIONS.md).
+
+See also [Editorial Mediation in Black Elk Speaks](141-BLACK-ELK-AUTOBIOGRAPHY-EDITING.md).
+
+See also [Domestic Space in A Raisin in the Sun](142-RAISIN-IN-THE-SUN-DOMESTIC-SPACE.md).
+
+See also [Eighteenth-Century British Periodical Essays](143-BRITISH-PERIODICAL-ESSAYS.md).
+
+See also [Divided Narration in Wide Sargasso Sea](144-WIDE-SARGASSO-SEA-DIVIDED-NARRATION.md).
+
+See also [Montage in Weimar-Era Urban Fiction](145-WEIMAR-URBAN-NOVELS.md).
