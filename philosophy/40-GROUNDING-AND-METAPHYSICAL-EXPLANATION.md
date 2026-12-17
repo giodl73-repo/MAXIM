@@ -25,3 +25,5 @@ A grounding claim also goes beyond noticing that facts occur together. To evalua
 Some accounts treat grounding as a relation of determination that underpins a metaphysical explanation. Others use the term for the explanatory connection itself. Philosophers also dispute which cases should be understood in grounding terms and which general principles the relation obeys. When reading an argument, identify the facts it connects, the direction of explanation, and whether the author is claiming full or partial ground. These details make it possible to compare proposals even when their accounts of grounding differ. [@r35Grounding]
 
 See also [metaphysics](03-METAPHYSICS.md) and [philosophy of causation](13-PHILOSOPHY-OF-CAUSATION.md).
+
+See also [Persistence and Temporal Parts](47-PERSISTENCE-TEMPORAL-PARTS.md).

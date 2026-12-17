@@ -27,3 +27,5 @@ In a typical experiment, the observer fixates a central mark, sees a peripheral 
 The isolated-target comparison separates crowding from a simple loss of acuity. Both can make peripheral reading difficult, but an acuity limit would already impair the isolated letter. In clutter, observers may report a nearby letter instead of the target, or report a feature influenced by both. Such errors have motivated accounts in which features are pooled or selected imperfectly. Different tasks and stimuli can favor different explanations. [@r35Crowding]
 
 See also [perception](01-PERCEPTION.md) and [perceptual constancy across viewpoints](19-PERCEPTUAL-CONSTANCY-VIEWPOINTS.md).
+
+See also [Predictive Cues in Visual Search](22-PREDICTIVE-CUES-VISUAL-SEARCH.md).

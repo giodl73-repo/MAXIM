@@ -63,3 +63,5 @@ See also [Eyewitness Memory](11-EYEWITNESS-MEMORY.md).
 See also [Psychology of Time Perception](12-TIME-PERCEPTION.md).
 
 See also [Psychology of Language Processing](13-PSYCHOLOGY-LANGUAGE-PROCESSING.md).
+
+See also [Measurement Invariance Across Groups](28-MEASUREMENT-INVARIANCE-GROUPS.md).

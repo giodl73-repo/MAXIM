@@ -28,3 +28,5 @@ A logic is monotonic if adding premises preserves every conclusion already deriv
 Outside simple examples, two defaults can support incompatible conclusions. Some systems use priority, such as preferring an applicable rule for a narrower class. Others consider more than one admissible set of conclusions. A skeptical treatment accepts only conclusions that hold across the alternatives. A credulous treatment can accept a conclusion that holds in at least one admissible alternative. The choice matters when evidence leaves the conflict unresolved. [@r35Nonmonotonic]
 
 See also [logic](01-LOGIC.md) and [induction and underdetermination](29-INDUCTION-AND-UNDERDETERMINATION.md).
+
+See also [Free Logic and Empty Names](50-FREE-LOGIC-EMPTY-NAMES.md).

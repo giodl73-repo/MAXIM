@@ -25,3 +25,5 @@ An externalist theory can allow factors beyond that situation to affect justific
 The example creates a tension between the equal evidence available to the two observers and their unequal prospects of getting the truth through these instruments. A useful comparison asks whether the theory is assessing the reasons each observer can offer, the truth-conduciveness of their belief formation, or a notion meant to capture both. It also checks whether a theory of justified belief is being extended to knowledge without argument. [@r35Justification]
 
 See also [virtue epistemology](31-VIRTUE-EPISTEMOLOGY-INTELLECTUAL-CHARACTER.md).
+
+See also [Contextualism About Knowledge](48-CONTEXTUALISM-ABOUT-KNOWLEDGE.md).
