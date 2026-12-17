@@ -1,0 +1,78 @@
+# Road to 5,000
+
+The baseline is the [published 4,000-entry Dewey catalog](../road-to-4000/DEWEY-ENTRIES.tsv) at commit `99ecd60d9405a5e64590b5b36441f98ddecca1f9`. Add 1,000 distinct encyclopedia entries in five releases of 200. Use the Dewey class to budget space and the reader's question to determine the scope of an entry.
+
+The [slot map](SLOTS.tsv) allocates all 1,000 positions across 40 subject clusters. A reserved slot identifies an area and level of coverage. Commissioning gives that slot a distinct question, an article scope, and evidence. The [coverage review](COVERAGE-REVIEW.tsv) begins that work against existing articles.
+
+## Coverage and release budget
+
+| Dewey | At 4,000 | Add | Per release | At 5,000 |
+| --- | ---: | ---: | ---: | ---: |
+| 000 | 523 | 35 | 7 | 558 |
+| 100 | 262 | 115 | 23 | 377 |
+| 200 | 204 | 105 | 21 | 309 |
+| 300 | 421 | 125 | 25 | 546 |
+| 400 | 221 | 95 | 19 | 316 |
+| 500 | 606 | 85 | 17 | 691 |
+| 600 | 674 | 65 | 13 | 739 |
+| 700 | 381 | 95 | 19 | 476 |
+| 800 | 277 | 150 | 30 | 427 |
+| 900 | 431 | 130 | 26 | 561 |
+| Total | 4,000 | 1,000 | 200 | 5,000 |
+
+Release at 4,200, 4,400, 4,600, 4,800, and 5,000. Each release reserves 130 foundational entries, 50 major branches, and 20 focused cases. The four priority classes (100, 200, 400, 800) gain 465 entries and rise from 24.1% to 28.6% of the catalog under the proposed allocation.
+
+| Dewey | Cluster | Slots |
+| --- | --- | ---: |
+| 000 | Research discovery and bibliographies | 9 |
+| 000 | Libraries and archives | 9 |
+| 000 | Journalism and public information | 9 |
+| 000 | Information organization | 8 |
+| 100 | Knowledge, logic, and mind | 29 |
+| 100 | Ethics and philosophical traditions | 29 |
+| 100 | Development, personality, and social psychology | 29 |
+| 100 | Memory, learning, and psychological evidence | 28 |
+| 200 | Comparative religion and lived practice | 27 |
+| 200 | Judaism, Christianity, and Islam | 26 |
+| 200 | South and East Asian religious traditions | 26 |
+| 200 | Indigenous and diasporic traditions | 26 |
+| 300 | Government, citizenship, and law | 32 |
+| 300 | Economics, work, and institutions | 31 |
+| 300 | Education, welfare, and inequality | 31 |
+| 300 | Migration, households, and communities | 31 |
+| 400 | Sounds, grammar, and meaning | 24 |
+| 400 | Language families and historical change | 24 |
+| 400 | Writing, standardization, and language contact | 24 |
+| 400 | Major languages and registers | 23 |
+| 500 | Mathematical and statistical concepts | 22 |
+| 500 | Matter, energy, and the universe | 21 |
+| 500 | Earth, climate, and oceans | 21 |
+| 500 | Evolution, organisms, and ecology | 21 |
+| 600 | Public health and health systems | 17 |
+| 600 | Food, agriculture, and land use | 16 |
+| 600 | Energy, buildings, and infrastructure | 16 |
+| 600 | Materials and manufacturing | 16 |
+| 700 | Visual art and architecture | 24 |
+| 700 | Music, dance, and theatre | 24 |
+| 700 | Film, photography, and design | 24 |
+| 700 | Sports, games, and crafts | 23 |
+| 800 | Genres, periods, and literary forms | 38 |
+| 800 | Literatures of Europe and the Americas | 38 |
+| 800 | Literatures of Africa and the Middle East | 37 |
+| 800 | Literatures of Asia and Oceania | 37 |
+| 900 | Physical and human geography | 33 |
+| 900 | Africa, Europe, and the Mediterranean | 33 |
+| 900 | Asia and Oceania | 32 |
+| 900 | The Americas and connected histories | 32 |
+
+## Apply the five roles
+
+1. **Reader Path Editor.** Search existing titles, aliases, and article text for the reader question. Record the closest route and the scope that already exists. Use **add**, **deepen**, or **improve discovery**. Only additions consume slots. Give each new article an inbound link from an existing related entry. For a focused case, check that readers can already reach an appropriate overview.
+2. **Sources and Citations Editor.** Name an authoritative overview for a foundational synthesis and identify sources for consequential claims. For a focused case, name the passage, record, object, or dataset and its locator. Reuse matching bibliography records and record the edition or version where it affects the reading.
+3. **Reference Integrity Auditor.** Compare the claimed scope with the underlying evidence, including important exceptions, historical boundaries, and disputed interpretations. Assign a provisional three-digit Dewey division from the article's main subject at commissioning. Record the reasoning when it could reasonably fit multiple divisions.
+4. **Executable Evidence Auditor.** Reproduce worked results or procedure examples where present and keep the relevant inputs, versions, units, and observed result with the review. Run the full directory, Explore, search, citation, and backlink checks for each release. Repeat live acceptance against the deployed source commit.
+5. **Learner Advocate.** Review the opening against the ordinary reader question. Name the subject and explain the main distinction before relying on terminology. Use a concrete example if it helps the reader understand the distinction.
+
+## Commission the 4,200 release
+
+For each candidate, record the cluster and proposed division, reader question, proposed scope, closest article and disposition, planned inbound route, and controlling source with a locator. Keep deepen and discovery work in the coverage review alongside the net-new slots. Fill any slot whose candidate overlaps an existing answer with a different question from the cluster. Confirm the class budget and all 200 scopes before treating the first batch as commissioned. Review the released batch before commissioning the next 200.
