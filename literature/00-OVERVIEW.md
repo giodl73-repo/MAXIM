@@ -611,3 +611,11 @@ See also [Italian Resistance Literature and Testimony](149-ITALIAN-RESISTANCE-LI
 See also [Urban Observation in the Mexican Crónica](150-MEXICAN-CRONICA-URBAN-OBSERVATION.md).
 
 See also [Angolan Poetry and Anticolonial Publishing](151-ANGOLAN-POETRY-ANTICOLONIAL-PUBLISHING.md).
+
+See also [The Underworld in Book Six of the Aeneid](152-AENEID-UNDERWORLD.md).
+
+See also [Choral Perspective in Euripides’ Medea](153-MEDEA-CHORAL-PERSPECTIVE.md).
+
+See also [Korean Pansori and Printed Fiction](154-PANSORI-PRINTED-FICTION.md).
+
+See also [Malay Hikayat and Manuscript Circulation](155-MALAY-HIKAYAT-MANUSCRIPTS.md).

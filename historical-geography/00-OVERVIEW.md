@@ -448,3 +448,7 @@ See also [New Granada and Regional Jurisdictions](150-NEW-GRANADA-REGIONAL-JURIS
 See also [Patagonian Frontier Settlement in Magallanes](151-MAGALLANES-FRONTIER-SETTLEMENT.md).
 
 See also [Māori Land Court and Settlement Records](152-MAORI-LAND-COURT-RECORDS.md).
+
+See also [North Sea Fishing Grounds and Coastal Ports](153-NORTH-SEA-FISHING-PORTS.md).
+
+See also [North American Portages and Inland Navigation](154-NORTH-AMERICAN-PORTAGES.md).
