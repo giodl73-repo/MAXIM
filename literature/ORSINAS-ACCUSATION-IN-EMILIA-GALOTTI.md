@@ -11,3 +11,5 @@ The audience can also compare what the characters know. Emilia earlier reports t
 ## See also
 
 - [Reading Nathan the Wise Through the Ring Parable](115-NATHAN-WISE-RING-PARABLE.md)
+
+See also [Fragmented Speech in Malina](FRAGMENTED-SPEECH-IN-MALINA.md).
