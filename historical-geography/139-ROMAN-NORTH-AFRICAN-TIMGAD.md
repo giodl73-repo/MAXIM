@@ -11,3 +11,5 @@ The archaeological plan shows where inhabitants could move and gather. Instituti
 ## See also
 
 - [historical geography](00-OVERVIEW.md)
+
+See also [Roman Gold Mining at Las Médulas](ROMAN-GOLD-MINING-AT-LAS-MEDULAS.md).

@@ -25,3 +25,5 @@ Individual forts differed in scale and position. Studying more than one makes it
 See also [Old Kingdom Egypt and provincial administration](104-OLD-KINGDOM-EGYPT-PROVINCIAL-ADMIN.md).
 
 See also [Buhen Through Fortress Plans and Excavations](172-BUHEN-FORTRESS-PLANS-AND-EXCAVATIONS.md).
+
+See also [Urartian Fortress Settlements at Erebuni and Teishebaini](URARTIAN-FORTRESS-SETTLEMENTS.md).
