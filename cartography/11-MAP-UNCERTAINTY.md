@@ -86,3 +86,5 @@ not establish that two different districts are statistically distinct.
 | Which estimates are imprecise | Aligned MOE map or interval chart |
 | Which values are unavailable | Distinct missing-data symbol and reason where known |
 | Whether two areas differ | Results of the survey's appropriate comparison method |
+
+See also [The Epistemology of Maps](../philosophy/74-EPISTEMOLOGY-OF-MAPS.md).
