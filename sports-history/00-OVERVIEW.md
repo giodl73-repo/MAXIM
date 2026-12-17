@@ -626,3 +626,5 @@ The pattern is universal: any formal specification that constrains behavior will
 **"The forward pass transformed American football immediately"** -- Legalized 1906 but widespread adoption took decades. Dominant passing game only arrived in the 1970s-80s. Vince Lombardi was primarily a running-game coach. The transformation was generational, not instantaneous.
 
 [Traditional Boat Racing and Festival Organization](09-TRADITIONAL-BOAT-RACING-FESTIVAL-ORGANIZATION.md) compares two ways Kerala communities organize public events on waterways.
+
+See also [Highland Games and Competition Rules](10-HIGHLAND-GAMES-RULES.md).

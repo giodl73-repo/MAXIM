@@ -353,3 +353,5 @@ Wave 1 is literally GOFAI — the same production systems and search algorithms 
 **Symbol vs connectionism is not resolved**: Deep learning is not "the solution" to the symbol/sub-symbol debate. It handles pattern recognition magnificently; it still struggles with systematic generalization, compositionality, and causal reasoning in the way symbolic systems do. This is exactly what Fodor & Pylyshyn predicted would be hard.
 
 **4E cognition vs computational cognition**: These are not necessarily opposed. Predictive processing / active inference (Friston) is *both* computational (it's formal Bayesian inference) *and* embodied (action is part of inference, not separate output). The divide is less sharp than the 1990s polemics suggested.
+
+See also [Spatial Navigation and Cognitive Maps](24-SPATIAL-COGNITIVE-MAPS.md).

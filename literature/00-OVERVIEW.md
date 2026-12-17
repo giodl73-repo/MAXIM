@@ -555,3 +555,35 @@ See also [Hellenistic Epigram and Inscription](113-HELLENISTIC-EPIGRAM-INSCRIPTI
 See also [Chinese Vernacular Story Collections in the Late Ming](114-CHINESE-VERNACULAR-STORY-COLLECTIONS.md).
 
 See also [Greenlandic Inuit Song Duels and Improvised Verse](115-GREENLANDIC-INUIT-SONG-DUELS.md).
+
+See also [Translation Anthologies and Genre Formation](124-TRANSLATION-ANTHOLOGIES-GENRE.md).
+
+See also [American Regionalist Short Fiction and Periodical Markets](125-AMERICAN-REGIONALIST-FICTION-PERIODICALS.md).
+
+See also [Narrated Testimony in The Great Gatsby](126-GREAT-GATSBY-NARRATED-TESTIMONY.md).
+
+See also [Early Modern English Revenge Tragedy](127-ENGLISH-REVENGE-TRAGEDY.md).
+
+See also [Retrospective Narration in Jane Eyre](128-JANE-EYRE-RETROSPECTIVE-NARRATION.md).
+
+See also [German Romantic Fragments and the Athenaeum](129-GERMAN-ROMANTIC-FRAGMENTS.md).
+
+See also [Austrian Modernist Short Fiction and Interior Monologue](130-AUSTRIAN-MODERNIST-SHORT-FICTION.md).
+
+See also [Quebec Rural Novels and Local Institutions](131-QUEBEC-RURAL-NOVELS-INSTITUTIONS.md).
+
+See also [Memory in Proust’s Madeleine Episode](132-PROUST-MADELEINE-EPISODE.md).
+
+See also [Italian Verismo and Rural Narration](133-ITALIAN-VERISMO-RURAL-NARRATION.md).
+
+See also [Narrator Position in Andean Indigenista Fiction](134-ANDEAN-INDIGENISMO-NARRATOR.md).
+
+See also [Witness in Portuguese Colonial Travel Literature](135-PORTUGUESE-TRAVEL-LITERATURE-WITNESS.md).
+
+See also [Latin Pastoral and Imagined Landscapes](136-LATIN-PASTORAL-LANDSCAPES.md).
+
+See also [Messenger Speeches in Greek Tragedy](137-GREEK-TRAGEDY-MESSENGER-SPEECHES.md).
+
+See also [Japanese Haibun and Travel Diaries](138-JAPANESE-HAIBUN-TRAVEL.md).
+
+See also [Nahuatl Prose in the Annals of Tlatelolco](139-ANNALS-TLATELOLCO-NAHUATL-PROSE.md).

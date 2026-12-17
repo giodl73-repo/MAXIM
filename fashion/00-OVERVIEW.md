@@ -484,3 +484,5 @@ discrete size tables cannot.
 | Collar / lapel                     | Rolls naturally; no bubbling     | Fusing separation (bubbles after washing)               |
 | Fabric grain                       | Straight grain vertical, cross grain horizontal | Twisting after washing; diagonal pull       |
 | Zipper                             | Invisible zip lies flat; metal zips glide smoothly | Wavy zipper tape; catching; visible from outside |
+
+See also [Dress Regulations and Civic Ceremony](11-CIVIC-CEREMONIAL-DRESS.md).

@@ -599,3 +599,5 @@ See also [Kinship Terminologies and Descent](11-KINSHIP-TERMINOLOGY-DESCENT.md).
 See also [Inuit Custom Adoption and Kinship in Nunavut](12-INUIT-CUSTOM-ADOPTION.md).
 
 See also [Market Days and Rural Calendars](14-MARKET-DAYS-RURAL-CALENDARS.md).
+
+See also [Participant Observation across Multiple Sites](15-MULTI-SITED-PARTICIPANT-OBSERVATION.md).

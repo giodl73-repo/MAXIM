@@ -655,3 +655,5 @@ He discovered it by **comparing catalogs** — his star positions vs Timocharis'
 
 **The ecliptic pole is not the same as the galactic pole**
 The ecliptic pole (around which the precession cone is centered) is at RA≈270°, Dec≈+66.6° — in Draco. The galactic north pole is at RA≈192°, Dec≈+27° — near Coma Berenices. The galactic equator is inclined ~60° to the ecliptic. None of these align.
+
+See also [Celestial Coordinates and Reference Epochs](14-CELESTIAL-COORDINATES-REFERENCE-EPOCHS.md).

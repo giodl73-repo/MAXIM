@@ -298,3 +298,5 @@ MODE SELECTION DECISION TREE
        │
        └── Institutional position on policy? ──→ OPINION / EDITORIAL
 ```
+
+See also [Newspaper Morgues and Clipping Files](11-NEWSPAPER-MORGUES.md).

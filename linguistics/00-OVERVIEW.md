@@ -411,3 +411,9 @@ A linguist studying Mandarin phonology doesn't necessarily speak Mandarin. The o
 
 **Prescriptivism vs. descriptivism:**
 Linguistics is descriptive. "Ain't" and "he don't" are linguistically systematic (with regular paradigms) even if nonstandard. The linguist's job is to describe the system, not enforce schoolbook norms.
+
+See also [Counting Speakers in Multilingual Settings](19-COUNTING-SPEAKERS.md).
+
+See also [Grammatical Alignment in Split Systems](20-SPLIT-GRAMMATICAL-ALIGNMENT.md).
+
+See also [Writing System Reform and Literacy](21-WRITING-REFORM-LITERACY.md).

@@ -388,3 +388,5 @@ The software discipline borrowed the vocabulary because the cognitive challenge 
 **The client is not the user**: In commercial development, the building owner is the client. The tenants are the users. In healthcare, the hospital administration is the client. The patients and clinical staff are the users. The design process that does not solicit user input early produces buildings that work for the client's business model but fail the people who actually inhabit them.
 
 **Scale confusion**: Architecture operates simultaneously at 1"=1/16" (site plan at 1:200) and full scale (door hardware detail at 1:1). The same project requires decisions at both ends. The VP who thinks only at the macro scale and delegates all the details will be surprised when the details fail.
+
+See also [Public Square Design and Market Circulation](08-MARKET-SQUARE-CIRCULATION.md).

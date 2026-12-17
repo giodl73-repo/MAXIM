@@ -558,3 +558,21 @@ See also [Haitian Creole Orthography and Education](85-HAITIAN-CREOLE-ORTHOGRAPH
 See also [Mapudungun Orthographic Standards](90-MAPUDUNGUN-ORTHOGRAPHIC-STANDARDS.md).
 
 See also [Cebuano in the Visayas and Mindanao](91-CEBUANO-VISAYAS-MINDANAO.md).
+
+See also [Nigerian English in Broadcast Speech](92-NIGERIAN-ENGLISH-BROADCASTS.md).
+
+See also [Bokmål and Nynorsk in Norwegian Public Institutions](93-BOKMAL-NYNORSK-PUBLIC.md).
+
+See also [Louisiana French across Generations](94-LOUISIANA-FRENCH-GENERATIONS.md).
+
+See also [Friulian in Regional Media](95-FRIULIAN-REGIONAL-MEDIA.md).
+
+See also [Equatoguinean Spanish and Multilingual Use](96-EQUATOGUINEAN-SPANISH.md).
+
+See also [Latin Geographical Names on Early Printed Maps](97-LATIN-NAMES-EARLY-MAPS.md).
+
+See also [Tsakonian and the Classification of Greek Dialects](98-TSAKONIAN-CLASSIFICATION.md).
+
+See also [Inuktitut Syllabics and Roman Orthography](99-INUKTITUT-SYLLABICS-ROMAN.md).
+
+See also [Tok Pisin in Papua New Guinea’s Public Institutions](100-TOK-PISIN-PUBLIC-INSTITUTIONS.md).

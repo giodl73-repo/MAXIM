@@ -369,3 +369,5 @@ Anglo-American. Screening ages, thresholds, drug lists, and even the weight give
 autonomy vary by country, body, era, and culture. The module teaches the *reasoning* and
 tells the reader where current, local guidance lives — it does not hand out a global
 cutoff.
+
+See also [Assessment of Diagnostic Test Agreement](12-DIAGNOSTIC-AGREEMENT.md).

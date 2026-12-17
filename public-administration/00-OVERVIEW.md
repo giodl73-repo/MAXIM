@@ -104,3 +104,9 @@ See also [Performance Auditing in Public Agencies](35-PERFORMANCE-AUDITING-PUBLI
 See also [Procurement Challenges and Bid Protest Review](36-PROCUREMENT-CHALLENGES-REVIEW.md).
 
 See also [Government Grants Management](37-GOVERNMENT-GRANTS-MANAGEMENT.md).
+
+See also [Emergency Mutual Aid among Municipalities](38-MUNICIPAL-EMERGENCY-MUTUAL-AID.md).
+
+See also [Municipal Annexation Procedures](39-MUNICIPAL-ANNEXATION.md).
+
+See also [Food Assistance and Benefit Delivery](40-FOOD-ASSISTANCE-DELIVERY.md).

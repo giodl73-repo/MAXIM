@@ -282,3 +282,5 @@ for sufficiently strong theories.
 Modal logic adds box (necessarily) and diamond (possibly). Temporal logic is modal logic applied
 to a time structure. LTL quantifies over paths; CTL quantifies over branching futures. Both
 underlie hardware and software model checking.
+
+See also [Dialogical Approaches to Argument](10-DIALOGICAL-ARGUMENT.md).
