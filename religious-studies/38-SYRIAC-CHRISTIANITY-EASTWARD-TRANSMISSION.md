@@ -43,3 +43,5 @@ The monument was erected in 781 near Chang’an, the Tang capital. It recounts t
 The stele is a retrospective monument. Its erection dates the act of commemoration, while the arrival date comes from the account it preserves. It supports a history of the community at Chang’an. Estimating how many people belonged to it or tracing its presence in other regions requires additional records. [@r3SyriacChina, discussion of the Xi’an stele]
 
 See also [Christianity](09-CHRISTIANITY.md) for the wider history of Christian institutions.
+
+See also [Metropolitan Sees in the Church of the East](153-METROPOLITAN-SEES-IN-THE-CHURCH-OF-THE-EAST.md).
