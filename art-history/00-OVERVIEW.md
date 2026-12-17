@@ -454,3 +454,5 @@ See also [Terracotta Portraiture in Ife](42-IFE-TERRACOTTA-PORTRAITURE.md).
 See also [Object Grouping in Dutch Still-Life Painting](43-DUTCH-STILL-LIFE-OBJECT-GROUPING.md).
 
 See also [Artists’ Estate Archives](44-ARTIST-ESTATE-ARCHIVES.md).
+
+See also [Polychromy in Wooden Altarpieces](45-POLYCHROMY-IN-WOODEN-ALTARPIECES.md).
