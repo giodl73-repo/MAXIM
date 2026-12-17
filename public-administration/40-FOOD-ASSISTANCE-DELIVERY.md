@@ -11,3 +11,5 @@ The administration can be studied at several points. Application records show wh
 ## See also
 
 - [public administration](00-OVERVIEW.md)
+
+See also [Food Banks and Their Local Partner Agencies](46-FOOD-BANKS-AND-PARTNER-AGENCIES.md).

@@ -11,3 +11,5 @@ Cooling towers have a particular loss mechanism. In other process loops, the con
 ## See also
 
 - [chemical eng](00-OVERVIEW.md)
+
+See also [Process Condensate Recovery](07-PROCESS-CONDENSATE-RECOVERY.md).

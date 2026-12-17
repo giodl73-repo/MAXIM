@@ -21,3 +21,5 @@ In a land grant, locate the person making the grant, the recipient, the descript
 ## Check the witness used
 
 A charter can survive as an original, a later copy, or a printed transcription. Copying and editorial practice can affect spelling and layout. When using a form as linguistic evidence, say which witness preserves it. If the question is administrative, compare the formula with other records from the same office or period to identify what was conventional and what was particular to the grant. [@r35MedLatinDocs]
+
+For a comparison of two annotated records, see [Medieval Latin Charter Formulas](115-MEDIEVAL-LATIN-CHARTER-FORMULAS.md).

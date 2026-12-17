@@ -51,3 +51,5 @@ See also [orchestration](08-ORCHESTRATION.md).
 - Identify the particular take and the date of recording.
 - Read the technology and performance context before interpreting balance.
 - Separate what can be heard from claims that require production or transfer records.
+
+See also [Kroncong and Urban Recording](24-KRONCONG-AND-URBAN-RECORDING.md).

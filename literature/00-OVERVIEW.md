@@ -619,3 +619,33 @@ See also [Choral Perspective in Euripides’ Medea](153-MEDEA-CHORAL-PERSPECTIVE
 See also [Korean Pansori and Printed Fiction](154-PANSORI-PRINTED-FICTION.md).
 
 See also [Malay Hikayat and Manuscript Circulation](155-MALAY-HIKAYAT-MANUSCRIPTS.md).
+
+See also [Harriet Jacobs and the Architecture of Concealment](157-HARRIET-JACOBS-ARCHITECTURE-OF-CONCEALMENT.md).
+
+See also [Place and Belonging in Haunani-Kay Trask’s Poetry](158-PLACE-IN-HAUNANI-KAY-TRASKS-POETRY.md).
+
+See also [Arrival in The Lonely Londoners](159-ARRIVAL-IN-THE-LONELY-LONDONERS.md).
+
+See also [Legal Authority in Kleist’s Michael Kohlhaas](160-LEGAL-AUTHORITY-IN-MICHAEL-KOHLHAAS.md).
+
+See also [Gotthelf’s New Bernese Almanac](161-GOTTHELFS-NEW-BERNESE-ALMANAC.md).
+
+See also [Rastignac Across Balzac’s Novels](162-RASTIGNAC-ACROSS-BALZACS-NOVELS.md).
+
+See also [Sound and Waiting in Maeterlinck’s The Intruder](163-SOUND-AND-WAITING-IN-MAETERLINCKS-INTRUDER.md).
+
+See also [Interlaced Plot in Orlando Furioso](164-INTERLACED-PLOT-IN-ORLANDO-FURIOSO.md).
+
+See also [Spectatorship in Six Characters in Search of an Author](165-SPECTATORSHIP-IN-SIX-CHARACTERS.md).
+
+See also [Sor Juana’s Reply and Intellectual Autobiography](166-SOR-JUANA-REPLY-INTELLECTUAL-AUTOBIOGRAPHY.md).
+
+See also [Political Timing in Cicero’s Letters to Atticus](168-POLITICAL-TIMING-IN-CICEROS-LETTERS.md).
+
+See also [Trimalchio’s Dinner as Performance](169-TRIMALCHIOS-DINNER-AS-PERFORMANCE.md).
+
+See also [Sappho’s Fragment 31 and Textual Survival](170-SAPPHO-FRAGMENT-31-AND-TRANSMISSION.md).
+
+See also [Competing Accounts in Herodotus](171-COMPETING-ACCOUNTS-IN-HERODOTUS.md).
+
+See also [Verse Narrative in The Tale of Kiều](172-VERSE-NARRATIVE-IN-THE-TALE-OF-KIEU.md).

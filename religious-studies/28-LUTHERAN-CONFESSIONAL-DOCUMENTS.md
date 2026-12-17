@@ -54,3 +54,5 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Identify the text, its original audience, and its purpose.
 - Locate the teaching in a numbered article or catechism question.
 - Check how the church under discussion receives the document.
+
+See also [Household Prayer in Luther’s Small Catechism](137-HOUSEHOLD-PRAYER-IN-LUTHERS-CATECHISM.md).

@@ -49,3 +49,5 @@ Use the boundary map and admissions rules for the relevant year and grade. Compa
 - [Internal Migration and Usual Residence Rules](../demography/13-INTERNAL-MIGRATION-USUAL-RESIDENCE.md) explains how addresses are assigned and compared in population statistics.
 
 See also [School District Consolidation and Access](21-DISTRICT-CONSOLIDATION-SCHOOL-ACCESS.md).
+
+See also [The U.S. School Attendance Boundary Survey](28-US-SCHOOL-ATTENDANCE-BOUNDARY-SURVEY.md).

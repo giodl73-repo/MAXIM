@@ -594,3 +594,19 @@ See also [Cypriot Greek and Register Switching](107-CYPRIOT-GREEK-REGISTER-SWITC
 See also [Kalaallisut and Grammatical Word Structure](108-KALAALLISUT-WORD-STRUCTURE.md).
 
 See also [Bislama and Multilingual Schooling in Vanuatu](109-BISLAMA-MULTILINGUAL-SCHOOLS.md).
+
+See also [English and isiZulu in a South African Science Classroom](110-ENGLISH-ISIZULU-IN-SCIENCE-CLASSROOMS.md).
+
+See also [Luxembourgish in Parliamentary Speech](111-LUXEMBOURGISH-IN-PARLIAMENT.md).
+
+See also [Norman French in the Channel Islands](112-NORMAN-FRENCH-IN-THE-CHANNEL-ISLANDS.md).
+
+See also [Sicilian in Migration Letters](113-SICILIAN-IN-MIGRATION-LETTERS.md).
+
+See also [Medieval Latin Charter Formulas](115-MEDIEVAL-LATIN-CHARTER-FORMULAS.md).
+
+See also [Latin in University Disputations](116-LATIN-IN-UNIVERSITY-DISPUTATIONS.md).
+
+See also [Tigrinya in Diaspora Publishing](118-TIGRINYA-IN-DIASPORA-PUBLISHING.md).
+
+See also [Kichwa in Ecuadorian Schooling](119-KICHWA-IN-ECUADORIAN-SCHOOLING.md).

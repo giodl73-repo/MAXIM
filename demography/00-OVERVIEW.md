@@ -206,3 +206,5 @@ TRANSITION:
 **Replacement-level fertility ≠ 2.0**: Exact replacement TFR depends on sex ratio at birth (~1.05 males per female) and female mortality before completing reproduction. In high-mortality settings, replacement TFR > 2.1. In low-mortality settings, ~2.05-2.10. Used as threshold: below = below-replacement, above = above-replacement.
 
 **Migration is the most unpredictable demographic variable**: Fertility and mortality follow relatively smooth long-run trends. Migration is episodic, politically determined, and subject to policy shocks. Population projections for countries with high migration rates have much larger uncertainty bands than those for closed populations.
+
+See also [Intercensal Population Estimates](16-INTERCENSAL-POPULATION-ESTIMATES.md).

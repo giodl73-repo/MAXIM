@@ -23,3 +23,5 @@ Locate a fort relative to the cataracts, the riverbank, and nearby installations
 Individual forts differed in scale and position. Studying more than one makes it possible to ask where messages, supplies, and travelers would have passed through the system. Date construction and subsequent occupation separately so the existence of a surviving building is not taken as evidence of unchanged policy. [@r35NubianForts]
 
 See also [Old Kingdom Egypt and provincial administration](104-OLD-KINGDOM-EGYPT-PROVINCIAL-ADMIN.md).
+
+See also [Buhen Through Fortress Plans and Excavations](172-BUHEN-FORTRESS-PLANS-AND-EXCAVATIONS.md).

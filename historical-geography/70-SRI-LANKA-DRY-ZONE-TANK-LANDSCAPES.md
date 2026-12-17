@@ -39,3 +39,5 @@ Record which catchment is in view and distinguish an individual reservoir from t
 See also [the Irrawaddy Valley and Burmese capitals](64-IRRAWADDY-VALLEY-BURMESE-CAPITALS.md) for a separate example of irrigation and settlement geography.
 
 See also [The Punjab Canal Colonies](71-PUNJAB-CANAL-COLONIES.md).
+
+See also [The Reservoirs of Ancient Anuradhapura](174-RESERVOIRS-OF-ANURADHAPURA.md).

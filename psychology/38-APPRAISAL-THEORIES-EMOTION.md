@@ -11,3 +11,5 @@ Different theories vary in their proposed appraisals and in how quickly or delib
 ## See also
 
 - [psychology](00-OVERVIEW.md)
+
+See also [Emotion Regulation through Reappraisal](44-EMOTION-REGULATION-REAPPRAISAL.md).

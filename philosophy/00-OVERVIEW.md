@@ -517,3 +517,11 @@ See also [Personalism and the Concept of the Person](68-PERSONALISM.md).
 See also [Mohist Standards and Analogical Argument](69-MOHIST-STANDARDS-ANALOGY.md).
 
 See also [Simone Weil on Attention and Obligation](70-SIMONE-WEIL-ATTENTION-OBLIGATION.md).
+
+See also [Philosophical Thought Experiments](71-PHILOSOPHICAL-THOUGHT-EXPERIMENTS.md).
+
+See also [Dispositions and Their Manifestations](72-DISPOSITIONS-MANIFESTATIONS.md).
+
+See also [Fichte’s Self-Positing I](75-FICHTE-SELF-POSITING.md).
+
+See also [Ordinary Language Philosophy](76-ORDINARY-LANGUAGE-PHILOSOPHY.md).

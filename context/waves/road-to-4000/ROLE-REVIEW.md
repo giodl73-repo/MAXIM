@@ -1,0 +1,58 @@
+# Editorial role review for MAXIM’s road to 4,000
+
+The division budget and five-batch schedule are ready for commissioning. This review checked the ledger and catalog totals and examined selected candidates against nearby published entries. Article-level source assembly, overlap review, and acceptance remain open.
+
+## Reader Path Editor
+
+| Slot | Scope decision | Nearby article or intended route |
+| --- | --- | --- |
+| 31 | Replace service in small claims court with interpretation at U.S. immigration court hearings. Follow a hearing record to explain how interpreted testimony enters the proceeding. | [Small Claims Courts and Access to Justice](../../../public-administration/20-SMALL-CLAIMS-ACCESS-TO-JUSTICE.md) already explains service. Enter the new topic through Law. |
+| 46 | Replace regional voseo with Nahuatl loanwords in Mexican Spanish. Use attestations to distinguish a word's origin from its distribution in present-day speech. | [Spanish Voseo Across Regions](../../../world-languages/67-SPANISH-VOSEO.md) already covers the original topic. |
+| 110 | Replace broad adult prospective memory with the narrower question of how studies measure age differences in temporal order memory. | [Prospective Memory and Interrupted Intentions](../../../cognitive-science/11-PROSPECTIVE-MEMORY-INTERRUPTIONS.md) covers remembering to do something later. |
+| 246 | Replace Galician language planning with editorial use of Portuguese spelling agreements in identified jurisdictions and publications. | [Galician Writing and Language Policy](../../../world-languages/19-GALICIAN-WRITING-LANGUAGE-POLICY.md) covers the original scope. |
+| 301 | Focus on encoding series, files, and items in EAD. Enter through the existing article on finding aids. | [Finding Aids for Community Archives](../../../library-information-science/15-FINDING-AIDS-COMMUNITY-ARCHIVES.md) provides the introductory route. |
+| 388 | Focus on reconstructing what a council decided and when, using agendas, minutes, and resolutions. | [Building Chronologies from Historical Correspondence](../../../historiography/14-CHRONOLOGIES-FROM-CORRESPONDENCE.md) covers evidence for dating letters. |
+
+## Sources and Citations Editor
+
+- **31.** Start with the Executive Office for Immigration Review's interpreter guidance. Pair the rule with an identified decision or hearing record before describing what happens when interpretation is disputed. [EOIR interpreter guidance](https://www.justice.gov/eoir/policy-manual-eoir/part-II/icpm/chapter-3-10)
+- **118.** Limit the proposed Dead Sea Scrolls entry to textual variants in the Great Isaiah Scroll. Pair a specific column and verse with an identified edition or witness and cite the comparison where it appears. [Israel Museum digital scrolls](https://dss.collections.imj.org.il/)
+- **301.** Specify the EAD version and cite the exact component elements. Pair the specification with a public finding aid whose hierarchy readers can inspect. [Library of Congress EAD4 tag library](https://www.loc.gov/ead/v4/EAD4-TL-eng.html)
+- **Literature and community practice.** A literary reading needs a passage in a named edition or translation. Living traditions need sources that establish the community, place, and occasion. The ledger's titles identify proposed scopes, and the commissioning record should name the controlling evidence.
+
+## Reference Integrity Auditor
+
+- Keep the counts at the catalog's three-digit precision. A thin or empty division is a lead for reviewing coverage because articles can be assigned under neighboring divisions. The 990 spend focuses on Oceania within a broader classification division, and 240 covers Christian practice and observance. [OCLC Dewey summaries](https://www.oclc.org/content/dam/oclc/dewey/resources/summaries/deweysummaries.pdf)
+- Set the jurisdiction and period before making claims about asylum hearings, immigration court practice, or spelling agreements. In religious history, establish the dates of the evidence and distinguish local institutions from a tradition's wider history.
+- For age and memory in slot 110, identify the task and study populations before describing age differences. A difference on a temporal-order task supports a claim about that comparison.
+
+## Executable Evidence Auditor
+
+- Use the specified EAD version to check any encoding example in slot 301. Record the document, schema, validation command, and result.
+- If the parallax, partition coefficient, or field measurement entries give numerical examples, record the inputs, units, assumptions, and recalculated result. The current ledger supplies topics for review. Executable examples will be checked when drafted.
+
+## Learner Advocate
+
+- Start slot 301 with a collection containing a series, a folder, and an item. Show what the reader gains when the finding aid preserves those levels.
+- Start slot 118 with one verse and two identified witnesses. Explain what a reader can infer from the observed variant before introducing specialist terminology.
+- Build reading paths from the existing surveys to the new clusters in Biblical interpretation, Italian literature, ancient history, and Oceania. Assign the intended inbound links during commissioning.
+
+## Batch 01 review of delivered slots 1–15
+
+**Disposition.** Hold slot 11 for a scope decision. Keep these findings open for the 3,600 release review.
+
+- **Reader Path Editor.** All 15 paths occur once in the navigation. Slot 11 substantially repeats [Retrieval Practice and Memory Cues](../../../psychology/21-RETRIEVAL-PRACTICE-MEMORY-CUES.md), including the same prose-passage experiments and the same immediate-versus-delayed result. The commissioning ledger points to working-memory interference and misses the closer entry. Fold any incremental detail into the existing entry and commission a distinct psychology topic for the slot so the Dewey allocation stays intact.
+- **Sources and Citations Editor.** All 61 citation calls resolve to bibliography IDs. The two records for the Roediger and Karpicke paper use the DOI and PubMed links for the same publication. Retain the existing record. Compare the five other same-title pairs surfaced in slots 1, 5, 12, and 14 before deciding whether they represent the same versions. Put experiment or section locators in the reader-facing citations when a source supports several distinct claims.
+- **Reference Integrity Auditor.** In slot 12, report what Gross actually observed. Both instructions reduced visible expression. Reappraisal reduced reported disgust, and suppression increased sympathetic activation. Keep the finding scoped to the study and the film task. In slot 15, the article distinguishes recorded possession from evidence of use. Preserve that distinction when adding a historical example. [Gross experiment abstract](https://pubmed.ncbi.nlm.nih.gov/9457784/)
+- **Executable Evidence Auditor.** These entries contain no commands or runnable artifacts. The Galileo argument in slot 3 depends on two assumptions about the tied bodies. Keep both explicit. Recheck rendered citations after source consolidation and any slot replacement.
+- **Learner Advocate.** The practical details in the serials gap and card-sort examples orient the reader. Slot 15 would benefit from one identified inventory record with a date, place, and item locator. That gives readers a record on which to try the article's inference about possession and use.
+
+Before commissioning the remaining slots, search existing titles and article text for the proposed topic and its controlling source. If an entry already answers the reader's question, deepen that entry or select a distinct topic in the budgeted division.
+
+Slot 11 now covers serial position in free recall within division 150. The overlapping draft and its duplicate bibliography record were removed. Slot 12 now names the outcomes Gross measured. The 15 delivered articles rendered with 62 citation backlinks and unique navigation entries after these changes.
+
+### First release follow-up
+
+- Slots 1, 5, and 12 now reuse existing bibliography IDs for entries with identical source URLs. The social ontology and intergenerational justice pairs point to different versions of their sources, and the cited versions remain identified separately.
+- Slot 15 now links its account of possession and use to Jaquot Martin’s 1434 inventory in Dijon, with a locator in the published discussion.
+- The delivery register and catalog contain all 100 planned slots, with matching Dewey divisions and verified source links from their commissioned inbound articles. This puts the provisional catalog at 3,600 entries. Full rendered and deployment checks remain part of release acceptance.

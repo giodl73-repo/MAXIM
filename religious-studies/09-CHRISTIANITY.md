@@ -122,3 +122,11 @@ See also [Visitations in Early Modern English Parishes](125-EARLY-MODERN-PARISH-
 See also [Congregational Networks in the Black Freedom Struggle](127-BLACK-FREEDOM-CONGREGATIONAL-NETWORKS.md).
 
 See also [The Iglesia Filipina Independiente and National Church Movements](128-IGLESIA-FILIPINA-INDEPENDIENTE.md).
+
+See also [Paul’s Letters as Occasional Writing](135-PAULS-LETTERS-AS-OCCASIONAL-WRITING.md).
+
+See also [The Image of God in Genesis](136-IMAGE-OF-GOD-IN-GENESIS.md).
+
+See also [Episcopal Pastoral Letters in March 2020](138-EPISCOPAL-PASTORAL-LETTERS-IN-MARCH-2020.md).
+
+See also [The Basilica of Bom Jesus in Old Goa](140-BASILICA-OF-BOM-JESUS-IN-OLD-GOA.md).

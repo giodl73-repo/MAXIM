@@ -1,0 +1,13 @@
+# Terraced Paths at Villa d’Este
+
+The Renaissance garden at Villa d’Este in Tivoli descends steeply from the palace toward a flat terrace. Its paths organize travel across and between levels, while the central axis relates those levels to the palace. The garden’s design uses the slope to make some features visible from a distance and others apparent as a visitor moves along a terrace. [@r40VillaEste] [@r40VillaEsteNomination, garden layout]
+
+## When a sightline continues beyond the path
+
+The World Heritage nomination describes a sequence of transverse walks and fountains. The Hundred Fountains’ Walk crosses the main axis partway up the garden. Above that crossing, the central axis still organizes the view, although a visitor cannot keep walking along it as a continuous straight route. The garden plan thus combines a line of sight with a different arrangement of movement on the ground. [@r40VillaEsteNomination, garden layout]
+
+A path on a terrace can draw attention to fountains at its ends. A route between terraces changes the elevation from which those fountains are seen. Reading the garden in both directions helps explain how the placement of walks and water features shapes the order in which visitors encounter them. [@r40VillaEste] [@r40VillaEsteNomination, garden layout]
+
+## See also
+
+- [Architecture](00-OVERVIEW.md)

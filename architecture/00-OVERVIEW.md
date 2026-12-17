@@ -394,3 +394,7 @@ See also [Public Square Design and Market Circulation](08-MARKET-SQUARE-CIRCULAT
 See also [Building Envelope Commissioning](09-BUILDING-ENVELOPE-COMMISSIONING.md).
 
 See also [Commons Landscapes and Access Paths](10-COMMONS-ACCESS-PATHS.md).
+
+See also [Terraced Paths at Villa d’Este](11-TERRACED-PATHS-AT-VILLA-DESTE.md).
+
+See also [Industrial Landscape Reuse at Duisburg-Nord](12-DUISBURG-NORD-INDUSTRIAL-LANDSCAPE.md).

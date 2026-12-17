@@ -357,3 +357,5 @@ Compliance is the minimum floor. The substantive questions — what should AI sy
 See also [Animal Agency and Moral Standing](10-ANIMAL-AGENCY-MORAL-STANDING.md).
 
 See also [Epistemic Injustice in Institutions](11-INSTITUTIONAL-EPISTEMIC-INJUSTICE.md).
+
+See also [Ethics of Intergenerational Restitution](12-INTERGENERATIONAL-RESTITUTION.md).

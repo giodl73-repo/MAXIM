@@ -21,3 +21,5 @@ When comparing a word or construction, record the community, date, and circumsta
 ## Separate use and identification
 
 A person may identify with a Pontic Greek community while using another language for schooling or everyday conversation. Comparing recorded speech, self-description, and evidence of teaching or transmission gives a fuller account of language maintenance. [@r35PonticCaucasus]
+
+See also [Trapezous, Trebizond, and Trabzon](117-TRAPEZOUS-TREBIZOND-TRABZON.md).

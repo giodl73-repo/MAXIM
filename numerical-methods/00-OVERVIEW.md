@@ -316,3 +316,5 @@ It helps for mildly ill-conditioned problems. But if kappa ~ 10^{20}, you need 2
 
 **"Direct methods are always better than iterative methods."**
 For large sparse systems: no. LU factorization of a sparse n x n matrix creates fill-in (non-sparse intermediate factors). CG/GMRES operate on sparse matrices without fill-in, using only matrix-vector products. For n = 10^6 sparse systems (typical PDEs), iterative methods are the only option.
+
+See also [Approximation Error and Significant Digits](10-APPROXIMATION-ERROR-AND-SIGNIFICANT-DIGITS.md).

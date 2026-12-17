@@ -42,3 +42,5 @@ See also [comparative politics](04-COMPARATIVE-POLITICS.md).
 - Identify the parties and the commitments in each agreement.
 - Check which offices were formally filled.
 - Use the operating rules to explain how parties coordinate after formation.
+
+See also [Informateurs and Formateurs in Dutch Cabinet Formation](15-DUTCH-CABINET-FORMATION.md).

@@ -23,3 +23,5 @@ An entry for baptism gives a date of baptism. It may also give a date of birth, 
 If a parish register has gaps, check which volume or copy survives and whether neighboring parishes were used. The archive may provide registers or transcripts that cover different spans. When comparing apparent counts over time, consider changes in the parish, the recording practice, and the population participating in the rites. The register gives direct evidence of recorded acts and a starting point for further research about the local population. [@r35LondonRegisters]
 
 See also [Christianity](09-CHRISTIANITY.md).
+
+See also [Nonconformist Registers in England and Wales](139-NONCONFORMIST-REGISTERS-ENGLAND-WALES.md).
