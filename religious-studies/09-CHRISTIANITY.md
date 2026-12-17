@@ -112,3 +112,13 @@ See also [Parish Patronage and Clergy Appointments](115-PARISH-PATRONAGE-APPOINT
 See also [Christian Missions and Schooling in Samoa](116-SAMOAN-MISSION-SCHOOLING.md).
 
 See also [Old Believer Communities and Liturgical Books](117-OLD-BELIEVER-LITURGICAL-BOOKS.md).
+
+See also [Liberation Theology and Biblical Interpretation](123-LIBERATION-THEOLOGY-BIBLICAL-INTERPRETATION.md).
+
+See also [The Jesus Prayer and Hesychast Practice](124-JESUS-PRAYER-HESYCHASM.md).
+
+See also [Visitations in Early Modern English Parishes](125-EARLY-MODERN-PARISH-VISITATIONS.md).
+
+See also [Congregational Networks in the Black Freedom Struggle](127-BLACK-FREEDOM-CONGREGATIONAL-NETWORKS.md).
+
+See also [The Iglesia Filipina Independiente and National Church Movements](128-IGLESIA-FILIPINA-INDEPENDIENTE.md).

@@ -395,3 +395,5 @@ See also [Senufo Balafon Tuning and Ensemble Roles](20-SENUFO-BALAFON-ENSEMBLE-R
 See also [Algerian Raï and Recording Circuits](21-ALGERIAN-RAI-RECORDING.md).
 
 See also [Colombian Vallenato and Accordion Performance](22-VALLENATO-ACCORDION.md).
+
+See also [Klezmer Dance Repertoire and Immigrant Recordings](23-KLEZMER-DANCE-RECORDINGS.md).

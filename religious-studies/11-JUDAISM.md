@@ -101,3 +101,7 @@ See also [Jewish Burial Societies and Communal Care](107-JEWISH-BURIAL-SOCIETIES
 See also [Mezuzah Inscriptions and Jewish Household Observance](113-MEZUZAH-INSCRIPTIONS.md).
 
 See also [Mizrahi Synagogue Traditions in Migration](118-MIZRAHI-SYNAGOGUE-TRADITIONS.md).
+
+See also [The Book of Job in Interpretive Traditions](122-JOB-INTERPRETIVE-TRADITIONS.md).
+
+See also [Karaite Jewish Scriptural Interpretation](129-KARAITE-SCRIPTURAL-INTERPRETATION.md).

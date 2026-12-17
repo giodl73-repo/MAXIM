@@ -257,3 +257,5 @@ See also [Woodblock Printmaking](../art-history/12-WOODBLOCK-PRINTMAKING.md).
 See also [Wood Engraving in Illustrated Newspapers](10-NEWSPAPER-WOOD-ENGRAVING.md).
 
 See also [Linocut Workshops and Collective Publishing](11-LINOCUT-COLLECTIVE-PUBLISHING.md).
+
+See also [Screen Printing and Political Poster Circulation](12-SCREENPRINT-POLITICAL-POSTERS.md).

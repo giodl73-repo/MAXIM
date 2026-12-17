@@ -587,3 +587,35 @@ See also [Messenger Speeches in Greek Tragedy](137-GREEK-TRAGEDY-MESSENGER-SPEEC
 See also [Japanese Haibun and Travel Diaries](138-JAPANESE-HAIBUN-TRAVEL.md).
 
 See also [Nahuatl Prose in the Annals of Tlatelolco](139-ANNALS-TLATELOLCO-NAHUATL-PROSE.md).
+
+See also [Parallel Texts in Bilingual Poetry Editions](140-BILINGUAL-POETRY-EDITIONS.md).
+
+See also [Editorial Mediation in Black Elk Speaks](141-BLACK-ELK-AUTOBIOGRAPHY-EDITING.md).
+
+See also [Domestic Space in A Raisin in the Sun](142-RAISIN-IN-THE-SUN-DOMESTIC-SPACE.md).
+
+See also [Eighteenth-Century British Periodical Essays](143-BRITISH-PERIODICAL-ESSAYS.md).
+
+See also [Divided Narration in Wide Sargasso Sea](144-WIDE-SARGASSO-SEA-DIVIDED-NARRATION.md).
+
+See also [Montage in Weimar-Era Urban Fiction](145-WEIMAR-URBAN-NOVELS.md).
+
+See also [Swiss German Dialect Theater and Publication](146-SWISS-GERMAN-DIALECT-THEATER.md).
+
+See also [Maghrebi Francophone Prison Writing](147-MAGHREBI-FRANCOPHONE-PRISON-WRITING.md).
+
+See also [The Opening of The Stranger in Two Translations](148-THE-STRANGER-TWO-TRANSLATIONS.md).
+
+See also [Italian Resistance Literature and Testimony](149-ITALIAN-RESISTANCE-LITERATURE-TESTIMONY.md).
+
+See also [Urban Observation in the Mexican Crónica](150-MEXICAN-CRONICA-URBAN-OBSERVATION.md).
+
+See also [Angolan Poetry and Anticolonial Publishing](151-ANGOLAN-POETRY-ANTICOLONIAL-PUBLISHING.md).
+
+See also [The Underworld in Book Six of the Aeneid](152-AENEID-UNDERWORLD.md).
+
+See also [Choral Perspective in Euripides’ Medea](153-MEDEA-CHORAL-PERSPECTIVE.md).
+
+See also [Korean Pansori and Printed Fiction](154-PANSORI-PRINTED-FICTION.md).
+
+See also [Malay Hikayat and Manuscript Circulation](155-MALAY-HIKAYAT-MANUSCRIPTS.md).

@@ -440,3 +440,5 @@ See also [Timber Framing in Japan’s Gasshō-zukuri Houses](14-JAPANESE-GASSHO-
 See also [Earthen Architecture in Djenné](15-DJENNE-EARTHEN-ARCHITECTURE.md).
 
 See also [Synagogue Architecture in Central Europe](16-CENTRAL-EUROPEAN-SYNAGOGUES.md).
+
+See also [Shotgun Houses and Urban Lot Patterns](17-SHOTGUN-HOUSES-LOT-PATTERNS.md).

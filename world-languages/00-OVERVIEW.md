@@ -576,3 +576,21 @@ See also [Tsakonian and the Classification of Greek Dialects](98-TSAKONIAN-CLASS
 See also [Inuktitut Syllabics and Roman Orthography](99-INUKTITUT-SYLLABICS-ROMAN.md).
 
 See also [Tok Pisin in Papua New Guinea’s Public Institutions](100-TOK-PISIN-PUBLIC-INSTITUTIONS.md).
+
+See also [English-Medium Schooling in Multilingual Settings](101-ENGLISH-MEDIUM-MULTILINGUAL-SCHOOLS.md).
+
+See also [Faroese Orthography and Literacy](102-FAROESE-ORTHOGRAPHY-LITERACY.md).
+
+See also [Picard Literary and Spoken Varieties](103-PICARD-LITERARY-SPOKEN-VARIETIES.md).
+
+See also [Romansh Written Standards and Rumantsch Grischun](104-ROMANSH-RUMANTSCH-GRISCHUN.md).
+
+See also [Canarian Spanish across Atlantic Networks](105-CANARIAN-SPANISH-ATLANTIC.md).
+
+See also [Neo-Latin Correspondence and Learned Societies](106-NEO-LATIN-LEARNED-CORRESPONDENCE.md).
+
+See also [Cypriot Greek and Register Switching](107-CYPRIOT-GREEK-REGISTER-SWITCHING.md).
+
+See also [Kalaallisut and Grammatical Word Structure](108-KALAALLISUT-WORD-STRUCTURE.md).
+
+See also [Bislama and Multilingual Schooling in Vanuatu](109-BISLAMA-MULTILINGUAL-SCHOOLS.md).

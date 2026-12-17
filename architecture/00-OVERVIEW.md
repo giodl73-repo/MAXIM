@@ -390,3 +390,7 @@ The software discipline borrowed the vocabulary because the cognitive challenge 
 **Scale confusion**: Architecture operates simultaneously at 1"=1/16" (site plan at 1:200) and full scale (door hardware detail at 1:1). The same project requires decisions at both ends. The VP who thinks only at the macro scale and delegates all the details will be surprised when the details fail.
 
 See also [Public Square Design and Market Circulation](08-MARKET-SQUARE-CIRCULATION.md).
+
+See also [Building Envelope Commissioning](09-BUILDING-ENVELOPE-COMMISSIONING.md).
+
+See also [Commons Landscapes and Access Paths](10-COMMONS-ACCESS-PATHS.md).

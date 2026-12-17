@@ -524,3 +524,7 @@ See also [Study and Transmission of Religious Texts](24-RELIGIOUS-TEXTS-TRANSMIS
 See also [Divine Hiddenness and Religious Belief](81-DIVINE-HIDDENNESS.md).
 
 See also [Ritual Language and Sincerity](110-RITUAL-LANGUAGE-SINCERITY.md).
+
+See also [Sacred Space and Ordinary Place](121-SACRED-SPACE-ORDINARY-PLACE.md).
+
+See also [Samoan Customary Religion in Historical Sources](131-SAMOAN-RELIGION-HISTORICAL-SOURCES.md).

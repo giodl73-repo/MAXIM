@@ -166,3 +166,5 @@ NICHE OVERLAP → COMPETITION
 **Population vs community** — A population is one species in one place. A community is multiple species. Population ecology: How does wolf population size change over time? Community ecology: How do wolves, elk, and vegetation interact?
 
 **Ecosystem services** — the benefits humans obtain from ecosystems: provisioning (food, water), regulating (climate, flood control, water purification), cultural (recreation, spiritual), supporting (nutrient cycling, soil formation). A framework for valuing ecological processes in economic terms.
+
+See also [Ecological Succession and Alternative Stable States](11-SUCCESSION-ALTERNATIVE-STABLE-STATES.md).

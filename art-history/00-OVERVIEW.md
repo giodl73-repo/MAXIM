@@ -448,3 +448,7 @@ See also [Stone Carving in Khmer Temple Reliefs](38-KHMER-TEMPLE-RELIEFS.md).
 See also [Wood Carving and House Posts on the Northwest Coast](40-NORTHWEST-COAST-HOUSE-POSTS.md).
 
 See also [Chinese Handscrolls and Narrative Movement](41-CHINESE-HANDSCROLL-VIEWING.md).
+
+See also [Terracotta Portraiture in Ife](42-IFE-TERRACOTTA-PORTRAITURE.md).
+
+See also [Object Grouping in Dutch Still-Life Painting](43-DUTCH-STILL-LIFE-OBJECT-GROUPING.md).

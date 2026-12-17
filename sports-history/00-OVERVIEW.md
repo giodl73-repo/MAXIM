@@ -628,3 +628,5 @@ The pattern is universal: any formal specification that constrains behavior will
 [Traditional Boat Racing and Festival Organization](09-TRADITIONAL-BOAT-RACING-FESTIVAL-ORGANIZATION.md) compares two ways Kerala communities organize public events on waterways.
 
 See also [Highland Games and Competition Rules](10-HIGHLAND-GAMES-RULES.md).
+
+See also [Sepak Takraw and Regional Sporting Institutions](11-SEPAK-TAKRAW-SPORTING-INSTITUTIONS.md).

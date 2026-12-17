@@ -355,3 +355,5 @@ The original position is a general device for deriving principles of justice. Th
 Compliance is the minimum floor. The substantive questions — what should AI systems be designed to do, how to handle tradeoffs between fairness and accuracy, what counts as harm, who should govern AI, what obligations exist to affected populations — are genuinely philosophical and require engaging with normative ethics, not just checking legal boxes.
 
 See also [Animal Agency and Moral Standing](10-ANIMAL-AGENCY-MORAL-STANDING.md).
+
+See also [Epistemic Injustice in Institutions](11-INSTITUTIONAL-EPISTEMIC-INJUSTICE.md).

@@ -110,3 +110,9 @@ See also [Emergency Mutual Aid among Municipalities](38-MUNICIPAL-EMERGENCY-MUTU
 See also [Municipal Annexation Procedures](39-MUNICIPAL-ANNEXATION.md).
 
 See also [Food Assistance and Benefit Delivery](40-FOOD-ASSISTANCE-DELIVERY.md).
+
+See also [Public Consultation in Regulatory Rulemaking](41-RULEMAKING-CONSULTATION.md).
+
+See also [Special-Purpose Districts and Accountability](42-SPECIAL-PURPOSE-DISTRICTS.md).
+
+See also [Housing First and Supportive Services](43-HOUSING-FIRST-SUPPORT.md).
