@@ -76,3 +76,11 @@ The working catalog contains 3,686 entries. All 86 delivered slots match the com
 - **Learner Advocate.** The two latest literature entries open with the event and then show what the writer does with it. For the history allocation, introduce the specific record, place, or artifact before asking the reader to interpret it.
 
 Complete the remaining entries, review their article-level evidence, and verify public discovery and citation backlinks at the 3,700 checkpoint.
+
+## Batch 02 release review
+
+All 100 slots from 101 through 200 match the working catalog and their commissioned Dewey divisions. The ten class totals match the per-batch budget. Each entry has one navigation listing and an inbound link from its commissioned article. Citation rendering verified 456 backlinks across the batch.
+
+- **Reader Path Editor and Learner Advocate.** The final four articles distinguish river transport, boundary surveying, cattle work, and railway servicing through specific records and places. Their inbound paths connect them to existing entries in historical geography.
+- **Sources and Citations Editor and Reference Integrity Auditor.** The last four cite the 1908 raft account, the 1938 treaty and demarcation documentation, the Llano work-song documentation, and the Peterborough railway histories. The Gran Chaco entry keeps the treaty, award, field process, and settlement evidence distinct.
+- **Executable Evidence Auditor.** Local citation rendering passed for all 100 entries. The release workflow verifies the built directory, Explore, search parity, and browser behavior. Live acceptance follows deployment.
