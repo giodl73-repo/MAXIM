@@ -687,3 +687,7 @@ See also [Love and Writing in Astrophil and Stella](LOVE-AND-WRITING-IN-ASTROPHI
 See also [Crowd and Viewpoint in Zola’s Germinal](CROWD-AND-VIEWPOINT-IN-ZOLAS-GERMINAL.md).
 
 See also [Mirandolina’s Asides in Goldoni’s La locandiera](MIRANDOLINAS-ASIDES-IN-GOLDONI.md).
+
+See also [José Martí and the Newspaper Essay](JOSE-MARTI-AND-THE-NEWSPAPER-ESSAY.md).
+
+See also [Adamastor and Maritime Narration in Os Lusíadas](ADAMASTOR-AND-MARITIME-NARRATION-IN-OS-LUSIADAS.md).
