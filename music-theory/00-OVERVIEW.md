@@ -391,3 +391,5 @@ See [Sacred Harp Singing and Shape-Note Books](16-SACRED-HARP-SINGING-SHAPE-NOTE
 See also [West Javanese Angklung Ensembles](19-WEST-JAVANESE-ANGKLUNG.md).
 
 See also [Senufo Balafon Tuning and Ensemble Roles](20-SENUFO-BALAFON-ENSEMBLE-ROLES.md).
+
+See also [Algerian Raï and Recording Circuits](21-ALGERIAN-RAI-RECORDING.md).

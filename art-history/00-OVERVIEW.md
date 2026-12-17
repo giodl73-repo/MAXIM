@@ -442,3 +442,5 @@ See also [Polychromy in Ancient Mediterranean Sculpture](34-POLYCHROMY-ANCIENT-S
 See also [Japanese Stencil Dyeing and Pattern Papers](35-JAPANESE-STENCIL-DYEING.md).
 
 See also [Korean Literati Painting and Brushwork](36-KOREAN-LITERATI-PAINTING.md).
+
+See also [Stone Carving in Khmer Temple Reliefs](38-KHMER-TEMPLE-RELIEFS.md).

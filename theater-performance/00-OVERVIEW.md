@@ -289,3 +289,5 @@ See also [Sound Design for Theater](14-SOUND-DESIGN-FOR-THEATER.md).
 See also [Wayang Kulit Puppeteers and Musical Cues](20-WAYANG-KULIT-MUSICAL-CUES.md).
 
 See also [Takarazuka Revue and Stage Conventions](21-TAKARAZUKA-REVUE-CONVENTIONS.md).
+
+See also [Carnival Bands and Procession Design in Trinidad](22-TRINIDAD-CARNIVAL-MAS-BANDS.md).
