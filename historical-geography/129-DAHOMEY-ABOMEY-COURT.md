@@ -23,3 +23,5 @@ Identify the palace associated with a named ruler before comparing its plan or d
 The palace complex illuminates a center of power. Provincial rule, trade, and relations with other states need evidence from beyond its walls. A historical comparison can use the palace to ask how authority was presented and then turn to dated records about where and how it was exercised. [@r35AbomeyUnesco] [@r35UnescoAfrica5]
 
 See also [Dahomey and the Port of Ouidah](DAHOMEY-AND-THE-PORT-OF-OUIDAH.md).
+
+See also [Oyo and Regional Political Networks](OYO-AND-REGIONAL-POLITICAL-NETWORKS.md).

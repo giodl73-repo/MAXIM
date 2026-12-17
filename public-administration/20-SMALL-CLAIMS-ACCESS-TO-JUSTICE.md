@@ -43,3 +43,5 @@ For a related civil procedure based on facilitated settlement, see [Mediation Pr
 - Identify the court, jurisdiction, and kind of claim.
 - Distinguish filing, notice, settlement, trial, and enforcement.
 - Look for evidence about the costs and barriers at each step.
+
+See also [Civil Legal Aid Eligibility](CIVIL-LEGAL-AID-ELIGIBILITY.md).

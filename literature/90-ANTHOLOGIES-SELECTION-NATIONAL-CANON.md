@@ -37,3 +37,5 @@ Begin by aligning volumes that cover the same years. Identify changes in heading
 
 - [Canon and Institutions](09-CANON-INSTITUTIONS.md)
 - [Literary Prizes and Translation Circulation](88-LITERARY-PRIZES-TRANSLATION-CIRCULATION.md)
+
+See also [Editorial Selection in Collected Poems](EDITORIAL-SELECTION-IN-COLLECTED-POEMS.md).

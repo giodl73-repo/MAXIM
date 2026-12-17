@@ -224,3 +224,5 @@ See also [Canadian Dairy Marketing Boards](33-CANADIAN-DAIRY-MARKETING-BOARDS.md
 See also [Australian Wool Auction Catalogues](34-AUSTRALIAN-WOOL-AUCTION-CATALOGUES.md).
 
 See also [Warehouse Receipts in Commodity Trade](WAREHOUSE-RECEIPTS-IN-COMMODITY-TRADE.md).
+
+See also [Piece Rates and Labor Incentives](PIECE-RATES-AND-LABOR-INCENTIVES.md).

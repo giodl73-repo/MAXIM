@@ -38,3 +38,5 @@ In two cores from Clear Lake, California, oak, pine, and a group containing othe
 If one type rises from 20 to 40 percent, it may have contributed more grains, or fewer grains of other types may have reached that layer. Concentration gives a second measurement, though a change in sediment accumulation can alter concentration as well. The Clear Lake study compared percentages and concentrations in one core and found broad agreement with some differences. Where an age model supports an accumulation-rate estimate, its uncertainty should carry through to the interpretation. [@r3ClearLakePollen, abstract] [@r3TahoePollen]
 
 See also [paleoclimatology](10-PALEOCLIMATOLOGY.md) for how pollen compares with other climate proxies.
+
+See also [Pollen Source Areas in Lake Sediments](POLLEN-SOURCE-AREAS-IN-LAKE-SEDIMENTS.md).

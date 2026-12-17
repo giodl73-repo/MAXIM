@@ -23,3 +23,5 @@ An icon may have a position on the iconostasis, or it may stand where worshipper
 The Seventh Ecumenical Council is an important reference in Orthodox accounts of the legitimacy of images. Its place in an account of doctrine differs from the observations needed to describe a particular service or household. A comparison can read an Orthodox explanation of veneration alongside evidence about who approaches an icon, when, and what actions are involved. [@r35OcaIcons] [@r35OcaNicaea]
 
 See also [Eastern Orthodox Christianity and conciliar authority](25-EASTERN-ORTHODOX-CONCILIAR-AUTHORITY.md).
+
+See also [Icon Veneration at the Second Council of Nicaea](ICON-VENERATION-AT-THE-SECOND-COUNCIL-OF-NICAEA.md).

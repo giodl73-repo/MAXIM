@@ -424,3 +424,5 @@ See also [Tip-of-the-Tongue States](TIP-OF-THE-TONGUE-STATES.md).
 See also [Attentional Blink Experiments](ATTENTIONAL-BLINK-EXPERIMENTS.md).
 
 See also [Learned Helplessness and Controllability](LEARNED-HELPLESSNESS-AND-CONTROLLABILITY.md).
+
+See also [Scale Invariance in Interval Timing](SCALE-INVARIANCE-IN-INTERVAL-TIMING.md).

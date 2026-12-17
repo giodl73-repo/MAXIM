@@ -478,3 +478,5 @@ See also [Workshop Patterns in Silk Embroidery](WORKSHOP-PATTERNS-IN-SILK-EMBROI
 See also [The High Horizon in Bruegel’s Hunters in the Snow](HIGH-HORIZON-IN-BRUEGELS-HUNTERS-IN-THE-SNOW.md).
 
 See also [Ex Libris Woodcuts](EX-LIBRIS-WOODCUTS.md).
+
+See also [Decorated Japanese Lacquer Writing Boxes](DECORATED-JAPANESE-LACQUER-WRITING-BOXES.md).

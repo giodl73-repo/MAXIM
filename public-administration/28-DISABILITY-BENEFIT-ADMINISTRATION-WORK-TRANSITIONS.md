@@ -37,3 +37,5 @@ U.S. Social Security Disability Insurance illustrates why the program stage matt
 ## Related articles
 
 - [Public Program Take-Up and Administrative Burden](27-PROGRAM-TAKE-UP-ADMINISTRATIVE-BURDEN.md)
+
+See also [Disability Benefit Reassessments](DISABILITY-BENEFIT-REASSESSMENTS.md).

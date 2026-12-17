@@ -11,3 +11,5 @@ A close reading can follow when the speaker identifies himself, which actions he
 ## See also
 
 - [literature](00-OVERVIEW.md)
+
+See also [Antigone and Rival Accounts of Duty](ANTIGONE-AND-RIVAL-ACCOUNTS-OF-DUTY.md).

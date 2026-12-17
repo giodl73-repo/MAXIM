@@ -23,3 +23,5 @@ Follow the cart across the scenes. It makes Courage’s means of travel and trad
 Read the Zurich production record alongside the publication history of the text. An exile play can circulate as a manuscript before a company takes it up. It can subsequently acquire new versions and staging practices. A statement about what the first audience saw requires information about that production. A statement about a later translation should identify the text from which the example comes. [@r35MotherCourageConcord] [@r35MotherCourageEdition]
 
 See also the [literature overview](00-OVERVIEW.md).
+
+See also [Postwar German Radio Drama](POSTWAR-GERMAN-RADIO-DRAMA.md).

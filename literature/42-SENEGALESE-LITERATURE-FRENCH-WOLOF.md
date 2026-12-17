@@ -39,3 +39,5 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 - Identify the language, publisher, and date of the edition.
 - Find corresponding passages before comparing their treatment.
 - Check the source language of a later translation.
+
+See also [Léopold Sédar Senghor and Poetic Address](LEOPOLD-SEDAR-SENGHOR-AND-POETIC-ADDRESS.md).

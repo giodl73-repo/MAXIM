@@ -23,3 +23,5 @@ A directive from the capital has to reach people who can carry it out. Try ident
 A reform account makes it possible to identify which relationships were being changed. When comparing two local cases, establish whether the relevant rule operated in each place and period. Evidence from one reign or one type of unit should be applied at that scale. [@r35GoryeoLocal]
 
 See also [East Asia’s dynastic and political history](15-EAST-ASIA-FEUDAL.md).
+
+See also [Byeokrando and Goryeo Maritime Trade](BYEOKRANDO-AND-GORYEO-MARITIME-TRADE.md).

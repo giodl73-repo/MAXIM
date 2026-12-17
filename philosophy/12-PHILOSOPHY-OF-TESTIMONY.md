@@ -57,3 +57,5 @@ See also [epistemology](02-EPISTEMOLOGY.md).
 - [William James and Pragmatic Belief](22-WILLIAM-JAMES-PRAGMATIC-BELIEF.md)
 
 See also [Transmission of Testimonial Knowledge](TRANSMISSION-OF-TESTIMONIAL-KNOWLEDGE.md).
+
+See also [Rebutting and Undercutting Defeat](REBUTTING-AND-UNDERCUTTING-DEFEAT.md).

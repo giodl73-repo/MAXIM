@@ -11,3 +11,5 @@ The interval between inspections is part of a larger maintenance program. An app
 ## See also
 
 - [structural](00-OVERVIEW.md)
+
+See also [Probability of Detection in Nondestructive Inspection](PROBABILITY-OF-DETECTION-IN-NONDESTRUCTIVE-INSPECTION.md).

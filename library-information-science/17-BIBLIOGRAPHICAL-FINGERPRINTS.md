@@ -23,3 +23,5 @@ Begin by identifying the fingerprint convention in each catalog. Different schem
 A match can help connect a copy to a known edition, especially when the title page has been damaged or its imprint is ambiguous. Record the signatures, pagination, title-page wording, and other details that bear on the identification. A fingerprint samples particular places. Agreement there leaves open whether the copies differ elsewhere, and a discrepancy should be investigated before assigning it to a different edition. [@r35BodleianFinger]
 
 See also [national bibliographies](16-NATIONAL-BIBLIOGRAPHIES.md).
+
+See also [Medieval Manuscript Quire Signatures](MEDIEVAL-MANUSCRIPT-QUIRE-SIGNATURES.md).

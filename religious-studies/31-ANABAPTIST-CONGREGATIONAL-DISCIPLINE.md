@@ -48,3 +48,5 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Name the confession, date, and community to which the evidence applies.
 - Read the procedural sequence in the numbered articles.
 - Use local evidence for claims about enforcement or reconciliation.
+
+See also [Foot Washing in the Dordrecht Confession](FOOT-WASHING-IN-THE-DORDRECHT-CONFESSION.md).

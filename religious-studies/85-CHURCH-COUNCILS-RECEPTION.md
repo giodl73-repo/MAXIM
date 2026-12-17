@@ -27,3 +27,5 @@ See also [Eastern Orthodox Christianity and conciliar authority](25-EASTERN-ORTH
 See also [Ecumenical Dialogues on Baptism](93-ECUMENICAL-DIALOGUES-BAPTISM.md).
 
 See also [Christological Language at Chalcedon](CHRISTOLOGICAL-LANGUAGE-AT-CHALCEDON.md).
+
+See also [Church Synods and Their Proceedings](CHURCH-SYNODS-AND-THEIR-PROCEEDINGS.md).

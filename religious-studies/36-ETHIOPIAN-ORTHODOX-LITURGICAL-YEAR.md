@@ -41,3 +41,5 @@ See also [religious calendars and observance](21-RELIGIOUS-CALENDARS.md).
 - Identify whether the date is fixed or calculated.
 - Record the calendar, year, and name of the feast.
 - Use community evidence for what participants do before, during, and after the service.
+
+See also [Ethiopian Christianity and Early Ethiopic Printing](ETHIOPIAN-CHRISTIANITY-AND-EARLY-ETHIOPIC-PRINTING.md).

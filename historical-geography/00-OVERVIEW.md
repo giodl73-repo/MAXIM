@@ -510,3 +510,13 @@ See also [Montevideo and Uruguayan Customs Revenue](MONTEVIDEO-AND-URUGUAYAN-CUS
 See also [Provincial Councils in Colonial Fiji](PROVINCIAL-COUNCILS-IN-COLONIAL-FIJI.md).
 
 See also [Papuan Patrol Posts and District Government](PAPUAN-PATROL-POSTS-AND-DISTRICT-GOVERNMENT.md).
+
+See also [Reconstructing Council Decisions from Municipal Minutes](RECONSTRUCTING-COUNCIL-DECISIONS-FROM-MINUTES.md).
+
+See also [Dutch Water Boards in Early Modern Holland](DUTCH-WATER-BOARDS-IN-EARLY-MODERN-HOLLAND.md).
+
+See also [Senegambian Peanut-Growing Districts](SENEGAMBIAN-PEANUT-GROWING-DISTRICTS.md).
+
+See also [Guano Islands and Peruvian Export Administration](GUANO-ISLANDS-AND-PERUVIAN-EXPORT-ADMINISTRATION.md).
+
+See also [Samoan Plantation Districts](SAMOAN-PLANTATION-DISTRICTS.md).

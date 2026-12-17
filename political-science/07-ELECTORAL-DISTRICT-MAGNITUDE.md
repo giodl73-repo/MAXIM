@@ -42,3 +42,5 @@ See also [comparative politics](04-COMPARATIVE-POLITICS.md).
 - Record the number of seats and the electoral formula.
 - Hold the valid poll constant when illustrating a quota effect.
 - Use the full count to explain an actual result.
+
+See also [Reserved Legislative Seats](RESERVED-LEGISLATIVE-SEATS.md).

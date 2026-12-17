@@ -31,3 +31,5 @@ See also [Singapore English Across Registers](83-SINGAPORE-ENGLISH-REGISTERS.md)
 See also [Philippine English in Print Journalism](121-PHILIPPINE-ENGLISH-IN-PRINT-JOURNALISM.md).
 
 See also [English in Kenyan Public Administration](ENGLISH-IN-KENYAN-PUBLIC-ADMINISTRATION.md).
+
+See also [Jamaican English and the Creole Continuum](JAMAICAN-ENGLISH-AND-THE-CREOLE-CONTINUUM.md).

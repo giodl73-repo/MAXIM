@@ -297,3 +297,5 @@ CURRENT PRACTICE:
 **Antiquarianism vs. archaeology**: Before ~1850, objects were collected without stratigraphic context. Antiquarians (like John Aubrey at Stonehenge) documented but didn't excavate scientifically. General Pitt Rivers' Cranborne Chase excavations (1880s) are often cited as the start of systematic archaeological recording.
 
 See also [Ur III Administration and Tablet Archives](11-UR-III-TABLET-ARCHIVES.md).
+
+See also [Nabataean Water Systems at Petra](NABATAEAN-WATER-SYSTEMS-AT-PETRA.md).

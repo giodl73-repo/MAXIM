@@ -596,3 +596,5 @@ See also [Community Land Trusts and Stewardship](14-COMMUNITY-LAND-TRUST-STEWARD
 See also [Urban Waterfront Promenades](15-URBAN-WATERFRONT-PROMENADES.md).
 
 See also [Canal Towpaths and Public Access](20-CANAL-TOWPATHS-AND-PUBLIC-ACCESS.md).
+
+See also [Urban Tree Pits and Streetscape Design](URBAN-TREE-PITS-AND-STREETSCAPE-DESIGN.md).

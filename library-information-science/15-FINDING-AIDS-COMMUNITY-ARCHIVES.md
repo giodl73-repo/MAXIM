@@ -41,3 +41,5 @@ Imagine a neighborhood association gives an archive minutes, flyers, and intervi
 See also [Community Archive Accession Agreements](21-COMMUNITY-ARCHIVE-ACCESSION-AGREEMENTS.md).
 
 See also [Archival Authority Records for Creators](ARCHIVAL-CREATOR-AUTHORITY-RECORDS.md).
+
+See also [Archival Component Levels in EAD](ARCHIVAL-COMPONENT-LEVELS-IN-EAD.md).

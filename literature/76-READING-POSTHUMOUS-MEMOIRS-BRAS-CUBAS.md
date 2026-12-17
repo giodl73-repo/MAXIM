@@ -43,3 +43,5 @@ In the last chapter Brás takes comfort in having had no children and therefore 
 - [Reading Noli Me Tangere](60-READING-NOLI-ME-TANGERE.md) examines another nineteenth-century novel and its account of social power.
 
 - [Reading Pedro Páramo](80-READING-PEDRO-PARAMO.md) examines how shifting narrators disclose the history of a town.
+
+See also [Direct Address in Brás Cubas](DIRECT-ADDRESS-IN-BRAS-CUBAS.md).

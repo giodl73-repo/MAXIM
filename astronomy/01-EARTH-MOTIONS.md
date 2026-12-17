@@ -659,3 +659,5 @@ The ecliptic pole (around which the precession cone is centered) is at RAâ‰ˆ270Â
 See also [Celestial Coordinates and Reference Epochs](14-CELESTIAL-COORDINATES-REFERENCE-EPOCHS.md).
 
 See also [Stellar Magnitude Scales and Passbands](15-STELLAR-MAGNITUDES-PASSBANDS.md).
+
+See also [Eclipse Timings as Astronomical Records](ECLIPSE-TIMINGS-AS-ASTRONOMICAL-RECORDS.md).

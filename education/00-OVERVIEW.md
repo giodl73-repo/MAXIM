@@ -263,3 +263,5 @@ See also [Special Education Eligibility and Placement](27-SPECIAL-EDUCATION-ELIG
 See also [Community College Transfer Agreements](30-COMMUNITY-COLLEGE-TRANSFER-AGREEMENTS.md).
 
 See also [Rural Multigrade Schools and Escuela Nueva](RURAL-MULTIGRADE-SCHOOLS-AND-ESCUELA-NUEVA.md).
+
+See also [School Textbook Adoption](SCHOOL-TEXTBOOK-ADOPTION.md).

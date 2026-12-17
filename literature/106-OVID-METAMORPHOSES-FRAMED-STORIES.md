@@ -23,3 +23,5 @@ Read from the introduction of the daughters’ activity into the opening of the 
 Identify who tells each story and how a new speaker takes over. The sequence can invite a comparison among different transformations, while the framing action eventually leads to the daughters’ own fate. Use book and line numbers when comparing versions, since English prose, verse translations, and editions break up the telling differently. [@r35OvidBook4]
 
 See also [narrative theory](01-NARRATIVE-THEORY.md).
+
+See also [Venus as Storyteller in Ovid’s Metamorphoses](VENUS-AS-STORYTELLER-IN-OVIDS-METAMORPHOSES.md).

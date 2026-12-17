@@ -36,3 +36,5 @@ Consider two pieces of the same grade and size, one in a dry interior and anothe
 Grading properties and service adjustments should be taken from the same applicable system. A grade designation alone gives no span, connection capacity, or evidence that a specific existing piece has remained sound. [@r3WoodStressGrades]
 
 See also [engineered wood](07-ENGINEERED-WOOD.md) for products with different manufacturing and design properties.
+
+See also [Timber Moisture Assessment](TIMBER-MOISTURE-ASSESSMENT.md).

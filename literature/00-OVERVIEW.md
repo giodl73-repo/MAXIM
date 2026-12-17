@@ -699,3 +699,13 @@ See also [Cupid and Psyche in Apuleius](CUPID-AND-PSYCHE-IN-APULEIUS.md).
 See also [Collective Lament in Aeschylus’s Persians](COLLECTIVE-LAMENT-IN-AESCHYLUSS-PERSIANS.md).
 
 See also [Fictional Travel in Lucian’s True History](FICTIONAL-TRAVEL-IN-LUCIANS-TRUE-HISTORY.md).
+
+See also [Gwendolyn Brooks and Neighborhood Speech](GWENDOLYN-BROOKS-AND-NEIGHBORHOOD-SPEECH.md).
+
+See also [Restoration Comedy and Marriage Settlements](RESTORATION-COMEDY-AND-MARRIAGE-SETTLEMENTS.md).
+
+See also [Molière and the Stage Household](MOLIERE-AND-THE-STAGE-HOUSEHOLD.md).
+
+See also [Petrarch’s Canzoniere and Sequence](PETRARCHS-CANZONIERE-AND-SEQUENCE.md).
+
+See also [Homeric Similes and Everyday Labor](HOMERIC-SIMILES-AND-EVERYDAY-LABOR.md).

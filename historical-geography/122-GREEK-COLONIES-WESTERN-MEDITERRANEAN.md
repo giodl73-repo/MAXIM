@@ -23,3 +23,5 @@ On a map, locate the harbor and neighboring routes. Then examine imported and lo
 Two settlements linked to the same center can differ in layout, relations with neighbors, and the pace of expansion. Establish what each example shows and for which period. The label “colony” describes a historical relationship, while much of the local history still has to be reconstructed site by site. [@r35MetGreekColonies]
 
 See also [Phoenician Settlement at Motya](PHOENICIAN-SETTLEMENT-AT-MOTYA.md).
+
+See also [Archaic Greek Settlement at Pithekoussai and Cumae](PITHEKOUSSAI-AND-CUMAE.md).

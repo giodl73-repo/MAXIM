@@ -98,3 +98,11 @@ All 100 slots from 101 through 200 match the working catalog and their commissio
 - **Reference Integrity Auditor.** Each entry matches its planned Dewey division, including the replacements within divisions 110 and 210. The class counts match the release budget. The final two entries use dated sources on colonial Fiji and distinguish patrol itineraries from districtwide reporting in Papua.
 - **Executable Evidence Auditor.** The parallax, ionic strength, and dimensional inspection examples were recalculated. The release workflow covers the full directory, Explore, browser tests, source archive and search parity.
 - **Learner Advocate.** The final two entries explain provincial councils through membership and patrol posts through the journey and the reports it generated. Live acceptance follows deployment.
+
+## Batch 04 release review
+
+- **Reader Path Editor.** All 100 net new articles have a unique navigation listing and an inbound link from their commissioned article. Existing coverage informed replacements within Dewey 280, 290, and 310 and narrower treatments of monopsony, cemetery design, and colonial textile districts.
+- **Sources and Citations Editor.** The commissioning register gives a controlling source and locator for every slot. Local rendering verified 392 citations with return links.
+- **Reference Integrity Auditor.** The catalog retains all 3,800 prior routes, adds exactly the 100 delivered routes, and matches each slot's planned Dewey division. The class additions from 000 through 900 are 2, 12, 12, 12, 13, 5, 5, 9, 17, and 13.
+- **Executable Evidence Auditor.** The worked values were checked for monopsony hiring cost ($210 minus $180 is $30 per hour), stomatal index (100 out of 1,000 units is 10 percent), and timber moisture (15 grams of water per 100 grams of dry wood is 15 percent). Built directory, Explore, and search verification follow in CI. Live acceptance follows deployment.
+- **Learner Advocate.** The final pair connects the regional movement of labor to named estates and uses the two shores of an atoll islet to explain village position and land division.

@@ -23,3 +23,5 @@ A response centered on human freedom can address some suffering caused by choice
 A logical argument asks whether the relevant claims can all be true together. An evidential argument asks how the kinds and amounts of suffering affect the plausibility of theism. A proposal that establishes a possible reconciliation does not necessarily explain why the observed pattern should be expected. Identifying which question a response addresses makes it easier to compare approaches to natural evil. [@r35ProblemEvil]
 
 See also [divine hiddenness and religious belief](81-DIVINE-HIDDENNESS.md).
+
+See also [The Problem of Apparently Gratuitous Suffering](APPARENTLY-GRATUITOUS-SUFFERING.md).

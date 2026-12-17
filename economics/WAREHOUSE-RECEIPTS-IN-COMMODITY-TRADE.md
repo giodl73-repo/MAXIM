@@ -11,3 +11,5 @@ When studying a transaction, distinguish the goods received, the person entitled
 ## See also
 
 - [Economics](00-OVERVIEW.md)
+
+See also [Stock Reconciliation in Small Warehouses](STOCK-RECONCILIATION-IN-SMALL-WAREHOUSES.md).

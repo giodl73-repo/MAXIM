@@ -25,3 +25,5 @@ Suppose a learner studies a paragraph about how a tide gauge works. A question n
 The testing effect concerns later retention after retrieval practice. It is easiest to interpret when the comparison specifies both the activities that preceded the final test and what the final test asked the participant to do. [@r35TestEnhanced]
 
 See also [metacognitive calibration in learning](20-METACOGNITIVE-CALIBRATION-LEARNING.md).
+
+See also [Reminders and Episodic Memory Reconsolidation](REMINDERS-AND-EPISODIC-MEMORY-RECONSOLIDATION.md).

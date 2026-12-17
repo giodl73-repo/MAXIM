@@ -55,3 +55,5 @@ See also [rural depopulation and service access](41-RURAL-DEPOPULATION-SERVICE-A
 ## Related encyclopedia entries
 
 - [Madagascar's Central Highlands and Political Centers](59-MADAGASCAR-CENTRAL-HIGHLANDS-POLITICAL-CENTERS.md)
+
+See also [Marshall Islands Lagoon Settlements](MARSHALL-ISLANDS-LAGOON-SETTLEMENTS.md).

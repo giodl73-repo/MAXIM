@@ -11,3 +11,5 @@ The disagreement also prompts a question about the comparison itself. A person c
 ## See also
 
 - [Disagreement Between Epistemic Peers](30-DISAGREEMENT-EPISTEMIC-PEERS.md)
+
+See also [Intellectual Humility and Inquiry](INTELLECTUAL-HUMILITY-AND-INQUIRY.md).

@@ -23,3 +23,5 @@ An employee deciding whether to switch may need time to look for work, may lack 
 Researchers use evidence about hiring, separations, wages, and employment options. A concentration measure can help identify markets with few employers, while estimates of worker mobility speak to frictions that can matter even with more firms. Define the occupation, geography, period, and feasible substitutes before interpreting either measure. [@r35TreasuryMonopsony]
 
 See also [occupational licensing and worker mobility](21-OCCUPATIONAL-LICENSING-WORKER-MOBILITY.md).
+
+See also [Marginal Hiring Cost Under Monopsony](MARGINAL-HIRING-COST-UNDER-MONOPSONY.md).

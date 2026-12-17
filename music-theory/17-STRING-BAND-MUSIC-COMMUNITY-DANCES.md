@@ -36,3 +36,5 @@ The Lusk group’s “Altamont” is documented as a square-dance tune. Compare 
 
 - [Rhythm and Meter](03-RHYTHM-METER.md)
 - [Tango Social Dance and the Milonga](../dance/10-TANGO-SOCIAL-DANCE-MILONGA.md)
+
+See also [Cape Breton Fiddle Dance Repertory](CAPE-BRETON-FIDDLE-DANCE-REPERTORY.md).
