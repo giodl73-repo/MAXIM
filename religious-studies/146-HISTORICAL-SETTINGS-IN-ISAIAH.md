@@ -11,3 +11,5 @@ Readers can distinguish the time a passage addresses from hypotheses about when 
 ## See also
 
 - [Judaism](11-JUDAISM.md)
+
+See also [Textual Variants in the Great Isaiah Scroll](147-TEXTUAL-VARIANTS-IN-THE-GREAT-ISAIAH-SCROLL.md).
