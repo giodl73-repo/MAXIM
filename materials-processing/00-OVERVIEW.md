@@ -266,3 +266,5 @@ Example: Carburizing steel at 950°C vs 900°C
 **Processing history matters**: A part's current microstructure depends on ALL prior processing — casting, hot work, cold work, heat treatment, welding. Reversing one step often means redoing subsequent steps. Process sequencing is a constraint often violated by design changes.
 
 **Surface treatment changes are not free**: Adding a PVD coating, carburizing case, or anodize layer changes part dimensions (typically 1–25 µm), surface roughness, and sometimes residual stress state. Final machining must precede or follow treatment depending on the process. Design tolerances must account for coating thickness.
+
+See also [Porosity in Sintered Metal Bearings](POROSITY-IN-SINTERED-METAL-BEARINGS.md).

@@ -181,3 +181,5 @@ WHAT'S YOUR ChE QUESTION?
 **Steady state ≠ equilibrium.** A CSTR at steady state has constant concentrations, but the reaction is continuously running — it is NOT at chemical equilibrium (except at complete conversion). Equilibrium is a thermodynamic concept; steady state is a mass-balance concept.
 
 See also [Industrial Process Water Recirculation](06-INDUSTRIAL-WATER-RECIRCULATION.md).
+
+See also [Heat Recovery in Process Plants](HEAT-RECOVERY-IN-PROCESS-PLANTS.md).
