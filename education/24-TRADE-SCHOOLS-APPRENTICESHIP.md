@@ -11,3 +11,5 @@ The International Labour Organization's recommendation on quality apprenticeship
 ## See also
 
 - [education](00-OVERVIEW.md)
+
+See also [Recognition of Overseas Electrical Trade Skills in Australia](29-AUSTRALIAN-TRADE-SKILLS-RECOGNITION.md).
