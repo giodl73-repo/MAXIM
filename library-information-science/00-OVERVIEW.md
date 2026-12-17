@@ -277,3 +277,5 @@ See also [Primary and secondary sources](PRIMARY-AND-SECONDARY-SOURCES.md).
 See also [Public libraries](PUBLIC-LIBRARIES.md).
 
 See also [Knowledge organization](KNOWLEDGE-ORGANIZATION.md).
+
+See also [Reference works](REFERENCE-WORKS.md).

@@ -304,3 +304,5 @@ See also [Newspaper Morgues and Clipping Files](11-NEWSPAPER-MORGUES.md).
 See also [Newsroom Assignment Records](NEWSROOM-ASSIGNMENT-RECORDS.md).
 
 See also [News embargoes](NEWS-EMBARGOES.md).
+
+See also [Press pools](PRESS-POOLS.md).
