@@ -260,3 +260,5 @@ See also [Conditional Expectation as a Random Variable](10-CONDITIONAL-EXPECTATI
 See also [Administrative Counts and Duplicate Records](98-ADMINISTRATIVE-COUNTS-AND-DUPLICATE-RECORDS.md).
 
 See also [Bayes' theorem](BAYES-THEOREM.md).
+
+See also [The birthday problem](THE-BIRTHDAY-PROBLEM.md).

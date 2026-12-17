@@ -228,3 +228,5 @@ See also [Public Health Visiting in England](14-PUBLIC-HEALTH-VISITING-IN-ENGLAN
 See also [Community Mental Health Outreach](15-COMMUNITY-MENTAL-HEALTH-OUTREACH.md).
 
 See also [Harm Reduction Service Delivery](HARM-REDUCTION-SERVICE-DELIVERY.md).
+
+See also [Screening and diagnostic follow-up](SCREENING-AND-DIAGNOSTIC-FOLLOW-UP.md).
