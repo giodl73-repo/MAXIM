@@ -41,3 +41,5 @@ The example depends on the diners' relevant competence and common evidence. In a
 See also [epistemology](02-EPISTEMOLOGY.md).
 
 See also [Prior Justification in Peer Disagreement](79-PRIOR-JUSTIFICATION-IN-PEER-DISAGREEMENT.md).
+
+See also [Trust in Expert Consensus](TRUST-IN-EXPERT-CONSENSUS.md).
