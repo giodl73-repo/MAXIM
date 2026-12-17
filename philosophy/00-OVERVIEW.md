@@ -539,3 +539,5 @@ See also [Possible Worlds and Nonactual Individuals](POSSIBLE-WORLDS-AND-NONACTU
 See also [Temporal Precedence in Evidence Diagrams](TEMPORAL-PRECEDENCE-IN-EVIDENCE-DIAGRAMS.md).
 
 See also [When Parts Compose a Whole](WHEN-PARTS-COMPOSE-A-WHOLE.md).
+
+See also [Embodiment and Habit in Merleau-Ponty](EMBODIMENT-AND-HABIT-IN-MERLEAU-PONTY.md).
