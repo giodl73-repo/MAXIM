@@ -86,3 +86,5 @@ See also [Buddhist Funerary Rites in Japan](98-JAPANESE-BUDDHIST-FUNERARY-RITES.
 See also [Theravāda Buddhism](THERAVADA-BUDDHISM.md).
 
 See also [Mahayana Buddhism](MAHAYANA-BUDDHISM.md).
+
+See also [Vajrayāna Buddhism](VAJRAYANA-BUDDHISM.md).
