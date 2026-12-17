@@ -115,3 +115,5 @@ See also [Jewish religious movements in the United States](JEWISH-RELIGIOUS-MOVE
 See also [Jewish diaspora communities and institutions](JEWISH-DIASPORA-COMMUNITIES-AND-INSTITUTIONS.md).
 
 See also [The Torah](THE-TORAH.md).
+
+See also [Jewish liturgical languages](JEWISH-LITURGICAL-LANGUAGES.md).
