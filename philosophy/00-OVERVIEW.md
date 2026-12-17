@@ -551,3 +551,7 @@ See also [Knowledge-How and Practical Skill](KNOWLEDGE-HOW-AND-PRACTICAL-SKILL.m
 See also [Existentialism and Bad Faith](EXISTENTIALISM-AND-BAD-FAITH.md).
 
 See also [Hannah Arendt on Judgment](HANNAH-ARENDT-ON-JUDGMENT.md).
+
+See also [Memory as a source of knowledge](MEMORY-AS-A-SOURCE-OF-KNOWLEDGE.md).
+
+See also [Moral standards and decision procedures](MORAL-STANDARDS-AND-DECISION-PROCEDURES.md).

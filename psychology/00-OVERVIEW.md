@@ -428,3 +428,5 @@ See also [Learned Helplessness and Controllability](LEARNED-HELPLESSNESS-AND-CON
 See also [Scale Invariance in Interval Timing](SCALE-INVARIANCE-IN-INTERVAL-TIMING.md).
 
 See also [Object Permanence Task Design](OBJECT-PERMANENCE-TASK-DESIGN.md).
+
+See also [Temperament](TEMPERAMENT.md).
