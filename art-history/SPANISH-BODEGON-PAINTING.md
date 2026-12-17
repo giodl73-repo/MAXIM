@@ -11,3 +11,5 @@ The comparison shows how much work an arrangement of objects can do. The ledge i
 ## See also
 
 - [Object Grouping in Dutch Still-Life Painting](43-DUTCH-STILL-LIFE-OBJECT-GROUPING.md)
+
+See also [Mexican Viceregal Casta Painting](MEXICAN-VICEREGAL-CASTA-PAINTING.md).
