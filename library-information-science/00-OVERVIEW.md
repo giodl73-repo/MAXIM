@@ -261,3 +261,5 @@ He was a mathematician first, and the Five Laws plus faceted classification are 
 small, generative axiom set that predicts modern search-system design with eerie
 accuracy. Reading him is like reading a design doc for a relevance-ranked,
 scalable, multi-axis retrieval system written before the computer existed.
+
+See also [Archival Appraisal and Sampling](18-ARCHIVAL-APPRAISAL-SAMPLING.md).

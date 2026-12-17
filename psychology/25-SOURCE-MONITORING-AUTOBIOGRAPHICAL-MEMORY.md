@@ -23,3 +23,5 @@ A remembered experience can include sensory detail, context, or information abou
 An experiment can expose a participant to material under two conditions, then test both recognition and source attribution. For an autobiographical question, a researcher can apply a related distinction by recording which parts a participant reports experiencing and which parts were learned later. A highly detailed report alone does not establish the channel by which the person acquired every detail. [@r35SourceMonitoring]
 
 See also [eyewitness memory](11-EYEWITNESS-MEMORY.md).
+
+See also [Memory for Recurring Events and Script Formation](29-RECURRING-EVENTS-SCRIPT-MEMORY.md).

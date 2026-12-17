@@ -30,3 +30,5 @@ Outside simple examples, two defaults can support incompatible conclusions. Some
 See also [logic](01-LOGIC.md) and [induction and underdetermination](29-INDUCTION-AND-UNDERDETERMINATION.md).
 
 See also [Free Logic and Empty Names](50-FREE-LOGIC-EMPTY-NAMES.md).
+
+See also [Relevant Logic and Implication](57-RELEVANT-LOGIC-IMPLICATION.md).
