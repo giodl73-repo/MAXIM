@@ -237,3 +237,5 @@ High CEC means high capacity to hold cation nutrients (Ca2+, Mg2+, K+, NH4+); it
 
 **"Degraded soil" often looks identical to healthy soil on the surface.**
 Compaction, P depletion, salinization, and organic matter loss are largely invisible from surface appearance. Full assessment requires horizon examination, laboratory analysis, and biological characterization.
+
+See also [Soil Salinity in Irrigated Agriculture](10-IRRIGATED-SOIL-SALINITY.md).

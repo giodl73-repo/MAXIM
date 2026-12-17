@@ -235,3 +235,5 @@ potentials, generative models) is referenced in `10` but the ML theory lives in
 `machine-learning-theory/`.
 
 See also [Chemical Activity in Nonideal Solutions](12-CHEMICAL-ACTIVITY-SOLUTIONS.md).
+
+See also [Buffers and Polyprotic Equilibria](13-POLYPROTIC-BUFFERS.md).
