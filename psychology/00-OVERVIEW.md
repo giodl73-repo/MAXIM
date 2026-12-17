@@ -430,3 +430,5 @@ See also [Scale Invariance in Interval Timing](SCALE-INVARIANCE-IN-INTERVAL-TIMI
 See also [Object Permanence Task Design](OBJECT-PERMANENCE-TASK-DESIGN.md).
 
 See also [Temperament](TEMPERAMENT.md).
+
+See also [Personality traits across situations](PERSONALITY-TRAITS-ACROSS-SITUATIONS.md).
