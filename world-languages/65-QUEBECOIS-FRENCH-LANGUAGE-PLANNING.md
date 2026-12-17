@@ -23,3 +23,5 @@ The Charter identifies French as Québec’s official language and addresses par
 Institutional support for French can also involve developing or recommending terminology for specialized work. A public rule about the language of a document and a recommended French technical term answer different questions. The first concerns which language is used in a setting. The second helps a writer choose words within that language. Both are part of the history of French language planning in Québec. For comparisons over time, keep policy announcements, institutional guidance, and evidence of actual usage distinct. [@r35QuebecCharter] [@r35QuebecOqlf]
 
 See also the [French language reference](04-FRENCH.md).
+
+See also [Québec French in Film Dubbing](123-QUEBEC-FRENCH-DUBBING.md).

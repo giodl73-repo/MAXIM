@@ -38,3 +38,5 @@ The bank is evidence of organized terminology work. To assess how widely a term 
 See also [Occitan literary standards](20-OCCITAN-LITERARY-STANDARDS.md) for a different case of how written conventions develop.
 
 [Greek from Katharevousa to Demotic](30-GREEK-KATHAREVOUSA-DEMOTIC.md) examines how education policy changed the institutional use of Greek varieties.
+
+See also [The Icelandic Gigaword Corpus](122-ICELANDIC-GIGAWORD-CORPUS.md).
