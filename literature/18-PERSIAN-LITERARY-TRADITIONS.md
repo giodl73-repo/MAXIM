@@ -55,3 +55,5 @@ See also [world literature](06-WORLD-LITERATURE.md).
 See also [Reading the Shahnameh](21-READING-THE-SHAHNAMEH.md).
 
 See also [Ottoman Turkish Literary Traditions](24-OTTOMAN-TURKISH-LITERARY-TRADITIONS.md).
+
+See also [Couplet Sequence in Hafez’s First Ghazal](179-COUPLET-SEQUENCE-IN-HAFEZS-FIRST-GHAZAL.md).

@@ -64,3 +64,15 @@ Slot 11 now covers serial position in free recall within division 150. The overl
 - **Reference Integrity Auditor.** The Augustine article treats the garden episode as retrospective testimony. The Isaiah article distinguishes the time a passage addresses from the chronology of composition and editing.
 - **Executable Evidence Auditor.** The examples can be checked against the cited passages. Rendering verified 65 citation backlinks across the 17 delivered articles in Batch 02.
 - **Learner Advocate.** The conversion example now names Romans 13:13–14. The Aquinas and Isaiah entries introduce the interpretive problem through goodness and the named ruler Cyrus.
+
+## Batch 02 checkpoint after slot 186
+
+The working catalog contains 3,686 entries. All 86 delivered slots match the commissioning and catalog records for their Dewey divisions. The remaining allocation is one literature entry in 890 and all 13 history and geography entries. The other eight classes meet their batch quotas.
+
+- **Reader Path Editor.** Nine religion entries were linked from more specific articles than the commissioning ledger named. The ledger now names the published-source paths used in the working branch, including the Isaiah chronology and the survey of Tibetan Buddhist institutions. Give slot 187 an inbound link from Persian Literary Traditions. That survey already introduces the ghazal and suggests comparing its couplets.
+- **Sources and Citations Editor.** The Pindar reading cites line ranges and the Thucydides reading cites chapters and sections. For slot 187, identify the Persian text and the translation used to compare particular couplets. For slot 188, give readers two identifiable treaty witnesses or texts and cite the clauses being compared.
+- **Reference Integrity Auditor.** Slot 186 concerns Thucydides as a writer. Its argument follows the sequence of his account from symptoms to civic effects, which fits the literature allocation. For slot 188, identify whether the comparison concerns duplicate copies, translations, or differently worded texts. Record what each document can establish and keep the classification with historical method.
+- **Executable Evidence Auditor.** The working delivery register records 394 rendered citation calls, and the Markdown contains the corresponding number in every delivered article. Run the rendered and navigation checks on the complete batch before release.
+- **Learner Advocate.** The two latest literature entries open with the event and then show what the writer does with it. For the history allocation, introduce the specific record, place, or artifact before asking the reader to interpret it.
+
+Complete the remaining entries, review their article-level evidence, and verify public discovery and citation backlinks at the 3,700 checkpoint.
