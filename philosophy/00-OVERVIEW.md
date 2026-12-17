@@ -527,3 +527,9 @@ See also [Fichte’s Self-Positing I](75-FICHTE-SELF-POSITING.md).
 See also [Ordinary Language Philosophy](76-ORDINARY-LANGUAGE-PHILOSOPHY.md).
 
 See also [Abstract Objects in Mathematics](78-ABSTRACT-OBJECTS-IN-MATHEMATICS.md).
+
+See also [Evidence from Absence](80-EVIDENCE-FROM-ABSENCE.md).
+
+See also [Thomas Hill Green and the Common Good](81-THOMAS-HILL-GREEN-AND-THE-COMMON-GOOD.md).
+
+See also [Immanent Critique in Critical Theory](82-IMMANENT-CRITIQUE-IN-CRITICAL-THEORY.md).
