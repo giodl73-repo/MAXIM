@@ -431,3 +431,5 @@ See also [Consonant Harmony](26-CONSONANT-HARMONY.md).
 See also [Tone Sandhi and Phrase Boundaries](27-TONE-SANDHI-AND-PHRASE-BOUNDARIES.md).
 
 See also [Community Language Documentation Agreements](28-COMMUNITY-LANGUAGE-DOCUMENTATION-AGREEMENTS.md).
+
+See also [Serial Verbs and Event Structure](SERIAL-VERBS-AND-EVENT-STRUCTURE.md).

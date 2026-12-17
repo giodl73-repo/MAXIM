@@ -227,3 +227,5 @@ TRANSLATION GUIDES
 **Machine translation vs. human translation**: Not a simple quality hierarchy. NMT produces fluent output that often fools non-experts. But MQM (multidimensional quality metrics) and human evaluators find systematic failures: hallucination (making up facts), pragmatic failure (missing register, irony), cultural inadequacy. For literary and legal translation, human translation remains standard. For bulk technical translation, NMT with human post-editing is the industry norm.
 
 **"Lost in translation" is not the whole story**: Robert Frost's "poetry is what is lost in translation" is a popular but partial view. Gregory Rabassa, who translated García Márquez, argued some things are *gained* in translation — a skilled translator can make explicit what was culturally implicit, and some texts improve in translation. Jorge Luis Borges wrote that some texts have been improved by their translations.
+
+See also [Terminology Banks for Public Translation](TERMINOLOGY-BANKS-FOR-PUBLIC-TRANSLATION.md).
