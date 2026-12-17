@@ -50,3 +50,5 @@ See also [philosophy of testimony](12-PHILOSOPHY-OF-TESTIMONY.md).
 - Ask which alternatives are plausible for the person choosing.
 - Identify what waiting would do to the opportunity.
 - State what evidence could settle the question and what remains open.
+
+See also [John Dewey and Pragmatist Inquiry](DEWEY-AND-PRAGMATIST-INQUIRY.md).
