@@ -462,3 +462,7 @@ See also [Colour and Oil Glazes in Titian’s Bacchus and Ariadne](46-TITIAN-COL
 See also [Painting and Narrative in the Shahnama of Shah Tahmasp](47-PAINTING-SEQUENCE-IN-THE-SHAH-TAHMASP-SHAHNAMA.md).
 
 See also [Mezzotint Tonal Printing](48-MEZZOTINT-TONAL-PRINTING.md).
+
+See also [Garden Statuary and Sight Lines at Versailles](49-VERSAILLES-GARDEN-STATUARY-AND-SIGHT-LINES.md).
+
+See also [Predella Panels in Sienese Altarpieces](50-SIENESE-ALTARPIECE-PREDELLA-PANELS.md).
