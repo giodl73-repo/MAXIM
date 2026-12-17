@@ -42,3 +42,5 @@ A change in spoken Amharic can leave more than one traditional consonant family 
 
 - [Amharic Prose and the Ethiopian Novel](../literature/33-AMHARIC-PROSE-ETHIOPIAN-NOVEL.md) explores prose written and circulated in Amharic.
 - [Amazigh Language Standardization and Tifinagh](39-AMAZIGH-STANDARDIZATION-TIFINAGH.md) gives another example of the relationship between a script and a digital character set.
+
+See also [Amharic in Addis Zemen](AMHARIC-IN-ADDIS-ZEMEN.md).
