@@ -55,3 +55,5 @@ The same evidence rule applies to smaller changes. Suppose a bilingual speaker q
 | Speakers switch codes in an interaction | A recording, the surrounding turns, and the speakers’ roles |
 | A community borrowed a form | Recurrent use across speakers and contexts |
 | Contact shaped a language structure | Comparative evidence and an independently documented history of contact |
+
+See also [Community Language Archives and Permissions](12-LANGUAGE-ARCHIVES-AND-PERMISSIONS.md).

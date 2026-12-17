@@ -461,3 +461,5 @@ See also [Literary Periodization Across Languages](29-LITERARY-PERIODIZATION.md)
 See also [West African Vernacular Print Traditions](30-WEST-AFRICAN-VERNACULAR-PRINT.md).
 
 See also [Translation and the Reception of Poetry](31-TRANSLATION-RECEPTION-POETRY.md).
+
+See also [Reading The Good Soldier Through Dowell’s Opening](92-READING-THE-GOOD-SOLDIER.md).
