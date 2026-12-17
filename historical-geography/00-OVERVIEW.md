@@ -482,3 +482,7 @@ See also [The Viceroyalty of the Río de la Plata](167-RIO-DE-LA-PLATA-VICEROYAL
 See also [Chilean Nitrate Districts and Company Towns](168-CHILEAN-NITRATE-COMPANY-TOWNS.md).
 
 See also [Australian Pastoral Districts and Land Tenure](169-AUSTRALIAN-PASTORAL-LAND-TENURE.md).
+
+See also [Caravan Stages from Sijilmasa to Taghaza](170-SIJILMASA-TAGHAZA-CARAVAN-STAGES.md).
+
+See also [Transhumance Between Pindus and Thessaly](171-TRANSHUMANCE-BETWEEN-PINDUS-AND-THESSALY.md).

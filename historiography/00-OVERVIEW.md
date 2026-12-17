@@ -224,3 +224,5 @@ See also [Women’s Biographical Directories and Archival Gaps](12-BIOGRAPHICAL-
 See also [Identifying Settlements with Historical Gazetteers](13-GAZETTEER-SETTLEMENT-IDENTIFICATION.md).
 
 See also [Building Chronologies from Historical Correspondence](14-CHRONOLOGIES-FROM-CORRESPONDENCE.md).
+
+See also [Territorial Claims in John Mitchell’s Map](15-TERRITORIAL-CLAIMS-IN-THE-MITCHELL-MAP.md).
