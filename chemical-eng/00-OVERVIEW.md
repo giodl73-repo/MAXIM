@@ -179,3 +179,5 @@ WHAT'S YOUR ChE QUESTION?
 **Separation costs dominate.** In most chemical plants, 40-80% of capital and operating cost is in separations, not reactions. Choosing the right separation method (distillation vs extraction vs membrane) is often the most consequential design decision.
 
 **Steady state ≠ equilibrium.** A CSTR at steady state has constant concentrations, but the reaction is continuously running — it is NOT at chemical equilibrium (except at complete conversion). Equilibrium is a thermodynamic concept; steady state is a mass-balance concept.
+
+See also [Industrial Process Water Recirculation](06-INDUSTRIAL-WATER-RECIRCULATION.md).

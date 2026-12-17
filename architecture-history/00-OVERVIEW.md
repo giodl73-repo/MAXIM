@@ -436,3 +436,5 @@ Structural expression is a style choice, not a moral obligation.
 See also [Courtyard Houses in Fez](13-COURTYARD-HOUSES-FEZ.md).
 
 See also [Timber Framing in Japan’s Gasshō-zukuri Houses](14-JAPANESE-GASSHO-TIMBER-FRAMING.md).
+
+See also [Earthen Architecture in Djenné](15-DJENNE-EARTHEN-ARCHITECTURE.md).

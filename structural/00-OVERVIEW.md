@@ -190,3 +190,5 @@ WHAT STRUCTURAL PROBLEM ARE YOU SOLVING?
         └─ Is the ground involved (foundation, retaining wall, slope)?
             └─► 04-GEOTECHNICAL
 ```
+
+See also [Strain-Gauge Placement in Structural Load Tests](05-STRAIN-GAGE-PLACEMENT.md).
