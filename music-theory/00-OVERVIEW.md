@@ -401,3 +401,5 @@ See also [Klezmer Dance Repertoire and Immigrant Recordings](23-KLEZMER-DANCE-RE
 See also [Sicilian Frame Drum and Song](20-SICILIAN-FRAME-DRUM-AND-SONG.md).
 
 See also [Multipart Singing at Baltic Festivals](MULTIPART-SINGING-AT-BALTIC-FESTIVALS.md).
+
+See also [Nubian Wedding Music in Cairo](NUBIAN-WEDDING-MUSIC-IN-CAIRO.md).
