@@ -284,3 +284,5 @@ to a time structure. LTL quantifies over paths; CTL quantifies over branching fu
 underlie hardware and software model checking.
 
 See also [Dialogical Approaches to Argument](10-DIALOGICAL-ARGUMENT.md).
+
+See also [Causal Inference and Counterfactual Dependence](11-CAUSAL-COUNTERFACTUAL-DEPENDENCE.md).

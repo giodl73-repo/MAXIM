@@ -513,3 +513,7 @@ See also [Laws of Nature and Necessity](66-LAWS-OF-NATURE-NECESSITY.md).
 See also [Understanding and Explanation](67-UNDERSTANDING-EXPLANATION.md).
 
 See also [Personalism and the Concept of the Person](68-PERSONALISM.md).
+
+See also [Mohist Standards and Analogical Argument](69-MOHIST-STANDARDS-ANALOGY.md).
+
+See also [Simone Weil on Attention and Obligation](70-SIMONE-WEIL-ATTENTION-OBLIGATION.md).

@@ -398,3 +398,7 @@ See also [Ecological Momentary Assessment in Psychology](36-ECOLOGICAL-MOMENTARY
 See also [Joint Attention in Early Development](37-JOINT-ATTENTION.md).
 
 See also [Appraisal Theories of Emotion](38-APPRAISAL-THEORIES-EMOTION.md).
+
+See also [Stereotype Threat and Experimental Design](39-STEREOTYPE-THREAT-DESIGN.md).
+
+See also [Within-Person Designs in Psychology](40-WITHIN-PERSON-DESIGNS.md).
