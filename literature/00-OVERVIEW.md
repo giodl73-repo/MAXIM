@@ -685,3 +685,5 @@ See also [Unreliable Correspondents in Epistolary Fiction](UNRELIABLE-CORRESPOND
 See also [Love and Writing in Astrophil and Stella](LOVE-AND-WRITING-IN-ASTROPHIL-AND-STELLA.md).
 
 See also [Crowd and Viewpoint in Zola’s Germinal](CROWD-AND-VIEWPOINT-IN-ZOLAS-GERMINAL.md).
+
+See also [Mirandolina’s Asides in Goldoni’s La locandiera](MIRANDOLINAS-ASIDES-IN-GOLDONI.md).

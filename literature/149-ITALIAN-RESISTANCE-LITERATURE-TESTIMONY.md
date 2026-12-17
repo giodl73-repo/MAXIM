@@ -11,3 +11,5 @@ An anthology lets individual memories acquire a setting among other accounts. It
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+See also [Primo Levi and the Order of Testimony](PRIMO-LEVI-AND-THE-ORDER-OF-TESTIMONY.md).
