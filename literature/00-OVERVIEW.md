@@ -625,3 +625,9 @@ See also [Harriet Jacobs and the Architecture of Concealment](157-HARRIET-JACOBS
 See also [Place and Belonging in Haunani-Kay Trask’s Poetry](158-PLACE-IN-HAUNANI-KAY-TRASKS-POETRY.md).
 
 See also [Arrival in The Lonely Londoners](159-ARRIVAL-IN-THE-LONELY-LONDONERS.md).
+
+See also [Legal Authority in Kleist’s Michael Kohlhaas](160-LEGAL-AUTHORITY-IN-MICHAEL-KOHLHAAS.md).
+
+See also [Gotthelf’s New Bernese Almanac](161-GOTTHELFS-NEW-BERNESE-ALMANAC.md).
+
+See also [Rastignac Across Balzac’s Novels](162-RASTIGNAC-ACROSS-BALZACS-NOVELS.md).
