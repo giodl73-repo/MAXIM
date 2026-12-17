@@ -275,3 +275,5 @@ Each mass extinction is covered in detail in 07-MASS-EXTINCTIONS.md.
 **Cambrian Explosion is not actually instantaneous**: The "explosion" of animal body plans occurred over ~20–25 million years (535–510 Ma) — not overnight. In geologic time this is rapid (hence the term), but it's not a singular moment. Precambrian molecular clocks suggest animal lineages diverged even earlier — the Cambrian records when they became abundant and fossilizable, not when they originated.
 
 **Pre-Cambrian ≠ no life**: The Precambrian (Hadean + Archean + Proterozoic, ~88% of Earth history) had extensive life — just mostly microbial. Prokaryotes from ~3.8 Ga, eukaryotes from ~1.8 Ga, multicellular organisms from ~600–700 Ma. The Cambrian marks when HARD PARTS (shells, skeletons) appeared widely, making the record far more visible — it's partly a preservational artifact.
+
+See also [Taphonomic Bias in Fossil Assemblages](12-TAPHONOMIC-BIAS.md).

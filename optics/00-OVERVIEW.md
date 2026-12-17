@@ -268,3 +268,5 @@ Practical examples:
 **The wave-particle debate is resolved**: Light is a quantum field. It exhibits wave behavior in propagation experiments and particle behavior in detection events. For engineering: use wave optics for propagation, use photon counting for weak-light detection. These are not contradictions — they are different asymptotic regimes of QED.
 
 **NA (numerical aperture) is not just a microscope concept**: NA = n sin(theta_max) governs resolution, depth of field, and fiber guidance. It appears identically in microscope objectives, camera lenses (as f/#), and optical fibers. Same physics, different vocabulary.
+
+See also [Coherence and Interference in Wave Experiments](08-COHERENCE-INTERFERENCE.md).
