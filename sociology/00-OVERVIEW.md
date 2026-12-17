@@ -325,3 +325,5 @@ Race is socially constructed — the categories are human-made, shift historical
 Weber's bureaucracy is an analytical construct — a pure form against which real organizations can be compared. No real organization is a perfect bureaucracy. Weber used ideal types as heuristic tools for comparison, not descriptions of actual institutions. Real bureaucracies always have informal networks, personality-based authority, and rule-bending that the ideal type excludes.
 
 See also [Social Network Analysis of Neighborhoods](11-NEIGHBORHOOD-SOCIAL-NETWORKS.md).
+
+See also [Snowball Sampling in Social Research](12-SNOWBALL-SAMPLING.md).
