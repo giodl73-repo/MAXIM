@@ -255,3 +255,7 @@ See also [Curricular Tracking and Course Placement](23-CURRICULAR-TRACKING-COURS
 See also [Trade Schools and Apprenticeship Articulation](24-TRADE-SCHOOLS-APPRENTICESHIP.md).
 
 See also [School Inspection and Improvement Plans](25-SCHOOL-INSPECTION-IMPROVEMENT.md).
+
+See also [Adult Literacy Instruction and Placement](26-ADULT-LITERACY-PLACEMENT.md).
+
+See also [Special Education Eligibility and Placement](27-SPECIAL-EDUCATION-ELIGIBILITY-PLACEMENT.md).

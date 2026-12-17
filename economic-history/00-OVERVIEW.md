@@ -461,3 +461,5 @@ law/ (commercial law)   ←→  Contract enforcement, property rights
 | A crisis or depression claim | Track credit expansion, asset prices, gold/exchange-rate regime, policy response, and balance-sheet effects. | Monetary, financial, and real-sector explanations often interact. |
 | Institutional persistence | Look for property rights, state capacity, legal enforcement, elite incentives, and path dependence. | Institutions are endogenous; avoid treating them as magic exogenous causes. |
 | Convergence/divergence | Compare initial income, human capital, technology adoption, trade access, demographics, and policy regimes. | Total GDP and per-capita GDP answer different questions. |
+
+See also [Trade Fairs and Industrial Exhibitions](10-TRADE-FAIRS-INDUSTRIAL-EXHIBITIONS.md).
