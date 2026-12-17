@@ -594,3 +594,9 @@ See also [Cypriot Greek and Register Switching](107-CYPRIOT-GREEK-REGISTER-SWITC
 See also [Kalaallisut and Grammatical Word Structure](108-KALAALLISUT-WORD-STRUCTURE.md).
 
 See also [Bislama and Multilingual Schooling in Vanuatu](109-BISLAMA-MULTILINGUAL-SCHOOLS.md).
+
+See also [English and isiZulu in a South African Science Classroom](100-ENGLISH-ISIZULU-IN-SCIENCE-CLASSROOMS.md).
+
+See also [Luxembourgish in Parliamentary Speech](101-LUXEMBOURGISH-IN-PARLIAMENT.md).
+
+See also [Norman French in the Channel Islands](102-NORMAN-FRENCH-IN-THE-CHANNEL-ISLANDS.md).
