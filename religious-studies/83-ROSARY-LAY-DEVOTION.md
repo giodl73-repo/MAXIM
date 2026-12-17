@@ -23,3 +23,5 @@ The Annunciation belongs to the joyful mysteries. A person praying that decade c
 The rosary can be prayed alone or with others. Its portability allows the sequence to be used in a household or on a journey, as well as in a group gathered at church. In 2002 John Paul II proposed the luminous mysteries, drawn from events in Christ’s public ministry. That document is evidence of a papal proposal and interpretation of the prayer. Describing how a particular household or local community adopted it requires evidence about that setting. [@r35Rosarium, §§19, 21, 41]
 
 See also [Christianity](09-CHRISTIANITY.md) and [Christian hymnals and congregational song](35-CHRISTIAN-HYMNALS-CONGREGATIONAL-SONG.md).
+
+See also [Marian Rosary Confraternities](MARIAN-ROSARY-CONFRATERNITIES.md).
