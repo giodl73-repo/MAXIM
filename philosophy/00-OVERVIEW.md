@@ -541,3 +541,7 @@ See also [Temporal Precedence in Evidence Diagrams](TEMPORAL-PRECEDENCE-IN-EVIDE
 See also [When Parts Compose a Whole](WHEN-PARTS-COMPOSE-A-WHOLE.md).
 
 See also [Embodiment and Habit in Merleau-Ponty](EMBODIMENT-AND-HABIT-IN-MERLEAU-PONTY.md).
+
+See also [Countermodels and Logical Validity](COUNTERMODELS-AND-LOGICAL-VALIDITY.md).
+
+See also [Mary Wollstonecraft on Education and Independence](WOLLSTONECRAFT-ON-EDUCATION-AND-INDEPENDENCE.md).
