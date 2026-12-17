@@ -23,3 +23,5 @@ Start with the route from an entrance to a named monument or burial area. Note w
 The routes used in ceremonies and family visits can overlap with paths for grounds care and ordinary circulation. Design changes can also affect plant cover and the visibility of older monuments. A historic plan establishes the arrangement at one stage. Evidence from site records, later maps, and observation is needed to explain features visible today. That distinction is especially useful in a cemetery whose grounds have developed over successive generations. [@r35MountAuburn]
 
 See also the [urban planning overview](00-OVERVIEW.md).
+
+See also [The Landscape-Lawn Plan at Spring Grove](THE-LANDSCAPE-LAWN-PLAN-AT-SPRING-GROVE.md).
