@@ -25,3 +25,5 @@ The same form can carry different social meanings across places and situations. 
 See also the [Spanish language reference](02-SPANISH.md).
 
 See also [Andalusian Pronunciation and Migration](77-ANDALUSIAN-PRONUNCIATION-MIGRATION.md).
+
+See also [Palenquero and Community Language Maintenance](87-PALENQUERO-LANGUAGE-MAINTENANCE.md).

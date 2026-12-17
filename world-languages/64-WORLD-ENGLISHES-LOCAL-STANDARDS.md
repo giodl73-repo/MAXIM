@@ -25,3 +25,5 @@ Kachru’s influential model groups settings by how English spread and the funct
 See also the [world languages overview](00-OVERVIEW.md) and [sociolinguistics](../linguistics/08-SOCIOLINGUISTICS.md).
 
 See also [English Creoles of the Eastern Caribbean](73-EASTERN-CARIBBEAN-ENGLISH-CREOLES.md).
+
+See also [Singapore English Across Registers](83-SINGAPORE-ENGLISH-REGISTERS.md).

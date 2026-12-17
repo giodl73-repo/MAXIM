@@ -21,3 +21,5 @@ Start with a documented name and identify whose usage it records. A broad name o
 ## Preserve useful access points
 
 A catalogue can retain alternative names for search while documenting the preferred display name and where that preference comes from. A stable identifier helps track a record when a name changes. It still matters to check whether two sources use different labels for the same variety or use a similar label for different scopes. [@r35GlottologNames]
+
+See also [Language Names Across Censuses and Catalogs](82-LANGUAGE-NAMES-CENSUSES-CATALOGS.md).

@@ -65,3 +65,5 @@ Four of five rows have SOV order. Keeping one language per family gives two SOV 
 See also [Evidentiality and Information Source](13-EVIDENTIALITY-INFORMATION-SOURCE.md).
 
 See also [Switch-Reference in Clause Chains](15-SWITCH-REFERENCE-CLAUSE-CHAINS.md).
+
+See also [Differential Object Marking](17-DIFFERENTIAL-OBJECT-MARKING.md).

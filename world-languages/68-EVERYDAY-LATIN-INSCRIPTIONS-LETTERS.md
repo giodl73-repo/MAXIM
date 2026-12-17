@@ -25,3 +25,5 @@ A spelling at odds with literary norms can prompt a hypothesis about pronunciati
 See also [historical linguistics](../linguistics/06-HISTORICAL-LINGUISTICS.md).
 
 See also [Medieval Latin in Charters](78-MEDIEVAL-LATIN-CHARTERS.md).
+
+See also [Church Latin Pronunciation Traditions](88-CHURCH-LATIN-PRONUNCIATION.md).

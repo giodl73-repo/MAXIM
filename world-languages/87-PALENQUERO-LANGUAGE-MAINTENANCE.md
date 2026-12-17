@@ -1,0 +1,23 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:world-languages:palenquero-language-maintenance
+kind: guide
+module: world-languages
+section: world-languages
+title: "Palenquero and Community Language Maintenance"
+status: in-review
+source_custody: partial
+current_path: world-languages/87-PALENQUERO-LANGUAGE-MAINTENANCE.md
+canonical_path: world-languages/87-PALENQUERO-LANGUAGE-MAINTENANCE.md
+---
+# 87 — Palenquero and Community Language Maintenance
+
+Palenquero is a creole associated with San Basilio de Palenque in Colombia. Descriptions of its grammar address features of the language itself. Accounts of the community document how language use relates to social life and the transmission of knowledge. Comparing those records helps distinguish a feature documented by linguists from an account of who uses it and where. [@r35PalenqueUnesco] [@r35PalenqueroApics]
+
+## Follow transmission across settings
+
+A speaker can encounter Palenquero at home, in cultural activity, or in an educational setting. Participation in one setting does not establish the same degree of command or frequency of use in another. To assess a maintenance project, identify who designed the activities, which learners it reaches, and what kind of language use was observed. [@r35PalenqueUnesco] [@r35PalenqueroApics]
+
+## Connect materials to a variety
+
+A teaching text or recording can supply evidence for a form used by particular speakers. Compare its purpose and audience with the descriptions in an atlas or grammar. This keeps work by community members visible as its own source of evidence rather than treating it as an illustration of an outsider’s description. [@r35PalenqueUnesco] [@r35PalenqueroApics]

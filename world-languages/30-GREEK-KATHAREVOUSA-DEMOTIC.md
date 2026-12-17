@@ -41,3 +41,5 @@ See also [Icelandic language planning and terminology](27-ICELANDIC-LANGUAGE-PLA
 ## Further reading in MAXIM
 
 - [Modern Greek Fiction and the Language Question](../literature/69-MODERN-GREEK-FICTION-LANGUAGE-QUESTION.md)
+
+See also [Pontic Greek in Diaspora](89-PONTIC-GREEK-DIASPORA.md).
