@@ -307,3 +307,5 @@ Ra (µm)  Typical Process          Application
 **MES vs ERP**: ERP (SAP) owns cost, inventory, orders, and financials. MES owns real-time shop floor execution — machine utilization, work order tracking, quality holds, genealogy/traceability. They share data but serve different masters.
 
 **Surface finish Ra vs Rz**: Ra is the arithmetic mean roughness — the average. Rz is the mean peak-to-valley height — more sensitive to surface defects. Bearing surfaces often specify Rz because a single burr can cause failure that Ra wouldn't catch.
+
+See also [Casting Porosity and Quality Inspection](10-CASTING-POROSITY-AND-INSPECTION.md).

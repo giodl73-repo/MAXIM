@@ -271,3 +271,5 @@ Without preservation, there is no long-distance trade, no off-season food supply
 **The Maillard reaction ≠ caramelization.** Both produce browning, but Maillard is amino acids + reducing sugars at 140-165°C (meat, bread crust, coffee), caramelization is pure sucrose breakdown at 160-180°C. Different products, different temperatures, different reactants.
 
 **French cuisine domination is not inherent quality, it's historical accident.** French political centralization (Louis XIV), Paris as cultural capital, and Escoffier's systematic codification spread it globally. Japanese, Chinese, and Indian culinary traditions are equally sophisticated and far older.
+
+See also [Salt Curing and Water Activity](10-SALT-CURING-AND-WATER-ACTIVITY.md).
