@@ -365,3 +365,5 @@ See also [Recognition memory](RECOGNITION-MEMORY.md).
 See also [Semantic memory](SEMANTIC-MEMORY.md).
 
 See also [Context-dependent memory](CONTEXT-DEPENDENT-MEMORY.md).
+
+See also [The generation effect in memory](THE-GENERATION-EFFECT-IN-MEMORY.md).
