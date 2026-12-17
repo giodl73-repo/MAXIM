@@ -273,3 +273,5 @@ See also [Education systems and pathways](EDUCATION-SYSTEMS-AND-PATHWAYS.md).
 See also [Compulsory schooling](COMPULSORY-SCHOOLING.md).
 
 See also [School funding sources](SCHOOL-FUNDING-SOURCES.md).
+
+See also [Higher education qualification levels](HIGHER-EDUCATION-QUALIFICATION-LEVELS.md).
