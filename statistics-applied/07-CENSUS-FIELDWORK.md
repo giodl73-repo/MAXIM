@@ -58,3 +58,5 @@ See also [Censuses and Statistical Confidentiality](08-CENSUS-CONFIDENTIALITY.md
 ## Further reading in MAXIM
 
 - [Agricultural Censuses and Holding Definitions](16-AGRICULTURAL-CENSUSES-HOLDING-DEFINITIONS.md)
+
+See also [Post-Enumeration Surveys](POST-ENUMERATION-SURVEYS.md).
