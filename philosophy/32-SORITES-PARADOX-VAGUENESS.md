@@ -36,3 +36,5 @@ An epistemic theory holds that there is a sharp boundary and that we cannot know
 A practical definition may set a count for a particular rule or measurement. That makes the rule reproducible. The paradox concerns how ordinary vague language works where no such stipulated count governs its use. [@r3SepSorites]
 
 See also [induction and underdetermination](29-INDUCTION-AND-UNDERDETERMINATION.md). The repeated inference in the sorites uses mathematical induction, which is distinct from projecting an empirical pattern.
+
+See also [Sharpenings in the Sorites Paradox](SHARPENINGS-IN-THE-SORITES-PARADOX.md).
