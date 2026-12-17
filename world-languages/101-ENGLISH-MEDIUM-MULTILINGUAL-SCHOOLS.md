@@ -13,3 +13,5 @@ The transition between languages of instruction can be a stage in a pupil's educ
 - [world languages](00-OVERVIEW.md)
 
 See also [English in Indian Higher Education](120-ENGLISH-IN-INDIAN-HIGHER-EDUCATION.md).
+
+See also [Ladin Schooling in South Tyrol](124-LADIN-SCHOOLING-IN-SOUTH-TYROL.md).
