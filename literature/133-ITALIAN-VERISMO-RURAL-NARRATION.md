@@ -11,3 +11,5 @@ Verga applies related choices of voice and perspective across stories and novels
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+See also [Manzoni’s Fictional Manuscript](MANZONIS-FICTIONAL-MANUSCRIPT.md).
