@@ -56,3 +56,5 @@ See also [psychological measurement](07-PSYCHOLOGICAL-MEASUREMENT.md).
 - For identification, find the contemporaneous record of instructions, choice, and confidence.
 
 See also [Source Monitoring in Autobiographical Memory](25-SOURCE-MONITORING-AUTOBIOGRAPHICAL-MEMORY.md).
+
+See also [Children’s Use of Visual Access in Conflicting Testimony](CHILDREN-AND-CONFLICTING-TESTIMONY.md).
