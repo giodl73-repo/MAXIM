@@ -271,3 +271,5 @@ See also [Incunabula Copy Censuses](22-INCUNABULA-COPY-CENSUSES.md).
 See also [Regional Learned Society Transactions in New Zealand](23-REGIONAL-LEARNED-SOCIETY-TRANSACTIONS.md).
 
 See also [Biographical Directories of Women Scientists](BIOGRAPHICAL-DIRECTORIES-OF-WOMEN-SCIENTISTS.md).
+
+See also [Primary and secondary sources](PRIMARY-AND-SECONDARY-SOURCES.md).
