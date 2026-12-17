@@ -2,7 +2,7 @@
 
 The baseline is the [published 4,000-entry Dewey catalog](../road-to-4000/DEWEY-ENTRIES.tsv) at commit `99ecd60d9405a5e64590b5b36441f98ddecca1f9`. Add 1,000 distinct encyclopedia entries in five releases of 200. Use the Dewey class to budget space and the reader's question to determine the scope of an entry.
 
-The [slot map](SLOTS.tsv) allocates all 1,000 positions across 40 subject clusters. A reserved slot identifies an area and level of coverage. Commissioning gives that slot a distinct question, an article scope, and evidence. The [coverage review](COVERAGE-REVIEW.tsv) begins that work against existing articles.
+The [slot map](SLOTS.tsv) allocates all 1,000 positions across 40 subject clusters. The [candidate ledger](CANDIDATES.tsv) names a topic for each position. Its provisional Dewey classes follow the budget. Assign three-digit divisions and check substantive overlap during commissioning. A normalized title comparison against the 4,000-entry catalog checks identical names. The [coverage review](COVERAGE-REVIEW.tsv) begins the article-level comparison against existing articles.
 
 ## Coverage and release budget
 
