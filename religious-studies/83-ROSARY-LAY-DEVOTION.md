@@ -25,3 +25,5 @@ The rosary can be prayed alone or with others. Its portability allows the sequen
 See also [Christianity](09-CHRISTIANITY.md) and [Christian hymnals and congregational song](35-CHRISTIAN-HYMNALS-CONGREGATIONAL-SONG.md).
 
 See also [Marian Rosary Confraternities](MARIAN-ROSARY-CONFRATERNITIES.md).
+
+See also [The Stations of the Cross in Local Practice](THE-STATIONS-OF-THE-CROSS-IN-LOCAL-PRACTICE.md).
