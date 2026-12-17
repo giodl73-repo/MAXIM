@@ -522,3 +522,5 @@ See also [Religious Conversion and Community Formation](23-RELIGIOUS-CONVERSION-
 See also [Study and Transmission of Religious Texts](24-RELIGIOUS-TEXTS-TRANSMISSION.md).
 
 See also [Divine Hiddenness and Religious Belief](81-DIVINE-HIDDENNESS.md).
+
+See also [Ritual Language and Sincerity](110-RITUAL-LANGUAGE-SINCERITY.md).

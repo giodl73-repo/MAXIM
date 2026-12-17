@@ -100,3 +100,11 @@ See also [Christian Debates Over Predestination](101-CHRISTIAN-PREDESTINATION-DE
 See also [The Reformation in Scandinavian Kingdoms](105-REFORMATION-SCANDINAVIAN-KINGDOMS.md).
 
 See also [Scottish Episcopal Identity and Worship](106-SCOTTISH-EPISCOPAL-IDENTITY-WORSHIP.md).
+
+See also [Source Relationships among the Synoptic Gospels](111-SYNOPTIC-GOSPEL-RELATIONSHIPS.md).
+
+See also [Eucharistic Theology and the Presence of Christ](112-EUCHARIST-PRESENCE.md).
+
+See also [Christian Burial and Mutual Aid in Early Black Philadelphia](114-CHRISTIAN-BURIAL-MUTUAL-AID.md).
+
+See also [Parish Patronage and Clergy Appointments](115-PARISH-PATRONAGE-APPOINTMENTS.md).
