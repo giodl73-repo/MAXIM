@@ -21,3 +21,5 @@ In consecutive interpretation, a speaker pauses so the interpreter can relay the
 ## Check access at more than one moment
 
 For an observed hearing, note who received interpretation, which portions were covered, and how an ambiguity or interruption was handled. A court can have an interpreter present while still facing practical problems with acoustics, timing, or identifying who is speaking. Separating appointment from what participants could actually follow helps describe procedural access accurately. Rules for appointments and qualifications vary by jurisdiction. [@r35FederalInterpreters]
+
+See also [Interpretation in U.S. Immigration Court](19-INTERPRETATION-IN-US-IMMIGRATION-COURT.md).

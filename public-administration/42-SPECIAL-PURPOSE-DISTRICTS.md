@@ -11,3 +11,5 @@ Some entities with similar names are dependent arms of another government. Looki
 ## See also
 
 - [public administration](00-OVERVIEW.md)
+
+See also [Intermunicipal Service Agreements](44-INTERMUNICIPAL-SERVICE-AGREEMENTS.md).
