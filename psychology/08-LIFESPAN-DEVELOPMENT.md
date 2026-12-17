@@ -63,3 +63,5 @@ If a one-time study finds older participants less successful at the booking task
 See also [Children’s Understanding of Testimony](22-CHILDRENS-TRUST-IN-TESTIMONY.md).
 
 See also [Executive Function in Middle Childhood](26-EXECUTIVE-FUNCTION-MIDDLE-CHILDHOOD.md).
+
+See also [Parenting styles](PARENTING-STYLES.md).

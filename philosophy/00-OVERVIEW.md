@@ -567,3 +567,5 @@ See also [Abduction and explanation](ABDUCTION-AND-EXPLANATION.md).
 See also [Act and rule consequentialism](ACT-AND-RULE-CONSEQUENTIALISM.md).
 
 See also [Correspondence theories of truth](CORRESPONDENCE-THEORIES-OF-TRUTH.md).
+
+See also [Perfect and imperfect duties in Kant’s ethics](PERFECT-AND-IMPERFECT-DUTIES-IN-KANTS-ETHICS.md).
