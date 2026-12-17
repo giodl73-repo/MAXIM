@@ -506,3 +506,7 @@ See also [St Helena and South Atlantic Provisioning](ST-HELENA-AND-SOUTH-ATLANTI
 See also [Kutná Hora and Bohemian Mining Law](KUTNA-HORA-AND-BOHEMIAN-MINING-LAW.md).
 
 See also [Montevideo and Uruguayan Customs Revenue](MONTEVIDEO-AND-URUGUAYAN-CUSTOMS-REVENUE.md).
+
+See also [Provincial Councils in Colonial Fiji](PROVINCIAL-COUNCILS-IN-COLONIAL-FIJI.md).
+
+See also [Papuan Patrol Posts and District Government](PAPUAN-PATROL-POSTS-AND-DISTRICT-GOVERNMENT.md).
