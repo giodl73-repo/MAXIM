@@ -88,3 +88,6 @@ See also [Theravāda Buddhism](THERAVADA-BUDDHISM.md).
 See also [Mahayana Buddhism](MAHAYANA-BUDDHISM.md).
 
 See also [Vajrayāna Buddhism](VAJRAYANA-BUDDHISM.md).
+## See also
+
+- [The Pāli Canon](THE-PALI-CANON.md)

@@ -554,3 +554,6 @@ See also [Māori religious traditions](MAORI-RELIGIOUS-TRADITIONS.md).
 See also [Religious ritual](RELIGIOUS-RITUAL.md).
 
 See also [Hawaiian religious traditions](HAWAIIAN-RELIGIOUS-TRADITIONS.md).
+## See also
+
+- [Afro-Brazilian Catholic brotherhoods](AFRO-BRAZILIAN-CATHOLIC-BROTHERHOODS.md)
