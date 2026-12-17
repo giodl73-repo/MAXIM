@@ -269,3 +269,5 @@ See also [Books of Hours as Manuscript Objects](19-BOOKS-OF-HOURS-MANUSCRIPTS.md
 See also [Incunabula Copy Censuses](22-INCUNABULA-COPY-CENSUSES.md).
 
 See also [Regional Learned Society Transactions in New Zealand](23-REGIONAL-LEARNED-SOCIETY-TRANSACTIONS.md).
+
+See also [Biographical Directories of Women Scientists](BIOGRAPHICAL-DIRECTORIES-OF-WOMEN-SCIENTISTS.md).

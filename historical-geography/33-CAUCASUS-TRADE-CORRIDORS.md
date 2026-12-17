@@ -58,3 +58,5 @@ See also [Central Asian Oasis Settlements](36-CENTRAL-ASIAN-OASES.md).
 ## Further reading in MAXIM
 
 - [Armenian Diaspora Settlements and Merchant Colonies](75-ARMENIAN-DIASPORA-MERCHANT-COLONIES.md)
+
+See also [Road Stations on the Georgian Military Road](ROAD-STATIONS-ON-THE-GEORGIAN-MILITARY-ROAD.md).
