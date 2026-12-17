@@ -516,3 +516,5 @@ See also [Reconstructing Council Decisions from Municipal Minutes](RECONSTRUCTIN
 See also [Dutch Water Boards in Early Modern Holland](DUTCH-WATER-BOARDS-IN-EARLY-MODERN-HOLLAND.md).
 
 See also [Senegambian Peanut-Growing Districts](SENEGAMBIAN-PEANUT-GROWING-DISTRICTS.md).
+
+See also [Guano Islands and Peruvian Export Administration](GUANO-ISLANDS-AND-PERUVIAN-EXPORT-ADMINISTRATION.md).

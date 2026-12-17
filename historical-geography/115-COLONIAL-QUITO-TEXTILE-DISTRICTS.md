@@ -23,3 +23,5 @@ Research on seventeenth-century Quito documents workers and small workshops alon
 Research on late colonial restructuring addresses a different moment from a study of seventeenth-century workshops. Before inferring a regional decline or a shift between types of production, compare what the sources measure: establishments, labor, output, or trade. [@r35QuitoCrisis] [@r35QuitoObrajes]
 
 See also [Andean settlement and exchange](20-ANDEAN-SETTLEMENT-EXCHANGE.md).
+
+See also [Textile Work in Otavalo and Peguche](TEXTILE-WORK-IN-OTAVALO-AND-PEGUCHE.md).
