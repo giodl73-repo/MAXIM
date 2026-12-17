@@ -249,3 +249,5 @@ Signal processing maps directly: sonar is active acoustic sensing (matched filte
 **Pacific vs. Atlantic deep water formation**: The North Pacific has NO equivalent of NADW formation. The Pacific is wider, receives more precipitation relative to evaporation (lower salinity), and the sill geometry differs. Deep water forms primarily in the North Atlantic and around Antarctica (AABW). The North Pacific is a water mass "dead end" — it ages and accumulates nutrient load without being refreshed from above.
 
 **Upwelling productivity paradox**: The most productive ocean regions (eastern boundary upwelling systems — California, Benguela, Peru-Humboldt, Canary, Somalia) are found adjacent to deserts, not tropical forests. Cold, nutrient-rich water from depth supports massive phytoplankton blooms and anchovy-sardine-tuna food chains.
+
+See also [Estuarine Sediment Cores](ESTUARINE-SEDIMENT-CORES.md).
