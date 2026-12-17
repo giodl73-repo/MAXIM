@@ -543,3 +543,15 @@ See also [French Classical Tragedy and the Stage](107-FRENCH-CLASSICAL-TRAGEDY-S
 See also [Historical Digression in Les Misérables](108-LES-MISERABLES-HISTORICAL-DIGRESSION.md).
 
 See also [Italian Renaissance Pastoral Drama](109-ITALIAN-RENAISSANCE-PASTORAL-DRAMA.md).
+
+See also [Spanish Golden Age Comedia and Theater Circuits](110-SPANISH-GOLDEN-AGE-CORRALES.md).
+
+See also [Pronoun Shifts in The Death of Artemio Cruz](111-ARTEMIO-CRUZ-PRONOUNS.md).
+
+See also [Roman Verse Epistles and Patronage](112-ROMAN-VERSE-EPISTLES.md).
+
+See also [Hellenistic Epigram and Inscription](113-HELLENISTIC-EPIGRAM-INSCRIPTION.md).
+
+See also [Chinese Vernacular Story Collections in the Late Ming](114-CHINESE-VERNACULAR-STORY-COLLECTIONS.md).
+
+See also [Greenlandic Inuit Song Duels and Improvised Verse](115-GREENLANDIC-INUIT-SONG-DUELS.md).
