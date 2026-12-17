@@ -412,3 +412,7 @@ See also [Serial Position in Free Recall](43-SERIAL-POSITION-FREE-RECALL.md).
 See also [Age and Temporal Order Memory](47-AGE-AND-TEMPORAL-ORDER-MEMORY.md).
 
 See also [Cue Overload in Retrieval](48-CUE-OVERLOAD-IN-RETRIEVAL.md).
+
+See also [Social Buffering of Stress](49-SOCIAL-BUFFERING-OF-STRESS.md).
+
+See also [Attrition in Developmental Cohorts](50-ATTRITION-IN-DEVELOPMENTAL-COHORTS.md).
