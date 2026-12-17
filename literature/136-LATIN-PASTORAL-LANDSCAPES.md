@@ -11,3 +11,5 @@ Reading the lines by speaker helps show how a landscape becomes an argument abou
 ## See also
 
 - [literature](00-OVERVIEW.md)
+
+See also [Catullus and the Short Lyric Sequence](CATULLUS-AND-THE-SHORT-LYRIC-SEQUENCE.md).
