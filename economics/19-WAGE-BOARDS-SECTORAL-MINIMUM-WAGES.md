@@ -37,3 +37,5 @@ Ireland’s Employment Regulation Order process illustrates the distinction betw
 - [Informal Labor Markets](08-INFORMAL-LABOR-MARKETS.md)
 - [Worker Classification and Platform Labor](18-WORKER-CLASSIFICATION-PLATFORM-LABOR.md)
 - [Labor Inspection and Workplace Compliance](20-LABOR-INSPECTION-WORKPLACE-COMPLIANCE.md)
+
+See also [Collective Bargaining Coverage](35-COLLECTIVE-BARGAINING-COVERAGE.md).
