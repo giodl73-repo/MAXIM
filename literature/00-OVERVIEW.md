@@ -683,3 +683,5 @@ See also [Thucydides and the Plague Narrative](178-THUCYDIDES-AND-THE-PLAGUE-NAR
 See also [Unreliable Correspondents in Epistolary Fiction](UNRELIABLE-CORRESPONDENTS-IN-EPISTOLARY-FICTION.md).
 
 See also [Love and Writing in Astrophil and Stella](LOVE-AND-WRITING-IN-ASTROPHIL-AND-STELLA.md).
+
+See also [Crowd and Viewpoint in Zola’s Germinal](CROWD-AND-VIEWPOINT-IN-ZOLAS-GERMINAL.md).
