@@ -249,3 +249,5 @@ See also [Sediment Provenance and Mineral Assemblages](13-SEDIMENT-PROVENANCE-MI
 See also [Glacial Trimlines and Ice Extent](GLACIAL-TRIMLINES-AND-ICE-EXTENT.md).
 
 See also [Earth's internal structure](EARTHS-INTERNAL-STRUCTURE.md).
+
+See also [Magnetic evidence for seafloor spreading](MAGNETIC-EVIDENCE-FOR-SEAFLOOR-SPREADING.md).

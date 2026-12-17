@@ -608,3 +608,5 @@ how fast is B changing in time? The full machinery of electrodynamics treats
 fields as functions of both space and time: E(x,y,z,t), B(x,y,z,t).
 
 See also [Sets and set operations](SETS-AND-SET-OPERATIONS.md).
+
+See also [Functions and relations](FUNCTIONS-AND-RELATIONS.md).

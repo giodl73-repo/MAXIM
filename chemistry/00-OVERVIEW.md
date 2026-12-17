@@ -245,3 +245,5 @@ See also [Dilution and Ionic Strength](DILUTION-AND-IONIC-STRENGTH.md).
 See also [Solids, liquids, and gases](SOLIDS-LIQUIDS-AND-GASES.md).
 
 See also [Bond polarity and molecular polarity](BOND-POLARITY-AND-MOLECULAR-POLARITY.md).
+
+See also [Chemical equilibrium](CHEMICAL-EQUILIBRIUM.md).
