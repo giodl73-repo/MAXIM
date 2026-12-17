@@ -186,3 +186,5 @@ INFORMATION THEORY PERSPECTIVE:
 **"Streaming ended TV."** Television viewing (defined as video content consumption, including streaming) has increased. What ended is linear scheduled broadcast TV as the dominant form. The habit of watching content at the time a network schedules it — that ended. The habit of watching video content (on any device, any time) continues and grows. The business model changed; the behavior persists in evolved form.
 
 **"The FCC regulates the internet."** The FCC has authority over telecommunications infrastructure and has debated/regulated aspects of internet access (net neutrality battles, 2010-2024). But the FCC does not regulate content on the internet (First Amendment). Broadcasting regulation (indecency, public interest obligations) applies to licensed broadcasters. The same company (Comcast) is both an FCC-regulated cable/broadband provider and an unregulated content creator (NBCUniversal).
+
+See also [Local Radio Licensing and Community Stations](10-COMMUNITY-RADIO-LICENSING.md).

@@ -251,3 +251,7 @@ See also [Prior Learning Assessment in Higher Education](20-PRIOR-LEARNING-ASSES
 See also [School Attendance Registers as Historical Evidence](22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md).
 
 See also [Curricular Tracking and Course Placement](23-CURRICULAR-TRACKING-COURSE-PLACEMENT.md).
+
+See also [Trade Schools and Apprenticeship Articulation](24-TRADE-SCHOOLS-APPRENTICESHIP.md).
+
+See also [School Inspection and Improvement Plans](25-SCHOOL-INSPECTION-IMPROVEMENT.md).
