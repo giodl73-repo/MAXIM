@@ -467,3 +467,5 @@ grading/staging systems are attributed, dated, and deferred to `disease/`.
 - **Forensic and autopsy legal determination is out of scope.** Where autopsy or forensic
   material is mentioned, it is conceptual; no cause-of-death, manner-of-death, or legal
   conclusion is offered anywhere in this module.
+
+See also [Transferring Laboratory Reference Intervals](13-TRANSFERRING-LABORATORY-REFERENCE-INTERVALS.md).
