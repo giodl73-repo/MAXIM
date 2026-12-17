@@ -36,3 +36,5 @@ In the opening, Juan’s recollection of his mother interrupts the account of hi
 
 - [Reading The Posthumous Memoirs of Brás Cubas](76-READING-POSTHUMOUS-MEMOIRS-BRAS-CUBAS.md)
 - [Reading The House on Mango Street](81-READING-HOUSE-ON-MANGO-STREET.md)
+
+See also [Voices in Rulfo’s Nos han dado la tierra](167-VOICES-IN-NOS-HAN-DADO-LA-TIERRA.md).

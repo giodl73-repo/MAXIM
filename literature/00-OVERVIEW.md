@@ -637,3 +637,7 @@ See also [Sound and Waiting in Maeterlinck’s The Intruder](163-SOUND-AND-WAITI
 See also [Interlaced Plot in Orlando Furioso](164-INTERLACED-PLOT-IN-ORLANDO-FURIOSO.md).
 
 See also [Spectatorship in Six Characters in Search of an Author](165-SPECTATORSHIP-IN-SIX-CHARACTERS.md).
+
+See also [Sor Juana’s Reply and Intellectual Autobiography](166-SOR-JUANA-REPLY-INTELLECTUAL-AUTOBIOGRAPHY.md).
+
+See also [Political Timing in Cicero’s Letters to Atticus](168-POLITICAL-TIMING-IN-CICEROS-LETTERS.md).
