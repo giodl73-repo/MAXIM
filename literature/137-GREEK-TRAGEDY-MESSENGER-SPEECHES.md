@@ -15,3 +15,5 @@ A close reading can follow when the speaker identifies himself, which actions he
 See also [Antigone and Rival Accounts of Duty](ANTIGONE-AND-RIVAL-ACCOUNTS-OF-DUTY.md).
 
 See also [The Kingship Ode in Seneca’s Thyestes](KINGSHIP-ODE-IN-SENECAS-THYESTES.md).
+
+See also [Socrates in the Basket in Clouds](SOCRATES-IN-THE-BASKET-IN-CLOUDS.md).
