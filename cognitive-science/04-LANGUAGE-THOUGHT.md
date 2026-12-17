@@ -371,3 +371,5 @@ UNDERSTANDING IS SEEING:
 ## Further reading in MAXIM
 
 - [Reading Comprehension and Inference](15-READING-COMPREHENSION-INFERENCE.md)
+
+[Bilingual Lexical Access](20-BILINGUAL-LEXICAL-ACCESS.md) examines how readers recognize a spelling shared across languages.

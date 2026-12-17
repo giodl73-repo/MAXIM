@@ -624,3 +624,5 @@ The pattern is universal: any formal specification that constrains behavior will
 **"EPO doping is only a cycling problem"** -- EPO affects any aerobic endurance sport: marathon running, cross-country skiing, rowing, triathlon. Cycling is where it was most publicly caught (Tour de France 1998 Festina affair), not uniquely where it occurred.
 
 **"The forward pass transformed American football immediately"** -- Legalized 1906 but widespread adoption took decades. Dominant passing game only arrived in the 1970s-80s. Vince Lombardi was primarily a running-game coach. The transformation was generational, not instantaneous.
+
+[Traditional Boat Racing and Festival Organization](09-TRADITIONAL-BOAT-RACING-FESTIVAL-ORGANIZATION.md) compares two ways Kerala communities organize public events on waterways.

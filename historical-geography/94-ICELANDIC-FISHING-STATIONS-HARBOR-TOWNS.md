@@ -1,0 +1,38 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:icelandic-fishing-stations-harbor-towns
+kind: guide
+module: historical-geography
+section: historical-geography
+title: "Icelandic Fishing Stations and Harbor Towns"
+status: in-review
+source_custody: partial
+current_path: historical-geography/94-ICELANDIC-FISHING-STATIONS-HARBOR-TOWNS.md
+canonical_path: historical-geography/94-ICELANDIC-FISHING-STATIONS-HARBOR-TOWNS.md
+---
+# 94 — Icelandic Fishing Stations and Harbor Towns
+
+## The Big Picture
+
+```
+Fishing ground -> Landing -> Crew quarters and processing -> Distribution
+```
+
+## The shore as a working site
+
+Icelandic fishing stations brought crews, boats, and processing facilities close to fishing grounds. At Gufuskálar on the Snæfellsnes peninsula, the Cultural Heritage Agency of Iceland describes a station with roots at least as early as the fourteenth century and remains associated with landing and fishing. At Bolungarvík in the Westfjords, the reconstructed station at Ósvör brings together a rowing boat, crew hut, salt house, and drying hut. Together these sites illustrate activities that could take place on a shoreline before fish entered wider trade. [@r4GufuskalarHeritage] [@r4OsvorMuseum]
+
+| Site feature | Evidence it can provide |
+| --- | --- |
+| Landing and boat shed | Where boats could be brought ashore and handled |
+| Booth or crew hut | Where crews stayed and kept equipment |
+| Drying or storage feature | How the catch was processed or kept before transport |
+| Harbor and town records | Which functions were maintained across seasons and how goods left the district |
+
+## Comparing a station with a town
+
+Draw a route from the landing to the crew and processing buildings at a station. To compare it with a harbor town, add records for permanent residences, services, and shipping across seasons. At an archaeological site, the surviving walls and deposits provide direct evidence of activity. A museum reconstruction such as Ósvör presents an interpretation of how the buildings and work fit together. Identify which type of evidence supports each part of the comparison. [@r4GufuskalarHeritage] [@r4OsvorMuseum]
+
+## Related articles
+
+- [The Irish Sea Ferry Network and Port Towns](92-IRISH-SEA-FERRY-NETWORK-PORT-TOWNS.md)

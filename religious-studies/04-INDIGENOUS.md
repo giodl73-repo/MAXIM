@@ -508,3 +508,7 @@ not categorically different from praying to make things happen.
 adapting, and actively revitalized. The Ghost Dance was suppressed but not ended.
 The Longhouse Religion is active. Aboriginal Australians maintain songline
 traditions. The narrative of inevitable disappearance is itself a colonial projection.
+
+[Ainu Bear Ceremonial Accounts and Museum Interpretation](75-AINU-BEAR-CEREMONIAL-ACCOUNTS-MUSEUM-INTERPRETATION.md) compares cultural accounts with museum objects and their labels.
+
+[Yoruba Ifá Divination and the Transmission of Verses](76-YORUBA-IFA-DIVINATION-TRANSMISSION-VERSES.md) examines how practitioners draw on an oral corpus in consultation.

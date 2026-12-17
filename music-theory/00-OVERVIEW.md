@@ -383,3 +383,7 @@ Neither. JI has pure intervals but can't modulate freely. 12-TET enables modulat
 See also [Early Sound Recording and Performance](10-EARLY-SOUND-RECORDING.md).
 
 See also [Chamber Music and Small Ensembles](11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md).
+
+See [Balinese Gamelan and Ensemble Coordination](12-BALINESE-GAMELAN-ENSEMBLE-COORDINATION.md) for an example of interlocking parts and cyclic form.
+
+See [Sacred Harp Singing and Shape-Note Books](16-SACRED-HARP-SINGING-SHAPE-NOTE-BOOKS.md) for how a notation system organizes participatory singing.

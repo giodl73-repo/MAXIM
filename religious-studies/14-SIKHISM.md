@@ -56,3 +56,5 @@ See also [the Dharmic traditions survey](02-DHARMIC.md).
 - For spiritual authority, start with the Gurus and the Guru Granth Sahib.
 - For ritual practice, identify the role of the scripture, congregation, and music.
 - For service, follow the work that makes the langar possible.
+
+[Sikh Scripture and the Practice of Kirtan](66-SIKH-SCRIPTURE-KIRTAN.md) follows a hymn from scriptural text into congregational singing.

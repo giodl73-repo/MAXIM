@@ -40,3 +40,5 @@ Novel experiences may be encoded or rehearsed more often. Identity formation may
 
 - [Attention and Memory](02-ATTENTION-MEMORY.md) introduces retrieval cues and reconstructive memory.
 - [Prospective Memory and Interrupted Intentions](11-PROSPECTIVE-MEMORY-INTERRUPTIONS.md) examines memory for actions still to come.
+
+- [Psychology of Collective Memory](../psychology/17-PSYCHOLOGY-COLLECTIVE-MEMORY.md) examines how recollections circulate among people.

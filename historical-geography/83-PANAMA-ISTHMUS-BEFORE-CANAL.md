@@ -39,3 +39,5 @@ The through railway opened in 1855, decades before ships could pass through the 
 
 - [Port Authorities and Terminal Governance](../public-administration/23-PORT-AUTHORITIES-TERMINAL-GOVERNANCE.md) examines the coordination of different forms of transport at a port.
 - [The Cibao Valley and Dominican Market Towns](84-CIBAO-VALLEY-DOMINICAN-MARKET-TOWNS.md) traces inland collection and transfers on another route to the Caribbean.
+
+- [Valparaíso and the Pacific Port Network](89-VALPARAISO-PACIFIC-PORT-NETWORK.md) traces steamship connections along the Pacific coast.

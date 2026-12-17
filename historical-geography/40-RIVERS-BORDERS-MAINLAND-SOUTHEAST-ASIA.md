@@ -52,3 +52,5 @@ See also [border river communities](35-BORDER-RIVER-COMMUNITIES.md), which exami
 - Identify whether the river forms or crosses the boundary at the place in question.
 - Draw the upstream and seasonal relationships around that reach.
 - Read the geographic map and the agreement for their respective coverage.
+
+[The Danube Delta’s Fishing Villages and Border Changes](91-DANUBE-DELTA-FISHING-VILLAGES-BORDER-CHANGES.md) follows this relationship through the fishing grounds used by Vylkove.

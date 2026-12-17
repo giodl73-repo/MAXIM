@@ -51,3 +51,5 @@ See also [Islam](10-ISLAM.md).
 - Identify whether evidence concerns an object, text, or practice.
 - Match a dating technique to the material it examined.
 - Compare manuscript and recitation evidence before making broader claims about transmission.
+
+[Yazidi Sacred Geography and Oral Traditions](72-YAZIDI-SACRED-GEOGRAPHY-ORAL-TRADITIONS.md) examines hymn variants and settings of performance. [Druze Religious Communities and Textual Authority](73-DRUZE-COMMUNITIES-TEXTUAL-AUTHORITY.md) examines the relationship between access, initiation, and guided study.

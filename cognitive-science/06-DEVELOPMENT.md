@@ -403,3 +403,5 @@ The nativist/empiricist debate maps directly onto the inductive bias debate in d
 **Kohlberg's stages ≠ moral maturity**: Stage 6 reasoning doesn't make someone more virtuous. Haidt's work suggests moral behavior is driven by intuitions and social emotions, not by the ability to reason at a high stage.
 
 **Cross-reference**: For the neural correlates of theory of mind (TPJ, medial prefrontal cortex), see `neuroscience/03-COGNITION-COMPUTATION.md`. For moral cognition and its philosophy, see `philosophy/05-ETHICS.md` (planned). Kohlberg's dilemmas connect to game theory and mechanism design — see `economics/02-GAME-THEORY.md`.
+
+[Development of Joint Attention](16-DEVELOPMENT-OF-JOINT-ATTENTION.md) explains how infants establish a shared focus. [Play and Social Development](17-PLAY-SOCIAL-DEVELOPMENT.md) examines what shared play can reveal about negotiation and cooperation.

@@ -67,3 +67,5 @@ Consider a diaspora temple used by families with different regional languages an
 - [Shaiva Traditions and Temple Ritual](62-SHAIVA-TEMPLE-RITUAL.md)
 
 - [Shakta Traditions and Goddess Festivals](63-SHAKTA-TRADITIONS-GODDESS-FESTIVALS.md)
+
+[The Bhagavad Gita and Its Commentarial Traditions](64-BHAGAVAD-GITA-COMMENTARIAL-TRADITIONS.md) compares readings of Krishna’s instruction on action and its fruits.

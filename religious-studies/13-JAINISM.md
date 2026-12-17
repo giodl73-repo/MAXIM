@@ -55,3 +55,5 @@ See also [the Dharmic traditions survey](02-DHARMIC.md).
 - For a claim about liberation, trace the relation between soul, karma, and conduct.
 - For a claim about a vow, identify the role of the person taking it.
 - For a description of ritual or ascetic life, identify the community and setting.
+
+[Jain Manuscript Libraries and Patronage](65-JAIN-MANUSCRIPT-LIBRARIES-PATRONAGE.md) follows a book from commission and copying to repository and catalog.

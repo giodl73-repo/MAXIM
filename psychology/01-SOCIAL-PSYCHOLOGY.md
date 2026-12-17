@@ -393,3 +393,5 @@ though privately everyone is unsure. The fix: one person breaking the script (sa
 than Milgram participants. Research on moral forecasting consistently shows people
 overpredict how well they'll resist situational pressures. The FAE applies to
 self-predictions as well as judgments of others.
+
+See [Social Identity and Intergroup Categorization](16-SOCIAL-IDENTITY-INTERGROUP-CATEGORIZATION.md) for how a minimal-group study distinguishes different reward choices.

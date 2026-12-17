@@ -53,3 +53,5 @@ See also [Persian literary traditions](18-PERSIAN-LITERARY-TRADITIONS.md).
 - Record when each name or relationship is available to each character.
 - Compare the token's first appearance with its eventual recognition.
 - Locate a depicted moment within the narrative sequence before interpreting the image.
+
+[Reading the Shahnameh in Illustrated Editions](83-SHAHNAMEH-ILLUSTRATED-EDITIONS.md) compares two paintings from an identifiable manuscript.

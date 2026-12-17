@@ -344,3 +344,5 @@ them, and reason about them as one creation. It is the join key MARC never had.
 ## Further reading in MAXIM
 
 - [Authority Files for Personal Names](12-AUTHORITY-FILES-PERSONAL-NAMES.md)
+
+[Union Catalogs and Interlibrary Discovery](14-UNION-CATALOGS-INTERLIBRARY-DISCOVERY.md) follows an edition from its bibliographic description to reported holdings and a loan request.

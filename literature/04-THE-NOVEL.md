@@ -491,3 +491,9 @@ It is a theoretical concept (associated with Moretti, Casanova, Damrosch) about 
 See also [Reading Don Quixote](19-READING-DON-QUIXOTE.md).
 
 See also [Serialized Fiction and Periodicals](27-SERIALIZED-FICTION-PERIODICALS.md).
+
+[Reading The Brothers Karamazov Through One Embedded Story](85-READING-BROTHERS-KARAMAZOV-GRAND-INQUISITOR.md) follows a gesture from Ivan’s tale back into the brothers’ conversation.
+
+[Reading Frankenstein Across the 1818 and 1831 Editions](86-READING-FRANKENSTEIN-1818-1831.md) examines how Mary Shelley revised Elizabeth Lavenza’s introduction.
+
+[Reading Mrs Dalloway Through Time Signals](87-READING-MRS-DALLOWAY-TIME-SIGNALS.md) follows how public clocks connect separate scenes.

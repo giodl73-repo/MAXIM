@@ -588,3 +588,13 @@ No — Khmer uses its own script (curvilinear, like Burmese/Thai family).
 Vietnamese uses Latin. The Austroasiatic family connection (both Mon-Khmer)
 doesn't make the languages mutually intelligible — Khmer and Vietnamese
 diverged thousands of years ago and have very different phonologies.
+
+See [Burmese Registers and Script](53-BURMESE-REGISTERS-SCRIPT.md) for clause endings across styles and [Khmer Orthography and Register](54-KHMER-ORTHOGRAPHY-REGISTER.md) for how consonant series affect vowel readings.
+
+See [Thai Register and Forms of Address](55-THAI-REGISTER-FORMS-OF-ADDRESS.md) for how names, kin terms, and titles mark relationships in conversation.
+
+[Vietnamese Regional Tone Systems](57-VIETNAMESE-REGIONAL-TONE-SYSTEMS.md) compares the written tone categories with northern and southern pronunciations.
+
+[Tagalog Voice and Information Structure](58-TAGALOG-VOICE-INFORMATION-STRUCTURE.md) compares two ways of grammatically highlighting a participant in the same action.
+
+[Javanese Speech Levels and Social Context](59-JAVANESE-SPEECH-LEVELS-SOCIAL-CONTEXT.md) explains how vocabulary choices reflect relationships in a conversation.
