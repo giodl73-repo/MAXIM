@@ -51,3 +51,5 @@ See also [East Asian religions](03-EAST-ASIAN.md).
 - For a visit or description, start with the site and its kami.
 - For a festival, trace its route, timing, and participants.
 - For historical interpretation, identify which institutional arrangements belong to the period under discussion.
+
+See also [Shinto Shrine Parishioners and Local Ritual](126-SHINTO-SHRINE-PARISHIONERS.md).
