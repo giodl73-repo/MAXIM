@@ -49,3 +49,5 @@ See also [non-Western art](10-NON-WESTERN.md).
 - Identify the manuscript, folio, and facing page.
 - Ask what the decoration helps the reader find or recognize.
 - Record whether a claim rests on the existing binding or a reconstruction.
+
+See also [The Ascension in an Ethiopian Gospel Book](THE-ASCENSION-IN-AN-ETHIOPIAN-GOSPEL-BOOK.md).

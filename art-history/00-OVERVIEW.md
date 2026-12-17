@@ -476,3 +476,5 @@ See also [Beaux-Arts Ateliers and Critique](BEAUX-ARTS-ATELIERS-AND-CRITIQUE.md)
 See also [Workshop Patterns in Silk Embroidery](WORKSHOP-PATTERNS-IN-SILK-EMBROIDERY.md).
 
 See also [The High Horizon in Bruegel’s Hunters in the Snow](HIGH-HORIZON-IN-BRUEGELS-HUNTERS-IN-THE-SNOW.md).
+
+See also [Ex Libris Woodcuts](EX-LIBRIS-WOODCUTS.md).
