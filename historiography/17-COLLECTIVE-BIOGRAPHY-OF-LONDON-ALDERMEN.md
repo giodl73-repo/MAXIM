@@ -12,3 +12,5 @@ McEwan’s appendix lists men recorded acting as aldermen. The phrase “recorde
 
 - [Women’s Biographical Directories and Archival Gaps](12-BIOGRAPHICAL-DIRECTORIES-ARCHIVAL-GAPS.md)
 - [Using National Biographical Dictionaries in Historical Research](../historical-geography/103-NATIONAL-BIOGRAPHIES-HISTORICAL-RESEARCH.md)
+
+See also [Collective Biography of Medieval Scribes](COLLECTIVE-BIOGRAPHY-OF-MEDIEVAL-SCRIBES.md).
