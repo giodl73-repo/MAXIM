@@ -85,3 +85,5 @@ alongside building features.
 | An accommodation exists but few people use it | Eligibility, request process, predictability, and discretion |
 | Attendance rises after a change | Completion, choice, and which barriers remain |
 | One access option displaces another | Ask affected participants and preserve workable alternatives |
+
+See also [Disability Support and Independent Living](02-INDEPENDENT-LIVING-DISABILITY-SUPPORT.md).

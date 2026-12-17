@@ -100,3 +100,7 @@ See also [Public Utilities and Tariff Setting](07-PUBLIC-UTILITY-TARIFFS.md).
 See also [Municipal Ombuds Offices](34-MUNICIPAL-OMBUDS-OFFICES.md).
 
 See also [Performance Auditing in Public Agencies](35-PERFORMANCE-AUDITING-PUBLIC-AGENCIES.md).
+
+See also [Procurement Challenges and Bid Protest Review](36-PROCUREMENT-CHALLENGES-REVIEW.md).
+
+See also [Government Grants Management](37-GOVERNMENT-GRANTS-MANAGEMENT.md).

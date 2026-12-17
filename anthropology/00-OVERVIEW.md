@@ -597,3 +597,5 @@ See also [Naming Ceremonies and Birth Registration](10-NAMING-CEREMONIES-AND-BIR
 See also [Kinship Terminologies and Descent](11-KINSHIP-TERMINOLOGY-DESCENT.md).
 
 See also [Inuit Custom Adoption and Kinship in Nunavut](12-INUIT-CUSTOM-ADOPTION.md).
+
+See also [Market Days and Rural Calendars](14-MARKET-DAYS-RURAL-CALENDARS.md).

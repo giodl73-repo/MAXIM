@@ -247,3 +247,7 @@ What gets measured gets managed. High-stakes standardized testing creates incent
 See also [Teacher Induction and Mentorship](19-TEACHER-INDUCTION-MENTORSHIP.md).
 
 See also [Prior Learning Assessment in Higher Education](20-PRIOR-LEARNING-ASSESSMENT.md).
+
+See also [School Attendance Registers as Historical Evidence](22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md).
+
+See also [Curricular Tracking and Course Placement](23-CURRICULAR-TRACKING-COURSE-PLACEMENT.md).
