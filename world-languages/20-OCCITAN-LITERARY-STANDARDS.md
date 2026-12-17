@@ -39,3 +39,7 @@ See also [Galician writing and language policy](19-GALICIAN-WRITING-LANGUAGE-POL
 - Name the regional variety and the written convention.
 - Compare the same passage in identifiable editions.
 - Use speech evidence for claims about pronunciation.
+
+## Further reading in MAXIM
+
+- [Icelandic Language Planning and Terminology](27-ICELANDIC-LANGUAGE-PLANNING-TERMINOLOGY.md)

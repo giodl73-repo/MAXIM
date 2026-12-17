@@ -43,3 +43,7 @@ Trade between Harar and the Gulf of Aden is traced in [The Horn of Africa's High
 - Identify the year and pilgrimage dates.
 - Mark embarkation, transit, landing, and the inland leg separately.
 - Match claims about crowds and seasonality to dated traffic or port records.
+
+## Further reading in MAXIM
+
+- [The Gulf's Pearling Towns](73-GULF-PEARLING-TOWNS.md)

@@ -384,3 +384,7 @@ to the first consonant if it's a "sun letter" (coronal consonants: t,d,s,z,n,r,l
 Yes. It's a voiced pharyngeal fricative — a voiced constriction in the pharynx.
 Pronouncing it wrong vs not at all: ʿAyn is the difference between
 عَلَم ʿalam (flag) and أَلَم ʾalam (pain). It's phonemic.
+
+## Further reading in MAXIM
+
+- [Arabic Register and Code-Switching in Broadcasting](38-ARABIC-REGISTER-BROADCASTING.md)

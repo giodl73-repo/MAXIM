@@ -53,3 +53,7 @@ See also [Christianity](09-CHRISTIANITY.md) and [Eastern Orthodox Christianity a
 - Identify the church and the particular liturgical text.
 - Compare like parts of the services and the level of detail in their sources.
 - Keep claims about communion separate from claims about local practice.
+
+## Further reading in MAXIM
+
+- [Armenian Apostolic Tradition and Manuscripts](39-ARMENIAN-APOSTOLIC-MANUSCRIPTS.md)

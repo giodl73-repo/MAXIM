@@ -41,3 +41,7 @@ See also [administrative appeals and standards of review](17-ADMINISTRATIVE-APPE
 - Identify the jurisdiction and community involved.
 - Distinguish historical practice from a later decision by a recognized body.
 - Trace how the court applied the governing constitutional or statutory provisions.
+
+## Further reading in MAXIM
+
+- [Indigenous Treaty Institutions and Administrative Implementation](22-INDIGENOUS-TREATY-INSTITUTIONS.md)

@@ -45,3 +45,7 @@ The qibla wall indicates the direction of Mecca. Its central prayer niche, the m
 A detached tile preserves evidence about color, material, and the portion of a design it carries. An interior photograph or a securely documented parallel can show how similar pieces assembled into larger fields. When a tile's original location is uncertain, the repeated pattern can support a reconstruction of the panel while leaving the placement of that panel open. [@r3AsianArtTiles, “Where were the tiles placed?”]
 
 See also [Byzantine and Islamic architecture](02-BYZANTINE-ISLAMIC.md).
+
+## Further reading in MAXIM
+
+- [Islamic Geometric Ornament in Built Space](11-ISLAMIC-GEOMETRIC-ORNAMENT-BUILT-SPACE.md)

@@ -340,3 +340,7 @@ Because without it, all knowledge that ten editions and three translations are
 "the same thing" is duplicated across ten records and stays uncomputable. The Work
 entity is the normalized parent that lets a search collapse them, recommend across
 them, and reason about them as one creation. It is the join key MARC never had.
+
+## Further reading in MAXIM
+
+- [Authority Files for Personal Names](12-AUTHORITY-FILES-PERSONAL-NAMES.md)

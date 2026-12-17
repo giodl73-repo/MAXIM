@@ -328,3 +328,8 @@ Substance dualism (Descartes) is almost universally rejected due to the interact
 ## Related encyclopedia entries
 
 - [Augustine on Time and Memory](../philosophy/20-AUGUSTINE-TIME-AND-MEMORY.md)
+
+## Further reading in MAXIM
+
+- [Personal Identity and Psychological Continuity](10-PERSONAL-IDENTITY-PSYCHOLOGICAL-CONTINUITY.md)
+- [The Problem of Other Minds](11-PROBLEM-OF-OTHER-MINDS.md)

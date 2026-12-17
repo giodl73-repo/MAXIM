@@ -1,0 +1,38 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:gulf-pearling-towns
+kind: guide
+module: historical-geography
+section: historical-geography
+title: "The Gulf's Pearling Towns"
+status: in-review
+source_custody: partial
+current_path: historical-geography/73-GULF-PEARLING-TOWNS.md
+canonical_path: historical-geography/73-GULF-PEARLING-TOWNS.md
+---
+# 73 — The Gulf's Pearling Towns
+
+## The Big Picture
+
+```
+Offshore oyster beds -> landing shore -> town
+                                          |
+                                          v
+                                 traders and households
+```
+
+Pearling connected Persian Gulf towns to offshore oyster beds and markets beyond the region. The shore served as a point of departure and return for crews. Inside towns, houses and commercial buildings supported the people and transactions tied to the industry. Muharraq in Bahrain preserves evidence of how these marine and urban spaces worked together. [@r3UnescoPearling] [@r3BahrainPearling]
+
+| Location | What it can show |
+| --- | --- |
+| Oyster beds | The offshore source of harvested pearls |
+| Shore and departure point | The connection between crews and the town |
+| Urban buildings | The residential and commercial side of the industry |
+
+## From Bu Mahir to Muharraq
+
+Bahrain's World Heritage property combines offshore oyster beds, shore features near Bu Mahir Fort, and buildings within Muharraq. Tracing these elements on the heritage map connects the marine harvest with the town's trade and social life. A single building may preserve evidence about a merchant or household, while the wider property records how the economy depended on movement between shore, town, and sea. [@r3UnescoPearling] [@r3BahrainPearling]
+
+Muharraq provides one documented case. To compare other Gulf towns, look for comparable evidence of anchorages, diving grounds, financiers, and merchants rather than assuming that the same arrangement applied throughout the region. [@r3UnescoPearling]
+
+See also [Red Sea pilgrimage ports and seasonal movement](57-RED-SEA-PILGRIMAGE-PORTS.md).

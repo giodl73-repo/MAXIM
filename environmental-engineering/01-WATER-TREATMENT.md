@@ -540,3 +540,7 @@ permitted landfill). Treatment shifts the problem, it does not eliminate it.
 ## Related encyclopedia entries
 
 - [Water Distribution Leakage and District Metering](11-WATER-DISTRIBUTION-LEAKAGE.md)
+
+## Further reading in MAXIM
+
+- [Water Quality Monitoring for Small Systems](12-WATER-QUALITY-MONITORING-SMALL-SYSTEMS.md)

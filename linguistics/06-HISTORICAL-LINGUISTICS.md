@@ -519,3 +519,7 @@ The "no exceptions" claim is too strong — analogy, dialect mixture, and borrow
 - [Basque Dialect Diversity and Standardization](../world-languages/18-BASQUE-DIALECTS-STANDARDIZATION.md)
 - [West Frisian and Dutch Language Contact](../world-languages/24-WEST-FRISIAN-DUTCH-CONTACT.md)
 - [Yiddish Dialects and the Press](../world-languages/25-YIDDISH-DIALECTS-AND-PRESS.md)
+
+## Further reading in MAXIM
+
+- [Finnish and Estonian in Comparative Grammar](../world-languages/28-FINNISH-ESTONIAN-COMPARATIVE-GRAMMAR.md)

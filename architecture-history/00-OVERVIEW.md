@@ -428,3 +428,7 @@ This is a modernist value projection. The Pantheon conceals its structure behind
 classical decoration. Wren's St. Paul's has three domes — the outer is theatrical
 fiction covering a structural brick cone. Gothic tracery is partly ornamental.
 Structural expression is a style choice, not a moral obligation.
+
+## Further reading in MAXIM
+
+- [Architectural Drawings as Exhibited Objects](12-ARCHITECTURAL-DRAWINGS-AS-EXHIBITED-OBJECTS.md)

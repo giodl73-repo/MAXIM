@@ -505,3 +505,8 @@ STANDPOINT EPISTEMOLOGY:
 **Relativism is not the same as fallibilism:** Fallibilism: even our most careful beliefs might be wrong; knowledge doesn't require certainty. Relativism: truth is relative to persons/cultures. Fallibilism is widely accepted and correct. Strong relativism is self-undermining and rejected by most epistemologists.
 
 See also [Philosophy of Testimony](12-PHILOSOPHY-OF-TESTIMONY.md).
+
+## Further reading in MAXIM
+
+- [Disagreement Between Epistemic Peers](30-DISAGREEMENT-EPISTEMIC-PEERS.md)
+- [Virtue Epistemology and Intellectual Character](31-VIRTUE-EPISTEMOLOGY-INTELLECTUAL-CHARACTER.md)

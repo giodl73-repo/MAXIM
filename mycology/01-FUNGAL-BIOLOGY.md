@@ -321,3 +321,7 @@ CLINICAL SIGNIFICANCE:
 **Ergosterol target vs. cholesterol toxicity**: Amphotericin B binds ergosterol with high affinity but also has some affinity for cholesterol → explains kidney toxicity. Azoles are more selective (inhibit fungal CYP51 preferentially over human CYP51) → lower toxicity but more drug interactions (human CYPs affected).
 
 **Coenocytic vs. septate**: Coenocytic (aseptate) fungi (most Mucoromycota) have continuous cytoplasm with many nuclei. When something damages the hyphae, there's no compartmentalization to limit damage. This is also why certain antifungals can be more destructive to coenocytic fungi (cytoplasm disruption spreads).
+
+## Further reading in MAXIM
+
+- [Lichen Communities as Environmental Indicators](10-LICHEN-COMMUNITIES-ENVIRONMENTAL-INDICATORS.md)

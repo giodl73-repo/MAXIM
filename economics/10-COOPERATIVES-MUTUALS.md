@@ -51,3 +51,7 @@ See also [insurance and risk pooling](../finance/05-INSURANCE-RISK-POOLING.md).
 - Identify the member class and its voting rights.
 - Trace the service that the organization supplies to members.
 - Compare how reserves, surpluses, and losses are handled under its actual rules.
+
+## Further reading in MAXIM
+
+- [Mutual Credit and Community Lending Institutions](14-MUTUAL-CREDIT-COMMUNITY-LENDING.md)

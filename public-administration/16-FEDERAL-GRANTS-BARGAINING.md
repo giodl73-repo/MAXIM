@@ -41,3 +41,7 @@ See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md).
 - Name the grant, recipient, and condition.
 - Identify precisely which funds the recipient could lose.
 - Read the majority and dissent against the facts of the specific grant.
+
+## Further reading in MAXIM
+
+- [Fiscal Equalization Across Regions](26-FISCAL-EQUALIZATION-ACROSS-REGIONS.md)

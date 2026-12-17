@@ -53,3 +53,7 @@ See also [the novel](04-THE-NOVEL.md).
 - Compare pacing and surrounding material with a collected volume.
 
 See also [Literary Periodization Across Languages](29-LITERARY-PERIODIZATION.md).
+
+## Further reading in MAXIM
+
+- [Bengali Fiction and Literary Periodicals](52-BENGALI-FICTION-LITERARY-PERIODICALS.md)

@@ -76,3 +76,7 @@ See also [Quaker Traditions and Institutions](22-QUAKER-TRADITIONS.md).
 - [Pentecostal Worship and Global Congregations](32-PENTECOSTAL-WORSHIP.md)
 - [Early Christian Catechesis and Initiation](34-EARLY-CHRISTIAN-CATECHESIS-INITIATION.md)
 - [Christian Hymnals and Congregational Song](35-CHRISTIAN-HYMNALS-CONGREGATIONAL-SONG.md)
+
+## Further reading in MAXIM
+
+- [Syriac Christianity and Eastward Transmission](38-SYRIAC-CHRISTIANITY-EASTWARD-TRANSMISSION.md)

@@ -51,3 +51,7 @@ See also [Textile Weave Structures](../textiles/06-WEAVE-STRUCTURES.md).
 - Compare the full field before reading a detail.
 - Read the structural description and condition notes.
 - Give the evidence and uncertainty for any workshop attribution.
+
+## Further reading in MAXIM
+
+- [Indonesian Batik Patterning and Regional Attribution](22-INDONESIAN-BATIK-REGIONAL-ATTRIBUTION.md)

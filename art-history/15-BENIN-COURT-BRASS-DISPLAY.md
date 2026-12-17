@@ -51,3 +51,7 @@ See also [non-Western art](10-NON-WESTERN.md).
 - Record the object title, accession, materials, and visible details.
 - Identify which source connects it with the palace.
 - Distinguish evidence for viewing, later storage, and movement into collections.
+
+## Further reading in MAXIM
+
+- [Museum Label Writing for Contested Provenance](27-MUSEUM-LABELS-CONTESTED-PROVENANCE.md)

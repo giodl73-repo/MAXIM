@@ -364,3 +364,7 @@ convexity leads to hedging errors.
 **Historical VaR does not predict future VaR.** In crises, correlations go to 1,
 volatility spikes, and historical VaR dramatically understates true tail risk. CVaR
 (Expected Shortfall) is a coherent risk measure that captures tail behavior better.
+
+## Further reading in MAXIM
+
+- [Consumer Credit Reporting Systems](06-CONSUMER-CREDIT-REPORTING-SYSTEMS.md)
