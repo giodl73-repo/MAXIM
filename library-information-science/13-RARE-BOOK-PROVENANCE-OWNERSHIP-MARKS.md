@@ -36,3 +36,5 @@ Princeton University Library documents different bookplates and shelfmarks used 
 Record the position of the mark, such as the pastedown or a particular leaf. If one label covers another, that physical relationship can help establish their sequence. Describe what is visible and record the evidence for any proposed identification, so another reader can reassess the copy's history. [@r3CerlPda] [@r3PrincetonOwnership]
 
 See also [authority files for personal names](12-AUTHORITY-FILES-PERSONAL-NAMES.md).
+
+See also [Watermarks in Early Printed Books](WATERMARKS-IN-EARLY-PRINTED-BOOKS.md).
