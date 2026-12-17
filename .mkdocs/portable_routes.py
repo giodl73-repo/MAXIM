@@ -19,3 +19,10 @@ def on_files(files, config):
             file.abs_dest_path = os.path.join(file.dest_dir, *PurePosixPath(file.dest_uri).parts)
     validate_paths([file.dest_uri for file in files if file.inclusion.is_included()])
     return files
+
+def on_env(env, config, files):
+    # Material's repeated navigation emits template indentation on every page.
+    # Trim template whitespace without modifying rendered Markdown or code blocks.
+    env.trim_blocks = True
+    env.lstrip_blocks = True
+    return env
