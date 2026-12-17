@@ -545,3 +545,5 @@ See also [Embodiment and Habit in Merleau-Ponty](EMBODIMENT-AND-HABIT-IN-MERLEAU
 See also [Countermodels and Logical Validity](COUNTERMODELS-AND-LOGICAL-VALIDITY.md).
 
 See also [Mary Wollstonecraft on Education and Independence](WOLLSTONECRAFT-ON-EDUCATION-AND-INDEPENDENCE.md).
+
+See also [Knowledge-How and Practical Skill](KNOWLEDGE-HOW-AND-PRACTICAL-SKILL.md).

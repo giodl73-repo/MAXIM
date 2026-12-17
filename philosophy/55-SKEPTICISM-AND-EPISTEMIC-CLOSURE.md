@@ -23,3 +23,5 @@ In a concrete version, state the ordinary claim, the skeptical scenario it exclu
 Some responses reject or qualify closure. Others deny that the skeptical scenario is one whose falsity we fail to know. Contextualist accounts can explain why ordinary knowledge attributions and skeptical exchanges use different standards. Identifying the target of a reply helps distinguish a dispute about logic from one about ordinary evidence or the use of “knows.” [@r35EpClosure]
 
 See also [contextualism about knowledge](48-CONTEXTUALISM-ABOUT-KNOWLEDGE.md).
+
+See also [Perceptual Justification](PERCEPTUAL-JUSTIFICATION.md).
