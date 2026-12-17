@@ -61,3 +61,5 @@ Four of five rows have SOV order. Keeping one language per family gives two SOV 
 | A language has a given alignment | Treatment of S, A, and P in the stated domain |
 | A pattern is frequent | Denominator, missing observations, family, and region |
 | A pattern is universal | Counterexamples under the same coding |
+
+See also [Evidentiality and Information Source](13-EVIDENTIALITY-INFORMATION-SOURCE.md).

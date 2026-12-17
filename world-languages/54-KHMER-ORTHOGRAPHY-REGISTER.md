@@ -37,3 +37,5 @@ In research on Khmer honorifics, *register* can instead refer to forms of speech
 
 - [Other Asian Languages](12-OTHER-ASIAN.md)
 - [Burmese Registers and Script](53-BURMESE-REGISTERS-SCRIPT.md)
+
+See also [Pali and Sanskrit Loanwords in Khmer](71-PALI-SANSKRIT-LOANWORDS-KHMER.md).

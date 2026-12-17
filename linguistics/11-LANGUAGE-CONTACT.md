@@ -57,3 +57,5 @@ The same evidence rule applies to smaller changes. Suppose a bilingual speaker q
 | Contact shaped a language structure | Comparative evidence and an independently documented history of contact |
 
 See also [Community Language Archives and Permissions](12-LANGUAGE-ARCHIVES-AND-PERMISSIONS.md).
+
+See also [Loanword Adaptation and Sound Systems](14-LOANWORD-SOUND-ADAPTATION.md).
