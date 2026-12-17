@@ -21,3 +21,5 @@ When reading an account of the land struggle, identify whether a demand concerns
 ## Follow implementation
 
 An act states rules and establishes remedies or offices. To find what happened on one estate, compare tenancy or court records with the date the relevant provisions took effect. This keeps the history of political reform connected to the circumstances in which tenants and landlords used it. [@r35IrishLand]
+
+See also [Irish Land Purchase in the Mahon Estate Records](IRISH-ESTATE-PURCHASE-RECORDS.md).
