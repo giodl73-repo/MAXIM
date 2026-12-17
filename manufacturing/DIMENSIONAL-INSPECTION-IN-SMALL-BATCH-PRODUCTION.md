@@ -11,3 +11,5 @@ In a small batch, recording the measured value, part identifier, instrument, and
 ## See also
 
 - [Manufacturing](00-OVERVIEW.md)
+
+See also [Cutting Tool Wear and Surface Finish](CUTTING-TOOL-WEAR-AND-SURFACE-FINISH.md).
