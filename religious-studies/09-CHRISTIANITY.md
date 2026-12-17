@@ -148,3 +148,5 @@ See also [Grace and Free Will in Augustine](GRACE-AND-FREE-WILL-IN-AUGUSTINE.md)
 See also [Examination of Conscience in Ignatian Practice](EXAMINATION-OF-CONSCIENCE-IN-IGNATIAN-PRACTICE.md).
 
 See also [Parables in the Gospel of Luke](PARABLES-IN-THE-GOSPEL-OF-LUKE.md).
+
+See also [Presbyterian Autonomy in the Gold Coast](PRESBYTERIAN-AUTONOMY-IN-THE-GOLD-COAST.md).

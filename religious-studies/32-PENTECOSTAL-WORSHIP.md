@@ -41,3 +41,5 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Identify the church, setting, and date.
 - Distinguish a testimony, an observed practice, and a statement of doctrine.
 - Trace the documented connection before attributing a shared practice to a common source.
+
+See also [Pentecost International Worship Centres](PENTECOST-INTERNATIONAL-WORSHIP-CENTRES.md).
