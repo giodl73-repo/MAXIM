@@ -11,3 +11,5 @@ Reading an individual sonnet can show how it builds an argument within fourteen 
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+See also [Leopardi’s Dialogues and Philosophical Voice](LEOPARDIS-DIALOGUES-AND-PHILOSOPHICAL-VOICE.md).
