@@ -456,3 +456,9 @@ See also [Object Grouping in Dutch Still-Life Painting](43-DUTCH-STILL-LIFE-OBJE
 See also [Artists’ Estate Archives](44-ARTIST-ESTATE-ARCHIVES.md).
 
 See also [Polychromy in Wooden Altarpieces](45-POLYCHROMY-IN-WOODEN-ALTARPIECES.md).
+
+See also [Colour and Oil Glazes in Titian’s Bacchus and Ariadne](46-TITIAN-COLOR-AND-OIL-GLAZES.md).
+
+See also [Painting and Narrative in the Shahnama of Shah Tahmasp](47-PAINTING-SEQUENCE-IN-THE-SHAH-TAHMASP-SHAHNAMA.md).
+
+See also [Mezzotint Tonal Printing](48-MEZZOTINT-TONAL-PRINTING.md).
