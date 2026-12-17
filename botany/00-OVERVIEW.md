@@ -220,3 +220,5 @@ Periderm (secondary):        Living support             Sugar transport
 **"Wood Wide Web" / plant intelligence:** Mycorrhizal networks do facilitate resource transfer between trees. Whether this constitutes "communication" or "cooperation" is semantically contested. The chemistry is real; intentionality framing is projection.
 
 See also [Fleshy Fruit Dispersal Syndromes](10-FLESHY-FRUIT-DISPERSAL-SYNDROMES.md).
+
+See also [Seed Dormancy and Seasonal Cues](SEED-DORMANCY-AND-SEASONAL-CUES.md).

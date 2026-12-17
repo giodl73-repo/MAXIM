@@ -262,3 +262,5 @@ TETRAPODA (4-limbed descendants of Sarcopterygii):
 **Sponges are animals**: Porifera (sponges) lack true tissues and muscles, have no nervous system, and are sessile as adults. Yet they are animals — multicellular, heterotrophic, no cell walls, with a blastula stage in development. They represent the most divergent animal body plan.
 
 See also [Fish Otoliths and Age Interpretation](10-FISH-OTOLITHS-AND-AGE-INTERPRETATION.md).
+
+See also [Bird Molt and Plumage Sequence](BIRD-MOLT-AND-PLUMAGE-SEQUENCE.md).
