@@ -695,3 +695,7 @@ See also [Adamastor and Maritime Narration in Os Lusíadas](ADAMASTOR-AND-MARITI
 See also [Cincinnatus and Exemplary Stories in Livy](CINCINNATUS-AND-EXEMPLARY-STORIES-IN-LIVY.md).
 
 See also [Cupid and Psyche in Apuleius](CUPID-AND-PSYCHE-IN-APULEIUS.md).
+
+See also [Collective Lament in Aeschylus’s Persians](COLLECTIVE-LAMENT-IN-AESCHYLUSS-PERSIANS.md).
+
+See also [Fictional Travel in Lucian’s True History](FICTIONAL-TRAVEL-IN-LUCIANS-TRUE-HISTORY.md).
