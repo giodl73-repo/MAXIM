@@ -504,3 +504,5 @@ See also [Māori Urban Migration and Housing](181-MAORI-URBAN-MIGRATION-AND-HOUS
 See also [St Helena and South Atlantic Provisioning](ST-HELENA-AND-SOUTH-ATLANTIC-PROVISIONING.md).
 
 See also [Kutná Hora and Bohemian Mining Law](KUTNA-HORA-AND-BOHEMIAN-MINING-LAW.md).
+
+See also [Montevideo and Uruguayan Customs Revenue](MONTEVIDEO-AND-URUGUAYAN-CUSTOMS-REVENUE.md).

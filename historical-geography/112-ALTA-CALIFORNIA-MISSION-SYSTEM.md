@@ -11,3 +11,5 @@ Mexican secularization in the 1830s changed control over the institutions and th
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+See also [Presidios on Mexico’s Silver Road](PRESIDIOS-ON-MEXICOS-SILVER-ROAD.md).
