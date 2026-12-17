@@ -433,3 +433,5 @@ See also [Tone Sandhi and Phrase Boundaries](27-TONE-SANDHI-AND-PHRASE-BOUNDARIE
 See also [Community Language Documentation Agreements](28-COMMUNITY-LANGUAGE-DOCUMENTATION-AGREEMENTS.md).
 
 See also [Serial Verbs and Event Structure](SERIAL-VERBS-AND-EVENT-STRUCTURE.md).
+
+See also [Phonetic transcription of speech sounds](PHONETIC-TRANSCRIPTION-OF-SPEECH-SOUNDS.md).
