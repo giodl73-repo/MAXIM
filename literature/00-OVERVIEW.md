@@ -661,3 +661,5 @@ See also [Communal Testimony in Silas Marner](161-SILAS-MARNER-AND-COMMUNAL-TEST
 See also [Social Observation in Effi Briest](166-EFFI-BRIEST-AND-SOCIAL-OBSERVATION.md).
 
 See also [Courtly Judgment in Chrétien de Troyes](167-CHRETIEN-DE-TROYES-AND-COURTLY-NARRATIVE.md).
+
+See also [Oral Telling in Patrick Chamoiseau's Texaco](169-ORAL-TELLING-IN-CHAMOISEAUS-TEXACO.md).
