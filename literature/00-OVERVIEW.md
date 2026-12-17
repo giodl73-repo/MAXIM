@@ -463,3 +463,31 @@ See also [West African Vernacular Print Traditions](30-WEST-AFRICAN-VERNACULAR-P
 See also [Translation and the Reception of Poetry](31-TRANSLATION-RECEPTION-POETRY.md).
 
 See also [Reading The Good Soldier Through Dowell’s Opening](92-READING-THE-GOOD-SOLDIER.md).
+
+See also [Fictional Letters and Editorial Framing](94-FICTIONAL-LETTERS-EDITORIAL-FRAMING.md).
+
+See also [Canadian Prairie Fiction and Place](95-CANADIAN-PRAIRIE-FICTION.md).
+
+See also [Reading The Crucible Through Courtroom Scenes](96-READING-THE-CRUCIBLE-COURTROOM.md).
+
+See also [Victorian Sensation Fiction and Serialization](97-VICTORIAN-SENSATION-SERIALIZATION.md).
+
+See also [Reading The Tempest Through Performance Cues](98-READING-THE-TEMPEST-PERFORMANCE-CUES.md).
+
+See also [Mother Courage and German-Language Exile Drama](99-MOTHER-COURAGE-GERMAN-EXILE-DRAMA.md).
+
+See also [Printed Yiddish Plays in Goldfaden’s Theater Networks](100-PRINTED-YIDDISH-PLAYS-GOLDFADEN.md).
+
+See also [Reading Aminata Sow Fall’s The Beggars’ Strike](101-SOW-FALL-BEGGARS-STRIKE.md).
+
+See also [Reading Antigone in Anouilh’s Wartime Staging](102-ANOUILH-ANTIGONE-WARTIME-STAGING.md).
+
+See also [Reading the Divine Comedy Through Its Opening Geography](103-DANTE-INFERNO-OPENING-GEOGRAPHY.md).
+
+See also [Reading One Hundred Years of Solitude Through Genealogy](104-SOLITUDE-BUENDIA-GENEALOGY.md).
+
+See also [Reading The Maias Through Domestic Interiors](105-READING-OS-MAIAS-DOMESTIC-INTERIORS.md).
+
+See also [Reading Ovid’s Metamorphoses Through Framed Stories](106-OVID-METAMORPHOSES-FRAMED-STORIES.md).
+
+See also [Classical Arabic Maqāma and Itinerant Narrators](107-CLASSICAL-ARABIC-MAQAMA.md).
