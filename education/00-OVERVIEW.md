@@ -267,3 +267,5 @@ See also [Rural Multigrade Schools and Escuela Nueva](RURAL-MULTIGRADE-SCHOOLS-A
 See also [School Textbook Adoption](SCHOOL-TEXTBOOK-ADOPTION.md).
 
 See also [Adult Education Evening Institutes](ADULT-EDUCATION-EVENING-INSTITUTES.md).
+
+See also [Education systems and pathways](EDUCATION-SYSTEMS-AND-PATHWAYS.md).
