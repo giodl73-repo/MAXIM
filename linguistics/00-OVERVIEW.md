@@ -451,3 +451,9 @@ See also [Regular and conditioned sound change](REGULAR-AND-CONDITIONED-SOUND-CH
 See also [Abjads](ABJADS.md).
 
 See also [Syllable structure](SYLLABLE-STRUCTURE.md).
+
+See also [Internal reconstruction in linguistics](INTERNAL-RECONSTRUCTION-IN-LINGUISTICS.md).
+
+See also [Script adoption](SCRIPT-ADOPTION.md).
+
+See also [Phonotactics](PHONOTACTICS.md).
