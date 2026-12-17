@@ -497,3 +497,9 @@ See also [Punishment and Moral Desert](51-PUNISHMENT-MORAL-DESERT.md).
 See also [Mary Astell on Education and Freedom](53-MARY-ASTELL-EDUCATION-FREEDOM.md).
 
 See also [Marburg Neo-Kantianism](56-MARBURG-NEO-KANTIANISM.md).
+
+See also [Social Kinds and Classification](61-SOCIAL-KINDS-CLASSIFICATION.md).
+
+See also [The Epistemology of Photographs](62-EPISTEMOLOGY-OF-PHOTOGRAPHS.md).
+
+See also [Logical Empiricism and Protocol Sentences](63-LOGICAL-EMPIRICISM-PROTOCOL-SENTENCES.md).
