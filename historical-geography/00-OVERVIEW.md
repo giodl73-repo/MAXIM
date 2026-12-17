@@ -514,3 +514,5 @@ See also [Papuan Patrol Posts and District Government](PAPUAN-PATROL-POSTS-AND-D
 See also [Reconstructing Council Decisions from Municipal Minutes](RECONSTRUCTING-COUNCIL-DECISIONS-FROM-MINUTES.md).
 
 See also [Dutch Water Boards in Early Modern Holland](DUTCH-WATER-BOARDS-IN-EARLY-MODERN-HOLLAND.md).
+
+See also [Senegambian Peanut-Growing Districts](SENEGAMBIAN-PEANUT-GROWING-DISTRICTS.md).
