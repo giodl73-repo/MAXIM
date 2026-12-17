@@ -544,3 +544,5 @@ See also [Divine Foreknowledge and Freedom](DIVINE-FOREKNOWLEDGE-AND-FREEDOM.md)
 See also [Ecclesiastes and the Limits of Wisdom](ECCLESIASTES-AND-THE-LIMITS-OF-WISDOM.md).
 
 See also [Religious Diversity and Epistemic Disagreement](RELIGIOUS-DIVERSITY-AND-EPISTEMIC-DISAGREEMENT.md).
+
+See also [Religious authority](RELIGIOUS-AUTHORITY.md).
