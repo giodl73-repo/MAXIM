@@ -418,3 +418,13 @@ See also [The Hawaiian Kingdom and District Administration](116-HAWAIIAN-KINGDOM
 See also [Polder Geography in the Low Countries](136-LOW-COUNTRIES-POLDERS.md).
 
 See also [Indian Ocean Monsoon Routes and Sailing Seasons](137-INDIAN-OCEAN-MONSOON-ROUTES.md).
+
+See also [Old Babylonian Kingdoms and City Networks](138-OLD-BABYLONIAN-CITY-NETWORKS.md).
+
+See also [Roman Municipal Settlement in North Africa](139-ROMAN-NORTH-AFRICAN-TIMGAD.md).
+
+See also [The Habsburg Military Frontier](140-HABSBURG-MILITARY-FRONTIER.md).
+
+See also [Postwar Housing Reconstruction in Western Europe](141-POSTWAR-HOUSING-WESTERN-EUROPE.md).
+
+See also [Ryukyu Kingdom and Maritime Diplomacy](142-RYUKYU-MARITIME-DIPLOMACY.md).

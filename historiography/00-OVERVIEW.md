@@ -218,3 +218,5 @@ PRACTICAL REALISM (current dominant position):
 See also [Reconstructing Past Households from Linked Records](10-LINKED-RECORDS-PAST-HOUSEHOLDS.md).
 
 See also [City Directories as Historical Evidence](11-CITY-DIRECTORIES-EVIDENCE.md).
+
+See also [Women’s Biographical Directories and Archival Gaps](12-BIOGRAPHICAL-DIRECTORIES-ARCHIVAL-GAPS.md).
