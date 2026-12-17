@@ -21,3 +21,5 @@ For a provincial center, find who appointed or recognized its ruler and which re
 ## Compare regional independence
 
 Bengal and the Deccan developed different political trajectories. Study when Delhi could exercise effective authority, what regional institutions were already in place, and which rulers later established independent organizations. Political change in a province can be understood more clearly when the local sequence is set beside developments at Delhi. [@r35DelhiRegional] [@r35MedievalIndiaState]
+
+See also [Iqta Assignments in the Delhi Sultanate](IQTA-ASSIGNMENTS-IN-THE-DELHI-SULTANATE.md).
