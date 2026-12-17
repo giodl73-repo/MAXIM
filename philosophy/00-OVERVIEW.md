@@ -563,3 +563,5 @@ See also [Deductive validity and inductive strength](DEDUCTIVE-VALIDITY-AND-INDU
 See also [Reflective equilibrium in ethics](REFLECTIVE-EQUILIBRIUM-IN-ETHICS.md).
 
 See also [Abduction and explanation](ABDUCTION-AND-EXPLANATION.md).
+
+See also [Act and rule consequentialism](ACT-AND-RULE-CONSEQUENTIALISM.md).
