@@ -25,3 +25,5 @@ The conclusion describes the translated law being read before the Jewish communi
 A reader can use the Letter to study how an ancient Jewish writer represented the Greek Torah and made its authority legible to Greek readers. Reconstructing the actual commission, personnel, or timing requires a historical assessment beyond the narrator’s account. The Letter’s elaborate story about translators should also be kept separate from evidence about how other scriptural books entered the Greek collection. [@r35EarlyJudaism, §7.2]
 
 See also [study and transmission of religious texts](24-RELIGIOUS-TEXTS-TRANSMISSION.md) and [Judaism](11-JUDAISM.md).
+
+See also [Psalm Numbering in the Septuagint](134-PSALM-NUMBERING-IN-THE-SEPTUAGINT.md).

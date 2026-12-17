@@ -530,3 +530,5 @@ See also [Sacred Space and Ordinary Place](121-SACRED-SPACE-ORDINARY-PLACE.md).
 See also [Samoan Customary Religion in Historical Sources](131-SAMOAN-RELIGION-HISTORICAL-SOURCES.md).
 
 See also [Religion in Household Inventories](132-RELIGION-HOUSEHOLD-INVENTORIES.md).
+
+See also [Faith as Trust](133-FAITH-AS-TRUST.md).
