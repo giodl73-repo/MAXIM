@@ -51,3 +51,5 @@ See also [Buddhism](08-BUDDHISM.md).
 - Locate the monastery in its lineage and institutional network.
 - Read the actual curriculum before describing its training sequence.
 - Observe how texts, debate, and ritual organize different parts of institutional life.
+
+See also [Tibetan Buddhist Printing Houses](155-TIBETAN-BUDDHIST-PRINTING-HOUSES.md).
