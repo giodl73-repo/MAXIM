@@ -444,3 +444,5 @@ See also [Synagogue Architecture in Central Europe](16-CENTRAL-EUROPEAN-SYNAGOGU
 See also [Shotgun Houses and Urban Lot Patterns](17-SHOTGUN-HOUSES-LOT-PATTERNS.md).
 
 See also [Mudbrick Courtyard Houses in Harran](20-MUDBRICK-COURTYARD-HOUSES-IN-HARRAN.md).
+
+See also [Grain Warehouses and Dock Architecture](GRAIN-WAREHOUSES-AND-DOCK-ARCHITECTURE.md).
