@@ -653,3 +653,7 @@ See also [Verse Narrative in The Tale of Kiều](172-VERSE-NARRATIVE-IN-THE-TALE
 See also [Annotated Editions and Reader Access](155-ANNOTATED-EDITIONS-AND-READER-ACCESS.md).
 
 See also [Willa Cather and Frontier Retrospection](156-WILLA-CATHER-AND-FRONTIER-RETROSPECTION.md).
+
+See also [The Judas Ballad and Its Manuscript Witness](160-THE-JUDAS-BALLAD-AND-ITS-MANUSCRIPT.md).
+
+See also [Communal Testimony in Silas Marner](161-SILAS-MARNER-AND-COMMUNAL-TESTIMONY.md).
