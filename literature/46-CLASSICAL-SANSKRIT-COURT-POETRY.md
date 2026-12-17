@@ -43,3 +43,5 @@ See also [poetry in translation and reception](31-TRANSLATION-RECEPTION-POETRY.m
 - [Classical Tamil Sangam Poetry](48-CLASSICAL-TAMIL-SANGAM-POETRY.md)
 
 - [Reading the Meghaduta](62-READING-THE-MEGHADUTA.md)
+
+See also [Recognition in Kālidāsa’s Shakuntala](RECOGNITION-IN-KALIDASAS-SHAKUNTALA.md).
