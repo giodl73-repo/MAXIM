@@ -387,3 +387,5 @@ SECRETARY OF INTERIOR TREATMENT HIERARCHY
 **Chemical cleaners require neutralization.** Acidic cleaners leave acid in the masonry if not thoroughly rinsed. Residual acid continues to attack carbonate binders (lime, cement). Every chemical cleaning requires a long, thorough rinse sequence — typically 3× the application volume of water.
 
 **Cleaning does not fix the problem.** Biological growth (moss, lichen, algae) returns unless the moisture environment changes. Cleaning removes the symptom; improved drainage, grade, gutters, and waterproofing address the cause.
+
+See also [Reviewing Repointing Mockups in Historic Brickwork](REVIEWING-REPOINTING-MOCKUPS.md).

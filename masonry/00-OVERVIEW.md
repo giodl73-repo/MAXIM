@@ -260,3 +260,5 @@ ARCH THRUST LINE
 **"Gothic cathedrals were slow because of lime curing" — Partly true.** Lime mortar carbonation (CO2 absorption from air) takes years for full strength gain. But multi-decade cathedral timelines also reflect medieval finance, labor availability, and political disruptions, not mortar chemistry alone.
 
 See also [Moisture Transport in Masonry](10-MOISTURE-TRANSPORT.md).
+
+See also [Reviewing Repointing Mockups in Historic Brickwork](REVIEWING-REPOINTING-MOCKUPS.md).
