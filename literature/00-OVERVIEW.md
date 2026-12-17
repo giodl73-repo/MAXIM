@@ -675,3 +675,7 @@ See also [Household Hierarchy in Rosario Castellanos's Balún Canán](174-HOUSEH
 See also [Historical Speeches in Sallust's War with Catiline](175-SALLUST-AND-HISTORICAL-SPEECHES.md).
 
 See also [Pliny's Letters as a Curated Collection](176-PLINYS-LETTERS-AS-A-CURATED-COLLECTION.md).
+
+See also [Pindar and the Victory Ode](177-PINDAR-AND-THE-VICTORY-ODE.md).
+
+See also [Thucydides and the Plague Narrative](178-THUCYDIDES-AND-THE-PLAGUE-NARRATIVE.md).
