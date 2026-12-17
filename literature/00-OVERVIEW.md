@@ -567,3 +567,15 @@ See also [Early Modern English Revenge Tragedy](127-ENGLISH-REVENGE-TRAGEDY.md).
 See also [Retrospective Narration in Jane Eyre](128-JANE-EYRE-RETROSPECTIVE-NARRATION.md).
 
 See also [German Romantic Fragments and the Athenaeum](129-GERMAN-ROMANTIC-FRAGMENTS.md).
+
+See also [Austrian Modernist Short Fiction and Interior Monologue](130-AUSTRIAN-MODERNIST-SHORT-FICTION.md).
+
+See also [Quebec Rural Novels and Local Institutions](131-QUEBEC-RURAL-NOVELS-INSTITUTIONS.md).
+
+See also [Memory in Proust’s Madeleine Episode](132-PROUST-MADELEINE-EPISODE.md).
+
+See also [Italian Verismo and Rural Narration](133-ITALIAN-VERISMO-RURAL-NARRATION.md).
+
+See also [Narrator Position in Andean Indigenista Fiction](134-ANDEAN-INDIGENISMO-NARRATOR.md).
+
+See also [Witness in Portuguese Colonial Travel Literature](135-PORTUGUESE-TRAVEL-LITERATURE-WITNESS.md).
