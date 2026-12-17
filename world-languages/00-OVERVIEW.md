@@ -608,3 +608,5 @@ See also [Medieval Latin Charter Formulas](115-MEDIEVAL-LATIN-CHARTER-FORMULAS.m
 See also [Latin in University Disputations](116-LATIN-IN-UNIVERSITY-DISPUTATIONS.md).
 
 See also [Tigrinya in Diaspora Publishing](118-TIGRINYA-IN-DIASPORA-PUBLISHING.md).
+
+See also [Kichwa in Ecuadorian Schooling](119-KICHWA-IN-ECUADORIAN-SCHOOLING.md).
