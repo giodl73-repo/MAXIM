@@ -84,3 +84,7 @@ All 100 slots from 101 through 200 match the working catalog and their commissio
 - **Reader Path Editor and Learner Advocate.** The final four articles distinguish river transport, boundary surveying, cattle work, and railway servicing through specific records and places. Their inbound paths connect them to existing entries in historical geography.
 - **Sources and Citations Editor and Reference Integrity Auditor.** The last four cite the 1908 raft account, the 1938 treaty and demarcation documentation, the Llano work-song documentation, and the Peterborough railway histories. The Gran Chaco entry keeps the treaty, award, field process, and settlement evidence distinct.
 - **Executable Evidence Auditor.** Local citation rendering passed for all 100 entries. The release workflow verifies the built directory, Explore, search parity, and browser behavior. Live acceptance follows deployment.
+
+## Batch 03 commissioning
+
+- **Reader Path Editor.** Slot 203 substantially overlaps [Persistence and Temporal Parts](../../../philosophy/47-PERSISTENCE-TEMPORAL-PARTS.md), which already explains persistence through change by contrasting endurance and perdurance. Choose a distinct metaphysics question in division 110 before commissioning the slot.
