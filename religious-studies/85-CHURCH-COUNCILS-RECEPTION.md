@@ -25,3 +25,5 @@ A joint commission of Eastern Orthodox and Oriental Orthodox representatives iss
 See also [Eastern Orthodox Christianity and conciliar authority](25-EASTERN-ORTHODOX-CONCILIAR-AUTHORITY.md) and [Oriental Orthodox churches and liturgical families](26-ORIENTAL-ORTHODOX-LITURGICAL-FAMILIES.md).
 
 See also [Ecumenical Dialogues on Baptism](93-ECUMENICAL-DIALOGUES-BAPTISM.md).
+
+See also [Christological Language at Chalcedon](CHRISTOLOGICAL-LANGUAGE-AT-CHALCEDON.md).
