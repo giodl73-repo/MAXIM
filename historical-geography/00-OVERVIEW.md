@@ -510,3 +510,5 @@ See also [Montevideo and Uruguayan Customs Revenue](MONTEVIDEO-AND-URUGUAYAN-CUS
 See also [Provincial Councils in Colonial Fiji](PROVINCIAL-COUNCILS-IN-COLONIAL-FIJI.md).
 
 See also [Papuan Patrol Posts and District Government](PAPUAN-PATROL-POSTS-AND-DISTRICT-GOVERNMENT.md).
+
+See also [Reconstructing Council Decisions from Municipal Minutes](RECONSTRUCTING-COUNCIL-DECISIONS-FROM-MINUTES.md).

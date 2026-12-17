@@ -51,3 +51,5 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 - Name the edition or adaptation and identify the scene.
 - Follow how an institution shapes a character’s choices.
 - Use publication or broadcast evidence to describe reception.
+
+See also [Geʿez Royal Chronicles](GEEZ-ROYAL-CHRONICLES.md).
