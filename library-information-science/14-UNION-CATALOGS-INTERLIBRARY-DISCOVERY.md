@@ -38,3 +38,5 @@ For a journal, check the volume and issue as well as the title. A library may re
 
 - [Cataloging and Metadata](02-CATALOGING-AND-METADATA.md)
 - [Bibliographies as Research Tools](10-BIBLIOGRAPHIES-AS-RESEARCH-TOOLS.md)
+
+See also [Union Lists of Serials](20-UNION-LISTS-OF-SERIALS.md).
