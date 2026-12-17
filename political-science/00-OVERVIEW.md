@@ -318,3 +318,5 @@ soft power by creating cynicism about the source.
 **Democratic peace ≠ democracies are peaceful**: democracies go to war frequently with
 non-democracies. The claim is narrow: pairs of democracies almost never fight each other.
 The US has been at war almost continuously since 1945 — with non-democracies.
+
+See also [Legislative Committee Jurisdictions](10-LEGISLATIVE-COMMITTEE-JURISDICTIONS.md).

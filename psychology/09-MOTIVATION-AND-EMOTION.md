@@ -50,3 +50,5 @@ In Gross’s experiment, participants were asked to reappraise a film, suppress 
 | Why did someone act or persist? | The goal, perceived options, and reasons the person gives |
 | Why did the event feel significant? | The person’s appraisal of what was at stake |
 | What changed after regulation? | Experience, expression, situation, and behavior assessed separately |
+
+See also [Self-Determination Theory in Motivation Research](23-SELF-DETERMINATION-THEORY.md).

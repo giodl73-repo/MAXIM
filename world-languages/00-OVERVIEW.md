@@ -528,3 +528,17 @@ This library uses the politically recognized standard counts.
 - [Urdu and Hindi Across Speech and Script](50-URDU-HINDI-SPEECH-SCRIPT.md)
 
 [Māori Language Transmission and Immersion](60-MAORI-LANGUAGE-TRANSMISSION-IMMERSION.md) follows language use across early childhood settings, families, and schools.
+
+See also [World Englishes and Local Standards](64-WORLD-ENGLISHES-LOCAL-STANDARDS.md).
+
+See also [Québécois French and Language Planning](65-QUEBECOIS-FRENCH-LANGUAGE-PLANNING.md).
+
+See also [Italian Regional Standards and Dialect Continua](66-REGIONAL-ITALIAN-AND-DIALECTS.md).
+
+See also [Spanish Voseo Across Regions](67-SPANISH-VOSEO.md).
+
+See also [Everyday Latin in Inscriptions and Letters](68-EVERYDAY-LATIN-INSCRIPTIONS-LETTERS.md).
+
+See also [Koine Greek and Documentary Papyri](69-KOINE-GREEK-DOCUMENTARY-PAPYRI.md).
+
+See also [Nahuatl Varieties and Community Education](70-NAHUATL-VARIETIES-COMMUNITY-EDUCATION.md).

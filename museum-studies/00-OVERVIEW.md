@@ -92,3 +92,5 @@ remain visible in the provenance record.
 ## Further reading in MAXIM
 
 - [Small Museum Governance and Public Trust](02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.md)
+
+See also [Exhibition Labels and Object Interpretation](04-EXHIBITION-LABELS-OBJECT-INTERPRETATION.md).

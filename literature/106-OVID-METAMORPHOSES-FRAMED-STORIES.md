@@ -1,0 +1,25 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:ovid-metamorphoses-framed-stories
+kind: guide
+module: literature
+section: literature
+title: "Reading Ovid’s Metamorphoses Through Framed Stories"
+status: in-review
+source_custody: partial
+current_path: literature/106-OVID-METAMORPHOSES-FRAMED-STORIES.md
+canonical_path: literature/106-OVID-METAMORPHOSES-FRAMED-STORIES.md
+---
+# 106 — Reading Ovid’s Metamorphoses Through Framed Stories
+
+Book 4 of Ovid’s *Metamorphoses* presents the daughters of Minyas at their work while they tell stories. The tale of Pyramus and Thisbe occurs within that scene. The book therefore gives the reader actions at two levels: the actions of the storytellers and the actions of the people whose fate they relate. Transitions connect those levels and guide attention from one to the other. [@r35OvidBook4]
+
+## Locate entry and return
+
+Read from the introduction of the daughters’ activity into the opening of the tale. Then mark where the narrative moves on from the lovers. Within the tale, the mulberry tree’s fruit provides a lasting sign of the event. At the enclosing level, the daughters continue to relate stories in the setting established before Pyramus and Thisbe appear. The physical change within the tale and the decision to tell it belong to different parts of the narrative. [@r35OvidBook4]
+
+## Compare the neighboring stories
+
+Identify who tells each story and how a new speaker takes over. The sequence can invite a comparison among different transformations, while the framing action eventually leads to the daughters’ own fate. Use book and line numbers when comparing versions, since English prose, verse translations, and editions break up the telling differently. [@r35OvidBook4]
+
+See also [narrative theory](01-NARRATIVE-THEORY.md).

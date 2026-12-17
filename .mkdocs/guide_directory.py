@@ -18,6 +18,11 @@ def label(slug):
     return slug.replace("-", " ").capitalize()
 
 
+def guide_order(source):
+    number, _, topic = PurePosixPath(source).stem.partition("-")
+    return int(number), topic
+
+
 def on_files(files, config):
     modules = defaultdict(list)
     for file in files:
@@ -36,7 +41,7 @@ def on_files(files, config):
         title = label(module)
         index.append(f"- [{title}]({module}.md) ({len(guides)})")
         page = [f"# {title}", "", "[All modules](index.md)", ""]
-        for source in sorted(guides):
+        for source in sorted(guides, key=guide_order):
             stem = PurePosixPath(source).stem
             number, topic = stem.split("-", 1)
             page.append(f"- [{number} · {label(topic)}](../{source})")

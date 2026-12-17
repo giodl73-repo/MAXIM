@@ -91,3 +91,5 @@ See also [Religious Calendars and Observance](21-RELIGIOUS-CALENDARS.md).
 
 - [Rabbinic Commentary and the Printed Talmud Page](40-RABBINIC-COMMENTARY-PRINTED-TALMUD.md)
 - [Sephardi Liturgical Traditions After Iberia](41-SEPHARDI-LITURGICAL-TRADITIONS-AFTER-IBERIA.md)
+
+See also [Sukkot and Pilgrimage Practices](79-SUKKOT-PILGRIMAGE.md).

@@ -55,3 +55,5 @@ See also [Textile Weave Structures](../textiles/06-WEAVE-STRUCTURES.md).
 ## Further reading in MAXIM
 
 - [Indonesian Batik Patterning and Regional Attribution](22-INDONESIAN-BATIK-REGIONAL-ATTRIBUTION.md)
+
+See also [Slit-Tapestry Weaving in Anatolian Kilims](30-ANATOLIAN-KILIM-SLIT-TAPESTRY.md).

@@ -35,3 +35,5 @@ Show a tilted disk and offer a set of comparison shapes. One instruction can ask
 
 - [Perception](01-PERCEPTION.md)
 - [Spatial Cognition and Mental Rotation](10-SPATIAL-COGNITION-MENTAL-ROTATION.md)
+
+See also [Visual Crowding and Peripheral Object Recognition](21-VISUAL-CROWDING.md).

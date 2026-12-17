@@ -43,3 +43,5 @@ A published number of licensed places is a starting point. Families need places 
 
 - [Public School Finance and Equalization](13-PUBLIC-SCHOOL-FINANCE-EQUALIZATION.md) compares how public funding reaches another education service.
 - [Time-Use Diaries and Unpaid Work](../statistics-applied/15-TIME-USE-DIARIES-UNPAID-WORK.md) examines how care supplied by households is measured.
+
+See also [Childcare Subsidy Payments and Provider Participation](18-SUBSIDY-PAYMENTS-CHILDCARE-PROVIDERS.md).

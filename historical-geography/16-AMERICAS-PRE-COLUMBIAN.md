@@ -541,3 +541,5 @@ See also [Andean Settlement and Exchange](20-ANDEAN-SETTLEMENT-EXCHANGE.md).
 ## Related encyclopedia entries
 
 - [Mapuche Borderlands and Treaty Meetings](51-MAPUCHE-TREATY-MEETINGS.md)
+
+See also [Wari Provincial Administration and the Evidence From Pikillacta](99-WARI-ADMINISTRATION-PIKILLACTA.md).

@@ -33,3 +33,5 @@ Imagine a scholar who correctly reads a faint letter because they can distinguis
 A correct answer reached by guessing provides a different case from a correct answer reached through the skilled use of evidence. Virtue accounts ask which features of the inquirer helped bring about the success and how those features matter to knowledge or understanding. [@r3SepVirtueEpistemology]
 
 See also [disagreement between epistemic peers](30-DISAGREEMENT-EPISTEMIC-PEERS.md).
+
+See also [Internalism and Externalism About Justification](42-INTERNALISM-EXTERNALISM-JUSTIFICATION.md).

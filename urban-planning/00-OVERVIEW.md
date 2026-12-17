@@ -586,3 +586,7 @@ The boulevards had multiple functions: military (troop movement, cannot be barri
 | What is the software architecture analog to zoning? | API contract / interface spec: defines what can be built, enforced through a review process |
 
 [Environmental Justice Mapping and Cumulative Burdens](11-ENVIRONMENTAL-JUSTICE-MAPPING-CUMULATIVE-BURDENS.md) explains how screening maps combine pollution and vulnerability indicators.
+
+See also [Land Value Capture and Transit Finance](12-LAND-VALUE-CAPTURE-TRANSIT.md).
+
+See also [Cemetery Landscape Design](13-CEMETERY-LANDSCAPE-DESIGN.md).

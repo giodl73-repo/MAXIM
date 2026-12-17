@@ -14,7 +14,7 @@ def guide_module(location):
         or path.startswith("/")
         or len(parts) != 2
         or not re.fullmatch(r"[a-z][a-z0-9-]*", parts[0])
-        or not re.match(r"^[0-9]{2}-", parts[1])
+        or not re.match(r"^[0-9]{2,}-", parts[1])
     ):
         return None
     return parts[0]

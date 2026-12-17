@@ -59,3 +59,5 @@ If a one-time study finds older participants less successful at the booking task
 | Can support change an outcome? | A comparison of performance under clearly described conditions |
 
 [Adolescent Peer Influence](18-ADOLESCENT-PEER-INFLUENCE.md) compares friendship selection, socialization, and immediate observation by peers.
+
+See also [Children’s Understanding of Testimony](22-CHILDRENS-TRUST-IN-TESTIMONY.md).

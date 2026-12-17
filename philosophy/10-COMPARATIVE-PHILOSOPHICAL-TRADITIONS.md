@@ -123,3 +123,7 @@ historical context.
 ## Further reading in MAXIM
 
 - [Akan Accounts of Personhood and Community](27-AKAN-PERSONHOOD-AND-COMMUNITY.md)
+
+See also [Nyāya Accounts of Inference](41-NYAYA-INFERENCE.md).
+
+See also [Neoplatonism and Procession in Plotinus](43-NEOPLATONISM-PROCESSION.md).

@@ -190,3 +190,5 @@ Agriculture = leading driver of deforestation, wetland loss, biodiversity loss
 **Calorie availability ≠ food security** — Global calorie production exceeds global need, yet 700+ million are hungry. The problem is access (poverty), distribution, conflict, and waste — not aggregate production failure. This distinction matters enormously for policy.
 
 **Organic farming ≠ sustainable farming** — "Organic" means no synthetic fertilizers or pesticides, but organic farms may still monocrop, cause erosion, use intensive tillage, and have lower yields (requiring more land for same output). Sustainability is multidimensional; organic is one dimension.
+
+See also [Grazing Rotations and Pasture Recovery](13-GRAZING-ROTATIONS-PASTURE-RECOVERY.md).

@@ -1021,3 +1021,5 @@ compliance instructions, no personal-result interpretation):*
 - **These cases and descriptions are illustrative and fictional.** Nothing here is a compliance
   step, an accreditation instruction, a runnable procedure, or a forensic/legal determination;
   every governance mechanism is described only as a concept and its purpose.
+
+See also [Standardization in Diagnostic Laboratory Measurements](12-LABORATORY-MEASUREMENT-TRACEABILITY.md).

@@ -241,3 +241,5 @@ New oceanic crust forms at ridges, and oceanic lithosphere can sink at trenches.
 **Rock vs mineral** — A mineral is a naturally occurring crystalline solid with defined chemical composition. A rock is an aggregate of minerals. Granite contains quartz + feldspar + mica/hornblende. Rock salt is the mineral halite.
 
 **Geologic time intuition** — Earth: 4.6 Ga. Multi-celled animals: ~600 Ma. Dinosaur extinction: 66 Ma. Homo sapiens: ~0.3 Ma = 0.007% of Earth history. All of written human civilization: last 5,000 years = 0.0001%.
+
+See also [Isostatic Adjustment and Shoreline Records](12-ISOSTATIC-ADJUSTMENT-SHORELINES.md).

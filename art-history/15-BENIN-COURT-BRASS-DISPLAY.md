@@ -55,3 +55,5 @@ See also [non-Western art](10-NON-WESTERN.md).
 ## Further reading in MAXIM
 
 - [Museum Label Writing for Contested Provenance](27-MUSEUM-LABELS-CONTESTED-PROVENANCE.md)
+
+See also [Lost-Wax Casting in Benin Court Art](29-LOST-WAX-CASTING-BENIN.md).

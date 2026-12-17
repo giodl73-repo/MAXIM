@@ -355,3 +355,5 @@ His major philosophical work addresses a crisis: educated Jews who know Aristotl
 ## Related encyclopedia entries
 
 - [Al-Farabi on the Virtuous City](../philosophy/21-AL-FARABI-VIRTUOUS-CITY.md)
+
+See also [Ibn Rushd on Demonstrative Reasoning](../philosophy/46-IBN-RUSHD-DEMONSTRATIVE-REASONING.md).

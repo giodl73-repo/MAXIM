@@ -432,3 +432,5 @@ Structural expression is a style choice, not a moral obligation.
 ## Further reading in MAXIM
 
 - [Architectural Drawings as Exhibited Objects](12-ARCHITECTURAL-DRAWINGS-AS-EXHIBITED-OBJECTS.md)
+
+See also [Courtyard Houses in Fez](13-COURTYARD-HOUSES-FEZ.md).

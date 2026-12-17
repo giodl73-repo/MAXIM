@@ -50,3 +50,5 @@ Put the reunion in “My Old Home” beside an early exchange in *The Story of t
 | Household relations in vernacular fiction | Cao Xueqin, *The Golden Days* |
 | Memory and rural social distance | Lu Xun, “My Old Home” |
 | Life narrative in contemporary fiction | Yu Hua, *To Live* |
+
+See also [Reading Dream of the Red Chamber Through Family Space](93-READING-RED-CHAMBER-FAMILY-SPACE.md).

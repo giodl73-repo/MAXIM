@@ -489,3 +489,5 @@ See also [Philosophy of Causation](13-PHILOSOPHY-OF-CAUSATION.md).
 See also [Philosophy of Technology](14-PHILOSOPHY-OF-TECHNOLOGY.md).
 
 See also [Philosophy of Historical Explanation](15-PHILOSOPHY-OF-HISTORICAL-EXPLANATION.md).
+
+See also [Defeasible Reasoning and Exceptions](44-DEFEASIBLE-REASONING.md).

@@ -308,3 +308,37 @@ See also [Mexican Revolution and Regional Land Reform](45-MEXICAN-REVOLUTION-LAN
 See also [North Atlantic Fishing Settlements](46-NORTH-ATLANTIC-FISHING-SETTLEMENTS.md).
 
 See also [Island Capitals and Centralization](47-ISLAND-CAPITALS-CENTRALIZATION.md).
+
+See also [Historical Periodization and Dynastic Chronologies](100-DYNASTIC-CHRONOLOGIES.md).
+
+See also [Central Asian Mountain Corridors and Intermontane Basins](101-CENTRAL-ASIAN-MOUNTAIN-CORRIDORS.md).
+
+See also [West African Savanna Routes and Seasonal Water](102-WEST-AFRICAN-SEASONAL-ROUTES.md).
+
+See also [Using National Biographical Dictionaries in Historical Research](103-NATIONAL-BIOGRAPHIES-HISTORICAL-RESEARCH.md).
+
+See also [Old Kingdom Egypt and Provincial Administration](104-OLD-KINGDOM-EGYPT-PROVINCIAL-ADMIN.md).
+
+See also [Achaemenid Imperial Routes and Provincial Centers](105-ACHAEMENID-ROUTES-CENTERS.md).
+
+See also [Medieval Iberia and Shifting Frontier Zones](106-MEDIEVAL-IBERIAN-FRONTIERS.md).
+
+See also [Napoleonic Administrative Reform in the German States](107-NAPOLEONIC-GERMAN-ADMINISTRATION.md).
+
+See also [Goryeo Korea and Regional Elites](108-GORYEO-REGIONAL-ELITES.md).
+
+See also [Southern Song China and Maritime Trade](109-SOUTHERN-SONG-MARITIME-TRADE.md).
+
+See also [The Timurid Realms and Urban Patronage](110-TIMURID-REALMS-URBAN-PATRONAGE.md).
+
+See also [Oyo and Regional Political Authority](111-OYO-REGIONAL-AUTHORITY.md).
+
+See also [Asante and Provincial Authority](112-ASANTE-PROVINCIAL-AUTHORITY.md).
+
+See also [Mississippian Polities and Regional Centers](113-MISSISSIPPIAN-POLITIES-CENTERS.md).
+
+See also [Upper Canada and Township Surveying](114-UPPER-CANADA-TOWNSHIP-SURVEYING.md).
+
+See also [Colonial Quito and Textile Districts](115-COLONIAL-QUITO-TEXTILE-DISTRICTS.md).
+
+See also [Lapita Settlement and the Western Pacific](116-LAPITA-SETTLEMENT-WESTERN-PACIFIC.md).

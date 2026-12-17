@@ -42,3 +42,5 @@ See also [historical linguistics](../linguistics/06-HISTORICAL-LINGUISTICS.md).
 - Identify the speakers, date, and domain.
 - Separate language switches from recurring changes inside a language.
 - Compare like constructions and note what the dataset can represent.
+
+See also [Dutch in Flanders and the Netherlands](63-DUTCH-IN-FLANDERS-AND-NETHERLANDS.md).
