@@ -21,3 +21,5 @@ A provincial map shows the regional units, while a list of districts indicates t
 ## Compare a jurisdiction across time
 
 The familiar account of eight provinces is a useful orientation for much of the dynasty, but later restructuring and changes in local divisions affect the result for specific dates. Match the map to the record’s date and identify which functions belonged at each level before drawing conclusions from a place name. [@r35KoreaLocalAdmin] [@r35ChosonEncy]
+
+See also [Joseon Magistrates and Local Relief](JOSEON-MAGISTRATES-AND-LOCAL-RELIEF.md).
