@@ -371,3 +371,5 @@ tells the reader where current, local guidance lives — it does not hand out a 
 cutoff.
 
 See also [Assessment of Diagnostic Test Agreement](12-DIAGNOSTIC-AGREEMENT.md).
+
+See also [Calibration Plots for Diagnostic Predictions](13-CALIBRATION-PLOTS-FOR-DIAGNOSTIC-PREDICTIONS.md).
