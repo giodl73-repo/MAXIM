@@ -470,3 +470,5 @@ See also [Predella Panels in Sienese Altarpieces](50-SIENESE-ALTARPIECE-PREDELLA
 See also [Seasonal Imagery in Rajput Court Painting](51-SEASONAL-IMAGERY-IN-RAJPUT-COURT-PAINTING.md).
 
 See also [Lithographic Shop Proofing](52-LITHOGRAPHIC-SHOP-PROOFING.md).
+
+See also [Beaux-Arts Ateliers and Critique](BEAUX-ARTS-ATELIERS-AND-CRITIQUE.md).
