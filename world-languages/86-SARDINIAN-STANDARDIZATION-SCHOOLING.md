@@ -21,3 +21,5 @@ A regional notice may need a common form readable across municipalities. A teach
 ## Trace the experience of learners
 
 A student may already know a local form and then encounter an alternative spelling or vocabulary item in a regional resource. Document how materials make that relationship explicit. To evaluate a program, record its locality, the variety used, and whether the claimed result concerns participation, literacy, or broader language use. [@r35SardegnaLsc] [@r35SardinianClil]
+
+See also [The Arrègulas Standard for Campidanese Sardinian](THE-ARREGULAS-STANDARD-FOR-CAMPIDANESE-SARDINIAN.md).

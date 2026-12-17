@@ -25,3 +25,5 @@ Institutional support for French can also involve developing or recommending ter
 See also the [French language reference](04-FRENCH.md).
 
 See also [Québec French in Film Dubbing](123-QUEBEC-FRENCH-DUBBING.md).
+
+See also [Acadian French in Regional Broadcasting](ACADIAN-FRENCH-IN-REGIONAL-BROADCASTING.md).
