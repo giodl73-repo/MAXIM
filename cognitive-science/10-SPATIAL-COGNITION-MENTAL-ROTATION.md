@@ -41,3 +41,5 @@ Imagine that a person takes longer to judge a figure rotated by 120 degrees than
 
 - [Attention and Memory](02-ATTENTION-MEMORY.md) introduces visuospatial working memory.
 - [Perception](01-PERCEPTION.md) explains how visual information is organized into objects.
+
+See also [Comparing Mental Rotation Tasks](COMPARING-MENTAL-ROTATION-TASKS.md).
