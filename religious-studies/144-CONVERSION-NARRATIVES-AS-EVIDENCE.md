@@ -4,7 +4,7 @@ A conversion narrative describes a change in religious commitment from a positio
 
 ## Augustine in the garden
 
-Augustine describes hearing a childlike voice telling him to take up and read. He opens a collection of Paul’s letters and presents the passage he encounters as resolving a struggle he has spent much of the book narrating. He then tells Alypius what happened. The episode records how Augustine interpreted a sound, a text, and his own response to them. [@r40AugustineConversion, chapter 12]
+Augustine describes hearing a childlike voice telling him to take up and read. He opens a collection of Paul’s letters and presents Romans 13:13–14 as resolving a struggle he has spent much of the book narrating. He then tells Alypius what happened. The episode records how Augustine interpreted a sound, a text, and his own response to them. [@r40AugustineConversion, chapter 12]
 
 For a historian, the published account gives evidence about the remembered episode and the place Augustine assigned to it in his life. Its arrangement also gives evidence about how he wanted his readers to understand conversion. A chronology of the event may draw on other records, while the narrative itself remains the source for the particular sequence and meaning Augustine presents. [@r40AugustineConversion, chapters 8–12]
 

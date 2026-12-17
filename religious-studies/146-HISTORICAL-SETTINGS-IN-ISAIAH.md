@@ -1,6 +1,6 @@
 # Historical Settings in the Book of Isaiah
 
-The Book of Isaiah contains passages addressed to Judah under Assyrian pressure and others concerned with exile and return. A common scholarly division distinguishes chapters 1–39, 40–55, and 56–66. These groupings identify broad changes in historical setting and literary focus. The boundaries do not assign every passage in a section to one date. [@r40IsaiahIntro] [@r40IsaiahLayers]
+The Book of Isaiah contains passages addressed to Judah under Assyrian pressure and others concerned with exile and return. A common scholarly division distinguishes chapters 1–39, 40–55, and 56–66. These groupings identify broad changes in historical setting and literary focus. Individual passages within each grouping can address different periods or reflect later editing. [@r40IsaiahIntro] [@r40IsaiahLayers]
 
 ## A ruler named in the text
 
