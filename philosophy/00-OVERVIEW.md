@@ -561,3 +561,5 @@ See also [Moral disagreement and metaethics](MORAL-DISAGREEMENT-AND-METAETHICS.m
 See also [Deductive validity and inductive strength](DEDUCTIVE-VALIDITY-AND-INDUCTIVE-STRENGTH.md).
 
 See also [Reflective equilibrium in ethics](REFLECTIVE-EQUILIBRIUM-IN-ETHICS.md).
+
+See also [Abduction and explanation](ABDUCTION-AND-EXPLANATION.md).
