@@ -96,3 +96,5 @@ remain visible in the provenance record.
 See also [Exhibition Labels and Object Interpretation](04-EXHIBITION-LABELS-OBJECT-INTERPRETATION.md).
 
 See also [Artist-Run Spaces and Gallery Governance](05-ARTIST-RUN-SPACE-GOVERNANCE.md).
+
+See also [Installation Art and Site Documentation](06-INSTALLATION-ART-DOCUMENTATION.md).

@@ -444,3 +444,7 @@ See also [Japanese Stencil Dyeing and Pattern Papers](35-JAPANESE-STENCIL-DYEING
 See also [Korean Literati Painting and Brushwork](36-KOREAN-LITERATI-PAINTING.md).
 
 See also [Stone Carving in Khmer Temple Reliefs](38-KHMER-TEMPLE-RELIEFS.md).
+
+See also [Wood Carving and House Posts on the Northwest Coast](40-NORTHWEST-COAST-HOUSE-POSTS.md).
+
+See also [Chinese Handscrolls and Narrative Movement](41-CHINESE-HANDSCROLL-VIEWING.md).

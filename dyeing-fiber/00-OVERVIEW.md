@@ -231,3 +231,5 @@ DYE GEOGRAPHY
 **Mordant vs. dye**: The mordant fixes the dye but has no color of its own (alum = clear). The dye provides color but won't stay without the mordant (for most natural dyes). The combination creates the final hue. Confusing them causes failed dye results.
 
 **Natural = non-toxic is false**: Chrome mordant (potassium dichromate) is toxic and a carcinogen. Tin mordant can damage fiber. Some natural dyes (saffron, turmeric) are fugitive. Some mordanted natural dyes are more colorfast and less toxic than certain synthetic dyes. The categories are independent.
+
+See also [Batik Workshops and Wax-Resist Design](10-BATIK-WAX-RESIST.md).
