@@ -462,3 +462,23 @@ See also [Ottoman Hungary and Border Administration](157-OTTOMAN-HUNGARY-BORDERS
 See also [Postwar Population Transfers in Central Europe](158-CENTRAL-EUROPE-POPULATION-TRANSFERS.md).
 
 See also [The Qing Empire and Inner Asian Frontiers](159-QING-INNER-ASIAN-FRONTIERS.md).
+
+See also [Safavid Iran and Provincial Power](160-SAFAVID-PROVINCIAL-POWER.md).
+
+See also [The Sulu Sultanate and Maritime Trading Settlements](161-SULU-TRADING-SETTLEMENTS.md).
+
+See also [Kanem-Bornu and Its Changing Capitals](162-KANEM-BORNU-CAPITALS.md).
+
+See also [Merina Highland Administration and Royal Authority](163-MERINA-HIGHLAND-ADMINISTRATION.md).
+
+See also [Thiès and West African Colonial Railway Towns](164-THIES-COLONIAL-RAILWAY-TOWN.md).
+
+See also [Newfoundland Outports and Seasonal Settlement](165-NEWFOUNDLAND-OUTPORT-SEASONS.md).
+
+See also [Municipal Administration in Puerto Rico after 1898](166-PUERTO-RICO-MUNICIPAL-ADMINISTRATION-1898.md).
+
+See also [The Viceroyalty of the Río de la Plata](167-RIO-DE-LA-PLATA-VICEROYALTY.md).
+
+See also [Chilean Nitrate Districts and Company Towns](168-CHILEAN-NITRATE-COMPANY-TOWNS.md).
+
+See also [Australian Pastoral Districts and Land Tenure](169-AUSTRALIAN-PASTORAL-LAND-TENURE.md).
