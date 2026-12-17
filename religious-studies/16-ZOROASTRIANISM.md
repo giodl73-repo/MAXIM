@@ -53,3 +53,5 @@ See also the [religious studies overview](00-OVERVIEW.md).
 - Begin with the textual layer when making a claim about ancient teaching.
 - Locate a ritual practice within its setting and community.
 - Give dates and places when comparing Iranian, Parsi, and diaspora histories.
+
+See also [Zoroastrian Fire Temples in Iran and India](ZOROASTRIAN-FIRE-TEMPLES-IN-IRAN-AND-INDIA.md).

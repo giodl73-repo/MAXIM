@@ -35,3 +35,5 @@ The Celestial Master tradition continues within Zhengyi, which has prominent rol
 ## Related articles
 
 - [East Asian Religions](03-EAST-ASIAN.md)
+
+See also [Administrations of the Daoist Celestial Masters](ADMINISTRATIONS-OF-THE-DAOIST-CELESTIAL-MASTERS.md).
