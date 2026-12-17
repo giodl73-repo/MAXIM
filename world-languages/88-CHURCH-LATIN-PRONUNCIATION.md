@@ -21,3 +21,5 @@ A pronunciation guide can specify how a letter is sounded before particular vowe
 ## Compare spelling with sound
 
 The written text can remain substantially the same while pronunciation differs. For a historically informed account, record the place, date, and kind of institution in which the text was read or sung. A recommendation in a later guide and a contemporaneous statement about performance are distinct evidence. [@r35ChoralLatin]
+
+See also [Word Stress in Latin Chant](WORD-STRESS-IN-LATIN-CHANT.md).

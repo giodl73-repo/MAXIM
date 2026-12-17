@@ -47,3 +47,5 @@ See also [Pontic Greek in Diaspora](89-PONTIC-GREEK-DIASPORA.md).
 See also [The Greek-Language Press in Alexandria](128-GREEK-LANGUAGE-PRESS-IN-ALEXANDRIA.md).
 
 See also [Vernacular Greek in the Chronicle of Morea](VERNACULAR-GREEK-IN-THE-CHRONICLE-OF-MOREA.md).
+
+See also [The Monotonic Reform in Modern Greek](THE-MONOTONIC-REFORM-IN-MODERN-GREEK.md).
