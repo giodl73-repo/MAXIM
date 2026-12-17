@@ -11,3 +11,5 @@ Nominalist approaches try to account for mathematics without positing abstract m
 ## See also
 
 - [Metaphysics](03-METAPHYSICS.md)
+
+See also [Word Types and Tokens](WORD-TYPES-AND-TOKENS.md).
