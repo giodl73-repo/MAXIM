@@ -432,3 +432,5 @@ See also [Object Permanence Task Design](OBJECT-PERMANENCE-TASK-DESIGN.md).
 See also [Temperament](TEMPERAMENT.md).
 
 See also [Personality traits across situations](PERSONALITY-TRAITS-ACROSS-SITUATIONS.md).
+
+See also [Domains and facets in Big Five measurement](DOMAINS-AND-FACETS-IN-BIG-FIVE-MEASUREMENT.md).

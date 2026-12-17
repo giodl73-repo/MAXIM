@@ -361,3 +361,5 @@ See also [Working-Memory Interference](25-WORKING-MEMORY-INTERFERENCE.md).
 See also [Encoding failures and retrieval failures](ENCODING-AND-RETRIEVAL-FAILURES.md).
 
 See also [Recognition memory](RECOGNITION-MEMORY.md).
+
+See also [Semantic memory](SEMANTIC-MEMORY.md).

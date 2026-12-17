@@ -557,3 +557,7 @@ See also [Memory as a source of knowledge](MEMORY-AS-A-SOURCE-OF-KNOWLEDGE.md).
 See also [Moral standards and decision procedures](MORAL-STANDARDS-AND-DECISION-PROCEDURES.md).
 
 See also [Moral disagreement and metaethics](MORAL-DISAGREEMENT-AND-METAETHICS.md).
+
+See also [Deductive validity and inductive strength](DEDUCTIVE-VALIDITY-AND-INDUCTIVE-STRENGTH.md).
+
+See also [Reflective equilibrium in ethics](REFLECTIVE-EQUILIBRIUM-IN-ETHICS.md).
