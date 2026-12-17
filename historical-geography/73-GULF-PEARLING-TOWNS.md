@@ -36,3 +36,8 @@ Bahrain's World Heritage property combines offshore oyster beds, shore features 
 Muharraq provides one documented case. To compare other Gulf towns, look for comparable evidence of anchorages, diving grounds, financiers, and merchants rather than assuming that the same arrangement applied throughout the region. [@r3UnescoPearling]
 
 See also [Red Sea pilgrimage ports and seasonal movement](57-RED-SEA-PILGRIMAGE-PORTS.md).
+
+
+## Further reading in MAXIM
+
+- [Pacific Northwest Salmon Landscapes and Settlement](77-PACIFIC-NORTHWEST-SALMON-LANDSCAPES.md)

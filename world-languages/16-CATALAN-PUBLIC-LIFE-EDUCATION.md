@@ -51,3 +51,8 @@ See also [Historical Linguistics](../linguistics/06-HISTORICAL-LINGUISTICS.md) f
 - Name the jurisdiction, year, and setting.
 - Identify whether a record measures knowledge, habitual use, or exposure.
 - Use institution-specific evidence for claims about a school or public service.
+
+
+## Further reading in MAXIM
+
+- [Catalan Fiction and the Modernist Periodical](../literature/73-CATALAN-FICTION-MODERNIST-PERIODICAL.md)

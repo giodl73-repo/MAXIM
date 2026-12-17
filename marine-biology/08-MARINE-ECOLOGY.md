@@ -406,3 +406,8 @@ thresholds for many calcifying organisms.
 partially recovers each fall when storms mix the water column. Baltic and Black Sea dead zones
 are more permanent due to longer stratification. "Dead zone" implies no fish, but the fauna
 return when O₂ recovers — unless the zone persists and sediment becomes permanently anoxic.
+
+
+## Further reading in MAXIM
+
+- [Intertidal Zonation and Rocky Shore Communities](10-INTERTIDAL-ZONATION-ROCKY-SHORES.md)

@@ -238,3 +238,8 @@ Constructivism (Piaget, Vygotsky) says learners build knowledge through active e
 
 **Assessment Drives Learning (Goodhart's Law)**
 What gets measured gets managed. High-stakes standardized testing creates incentives to teach to the test, narrow the curriculum, and exclude difficult-to-test competencies (creativity, collaboration, civic participation). Assessment design is not neutral -- it shapes what education produces.
+
+
+## Further reading in MAXIM
+
+- [Apprenticeship Systems and Qualifications](11-APPRENTICESHIP-SYSTEMS-QUALIFICATIONS.md)

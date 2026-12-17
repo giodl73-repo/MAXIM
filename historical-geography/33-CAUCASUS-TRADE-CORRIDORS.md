@@ -53,3 +53,8 @@ See also [maritime commercial networks](28-MARITIME-SOUTHEAST-ASIAN-TRADE.md) fo
 - Look for separate evidence before naming major markets or trade goods.
 
 See also [Central Asian Oasis Settlements](36-CENTRAL-ASIAN-OASES.md).
+
+
+## Further reading in MAXIM
+
+- [Armenian Diaspora Settlements and Merchant Colonies](75-ARMENIAN-DIASPORA-MERCHANT-COLONIES.md)

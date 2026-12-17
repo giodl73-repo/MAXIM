@@ -439,3 +439,8 @@ Same "scene" = infinite options. The DP makes choices based on:
 **"Digital cinema looks better than film."** They're different. Modern digital captures more dynamic range than 35mm film. Film grain is organic and aesthetically pleasing to many; digital noise less so. Color rendition from different film stocks has unique character; digital starts neutral and is graded. Many cinematographers prefer shooting on film for the quality of the negative, then scanning for DI grading. Neither is objectively better; they're tools with different characteristics.
 
 **"F-stop numbers are confusing — f/2.8 is bigger than f/11."** Yes, because f-stop is a ratio (focal_length / diameter). A larger denominator means a smaller physical aperture. f/2.8 = focal_length / 2.8 (large hole); f/11 = focal_length / 11 (small hole). The confusing direction makes sense when you remember it's a fraction: 1/2.8 > 1/11 (more light through f/2.8 than f/11).
+
+
+## Further reading in MAXIM
+
+- [Early Animation and the Multiplane Camera](12-EARLY-ANIMATION-MULTIPLANE-CAMERA.md)

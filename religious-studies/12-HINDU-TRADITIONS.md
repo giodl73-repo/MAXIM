@@ -56,3 +56,14 @@ Consider a diaspora temple used by families with different regional languages an
 | Which textual argument is at issue? | Text, commentary, and the school interpreting it |
 | How is devotion practiced? | A named community’s songs, festivals, and worship |
 | How did a temple’s arrangements develop? | Its membership, founding records, and local setting |
+
+
+## Further reading in MAXIM
+
+- [Hindu Temple Endowments and Worship in South India](60-SOUTH-INDIAN-TEMPLE-ENDOWMENTS.md)
+
+- [Vaishnava Traditions and the Practice of Devotion](61-VAISHNAVA-DEVOTIONAL-PRACTICE.md)
+
+- [Shaiva Traditions and Temple Ritual](62-SHAIVA-TEMPLE-RITUAL.md)
+
+- [Shakta Traditions and Goddess Festivals](63-SHAKTA-TRADITIONS-GODDESS-FESTIVALS.md)

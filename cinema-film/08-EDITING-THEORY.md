@@ -426,3 +426,8 @@ DAVINCI RESOLVE: industry-standard color grading tool
 **"Color grading is just filters."** A quick Instagram filter applies a fixed LUT globally. Professional color grading involves: per-clip primary correction (exposure, contrast, white balance), secondary qualification (isolate specific colors or regions for separate treatment), power windows (geometric masks to grade specific areas), motion tracking (windows follow moving objects), noise reduction, and creative look development. The process can take days to weeks on a feature film.
 
 **"The editor just assembles the footage the director shot."** The editor substantially creates the film. Walter Murch's work on Apocalypse Now, The Conversation, and The Talented Mr. Ripley; Thelma Schoonmaker's work on all Scorsese films; Sally Menke's work on Tarantino films — these editors shaped the narrative, pacing, and emotional arc as significantly as the director. "Film is rewritten in the editing room" is standard filmmaking wisdom.
+
+
+## Further reading in MAXIM
+
+- [Documentary Film Editing and Evidentiary Context](11-DOCUMENTARY-EDITING-EVIDENTIARY-CONTEXT.md)

@@ -87,3 +87,8 @@ remain visible in the provenance record.
 | Can the institution acquire it? | Acquisition policy and ownership evidence |
 | What can the label claim? | Sourced observations and documented attributions |
 | Should display wait? | Condition assessment and handling requirements |
+
+
+## Further reading in MAXIM
+
+- [Small Museum Governance and Public Trust](02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.md)

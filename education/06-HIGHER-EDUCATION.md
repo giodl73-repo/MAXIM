@@ -369,3 +369,8 @@ The purpose of tenure is to protect controversial research and unpopular conclus
 
 **Research and Teaching Are in Tension at Research Universities**
 At R1 institutions, tenure, promotion, and prestige are driven by research output. Teaching is evaluated but rarely career-decisive. This creates structural incentives for neglecting undergraduate teaching in favor of research. The universities with the highest research reputations are not necessarily the best places to be an undergraduate.
+
+
+## Further reading in MAXIM
+
+- [Community Colleges and Transfer Institutions](12-COMMUNITY-COLLEGES-TRANSFER.md)

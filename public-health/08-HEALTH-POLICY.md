@@ -317,3 +317,8 @@ COST-EFFECTIVENESS ANALYSIS:
 **UHC ≠ socialized medicine**: UHC is the goal (all people receive needed health services without financial hardship). How to achieve it is a policy choice: could be Bismarck (multi-payer insurance), Beveridge (NHS), or regulated mixed system. Singapore achieves near-UHC through mandatory savings accounts (Medisave) + catastrophic insurance — a different model entirely.
 
 **Efficiency vs. equity in health policy**: Cost-effectiveness analysis maximizes aggregate health per dollar — which can conflict with equity if optimal programs favor lower-risk/lower-cost populations. A $20,000/QALY program for young adults > $20,000/QALY program for elderly on pure ICER grounds but this may violate equity principles. NICE uses severity weighting; some analysts add equity weights to DALYs.
+
+
+## Further reading in MAXIM
+
+- [Long-Term Care Financing and Family Support](11-LONG-TERM-CARE-FINANCING-FAMILY-SUPPORT.md)

@@ -36,3 +36,8 @@ When identifying the register of a document, consider its date, institution, and
 See also [Icelandic language planning and terminology](27-ICELANDIC-LANGUAGE-PLANNING-TERMINOLOGY.md) for a separate case of institutions shaping language use.
 
 [Ukrainian dialects and standard language](32-UKRAINIAN-DIALECTS-STANDARD.md) examines how features from several dialect regions contributed to a written standard.
+
+
+## Further reading in MAXIM
+
+- [Modern Greek Fiction and the Language Question](../literature/69-MODERN-GREEK-FICTION-LANGUAGE-QUESTION.md)

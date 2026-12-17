@@ -440,3 +440,10 @@ The terminology debate is not just semantic. "Achievement gap" locates the probl
 
 **Integration Doesn't Require Busing (Necessarily)**
 The 1970s busing debates created a false equivalence between racial integration and coercive busing. Many other mechanisms for integration exist: magnet schools, controlled choice, inter-district open enrollment, housing policy, school drawing boundaries. The research supports integration; it doesn't require any specific mechanism.
+
+
+## Further reading in MAXIM
+
+- [School Catchment Areas and Enrollment Rules](10-SCHOOL-CATCHMENTS-ENROLLMENT.md)
+
+- [Adult Literacy Programs and Community Provision](14-ADULT-LITERACY-COMMUNITY-PROVISION.md)

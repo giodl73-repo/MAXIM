@@ -329,3 +329,8 @@ CASE 5: Chestnut blight fungus (Cryphonectria parasitica) — Eastern US
 **Invasive eradication gets harder with time** — There's a short window after introduction to eradicate before populations become established and widespread. Once an invasive is well-established across a landscape, eradication is essentially impossible with current tools. Early detection systems (eDNA, citizen science) are critical.
 
 **Fire as both ecosystem process and hazard** — Fire is ecologically necessary in many systems AND an extreme hazard to humans. The solution is not simply "let fire burn" everywhere — it requires sophisticated landscape management: prescribed fire in appropriate areas, fire exclusion around human communities, and restoration of fire-adapted species compositions.
+
+
+## Further reading in MAXIM
+
+- [Desert Biological Soil Crusts](10-DESERT-BIOLOGICAL-SOIL-CRUSTS.md)

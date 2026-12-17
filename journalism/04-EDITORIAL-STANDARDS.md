@@ -352,3 +352,8 @@ OWNERSHIP INFLUENCE ON EDITORIAL INDEPENDENCE
 **"Anonymous sources" cover a vast range of reliability.** "Sources familiar with the matter" is an attribution that could mean anything from a briefed senior official to an office gossip who overheard something. Editors must evaluate not just the grant of anonymity but the source's actual knowledge, reliability, and motive.
 
 **Recusal is the right answer, not just disclosure.** Disclosing a conflict of interest does not eliminate it. If a reporter has a direct financial or personal relationship with a story subject, disclosure is insufficient — recusal from coverage is required. Disclosure is the fallback when recusal is not possible.
+
+
+## Further reading in MAXIM
+
+- [News Corrections and the Record of Publication](10-NEWS-CORRECTIONS-PUBLICATION-RECORD.md)

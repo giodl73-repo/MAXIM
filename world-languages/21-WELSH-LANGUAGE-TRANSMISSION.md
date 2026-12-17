@@ -47,3 +47,5 @@ For another comparison of evidence about a Celtic language, see [Irish Dialects 
 ## Further reading in MAXIM
 
 - [Sámi Languages and Cross-Border Education](29-SAMI-LANGUAGES-CROSS-BORDER-EDUCATION.md)
+
+- [Modern Welsh Fiction and Literary Institutions](../literature/71-MODERN-WELSH-FICTION-INSTITUTIONS.md)

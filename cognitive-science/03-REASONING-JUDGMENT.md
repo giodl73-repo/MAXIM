@@ -333,3 +333,8 @@ many report the intuitive answer "felt right" first.
 **Wason task ≠ test of general intelligence**: PhDs from top universities fail the abstract version at the same rate as everyone else. The task tests a specific competence (formal conditional logic), not general reasoning ability. Deontic versions reveal domain-specific competence (social contracts) that doesn't transfer to abstract form.
 
 **Cross-reference**: For the neural bases of decision-making (dopamine, orbitofrontal cortex, amygdala), see `neuroscience/03-COGNITION-COMPUTATION.md`. Prospect theory links to finance — see `finance/02-DERIVATIVES.md` for risk-neutral pricing and `finance/04-RISK-MODELS.md` for behavioral risk measures.
+
+
+## Further reading in MAXIM
+
+- [Judgment Under Uncertainty and Base Rates](14-JUDGMENT-UNCERTAINTY-BASE-RATES.md)

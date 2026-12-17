@@ -38,3 +38,10 @@ A comparison of colonies should specify the date of the map and the kind of boun
 See also [Sri Lanka's dry-zone tank landscapes](70-SRI-LANKA-DRY-ZONE-TANK-LANDSCAPES.md).
 
 See also [The Indus Delta's Shifting Ports](72-INDUS-DELTA-SHIFTING-PORTS.md).
+
+
+## Further reading in MAXIM
+
+- [The Euphrates Irrigation Frontier](74-EUPHRATES-IRRIGATION-FRONTIER.md)
+
+- [The St. Lawrence Seigneuries and Settlement Form](81-ST-LAWRENCE-SEIGNEURIES-SETTLEMENT.md)

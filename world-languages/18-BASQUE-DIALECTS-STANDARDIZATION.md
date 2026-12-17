@@ -53,3 +53,8 @@ For another account of literary and institutional language use, see [Galician Wr
 - Identify the period, region, and setting.
 - Use academy documents for norms and recordings or observations for actual usage.
 - Name the classification before counting regional varieties.
+
+
+## Further reading in MAXIM
+
+- [Basque Literary Traditions and the Bertsolari](../literature/72-BASQUE-BERTSOLARITZA.md)

@@ -37,3 +37,8 @@ A transliteration can aid comparison, while a transcription or edition may also 
 See also [Armenian Eastern and Western standards](34-ARMENIAN-EASTERN-WESTERN-STANDARDS.md) for another example of distinctions among script, pronunciation, and standard usage.
 
 [Persian varieties in Iran, Afghanistan, and Tajikistan](36-PERSIAN-IRAN-DARI-TAJIK.md) compares spelling and sound across three Persian standards.
+
+
+## Further reading in MAXIM
+
+- [Kurdish Poetry and the Mem û Zîn Tradition](../literature/67-KURDISH-POETRY-MEM-U-ZIN.md)

@@ -33,3 +33,10 @@ Imagine one person starts at well-being level 20 and another at 70. Two options 
 The numbers are illustrative. A real comparison also needs an account of which benefits matter and how to compare them across people. The theory supplies a reason to give greater weight to gains at lower levels of well-being. [@r3SepPriority]
 
 See also [ethics](05-ETHICS.md).
+
+
+## Further reading in MAXIM
+
+- [Care Ethics and Dependency](36-CARE-ETHICS-AND-DEPENDENCY.md)
+
+- [Intergenerational Justice](37-INTERGENERATIONAL-JUSTICE.md)

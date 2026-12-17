@@ -366,3 +366,8 @@ UNDERSTANDING IS SEEING:
 **The Chomsky hierarchy's empirical status for natural language** (see the full treatment in the Chomsky Hierarchy section above): Natural language is provably not context-free (Shieber 1985, Swiss German cross-serial dependencies) but sits within the mildly context-sensitive class (TAGs, CCG). This directly bears on both the Sapir-Whorf and LoT discussions: if the computational complexity of a language's grammar varies (some constructions require more than CF power), does that affect the cognitive resources required to process those constructions? The evidence suggests yes — processing garden-path sentences with center-embedding is measurably harder than processing right-branching equivalents, consistent with the stack depth required by a pushdown automaton.
 
 **Cross-reference**: For the formal linguistic treatment of syntax and semantics (Chomsky hierarchy, lambda calculus semantic composition), see `linguistics/03-SYNTAX.md` and `linguistics/04-SEMANTICS.md` (Session 12). For the neural implementation of language areas, see `neuroscience/02-SYSTEMS-CIRCUITS.md`.
+
+
+## Further reading in MAXIM
+
+- [Reading Comprehension and Inference](15-READING-COMPREHENSION-INFERENCE.md)
