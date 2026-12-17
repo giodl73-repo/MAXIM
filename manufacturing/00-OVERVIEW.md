@@ -309,3 +309,5 @@ Ra (µm)  Typical Process          Application
 **Surface finish Ra vs Rz**: Ra is the arithmetic mean roughness — the average. Rz is the mean peak-to-valley height — more sensitive to surface defects. Bearing surfaces often specify Rz because a single burr can cause failure that Ra wouldn't catch.
 
 See also [Casting Porosity and Quality Inspection](10-CASTING-POROSITY-AND-INSPECTION.md).
+
+See also [Dimensional Inspection in Small-Batch Production](DIMENSIONAL-INSPECTION-IN-SMALL-BATCH-PRODUCTION.md).
