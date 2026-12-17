@@ -380,3 +380,11 @@ See also [Tiwanaku Settlements Around Lake Titicaca](133-TIWANAKU-TITICACA-SETTL
 See also [The Brazilian Mining Captaincies](134-BRAZILIAN-MINING-CAPTAINCIES.md).
 
 See also [Tongan Maritime Influence and Island Networks](135-TONGAN-MARITIME-ISLAND-NETWORKS.md).
+
+See also [Historical Regions and Present-Day Place Names](100-HISTORICAL-REGIONS-PLACE-NAMES.md).
+
+See also [River Mouths and Harbor Networks on the Upper Guinea Coast](101-UPPER-GUINEA-RIVER-HARBORS.md).
+
+See also [Andean Altitudinal Zones and Travel Routes](102-ANDEAN-ALTITUDINAL-TRAVEL.md).
+
+See also [Hellenistic Kingdoms after Alexander](103-HELLENISTIC-SUCCESSOR-KINGDOMS.md).

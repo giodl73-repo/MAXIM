@@ -214,3 +214,5 @@ PRACTICAL REALISM (current dominant position):
 **The linguistic turn did not destroy history** -- Hayden White's claim that history is narrative fiction was widely read as making historical claims as arbitrary as novels. Most historians rejected this extreme conclusion while accepting the more modest point that form shapes content. The result was greater awareness of narrative choices, not abandonment of evidence standards.
 
 **"Revisionist" is neutral, not pejorative** -- All good history is revisionist: it revises previous accounts based on new evidence or new frameworks. The term becomes pejorative only in political discourse (Holocaust denial, historical falsification). In professional usage, revisionism is a compliment: it means the historian found something previous accounts missed.
+
+See also [Reconstructing Past Households from Linked Records](10-LINKED-RECORDS-PAST-HOUSEHOLDS.md).
