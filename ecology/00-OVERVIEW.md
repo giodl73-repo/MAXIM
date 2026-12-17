@@ -168,3 +168,5 @@ NICHE OVERLAP → COMPETITION
 **Ecosystem services** — the benefits humans obtain from ecosystems: provisioning (food, water), regulating (climate, flood control, water purification), cultural (recreation, spiritual), supporting (nutrient cycling, soil formation). A framework for valuing ecological processes in economic terms.
 
 See also [Ecological Succession and Alternative Stable States](11-SUCCESSION-ALTERNATIVE-STABLE-STATES.md).
+
+See also [Ecological Edges and Habitat Boundaries](12-ECOLOGICAL-EDGES-AND-HABITAT-BOUNDARIES.md).

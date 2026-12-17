@@ -649,3 +649,33 @@ See also [Sappho’s Fragment 31 and Textual Survival](170-SAPPHO-FRAGMENT-31-AN
 See also [Competing Accounts in Herodotus](171-COMPETING-ACCOUNTS-IN-HERODOTUS.md).
 
 See also [Verse Narrative in The Tale of Kiều](172-VERSE-NARRATIVE-IN-THE-TALE-OF-KIEU.md).
+
+See also [Annotated Editions and Reader Access](155-ANNOTATED-EDITIONS-AND-READER-ACCESS.md).
+
+See also [Willa Cather and Frontier Retrospection](156-WILLA-CATHER-AND-FRONTIER-RETROSPECTION.md).
+
+See also [The Judas Ballad and Its Manuscript Witness](160-THE-JUDAS-BALLAD-AND-ITS-MANUSCRIPT.md).
+
+See also [Communal Testimony in Silas Marner](161-SILAS-MARNER-AND-COMMUNAL-TESTIMONY.md).
+
+See also [Social Observation in Effi Briest](166-EFFI-BRIEST-AND-SOCIAL-OBSERVATION.md).
+
+See also [Courtly Judgment in Chrétien de Troyes](167-CHRETIEN-DE-TROYES-AND-COURTLY-NARRATIVE.md).
+
+See also [Oral Telling in Patrick Chamoiseau's Texaco](169-ORAL-TELLING-IN-CHAMOISEAUS-TEXACO.md).
+
+See also [Comic Persuasion in Machiavelli's Mandragola](170-COMIC-PERSUASION-IN-MANDRAGOLA.md).
+
+See also [Family Idioms in Natalia Ginzburg's Family Lexicon](171-FAMILY-IDIOMS-IN-NATALIA-GINZBURG.md).
+
+See also [Oral Framing in Bécquer's Legends](173-ORAL-FRAMING-IN-BECQUERS-LEGENDS.md).
+
+See also [Household Hierarchy in Rosario Castellanos's Balún Canán](174-HOUSEHOLD-HIERARCHY-IN-BALUN-CANAN.md).
+
+See also [Historical Speeches in Sallust's War with Catiline](175-SALLUST-AND-HISTORICAL-SPEECHES.md).
+
+See also [Pliny's Letters as a Curated Collection](176-PLINYS-LETTERS-AS-A-CURATED-COLLECTION.md).
+
+See also [Pindar and the Victory Ode](177-PINDAR-AND-THE-VICTORY-ODE.md).
+
+See also [Thucydides and the Plague Narrative](178-THUCYDIDES-AND-THE-PLAGUE-NARRATIVE.md).

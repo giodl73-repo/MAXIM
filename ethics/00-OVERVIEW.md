@@ -359,3 +359,5 @@ See also [Animal Agency and Moral Standing](10-ANIMAL-AGENCY-MORAL-STANDING.md).
 See also [Epistemic Injustice in Institutions](11-INSTITUTIONAL-EPISTEMIC-INJUSTICE.md).
 
 See also [Ethics of Intergenerational Restitution](12-INTERGENERATIONAL-RESTITUTION.md).
+
+See also [Confucian Ethics and Ritual Cultivation](13-CONFUCIAN-ETHICS-AND-RITUAL-CULTIVATION.md).

@@ -594,3 +594,5 @@ See also [Cemetery Landscape Design](13-CEMETERY-LANDSCAPE-DESIGN.md).
 See also [Community Land Trusts and Stewardship](14-COMMUNITY-LAND-TRUST-STEWARDSHIP.md).
 
 See also [Urban Waterfront Promenades](15-URBAN-WATERFRONT-PROMENADES.md).
+
+See also [Canal Towpaths and Public Access](20-CANAL-TOWPATHS-AND-PUBLIC-ACCESS.md).

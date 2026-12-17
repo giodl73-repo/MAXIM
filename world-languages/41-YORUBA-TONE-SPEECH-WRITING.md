@@ -41,3 +41,5 @@ Yorùbá also uses an underdot in letters such as **ẹ** and **ọ** to disting
 
 - [Hausa Tone and Writing Conventions](40-HAUSA-TONE-WRITING-CONVENTIONS.md) compares a tonal language whose everyday Latin orthography has a different marking convention.
 - [World Languages](00-OVERVIEW.md) introduces the wider relationship between language and writing.
+
+See also [Teaching Yorùbá Tone Marking](129-YORUBA-TONE-MARKING-IN-EDUCATION.md).

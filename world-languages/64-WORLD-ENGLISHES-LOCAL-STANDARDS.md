@@ -27,3 +27,5 @@ See also the [world languages overview](00-OVERVIEW.md) and [sociolinguistics](.
 See also [English Creoles of the Eastern Caribbean](73-EASTERN-CARIBBEAN-ENGLISH-CREOLES.md).
 
 See also [Singapore English Across Registers](83-SINGAPORE-ENGLISH-REGISTERS.md).
+
+See also [Philippine English in Print Journalism](121-PHILIPPINE-ENGLISH-IN-PRINT-JOURNALISM.md).

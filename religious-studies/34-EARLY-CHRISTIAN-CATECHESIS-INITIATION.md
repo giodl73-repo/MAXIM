@@ -41,3 +41,5 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Identify the audience named at the start of a lecture.
 - Place instruction before or after the rite it describes.
 - Use local records to support a claim about who participated and when.
+
+See also [The Catechumenate and Adult Baptism](150-CATECHUMENATE-AND-ADULT-BAPTISM.md).

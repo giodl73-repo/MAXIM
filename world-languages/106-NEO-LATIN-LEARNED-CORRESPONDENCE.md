@@ -11,3 +11,5 @@ Latin circulated alongside vernacular languages. Catalogues of correspondence le
 ## See also
 
 - [World languages](00-OVERVIEW.md)
+
+See also [Latin in Early Modern Botanical Description](126-LATIN-IN-BOTANICAL-DESCRIPTION.md).

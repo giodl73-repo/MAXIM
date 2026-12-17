@@ -38,3 +38,5 @@ The University of Washington library guide lists the Thessaloniki newspaper *La 
 The Sephardic Studies Collection includes Ladino written in Hebrew characters, the Latin alphabet, and the handwritten script often called Solitreo. A typed title can help locate a source, while the page image lets readers inspect letters and punctuation. A handwritten letter and a printed editorial also serve different purposes and may follow different spelling conventions. Use comparable material before drawing conclusions about regional or historical changes. [@r3LadinoCollection]
 
 See also [Yiddish dialects and the press](25-YIDDISH-DIALECTS-AND-PRESS.md) for a related case of newspapers as evidence for language history.
+
+See also [Judeo-Spanish Periodical Publishing](125-JUDEO-SPANISH-PERIODICAL-PUBLISHING.md).

@@ -55,3 +55,5 @@ See also [border river communities](35-BORDER-RIVER-COMMUNITIES.md) for another 
 [The Pampas and Railway Colonization](87-PAMPAS-RAILWAY-COLONIZATION.md) applies these comparisons to the Rosario–Córdoba corridor.
 
 [Canal Towns and Industrial Decline in Northern France](96-CANAL-TOWNS-INDUSTRIAL-DECLINE-NORTHERN-FRANCE.md) applies a similar comparison to factory sites on the Canal de Roubaix.
+
+See also [Peterborough as a South Australian Railway Town](PETERBOROUGH-SOUTH-AUSTRALIAN-RAILWAY-TOWN.md).

@@ -263,3 +263,5 @@ See also [Photographic Books](10-PHOTOGRAPHIC-BOOKS.md).
 See also [Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md).
 
 See also [Photographic Viewpoints in the Hayden Survey](14-HAYDEN-SURVEY-PHOTOGRAPHIC-VIEWPOINTS.md).
+
+See also [Cyanotypes in Architectural Records](15-CYANOTYPES-IN-ARCHITECTURAL-RECORDS.md).

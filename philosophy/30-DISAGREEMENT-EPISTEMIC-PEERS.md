@@ -39,3 +39,5 @@ In David Christensen's example, diners who are similarly good at mental arithmet
 The example depends on the diners' relevant competence and common evidence. In another disagreement, one person may have better access to the facts or a reason to suspect that both relied on the same mistaken source. Assess peer standing for the question at hand before deciding how to respond. [@r3SepDisagreement]
 
 See also [epistemology](02-EPISTEMOLOGY.md).
+
+See also [Prior Justification in Peer Disagreement](79-PRIOR-JUSTIFICATION-IN-PEER-DISAGREEMENT.md).

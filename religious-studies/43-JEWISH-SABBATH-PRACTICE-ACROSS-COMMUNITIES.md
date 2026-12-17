@@ -35,3 +35,5 @@ A comparison is clearest when it names the community, occasion, and source. A ho
 See also [Sephardi liturgical traditions after Iberia](41-SEPHARDI-LITURGICAL-TRADITIONS-AFTER-IBERIA.md).
 
 [The Haggadah and the Passover table](44-HAGGADAH-PASSOVER-TABLE.md) examines the role of a text in another Jewish household observance.
+
+See also [Havdalah and the End of Shabbat](154-HAVDALAH-AND-THE-END-OF-SHABBAT.md).

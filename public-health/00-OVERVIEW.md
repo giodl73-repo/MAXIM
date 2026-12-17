@@ -222,3 +222,7 @@ Public health operates on populations as dynamical systems; the concepts map cle
 See also [Health Registries and Case Definitions](12-HEALTH-REGISTRIES-CASE-DEFINITIONS.md).
 
 See also [Community Health Workers in Minnesota](13-COMMUNITY-HEALTH-WORKERS-IN-MINNESOTA.md).
+
+See also [Public Health Visiting in England](14-PUBLIC-HEALTH-VISITING-IN-ENGLAND.md).
+
+See also [Community Mental Health Outreach](15-COMMUNITY-MENTAL-HEALTH-OUTREACH.md).

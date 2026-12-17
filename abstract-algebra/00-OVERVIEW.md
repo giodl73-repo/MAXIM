@@ -329,3 +329,5 @@ Functional programming languages (Haskell, Scala, F#) are built on categorical
 foundations. The Curry-Howard isomorphism makes proof assistants (Coq, Lean,
 Agda) work. Sheaf theory (categories + topology) underlies modern algebraic geometry.
 "Abstract nonsense" (a term Steenrod coined ironically) is productive nonsense.
+
+See also [Symmetry Groups of Frieze Patterns](20-FRIEZE-SYMMETRY-GROUPS.md).

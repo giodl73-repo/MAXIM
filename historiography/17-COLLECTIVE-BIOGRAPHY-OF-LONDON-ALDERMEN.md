@@ -1,0 +1,14 @@
+# Collective Biography of London Aldermen
+
+Collective biography, or prosopography, compares people who share a defined role or setting. John McEwan’s study of London aldermen from about 1200 to 1280 revisits Alfred Beaven’s list by gathering evidence about individual officeholders. Each identification matters to the group portrait. An overlooked officeholder adds a person to the group, while a reassignment changes the history of an individual ward. [@r40McewanAldermen, pp. 177–178]
+
+## The person and the office
+
+A civic record can show that somebody acted as an alderman on a given occasion. To turn that notice into a biography, the researcher must connect it to other appearances of the same person and establish which ward the record concerns. McEwan describes Thomas acting as alderman in parishes associated with Bread Street ward from 1257 to 1261. The evidence that he also acted in another ward shows why a single ward label attached to a person can hide part of his career. [@r40McewanAldermen, pp. 184–185]
+
+McEwan’s appendix lists men recorded acting as aldermen. The phrase “recorded acting” sets the scope of the list. A dated appearance establishes activity on that occasion. An interval inferred from several appearances has a different evidentiary basis. A group biography can preserve that distinction by recording observed dates and the sources for each assignment, allowing later discoveries to revise the account of both the individual and the group. [@r40McewanAldermen, pp. 184–188]
+
+## See also
+
+- [Women’s Biographical Directories and Archival Gaps](12-BIOGRAPHICAL-DIRECTORIES-ARCHIVAL-GAPS.md)
+- [Using National Biographical Dictionaries in Historical Research](../historical-geography/103-NATIONAL-BIOGRAPHIES-HISTORICAL-RESEARCH.md)

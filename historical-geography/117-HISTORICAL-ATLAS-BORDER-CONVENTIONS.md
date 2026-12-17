@@ -21,3 +21,5 @@ Compare a boundary change in two editions by identifying the date of the map, th
 ## Show ambiguity openly
 
 An atlas can use dated panels, a hatched zone, or a note to distinguish competing claims from a settled administrative line. For a reproducible comparison, keep the legend and cite the source for each time slice. Record separately any interpolation or judgement made when turning a historical description into a map. [@r35NhgisFaq]
+
+See also [Boundary Demarcation in the Gran Chaco](BOUNDARY-DEMARCATION-IN-THE-GRAN-CHACO.md).

@@ -23,3 +23,5 @@ UNICEF’s 2020 account from Kebbi State, Nigeria describes a village leader usi
 Identify who chooses and announces the name, what documents are created at the ceremony, and which office or registrar records the birth. The interval between the two events can vary. To describe actual barriers to registration, use evidence about the availability of the service and the circumstances families face rather than inferring access from the existence of a naming tradition. [@r35NigeriaNaming] [@r35UnicefBirth]
 
 See also [civil registration for mobile populations](../demography/14-CIVIL-REGISTRATION-MOBILE-POPULATIONS.md).
+
+See also [Inuit Namesakes and Kinship](17-INUIT-NAMESAKES-AND-KINSHIP.md).

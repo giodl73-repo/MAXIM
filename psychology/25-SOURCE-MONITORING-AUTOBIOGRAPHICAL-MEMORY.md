@@ -25,3 +25,5 @@ An experiment can expose a participant to material under two conditions, then te
 See also [eyewitness memory](11-EYEWITNESS-MEMORY.md).
 
 See also [Memory for Recurring Events and Script Formation](29-RECURRING-EVENTS-SCRIPT-MEMORY.md).
+
+See also [Source Monitoring in Children](46-SOURCE-MONITORING-IN-CHILDREN.md).

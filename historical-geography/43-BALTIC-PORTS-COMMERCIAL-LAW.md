@@ -53,3 +53,5 @@ See also [maritime Southeast Asian commercial networks](28-MARITIME-SOUTHEAST-AS
 - Use transactions and court records to check what a general grant meant in practice.
 
 See also [North Atlantic Fishing Settlements](46-NORTH-ATLANTIC-FISHING-SETTLEMENTS.md).
+
+See also [Danish Sound Toll Administration and Its Registers](DANISH-SOUND-TOLL-REGISTERS.md).

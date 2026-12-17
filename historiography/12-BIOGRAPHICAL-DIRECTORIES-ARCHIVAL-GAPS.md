@@ -11,3 +11,5 @@ The collection policy also matters. A directory commissioned around public offic
 ## See also
 
 - [historiography](00-OVERVIEW.md)
+
+See also [Collective Biography of London Aldermen](17-COLLECTIVE-BIOGRAPHY-OF-LONDON-ALDERMEN.md).

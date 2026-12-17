@@ -327,3 +327,5 @@ Weber's bureaucracy is an analytical construct — a pure form against which rea
 See also [Social Network Analysis of Neighborhoods](11-NEIGHBORHOOD-SOCIAL-NETWORKS.md).
 
 See also [Snowball Sampling in Social Research](12-SNOWBALL-SAMPLING.md).
+
+See also [Choosing Cases for Comparative Research](13-CHOOSING-COMPARATIVE-CASES.md).

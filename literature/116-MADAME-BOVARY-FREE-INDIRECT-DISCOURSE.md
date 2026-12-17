@@ -21,3 +21,5 @@ In part I, chapter 8, distinguish observable details of the ball from evaluative
 ## Compare a translated sentence
 
 Place the French text beside a named translation. Check whether the translation supplies a reporting expression, retains an ambiguity, or changes the force of an evaluative word. A small choice can make the represented judgment sound more clearly attributable to Emma or more like part of the narrator’s description. [@r35BovaryBall] [@r35FlaubertFocal]
+
+See also [The First Encounter in Flaubert's Sentimental Education](168-FLAUBERT-SENTIMENTAL-EDUCATION-FIRST-ENCOUNTER.md).

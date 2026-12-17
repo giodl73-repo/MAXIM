@@ -226,3 +226,5 @@ See also [Identifying Settlements with Historical Gazetteers](13-GAZETTEER-SETTL
 See also [Building Chronologies from Historical Correspondence](14-CHRONOLOGIES-FROM-CORRESPONDENCE.md).
 
 See also [Territorial Claims in John Mitchell’s Map](15-TERRITORIAL-CLAIMS-IN-THE-MITCHELL-MAP.md).
+
+See also [Comparing the Texts of Te Tiriti o Waitangi](16-COMPARING-THE-WAITANGI-TEXTS.md).

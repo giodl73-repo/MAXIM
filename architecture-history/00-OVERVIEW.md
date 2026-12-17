@@ -442,3 +442,5 @@ See also [Earthen Architecture in Djenné](15-DJENNE-EARTHEN-ARCHITECTURE.md).
 See also [Synagogue Architecture in Central Europe](16-CENTRAL-EUROPEAN-SYNAGOGUES.md).
 
 See also [Shotgun Houses and Urban Lot Patterns](17-SHOTGUN-HOUSES-LOT-PATTERNS.md).
+
+See also [Mudbrick Courtyard Houses in Harran](20-MUDBRICK-COURTYARD-HOUSES-IN-HARRAN.md).

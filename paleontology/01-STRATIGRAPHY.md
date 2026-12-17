@@ -385,3 +385,5 @@ STRONTIUM ISOTOPES (⁸⁷Sr/⁸⁶Sr):
 **Magnetostratigraphy gives relative sequence, not absolute dates**: A polarity sequence of N-R-N-R tells you the sequence but not WHICH chrons. You need at least one independent radiometric age or biostratigraphic tie to anchor the sequence to the GPTS. Once anchored, the remaining chrons fall into place — but pattern matching can be ambiguous if the section has gaps.
 
 **Hutton's unconformity was not just geological observation**: When Hutton discovered Siccar Point in 1788 and realized the angular unconformity represented ~80 Myr of missing time, it was a fundamental philosophical shift. Biblical timescales (~6,000 yr) were incompatible with this — the Earth had to be vastly older than scripture stated. The concept of "deep time" (geological time on million-year scales) was born here, preceding Darwin by 70 years and enabling evolutionary biology.
+
+See also [Microfossils in Marine Stratigraphy](15-MICROFOSSILS-IN-MARINE-STRATIGRAPHY.md) for the correlation of fossil occurrences in marine cores.

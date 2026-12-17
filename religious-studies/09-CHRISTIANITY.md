@@ -130,3 +130,11 @@ See also [The Image of God in Genesis](136-IMAGE-OF-GOD-IN-GENESIS.md).
 See also [Episcopal Pastoral Letters in March 2020](138-EPISCOPAL-PASTORAL-LETTERS-IN-MARCH-2020.md).
 
 See also [The Basilica of Bom Jesus in Old Goa](140-BASILICA-OF-BOM-JESUS-IN-OLD-GOA.md).
+
+See also [Reconciliation in Christian Theology](148-RECONCILIATION-IN-CHRISTIAN-THEOLOGY.md).
+
+See also [Fasting in the Christian Liturgical Year](149-FASTING-IN-THE-CHRISTIAN-LITURGICAL-YEAR.md).
+
+See also [Shared Church Buildings and Worship Schedules](151-SHARED-CHURCH-BUILDINGS-AND-WORSHIP-SCHEDULES.md).
+
+See also [Syrian Protestant College in Ottoman Beirut](152-SYRIAN-PROTESTANT-COLLEGE-IN-OTTOMAN-BEIRUT.md).

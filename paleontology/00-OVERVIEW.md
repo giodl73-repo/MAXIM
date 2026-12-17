@@ -281,3 +281,5 @@ See also [Taphonomic Bias in Fossil Assemblages](12-TAPHONOMIC-BIAS.md).
 See also [Trace Fossils and Behavior](13-TRACE-FOSSILS-AND-BEHAVIOR.md).
 
 See also [Fossil Leaf Margins and Climate Inference](14-FOSSIL-LEAF-MARGINS-AND-CLIMATE.md).
+
+See also [Microfossils in Marine Stratigraphy](15-MICROFOSSILS-IN-MARINE-STRATIGRAPHY.md).
