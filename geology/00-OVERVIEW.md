@@ -243,3 +243,5 @@ New oceanic crust forms at ridges, and oceanic lithosphere can sink at trenches.
 **Geologic time intuition** — Earth: 4.6 Ga. Multi-celled animals: ~600 Ma. Dinosaur extinction: 66 Ma. Homo sapiens: ~0.3 Ma = 0.007% of Earth history. All of written human civilization: last 5,000 years = 0.0001%.
 
 See also [Isostatic Adjustment and Shoreline Records](12-ISOSTATIC-ADJUSTMENT-SHORELINES.md).
+
+See also [Sediment Provenance and Mineral Assemblages](13-SEDIMENT-PROVENANCE-MINERAL-ASSEMBLAGES.md).

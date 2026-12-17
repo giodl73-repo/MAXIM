@@ -29,3 +29,5 @@ A register may preserve a person’s legal or notified address after they move. 
 Some countries rely principally on registers. Others combine administrative records with a survey or a field enumeration. A comparison of counts should establish how each design resolved residence and coverage before attributing differences to population change. The method label identifies a starting point for that comparison. [@r35UnRegisters]
 
 See also [census fieldwork](07-CENSUS-FIELDWORK.md).
+
+See also [Household Surveys After Displacement](19-HOUSEHOLD-SURVEYS-AFTER-DISPLACEMENT.md).

@@ -25,3 +25,5 @@ Consider a hypothetical bill combining a change to transport grants with a chang
 To compare two chambers, identify who establishes subject jurisdiction, who makes individual referrals, and what the rules say about overlapping assignments. Use the rule edition in effect for the measure, since standing committee structures and jurisdictional language can change. [@r35HouseRules]
 
 See also [political science](00-OVERVIEW.md).
+
+See also [Opposition Days and Agenda Control in the House of Commons](11-OPPOSITION-DAYS-HOUSE-COMMONS.md).

@@ -23,3 +23,5 @@ A speaker using Italian in a public interview may retain a pronunciation or expr
 A dialect map can trace the geographic distribution of one feature. A second feature can produce a different line, and neighboring communities can share some features but differ on others. This is why a continuum can be more informative than treating each regional border as a boundary between homogeneous varieties. A comparison of speech from two places should specify which forms were sampled and whether the speakers were using regional Italian, a local dialect, or alternating between them. [@r35TreccaniDialetti] [@r35TreccaniRegional]
 
 See also [the world languages overview](00-OVERVIEW.md) and [sociolinguistics](../linguistics/08-SOCIOLINGUISTICS.md).
+
+See also [Sicilian Oral Registers and Writing](76-SICILIAN-ORAL-REGISTERS-WRITING.md).

@@ -44,3 +44,5 @@ The case separates two questions that can be easy to conflate. Who participated 
 ## Related entries
 
 - [Buddhism](08-BUDDHISM.md) introduces the ordained community and major Buddhist traditions.
+
+See also [Siamese Ordination Missions and the Siyam Nikāya in Sri Lanka](90-SIAMESE-ORDINATION-SIYAM-NIKAYA.md).

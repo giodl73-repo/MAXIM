@@ -39,3 +39,5 @@ In field settings, groups may have histories, unequal resources, and different o
 - [Social Psychology](01-SOCIAL-PSYCHOLOGY.md)
 
 See also [Group Polarization and Information Exchange](24-GROUP-POLARIZATION.md).
+
+See also [Pluralistic Ignorance](27-PLURALISTIC-IGNORANCE.md).

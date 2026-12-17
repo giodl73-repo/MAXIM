@@ -96,3 +96,7 @@ See also [Public Libraries as Civic Institutions](05-PUBLIC-LIBRARY-INSTITUTIONS
 See also [Civil Service Recruitment and Merit Systems](06-CIVIL-SERVICE-MERIT.md).
 
 See also [Public Utilities and Tariff Setting](07-PUBLIC-UTILITY-TARIFFS.md).
+
+See also [Municipal Ombuds Offices](34-MUNICIPAL-OMBUDS-OFFICES.md).
+
+See also [Performance Auditing in Public Agencies](35-PERFORMANCE-AUDITING-PUBLIC-AGENCIES.md).

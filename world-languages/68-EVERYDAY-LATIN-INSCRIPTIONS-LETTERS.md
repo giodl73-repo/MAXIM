@@ -23,3 +23,5 @@ Tablet 291 is Claudia Severa’s birthday invitation to Sulpicia Lepidina. Its e
 A spelling at odds with literary norms can prompt a hypothesis about pronunciation. To assess it, first check which letters are confidently read, then compare other spellings in similar documents. The medium also matters. An incision in a wall, ink on wood, and a copied manuscript preserve errors and conventions in different ways. Repeated patterns across independently attested examples offer stronger evidence than a single unusual spelling. [@r35EverydayLatin] [@r35Vindolanda291]
 
 See also [historical linguistics](../linguistics/06-HISTORICAL-LINGUISTICS.md).
+
+See also [Medieval Latin in Charters](78-MEDIEVAL-LATIN-CHARTERS.md).

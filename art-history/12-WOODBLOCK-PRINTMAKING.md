@@ -60,3 +60,5 @@ See also [the art history overview](00-OVERVIEW.md).
 ## Further reading in MAXIM
 
 - [Artist Books and Sequence](26-ARTIST-BOOKS-AND-SEQUENCE.md)
+
+See also [Japanese Woodblock Edition States](37-JAPANESE-WOODBLOCK-EDITION-STATES.md).

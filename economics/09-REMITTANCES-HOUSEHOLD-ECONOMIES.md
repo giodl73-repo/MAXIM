@@ -52,3 +52,5 @@ See also [labor migration and recruitment](07-LABOR-MIGRATION-RECRUITMENT.md).
 - Establish what was paid, what arrived, and when.
 - Read household effects alongside other income and obligations.
 - Identify coverage and comparison methods before interpreting aggregate or causal claims.
+
+See also [Household Remittances and Exchange Costs](24-REMITTANCE-EXCHANGE-COSTS.md).

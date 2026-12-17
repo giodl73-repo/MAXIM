@@ -25,3 +25,5 @@ Athanasius’s *Apology to Constantius* preserves a letter attributed to the emp
 Together the sources attest royal Christian expression and a bishop connected to Alexandria. Questions about local worship, the spread of Christian practice outside the court, and the experience of later communities require additional evidence. A single coin can be decisive for identifying its own iconography while leaving those social questions open. [@r35ButtsAksum, pp. 10–13]
 
 See also [Christianity](09-CHRISTIANITY.md) and [African kingdoms](../historical-geography/13-AFRICA-KINGDOMS.md).
+
+See also [Medieval Christian Communities in Nubia](94-MEDIEVAL-CHRISTIAN-NUBIA.md).

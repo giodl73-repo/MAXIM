@@ -557,3 +557,5 @@ EN 15978 (product manufacturing + construction). Operational = B6 (energy in use
 Whole-life = A1–A5 + B1–B7 + C1–C4. Net-zero building targets must address all
 stages. Early design decisions (structure type, material mix) lock in ~80% of
 embodied carbon and cannot be undone.
+
+See also [Thermal Expansion Joints in Built Structures](12-THERMAL-EXPANSION-JOINTS.md).

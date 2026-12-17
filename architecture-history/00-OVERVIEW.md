@@ -434,3 +434,5 @@ Structural expression is a style choice, not a moral obligation.
 - [Architectural Drawings as Exhibited Objects](12-ARCHITECTURAL-DRAWINGS-AS-EXHIBITED-OBJECTS.md)
 
 See also [Courtyard Houses in Fez](13-COURTYARD-HOUSES-FEZ.md).
+
+See also [Timber Framing in Japan’s Gasshō-zukuri Houses](14-JAPANESE-GASSHO-TIMBER-FRAMING.md).

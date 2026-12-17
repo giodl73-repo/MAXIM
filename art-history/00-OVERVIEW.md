@@ -434,3 +434,11 @@ See also [Woodblock Printmaking](12-WOODBLOCK-PRINTMAKING.md).
 See also [Ethiopian Panel Painting and Devotional Use](31-ETHIOPIAN-PANEL-PAINTING.md).
 
 See also [Lithographic Posters and Color Registration](32-LITHOGRAPHIC-POSTERS-COLOR-REGISTRATION.md).
+
+See also [Art Reproduction and Edition Numbering](33-ART-REPRODUCTION-EDITIONS.md).
+
+See also [Polychromy in Ancient Mediterranean Sculpture](34-POLYCHROMY-ANCIENT-SCULPTURE.md).
+
+See also [Japanese Stencil Dyeing and Pattern Papers](35-JAPANESE-STENCIL-DYEING.md).
+
+See also [Korean Literati Painting and Brushwork](36-KOREAN-LITERATI-PAINTING.md).

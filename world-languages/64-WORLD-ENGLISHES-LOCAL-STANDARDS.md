@@ -23,3 +23,5 @@ A local norm can concern vocabulary, pronunciation, or choices between registers
 Kachru’s influential model groups settings by how English spread and the functions it came to have there. It draws attention to established institutional uses beyond places where English was historically the dominant first language. Its units are broad. Within a place, speakers can differ in their access to English-language schooling, in their regular contacts, and in the settings where they use English. A study of a particular norm therefore needs evidence at the scale of the community or institution making use of it. [@r35Kachru] [@r35WorldEnglishes]
 
 See also the [world languages overview](00-OVERVIEW.md) and [sociolinguistics](../linguistics/08-SOCIOLINGUISTICS.md).
+
+See also [English Creoles of the Eastern Caribbean](73-EASTERN-CARIBBEAN-ENGLISH-CREOLES.md).

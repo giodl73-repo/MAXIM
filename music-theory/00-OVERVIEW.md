@@ -389,3 +389,5 @@ See [Balinese Gamelan and Ensemble Coordination](12-BALINESE-GAMELAN-ENSEMBLE-CO
 See [Sacred Harp Singing and Shape-Note Books](16-SACRED-HARP-SINGING-SHAPE-NOTE-BOOKS.md) for how a notation system organizes participatory singing.
 
 See also [West Javanese Angklung Ensembles](19-WEST-JAVANESE-ANGKLUNG.md).
+
+See also [Senufo Balafon Tuning and Ensemble Roles](20-SENUFO-BALAFON-ENSEMBLE-ROLES.md).

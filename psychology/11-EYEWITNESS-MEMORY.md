@@ -54,3 +54,5 @@ See also [psychological measurement](07-PSYCHOLOGICAL-MEASUREMENT.md).
 - For perception, reconstruct the point of view and viewing conditions.
 - For memory, establish what information the witness encountered afterward.
 - For identification, find the contemporaneous record of instructions, choice, and confidence.
+
+See also [Source Monitoring in Autobiographical Memory](25-SOURCE-MONITORING-AUTOBIOGRAPHICAL-MEMORY.md).

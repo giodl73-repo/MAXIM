@@ -593,3 +593,7 @@ specific schemas Levi-Strauss identified were not empirically derived.
 See also [Ethnographic Fieldnotes and Interpretation](09-ETHNOGRAPHIC-FIELDNOTES.md).
 
 See also [Naming Ceremonies and Birth Registration](10-NAMING-CEREMONIES-AND-BIRTH-REGISTRATION.md).
+
+See also [Kinship Terminologies and Descent](11-KINSHIP-TERMINOLOGY-DESCENT.md).
+
+See also [Inuit Custom Adoption and Kinship in Nunavut](12-INUIT-CUSTOM-ADOPTION.md).

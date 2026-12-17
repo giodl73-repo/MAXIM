@@ -36,3 +36,5 @@ Modern Lao writing uses explicit vowel notation, with vowel signs positioned in 
 
 - [Thai Register and Forms of Address](55-THAI-REGISTER-FORMS-OF-ADDRESS.md)
 - [Lao Literary Traditions and Palm-Leaf Transmission](../literature/56-LAO-PALM-LEAF-LITERARY-TRANSMISSION.md)
+
+See also [Personal Reference and Forms of Address in Lao](81-LAO-PERSON-REFERENCE.md).

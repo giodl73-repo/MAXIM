@@ -25,3 +25,5 @@ The British National Bibliography offers a useful starting example. Its scope co
 Suppose a citation names a title, a publisher, and a year, with no identifier. Search the bibliography by the title and compare candidate records for imprint and format. A paperback and an electronic edition can share title and author information. Record the edition that matches the source you are studying and use the holding library’s catalog to see where a copy is available. When a search returns nothing, check whether the bibliography covers that place, year, and format, then try another catalog or an older printed bibliography. [@r35IflaNational] [@r35Bnb]
 
 See also [bibliographies as research tools](10-BIBLIOGRAPHIES-AS-RESEARCH-TOOLS.md) and [union catalogs and interlibrary discovery](14-UNION-CATALOGS-INTERLIBRARY-DISCOVERY.md).
+
+See also [Bibliographical Fingerprints in Early Printed Books](17-BIBLIOGRAPHICAL-FINGERPRINTS.md).

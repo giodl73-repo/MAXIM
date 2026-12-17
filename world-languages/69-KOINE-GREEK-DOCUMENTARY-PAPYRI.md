@@ -23,3 +23,5 @@ In papyrus P.Oxy. 1.119 a boy named Theon writes to his father, also named Theon
 A papyrus edition may show uncertain letters, reconstructed text, or readings normalized for presentation. Check what the notation means before using a spelling as linguistic evidence. To test whether a feature is common in documentary Greek, compare other dates, hands, and genres. A close reading of Theon’s letter can establish what is attested in one document. A search across letters or petitions can address how widely a form occurs. [@r35Papyri] [@r35Theon]
 
 See also [Greek from Katharevousa to Demotic](30-GREEK-KATHAREVOUSA-DEMOTIC.md).
+
+See also [Greek Dialects in Inscriptions](79-GREEK-DIALECTS-INSCRIPTIONS.md).

@@ -1,0 +1,23 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:decameron-novella-frame
+kind: guide
+module: literature
+section: literature
+title: "The Decameron and the Italian Novella Collection"
+status: in-review
+source_custody: partial
+current_path: literature/117-DECAMERON-NOVELLA-FRAME.md
+canonical_path: literature/117-DECAMERON-NOVELLA-FRAME.md
+---
+# 117 — The Decameron and the Italian Novella Collection
+
+Boccaccio’s *Decameron* groups a hundred tales around the meeting of storytellers who leave plague-stricken Florence. The frame sets up cycles of authority and opportunities to tell. It also gives each tale an audience within the book. [@r35DecameronWeb]
+
+## Read the instructions for a particular day
+
+Find who presides and the kind of story requested. Then compare that request with one tale, noting the teller and any exception allowed by the arrangement. This shows how the introduction guides reading without making every storyteller deliver the same kind of response. [@r35DecameronWeb]
+
+## Locate the tale in its sequence
+
+A story excerpt can demonstrate a plot or narrative technique. The full collection makes it possible to compare how one telling follows another and how the group responds. Identify the day and position of a tale before using it to describe the program of the collection. The narrative frame can illuminate variety as well as similarities among the tales. [@r35DecameronWeb]

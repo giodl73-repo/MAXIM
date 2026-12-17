@@ -244,3 +244,5 @@ The Boltzmann distribution P(x) = e^{-E(x)}/Z is the mathematical backbone of en
 **Boltzmann's H-theorem does not fully prove the second law**: The H-theorem shows that the Boltzmann H-function decreases over time for classical gases, establishing irreversibility from apparently reversible microscopic dynamics. But this relies on the Stosszahlansatz (molecular chaos assumption) which introduces the time asymmetry. The full statistical mechanical derivation of the second law remains a deep foundational question.
 
 **Ensemble equivalence breaks near phase transitions**: The statement above — "all three ensembles agree for large N" — has a critical exception. At a first-order phase transition, the microcanonical ensemble can show negative heat capacity in the coexistence region (S(E) develops a convex dip), while the canonical ensemble cannot (it Maxwell-constructs over the coexistence gap). For long-range interactions (self-gravitating systems, mean-field models), ensemble non-equivalence persists even in the thermodynamic limit. See 02-MICROCANONICAL.md for the full treatment.
+
+See also [Phase Diagrams and Coexistence Curves](10-PHASE-COEXISTENCE-CURVES.md).

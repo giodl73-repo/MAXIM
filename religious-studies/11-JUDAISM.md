@@ -93,3 +93,5 @@ See also [Religious Calendars and Observance](21-RELIGIOUS-CALENDARS.md).
 - [Sephardi Liturgical Traditions After Iberia](41-SEPHARDI-LITURGICAL-TRADITIONS-AFTER-IBERIA.md)
 
 See also [Sukkot and Pilgrimage Practices](79-SUKKOT-PILGRIMAGE.md).
+
+See also [Purim and Public Readings of Esther](96-PURIM-READING-ESTHER.md).

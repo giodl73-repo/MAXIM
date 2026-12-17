@@ -23,3 +23,5 @@ The Council of Chalcedon in 451 is authoritative in Eastern Orthodox churches, w
 A joint commission of Eastern Orthodox and Oriental Orthodox representatives issued an agreed statement in 1990. The commission identified shared Christological convictions and made recommendations concerning past condemnations. The document establishes what the participants agreed and recommended. A separate question is whether, when, and through which acts the respective churches accepted or implemented those recommendations. Minutes, commission statements, synodal decisions, and changes in practice each provide evidence at a different stage. [@r35Orthodox1990] [@r35OrthodoxDialog]
 
 See also [Eastern Orthodox Christianity and conciliar authority](25-EASTERN-ORTHODOX-CONCILIAR-AUTHORITY.md) and [Oriental Orthodox churches and liturgical families](26-ORIENTAL-ORTHODOX-LITURGICAL-FAMILIES.md).
+
+See also [Ecumenical Dialogues on Baptism](93-ECUMENICAL-DIALOGUES-BAPTISM.md).
