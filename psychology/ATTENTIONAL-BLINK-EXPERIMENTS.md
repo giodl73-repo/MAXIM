@@ -11,3 +11,5 @@ The result measures a failure to report a target under specified conditions. It 
 ## See also
 
 - [Attention and Memory](../cognitive-science/02-ATTENTION-MEMORY.md)
+
+See also [Visual Change Blindness](VISUAL-CHANGE-BLINDNESS.md).
