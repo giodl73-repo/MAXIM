@@ -426,3 +426,5 @@ See also [Attentional Blink Experiments](ATTENTIONAL-BLINK-EXPERIMENTS.md).
 See also [Learned Helplessness and Controllability](LEARNED-HELPLESSNESS-AND-CONTROLLABILITY.md).
 
 See also [Scale Invariance in Interval Timing](SCALE-INVARIANCE-IN-INTERVAL-TIMING.md).
+
+See also [Object Permanence Task Design](OBJECT-PERMANENCE-TASK-DESIGN.md).

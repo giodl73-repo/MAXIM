@@ -547,3 +547,5 @@ See also [Countermodels and Logical Validity](COUNTERMODELS-AND-LOGICAL-VALIDITY
 See also [Mary Wollstonecraft on Education and Independence](WOLLSTONECRAFT-ON-EDUCATION-AND-INDEPENDENCE.md).
 
 See also [Knowledge-How and Practical Skill](KNOWLEDGE-HOW-AND-PRACTICAL-SKILL.md).
+
+See also [Existentialism and Bad Faith](EXISTENTIALISM-AND-BAD-FAITH.md).
