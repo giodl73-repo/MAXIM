@@ -222,3 +222,5 @@ See also [City Directories as Historical Evidence](11-CITY-DIRECTORIES-EVIDENCE.
 See also [Women’s Biographical Directories and Archival Gaps](12-BIOGRAPHICAL-DIRECTORIES-ARCHIVAL-GAPS.md).
 
 See also [Identifying Settlements with Historical Gazetteers](13-GAZETTEER-SETTLEMENT-IDENTIFICATION.md).
+
+See also [Building Chronologies from Historical Correspondence](14-CHRONOLOGIES-FROM-CORRESPONDENCE.md).
