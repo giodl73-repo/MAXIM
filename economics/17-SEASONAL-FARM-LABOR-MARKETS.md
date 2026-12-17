@@ -37,3 +37,5 @@ Suppose farms need 80 people during one week and 160 the next. The demand peak i
 - [Informal Labor Markets](08-INFORMAL-LABOR-MARKETS.md)
 - [Food Supply Chains and Wholesale Markets](../geography/08-FOOD-SUPPLY-CHAINS-WHOLESALE-MARKETS.md)
 - [Worker Classification and Platform Labor](18-WORKER-CLASSIFICATION-PLATFORM-LABOR.md)
+
+See also [Hiring Halls and Irregular Labor Demand](HIRING-HALLS-AND-IRREGULAR-LABOR-DEMAND.md).
