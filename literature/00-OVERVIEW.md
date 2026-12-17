@@ -649,3 +649,7 @@ See also [Sappho’s Fragment 31 and Textual Survival](170-SAPPHO-FRAGMENT-31-AN
 See also [Competing Accounts in Herodotus](171-COMPETING-ACCOUNTS-IN-HERODOTUS.md).
 
 See also [Verse Narrative in The Tale of Kiều](172-VERSE-NARRATIVE-IN-THE-TALE-OF-KIEU.md).
+
+See also [Annotated Editions and Reader Access](155-ANNOTATED-EDITIONS-AND-READER-ACCESS.md).
+
+See also [Willa Cather and Frontier Retrospection](156-WILLA-CATHER-AND-FRONTIER-RETROSPECTION.md).
