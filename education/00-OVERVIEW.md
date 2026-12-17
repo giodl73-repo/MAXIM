@@ -265,3 +265,5 @@ See also [Community College Transfer Agreements](30-COMMUNITY-COLLEGE-TRANSFER-A
 See also [Rural Multigrade Schools and Escuela Nueva](RURAL-MULTIGRADE-SCHOOLS-AND-ESCUELA-NUEVA.md).
 
 See also [School Textbook Adoption](SCHOOL-TEXTBOOK-ADOPTION.md).
+
+See also [Adult Education Evening Institutes](ADULT-EDUCATION-EVENING-INSTITUTES.md).
