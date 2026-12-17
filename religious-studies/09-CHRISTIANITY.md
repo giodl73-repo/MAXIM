@@ -90,3 +90,7 @@ See also [The Rosary and Lay Devotion](83-ROSARY-LAY-DEVOTION.md).
 See also [Christian Chaplaincy in Hospitals](84-CHRISTIAN-CHAPLAINCY-IN-HOSPITALS.md).
 
 See also [Moravian Congregations and Missions](86-MORAVIAN-CONGREGATIONS-MISSIONS.md).
+
+See also [Parish Registers and Pastoral Administration](92-PARISH-REGISTERS.md).
+
+See also [Maronite Liturgy and Diaspora Institutions](95-MARONITE-LITURGY-DIASPORA.md).

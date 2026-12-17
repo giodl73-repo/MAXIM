@@ -491,3 +491,7 @@ See also [Philosophy of Technology](14-PHILOSOPHY-OF-TECHNOLOGY.md).
 See also [Philosophy of Historical Explanation](15-PHILOSOPHY-OF-HISTORICAL-EXPLANATION.md).
 
 See also [Defeasible Reasoning and Exceptions](44-DEFEASIBLE-REASONING.md).
+
+See also [Punishment and Moral Desert](51-PUNISHMENT-MORAL-DESERT.md).
+
+See also [Mary Astell on Education and Freedom](53-MARY-ASTELL-EDUCATION-FREEDOM.md).

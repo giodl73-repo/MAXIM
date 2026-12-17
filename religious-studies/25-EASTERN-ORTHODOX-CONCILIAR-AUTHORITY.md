@@ -53,3 +53,5 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Look for later evidence of reception in the churches under discussion.
 
 See also [Church Councils and the Reception of Rulings](85-CHURCH-COUNCILS-RECEPTION.md).
+
+See also [Icons in Eastern Christian Prayer](91-ICONS-EASTERN-CHRISTIAN-PRAYER.md).

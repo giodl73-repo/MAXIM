@@ -25,3 +25,5 @@ One reply questions whether belief is required for all forms of relationship. An
 In comparing hiddenness arguments, specify the concept of God being assessed, the kind of relationship at issue, and whether the argument claims a contradiction or treats the evidence as counting against a hypothesis. [@r35Hiddenness]
 
 See also the [overview of religious studies](00-OVERVIEW.md).
+
+See also [Theodicy and Natural Evil](88-THEODICY-NATURAL-EVIL.md).

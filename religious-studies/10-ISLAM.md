@@ -96,3 +96,5 @@ See also [Study and Transmission of Religious Texts](24-RELIGIOUS-TEXTS-TRANSMIS
 - [Qur’anic Commentary as a Literary and Teaching Practice](51-QURANIC-COMMENTARY-TEACHING.md)
 
 - [Hadith Collections and Transmission Chains](52-HADITH-COLLECTIONS-TRANSMISSION.md)
+
+See also [The Hajj and Official Pilgrim Infrastructures](97-HAJJ-PILGRIM-INFRASTRUCTURES.md).

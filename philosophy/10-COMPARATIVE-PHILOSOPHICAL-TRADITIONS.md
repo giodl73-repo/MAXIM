@@ -129,3 +129,5 @@ See also [Nyāya Accounts of Inference](41-NYAYA-INFERENCE.md).
 See also [Neoplatonism and Procession in Plotinus](43-NEOPLATONISM-PROCESSION.md).
 
 See also [Scottish Common-Sense Philosophy](49-SCOTTISH-COMMON-SENSE-PHILOSOPHY.md).
+
+See also [Mīmāṃsā Theories of Linguistic Authority](52-MIMAMSA-LINGUISTIC-AUTHORITY.md).

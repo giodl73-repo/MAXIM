@@ -1,0 +1,25 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:religious-studies:icons-eastern-christian-prayer
+kind: guide
+module: religious-studies
+section: religious-studies
+title: "Icons in Eastern Christian Prayer"
+status: in-review
+source_custody: partial
+current_path: religious-studies/91-ICONS-EASTERN-CHRISTIAN-PRAYER.md
+canonical_path: religious-studies/91-ICONS-EASTERN-CHRISTIAN-PRAYER.md
+---
+# 91 — Icons in Eastern Christian Prayer
+
+In Eastern Orthodox worship, icons depict Christ, the Mother of God, saints, or events commemorated by the church. Their placement in a church and their use in prayer connect images with persons and stories. Orthodox explanations distinguish the honor given through an image from worship owed to God. [@r35OcaIcons]
+
+## Place and practice
+
+An icon may have a position on the iconostasis, or it may stand where worshippers can approach it. The same subject in two locations can support different moments of attention. One is connected to the organization of the church building. Another might be approached in prayer or associated with a particular observance. Describe the location and practice together before inferring how a community uses an image. [@r35OcaIcons]
+
+## The council and its reception
+
+The Seventh Ecumenical Council is an important reference in Orthodox accounts of the legitimacy of images. Its place in an account of doctrine differs from the observations needed to describe a particular service or household. A comparison can read an Orthodox explanation of veneration alongside evidence about who approaches an icon, when, and what actions are involved. [@r35OcaIcons] [@r35OcaNicaea]
+
+See also [Eastern Orthodox Christianity and conciliar authority](25-EASTERN-ORTHODOX-CONCILIAR-AUTHORITY.md).
