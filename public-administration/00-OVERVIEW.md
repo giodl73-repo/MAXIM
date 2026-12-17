@@ -116,3 +116,5 @@ See also [Public Consultation in Regulatory Rulemaking](41-RULEMAKING-CONSULTATI
 See also [Special-Purpose Districts and Accountability](42-SPECIAL-PURPOSE-DISTRICTS.md).
 
 See also [Housing First and Supportive Services](43-HOUSING-FIRST-SUPPORT.md).
+
+See also [Municipal Budget Hearings in New York City](NEW-YORK-CITY-BUDGET-HEARINGS.md).
