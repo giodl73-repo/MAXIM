@@ -11,3 +11,5 @@ The same collection preserves a charter of King John concerning an agreement wit
 ## See also
 
 - [Medieval Latin in Charters](78-MEDIEVAL-LATIN-CHARTERS.md)
+
+See also [Legal Latin in Notarial Registers](LEGAL-LATIN-IN-NOTARIAL-REGISTERS.md).

@@ -11,3 +11,5 @@ The Copenhagen and Paris texts are witnesses to the Greek version. Naming the wi
 ## See also
 
 - [Greek from Katharevousa to Demotic](30-GREEK-KATHAREVOUSA-DEMOTIC.md)
+
+See also [Cretan Greek in Erotokritos](CRETAN-GREEK-IN-EROTOKRITOS.md).
