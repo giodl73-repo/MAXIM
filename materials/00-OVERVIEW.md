@@ -476,3 +476,5 @@ At low T, grain boundaries block dislocation motion → polycrystalline stronger
 At high T (T/T_m > 0.5), grain boundary diffusion and sliding → grain boundaries are the failure sites (creep, hot cracking).
 
 See also [Material selection](MATERIAL-SELECTION.md).
+
+See also [Stiffness and strength of metals](STIFFNESS-AND-STRENGTH-OF-METALS.md).

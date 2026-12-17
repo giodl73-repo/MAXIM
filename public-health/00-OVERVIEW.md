@@ -232,3 +232,5 @@ See also [Harm Reduction Service Delivery](HARM-REDUCTION-SERVICE-DELIVERY.md).
 See also [Screening and diagnostic follow-up](SCREENING-AND-DIAGNOSTIC-FOLLOW-UP.md).
 
 See also [Primary care](PRIMARY-CARE.md).
+
+See also [Health system financing](HEALTH-SYSTEM-FINANCING.md).

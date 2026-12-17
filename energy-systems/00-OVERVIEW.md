@@ -687,3 +687,5 @@ WHAT ENERGY SYSTEMS QUESTION?
 ```
 
 See also [Electric power transmission and distribution](ELECTRIC-POWER-TRANSMISSION-AND-DISTRIBUTION.md).
+
+See also [Electricity generation and generating capacity](ELECTRICITY-GENERATION-AND-GENERATING-CAPACITY.md).
