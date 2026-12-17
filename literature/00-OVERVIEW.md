@@ -657,3 +657,7 @@ See also [Willa Cather and Frontier Retrospection](156-WILLA-CATHER-AND-FRONTIER
 See also [The Judas Ballad and Its Manuscript Witness](160-THE-JUDAS-BALLAD-AND-ITS-MANUSCRIPT.md).
 
 See also [Communal Testimony in Silas Marner](161-SILAS-MARNER-AND-COMMUNAL-TESTIMONY.md).
+
+See also [Social Observation in Effi Briest](166-EFFI-BRIEST-AND-SOCIAL-OBSERVATION.md).
+
+See also [Courtly Judgment in Chrétien de Troyes](167-CHRETIEN-DE-TROYES-AND-COURTLY-NARRATIVE.md).
