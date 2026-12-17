@@ -51,3 +51,5 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Identify who convened and who participated.
 - Read the adopted text for what the meeting actually claimed.
 - Look for later evidence of reception in the churches under discussion.
+
+See also [Church Councils and the Reception of Rulings](85-CHURCH-COUNCILS-RECEPTION.md).

@@ -320,3 +320,5 @@ See also [How Inflation Indices Are Built](10-HOW-INFLATION-INDICES-ARE-BUILT.md
 See also [Longitudinal Surveys and Panel Attrition](11-LONGITUDINAL-SURVEYS-ATTRITION.md).
 
 See also [Household Formation and Demographic Measurement](12-HOUSEHOLD-FORMATION-MEASUREMENT.md).
+
+See also [Population Registers and Register-Based Censuses](18-REGISTER-BASED-CENSUSES.md).

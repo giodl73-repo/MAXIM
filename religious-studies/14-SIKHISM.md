@@ -58,3 +58,5 @@ See also [the Dharmic traditions survey](02-DHARMIC.md).
 - For service, follow the work that makes the langar possible.
 
 [Sikh Scripture and the Practice of Kirtan](66-SIKH-SCRIPTURE-KIRTAN.md) follows a hymn from scriptural text into congregational singing.
+
+See also [Sikh Gurdwara Management and Langar](87-GURDWARA-MANAGEMENT-LANGAR.md).
