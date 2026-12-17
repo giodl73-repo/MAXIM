@@ -243,3 +243,5 @@ See also [Partition Ratios and Extraction Equilibria](14-PARTITION-AND-EXTRACTIO
 See also [Dilution and Ionic Strength](DILUTION-AND-IONIC-STRENGTH.md).
 
 See also [Solids, liquids, and gases](SOLIDS-LIQUIDS-AND-GASES.md).
+
+See also [Bond polarity and molecular polarity](BOND-POLARITY-AND-MOLECULAR-POLARITY.md).
