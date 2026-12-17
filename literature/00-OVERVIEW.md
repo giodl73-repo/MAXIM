@@ -703,3 +703,5 @@ See also [Fictional Travel in Lucian’s True History](FICTIONAL-TRAVEL-IN-LUCIA
 See also [Gwendolyn Brooks and Neighborhood Speech](GWENDOLYN-BROOKS-AND-NEIGHBORHOOD-SPEECH.md).
 
 See also [Restoration Comedy and Marriage Settlements](RESTORATION-COMEDY-AND-MARRIAGE-SETTLEMENTS.md).
+
+See also [Molière and the Stage Household](MOLIERE-AND-THE-STAGE-HOUSEHOLD.md).
