@@ -283,3 +283,5 @@ See also [Trace Fossils and Behavior](13-TRACE-FOSSILS-AND-BEHAVIOR.md).
 See also [Fossil Leaf Margins and Climate Inference](14-FOSSIL-LEAF-MARGINS-AND-CLIMATE.md).
 
 See also [Microfossils in Marine Stratigraphy](15-MICROFOSSILS-IN-MARINE-STRATIGRAPHY.md).
+
+See also [Amber Preservation and Sampling Bias](AMBER-PRESERVATION-AND-SAMPLING-BIAS.md).
