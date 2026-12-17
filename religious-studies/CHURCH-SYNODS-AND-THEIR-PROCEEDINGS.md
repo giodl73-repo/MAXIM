@@ -11,3 +11,5 @@ The wording adopted and its effect are separate questions. A resolution can requ
 ## See also
 
 - [Church Councils and the Reception of Rulings](85-CHURCH-COUNCILS-RECEPTION.md)
+
+See also [Cathedral Chapters and Corporate Governance](CATHEDRAL-CHAPTERS-AND-CORPORATE-GOVERNANCE.md).

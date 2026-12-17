@@ -43,3 +43,5 @@ The main colophon of Walters manuscript W.537, on folio 2v, names Sargis the pri
 The Gospel book that T‘oros Roslin made in 1262 at Hromkla in Armenian Cilicia preserves a different commission. Its colophon, beginning on folio 406v, names a priest who was the nephew of Catholicos Constantine I. The two books show different forms of patronage, from the cooperation of families in one case to a commission with ties to the head of the church in the other. [@r3WaltersW537, folio 2v] [@r3WaltersW539, folios 406v–409v]
 
 See also [Oriental Orthodox liturgical families](26-ORIENTAL-ORTHODOX-LITURGICAL-FAMILIES.md).
+
+See also [Haghpat and Sanahin as Monastic Institutions](HAGHPAT-AND-SANAHIN-AS-MONASTIC-INSTITUTIONS.md).
