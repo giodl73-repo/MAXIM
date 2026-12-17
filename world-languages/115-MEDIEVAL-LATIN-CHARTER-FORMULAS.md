@@ -10,4 +10,4 @@ The same collection preserves a charter of King John concerning an agreement wit
 
 ## See also
 
-- [World Languages](00-OVERVIEW.md)
+- [Medieval Latin in Charters](78-MEDIEVAL-LATIN-CHARTERS.md)
