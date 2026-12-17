@@ -503,3 +503,7 @@ See also [Social Kinds and Classification](61-SOCIAL-KINDS-CLASSIFICATION.md).
 See also [The Epistemology of Photographs](62-EPISTEMOLOGY-OF-PHOTOGRAPHS.md).
 
 See also [Logical Empiricism and Protocol Sentences](63-LOGICAL-EMPIRICISM-PROTOCOL-SENTENCES.md).
+
+See also [Buddhist Debates about Momentariness](64-BUDDHIST-MOMENTARINESS.md).
+
+See also [W. E. B. Du Bois on Double Consciousness](65-DU-BOIS-DOUBLE-CONSCIOUSNESS.md).

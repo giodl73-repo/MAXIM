@@ -386,3 +386,11 @@ See also [Psychology of Language Processing](13-PSYCHOLOGY-LANGUAGE-PROCESSING.m
 See also [Psychology of Skill Expertise](14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md).
 
 See also [Psychology of Category Learning](15-PSYCHOLOGY-OF-CATEGORY-LEARNING.md).
+
+See also [Attachment Assessment across Childhood](33-CHILDHOOD-ATTACHMENT-ASSESSMENT.md).
+
+See also [Effort Discounting in Decision-Making](34-EFFORT-DISCOUNTING.md).
+
+See also [Bystander Intervention and Ambiguity](35-BYSTANDER-INTERVENTION-AMBIGUITY.md).
+
+See also [Ecological Momentary Assessment in Psychology](36-ECOLOGICAL-MOMENTARY-ASSESSMENT.md).
