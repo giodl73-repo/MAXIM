@@ -46,3 +46,5 @@ See also [Christianity](09-CHRISTIANITY.md).
 - Identify the class, society, and leader's responsibilities.
 - Follow a concern from the weekly conversation to the wider society.
 - Distinguish a stated rule from the record of a meeting in practice.
+
+See also [Methodist Circuits and Itinerant Preaching](METHODIST-CIRCUITS-AND-ITINERANT-PREACHING.md).
