@@ -555,3 +555,15 @@ See also [Hellenistic Epigram and Inscription](113-HELLENISTIC-EPIGRAM-INSCRIPTI
 See also [Chinese Vernacular Story Collections in the Late Ming](114-CHINESE-VERNACULAR-STORY-COLLECTIONS.md).
 
 See also [Greenlandic Inuit Song Duels and Improvised Verse](115-GREENLANDIC-INUIT-SONG-DUELS.md).
+
+See also [Translation Anthologies and Genre Formation](124-TRANSLATION-ANTHOLOGIES-GENRE.md).
+
+See also [American Regionalist Short Fiction and Periodical Markets](125-AMERICAN-REGIONALIST-FICTION-PERIODICALS.md).
+
+See also [Narrated Testimony in The Great Gatsby](126-GREAT-GATSBY-NARRATED-TESTIMONY.md).
+
+See also [Early Modern English Revenge Tragedy](127-ENGLISH-REVENGE-TRAGEDY.md).
+
+See also [Retrospective Narration in Jane Eyre](128-JANE-EYRE-RETROSPECTIVE-NARRATION.md).
+
+See also [German Romantic Fragments and the Athenaeum](129-GERMAN-ROMANTIC-FRAGMENTS.md).

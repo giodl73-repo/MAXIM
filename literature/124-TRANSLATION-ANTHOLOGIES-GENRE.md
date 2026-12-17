@@ -1,0 +1,13 @@
+# Translation Anthologies and Genre Formation
+
+A translation anthology presents a group of works to readers who may know little of the settings in which the works first appeared. Its title, selections and order can help define what those readers recognize as a genre. The *Penguin Book of Japanese Short Stories*, edited by Jay Rubin, gives an example of an anthology that groups work for readers in English. [@r35PenguinJapan]
+
+## What the grouping does
+
+Stories that first appeared in different periods and publications can become neighbors within one volume. An editor can group them by recurring concerns, historical moments or formal experiment. That sequence offers a way to read connections across the selected works, while the table of contents shows which periods and writers receive the most room. [@r35PenguinJapan]
+
+An anthology's introduction and notes may supply historical context and identify translators. Comparing these parts with the selection helps reveal how the volume constructs a tradition for its readers. A collection can establish relationships among translated texts that would be harder to see when reading each work in isolation. [@r35PenguinJapan]
+
+## See also
+
+- [Literature](00-OVERVIEW.md)
