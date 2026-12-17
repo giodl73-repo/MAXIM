@@ -472,3 +472,7 @@ See also [Seasonal Imagery in Rajput Court Painting](51-SEASONAL-IMAGERY-IN-RAJP
 See also [Lithographic Shop Proofing](52-LITHOGRAPHIC-SHOP-PROOFING.md).
 
 See also [Beaux-Arts Ateliers and Critique](BEAUX-ARTS-ATELIERS-AND-CRITIQUE.md).
+
+See also [Workshop Patterns in Silk Embroidery](WORKSHOP-PATTERNS-IN-SILK-EMBROIDERY.md).
+
+See also [The High Horizon in Bruegel’s Hunters in the Snow](HIGH-HORIZON-IN-BRUEGELS-HUNTERS-IN-THE-SNOW.md).
