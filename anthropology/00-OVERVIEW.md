@@ -603,3 +603,5 @@ See also [Market Days and Rural Calendars](14-MARKET-DAYS-RURAL-CALENDARS.md).
 See also [Participant Observation across Multiple Sites](15-MULTI-SITED-PARTICIPANT-OBSERVATION.md).
 
 See also [Housewarming Customs and Household Formation](16-HOUSEWARMING-HOUSEHOLD-FORMATION.md).
+
+See also [Mourning Dress and Public Observance](MOURNING-DRESS-AND-PUBLIC-OBSERVANCE.md).
