@@ -91,3 +91,5 @@ See also [Vajrayāna Buddhism](VAJRAYANA-BUDDHISM.md).
 ## See also
 
 - [The Pāli Canon](THE-PALI-CANON.md)
+
+See also [Bodhisattvas in Mahayana](BODHISATTVAS-IN-MAHAYANA.md).
