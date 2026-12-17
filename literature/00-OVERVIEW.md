@@ -679,3 +679,5 @@ See also [Pliny's Letters as a Curated Collection](176-PLINYS-LETTERS-AS-A-CURAT
 See also [Pindar and the Victory Ode](177-PINDAR-AND-THE-VICTORY-ODE.md).
 
 See also [Thucydides and the Plague Narrative](178-THUCYDIDES-AND-THE-PLAGUE-NARRATIVE.md).
+
+See also [Unreliable Correspondents in Epistolary Fiction](UNRELIABLE-CORRESPONDENTS-IN-EPISTOLARY-FICTION.md).
