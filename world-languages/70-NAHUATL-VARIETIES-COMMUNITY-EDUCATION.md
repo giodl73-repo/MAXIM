@@ -23,3 +23,5 @@ Begin with a catalog entry for a locality the material is intended to serve. Com
 School materials can teach an established spelling convention, introduce a locally preferred convention, or help learners read another convention alongside it. Which decision makes sense depends on the goals, speakers, and materials involved. A comparison between two education programs should record the variety, the role of community speakers, and whether the material was prepared for first-language literacy or for learners acquiring Nahuatl. [@r35InaliNahuatl] [@r35InaliReading]
 
 See also [Nahuatl song collections and editorial transmission](../literature/78-NAHUATL-SONG-COLLECTIONS-EDITORIAL-TRANSMISSION.md).
+
+See also [Nahuatl Loanwords in Mexican Spanish](104-NAHUATL-LOANWORDS-IN-MEXICAN-SPANISH.md).

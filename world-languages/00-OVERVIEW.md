@@ -600,3 +600,7 @@ See also [English and isiZulu in a South African Science Classroom](100-ENGLISH-
 See also [Luxembourgish in Parliamentary Speech](101-LUXEMBOURGISH-IN-PARLIAMENT.md).
 
 See also [Norman French in the Channel Islands](102-NORMAN-FRENCH-IN-THE-CHANNEL-ISLANDS.md).
+
+See also [Sicilian in Migration Letters](103-SICILIAN-IN-MIGRATION-LETTERS.md).
+
+See also [Medieval Latin Charter Formulas](105-MEDIEVAL-LATIN-CHARTER-FORMULAS.md).
