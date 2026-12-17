@@ -392,3 +392,5 @@ The software discipline borrowed the vocabulary because the cognitive challenge 
 See also [Public Square Design and Market Circulation](08-MARKET-SQUARE-CIRCULATION.md).
 
 See also [Building Envelope Commissioning](09-BUILDING-ENVELOPE-COMMISSIONING.md).
+
+See also [Commons Landscapes and Access Paths](10-COMMONS-ACCESS-PATHS.md).

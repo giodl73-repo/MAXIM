@@ -98,3 +98,5 @@ See also [Exhibition Labels and Object Interpretation](04-EXHIBITION-LABELS-OBJE
 See also [Artist-Run Spaces and Gallery Governance](05-ARTIST-RUN-SPACE-GOVERNANCE.md).
 
 See also [Installation Art and Site Documentation](06-INSTALLATION-ART-DOCUMENTATION.md).
+
+See also [Community Archives of Performance](07-COMMUNITY-PERFORMANCE-ARCHIVES.md).
