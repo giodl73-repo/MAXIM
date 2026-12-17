@@ -630,3 +630,5 @@ The pattern is universal: any formal specification that constrains behavior will
 See also [Highland Games and Competition Rules](10-HIGHLAND-GAMES-RULES.md).
 
 See also [Sepak Takraw and Regional Sporting Institutions](11-SEPAK-TAKRAW-SPORTING-INSTITUTIONS.md).
+
+See also [Women’s Rowing Clubs and Competition Rules](WOMENS-ROWING-CLUBS-AND-COMPETITION-RULES.md).
