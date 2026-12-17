@@ -11,3 +11,5 @@ For example, a nearby star can have published positions at two epochs. Accountin
 ## See also
 
 - [Earth motions](01-EARTH-MOTIONS.md)
+
+See also [Parallax Baselines in Stellar Distance Measurement](STELLAR-PARALLAX-BASELINES.md).
