@@ -641,3 +641,11 @@ See also [Spectatorship in Six Characters in Search of an Author](165-SPECTATORS
 See also [Sor Juana’s Reply and Intellectual Autobiography](166-SOR-JUANA-REPLY-INTELLECTUAL-AUTOBIOGRAPHY.md).
 
 See also [Political Timing in Cicero’s Letters to Atticus](168-POLITICAL-TIMING-IN-CICEROS-LETTERS.md).
+
+See also [Trimalchio’s Dinner as Performance](169-TRIMALCHIOS-DINNER-AS-PERFORMANCE.md).
+
+See also [Sappho’s Fragment 31 and Textual Survival](170-SAPPHO-FRAGMENT-31-AND-TRANSMISSION.md).
+
+See also [Competing Accounts in Herodotus](171-COMPETING-ACCOUNTS-IN-HERODOTUS.md).
+
+See also [Verse Narrative in The Tale of Kiều](172-VERSE-NARRATIVE-IN-THE-TALE-OF-KIEU.md).
