@@ -326,3 +326,5 @@ See also [Constituent Assemblies in Constitutional Transitions](12-CONSTITUENT-A
 See also [Minority Governments and Confidence Agreements](13-MINORITY-GOVERNMENTS-CONFIDENCE-SUPPLY.md).
 
 See also [Selected and Elected Upper Chambers](14-UPPER-CHAMBER-SELECTION.md).
+
+See also [Compensation in Mixed-Member Elections](COMPENSATION-IN-MIXED-MEMBER-ELECTIONS.md).
