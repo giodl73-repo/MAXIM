@@ -457,3 +457,5 @@ See also [Internal reconstruction in linguistics](INTERNAL-RECONSTRUCTION-IN-LIN
 See also [Script adoption](SCRIPT-ADOPTION.md).
 
 See also [Phonotactics](PHONOTACTICS.md).
+
+See also [Family trees and wave models](FAMILY-TREES-AND-WAVE-MODELS.md).

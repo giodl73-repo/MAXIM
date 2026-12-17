@@ -640,3 +640,5 @@ See also [Modern Standard Arabic](MODERN-STANDARD-ARABIC.md).
 See also [Arabic dialect geography](ARABIC-DIALECT-GEOGRAPHY.md).
 
 See also [Standard Chinese and regional varieties](STANDARD-CHINESE-AND-REGIONAL-VARIETIES.md).
+
+See also [The Latin alphabet reform in Turkey](THE-LATIN-ALPHABET-REFORM-IN-TURKEY.md).
