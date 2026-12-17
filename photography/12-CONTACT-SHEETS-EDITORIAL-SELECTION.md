@@ -42,3 +42,5 @@ Locate the published frame, compare it with its neighbors, and then compare the 
 
 - [The Darkroom](03-DARKROOM.md) explains how negatives become prints.
 - [Photographic Books](10-PHOTOGRAPHIC-BOOKS.md) discusses selection and sequence in a finished publication.
+
+See also [Robert Frank’s New Orleans Contact Sheet](ROBERT-FRANK-NEW-ORLEANS-CONTACT-SHEET.md).
