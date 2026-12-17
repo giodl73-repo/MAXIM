@@ -619,3 +619,9 @@ See also [Choral Perspective in Euripides’ Medea](153-MEDEA-CHORAL-PERSPECTIVE
 See also [Korean Pansori and Printed Fiction](154-PANSORI-PRINTED-FICTION.md).
 
 See also [Malay Hikayat and Manuscript Circulation](155-MALAY-HIKAYAT-MANUSCRIPTS.md).
+
+See also [Harriet Jacobs and the Architecture of Concealment](157-HARRIET-JACOBS-ARCHITECTURE-OF-CONCEALMENT.md).
+
+See also [Place and Belonging in Haunani-Kay Trask’s Poetry](158-PLACE-IN-HAUNANI-KAY-TRASKS-POETRY.md).
+
+See also [Arrival in The Lonely Londoners](159-ARRIVAL-IN-THE-LONELY-LONDONERS.md).
