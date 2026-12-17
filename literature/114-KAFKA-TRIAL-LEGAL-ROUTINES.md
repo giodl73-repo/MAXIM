@@ -21,3 +21,5 @@ List the things the visitors tell K. to do or expect. Next list his requests for
 ## Move to the interrogation
 
 At the first interrogation, compare the setting, the roles of people present, and what K. learns about later proceedings. This makes the comparison one of scenes and procedures rather than a general claim that every aspect of the book forms a coherent system. Since the novel was left unfinished, use a named chapter and edition when discussing its sequence. [@r35KafkaProzess, First Interrogation]
+
+See also [The Attic Court Offices in Kafka’s Trial](ATTIC-COURT-OFFICES-IN-KAFKAS-TRIAL.md).

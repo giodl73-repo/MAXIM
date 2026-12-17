@@ -21,3 +21,5 @@ Locate the draft leaf and inspect its transcription and image. Note whether a ph
 ## What a mark can support
 
 Handwriting can help establish who made a change. Placement and ink can sometimes suggest the order of changes, and a later copy can show which wording was retained. When the order of several additions is uncertain, describe what each witness preserves and state where the inferred sequence goes beyond direct observation. [@r35ShelleyUse]
+
+See also [Montaigne’s Essays in the Bordeaux Copy](MONTAIGNES-ESSAYS-IN-THE-BORDEAUX-COPY.md).
