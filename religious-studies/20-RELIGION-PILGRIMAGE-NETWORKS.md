@@ -55,3 +55,7 @@ See also [religion and society](06-SOCIOLOGY-RELIGION.md).
 ## Related encyclopedia entries
 
 - [Red Sea Pilgrimage Ports and Seasonal Movement](../historical-geography/57-RED-SEA-PILGRIMAGE-PORTS.md)
+
+See also [Jagannath’s Chariot Festival at Puri and Temple Service](103-PURI-JAGANNATH-CHARIOT-FESTIVAL.md).
+
+See also [Hindu Pilgrimage in Pandharpur](109-PANDHARPUR-WARI.md).

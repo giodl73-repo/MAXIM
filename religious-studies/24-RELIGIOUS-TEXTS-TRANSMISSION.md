@@ -57,3 +57,5 @@ See also [Islam](10-ISLAM.md).
 See also [The Greek Torah and the Letter of Aristeas](77-GREEK-TORAH-LETTER-OF-ARISTEAS.md).
 
 See also [Masoretic Reading Traditions](89-MASORETIC-READING-TRADITIONS.md).
+
+See also [The Formation of the New Testament Canon](100-FORMATION-NEW-TESTAMENT-CANON.md).
