@@ -100,3 +100,5 @@ See also [Study and Transmission of Religious Texts](24-RELIGIOUS-TEXTS-TRANSMIS
 See also [The Hajj and Official Pilgrim Infrastructures](97-HAJJ-PILGRIM-INFRASTRUCTURES.md).
 
 See also [Islamic Charitable Giving and Zakat Administration](108-ZAKAT-ADMINISTRATION.md).
+
+See also [Friday Prayer and Congregational Time in Islam](119-FRIDAY-PRAYER-CONGREGATIONAL-TIME.md).

@@ -99,3 +99,5 @@ See also [Purim and Public Readings of Esther](96-PURIM-READING-ESTHER.md).
 See also [Jewish Burial Societies and Communal Care](107-JEWISH-BURIAL-SOCIETIES.md).
 
 See also [Mezuzah Inscriptions and Jewish Household Observance](113-MEZUZAH-INSCRIPTIONS.md).
+
+See also [Mizrahi Synagogue Traditions in Migration](118-MIZRAHI-SYNAGOGUE-TRADITIONS.md).

@@ -108,3 +108,7 @@ See also [Eucharistic Theology and the Presence of Christ](112-EUCHARIST-PRESENC
 See also [Christian Burial and Mutual Aid in Early Black Philadelphia](114-CHRISTIAN-BURIAL-MUTUAL-AID.md).
 
 See also [Parish Patronage and Clergy Appointments](115-PARISH-PATRONAGE-APPOINTMENTS.md).
+
+See also [Christian Missions and Schooling in Samoa](116-SAMOAN-MISSION-SCHOOLING.md).
+
+See also [Old Believer Communities and Liturgical Books](117-OLD-BELIEVER-LITURGICAL-BOOKS.md).
