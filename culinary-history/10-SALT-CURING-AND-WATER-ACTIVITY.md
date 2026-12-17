@@ -11,3 +11,5 @@ For ready-to-eat salt-cured products, USDA guidance distinguishes preventing gro
 ## See also
 
 - [Culinary History](00-OVERVIEW.md)
+
+See also [Water Activity During Dried Food Storage](WATER-ACTIVITY-DURING-DRIED-FOOD-STORAGE.md).
