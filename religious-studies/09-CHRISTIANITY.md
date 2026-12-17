@@ -144,3 +144,5 @@ See also [Scottish Kirk Sessions and Parish Poor Relief](SCOTTISH-KIRK-SESSIONS-
 See also [Early Korean Protestant Bible Publishing](EARLY-KOREAN-PROTESTANT-BIBLE-PUBLISHING.md).
 
 See also [Grace and Free Will in Augustine](GRACE-AND-FREE-WILL-IN-AUGUSTINE.md).
+
+See also [Examination of Conscience in Ignatian Practice](EXAMINATION-OF-CONSCIENCE-IN-IGNATIAN-PRACTICE.md).
