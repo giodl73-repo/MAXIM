@@ -222,3 +222,5 @@ Periderm (secondary):        Living support             Sugar transport
 See also [Fleshy Fruit Dispersal Syndromes](10-FLESHY-FRUIT-DISPERSAL-SYNDROMES.md).
 
 See also [Seed Dormancy and Seasonal Cues](SEED-DORMANCY-AND-SEASONAL-CUES.md).
+
+See also [Stomatal Density and Index](STOMATAL-DENSITY-AND-INDEX.md).

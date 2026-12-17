@@ -368,3 +368,5 @@ Phylogenetic trees are DAGs with specific constraints: directed (time flows root
 **Species counts are a lower bound**: Tropical forests, soil fauna, and parasitoid Hymenoptera remain massively under-described. Estimates for total insect diversity vary widely, but ~1 million described species is clearly an undercount. The collection is never complete.
 
 **The insect decline literature**: Headlines about "40% decline" conflate different metrics — flying insect biomass (Germany, Hallmann 2017), species extinction rates, and abundance trends. Real but geographically uneven; tropical forest diversity may be less affected than temperate agricultural zones.
+
+See also [Insect Diapause and Seasonality](INSECT-DIAPAUSE-AND-SEASONALITY.md).
