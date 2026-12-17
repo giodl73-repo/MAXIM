@@ -36,3 +36,5 @@ An electricity transmission network can be costly to duplicate, while generators
 The label *natural monopoly* describes a cost condition. A rule reserving a service for one provider is an institutional decision. To evaluate an entry rule, first identify which activity has the cost condition and which activities the rule covers. [@r3UnctadEntry] [@r3InfraRegulation]
 
 See also [competition policy and market definition](12-COMPETITION-POLICY-MARKET-DEFINITION.md).
+
+See also [Municipal Ownership of Electricity Networks](23-MUNICIPAL-OWNERSHIP-ELECTRICITY-NETWORKS.md).

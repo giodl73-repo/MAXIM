@@ -51,3 +51,5 @@ See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRAN
 - Read the advertised role and eligibility rules.
 - Trace assessment criteria through the documented decision.
 - Identify the authority and available review procedures.
+
+See also [Civil Service Recruitment Examinations in France](33-FRENCH-CIVIL-SERVICE-CONCOURS.md).

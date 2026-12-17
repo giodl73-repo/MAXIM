@@ -591,3 +591,5 @@ the 1980s. The brain probably does use binary contrasts extensively, but the
 specific schemas Levi-Strauss identified were not empirically derived.
 
 See also [Ethnographic Fieldnotes and Interpretation](09-ETHNOGRAPHIC-FIELDNOTES.md).
+
+See also [Naming Ceremonies and Birth Registration](10-NAMING-CEREMONIES-AND-BIRTH-REGISTRATION.md).

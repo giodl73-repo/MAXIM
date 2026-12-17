@@ -335,3 +335,7 @@ agencies that regulate all of the above. Criminal law adds state coercion.
 **Punitive damages are civil, not criminal:** They can be enormous (BMW v. Gore established proportionality limits), but they're civil damages for outrageous conduct, not criminal punishment. No double jeopardy issue with both criminal conviction and civil punitive damages.
 
 See also [Collective Bargaining](08-COLLECTIVE-BARGAINING.md).
+
+See also [Traditional Laws and Customs in the Yorta Yorta Native Title Decision](09-NATIVE-TITLE-EVIDENCE-YORTA-YORTA.md).
+
+See also [Class Actions and Collective Redress](10-CLASS-ACTIONS-COLLECTIVE-REDRESS.md).
