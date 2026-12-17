@@ -11,3 +11,5 @@ Programs operate in local rental markets with different limits on available unit
 ## See also
 
 - [public administration](00-OVERVIEW.md)
+
+See also [Emergency Shelter Intake for Single Adults in New York City](45-EMERGENCY-SHELTER-INTAKE.md).

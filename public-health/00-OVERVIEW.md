@@ -220,3 +220,5 @@ Public health operates on populations as dynamical systems; the concepts map cle
 **Efficacy vs. effectiveness**: Efficacy = works under ideal randomized trial conditions. Effectiveness = works in real-world delivery. The gap is the implementation challenge: cold chain failures, adherence, access barriers, provider variation. A 95%-efficacious vaccine delivered to 50% of the target population has 47.5% population effectiveness.
 
 See also [Health Registries and Case Definitions](12-HEALTH-REGISTRIES-CASE-DEFINITIONS.md).
+
+See also [Community Health Workers in Minnesota](13-COMMUNITY-HEALTH-WORKERS-IN-MINNESOTA.md).
