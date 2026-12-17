@@ -30,3 +30,5 @@ The U.S. National Archives describes disposition instructions in terms of the cu
 A schedule guides retention and disposition. Whether a person can inspect a record while it exists depends on the access rules that apply to it. An inquiry into an absent record may need both its schedule and evidence that the scheduled action was carried out. The written rule alone does not establish the date when an office transferred or disposed of a particular record. [@r35NaraScheduling] [@r35NaraInstructions]
 
 See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRANSPARENCY.md).
+
+See also [Records Holds and Disposition Freezes](RECORDS-HOLDS-AND-DISPOSITION-FREEZES.md).
