@@ -61,3 +61,5 @@ See also [Determining the Start of Ramadan Across Communities](80-START-OF-RAMAD
 See also [Pilgrimage to Santiago and Devotional Itineraries](102-SANTIAGO-PILGRIMAGE-ITINERARIES.md).
 
 See also [The Lectionary and the Church Year](104-LECTIONARY-CHURCH-YEAR.md).
+
+See also [Liturgical time and remembrance](LITURGICAL-TIME-AND-REMEMBRANCE.md).

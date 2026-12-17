@@ -113,3 +113,5 @@ See also [Second Temple Judaism](SECOND-TEMPLE-JUDAISM.md).
 See also [Jewish religious movements in the United States](JEWISH-RELIGIOUS-MOVEMENTS-IN-THE-UNITED-STATES.md).
 
 See also [Jewish diaspora communities and institutions](JEWISH-DIASPORA-COMMUNITIES-AND-INSTITUTIONS.md).
+
+See also [The Torah](THE-TORAH.md).

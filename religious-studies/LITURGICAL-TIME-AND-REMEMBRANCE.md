@@ -1,0 +1,13 @@
+# Liturgical time and remembrance
+
+An annual observance can place participants in a relationship to a remembered event. The date tells them when to gather. The words, readings, and actions of the observance shape what they remember and how they participate. The Exodus has a place in both the Jewish Passover seder and the Roman Catholic Easter Vigil, with different roles in each. [@r42HaggadahMagid] [@r42EasterVigil]
+
+## The Exodus at Passover
+
+In *Magid*, the telling portion of the Haggadah, participants are asked to regard themselves in every generation as if they had gone out of Egypt. The passage draws on Exodus 13:8, where the speaker tells a child what God did for them in bringing them out of Egypt. The first-person language invites those at the table to tell the story as people addressed by it, carrying it forward to another generation. [@r42HaggadahMagid, Rabban Gamliel's Three Things]
+
+## The crossing at the Easter Vigil
+
+The Roman Missal gives the crossing of the sea in Exodus 14 a required place in the Liturgy of the Word, even when other Old Testament readings are reduced. The reading belongs to a vigil that celebrates Christ's resurrection. In the vigil as a whole, the congregation hears the crossing within a sequence of readings and rites that includes the baptismal liturgy. The two observances thus give the Exodus different places in what participants are asked to remember and do. [@r42EasterVigil, Liturgy of the Word and Baptismal Liturgy]
+
+See also [Religious Calendars and Observance](21-RELIGIOUS-CALENDARS.md).
