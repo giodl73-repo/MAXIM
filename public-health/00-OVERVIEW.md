@@ -218,3 +218,5 @@ Public health operates on populations as dynamical systems; the concepts map cle
 **Incidence vs. prevalence**: Incidence = new cases per time period at risk. Prevalence = existing cases at a point in time. P ≈ I × D (prevalence ≈ incidence × mean duration). Interventions that reduce duration (better treatment) reduce prevalence without changing incidence. This distinction matters enormously for interpreting surveillance data.
 
 **Efficacy vs. effectiveness**: Efficacy = works under ideal randomized trial conditions. Effectiveness = works in real-world delivery. The gap is the implementation challenge: cold chain failures, adherence, access barriers, provider variation. A 95%-efficacious vaccine delivered to 50% of the target population has 47.5% population effectiveness.
+
+See also [Health Registries and Case Definitions](12-HEALTH-REGISTRIES-CASE-DEFINITIONS.md).

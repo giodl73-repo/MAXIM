@@ -592,3 +592,5 @@ See also [Land Value Capture and Transit Finance](12-LAND-VALUE-CAPTURE-TRANSIT.
 See also [Cemetery Landscape Design](13-CEMETERY-LANDSCAPE-DESIGN.md).
 
 See also [Community Land Trusts and Stewardship](14-COMMUNITY-LAND-TRUST-STEWARDSHIP.md).
+
+See also [Urban Waterfront Promenades](15-URBAN-WATERFRONT-PROMENADES.md).

@@ -295,3 +295,5 @@ finite set means a nonempty set of good objects — they are *there*, you just h
 not exhibited one. Often you can then *derandomize* (method of conditional
 expectations) into an explicit construction; that is the bridge from "exists" to
 "here it is."
+
+See also [Generating Functions for Restricted Integer Partitions](10-RESTRICTED-INTEGER-PARTITIONS.md).
