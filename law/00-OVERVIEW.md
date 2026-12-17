@@ -347,3 +347,7 @@ See also [Precedent Across Scottish and English Appeals](12-PRECEDENT-ACROSS-SCO
 See also [Public Defenders and Case Assignment](13-PUBLIC-DEFENDERS-CASE-ASSIGNMENT.md).
 
 See also [Legal Standing in Administrative Review](14-STANDING-ADMINISTRATIVE-REVIEW.md).
+
+See also [Recognition of Foreign Judgments](15-RECOGNITION-FOREIGN-JUDGMENTS.md).
+
+See also [Legislative Delegation and Judicial Review](16-LEGISLATIVE-DELEGATION-REVIEW.md).
