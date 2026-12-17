@@ -100,3 +100,5 @@ See also [Artist-Run Spaces and Gallery Governance](05-ARTIST-RUN-SPACE-GOVERNAN
 See also [Installation Art and Site Documentation](06-INSTALLATION-ART-DOCUMENTATION.md).
 
 See also [Community Archives of Performance](07-COMMUNITY-PERFORMANCE-ARCHIVES.md).
+
+See also [Museum Exhibition Loan Registers](08-MUSEUM-EXHIBITION-LOAN-REGISTERS.md).
