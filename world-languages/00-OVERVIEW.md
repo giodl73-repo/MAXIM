@@ -542,3 +542,11 @@ See also [Everyday Latin in Inscriptions and Letters](68-EVERYDAY-LATIN-INSCRIPT
 See also [Koine Greek and Documentary Papyri](69-KOINE-GREEK-DOCUMENTARY-PAPYRI.md).
 
 See also [Nahuatl Varieties and Community Education](70-NAHUATL-VARIETIES-COMMUNITY-EDUCATION.md).
+
+See also [Endonyms and Exonyms in Language Names](72-LANGUAGE-ENDONYMS-EXONYMS.md).
+
+See also [Low German and Regional Schooling](74-LOW-GERMAN-REGIONAL-SCHOOLING.md).
+
+See also [French and Nouchi in Abidjan’s Urban Registers](75-ABIDJAN-FRENCH-NOUCHI-REGISTERS.md).
+
+See also [Aymara Evidential Marking in Narratives](80-AYMARA-EVIDENTIALITY-NARRATIVES.md).

@@ -59,3 +59,5 @@ The same evidence rule applies to smaller changes. Suppose a bilingual speaker q
 See also [Community Language Archives and Permissions](12-LANGUAGE-ARCHIVES-AND-PERMISSIONS.md).
 
 See also [Loanword Adaptation and Sound Systems](14-LOANWORD-SOUND-ADAPTATION.md).
+
+See also [Code-Switching and Conversational Footing](16-CODE-SWITCHING-CONVERSATIONAL-FOOTING.md).
