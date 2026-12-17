@@ -245,3 +245,5 @@ New oceanic crust forms at ridges, and oceanic lithosphere can sink at trenches.
 See also [Isostatic Adjustment and Shoreline Records](12-ISOSTATIC-ADJUSTMENT-SHORELINES.md).
 
 See also [Sediment Provenance and Mineral Assemblages](13-SEDIMENT-PROVENANCE-MINERAL-ASSEMBLAGES.md).
+
+See also [Glacial Trimlines and Ice Extent](GLACIAL-TRIMLINES-AND-ICE-EXTENT.md).

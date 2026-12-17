@@ -11,3 +11,5 @@ Studies of modern death assemblages compare remains with surveys of living organ
 ## See also
 
 - [paleontology](00-OVERVIEW.md)
+
+See also [Bonebeds and Depositional Events](BONEBEDS-AND-DEPOSITIONAL-EVENTS.md).
