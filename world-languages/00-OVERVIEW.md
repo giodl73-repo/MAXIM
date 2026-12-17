@@ -526,3 +526,5 @@ This library uses the politically recognized standard counts.
 - [Bengali Registers and the Standard Language](49-BENGALI-REGISTERS-STANDARD-LANGUAGE.md)
 
 - [Urdu and Hindi Across Speech and Script](50-URDU-HINDI-SPEECH-SCRIPT.md)
+
+[Māori Language Transmission and Immersion](60-MAORI-LANGUAGE-TRANSMISSION-IMMERSION.md) follows language use across early childhood settings, families, and schools.

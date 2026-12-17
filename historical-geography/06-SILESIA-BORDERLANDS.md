@@ -388,3 +388,7 @@ After the Reformation split, Wettin branches ended up on both sides. Ernest Wett
 
 **"Palatine" doesn't always mean the Palatinate**
 "Palatine" rights could be granted elsewhere. The Bishop of Durham had palatine jurisdiction in England (County Palatine of Durham). Chester was a county palatine. "Palatine" = quasi-royal jurisdictional privilege, not necessarily connected to the Rhine Palatinate.
+
+See [The Baltic Amber Routes and Inland Markets](90-BALTIC-AMBER-ROUTES-INLAND-MARKETS.md) for how archaeological finds and written accounts trace an earlier exchange network across central Europe.
+
+[The Dutch–Belgian Border Enclaves](95-DUTCH-BELGIAN-BORDER-ENCLAVES.md) examines a boundary that runs between adjacent parcels.

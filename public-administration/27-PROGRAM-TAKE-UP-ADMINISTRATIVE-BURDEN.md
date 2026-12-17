@@ -33,3 +33,7 @@ Suppose 1,000 people are eligible for a benefit, 650 apply, and 500 receive it. 
 To compare two periods, check whether the eligibility rules, time window, and way of estimating the eligible population changed. Administrative records can count applications and payments, while population data and interviews can help assess people who never entered the application system. [@r3AdministrativeBurden] [@r3BurdenCosts]
 
 See also [administrative appeals and standards of review](17-ADMINISTRATIVE-APPEALS-STANDARDS.md).
+
+[Disability Benefit Administration and Work Transitions](28-DISABILITY-BENEFIT-ADMINISTRATION-WORK-TRANSITIONS.md) follows changes in earnings and employment after enrollment.
+
+[Food Assistance Eligibility and Program Delivery](29-FOOD-ASSISTANCE-ELIGIBILITY-PROGRAM-DELIVERY.md) follows participation from application through benefit redemption.

@@ -584,3 +584,5 @@ The boulevards had multiple functions: military (troop movement, cannot be barri
 | Why is US planning fragmented? | Constitutional structure: land use = local police power; no national planning system |
 | What is path dependency in cities? | Early investments (grids, transit lines, sewer systems, freeways) constrain all future options at enormous reversal cost |
 | What is the software architecture analog to zoning? | API contract / interface spec: defines what can be built, enforced through a review process |
+
+[Environmental Justice Mapping and Cumulative Burdens](11-ENVIRONMENTAL-JUSTICE-MAPPING-CUMULATIVE-BURDENS.md) explains how screening maps combine pollution and vulnerability indicators.

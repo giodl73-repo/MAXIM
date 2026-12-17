@@ -57,3 +57,5 @@ With an active leak, protect exposed holdings before fine-tuning exhibition cond
 | Where can exposure change? | Review storage, transit, display, and handling separately |
 | Did the control work? | Repeat observations and compare with the recorded baseline |
 | Does custody itself need review? | Consult [Repatriation Debates](../art-history/11-ART-MARKET.md#repatriation-debates) and the object’s ownership and provenance evidence |
+
+[Board Game Collections and Rules Conservation](03-BOARD-GAME-COLLECTIONS-RULES-CONSERVATION.md) examines how museums connect physical game components with instructions.

@@ -283,3 +283,5 @@ RAINBANDS:
 **Hurricane category and storm surge** — Category is based on *wind speed only*. Storm surge depends on: storm size, angle of approach, coastal geometry, bathymetry. A large, slow Category 2 can produce more surge than a fast, compact Category 4. Never use the wind category alone to assess surge risk.
 
 **Eye = calm but not the weakest winds** — The eye is calm/clear, but the eyewall immediately surrounding it has the strongest winds. The transition from violent eyewall to calm eye can be abrupt. Ships and aircraft can be suddenly thrown into intense conditions when emerging from the eye on the other side.
+
+See [Hail Growth and Storm Structure](10-HAIL-GROWTH-STORM-STRUCTURE.md) for how updrafts and supercooled water shape hailstones.

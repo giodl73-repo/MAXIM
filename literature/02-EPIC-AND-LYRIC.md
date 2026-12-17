@@ -454,3 +454,5 @@ See also [Reading the Popol Vuh](23-READING-THE-POPOL-VUH.md).
 - [Georgian Poetry and the Courtly Epic](65-GEORGIAN-POETRY-COURTLY-EPIC.md)
 
 - [Modern Hebrew Poetry and Literary Hebrew](68-MODERN-HEBREW-POETRY-LITERARY-HEBREW.md)
+
+[Reading The Odyssey Across Two Translations](82-READING-ODYSSEY-TWO-TRANSLATIONS.md) compares the opening invocation in Samuel Butler’s prose and Emily Wilson’s verse.

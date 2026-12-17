@@ -53,3 +53,5 @@ See also [survey sampling](06-SURVEY-SAMPLING.md).
 - Explain the assumptions behind weighting and any use of refreshment samples.
 
 See also [Household Formation and Demographic Measurement](12-HOUSEHOLD-FORMATION-MEASUREMENT.md).
+
+[School-to-Work Transition Surveys](17-SCHOOL-TO-WORK-TRANSITION-SURVEYS.md) examines how definitions and work histories shape transition rates.

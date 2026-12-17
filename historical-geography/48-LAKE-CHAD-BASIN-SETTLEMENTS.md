@@ -51,3 +51,5 @@ For the relationship between changing waterways and settlement elsewhere in Afri
 - Date the occupation and the environmental evidence separately.
 - Compare sites within the same period before describing a regional pattern.
 - Identify the evidence needed for any claim about political control.
+
+See [Amazonian Floodplain Settlements and Seasonal Mobility](88-AMAZONIAN-FLOODPLAIN-SETTLEMENTS-SEASONAL-MOBILITY.md) for a separate case of seasonal water levels shaping settlement access.

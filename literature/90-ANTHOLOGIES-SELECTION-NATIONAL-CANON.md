@@ -1,0 +1,39 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:anthologies-selection-national-canon
+kind: guide
+module: literature
+section: literature
+title: "Anthologies and the Selection of a National Canon"
+status: in-review
+source_custody: partial
+current_path: literature/90-ANTHOLOGIES-SELECTION-NATIONAL-CANON.md
+canonical_path: literature/90-ANTHOLOGIES-SELECTION-NATIONAL-CANON.md
+---
+# 90 — Anthologies and the Selection of a National Canon
+
+## The Big Picture
+
+```
+Selection -> Order and framing -> Reading and teaching
+```
+
+## How an anthology gives a canon shape
+
+A national anthology presents a selection of works as part of a literary history. Editors choose what to include, how much of each work to print, and how to distinguish periods or traditions. The tenth edition of *The Norton Anthology of American Literature*, Volume A, labels its span ‘Beginnings to 1820’ and includes a section on Native American oral literature. The heading and its placement help define what counts as a beginning for that volume. [@r4NortonVolumeA] [@r4NortonVolumeContents]
+
+| Editorial decision | Evidence to compare |
+| --- | --- |
+| Inclusion | Which authors, texts, languages, and genres appear? |
+| Placement | How are works grouped and what appears near them? |
+| Excerpting | How much of the work is given and where does the selection start? |
+| Context | What do introductions, notes, and credits tell readers about transmission? |
+
+## Comparing two tables of contents
+
+Begin by aligning volumes that cover the same years. Identify changes in headings, additions, omissions, and the length of selections. Then read the introductory notes for one item, such as an oral narrative transcribed for publication, and record how its origin and transmission are credited. This distinguishes changes in the list of works from changes in how an anthology asks readers to understand their relationship. [@r4NortonVolumeA] [@r4NortonVolumeContents]
+
+## Related articles
+
+- [Canon and Institutions](09-CANON-INSTITUTIONS.md)
+- [Literary Prizes and Translation Circulation](88-LITERARY-PRIZES-TRANSLATION-CIRCULATION.md)

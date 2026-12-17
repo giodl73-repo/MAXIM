@@ -42,3 +42,5 @@ Parcel maps can preserve elongated lines even as roads become more important and
 
 - [Punjab Canal Colonies](71-PUNJAB-CANAL-COLONIES.md) examines another landscape shaped by the allocation of agricultural plots.
 - [Haudenosaunee Towns and Confederacy Geographies](82-HAUDENOSAUNEE-TOWNS-CONFEDERACY.md) describes an Indigenous political geography of the wider region.
+
+- [Atlantic Canadian Company Towns and Mining Settlements](86-ATLANTIC-CANADIAN-COMPANY-TOWNS-MINING-SETTLEMENTS.md) examines two settlements shaped by industrial employment.

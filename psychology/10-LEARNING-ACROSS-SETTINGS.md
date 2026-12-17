@@ -57,3 +57,7 @@ A correct response on the familiar bicycle may reflect a useful routine. A corre
 | Did learning transfer? | Observe performance on a specified new task and ask for the underlying reason |
 
 See also [Psychology of Skill Expertise](14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md).
+
+[Fear Learning and Extinction](19-FEAR-LEARNING-EXTINCTION.md) examines how a previously learned response can return after a change of setting.
+
+[Metacognitive Calibration in Learning](20-METACOGNITIVE-CALIBRATION-LEARNING.md) compares learners’ predictions with later recall.

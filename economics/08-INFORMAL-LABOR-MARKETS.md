@@ -53,3 +53,5 @@ See also [labor migration and recruitment](07-LABOR-MIGRATION-RECRUITMENT.md).
 - Compare definitions and denominators before comparing rates.
 
 See also [Unemployment Insurance](11-UNEMPLOYMENT-INSURANCE.md).
+
+[Seasonal Farm Labor Markets](17-SEASONAL-FARM-LABOR-MARKETS.md) examines how hiring responds to short peaks in demand.

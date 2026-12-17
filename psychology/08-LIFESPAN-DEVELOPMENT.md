@@ -57,3 +57,5 @@ If a one-time study finds older participants less successful at the booking task
 | Did the same people change? | Repeated observations and possible practice or dropout effects |
 | Does age stand in for different experience? | Cohort, schooling, environment, and task familiarity |
 | Can support change an outcome? | A comparison of performance under clearly described conditions |
+
+[Adolescent Peer Influence](18-ADOLESCENT-PEER-INFLUENCE.md) compares friendship selection, socialization, and immediate observation by peers.

@@ -535,3 +535,5 @@ The Moho separates *crust from mantle* everywhere. The crust-mantle transition i
 
 **"Tidal heating requires a large moon"**
 Tidal heating scales as (R/a)⁶ × e² × M_p² / Q. Small size can be compensated by small a (close orbit) and forced eccentricity from resonance. Enceladus is tiny (252 km) but heated by Saturn at a = 238,000 km with resonance-forced eccentricity.
+
+[Lunar Regolith and Impact Gardening](13-LUNAR-REGOLITH-IMPACT-GARDENING.md) explains how impact debris accumulates and mixes above lunar bedrock.

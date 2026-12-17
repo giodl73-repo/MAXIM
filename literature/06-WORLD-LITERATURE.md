@@ -743,3 +743,5 @@ See also [Persian Literary Traditions](18-PERSIAN-LITERARY-TRADITIONS.md).
 See also [Vietnamese Literary Traditions](20-VIETNAMESE-LITERARY-TRADITIONS.md).
 
 See also [Indonesian Literary Traditions](22-INDONESIAN-LITERARY-TRADITIONS.md).
+
+[Reading The Pillow Book as a List and a Scene](84-READING-PILLOW-BOOK-LIST-SCENE.md) compares two of Sei Shōnagon’s forms for observing court life.

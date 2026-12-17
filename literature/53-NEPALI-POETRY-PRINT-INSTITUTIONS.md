@@ -38,3 +38,5 @@ When comparing sources, keep evidence for a specific publication distinct from e
 See also [Bengali fiction and literary periodicals](52-BENGALI-FICTION-LITERARY-PERIODICALS.md).
 
 [Sinhala chronicle and narrative traditions](54-SINHALA-CHRONICLE-NARRATIVE-TRADITIONS.md) distinguishes a composition's language from the script and material of a surviving copy.
+
+[Nepali in the Himalayan language ecology](../world-languages/51-NEPALI-HIMALAYAN-LANGUAGE-ECOLOGY.md) examines Nepali as a mother tongue, second language, and language of official use.

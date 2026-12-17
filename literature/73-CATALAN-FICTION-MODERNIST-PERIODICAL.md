@@ -41,3 +41,5 @@ The journal shows which authors and arguments shared a public forum. The novel c
 - [Catalan in Public Life and Education](../world-languages/16-CATALAN-PUBLIC-LIFE-EDUCATION.md) follows the language in contemporary institutions.
 - [Bengali Fiction and Literary Periodicals](52-BENGALI-FICTION-LITERARY-PERIODICALS.md) offers another case of fiction developing alongside periodical culture.
 - [Portuguese Modernism and Orpheu](74-PORTUGUESE-MODERNISM-ORPHEU.md) follows a short-lived journal with a lasting place in modernist literature.
+
+- [Little Magazines and Literary Movements](91-LITTLE-MAGAZINES-LITERARY-MOVEMENTS.md) examines how the magazine *BLAST* presented Vorticism.

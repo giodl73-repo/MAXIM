@@ -250,3 +250,5 @@ Continent       Crustal partial    Rhyolitic/         Yellowstone,
 **"Obsidian is a mineral"** — No. Obsidian is a rock (volcanic glass) with no crystalline structure, therefore no minerals. It's amorphous SiO₂-rich glass. Not to be confused with quartz (crystalline SiO₂).
 
 **Bowen's series is predictive of weathering resistance** — Minerals that crystallize late in Bowen's series (quartz, K-feldspar, muscovite) are most stable at Earth's surface because they formed at conditions closest to surface temperature/pressure. Olivine (forms first, highest T) weathers fastest.
+
+[How Mineral Inclusions Record Crystallization](11-MINERAL-INCLUSIONS-CRYSTALLIZATION.md) explains how trapped material and its location in a crystal record different stages of its history.

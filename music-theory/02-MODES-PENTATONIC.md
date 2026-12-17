@@ -354,3 +354,5 @@ The altered scale (mode 7 of melodic minor) is the primary jazz scale for "outsi
 **Pentatonic vs blues scale:** The blues scale is the minor pentatonic + one added chromatic note (the ♭5 / blue note). It's often treated as a 6-note "blues hexatonic." The blue note is not a stable resting point — it's used as a passing or bent note.
 
 **Whole-tone: two scales only:** Because the 6 whole steps divide the octave exactly into 6 equal parts, transposing a whole-tone scale by 1 semitone gives you the other one. Transposing by 2 semitones gives you the same scale. There are literally only 2 distinct whole-tone collections.
+
+See [Arab Maqam in Performance](14-ARAB-MAQAM-PERFORMANCE.md) for how phrasing and melodic movement help identify a maqam.

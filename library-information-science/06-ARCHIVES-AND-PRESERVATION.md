@@ -265,3 +265,5 @@ responsibilities), not an implementation. Repositories like Archivematica, Prese
 or a Fedora-based stack are OAIS-conformant designs. It defines the shape (SIP/AIP/DIP,
 the functional entities), and you choose the implementation — the way a reference
 architecture constrains the design without dictating the stack.
+
+[Finding Aids for Community Archives](15-FINDING-AIDS-COMMUNITY-ARCHIVES.md) explains how collection descriptions and inventories help readers request material.
