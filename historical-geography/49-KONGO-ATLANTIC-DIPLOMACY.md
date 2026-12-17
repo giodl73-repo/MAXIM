@@ -51,3 +51,5 @@ See also [African kingdoms and trade](13-AFRICA-KINGDOMS.md).
 - Identify the writer, recipient, and date.
 - Track which court or official is expected to act.
 - Find separate records for any claim about implementation.
+
+See also [Soyo and the Port of Mpinda](177-SOYO-AND-THE-PORT-OF-MPINDA.md).
