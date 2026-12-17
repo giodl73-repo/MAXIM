@@ -23,3 +23,5 @@ In Moravian usage, a *choir* could be an organized group within a congregation, 
 The UNESCO grouping links Herrnhut with Bethlehem in Pennsylvania, Gracehill in Northern Ireland, and Christiansfeld in Denmark. Comparing their plans and buildings reveals recurring features associated with Moravian community life. The mission history raises further questions about people, languages, and local relationships that a settlement plan cannot answer on its own. A useful comparison pairs spatial evidence with records from a named mission or congregation and keeps their dates in view. [@r35MoravianUnesco] [@r35MoravianMissions]
 
 See also [Christianity](09-CHRISTIANITY.md).
+
+See also [Moravian Burial at Bethlehem’s God’s Acre](141-MORAVIAN-BURIAL-AT-BETHLEHEM.md).
