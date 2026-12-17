@@ -579,3 +579,11 @@ See also [Italian Verismo and Rural Narration](133-ITALIAN-VERISMO-RURAL-NARRATI
 See also [Narrator Position in Andean Indigenista Fiction](134-ANDEAN-INDIGENISMO-NARRATOR.md).
 
 See also [Witness in Portuguese Colonial Travel Literature](135-PORTUGUESE-TRAVEL-LITERATURE-WITNESS.md).
+
+See also [Latin Pastoral and Imagined Landscapes](136-LATIN-PASTORAL-LANDSCAPES.md).
+
+See also [Messenger Speeches in Greek Tragedy](137-GREEK-TRAGEDY-MESSENGER-SPEECHES.md).
+
+See also [Japanese Haibun and Travel Diaries](138-JAPANESE-HAIBUN-TRAVEL.md).
+
+See also [Nahuatl Prose in the Annals of Tlatelolco](139-ANNALS-TLATELOLCO-NAHUATL-PROSE.md).

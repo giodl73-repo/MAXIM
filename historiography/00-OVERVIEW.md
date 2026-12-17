@@ -216,3 +216,5 @@ PRACTICAL REALISM (current dominant position):
 **"Revisionist" is neutral, not pejorative** -- All good history is revisionist: it revises previous accounts based on new evidence or new frameworks. The term becomes pejorative only in political discourse (Holocaust denial, historical falsification). In professional usage, revisionism is a compliment: it means the historian found something previous accounts missed.
 
 See also [Reconstructing Past Households from Linked Records](10-LINKED-RECORDS-PAST-HOUSEHOLDS.md).
+
+See also [City Directories as Historical Evidence](11-CITY-DIRECTORIES-EVIDENCE.md).
