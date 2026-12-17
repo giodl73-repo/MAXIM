@@ -523,3 +523,5 @@ See also [Philosophical Thought Experiments](71-PHILOSOPHICAL-THOUGHT-EXPERIMENT
 See also [Dispositions and Their Manifestations](72-DISPOSITIONS-MANIFESTATIONS.md).
 
 See also [Fichte’s Self-Positing I](75-FICHTE-SELF-POSITING.md).
+
+See also [Ordinary Language Philosophy](76-ORDINARY-LANGUAGE-PHILOSOPHY.md).

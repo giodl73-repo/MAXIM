@@ -402,3 +402,9 @@ See also [Appraisal Theories of Emotion](38-APPRAISAL-THEORIES-EMOTION.md).
 See also [Stereotype Threat and Experimental Design](39-STEREOTYPE-THREAT-DESIGN.md).
 
 See also [Within-Person Designs in Psychology](40-WITHIN-PERSON-DESIGNS.md).
+
+See also [Executive Function in Preschool](41-PRESCHOOL-EXECUTIVE-FUNCTION.md).
+
+See also [Identity Development in Adolescence](42-ADOLESCENT-IDENTITY-DEVELOPMENT.md).
+
+See also [Testing Effects in Memory](43-TESTING-EFFECTS-IN-MEMORY.md).
