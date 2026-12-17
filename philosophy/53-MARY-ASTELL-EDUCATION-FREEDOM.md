@@ -21,3 +21,5 @@ Astell describes habits and expectations that can divert attention toward gainin
 ## Compare the two parts of the Proposal
 
 The first part sets out the case for a retreat and course of life. The second develops methods for directing thought. Reading them together puts the social conditions of learning alongside the discipline of the learner. The project also fits Astell’s religious and moral commitments, which shape her account of what a cultivated intellect is for. [@r35AstellSep] [@r35AstellBroad]
+
+See also [Émilie du Châtelet on Hypotheses and Explanation](60-DU-CHATELET-HYPOTHESES-EXPLANATION.md).

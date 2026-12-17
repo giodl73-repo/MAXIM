@@ -206,3 +206,7 @@ See also [Unemployment Insurance](11-UNEMPLOYMENT-INSURANCE.md).
 See also [Labor Monopsony and Hiring Frictions](25-LABOR-MONOPSONY-HIRING-FRICTIONS.md).
 
 See also [The United States Postal Savings System](26-POSTAL-SAVINGS-INSTITUTIONS.md).
+
+See also [Informal Apprenticeship Markets](27-INFORMAL-APPRENTICESHIP-MARKETS.md).
+
+See also [Cross-Border Commuter Labor Markets](28-CROSS-BORDER-COMMUTER-LABOR-MARKETS.md).

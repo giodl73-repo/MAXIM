@@ -23,3 +23,5 @@ In an illustrative comparison, show the same array after a cue that usually indi
 A target description, a visually distinctive item, a learned scene layout, and a recent search experience can all affect inspection. The source of the guidance matters when interpreting a result. A visual feature that stands out in the display is different evidence from a prediction available before the display appears. [@r35WolfeFive] [@r35GuidedSearch]
 
 See also [visual crowding](21-VISUAL-CROWDING.md).
+
+See also [Multisensory Integration and Temporal Binding](23-MULTISENSORY-TEMPORAL-BINDING.md).

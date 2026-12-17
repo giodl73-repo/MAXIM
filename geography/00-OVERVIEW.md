@@ -328,3 +328,5 @@ geographic features as convenient lines. Geography creates friction, not destiny
 residents for a city under its harmonized definition. To compare income or
 service provision across cities, use separate measures and check the
 boundaries used [@unWup2025, Key message 2].
+
+See also [Parcel Delivery and Address Systems](12-PARCEL-DELIVERY-ADDRESS-SYSTEMS.md).

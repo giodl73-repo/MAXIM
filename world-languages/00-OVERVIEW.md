@@ -550,3 +550,11 @@ See also [Low German and Regional Schooling](74-LOW-GERMAN-REGIONAL-SCHOOLING.md
 See also [French and Nouchi in Abidjan’s Urban Registers](75-ABIDJAN-FRENCH-NOUCHI-REGISTERS.md).
 
 See also [Aymara Evidential Marking in Narratives](80-AYMARA-EVIDENTIALITY-NARRATIVES.md).
+
+See also [Northern and Southern Swedish Pronunciation](84-NORTHERN-SOUTHERN-SWEDISH-PRONUNCIATION.md).
+
+See also [Haitian Creole Orthography and Education](85-HAITIAN-CREOLE-ORTHOGRAPHY-EDUCATION.md).
+
+See also [Mapudungun Orthographic Standards](90-MAPUDUNGUN-ORTHOGRAPHIC-STANDARDS.md).
+
+See also [Cebuano in the Visayas and Mindanao](91-CEBUANO-VISAYAS-MINDANAO.md).

@@ -23,3 +23,5 @@ First hold the person’s evidence fixed. Compare the two settings in which a sp
 Identify who is speaking, whose knowledge is being assessed, and which alternative possibility matters to the exchange. A change in the subject’s evidence is different from a change in the conversation in which the evidence is evaluated. Separating those variables makes it easier to see which explanation a given case supports. [@r35EpContext]
 
 See also [internalism and externalism about justification](42-INTERNALISM-EXTERNALISM-JUSTIFICATION.md).
+
+See also [Skepticism and Epistemic Closure](55-SKEPTICISM-AND-EPISTEMIC-CLOSURE.md).

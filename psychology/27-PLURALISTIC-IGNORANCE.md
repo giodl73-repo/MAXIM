@@ -23,3 +23,5 @@ A study can ask students how comfortable they are with a campus practice and how
 Silence at a meeting may be interpreted as agreement, even if several participants are privately unsure and hesitate because they believe everyone else agrees. Collecting private judgments separately gives a way to test that interpretation. The pattern requires evidence about both the group’s attitudes and what its members believe about one another. An unpopular practice can be sustained by other mechanisms as well. [@r35PrenticeMiller]
 
 See also [group polarization and information exchange](24-GROUP-POLARIZATION.md).
+
+See also [Social Comparison and Reference Groups](31-SOCIAL-COMPARISON-REFERENCE-GROUPS.md).

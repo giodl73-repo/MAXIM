@@ -25,3 +25,5 @@ A dialect map can trace the geographic distribution of one feature. A second fea
 See also [the world languages overview](00-OVERVIEW.md) and [sociolinguistics](../linguistics/08-SOCIOLINGUISTICS.md).
 
 See also [Sicilian Oral Registers and Writing](76-SICILIAN-ORAL-REGISTERS-WRITING.md).
+
+See also [Sardinian Standardization and Schooling](86-SARDINIAN-STANDARDIZATION-SCHOOLING.md).

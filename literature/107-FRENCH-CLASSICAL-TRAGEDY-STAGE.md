@@ -1,0 +1,13 @@
+# French Classical Tragedy and the Stage
+
+Jean Racine's *Phèdre* is a French tragedy in five acts and verse. Its action turns on declarations made to particular listeners and their consequences. Phèdre's exchanges with Œnone and Hippolyte help determine how a desire first voiced in confidence becomes part of a crisis involving the household and the succession. [@r35RacinePhedre]
+
+## What an audience hears
+
+A confidant gives a character someone to address when the play needs a private conflict to become audible. Later scenes can alter the meaning of a declaration by putting a different person in possession of it. In Act II, Phèdre's speech to Hippolyte moves through the language of her relationship to Theseus before revealing its immediate object. Changes of address, interruptions and replies guide the audience through the turn. [@r35RacinePhedre]
+
+The play also brings offstage action into the theater through a messenger's account. Théramène's speech near the end describes what happened to Hippolyte. Onstage, a performer delivers that sequence to listeners who must act on the news. The report is therefore an event in the room as well as an account of an event elsewhere. [@r35RacinePhedre]
+
+## See also
+
+- [Literature](00-OVERVIEW.md)

@@ -23,3 +23,5 @@ Imagine a speaker telling a story in one language, quoting a relative in another
 A catalogue of language changes can show where switches happen. The surrounding turns help explain what activity the speakers are engaged in at those points. A switch at a quotation, an aside, or a change of addressee can work differently across interactions. This is one reason to interpret the recording and transcript together rather than applying the same social meaning to every switch. [@r35Gumperz]
 
 See also [sociolinguistics](08-SOCIOLINGUISTICS.md).
+
+See also [Politeness and Address Pronouns](18-POLITENESS-ADDRESS-PRONOUNS.md).

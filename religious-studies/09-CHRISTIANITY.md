@@ -94,3 +94,9 @@ See also [Moravian Congregations and Missions](86-MORAVIAN-CONGREGATIONS-MISSION
 See also [Parish Registers and Pastoral Administration](92-PARISH-REGISTERS.md).
 
 See also [Maronite Liturgy and Diaspora Institutions](95-MARONITE-LITURGY-DIASPORA.md).
+
+See also [Christian Debates Over Predestination](101-CHRISTIAN-PREDESTINATION-DEBATES.md).
+
+See also [The Reformation in Scandinavian Kingdoms](105-REFORMATION-SCANDINAVIAN-KINGDOMS.md).
+
+See also [Scottish Episcopal Identity and Worship](106-SCOTTISH-EPISCOPAL-IDENTITY-WORSHIP.md).

@@ -29,3 +29,5 @@ During an invented visit to a neighborhood committee meeting, an observer writes
 The observer might initially regard the closed door as a privacy measure. Later notes could show the same sequence when traffic is loud outside, or before votes with sensitive consequences. Such comparisons can narrow an interpretation. They also reveal when a single scene is carrying more of an argument than the evidence supports. Fieldnotes preserve a path from an interpretation back to the observations and decisions that produced it. [@r35Fieldnotes, chs. 5–6]
 
 See also the [anthropology field overview](00-OVERVIEW.md).
+
+See also [Life Histories in Social Research](13-LIFE-HISTORIES-SOCIAL-RESEARCH.md).

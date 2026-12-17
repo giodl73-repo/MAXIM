@@ -1,0 +1,23 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:education:school-attendance-registers-evidence
+kind: guide
+module: education
+section: education
+title: "School Attendance Registers as Historical Evidence"
+status: in-review
+source_custody: partial
+current_path: education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md
+canonical_path: education/22-SCHOOL-ATTENDANCE-REGISTERS-EVIDENCE.md
+---
+# 22 — School Attendance Registers as Historical Evidence
+
+School attendance registers record information about pupils and their attendance according to a school’s rules at the time. Some series can be studied alongside admission records and school logbooks. The records provide evidence of entries made by staff, which is different from evidence of why every absence occurred or what a pupil learned during a term. [@r35TnaSchools]
+
+## Identify the unit before counting
+
+One volume may record daily marks, while another groups entries by weeks or lists only admissions. Check the headings and codes before summing marks. A pupil admitted partway through a term has a different period of exposure than a pupil in the school from the beginning. Where a repeated absence is mentioned in a logbook, compare the dates and names before treating the note and register as accounts of the same incident. [@r35TnaSchools]
+
+## State what survives
+
+Record the school, date, volume, and any gaps or access restrictions. An apparent rise or fall in attendance can reflect a recording change or incomplete survival. Using logbooks, local records, and the register together gives separate evidence about conditions, policy, and recorded attendance. [@r35TnaSchools]

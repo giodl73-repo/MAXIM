@@ -25,3 +25,5 @@ The theory treats autonomy, competence, and relatedness as basic psychological n
 Autonomy here concerns volition. A person can value acting with other people or accept help and still endorse what they do. The distinction is useful for comparing two learners who do the same work for different reasons. [@r35Sdt]
 
 See also [motivation and emotion](09-MOTIVATION-AND-EMOTION.md).
+
+See also [Goal Shielding and Competing Intentions](30-GOAL-SHIELDING-COMPETING-INTENTIONS.md).

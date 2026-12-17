@@ -523,3 +523,35 @@ See also [Attic Comedy and Civic Address](121-ATTIC-COMEDY-CIVIC-ADDRESS.md).
 See also [Yusuf Idris and Arabic Short Fiction in Periodicals](122-YUSUF-IDRIS-ARABIC-LITERARY-JOURNALS.md).
 
 See also [Anlo Ewe Funeral Dirges and Poetic Address](123-ANLO-EWE-DIRGES-POETIC-ADDRESS.md).
+
+See also [Literary Magazines in Exile](100-LITERARY-MAGAZINES-IN-EXILE.md).
+
+See also [Small-Press Publishing in the Harlem Renaissance](101-HARLEM-RENAISSANCE-SMALL-PRESSES.md).
+
+See also [Dialogue in Their Eyes Were Watching God](102-THEIR-EYES-WERE-WATCHING-GOD-DIALOGUE.md).
+
+See also [Medieval English Dream Visions](103-MEDIEVAL-ENGLISH-DREAM-VISIONS.md).
+
+See also [Provincial Institutions in Middlemarch](104-MIDDLEMARCH-PROVINCIAL-INSTITUTIONS.md).
+
+See also [Middle High German Heroic Verse](105-MIDDLE-HIGH-GERMAN-HEROIC-VERSE.md).
+
+See also [The Study Scenes in Goethe’s Faust](106-FAUST-STUDY-SCENES.md).
+
+See also [French Classical Tragedy and the Stage](107-FRENCH-CLASSICAL-TRAGEDY-STAGE.md).
+
+See also [Historical Digression in Les Misérables](108-LES-MISERABLES-HISTORICAL-DIGRESSION.md).
+
+See also [Italian Renaissance Pastoral Drama](109-ITALIAN-RENAISSANCE-PASTORAL-DRAMA.md).
+
+See also [Spanish Golden Age Comedia and Theater Circuits](110-SPANISH-GOLDEN-AGE-CORRALES.md).
+
+See also [Pronoun Shifts in The Death of Artemio Cruz](111-ARTEMIO-CRUZ-PRONOUNS.md).
+
+See also [Roman Verse Epistles and Patronage](112-ROMAN-VERSE-EPISTLES.md).
+
+See also [Hellenistic Epigram and Inscription](113-HELLENISTIC-EPIGRAM-INSCRIPTION.md).
+
+See also [Chinese Vernacular Story Collections in the Late Ming](114-CHINESE-VERNACULAR-STORY-COLLECTIONS.md).
+
+See also [Greenlandic Inuit Song Duels and Improvised Verse](115-GREENLANDIC-INUIT-SONG-DUELS.md).

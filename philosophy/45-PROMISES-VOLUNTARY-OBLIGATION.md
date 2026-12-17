@@ -25,3 +25,5 @@ A recipient may receive and understand a promise without making any plans in rel
 When comparing accounts, identify who owes what to whom, when the undertaking takes effect, and what would count as release or excuse. These questions keep the discussion centered on the directed obligation a promise may create. [@r35Promises]
 
 See also [care ethics and dependency](36-CARE-ETHICS-AND-DEPENDENCY.md).
+
+See also [Ethics of Moral Compromise](58-ETHICS-OF-MORAL-COMPROMISE.md).

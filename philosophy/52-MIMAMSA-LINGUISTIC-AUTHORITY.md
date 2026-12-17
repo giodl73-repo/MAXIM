@@ -23,3 +23,5 @@ An ordinary report can be questioned by considering whether its speaker was info
 Classical discussions distinguish accounts in which words first convey individual meanings that are then connected from accounts in which the words convey meanings in connection with the rest of the sentence. The disagreement concerns how readers arrive at the instruction given by a whole passage. An account of Vedic authority therefore involves interpretation as well as claims about the source of the text. [@r35LanguageIndia]
 
 See also [Nyāya accounts of inference](41-NYAYA-INFERENCE.md) and [philosophy of testimony](12-PHILOSOPHY-OF-TESTIMONY.md).
+
+See also [Jain Perspectivism and Conditional Predication](59-JAIN-PERSPECTIVISM-CONDITIONAL-PREDICATION.md).

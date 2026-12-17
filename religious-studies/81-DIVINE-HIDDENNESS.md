@@ -27,3 +27,5 @@ In comparing hiddenness arguments, specify the concept of God being assessed, th
 See also the [overview of religious studies](00-OVERVIEW.md).
 
 See also [Theodicy and Natural Evil](88-THEODICY-NATURAL-EVIL.md).
+
+See also [Religious Experience as Evidence](99-RELIGIOUS-EXPERIENCE-EVIDENCE.md).

@@ -253,3 +253,5 @@ Modern analogy:
 **"PDF is just a document format."** PDF is based on PostScript, a Turing-complete stack-based programming language. PDF files can contain executable code (JavaScript), embedded fonts, 3D models, and digital signatures. It is a document-as-program format, not just a static image.
 
 See also [Woodblock Printmaking](../art-history/12-WOODBLOCK-PRINTMAKING.md).
+
+See also [Wood Engraving in Illustrated Newspapers](10-NEWSPAPER-WOOD-ENGRAVING.md).

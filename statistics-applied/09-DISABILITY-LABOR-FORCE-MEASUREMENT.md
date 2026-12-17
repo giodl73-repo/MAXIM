@@ -52,3 +52,5 @@ See also [survey sampling](06-SURVEY-SAMPLING.md).
 - Locate exact question wording, response threshold, and coverage.
 - Check the employment and labor-force denominators.
 - Compare compatible age groups, periods, and survey designs.
+
+See also [Functional-Difficulty Thresholds in Population Surveys](20-DISABILITY-SURVEY-THRESHOLDS.md).

@@ -48,3 +48,5 @@ See also [non-Western art](10-NON-WESTERN.md).
 - Identify the wall, panel, and historical use of the room.
 - Compare the image with the views available to people in the space.
 - Attach a plan or site reference to claims about sequence and audience.
+
+See also [Orozco’s Epic in Dartmouth’s Baker Library](39-OROZCO-BAKER-LIBRARY.md).

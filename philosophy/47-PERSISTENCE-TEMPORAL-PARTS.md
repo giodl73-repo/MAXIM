@@ -23,3 +23,5 @@ On a familiar endurance account, the object itself is present at the times at wh
 Both accounts can agree when the tree has leaves and when it is bare. Their disagreement concerns what bears those qualities and how an object relates to the times of its existence. Consider a branch that is removed. Ask how each account describes what persists and how it connects the earlier tree with the later one. Some alternative accounts use temporal stages and a relation among them, so the debate is broader than a single division between two theories. [@r35TemporalParts]
 
 See also [grounding and metaphysical explanation](40-GROUNDING-AND-METAPHYSICAL-EXPLANATION.md).
+
+See also [Properties and Tropes](54-PROPERTIES-AND-TROPES.md).

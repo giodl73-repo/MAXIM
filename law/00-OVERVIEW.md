@@ -343,3 +343,7 @@ See also [Class Actions and Collective Redress](10-CLASS-ACTIONS-COLLECTIVE-REDR
 See also [Court Interpreters and Procedural Access](11-COURT-INTERPRETERS-PROCEDURAL-ACCESS.md).
 
 See also [Precedent Across Scottish and English Appeals](12-PRECEDENT-ACROSS-SCOTLAND-ENGLAND.md).
+
+See also [Public Defenders and Case Assignment](13-PUBLIC-DEFENDERS-CASE-ASSIGNMENT.md).
+
+See also [Legal Standing in Administrative Review](14-STANDING-ADMINISTRATIVE-REVIEW.md).
