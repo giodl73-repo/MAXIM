@@ -420,3 +420,7 @@ See also [Attrition in Developmental Cohorts](50-ATTRITION-IN-DEVELOPMENTAL-COHO
 See also [Infant Visual Habituation Experiments](INFANT-VISUAL-HABITUATION.md).
 
 See also [Tip-of-the-Tongue States](TIP-OF-THE-TONGUE-STATES.md).
+
+See also [Attentional Blink Experiments](ATTENTIONAL-BLINK-EXPERIMENTS.md).
+
+See also [Learned Helplessness and Controllability](LEARNED-HELPLESSNESS-AND-CONTROLLABILITY.md).
