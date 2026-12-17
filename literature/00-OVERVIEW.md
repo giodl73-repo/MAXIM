@@ -599,3 +599,15 @@ See also [Eighteenth-Century British Periodical Essays](143-BRITISH-PERIODICAL-E
 See also [Divided Narration in Wide Sargasso Sea](144-WIDE-SARGASSO-SEA-DIVIDED-NARRATION.md).
 
 See also [Montage in Weimar-Era Urban Fiction](145-WEIMAR-URBAN-NOVELS.md).
+
+See also [Swiss German Dialect Theater and Publication](146-SWISS-GERMAN-DIALECT-THEATER.md).
+
+See also [Maghrebi Francophone Prison Writing](147-MAGHREBI-FRANCOPHONE-PRISON-WRITING.md).
+
+See also [The Opening of The Stranger in Two Translations](148-THE-STRANGER-TWO-TRANSLATIONS.md).
+
+See also [Italian Resistance Literature and Testimony](149-ITALIAN-RESISTANCE-LITERATURE-TESTIMONY.md).
+
+See also [Urban Observation in the Mexican Crónica](150-MEXICAN-CRONICA-URBAN-OBSERVATION.md).
+
+See also [Angolan Poetry and Anticolonial Publishing](151-ANGOLAN-POETRY-ANTICOLONIAL-PUBLISHING.md).
