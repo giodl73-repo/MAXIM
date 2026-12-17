@@ -1,0 +1,13 @@
+# Photographic Viewpoints in the Hayden Survey
+
+William Henry Jackson photographed Yellowstone and other parts of the American West for Ferdinand V. Hayden’s territorial survey. His photographs recorded places visited by the survey and showed those places to people who could not see them in person. The viewpoint determines which features appear together and which lie outside the image. [@r40JacksonChronology]
+
+## Comparing two views of Yellowstone
+
+In Jackson’s *Grand Cañon of the Yellowstone*, the river appears below steep walls. The canyon frames the water and supplies a sense of its depth. His view of the Mammoth Hot Springs terraces records a different kind of terrain, where steam and the contours of the terraces help organize what is visible. The two subjects call attention to different features of the same region. [@r40JacksonCanyon] [@r40JacksonTerraces]
+
+The catalogue record identifies the creator, subject, and format of a print. The image shows what Jackson made visible from a chosen station. To compare a survey view with a later photograph, start with permanent landmarks and check how their relative positions line up. A difference in angle can change the apparent position of a feature even if it has stayed in place. [@r40JacksonCanyon] [@r40JacksonTerraces]
+
+## See also
+
+- [Panoramic Photography and Urban Representation](13-PANORAMIC-PHOTOGRAPHY-URBAN-REPRESENTATION.md)

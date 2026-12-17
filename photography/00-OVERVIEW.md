@@ -261,3 +261,5 @@ There is no sharp boundary. DoF is defined by the "circle of confusion" — a bl
 See also [Photographic Books](10-PHOTOGRAPHIC-BOOKS.md).
 
 See also [Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md).
+
+See also [Photographic Viewpoints in the Hayden Survey](14-HAYDEN-SURVEY-PHOTOGRAPHIC-VIEWPOINTS.md).

@@ -23,3 +23,5 @@ The Host stops Chaucer the pilgrim’s *Tale of Sir Thopas*. Mark what the telle
 For another tale, identify who speaks, who hears it inside the story, and how the frame returns after the final line. A character’s reaction may expose a purpose for telling the tale or a disagreement about how it should be understood. Keep that reaction distinct from the text’s presentation to readers outside the group. [@r35ChaucerFrame]
 
 See also [fictional letters and editorial framing](94-FICTIONAL-LETTERS-EDITORIAL-FRAMING.md).
+
+See also [Tales as Replies in Chaucer](156-TALES-AS-REPLIES-IN-CHAUCER.md).
