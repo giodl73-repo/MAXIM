@@ -36,3 +36,17 @@ The division budget and five-batch schedule are ready for commissioning. This re
 - Start slot 301 with a collection containing a series, a folder, and an item. Show what the reader gains when the finding aid preserves those levels.
 - Start slot 118 with one verse and two identified witnesses. Explain what a reader can infer from the observed variant before introducing specialist terminology.
 - Build reading paths from the existing surveys to the new clusters in Biblical interpretation, Italian literature, ancient history, and Oceania. Assign the intended inbound links during commissioning.
+
+## Batch 01 review of delivered slots 1–15
+
+**Disposition.** Hold slot 11 for a scope decision. Keep these findings open for the 3,600 release review.
+
+- **Reader Path Editor.** All 15 paths occur once in the navigation. Slot 11 substantially repeats [Retrieval Practice and Memory Cues](../../../psychology/21-RETRIEVAL-PRACTICE-MEMORY-CUES.md), including the same prose-passage experiments and the same immediate-versus-delayed result. The commissioning ledger points to working-memory interference and misses the closer entry. Fold any incremental detail into the existing entry and commission a distinct psychology topic for the slot so the Dewey allocation stays intact.
+- **Sources and Citations Editor.** All 61 citation calls resolve to bibliography IDs. The two records for the Roediger and Karpicke paper use the DOI and PubMed links for the same publication. Retain the existing record. Compare the five other same-title pairs surfaced in slots 1, 5, 12, and 14 before deciding whether they represent the same versions. Put experiment or section locators in the reader-facing citations when a source supports several distinct claims.
+- **Reference Integrity Auditor.** In slot 12, report what Gross actually observed. Both instructions reduced visible expression. Reappraisal reduced reported disgust, and suppression increased sympathetic activation. Keep the finding scoped to the study and the film task. In slot 15, the article distinguishes recorded possession from evidence of use. Preserve that distinction when adding a historical example. [Gross experiment abstract](https://pubmed.ncbi.nlm.nih.gov/9457784/)
+- **Executable Evidence Auditor.** These entries contain no commands or runnable artifacts. The Galileo argument in slot 3 depends on two assumptions about the tied bodies. Keep both explicit. Recheck rendered citations after source consolidation and any slot replacement.
+- **Learner Advocate.** The practical details in the serials gap and card-sort examples orient the reader. Slot 15 would benefit from one identified inventory record with a date, place, and item locator. That gives readers a record on which to try the article's inference about possession and use.
+
+Before commissioning the remaining slots, search existing titles and article text for the proposed topic and its controlling source. If an entry already answers the reader's question, deepen that entry or select a distinct topic in the budgeted division.
+
+Slot 11 now covers serial position in free recall within division 150. The overlapping draft and its duplicate bibliography record were removed. Slot 12 now names the outcomes Gross measured. The 15 delivered articles rendered with 62 citation backlinks and unique navigation entries after these changes.
