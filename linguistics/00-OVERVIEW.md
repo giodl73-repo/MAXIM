@@ -435,3 +435,9 @@ See also [Community Language Documentation Agreements](28-COMMUNITY-LANGUAGE-DOC
 See also [Serial Verbs and Event Structure](SERIAL-VERBS-AND-EVENT-STRUCTURE.md).
 
 See also [Phonetic transcription of speech sounds](PHONETIC-TRANSCRIPTION-OF-SPEECH-SOUNDS.md).
+
+See also [Language relatedness](LANGUAGE-RELATEDNESS.md).
+
+See also [Alphabetic writing](ALPHABETIC-WRITING.md).
+
+See also [Articulation of speech](ARTICULATION-OF-SPEECH.md).

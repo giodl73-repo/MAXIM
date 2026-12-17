@@ -630,3 +630,5 @@ See also [Marshallese Orthographic Conventions](MARSHALLESE-ORTHOGRAPHIC-CONVENT
 See also [K’iche’ in Bilingual Municipal Communication](KICHE-IN-BILINGUAL-MUNICIPAL-COMMUNICATION.md).
 
 See also [Rotuman Word Forms and Phrase Position](ROTUMAN-WORD-FORMS-AND-PHRASE-POSITION.md).
+
+See also [English as a lingua franca](ENGLISH-AS-A-LINGUA-FRANCA.md).
