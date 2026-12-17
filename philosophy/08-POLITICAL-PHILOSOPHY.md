@@ -58,3 +58,5 @@ An evaluation can disagree with the plan on one dimension and support it on anot
 | Who may make the rule? | State a theory of authority and the procedure it evaluates |
 | Whose liberty changes? | Identify the person, activity, restriction, and effective alternatives |
 | Is the distribution fair? | State a principle and trace the benefits and burdens across groups |
+
+See also [Mill’s harm principle in On Liberty](MILLS-HARM-PRINCIPLE-IN-ON-LIBERTY.md).
