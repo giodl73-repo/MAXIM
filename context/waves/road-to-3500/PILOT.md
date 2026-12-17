@@ -6,6 +6,9 @@ commissioning decisions below concern scope. Draft citations still
 need a claim-level source check and the separate integrity review
 defined in [the plan](PLAN.md).
 
+The [pilot delivery register](PILOT-DELIVERY.tsv) maps these slots to
+the drafted articles, reviewed divisions, and rendered citation counts.
+
 | Slot | Reader question and scope decision | Existing entry to link from | Evidence and opening example |
 | ---: | --- | --- | --- |
 | 1 | Commission. What makes a bibliography national, and what does its coverage policy omit? | Bibliographies as Research Tools | Start with IFLA’s guidelines and resources, then compare the scope of a named national bibliography against its deposit policy. [IFLA Bibliography Section](https://www.ifla.org/units/bibliography/) |

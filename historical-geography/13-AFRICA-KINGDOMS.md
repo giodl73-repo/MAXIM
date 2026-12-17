@@ -458,3 +458,5 @@ See also [Great Lakes Kingdoms](27-GREAT-LAKES-KINGDOMS.md).
 - [The Kingdom of Benin and Edo Urban History](52-KINGDOM-OF-BENIN-EDO-URBAN-HISTORY.md)
 - [Cape Town and the Indian Ocean Dispersal Routes](53-CAPE-TOWN-INDIAN-OCEAN-DISPERSAL.md)
 - [The Maghreb's Coastal Medinas and Hinterlands](55-MAGHREB-COASTAL-MEDINAS.md)
+
+See also [Napatan Centers of Kush and Their Royal Landscapes](98-NAPATAN-CENTERS-OF-KUSH.md).

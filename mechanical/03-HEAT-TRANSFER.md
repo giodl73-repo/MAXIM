@@ -445,3 +445,5 @@ Water density ~830× air density → massive improvement in volumetric heat capa
 | Radiation between grey surfaces | Network method | q = σ(T₁⁴−T₂⁴)/Σ_resistances |
 | Electronics thermal budget | Series resistance | T_junction = T_ambient + q×R_total |
 | Boiling / CHF | Nukiyama curve | Know critical heat flux regime |
+
+See also [Boundary Conditions in Diffusion Models](06-BOUNDARY-CONDITIONS-DIFFUSION.md).

@@ -55,3 +55,5 @@ See also [Islam](10-ISLAM.md) and [Judaism](11-JUDAISM.md).
 ## Related encyclopedia entries
 
 - [Ethiopian Orthodox Christianity and the Liturgical Year](36-ETHIOPIAN-ORTHODOX-LITURGICAL-YEAR.md)
+
+See also [Determining the Start of Ramadan Across Communities](80-START-OF-RAMADAN.md).
