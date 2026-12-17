@@ -41,3 +41,5 @@ A word historically borrowed from French can be part of a speaker’s ordinary W
 
 - [Lingala and Urban Language Contact](45-LINGALA-URBAN-LANGUAGE-CONTACT.md) describes a different African urban lingua franca.
 - [World Languages](00-OVERVIEW.md) introduces language families and multilingualism.
+
+See also [French in Senegalese Urban Administration](FRENCH-IN-SENEGALESE-URBAN-ADMINISTRATION.md).
