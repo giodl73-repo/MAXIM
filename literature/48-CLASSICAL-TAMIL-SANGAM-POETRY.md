@@ -38,3 +38,5 @@ A landscape detail may carry a conventional association and still do particular 
 See also [classical Sanskrit court poetry](46-CLASSICAL-SANSKRIT-COURT-POETRY.md) for a comparison with a different genre and language.
 
 [Telugu literary traditions and court patronage](49-TELUGU-LITERARY-TRADITIONS-COURT-PATRONAGE.md) traces a later use of Tamil devotional material in a Telugu court poem.
+
+See also [Mountain Honey in Kuṟuntokai 3](MOUNTAIN-HONEY-IN-KURUNTOKAI-3.md).

@@ -29,3 +29,5 @@ See also [metaphysics](03-METAPHYSICS.md) and [philosophy of causation](13-PHILO
 See also [Persistence and Temporal Parts](47-PERSISTENCE-TEMPORAL-PARTS.md).
 
 See also [Grounding in Social Institutions](73-GROUNDING-SOCIAL-INSTITUTIONS.md).
+
+See also [Identity of Musical Works](IDENTITY-OF-MUSICAL-WORKS.md).

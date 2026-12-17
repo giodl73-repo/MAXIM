@@ -36,3 +36,5 @@ One view holds that the drivers deserve equal blame for the lapse, even if the d
 See also [ethics](05-ETHICS.md).
 
 [Experimental Philosophy and the Use of Intuitions](39-EXPERIMENTAL-PHILOSOPHY-INTUITIONS.md) compares judgments about the same decision with a harmful or helpful side effect.
+
+See also [Moral Responsibility in Organizations](MORAL-RESPONSIBILITY-IN-ORGANIZATIONS.md).

@@ -33,3 +33,5 @@ See also [Philippine English in Print Journalism](121-PHILIPPINE-ENGLISH-IN-PRIN
 See also [English in Kenyan Public Administration](ENGLISH-IN-KENYAN-PUBLIC-ADMINISTRATION.md).
 
 See also [Jamaican English and the Creole Continuum](JAMAICAN-ENGLISH-AND-THE-CREOLE-CONTINUUM.md).
+
+See also [Irish English in Local Radio](IRISH-ENGLISH-IN-LOCAL-RADIO.md).

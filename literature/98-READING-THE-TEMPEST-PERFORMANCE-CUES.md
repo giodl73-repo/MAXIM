@@ -23,3 +23,5 @@ Mark where the song begins and where Ferdinand describes its effect. Then note h
 The Folger edition supplies speech headings and stage directions. Use those markers to establish the sequence before comparing productions. Record which effects a production realizes with live music, technology, actor movement, or a change in sight lines. The comparison then supports a claim about how a staging shares or withholds information, with the text providing a consistent point of reference. [@r35FolgerTempest, 1.2]
 
 See also [narrative theory](01-NARRATIVE-THEORY.md).
+
+See also [Caliban’s Self-Naming in Une tempête](CALIBANS-SELF-NAMING-IN-UNE-TEMPETE.md).

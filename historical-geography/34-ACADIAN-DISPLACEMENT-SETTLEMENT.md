@@ -51,3 +51,5 @@ See also [the historical geography overview](00-OVERVIEW.md).
 - Start with a named settlement and a dated record of removal.
 - Track individual or group movements through documented intermediate places.
 - Read destination histories to understand the conditions for settlement and return.
+
+See also [Acadian Routes from the Chesapeake](ACADIAN-ROUTES-FROM-THE-CHESAPEAKE.md).

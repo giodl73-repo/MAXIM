@@ -23,3 +23,5 @@ Call the period T, the length L, and the gravitational acceleration g. The combi
 The Buckingham π theorem relates the number of independent dimensionless groups to the number of quantities and the rank of their dimensions. The analysis begins with a physical judgment about what variables matter. For example, if air resistance materially affects an experiment, a model containing only L, g, and the angle has already excluded it. Dimensional consistency checks the proposed relationship within the stated model. Agreement with measurements tests whether the model is sufficient for the case at hand. [@r35DimGroups]
 
 See also [boundary conditions in diffusion models](../mechanical/06-BOUNDARY-CONDITIONS-DIFFUSION.md).
+
+See also [Temperature Scales and Fixed Points](TEMPERATURE-SCALES-AND-FIXED-POINTS.md).

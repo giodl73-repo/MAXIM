@@ -51,3 +51,5 @@ See also [Art Outside Europe](10-NON-WESTERN.md).
 - Inspect the front and back when the images are available.
 - Record dates and attributions for each component.
 - Cite the accession record and name the particular side or detail.
+
+See also [Frames on a Mughal Album Leaf](FRAMES-ON-A-MUGHAL-ALBUM-LEAF.md).

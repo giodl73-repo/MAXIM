@@ -480,3 +480,5 @@ See also [The High Horizon in Bruegel’s Hunters in the Snow](HIGH-HORIZON-IN-B
 See also [Ex Libris Woodcuts](EX-LIBRIS-WOODCUTS.md).
 
 See also [Decorated Japanese Lacquer Writing Boxes](DECORATED-JAPANESE-LACQUER-WRITING-BOXES.md).
+
+See also [George Inness and Tonalist Dusk](GEORGE-INNESS-AND-TONALIST-DUSK.md).

@@ -43,3 +43,5 @@ A local language can reach many pupils while still being unfamiliar to some. Ide
 - [Sámi Languages and Cross-Border Education](../world-languages/29-SAMI-LANGUAGES-CROSS-BORDER-EDUCATION.md) examines how different language provisions affect education across borders.
 
 See also [Translation and Interpretation in School–Family Communication](17-FAMILY-LANGUAGE-ACCESS.md).
+
+See also [Bilingual Teacher Preparation](BILINGUAL-TEACHER-PREPARATION.md).

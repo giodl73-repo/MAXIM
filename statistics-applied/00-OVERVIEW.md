@@ -326,3 +326,5 @@ See also [Population Registers and Register-Based Censuses](18-REGISTER-BASED-CE
 See also [Small-Area Estimates from Sample Surveys](21-SMALL-AREA-SURVEY-ESTIMATES.md).
 
 See also [School Enrollment Statistics and Cohort Measures](22-SCHOOL-ENROLLMENT-COHORTS.md).
+
+See also [Labor Force Participation Denominators](LABOR-FORCE-PARTICIPATION-DENOMINATORS.md).

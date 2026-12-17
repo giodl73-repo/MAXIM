@@ -25,3 +25,7 @@ For another tale, identify who speaks, who hears it inside the story, and how th
 See also [fictional letters and editorial framing](94-FICTIONAL-LETTERS-EDITORIAL-FRAMING.md).
 
 See also [Tales as Replies in Chaucer](156-TALES-AS-REPLIES-IN-CHAUCER.md).
+
+See also [Three Voices in The Way to Rainy Mountain](THREE-VOICES-IN-THE-WAY-TO-RAINY-MOUNTAIN.md).
+
+See also [Interruption in Jacques le fataliste](INTERRUPTION-IN-JACQUES-LE-FATALISTE.md).

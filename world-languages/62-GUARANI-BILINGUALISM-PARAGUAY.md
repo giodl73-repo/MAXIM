@@ -36,3 +36,5 @@ In its 2024 household survey summary, the statistics institute reported that 38.
 
 - [Guaraní Poetry and Bilingual Publication](../literature/79-GUARANI-POETRY-BILINGUAL-PUBLICATION.md)
 - [Nepali in the Himalayan Language Ecology](51-NEPALI-HIMALAYAN-LANGUAGE-ECOLOGY.md)
+
+See also [Guaraní Influence in Paraguayan Spanish](GUARANI-INFLUENCE-IN-PARAGUAYAN-SPANISH.md).

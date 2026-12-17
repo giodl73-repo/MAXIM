@@ -11,3 +11,5 @@ Samoan producers also supplied copra from customary land. Company estates and cu
 ## See also
 
 - [Historical Geography](00-OVERVIEW.md)
+
+See also [Thio and New Caledonian Nickel Settlements](THIO-AND-NEW-CALEDONIAN-NICKEL-SETTLEMENTS.md).

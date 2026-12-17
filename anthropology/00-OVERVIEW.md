@@ -607,3 +607,5 @@ See also [Housewarming Customs and Household Formation](16-HOUSEWARMING-HOUSEHOL
 See also [Mourning Dress and Public Observance](MOURNING-DRESS-AND-PUBLIC-OBSERVANCE.md).
 
 See also [Seasonal Gift Exchange in Japan](SEASONAL-GIFT-EXCHANGE-IN-JAPAN.md).
+
+See also [Wedding Procession Routes](WEDDING-PROCESSION-ROUTES.md).

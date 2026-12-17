@@ -40,3 +40,5 @@ See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRAN
 - Identify the local election, date, office, and source of the sample.
 - Trace a sample mark from instruction to contest to interpretation.
 - Check navigation when several contests or languages share a page.
+
+See also [Municipal Ward Boundaries](MUNICIPAL-WARD-BOUNDARIES.md).

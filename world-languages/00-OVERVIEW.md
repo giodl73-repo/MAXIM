@@ -626,3 +626,7 @@ See also [Brazilian Portuguese Regional Address Forms](BRAZILIAN-PORTUGUESE-REGI
 See also [Cherokee Syllabary Newspaper Printing](CHEROKEE-SYLLABARY-NEWSPAPER-PRINTING.md).
 
 See also [Marshallese Orthographic Conventions](MARSHALLESE-ORTHOGRAPHIC-CONVENTIONS.md).
+
+See also [K’iche’ in Bilingual Municipal Communication](KICHE-IN-BILINGUAL-MUNICIPAL-COMMUNICATION.md).
+
+See also [Rotuman Word Forms and Phrase Position](ROTUMAN-WORD-FORMS-AND-PHRASE-POSITION.md).

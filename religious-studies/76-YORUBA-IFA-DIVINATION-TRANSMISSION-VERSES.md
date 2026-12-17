@@ -36,3 +36,5 @@ If two published transcriptions associate different verses with the same *odù*,
 
 - [Religious Texts and Transmission](24-RELIGIOUS-TEXTS-TRANSMISSION.md)
 - [Yoruba Tone in Speech and Writing](../world-languages/41-YORUBA-TONE-SPEECH-WRITING.md)
+
+See also [Ifá Initiation and Authority in Cuba](IFA-INITIATION-AND-AUTHORITY-IN-CUBA.md).

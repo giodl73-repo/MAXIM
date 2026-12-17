@@ -11,3 +11,5 @@ Lagoon entrances, shoreline conditions, and the size of an islet affect where th
 ## See also
 
 - [Island Capitals and Centralization](47-ISLAND-CAPITALS-CENTRALIZATION.md)
+
+See also [Atafu and Tokelau Settlement History](ATAFU-AND-TOKELAU-SETTLEMENT-HISTORY.md).

@@ -39,3 +39,5 @@ Begin by aligning volumes that cover the same years. Identify changes in heading
 - [Literary Prizes and Translation Circulation](88-LITERARY-PRIZES-TRANSLATION-CIRCULATION.md)
 
 See also [Editorial Selection in Collected Poems](EDITORIAL-SELECTION-IN-COLLECTED-POEMS.md).
+
+See also [Rowlandson’s Captivity Narrative in Print](ROWLANDSONS-CAPTIVITY-NARRATIVE-IN-PRINT.md).

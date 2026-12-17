@@ -21,3 +21,5 @@ Local documentation describes where schools provide instruction or projects. For
 ## Look at what is transmitted
 
 A learner may encounter a locally spoken variety and a spelling convention used in teaching materials. These can be compared by recording who produced the material and what community it was designed to serve. The regional language report and school materials answer different questions about the intended support and its day-to-day implementation. [@r35LowGermanCharter] [@r35PlattHamburg]
+
+See also [Low German in Regional Publishing](LOW-GERMAN-IN-REGIONAL-PUBLISHING.md).

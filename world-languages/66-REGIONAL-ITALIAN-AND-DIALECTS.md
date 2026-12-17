@@ -29,3 +29,5 @@ See also [Sicilian Oral Registers and Writing](76-SICILIAN-ORAL-REGISTERS-WRITIN
 See also [Sardinian Standardization and Schooling](86-SARDINIAN-STANDARDIZATION-SCHOOLING.md).
 
 See also [Neapolitan in the Text of ’O Sole Mio](NEAPOLITAN-IN-O-SOLE-MIO.md).
+
+See also [Venetian in Print and on Stage](VENETIAN-IN-PRINT-AND-ON-STAGE.md).

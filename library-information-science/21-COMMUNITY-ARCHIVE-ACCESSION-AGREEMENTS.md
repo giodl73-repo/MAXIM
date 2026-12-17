@@ -11,3 +11,5 @@ Consider an album whose donor wants families named in its captions to have a cha
 ## See also
 
 - [Finding Aids for Community Archives](15-FINDING-AIDS-COMMUNITY-ARCHIVES.md)
+
+See also [Oral History Consent Records](ORAL-HISTORY-CONSENT-RECORDS.md).

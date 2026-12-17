@@ -11,3 +11,5 @@ The Qhapaq Ñan crossed coastlands, valleys and high mountains at an imperial sc
 ## See also
 
 - [historical geography](00-OVERVIEW.md)
+
+See also [Ridge Towns and Colombian Coffee Farms](RIDGE-TOWNS-AND-COLOMBIAN-COFFEE-FARMS.md).

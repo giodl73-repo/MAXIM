@@ -709,3 +709,5 @@ See also [Molière and the Stage Household](MOLIERE-AND-THE-STAGE-HOUSEHOLD.md).
 See also [Petrarch’s Canzoniere and Sequence](PETRARCHS-CANZONIERE-AND-SEQUENCE.md).
 
 See also [Homeric Similes and Everyday Labor](HOMERIC-SIMILES-AND-EVERYDAY-LABOR.md).
+
+See also [Gulliver and the King of Brobdingnag](GULLIVER-AND-THE-KING-OF-BROBDINGNAG.md).

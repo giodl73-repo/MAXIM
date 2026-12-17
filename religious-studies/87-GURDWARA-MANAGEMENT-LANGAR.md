@@ -23,3 +23,5 @@ The *Sikh Rehat Maryada* presents the common kitchen as a setting for voluntary 
 A gurdwara may have a committee or other arrangements for managing property and coordinating activities. To describe how a particular kitchen works, look for its local schedule, who can volunteer, and how it communicates expectations to visitors. The *Rehat Maryada* supplies a normative account of the practice. Evidence from a named congregation is needed to describe its division of responsibilities, facilities, or routines. [@r35Rehat]
 
 See also [Sikhism](14-SIKHISM.md) and [Sikh gurdwaras and kirtan](66-SIKH-SCRIPTURE-KIRTAN.md).
+
+See also [The Nishan Sahib at the Gurdwara](THE-NISHAN-SAHIB-AT-THE-GURDWARA.md).

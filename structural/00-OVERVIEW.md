@@ -194,3 +194,5 @@ WHAT STRUCTURAL PROBLEM ARE YOU SOLVING?
 See also [Strain-Gauge Placement in Structural Load Tests](05-STRAIN-GAGE-PLACEMENT.md).
 
 See also [Fatigue Cracks and Inspection Intervals](06-FATIGUE-CRACK-INSPECTION.md).
+
+See also [Load Paths and Structural Redundancy](LOAD-PATHS-AND-STRUCTURAL-REDUNDANCY.md).

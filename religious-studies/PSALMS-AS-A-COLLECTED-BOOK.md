@@ -13,3 +13,5 @@ Psalm 72 gives the reader two scales of attention. The opening petitions ask for
 ## See also
 
 - [Psalm Numbering in the Septuagint](134-PSALM-NUMBERING-IN-THE-SEPTUAGINT.md)
+
+See also [Parallelism in Biblical Poetry](PARALLELISM-IN-BIBLICAL-POETRY.md).

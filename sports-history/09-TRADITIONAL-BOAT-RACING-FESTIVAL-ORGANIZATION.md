@@ -35,3 +35,5 @@ At Punnamada Lake, Kerala Tourism describes a designated race track. Plot its lo
 ## Related articles
 
 - [Sports History](00-OVERVIEW.md)
+
+See also [Kite Battles and Line-Touch Judging](KITE-BATTLES-AND-LINE-TOUCH.md).

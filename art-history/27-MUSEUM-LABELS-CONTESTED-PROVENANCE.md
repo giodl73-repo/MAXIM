@@ -39,3 +39,5 @@ Use the institution's collection record and the dated announcement together. A g
 See also [Benin court brass and display](15-BENIN-COURT-BRASS-DISPLAY.md).
 
 [Archive-based exhibition design](28-ARCHIVE-BASED-EXHIBITION-DESIGN.md) examines how an exhibit can present an original record and a facsimile.
+
+See also [Reset Ivory in a Medieval Book Cover](RESET-IVORY-IN-A-MEDIEVAL-BOOK-COVER.md).

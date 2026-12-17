@@ -23,3 +23,5 @@ When a family asks for a visitor, the team needs to understand whom the family w
 NHS England’s guidance describes chaplaincy as inclusive of people with religious beliefs, other beliefs, and no religious belief. It discusses staffing, referrals, and provision within a wider institution. That framework is useful for separating a chaplain’s religious affiliation from the remit of the service employing them. The same affiliation can be part of an explicitly denominational hospital ministry in one institution and part of an inclusive team in another. [@r35NhsChaplaincy]
 
 See also [Christianity](09-CHRISTIANITY.md).
+
+See also [Referrals in Interfaith Hospital Chaplaincy](REFERRALS-IN-INTERFAITH-HOSPITAL-CHAPLAINCY.md).
