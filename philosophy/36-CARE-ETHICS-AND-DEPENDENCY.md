@@ -33,3 +33,5 @@ Consider a person who needs help with daily tasks and a family member who provid
 A focus on dependency can bring questions of justice into view. A household may draw on publicly funded care, family networks, or paid support. Comparing those arrangements involves asking how much choice each person has and who bears the costs of sustaining the work. [@r3KittayDependency] [@r3SepFeministEthics]
 
 See also [distributive justice and the claims of priority](34-DISTRIBUTIVE-JUSTICE-PRIORITY.md).
+
+See also [Promises and Voluntary Obligation](45-PROMISES-VOLUNTARY-OBLIGATION.md).

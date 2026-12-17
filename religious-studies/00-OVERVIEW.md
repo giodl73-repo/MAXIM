@@ -520,3 +520,5 @@ See also [Quaker Traditions and Institutions](22-QUAKER-TRADITIONS.md).
 See also [Religious Conversion and Community Formation](23-RELIGIOUS-CONVERSION-COMMUNITY.md).
 
 See also [Study and Transmission of Religious Texts](24-RELIGIOUS-TEXTS-TRANSMISSION.md).
+
+See also [Divine Hiddenness and Religious Belief](81-DIVINE-HIDDENNESS.md).

@@ -35,3 +35,5 @@ Suppose a learner assigns a 70 percent chance of later recall to each of twenty 
 ## Related articles
 
 - [Learning Across Settings](10-LEARNING-ACROSS-SETTINGS.md)
+
+See also [Retrieval Practice and Memory Cues](21-RETRIEVAL-PRACTICE-MEMORY-CUES.md).
