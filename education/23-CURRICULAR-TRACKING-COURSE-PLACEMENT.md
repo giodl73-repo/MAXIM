@@ -23,3 +23,5 @@ A school can offer different mathematics courses in the same year. To describe t
 Comparisons should record the age of selection, the subject, and whether the system groups pupils across schools or within a school. An association between a placement and later outcomes needs to be interpreted with the criteria by which students entered the course. It does not by itself establish which part of the outcome was caused by the placement. [@r35PisaTracking]
 
 See also [school catchment areas and enrollment rules](10-SCHOOL-CATCHMENTS-ENROLLMENT.md).
+
+See also [School Leaving Certificates](SCHOOL-LEAVING-CERTIFICATES.md).
