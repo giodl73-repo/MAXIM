@@ -258,3 +258,5 @@ Prior choice is a modeling decision encoding genuine structural constraints — 
 See also [Conditional Expectation as a Random Variable](10-CONDITIONAL-EXPECTATION-AS-A-RANDOM-VARIABLE.md).
 
 See also [Administrative Counts and Duplicate Records](98-ADMINISTRATIVE-COUNTS-AND-DUPLICATE-RECORDS.md).
+
+See also [Bayes' theorem](BAYES-THEOREM.md).

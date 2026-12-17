@@ -251,3 +251,5 @@ See also [Glacial Trimlines and Ice Extent](GLACIAL-TRIMLINES-AND-ICE-EXTENT.md)
 See also [Earth's internal structure](EARTHS-INTERNAL-STRUCTURE.md).
 
 See also [Magnetic evidence for seafloor spreading](MAGNETIC-EVIDENCE-FOR-SEAFLOOR-SPREADING.md).
+
+See also [Rocks and minerals](ROCKS-AND-MINERALS.md).
