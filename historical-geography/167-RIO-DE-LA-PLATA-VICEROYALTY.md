@@ -11,3 +11,5 @@ The viceroyalty's boundaries do not correspond to a single modern country's bord
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+See also [Plazas in Paraguayan Mission Towns](PLAZAS-IN-PARAGUAYAN-MISSION-TOWNS.md).
