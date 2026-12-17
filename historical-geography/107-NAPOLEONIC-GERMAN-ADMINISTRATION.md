@@ -21,3 +21,5 @@ Pick a territory named in the act and list the former authority, the recipient o
 ## Compare before and after Napoleon’s defeat
 
 A district can appear under different authorities in the Confederation and in the settlement after 1815. A comparison should date each map and identify whether the record describes a sovereign, a territorial administration, or a local office. The relationships among those levels changed again after the Confederation ended. [@r35RhineConfed] [@r35GermanAfter1815]
+
+See also [Swiss Cantons under the Helvetic Republic](SWISS-CANTONS-UNDER-THE-HELVETIC-REPUBLIC.md).
