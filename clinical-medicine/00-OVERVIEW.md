@@ -373,3 +373,5 @@ cutoff.
 See also [Assessment of Diagnostic Test Agreement](12-DIAGNOSTIC-AGREEMENT.md).
 
 See also [Calibration Plots for Diagnostic Predictions](13-CALIBRATION-PLOTS-FOR-DIAGNOSTIC-PREDICTIONS.md).
+
+See also [Written Clinical Handover and Pending Results](WRITTEN-HANDOVER-AND-PENDING-RESULTS.md).

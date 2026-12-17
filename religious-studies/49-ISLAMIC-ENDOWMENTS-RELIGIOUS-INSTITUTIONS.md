@@ -36,3 +36,5 @@ A Qur’an associated with Nur al-Din preserves an endowment inscription in the 
 An inscription documents the stated purpose of a gift. Evidence of readers, repairs, or administrative records can help reconstruct what happened after the dedication. In a study of a mosque or school, look separately for the asset that supported the institution and for records of the activities it was meant to sustain. [@r3NurDinWaqf] [@r3WaqfMuseum]
 
 See also [Sunni schools of jurisprudence and teaching lineages](45-SUNNI-JURISPRUDENCE-TEACHING-LINEAGES.md).
+
+See also [Endowing the Sufi Shrine at Ajmer](ENDOWING-THE-SUFI-SHRINE-AT-AJMER.md).

@@ -35,3 +35,5 @@ The prescription for an offering hall east of the main room treats the shrine as
 ## Related articles
 
 - [East Asian Religions](03-EAST-ASIAN.md)
+
+See also [Ancestral Rites in Ping Shan Lineage Halls](ANCESTRAL-RITES-IN-PING-SHAN-LINEAGE-HALLS.md).

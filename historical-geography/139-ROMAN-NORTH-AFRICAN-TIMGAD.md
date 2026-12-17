@@ -13,3 +13,5 @@ The archaeological plan shows where inhabitants could move and gather. Instituti
 - [historical geography](00-OVERVIEW.md)
 
 See also [Roman Gold Mining at Las Médulas](ROMAN-GOLD-MINING-AT-LAS-MEDULAS.md).
+
+See also [Palmyra and Caravan Trade in Roman Syria](PALMYRA-AND-CARAVAN-TRADE-IN-ROMAN-SYRIA.md).

@@ -37,3 +37,5 @@ Set the two introductions beside each other before comparing Victor’s language
 - [The Novel](04-THE-NOVEL.md)
 - [Reading The Odyssey Across Two Translations](82-READING-ODYSSEY-TWO-TRANSLATIONS.md)
 - [Letters and Diaries as Published Literature](89-LETTERS-DIARIES-PUBLISHED-LITERATURE.md)
+
+See also [Walton’s Letter Frame in Frankenstein](WALTONS-LETTER-FRAME-IN-FRANKENSTEIN.md).

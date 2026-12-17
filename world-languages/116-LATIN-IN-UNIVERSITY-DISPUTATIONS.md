@@ -11,3 +11,5 @@ The format allows the same text to present an objection, state a position, and a
 ## See also
 
 - [World Languages](00-OVERVIEW.md)
+
+See also [Latin Marginal Glosses in Medieval Manuscripts](LATIN-MARGINAL-GLOSSES.md).

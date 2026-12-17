@@ -23,3 +23,5 @@ One person may write a formal institutional message and use colloquial particles
 “Singapore English,” “Singaporean English,” and “Singlish” can be used with different scopes in scholarship and public discussion. Identify how the source defines a label and which examples it includes. A strong comparison addresses the forms and contexts themselves rather than relying on the label to tell what each speaker did. [@r35SingaporeNames]
 
 See also [world Englishes and local standards](64-WORLD-ENGLISHES-LOCAL-STANDARDS.md).
+
+See also [Singapore English in Public Campaigns](SINGAPORE-ENGLISH-IN-PUBLIC-CAMPAIGNS.md).

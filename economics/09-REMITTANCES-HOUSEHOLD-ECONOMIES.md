@@ -54,3 +54,5 @@ See also [labor migration and recruitment](07-LABOR-MIGRATION-RECRUITMENT.md).
 - Identify coverage and comparison methods before interpreting aggregate or causal claims.
 
 See also [Household Remittances and Exchange Costs](24-REMITTANCE-EXCHANGE-COSTS.md).
+
+See also [Household Remittance Payout Channels](HOUSEHOLD-REMITTANCE-PAYOUT-CHANNELS.md).

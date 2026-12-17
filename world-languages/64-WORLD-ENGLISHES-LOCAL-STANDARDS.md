@@ -29,3 +29,5 @@ See also [English Creoles of the Eastern Caribbean](73-EASTERN-CARIBBEAN-ENGLISH
 See also [Singapore English Across Registers](83-SINGAPORE-ENGLISH-REGISTERS.md).
 
 See also [Philippine English in Print Journalism](121-PHILIPPINE-ENGLISH-IN-PRINT-JOURNALISM.md).
+
+See also [English in Kenyan Public Administration](ENGLISH-IN-KENYAN-PUBLIC-ADMINISTRATION.md).

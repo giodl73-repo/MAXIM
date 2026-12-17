@@ -11,3 +11,5 @@ The issue itself preserves decisions that a later anthology can obscure. Illustr
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+See also [Langston Hughes’s Simple in the Newspaper](LANGSTON-HUGHESS-SIMPLE-IN-THE-NEWSPAPER.md).

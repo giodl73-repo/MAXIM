@@ -23,3 +23,5 @@ Consider a new teacher who attends a session on the timetable and reporting syst
 A reported percentage may cover teachers new to a school, teachers new to the profession, or a different group. Participation in induction and having an assigned mentor also refer to different experiences. Check how the survey defines each measure and which teachers were asked. To assess whether a program changed retention or classroom practice, use outcome evidence in addition to reports of participation. [@r35TalisInduction]
 
 See also the [education overview](00-OVERVIEW.md).
+
+See also [Measuring the Effects of Teacher Induction](MEASURING-EFFECTS-OF-TEACHER-INDUCTION.md).

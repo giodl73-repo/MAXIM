@@ -48,3 +48,5 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 - Record the original title, publication, and translation separately.
 - Name the evidence for a book's circulation.
 - Examine how the translated edition introduces its setting and argument.
+
+See also [Patrons in Hausa Praise Poetry](PATRONS-IN-HAUSA-PRAISE-POETRY.md).

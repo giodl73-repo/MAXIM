@@ -55,3 +55,5 @@ See also [epistemology](02-EPISTEMOLOGY.md).
 ## Related encyclopedia entries
 
 - [William James and Pragmatic Belief](22-WILLIAM-JAMES-PRAGMATIC-BELIEF.md)
+
+See also [Transmission of Testimonial Knowledge](TRANSMISSION-OF-TESTIMONIAL-KNOWLEDGE.md).

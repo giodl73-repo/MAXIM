@@ -54,3 +54,5 @@ See also [African kingdoms and trade networks](13-AFRICA-KINGDOMS.md).
 - Compare sites by period and evidence type before generalizing about coastal life.
 
 See also [Madagascar and Western Indian Ocean Networks](39-MADAGASCAR-INDIAN-OCEAN.md).
+
+See also [Omani Rule and Zanzibar’s Stone Town](OMANI-RULE-AND-ZANZIBAR-STONE-TOWN.md).

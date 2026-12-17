@@ -39,3 +39,5 @@ Imagine a neighborhood association gives an archive minutes, flyers, and intervi
 - [Union Catalogs and Interlibrary Discovery](14-UNION-CATALOGS-INTERLIBRARY-DISCOVERY.md)
 
 See also [Community Archive Accession Agreements](21-COMMUNITY-ARCHIVE-ACCESSION-AGREEMENTS.md).
+
+See also [Archival Authority Records for Creators](ARCHIVAL-CREATOR-AUTHORITY-RECORDS.md).

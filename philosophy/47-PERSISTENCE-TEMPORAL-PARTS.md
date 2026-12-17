@@ -25,3 +25,5 @@ Both accounts can agree when the tree has leaves and when it is bare. Their disa
 See also [grounding and metaphysical explanation](40-GROUNDING-AND-METAPHYSICAL-EXPLANATION.md).
 
 See also [Properties and Tropes](54-PROPERTIES-AND-TROPES.md).
+
+See also [Nāgasena’s Chariot and Personal Identity](NAGASENA-AND-THE-CHARIOT.md).

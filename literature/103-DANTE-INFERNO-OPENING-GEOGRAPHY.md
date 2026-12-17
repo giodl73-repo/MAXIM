@@ -23,3 +23,5 @@ Mark the wood, the hill, the place where Virgil appears, and the gate encountere
 At the gate, an inscription prepares the pilgrim for what lies beyond it. Compare that moment with the first canto, where he initially assesses the landscape from what he can see. The change puts speech, inscription, and guidance alongside visible terrain as ways of knowing where he is. Interpretations of the wood or the animals vary. Starting with the sequence of movements gives those interpretations a common textual basis. [@r35DanteLab, Inferno I–III]
 
 See also the [literature overview](00-OVERVIEW.md).
+
+See also [Exile and Poetic Duty in Paradiso XVII](EXILE-AND-POETIC-DUTY-IN-PARADISO.md).

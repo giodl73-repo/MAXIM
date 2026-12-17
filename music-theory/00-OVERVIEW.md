@@ -399,3 +399,5 @@ See also [Colombian Vallenato and Accordion Performance](22-VALLENATO-ACCORDION.
 See also [Klezmer Dance Repertoire and Immigrant Recordings](23-KLEZMER-DANCE-RECORDINGS.md).
 
 See also [Sicilian Frame Drum and Song](20-SICILIAN-FRAME-DRUM-AND-SONG.md).
+
+See also [Multipart Singing at Baltic Festivals](MULTIPART-SINGING-AT-BALTIC-FESTIVALS.md).

@@ -51,3 +51,5 @@ See also [Caucasus trade corridors](33-CAUCASUS-TRADE-CORRIDORS.md).
 - Put water, land use, and settlements on the map before tracing trade.
 - Compare urban remains from the same dated phase.
 - Separate archaeological preservation from evidence of past importance.
+
+See also [Khiva and the Oasis Capital of a Khanate](KHIVA-KHANATE-AND-OASIS-CAPITAL.md).

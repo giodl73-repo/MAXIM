@@ -84,3 +84,17 @@ All 100 slots from 101 through 200 match the working catalog and their commissio
 - **Reader Path Editor and Learner Advocate.** The final four articles distinguish river transport, boundary surveying, cattle work, and railway servicing through specific records and places. Their inbound paths connect them to existing entries in historical geography.
 - **Sources and Citations Editor and Reference Integrity Auditor.** The last four cite the 1908 raft account, the 1938 treaty and demarcation documentation, the Llano work-song documentation, and the Peterborough railway histories. The Gran Chaco entry keeps the treaty, award, field process, and settlement evidence distinct.
 - **Executable Evidence Auditor.** Local citation rendering passed for all 100 entries. The release workflow verifies the built directory, Explore, search parity, and browser behavior. Live acceptance follows deployment.
+
+## Batch 03 commissioning
+
+- **Reader Path Editor.** Slot 203 substantially overlaps [Persistence and Temporal Parts](../../../philosophy/47-PERSISTENCE-TEMPORAL-PARTS.md), which already explains persistence through change by contrasting endurance and perdurance. The slot now covers [Word Types and Tokens](../../../philosophy/WORD-TYPES-AND-TOKENS.md) in the same Dewey division. The article starts from an example of counting repeated words and uses it to explain competing accounts of what the occurrences share.
+
+- **Reader Path Editor.** Slot 215 duplicated the existing article on divine hiddenness. It now examines petitionary prayer and providence within division 210, with a link from the entry on divine names in Aquinas. Slot 216 treats the separate question of whether foreknowledge rules out alternative action.
+
+## Batch 03 release review
+
+- **Reader Path Editor.** All 100 entries have one navigation listing and a link from the commissioned inbound article. The working catalog contains 100 net new routes compared with the published 3,700 source catalog.
+- **Sources and Citations Editor.** The commissioning record identifies the controlling source and locator for every entry. Local rendering verified 398 citation backlinks.
+- **Reference Integrity Auditor.** Each entry matches its planned Dewey division, including the replacements within divisions 110 and 210. The class counts match the release budget. The final two entries use dated sources on colonial Fiji and distinguish patrol itineraries from districtwide reporting in Papua.
+- **Executable Evidence Auditor.** The parallax, ionic strength, and dimensional inspection examples were recalculated. The release workflow covers the full directory, Explore, browser tests, source archive and search parity.
+- **Learner Advocate.** The final two entries explain provincial councils through membership and patrol posts through the journey and the reports it generated. Live acceptance follows deployment.

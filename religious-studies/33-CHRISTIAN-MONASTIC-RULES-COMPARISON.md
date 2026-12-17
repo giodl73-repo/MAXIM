@@ -40,3 +40,7 @@ See also [Roman Catholic religious orders and their rules](27-ROMAN-CATHOLIC-REL
 - Name the rule, translation, and chapter.
 - Identify who has responsibility and what they are to oversee.
 - Look for evidence from the community before describing actual practice.
+
+See also [Lectio Divina and the Sequence of Reading](LECTIO-DIVINA-AND-THE-SEQUENCE-OF-READING.md).
+
+See also [Gelati Monastery in Medieval Georgia](GELATI-MONASTERY-IN-MEDIEVAL-GEORGIA.md).

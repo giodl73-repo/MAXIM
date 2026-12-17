@@ -610,3 +610,11 @@ See also [Latin in University Disputations](116-LATIN-IN-UNIVERSITY-DISPUTATIONS
 See also [Tigrinya in Diaspora Publishing](118-TIGRINYA-IN-DIASPORA-PUBLISHING.md).
 
 See also [Kichwa in Ecuadorian Schooling](119-KICHWA-IN-ECUADORIAN-SCHOOLING.md).
+
+See also [Pennsylvania German in Newspapers](PENNSYLVANIA-GERMAN-IN-NEWSPAPERS.md).
+
+See also [Akan Tone and Grammatical Marking](AKAN-TONE-AND-GRAMMATICAL-MARKING.md).
+
+See also [Chickasaw Language Immersion and Reclamation](CHICKASAW-LANGUAGE-IMMERSION-AND-RECLAMATION.md).
+
+See also [CHamoru in Public Signage](CHAMORU-IN-PUBLIC-SIGNAGE.md).

@@ -222,3 +222,5 @@ See also [Credit Cooperatives and Member Ownership](32-CREDIT-COOPERATIVE-OWNERS
 See also [Canadian Dairy Marketing Boards](33-CANADIAN-DAIRY-MARKETING-BOARDS.md).
 
 See also [Australian Wool Auction Catalogues](34-AUSTRALIAN-WOOL-AUCTION-CATALOGUES.md).
+
+See also [Warehouse Receipts in Commodity Trade](WAREHOUSE-RECEIPTS-IN-COMMODITY-TRADE.md).

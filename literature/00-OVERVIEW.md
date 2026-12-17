@@ -679,3 +679,23 @@ See also [Pliny's Letters as a Curated Collection](176-PLINYS-LETTERS-AS-A-CURAT
 See also [Pindar and the Victory Ode](177-PINDAR-AND-THE-VICTORY-ODE.md).
 
 See also [Thucydides and the Plague Narrative](178-THUCYDIDES-AND-THE-PLAGUE-NARRATIVE.md).
+
+See also [Unreliable Correspondents in Epistolary Fiction](UNRELIABLE-CORRESPONDENTS-IN-EPISTOLARY-FICTION.md).
+
+See also [Love and Writing in Astrophil and Stella](LOVE-AND-WRITING-IN-ASTROPHIL-AND-STELLA.md).
+
+See also [Crowd and Viewpoint in Zola’s Germinal](CROWD-AND-VIEWPOINT-IN-ZOLAS-GERMINAL.md).
+
+See also [Mirandolina’s Asides in Goldoni’s La locandiera](MIRANDOLINAS-ASIDES-IN-GOLDONI.md).
+
+See also [José Martí and the Newspaper Essay](JOSE-MARTI-AND-THE-NEWSPAPER-ESSAY.md).
+
+See also [Adamastor and Maritime Narration in Os Lusíadas](ADAMASTOR-AND-MARITIME-NARRATION-IN-OS-LUSIADAS.md).
+
+See also [Cincinnatus and Exemplary Stories in Livy](CINCINNATUS-AND-EXEMPLARY-STORIES-IN-LIVY.md).
+
+See also [Cupid and Psyche in Apuleius](CUPID-AND-PSYCHE-IN-APULEIUS.md).
+
+See also [Collective Lament in Aeschylus’s Persians](COLLECTIVE-LAMENT-IN-AESCHYLUSS-PERSIANS.md).
+
+See also [Fictional Travel in Lucian’s True History](FICTIONAL-TRAVEL-IN-LUCIANS-TRUE-HISTORY.md).

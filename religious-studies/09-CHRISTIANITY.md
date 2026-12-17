@@ -138,3 +138,7 @@ See also [Fasting in the Christian Liturgical Year](149-FASTING-IN-THE-CHRISTIAN
 See also [Shared Church Buildings and Worship Schedules](151-SHARED-CHURCH-BUILDINGS-AND-WORSHIP-SCHEDULES.md).
 
 See also [Syrian Protestant College in Ottoman Beirut](152-SYRIAN-PROTESTANT-COLLEGE-IN-OTTOMAN-BEIRUT.md).
+
+See also [Scottish Kirk Sessions and Parish Poor Relief](SCOTTISH-KIRK-SESSIONS-AND-POOR-RELIEF.md).
+
+See also [Early Korean Protestant Bible Publishing](EARLY-KOREAN-PROTESTANT-BIBLE-PUBLISHING.md).

@@ -413,3 +413,5 @@ than malted barley amylase.
 | Why rum is inseparable from colonial history | Cane juice/molasses economics and plantation trade | `07-RUM-SUGARCANE.md` |
 | Why sake, shochu, soju, and baijiu do not map cleanly to Western categories | Koji, parallel fermentation, dilution, and solid-state fermentation | `08-SAKE-RICE-SPIRITS.md` |
 | Why cocktails are a separate cultural layer | Finished spirits become service architecture and ritual | `09-COCKTAIL-CULTURE.md` |
+
+See also [Sauerkraut Storage and Quality](SAUERKRAUT-STORAGE-AND-QUALITY.md).
