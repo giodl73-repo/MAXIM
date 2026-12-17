@@ -123,3 +123,5 @@ historical context.
 ## Further reading in MAXIM
 
 - [Akan Accounts of Personhood and Community](27-AKAN-PERSONHOOD-AND-COMMUNITY.md)
+
+See also [Nyāya Accounts of Inference](41-NYAYA-INFERENCE.md).

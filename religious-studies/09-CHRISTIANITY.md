@@ -80,3 +80,5 @@ See also [Quaker Traditions and Institutions](22-QUAKER-TRADITIONS.md).
 ## Further reading in MAXIM
 
 - [Syriac Christianity and Eastward Transmission](38-SYRIAC-CHRISTIANITY-EASTWARD-TRANSMISSION.md)
+
+See also [Royal Conversion and Christian Institutions in Aksum](78-ROYAL-CONVERSION-CHRISTIAN-AKSUM.md).
