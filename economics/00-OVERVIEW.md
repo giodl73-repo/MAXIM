@@ -236,3 +236,5 @@ See also [Scarcity and feasible choices](SCARCITY-AND-FEASIBLE-CHOICES.md).
 See also [Opportunity cost](OPPORTUNITY-COST.md).
 
 See also [Automatic stabilizers](AUTOMATIC-STABILIZERS.md).
+
+See also [Market concentration](MARKET-CONCENTRATION.md).

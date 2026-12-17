@@ -336,3 +336,5 @@ See also [Unitary states](UNITARY-STATES.md).
 See also [Confederations](CONFEDERATIONS.md).
 
 See also [Separation of powers](SEPARATION-OF-POWERS.md).
+
+See also [Presidential government](PRESIDENTIAL-GOVERNMENT.md).
