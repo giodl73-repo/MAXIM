@@ -691,3 +691,7 @@ See also [Mirandolina’s Asides in Goldoni’s La locandiera](MIRANDOLINAS-ASID
 See also [José Martí and the Newspaper Essay](JOSE-MARTI-AND-THE-NEWSPAPER-ESSAY.md).
 
 See also [Adamastor and Maritime Narration in Os Lusíadas](ADAMASTOR-AND-MARITIME-NARRATION-IN-OS-LUSIADAS.md).
+
+See also [Cincinnatus and Exemplary Stories in Livy](CINCINNATUS-AND-EXEMPLARY-STORIES-IN-LIVY.md).
+
+See also [Cupid and Psyche in Apuleius](CUPID-AND-PSYCHE-IN-APULEIUS.md).
