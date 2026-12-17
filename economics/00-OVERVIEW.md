@@ -214,3 +214,7 @@ See also [Cross-Border Commuter Labor Markets](28-CROSS-BORDER-COMMUTER-LABOR-MA
 See also [The Economics of Household Insurance](29-HOUSEHOLD-INSURANCE-ECONOMICS.md).
 
 See also [Tax Incidence in Rental Housing](30-RENTAL-HOUSING-TAX-INCIDENCE.md).
+
+See also [Commodity Stabilization Funds](31-COMMODITY-STABILIZATION-FUNDS.md).
+
+See also [Credit Cooperatives and Member Ownership](32-CREDIT-COOPERATIVE-OWNERSHIP.md).
