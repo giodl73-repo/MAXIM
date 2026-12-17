@@ -23,3 +23,5 @@ Yoonjung Kang discusses a Korean adaptation of English *picnic* that inserts a v
 If speakers insert a vowel, inspect its location and quality across several examples. An account based on the receiving sound system may predict a repair from permissible syllable shapes. An account centered on perception asks how listeners categorize the input and which output sounds most similar. Written borrowings and forms borrowed through an intermediary language can add further patterns. A convincing analysis compares several loans with known sources and avoids inferring the path from one modern spelling. [@r35KangLoans]
 
 See also [language contact](11-LANGUAGE-CONTACT.md) and [historical linguistics](06-HISTORICAL-LINGUISTICS.md).
+
+See also [Finnish Vowel Harmony in Loanwords](29-FINNISH-VOWEL-HARMONY-IN-LOANWORDS.md).
