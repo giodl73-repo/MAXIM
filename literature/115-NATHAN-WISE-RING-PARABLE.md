@@ -21,3 +21,5 @@ The sons want to establish which ring is authentic. The judge asks them to consi
 ## Return to Saladin and Nathan
 
 When the story ends, compare how Saladin responds to Nathan with how he originally posed his question. That response shows what the telling does within the play. It complements an interpretation of the parable’s position on religious tolerance by returning the reader to the named speakers and their choices. [@r35NathanWise, act III]
+
+See also [Orsina’s Accusation in Emilia Galotti](ORSINAS-ACCUSATION-IN-EMILIA-GALOTTI.md).
