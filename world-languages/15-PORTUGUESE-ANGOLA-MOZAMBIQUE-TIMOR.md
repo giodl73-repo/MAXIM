@@ -56,3 +56,5 @@ See also the [Portuguese overview](03-PORTUGUESE.md).
 See also [Tetum in Timorese Civic Education](130-TETUM-IN-TIMORESE-CIVIC-EDUCATION.md).
 
 See also [The Portuguese Spelling Agreement in Editorial Practice](PORTUGUESE-SPELLING-AGREEMENT-IN-EDITING.md).
+
+See also [Portuguese in Cabo Verdean Public Institutions](PORTUGUESE-IN-CABO-VERDEAN-PUBLIC-INSTITUTIONS.md).
