@@ -51,3 +51,8 @@ See also [stagecraft](06-STAGECRAFT.md).
 - Identify the cloth, panel construction, and alteration history.
 - Compare resting shape with documented gestures or movement.
 - Read the costume in its particular staging or ceremonial context.
+
+
+## Further reading in MAXIM
+
+- [Chinese Opera Costumes and Gesture](15-CHINESE-OPERA-COSTUMES-GESTURE.md)

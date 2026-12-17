@@ -549,3 +549,5 @@ your position in the system.     whether you are a power user or a
 
 - [Grief, Fittingness, and the Ethics of Emotion](28-GRIEF-FITTINGNESS-ETHICS-OF-EMOTION.md)
 - [Distributive Justice and the Claims of Priority](34-DISTRIBUTIVE-JUSTICE-PRIORITY.md)
+
+- [Moral Luck and Responsibility for Outcomes](35-MORAL-LUCK-RESPONSIBILITY-OUTCOMES.md)

@@ -384,3 +384,8 @@ A24 MODEL (2012-):
 **"The franchise model is new."** Series/sequel films existed from early Hollywood (Universal Monsters, Andy Hardy series, Tarzan). What's new: systematic universe-building (MCU model), IP acquisition as primary corporate strategy, merchandise as profit center exceeding theatrical revenue, and global-first design (MCU characters chosen partly for international market appeal).
 
 **"Netflix pays film budgets because it's rich."** Netflix buys content for subscriber acquisition and retention — the economic logic is LTV-based, not theatrical economics. A $150M Netflix film might not "earn" $150M in incremental subscription revenue directly, but prevents churn and attracts new subscribers. The accounting framework is subscription economics, not box office math. This is why Netflix can finance Scorsese projects (The Irishman, $159M) that theatrical studios won't.
+
+
+## Further reading in MAXIM
+
+- [Film Exhibition and the Neighborhood Cinema](13-FILM-EXHIBITION-NEIGHBORHOOD-CINEMA.md)

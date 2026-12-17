@@ -41,3 +41,8 @@ For how local use and broadcast reach are measured in Scotland, see [Scottish Ga
 - Name the locality and year of the speech record.
 - Identify whether a census figure measures ability or reported frequency.
 - Check the area and denominator before comparing places.
+
+
+## Further reading in MAXIM
+
+- [Modern Irish-Language Literary Traditions](../literature/70-MODERN-IRISH-LANGUAGE-LITERATURE.md)

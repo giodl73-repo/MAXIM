@@ -36,3 +36,8 @@ The 1899 Hokkaido Former Aborigines Protection Act provided for agricultural lan
 A chronological map can place earlier Ainu communities, settlement activity, and later grants in relation to one another. Keeping those dates visible helps readers identify how official land categories changed the rights recognized at a particular place. [@r3AinuHokkaidoMuseum] [@r3AinuFoundation]
 
 See also [Taiwan’s plains settlements and migration](62-TAIWAN-PLAINS-SETTLEMENTS-MIGRATION.md).
+
+
+## Further reading in MAXIM
+
+- [The Bering Strait and Cross-Strait Communities](76-BERING-STRAIT-CROSS-STRAIT-COMMUNITIES.md)

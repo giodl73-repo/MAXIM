@@ -53,3 +53,8 @@ See also [the history of photography](09-HISTORY-ARC.md).
 - Compare repeated subjects and differences in scale, reproduction, and captions.
 
 See also [Street Photography and the Public Realm](11-STREET-PHOTOGRAPHY-PUBLIC-REALM.md).
+
+
+## Further reading in MAXIM
+
+- [Photographic Contact Sheets and Editorial Selection](12-CONTACT-SHEETS-EDITORIAL-SELECTION.md)

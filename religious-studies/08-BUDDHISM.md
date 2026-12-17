@@ -61,3 +61,22 @@ Compare the court with Buddhist prints found near Dunhuang. Those finds support 
 | How did devotional material circulate? | Dated prints, their find sites, and distribution evidence |
 
 See also [Tibetan Buddhist Institutions](17-TIBETAN-BUDDHIST-INSTITUTIONS.md).
+
+
+## Further reading in MAXIM
+
+- [Buddhist Monastic Discipline and Ordination Lineages](53-BUDDHIST-MONASTIC-DISCIPLINE-ORDINATION.md)
+
+- [Tibetan Life Writing and the Namthar](../literature/64-TIBETAN-LIFE-WRITING-NAMTHAR.md)
+
+- [Theravada Lay and Monastic Relations](54-THERAVADA-LAY-MONASTIC-RELATIONS.md)
+
+- [Pure Land Buddhism and Devotional Practice](55-PURE-LAND-BUDDHISM-DEVOTION.md)
+
+- [Chan and Zen Teaching Institutions](56-CHAN-ZEN-TEACHING-INSTITUTIONS.md)
+
+- [Nichiren Traditions and Textual Devotion](57-NICHIREN-TEXTUAL-DEVOTION.md)
+
+- [Buddhist Pilgrimage in Sri Lanka](58-BUDDHIST-PILGRIMAGE-SRI-LANKA.md)
+
+- [Tibetan Buddhist Festivals and Lay Patronage](59-TIBETAN-BUDDHIST-FESTIVALS-LAY-PATRONAGE.md)

@@ -499,3 +499,30 @@ The linguist's joke: "A language is a dialect with an army and a navy."
 Norwegian/Danish/Swedish are mutually intelligible but counted as separate languages.
 Cantonese/Mandarin are not mutually intelligible but often called "Chinese dialects."
 This library uses the politically recognized standard counts.
+
+
+## Further reading in MAXIM
+
+- [Amazigh Language Standardization and Tifinagh](39-AMAZIGH-STANDARDIZATION-TIFINAGH.md)
+
+- [Hausa Tone and Writing Conventions](40-HAUSA-TONE-WRITING-CONVENTIONS.md)
+
+- [Yorùbá Tone in Speech and Writing](41-YORUBA-TONE-SPEECH-WRITING.md)
+
+- [Amharic and the Ethiopic Syllabary](42-AMHARIC-ETHIOPIC-SYLLABARY.md)
+
+- [Somali Orthography and Literacy Campaigns](43-SOMALI-ORTHOGRAPHY-LITERACY-CAMPAIGNS.md)
+
+- [Wolof in Multilingual Senegal](44-WOLOF-MULTILINGUAL-SENEGAL.md)
+
+- [Lingala and Urban Language Contact](45-LINGALA-URBAN-LANGUAGE-CONTACT.md)
+
+- [isiZulu Noun Classes in Discourse](46-ISIZULU-NOUN-CLASSES-DISCOURSE.md)
+
+- [Malagasy Dialects and Historical Connections](47-MALAGASY-DIALECTS-HISTORICAL-CONNECTIONS.md)
+
+- [Tamil Diglossia in Speech and Print](48-TAMIL-DIGLOSSIA-SPEECH-PRINT.md)
+
+- [Bengali Registers and the Standard Language](49-BENGALI-REGISTERS-STANDARD-LANGUAGE.md)
+
+- [Urdu and Hindi Across Speech and Script](50-URDU-HINDI-SPEECH-SCRIPT.md)

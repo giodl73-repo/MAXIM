@@ -38,3 +38,8 @@ Port comparisons should distinguish the operator's daily responsibilities from t
 See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md) for a related distinction between service responsibility and funding.
 
 [Railway timetables and public service obligations](24-RAILWAY-TIMETABLES-PUBLIC-SERVICE.md) examines how a public authority specifies passenger service.
+
+
+## Further reading in MAXIM
+
+- [The Isthmus of Panama Before the Canal](../historical-geography/83-PANAMA-ISTHMUS-BEFORE-CANAL.md)

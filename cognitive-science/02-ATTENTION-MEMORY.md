@@ -365,3 +365,12 @@ Memory is not a recording. It is **reconstructive** — filled in from knowledge
 **False memories ≠ lying**: False memories feel real and confident. Loftus's subjects genuinely believed the false mall experience. This is not confabulation from brain damage — it is a property of *normal* reconstructive memory. Confidence ≠ accuracy.
 
 **Cross-reference**: For the neural mechanisms of hippocampal memory consolidation, theta oscillations, and place cells, see `neuroscience/02-SYSTEMS-CIRCUITS.md`. For the applied implications for learning, see `cognitive-science/09-APPLIED-BRIDGE.md`.
+
+
+## Further reading in MAXIM
+
+- [Spatial Cognition and Mental Rotation](10-SPATIAL-COGNITION-MENTAL-ROTATION.md)
+
+- [Prospective Memory and Interrupted Intentions](11-PROSPECTIVE-MEMORY-INTERRUPTIONS.md)
+
+- [Autobiographical Memory Across the Lifespan](12-AUTOBIOGRAPHICAL-MEMORY-LIFESPAN.md)

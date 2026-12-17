@@ -41,3 +41,5 @@ See also [poetry in translation and reception](31-TRANSLATION-RECEPTION-POETRY.m
 
 - [Prakrit Drama and Multilingual Stage Speech](47-PRAKRIT-DRAMA-MULTILINGUAL-STAGE-SPEECH.md)
 - [Classical Tamil Sangam Poetry](48-CLASSICAL-TAMIL-SANGAM-POETRY.md)
+
+- [Reading the Meghaduta](62-READING-THE-MEGHADUTA.md)

@@ -37,3 +37,8 @@ The board describes a process in which it forwards a decision to the responsible
 The Nunavut example illustrates how treaty responsibilities can be distributed across a board, ministers, and departments. The division of authority in another treaty depends on that agreement and its implementing provisions. [@r3NunavutArticle5]
 
 See also [customary law in state courts](18-CUSTOMARY-LAW-STATE-COURTS.md) for institutions that handle a different relationship between public law and local authority.
+
+
+## Further reading in MAXIM
+
+- [Haudenosaunee Towns and Confederacy Geographies](../historical-geography/82-HAUDENOSAUNEE-TOWNS-CONFEDERACY.md)

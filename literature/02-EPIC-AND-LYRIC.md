@@ -445,3 +445,12 @@ The ghazal has precise formal requirements: monorhyme (all second lines of each 
 The repeated arming scene, feast scene, supplication scene in Homer are type scenes — deliberate formal units. Their repetition is compositionally functional. When Homer varies the type scene, the variation is meaningful against the standard pattern.
 
 See also [Reading the Popol Vuh](23-READING-THE-POPOL-VUH.md).
+
+
+## Further reading in MAXIM
+
+- [Mongolian Epic and the Secret History](63-MONGOLIAN-EPIC-SECRET-HISTORY.md)
+
+- [Georgian Poetry and the Courtly Epic](65-GEORGIAN-POETRY-COURTLY-EPIC.md)
+
+- [Modern Hebrew Poetry and Literary Hebrew](68-MODERN-HEBREW-POETRY-LITERARY-HEBREW.md)

@@ -37,3 +37,8 @@ Suppose two regions have hypothetical tax bases of 80 and 120 units per resident
 Fiscal capacity is an estimate. Actual revenue can reflect different rates and policies. To compare programs across countries, also check whether the formula estimates spending needs, which revenue streams it includes, and how it translates the result into a payment. [@r3CanadaEqualization] [@r3StatsCanadaFiscal]
 
 See also [federal grants and intergovernmental bargaining](16-FEDERAL-GRANTS-BARGAINING.md).
+
+
+## Further reading in MAXIM
+
+- [Public School Finance and Equalization](../education/13-PUBLIC-SCHOOL-FINANCE-EQUALIZATION.md)

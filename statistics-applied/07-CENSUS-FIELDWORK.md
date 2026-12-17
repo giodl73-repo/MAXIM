@@ -53,3 +53,8 @@ See also [survey sampling and nonresponse](06-SURVEY-SAMPLING.md).
 - Check whether published coverage estimates describe net error or distinguish omissions and erroneous enumerations.
 
 See also [Censuses and Statistical Confidentiality](08-CENSUS-CONFIDENTIALITY.md).
+
+
+## Further reading in MAXIM
+
+- [Agricultural Censuses and Holding Definitions](16-AGRICULTURAL-CENSUSES-HOLDING-DEFINITIONS.md)

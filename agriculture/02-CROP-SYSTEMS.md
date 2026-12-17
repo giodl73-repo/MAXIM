@@ -322,3 +322,12 @@ CONSERVATION TILLAGE SPECTRUM:
 **"No-till" often requires more herbicides** — Without tillage, weed control shifts to herbicides. No-till can increase herbicide use (especially glyphosate). Long-term organic no-till systems exist but require excellent cover crop management to suppress weeds.
 
 **Cover crops cost money to establish** — Seed, planting, termination, and potential management of excess biomass have costs. Economic benefit is often long-term (soil improvement) or indirect (reduced N purchase next year). Cover crop adoption often requires multi-year horizon and sometimes cost-share programs.
+
+
+## Further reading in MAXIM
+
+- [Postharvest Grain Storage and Loss Measurement](10-POSTHARVEST-GRAIN-STORAGE-LOSSES.md)
+
+- [California’s Central Valley Labor Settlements](../historical-geography/79-CENTRAL-VALLEY-LABOR-SETTLEMENTS.md)
+
+- [Community Seed Banks and Crop Diversity](11-COMMUNITY-SEED-BANKS-CROP-DIVERSITY.md)

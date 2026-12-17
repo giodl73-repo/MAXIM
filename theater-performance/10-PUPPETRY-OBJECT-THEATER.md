@@ -54,3 +54,10 @@ See also [stagecraft](06-STAGECRAFT.md).
 - Identify who moves the figure, who supplies the voice, and how they coordinate.
 - Compare the appearance of the figure with the material and light producing it.
 - Track one gesture from preparation through pause and response.
+
+
+## Further reading in MAXIM
+
+- [Marionette Design and Staging](17-MARIONETTE-DESIGN-STAGING.md)
+
+- [Shadow Play Screens and Lighting](18-SHADOW-PLAY-SCREENS-LIGHTING.md)
