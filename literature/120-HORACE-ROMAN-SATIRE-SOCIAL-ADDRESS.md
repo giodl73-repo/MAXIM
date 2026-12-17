@@ -1,0 +1,23 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:literature:horace-roman-satire-social-address
+kind: guide
+module: literature
+section: literature
+title: "Roman Satire and Social Address in Horace"
+status: in-review
+source_custody: partial
+current_path: literature/120-HORACE-ROMAN-SATIRE-SOCIAL-ADDRESS.md
+canonical_path: literature/120-HORACE-ROMAN-SATIRE-SOCIAL-ADDRESS.md
+---
+# 120 — Roman Satire and Social Address in Horace
+
+In Horace’s Satire 1.9, a man joins the speaker during a walk and proves difficult to leave behind. The encounter develops through attempts to evade the companion, requests, and the question of access to Maecenas. Conversational address allows the satire to show what the speaker says aloud and what readers are invited to know about his response. [@r35HoraceSatire]
+
+## Follow who hears what
+
+Mark what the companion asks and how the speaker answers. Compare a remark spoken to someone in the scene with a comment directed toward the reader or presented as private thought. Differences between what a person can say and what a reader can infer make the social encounter legible. [@r35HoraceSatire]
+
+## Draw a bounded historical inference
+
+The poem can illuminate tensions around introduction, patronage, and reputation as it dramatizes them. Claims about how Roman patrons and clients generally behaved need additional historical evidence. Start by specifying how this satirical persona presents the encounter and what the poem gives its readers reason to question. [@r35HoraceSatire]

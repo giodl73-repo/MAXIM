@@ -491,3 +491,35 @@ See also [Reading The Maias Through Domestic Interiors](105-READING-OS-MAIAS-DOM
 See also [Reading Ovid’s Metamorphoses Through Framed Stories](106-OVID-METAMORPHOSES-FRAMED-STORIES.md).
 
 See also [Classical Arabic Maqāma and Itinerant Narrators](107-CLASSICAL-ARABIC-MAQAMA.md).
+
+See also [Frame Narratives and Embedded Audiences](108-FRAME-NARRATIVES-EMBEDDED-AUDIENCES.md).
+
+See also [Authorial Manuscripts and Revision Sequences](109-MANUSCRIPTS-REVISION-SEQUENCES.md).
+
+See also [Asian American Poetry and Small Press Networks](110-ASIAN-AMERICAN-POETRY-SMALL-PRESSES.md).
+
+See also [Reading Citizen Through Shifts of Address](111-READING-CITIZEN-SHIFTS-ADDRESS.md).
+
+See also [British Caribbean Poetry and Metropolitan Publishing](112-BRITISH-CARIBBEAN-POETRY-PUBLISHING.md).
+
+See also [Reading Dubliners Through a Sequence of Endings](113-DUBLINERS-SEQUENCE-ENDINGS.md).
+
+See also [Reading The Trial Through Legal Routines](114-KAFKA-TRIAL-LEGAL-ROUTINES.md).
+
+See also [Reading Nathan the Wise Through the Ring Parable](115-NATHAN-WISE-RING-PARABLE.md).
+
+See also [Reading Madame Bovary Through Free Indirect Discourse](116-MADAME-BOVARY-FREE-INDIRECT-DISCOURSE.md).
+
+See also [The Decameron and the Italian Novella Collection](117-DECAMERON-NOVELLA-FRAME.md).
+
+See also [Lazarillo de Tormes and Picaresque First-Person Narration](118-LAZARILLO-PICARESQUE-FIRST-PERSON.md).
+
+See also [Reading The Aleph Through Catalogues and Scale](119-BORGES-ALEPH-CATALOGUES-SCALE.md).
+
+See also [Roman Satire and Social Address in Horace](120-HORACE-ROMAN-SATIRE-SOCIAL-ADDRESS.md).
+
+See also [Attic Comedy and Civic Address](121-ATTIC-COMEDY-CIVIC-ADDRESS.md).
+
+See also [Yusuf Idris and Arabic Short Fiction in Periodicals](122-YUSUF-IDRIS-ARABIC-LITERARY-JOURNALS.md).
+
+See also [Anlo Ewe Funeral Dirges and Poetic Address](123-ANLO-EWE-DIRGES-POETIC-ADDRESS.md).
