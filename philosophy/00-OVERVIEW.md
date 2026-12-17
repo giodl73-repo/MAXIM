@@ -507,3 +507,9 @@ See also [Logical Empiricism and Protocol Sentences](63-LOGICAL-EMPIRICISM-PROTO
 See also [Buddhist Debates about Momentariness](64-BUDDHIST-MOMENTARINESS.md).
 
 See also [W. E. B. Du Bois on Double Consciousness](65-DU-BOIS-DOUBLE-CONSCIOUSNESS.md).
+
+See also [Laws of Nature and Necessity](66-LAWS-OF-NATURE-NECESSITY.md).
+
+See also [Understanding and Explanation](67-UNDERSTANDING-EXPLANATION.md).
+
+See also [Personalism and the Concept of the Person](68-PERSONALISM.md).

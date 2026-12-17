@@ -263,3 +263,5 @@ accuracy. Reading him is like reading a design doc for a relevance-ranked,
 scalable, multi-axis retrieval system written before the computer existed.
 
 See also [Archival Appraisal and Sampling](18-ARCHIVAL-APPRAISAL-SAMPLING.md).
+
+See also [Books of Hours as Manuscript Objects](19-BOOKS-OF-HOURS-MANUSCRIPTS.md).

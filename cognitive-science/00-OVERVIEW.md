@@ -355,3 +355,5 @@ Wave 1 is literally GOFAI — the same production systems and search algorithms 
 **4E cognition vs computational cognition**: These are not necessarily opposed. Predictive processing / active inference (Friston) is *both* computational (it's formal Bayesian inference) *and* embodied (action is part of inference, not separate output). The divide is less sharp than the 1990s polemics suggested.
 
 See also [Spatial Navigation and Cognitive Maps](24-SPATIAL-COGNITIVE-MAPS.md).
+
+See also [Working-Memory Interference](25-WORKING-MEMORY-INTERFERENCE.md).
