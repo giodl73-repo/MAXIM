@@ -363,3 +363,5 @@ See also [Encoding failures and retrieval failures](ENCODING-AND-RETRIEVAL-FAILU
 See also [Recognition memory](RECOGNITION-MEMORY.md).
 
 See also [Semantic memory](SEMANTIC-MEMORY.md).
+
+See also [Context-dependent memory](CONTEXT-DEPENDENT-MEMORY.md).
