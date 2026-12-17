@@ -228,3 +228,5 @@ See also [Building Chronologies from Historical Correspondence](14-CHRONOLOGIES-
 See also [Territorial Claims in John Mitchell’s Map](15-TERRITORIAL-CLAIMS-IN-THE-MITCHELL-MAP.md).
 
 See also [Comparing the Texts of Te Tiriti o Waitangi](16-COMPARING-THE-WAITANGI-TEXTS.md).
+
+See also [Dating Undated Photographs](DATING-UNDATED-PHOTOGRAPHS.md).
