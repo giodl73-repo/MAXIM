@@ -102,3 +102,5 @@ See also [The Hajj and Official Pilgrim Infrastructures](97-HAJJ-PILGRIM-INFRAST
 See also [Islamic Charitable Giving and Zakat Administration](108-ZAKAT-ADMINISTRATION.md).
 
 See also [Friday Prayer and Congregational Time in Islam](119-FRIDAY-PRAYER-CONGREGATIONAL-TIME.md).
+
+See also [Islamic Lunar Sighting and Calendar Calculation](130-ISLAMIC-CALENDAR-LUNAR-SIGHTING.md).
