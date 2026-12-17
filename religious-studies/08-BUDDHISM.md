@@ -82,3 +82,5 @@ See also [Tibetan Buddhist Institutions](17-TIBETAN-BUDDHIST-INSTITUTIONS.md).
 - [Tibetan Buddhist Festivals and Lay Patronage](59-TIBETAN-BUDDHIST-FESTIVALS-LAY-PATRONAGE.md)
 
 See also [Buddhist Funerary Rites in Japan](98-JAPANESE-BUDDHIST-FUNERARY-RITES.md).
+
+See also [Theravāda Buddhism](THERAVADA-BUDDHISM.md).
