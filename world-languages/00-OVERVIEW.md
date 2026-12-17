@@ -636,3 +636,5 @@ See also [English as a lingua franca](ENGLISH-AS-A-LINGUA-FRANCA.md).
 See also [Syllabaries](SYLLABARIES.md).
 
 See also [Modern Standard Arabic](MODERN-STANDARD-ARABIC.md).
+
+See also [Arabic dialect geography](ARABIC-DIALECT-GEOGRAPHY.md).

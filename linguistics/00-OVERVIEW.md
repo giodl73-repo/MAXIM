@@ -445,3 +445,9 @@ See also [Articulation of speech](ARTICULATION-OF-SPEECH.md).
 See also [The comparative method in linguistics](THE-COMPARATIVE-METHOD-IN-LINGUISTICS.md).
 
 See also [Phonemes and allophones](PHONEMES-AND-ALLOPHONES.md).
+
+See also [Regular and conditioned sound change](REGULAR-AND-CONDITIONED-SOUND-CHANGE.md).
+
+See also [Abjads](ABJADS.md).
+
+See also [Syllable structure](SYLLABLE-STRUCTURE.md).
