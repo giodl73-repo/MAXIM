@@ -631,3 +631,9 @@ See also [Legal Authority in Kleist’s Michael Kohlhaas](160-LEGAL-AUTHORITY-IN
 See also [Gotthelf’s New Bernese Almanac](161-GOTTHELFS-NEW-BERNESE-ALMANAC.md).
 
 See also [Rastignac Across Balzac’s Novels](162-RASTIGNAC-ACROSS-BALZACS-NOVELS.md).
+
+See also [Sound and Waiting in Maeterlinck’s The Intruder](163-SOUND-AND-WAITING-IN-MAETERLINCKS-INTRUDER.md).
+
+See also [Interlaced Plot in Orlando Furioso](164-INTERLACED-PLOT-IN-ORLANDO-FURIOSO.md).
+
+See also [Spectatorship in Six Characters in Search of an Author](165-SPECTATORSHIP-IN-SIX-CHARACTERS.md).
