@@ -21,3 +21,5 @@ Find who presides and the kind of story requested. Then compare that request wit
 ## Locate the tale in its sequence
 
 A story excerpt can demonstrate a plot or narrative technique. The full collection makes it possible to compare how one telling follows another and how the group responds. Identify the day and position of a tale before using it to describe the program of the collection. The narrative frame can illuminate variety as well as similarities among the tales. [@r35DecameronWeb]
+
+See also [Dioneo’s Exception in the Decameron](DIONEOS-EXCEPTION-IN-THE-DECAMERON.md).
