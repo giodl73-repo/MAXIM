@@ -271,3 +271,5 @@ See also [Adult Education Evening Institutes](ADULT-EDUCATION-EVENING-INSTITUTES
 See also [Education systems and pathways](EDUCATION-SYSTEMS-AND-PATHWAYS.md).
 
 See also [Compulsory schooling](COMPULSORY-SCHOOLING.md).
+
+See also [School funding sources](SCHOOL-FUNDING-SOURCES.md).

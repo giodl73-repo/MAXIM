@@ -212,3 +212,5 @@ See also [Intercensal Population Estimates](16-INTERCENSAL-POPULATION-ESTIMATES.
 See also [Circular migration](CIRCULAR-MIGRATION.md).
 
 See also [International migration and temporary mobility](INTERNATIONAL-MIGRATION-AND-TEMPORARY-MOBILITY.md).
+
+See also [Reasons for internal migration](REASONS-FOR-INTERNAL-MIGRATION.md).
