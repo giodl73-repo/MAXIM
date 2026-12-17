@@ -37,3 +37,5 @@ Imagine that residents can post a letter locally at the same basic rate as elsew
 Service networks may combine local collection with centralized sorting and contracted transport. The operational arrangement explains how the service is delivered. The applicable universal-service rules establish what service must be available to customers. [@r3UpuConvention, article 3]
 
 See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md) for the distinction between responsibility for a public service and its delivery.
+
+See also [Postal Money Orders and Remittances](POSTAL-MONEY-ORDERS-AND-REMITTANCES.md).
