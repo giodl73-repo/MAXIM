@@ -11,3 +11,5 @@ The cooperative still needs to manage loan losses, liquidity and operating costs
 ## See also
 
 - [economics](00-OVERVIEW.md)
+
+See also [Retail Cooperative Purchasing](RETAIL-COOPERATIVE-PURCHASING.md).
