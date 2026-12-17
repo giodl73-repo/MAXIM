@@ -53,3 +53,5 @@ See also [information literacy](09-INFORMATION-LITERACY.md) and [cataloging and 
 - Identify how the bibliography selected its entries.
 - Confirm the source record and version before keeping a match.
 - Save a locator that gets the reader to the evidence itself.
+
+See also [National Bibliographies](16-NATIONAL-BIBLIOGRAPHIES.md).
