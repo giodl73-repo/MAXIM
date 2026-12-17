@@ -622,3 +622,5 @@ See also [CHamoru in Public Signage](CHAMORU-IN-PUBLIC-SIGNAGE.md).
 See also [Clause-Final Particles in Conversational Japanese](CLAUSE-FINAL-PARTICLES-IN-CONVERSATIONAL-JAPANESE.md).
 
 See also [Brazilian Portuguese Regional Address Forms](BRAZILIAN-PORTUGUESE-REGIONAL-ADDRESS-FORMS.md).
+
+See also [Cherokee Syllabary Newspaper Printing](CHEROKEE-SYLLABARY-NEWSPAPER-PRINTING.md).
