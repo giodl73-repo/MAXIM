@@ -11,3 +11,5 @@ Philosophers propose different roles for collective acceptance, recurring practi
 ## See also
 
 - [Social kinds and classification](61-SOCIAL-KINDS-CLASSIFICATION.md)
+
+See also [The Social Constitution of Money](SOCIAL-CONSTITUTION-OF-MONEY.md).
