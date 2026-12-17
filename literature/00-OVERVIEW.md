@@ -681,3 +681,5 @@ See also [Pindar and the Victory Ode](177-PINDAR-AND-THE-VICTORY-ODE.md).
 See also [Thucydides and the Plague Narrative](178-THUCYDIDES-AND-THE-PLAGUE-NARRATIVE.md).
 
 See also [Unreliable Correspondents in Epistolary Fiction](UNRELIABLE-CORRESPONDENTS-IN-EPISTOLARY-FICTION.md).
+
+See also [Love and Writing in Astrophil and Stella](LOVE-AND-WRITING-IN-ASTROPHIL-AND-STELLA.md).
