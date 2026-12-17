@@ -264,3 +264,5 @@ TETRAPODA (4-limbed descendants of Sarcopterygii):
 See also [Fish Otoliths and Age Interpretation](10-FISH-OTOLITHS-AND-AGE-INTERPRETATION.md).
 
 See also [Bird Molt and Plumage Sequence](BIRD-MOLT-AND-PLUMAGE-SEQUENCE.md).
+
+See also [Mammalian Dentition and Diet](MAMMALIAN-DENTITION-AND-DIET.md).

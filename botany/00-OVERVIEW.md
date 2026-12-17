@@ -224,3 +224,5 @@ See also [Fleshy Fruit Dispersal Syndromes](10-FLESHY-FRUIT-DISPERSAL-SYNDROMES.
 See also [Seed Dormancy and Seasonal Cues](SEED-DORMANCY-AND-SEASONAL-CUES.md).
 
 See also [Stomatal Density and Index](STOMATAL-DENSITY-AND-INDEX.md).
+
+See also [Clonal Plant Growth and Spatial Spread](CLONAL-PLANT-GROWTH-AND-SPATIAL-SPREAD.md).
