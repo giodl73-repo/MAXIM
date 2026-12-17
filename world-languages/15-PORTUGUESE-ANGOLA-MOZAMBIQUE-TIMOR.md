@@ -52,3 +52,5 @@ See also the [Portuguese overview](03-PORTUGUESE.md).
 - Give the country, year, question, and denominator for a statistic.
 - Compare home use, first learning, and literacy separately.
 - Use a constitution or policy text for institutional status.
+
+See also [Tetum in Timorese Civic Education](130-TETUM-IN-TIMORESE-CIVIC-EDUCATION.md).
