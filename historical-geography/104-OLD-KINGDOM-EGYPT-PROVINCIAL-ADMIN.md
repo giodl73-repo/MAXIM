@@ -21,3 +21,5 @@ Compare the account of expeditions with the letter. The former selects episodes 
 ## Establish what one career can show
 
 The tomb records a particular official and moment in the late Old Kingdom. Compare its titles, location, and genre with other sources before treating its picture of administration as representative of every province. A public account designed to commemorate accomplishment will preserve different details from a day-to-day administrative record. [@r35Harkhuf]
+
+See also [Tarkhan Cemetery and Early Dynastic Egypt](TARKHAN-CEMETERY-AND-EARLY-DYNASTIC-EGYPT.md).

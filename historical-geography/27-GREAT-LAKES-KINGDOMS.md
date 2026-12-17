@@ -51,3 +51,5 @@ See also [African kingdoms and trade](13-AFRICA-KINGDOMS.md).
 - Put each court and settlement in its lake and river setting.
 - Give each claim about authority a time period.
 - Compare material, linguistic, and oral evidence before extending a claim beyond a single site.
+
+See also [Dunga Beach and Lake Victoria Fish Markets](DUNGA-BEACH-AND-LAKE-VICTORIA-FISH-MARKETS.md).
