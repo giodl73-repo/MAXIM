@@ -430,3 +430,7 @@ competencies are historically specific. You cannot see a painting the way its or
 audience did — you can only approximate.
 
 See also [Woodblock Printmaking](12-WOODBLOCK-PRINTMAKING.md).
+
+See also [Ethiopian Panel Painting and Devotional Use](31-ETHIOPIAN-PANEL-PAINTING.md).
+
+See also [Lithographic Posters and Color Registration](32-LITHOGRAPHIC-POSTERS-COLOR-REGISTRATION.md).

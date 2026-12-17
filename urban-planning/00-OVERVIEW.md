@@ -588,3 +588,5 @@ The boulevards had multiple functions: military (troop movement, cannot be barri
 [Environmental Justice Mapping and Cumulative Burdens](11-ENVIRONMENTAL-JUSTICE-MAPPING-CUMULATIVE-BURDENS.md) explains how screening maps combine pollution and vulnerability indicators.
 
 See also [Land Value Capture and Transit Finance](12-LAND-VALUE-CAPTURE-TRANSIT.md).
+
+See also [Cemetery Landscape Design](13-CEMETERY-LANDSCAPE-DESIGN.md).
