@@ -88,3 +88,5 @@ All 100 slots from 101 through 200 match the working catalog and their commissio
 ## Batch 03 commissioning
 
 - **Reader Path Editor.** Slot 203 substantially overlaps [Persistence and Temporal Parts](../../../philosophy/47-PERSISTENCE-TEMPORAL-PARTS.md), which already explains persistence through change by contrasting endurance and perdurance. The slot now covers [Word Types and Tokens](../../../philosophy/WORD-TYPES-AND-TOKENS.md) in the same Dewey division. The article starts from an example of counting repeated words and uses it to explain competing accounts of what the occurrences share.
+
+- **Reader Path Editor.** Slot 215 duplicated the existing article on divine hiddenness. It now examines petitionary prayer and providence within division 210, with a link from the entry on divine names in Aquinas. Slot 216 treats the separate question of whether foreknowledge rules out alternative action.

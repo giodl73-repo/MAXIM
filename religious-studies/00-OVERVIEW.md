@@ -538,3 +538,5 @@ See also [Conversion Narratives as Evidence](144-CONVERSION-NARRATIVES-AS-EVIDEN
 See also [Divine Names and Analogy in Aquinas](145-DIVINE-NAMES-AND-ANALOGY-IN-AQUINAS.md).
 
 See also [Historical Settings in the Book of Isaiah](146-HISTORICAL-SETTINGS-IN-ISAIAH.md).
+
+See also [Divine Foreknowledge and Freedom](DIVINE-FOREKNOWLEDGE-AND-FREEDOM.md).

@@ -11,3 +11,5 @@ Medieval accounts of analogy differed in how they understood related uses of wor
 ## See also
 
 - [Philosophy of Religion](05-PHILOSOPHY-RELIGION.md)
+
+See also [Petitionary Prayer and Providence](PETITIONARY-PRAYER-AND-PROVIDENCE.md).
