@@ -234,3 +234,5 @@ See also [Screening and diagnostic follow-up](SCREENING-AND-DIAGNOSTIC-FOLLOW-UP
 See also [Primary care](PRIMARY-CARE.md).
 
 See also [Health system financing](HEALTH-SYSTEM-FINANCING.md).
+
+See also [Community health workers in Brazil's Family Health Strategy](COMMUNITY-HEALTH-WORKERS-IN-BRAZILS-FAMILY-HEALTH-STRATEGY.md).

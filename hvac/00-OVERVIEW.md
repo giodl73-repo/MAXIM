@@ -256,3 +256,5 @@ AIR DISTRIBUTION
 **Heat pump in winter**: Heat pumps move heat from outdoor air even when it's cold. Air at -10°F still contains substantial thermal energy — absolute zero is -459°F. Modern cold-climate models are rated to -22°F. The physics is counterintuitive but solid.
 
 **Sensible vs. latent**: "It's not the heat, it's the humidity" is about latent load. An AC unit that's too large cools the air (sensible) before it has time to dehumidify (latent) — the space feels cool but clammy. Right-sizing prevents this.
+
+See also [Heat pump capacity in cold weather](HEAT-PUMP-CAPACITY-IN-COLD-WEATHER.md).

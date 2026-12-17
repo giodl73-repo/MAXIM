@@ -210,3 +210,5 @@ See also [Orchard Pollination Planning](ORCHARD-POLLINATION-PLANNING.md).
 See also [Farming systems](FARMING-SYSTEMS.md).
 
 See also [Crop rotation and pest cycles](CROP-ROTATION-AND-PEST-CYCLES.md).
+
+See also [Nutrient flows in integrated crop-livestock farming](NUTRIENT-FLOWS-IN-INTEGRATED-CROP-LIVESTOCK-FARMING.md).
