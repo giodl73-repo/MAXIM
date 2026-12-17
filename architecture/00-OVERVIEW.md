@@ -402,3 +402,7 @@ See also [Industrial Landscape Reuse at Duisburg-Nord](12-DUISBURG-NORD-INDUSTRI
 See also [Roof Drainage Inspection](20-ROOF-DRAINAGE-INSPECTION.md).
 
 See also [Window Flashing and Water Paths](WINDOW-FLASHING-AND-WATER-PATHS.md).
+
+See also [Paris Oasis Schoolyards as Designed Landscapes](PARIS-OASIS-SCHOOLYARD-LANDSCAPES.md).
+
+See also [Timber Townhouses in Old Rauma](TIMBER-TOWNHOUSES-IN-OLD-RAUMA.md).
