@@ -146,3 +146,5 @@ See also [Early Korean Protestant Bible Publishing](EARLY-KOREAN-PROTESTANT-BIBL
 See also [Grace and Free Will in Augustine](GRACE-AND-FREE-WILL-IN-AUGUSTINE.md).
 
 See also [Examination of Conscience in Ignatian Practice](EXAMINATION-OF-CONSCIENCE-IN-IGNATIAN-PRACTICE.md).
+
+See also [Parables in the Gospel of Luke](PARABLES-IN-THE-GOSPEL-OF-LUKE.md).
