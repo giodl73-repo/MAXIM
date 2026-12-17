@@ -550,3 +550,5 @@ See also [Religious authority](RELIGIOUS-AUTHORITY.md).
 See also [Country and songlines in Aboriginal Australian traditions](COUNTRY-AND-SONGLINES.md).
 
 See also [Māori religious traditions](MAORI-RELIGIOUS-TRADITIONS.md).
+
+See also [Religious ritual](RELIGIOUS-RITUAL.md).
