@@ -37,6 +37,18 @@ class SearchBuildTests(unittest.TestCase):
             result = module.entries_from_docs([{"location": url, "title": "Prêt", "text": "Guide"}], site)
             self.assertEqual(result[0]["url"], url)
 
+    def test_three_digit_guide_number(self):
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            route = "historical-geography/100-CHRONOLOGY/"
+            page = site / route / "index.html"
+            page.parent.mkdir(parents=True)
+            page.write_text("guide", encoding="utf-8")
+            result = module.entries_from_docs(
+                [{"location": route, "title": "Chronology", "text": "Guide"}], site
+            )
+            self.assertEqual([entry["url"] for entry in result], [route])
+
 
 if __name__ == "__main__":
     unittest.main()

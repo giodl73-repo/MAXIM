@@ -50,7 +50,10 @@ class GuideDirectoryTests(unittest.TestCase):
         linked = []
         for page in pages:
             module = files.get_file_from_path(f"guides/{page}")
-            linked.extend(re.findall(r"\]\(\.\./([^)]+\.md)\)", module.content_string))
+            module_links = re.findall(r"\]\(\.\./([^)]+\.md)\)", module.content_string)
+            numbers = [int(Path(link).stem.split("-", 1)[0]) for link in module_links]
+            self.assertEqual(numbers, sorted(numbers), page)
+            linked.extend(module_links)
         self.assertEqual(len(linked), len(set(linked)))
         missing = expected - set(linked)
         unexpected = set(linked) - expected
