@@ -558,3 +558,9 @@ See also [Haitian Creole Orthography and Education](85-HAITIAN-CREOLE-ORTHOGRAPH
 See also [Mapudungun Orthographic Standards](90-MAPUDUNGUN-ORTHOGRAPHIC-STANDARDS.md).
 
 See also [Cebuano in the Visayas and Mindanao](91-CEBUANO-VISAYAS-MINDANAO.md).
+
+See also [Nigerian English in Broadcast Speech](92-NIGERIAN-ENGLISH-BROADCASTS.md).
+
+See also [Bokmål and Nynorsk in Norwegian Public Institutions](93-BOKMAL-NYNORSK-PUBLIC.md).
+
+See also [Louisiana French across Generations](94-LOUISIANA-FRENCH-GENERATIONS.md).
