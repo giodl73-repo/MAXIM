@@ -1,0 +1,23 @@
+---
+maxim_schema: maxim.frontmatter.v1
+id: maxim:historical-geography:irish-land-question-nineteenth-century
+kind: guide
+module: historical-geography
+section: historical-geography
+title: "The Nineteenth-Century Irish Land Question"
+status: in-review
+source_custody: partial
+current_path: historical-geography/124-IRISH-LAND-QUESTION-NINETEENTH-CENTURY.md
+canonical_path: historical-geography/124-IRISH-LAND-QUESTION-NINETEENTH-CENTURY.md
+---
+# 124 — The Nineteenth-Century Irish Land Question
+
+The Irish land question concerned relations among landlords, tenants, and the institutions that set or enforced their rights. In the nineteenth century, tenant campaigns and legislation dealt with rent, security of tenure, and the sale or transfer of tenant interests. The Land Acts of 1870 and 1881 are points in a longer sequence of conflict and reform. [@r35IrishLand] [@r35Irish1870]
+
+## Separate the issues in a tenancy
+
+When reading an account of the land struggle, identify whether a demand concerns the level of rent, protection from eviction while complying with terms, or the ability to sell a tenant interest. The demands were related, but a change in one did not automatically settle the others. Compare the 1870 legislation with Parliament’s account of the 1881 changes to see which institutions or rights each addressed. [@r35IrishLand] [@r35Irish1870]
+
+## Follow implementation
+
+An act states rules and establishes remedies or offices. To find what happened on one estate, compare tenancy or court records with the date the relevant provisions took effect. This keeps the history of political reform connected to the circumstances in which tenants and landlords used it. [@r35IrishLand]
