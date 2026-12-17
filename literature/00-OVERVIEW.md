@@ -663,3 +663,7 @@ See also [Social Observation in Effi Briest](166-EFFI-BRIEST-AND-SOCIAL-OBSERVAT
 See also [Courtly Judgment in Chrétien de Troyes](167-CHRETIEN-DE-TROYES-AND-COURTLY-NARRATIVE.md).
 
 See also [Oral Telling in Patrick Chamoiseau's Texaco](169-ORAL-TELLING-IN-CHAMOISEAUS-TEXACO.md).
+
+See also [Comic Persuasion in Machiavelli's Mandragola](170-COMIC-PERSUASION-IN-MANDRAGOLA.md).
+
+See also [Family Idioms in Natalia Ginzburg's Family Lexicon](171-FAMILY-IDIOMS-IN-NATALIA-GINZBURG.md).
