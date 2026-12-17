@@ -533,3 +533,13 @@ See also [Dialogue in Their Eyes Were Watching God](102-THEIR-EYES-WERE-WATCHING
 See also [Medieval English Dream Visions](103-MEDIEVAL-ENGLISH-DREAM-VISIONS.md).
 
 See also [Provincial Institutions in Middlemarch](104-MIDDLEMARCH-PROVINCIAL-INSTITUTIONS.md).
+
+See also [Middle High German Heroic Verse](105-MIDDLE-HIGH-GERMAN-HEROIC-VERSE.md).
+
+See also [The Study Scenes in Goethe’s Faust](106-FAUST-STUDY-SCENES.md).
+
+See also [French Classical Tragedy and the Stage](107-FRENCH-CLASSICAL-TRAGEDY-STAGE.md).
+
+See also [Historical Digression in Les Misérables](108-LES-MISERABLES-HISTORICAL-DIGRESSION.md).
+
+See also [Italian Renaissance Pastoral Drama](109-ITALIAN-RENAISSANCE-PASTORAL-DRAMA.md).
