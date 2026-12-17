@@ -11,3 +11,5 @@ Other divisions change the correspondence again. Greek Psalm 113 combines materi
 ## See also
 
 - [The Greek Torah and the Letter of Aristeas](77-GREEK-TORAH-LETTER-OF-ARISTEAS.md)
+
+See also [The Psalms as a Collected Book](PSALMS-AS-A-COLLECTED-BOOK.md).
