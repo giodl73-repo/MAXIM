@@ -230,3 +230,5 @@ See also [Community Mental Health Outreach](15-COMMUNITY-MENTAL-HEALTH-OUTREACH.
 See also [Harm Reduction Service Delivery](HARM-REDUCTION-SERVICE-DELIVERY.md).
 
 See also [Screening and diagnostic follow-up](SCREENING-AND-DIAGNOSTIC-FOLLOW-UP.md).
+
+See also [Primary care](PRIMARY-CARE.md).

@@ -206,3 +206,5 @@ See also [Crop Rotations and Nutrient Accounting](18-CROP-ROTATIONS-AND-NUTRIENT
 See also [Seed Storage Moisture and Viability](SEED-STORAGE-MOISTURE-AND-VIABILITY.md).
 
 See also [Orchard Pollination Planning](ORCHARD-POLLINATION-PLANNING.md).
+
+See also [Farming systems](FARMING-SYSTEMS.md).

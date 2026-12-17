@@ -474,3 +474,5 @@ Austenitic stainless steel (18Cr-8Ni) has FCC structure even at room T; plain ca
 **Grain boundary = strongest path OR weakest path depending on conditions**:
 At low T, grain boundaries block dislocation motion → polycrystalline stronger than single crystal (Hall-Petch).
 At high T (T/T_m > 0.5), grain boundary diffusion and sliding → grain boundaries are the failure sites (creep, hot cracking).
+
+See also [Material selection](MATERIAL-SELECTION.md).
