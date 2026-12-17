@@ -331,3 +331,5 @@ works for sexually reproducing organisms but fails for bacteria, asexual eukaryo
 and plants where hybridization is common. ~26 competing species concepts exist; this
 is not a crisis, it is a reflection that "species" is a human category imposed on a
 continuum.
+
+See also [Reaction Norms and Phenotypic Plasticity](10-REACTION-NORMS-PLASTICITY.md).

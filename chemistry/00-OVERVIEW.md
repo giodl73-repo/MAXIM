@@ -233,3 +233,5 @@ different computational cultures. `chemistry/10` = molecular electronic structur
 solids (plane waves, k-points, band structure). ML-for-chemistry (interatomic
 potentials, generative models) is referenced in `10` but the ML theory lives in
 `machine-learning-theory/`.
+
+See also [Chemical Activity in Nonideal Solutions](12-CHEMICAL-ACTIVITY-SOLUTIONS.md).
