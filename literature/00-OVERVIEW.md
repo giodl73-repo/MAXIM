@@ -523,3 +523,13 @@ See also [Attic Comedy and Civic Address](121-ATTIC-COMEDY-CIVIC-ADDRESS.md).
 See also [Yusuf Idris and Arabic Short Fiction in Periodicals](122-YUSUF-IDRIS-ARABIC-LITERARY-JOURNALS.md).
 
 See also [Anlo Ewe Funeral Dirges and Poetic Address](123-ANLO-EWE-DIRGES-POETIC-ADDRESS.md).
+
+See also [Literary Magazines in Exile](100-LITERARY-MAGAZINES-IN-EXILE.md).
+
+See also [Small-Press Publishing in the Harlem Renaissance](101-HARLEM-RENAISSANCE-SMALL-PRESSES.md).
+
+See also [Dialogue in Their Eyes Were Watching God](102-THEIR-EYES-WERE-WATCHING-GOD-DIALOGUE.md).
+
+See also [Medieval English Dream Visions](103-MEDIEVAL-ENGLISH-DREAM-VISIONS.md).
+
+See also [Provincial Institutions in Middlemarch](104-MIDDLEMARCH-PROVINCIAL-INSTITUTIONS.md).
