@@ -632,3 +632,7 @@ See also [K’iche’ in Bilingual Municipal Communication](KICHE-IN-BILINGUAL-M
 See also [Rotuman Word Forms and Phrase Position](ROTUMAN-WORD-FORMS-AND-PHRASE-POSITION.md).
 
 See also [English as a lingua franca](ENGLISH-AS-A-LINGUA-FRANCA.md).
+
+See also [Syllabaries](SYLLABARIES.md).
+
+See also [Modern Standard Arabic](MODERN-STANDARD-ARABIC.md).

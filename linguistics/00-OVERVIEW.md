@@ -441,3 +441,7 @@ See also [Language relatedness](LANGUAGE-RELATEDNESS.md).
 See also [Alphabetic writing](ALPHABETIC-WRITING.md).
 
 See also [Articulation of speech](ARTICULATION-OF-SPEECH.md).
+
+See also [The comparative method in linguistics](THE-COMPARATIVE-METHOD-IN-LINGUISTICS.md).
+
+See also [Phonemes and allophones](PHONEMES-AND-ALLOPHONES.md).
