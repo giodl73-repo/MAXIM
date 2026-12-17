@@ -705,3 +705,5 @@ See also [Gwendolyn Brooks and Neighborhood Speech](GWENDOLYN-BROOKS-AND-NEIGHBO
 See also [Restoration Comedy and Marriage Settlements](RESTORATION-COMEDY-AND-MARRIAGE-SETTLEMENTS.md).
 
 See also [Molière and the Stage Household](MOLIERE-AND-THE-STAGE-HOUSEHOLD.md).
+
+See also [Petrarch’s Canzoniere and Sequence](PETRARCHS-CANZONIERE-AND-SEQUENCE.md).
