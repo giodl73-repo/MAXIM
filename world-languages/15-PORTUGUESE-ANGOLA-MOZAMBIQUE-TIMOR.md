@@ -54,3 +54,5 @@ See also the [Portuguese overview](03-PORTUGUESE.md).
 - Use a constitution or policy text for institutional status.
 
 See also [Tetum in Timorese Civic Education](130-TETUM-IN-TIMORESE-CIVIC-EDUCATION.md).
+
+See also [The Portuguese Spelling Agreement in Editorial Practice](PORTUGUESE-SPELLING-AGREEMENT-IN-EDITING.md).

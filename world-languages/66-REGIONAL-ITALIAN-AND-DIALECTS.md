@@ -27,3 +27,5 @@ See also [the world languages overview](00-OVERVIEW.md) and [sociolinguistics](.
 See also [Sicilian Oral Registers and Writing](76-SICILIAN-ORAL-REGISTERS-WRITING.md).
 
 See also [Sardinian Standardization and Schooling](86-SARDINIAN-STANDARDIZATION-SCHOOLING.md).
+
+See also [Neapolitan in the Text of ’O Sole Mio](NEAPOLITAN-IN-O-SOLE-MIO.md).
