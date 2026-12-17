@@ -49,3 +49,5 @@ See also [ancient Greek philosophy](../philosophers-thinkers/01-ANCIENT-GREEK.md
 - Write out the premise linking harm to sensation.
 - Ask whose harm is at issue and when it is said to occur.
 - Check whether an objection disputes that premise or changes the subject.
+
+See also [Honey and Wormwood in Lucretius](../literature/HONEY-AND-WORMWOOD-IN-LUCRETIUS.md).
