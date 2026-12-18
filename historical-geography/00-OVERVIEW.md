@@ -604,3 +604,5 @@ See also [The Strait of Gibraltar and nearby port cities](221-STRAIT-OF-GIBRALTA
 See also [The 1848 revolutions in Vienna](222-1848-REVOLUTIONS-IN-VIENNA.md).
 
 See also [The transfer of power in the Dutch East Indies](223-TRANSFER-OF-POWER-IN-THE-DUTCH-EAST-INDIES.md).
+
+See also [The Tang dynasty](THE-TANG-DYNASTY.md).
