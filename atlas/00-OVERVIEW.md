@@ -476,3 +476,5 @@ Eight topic plates are available. The outline below shows the planned
 - **River systems** → [hydrology/](../hydrology/00-OVERVIEW.md)
 - **Navigation** → [cartography/](../cartography/00-OVERVIEW.md)
 - **Survival baseline** → [read-this-first/](../read-this-first/00-OVERVIEW.md)
+
+See also [Continents and ocean basins](CONTINENTS-AND-OCEAN-BASINS.md).

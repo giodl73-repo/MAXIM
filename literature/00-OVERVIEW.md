@@ -769,3 +769,5 @@ See also [Night travel in Ibn Battuta’s Rihla](NIGHT-TRAVEL-IN-IBN-BATTUTAS-RI
 See also [Naming the garden in Dream of the Red Chamber](NAMING-THE-GARDEN-IN-DREAM-OF-THE-RED-CHAMBER.md).
 
 See also [The frame of Mary Shelley’s The Last Man](THE-FRAME-OF-MARY-SHELLEYS-THE-LAST-MAN.md).
+
+See also [The publication of Joyce’s Dubliners](THE-PUBLICATION-OF-JOYCES-DUBLINERS.md).
