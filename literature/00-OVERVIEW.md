@@ -859,3 +859,5 @@ See also [The historical novel](THE-HISTORICAL-NOVEL.md).
 See also [The French Enlightenment philosophical tale](THE-FRENCH-ENLIGHTENMENT-PHILOSOPHICAL-TALE.md).
 
 See also [Malhun poetry in Morocco](MALHUN-POETRY-IN-MOROCCO.md).
+
+See also [Malay literary autobiography and Hikayat Abdullah](MALAY-LITERARY-AUTOBIOGRAPHY-AND-HIKAYAT-ABDULLAH.md).
