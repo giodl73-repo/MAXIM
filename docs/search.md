@@ -107,3 +107,12 @@ Software is MIT under `LICENSE.md`; guides and generated corpus/index text
 remain CC BY-NC 4.0. Source and compiled WASM downloads are available in the UI.
 Crate packaging excludes guide content. Do not publish a content-bearing index
 under the software license.
+
+## BICK crate role
+
+The maxim-search package owns the maxim-index CLI and the browser WASM entry
+point. Its binary role reflects those entry points. BICK reports the
+colocated library as an advisory because no other workspace package consumes
+it. At base c47dc46f3, BICK enforcement passed after the role declaration.
+Seven locked tests, strict all-feature Clippy, formatting, and the locked
+wasm32 build check also passed.
