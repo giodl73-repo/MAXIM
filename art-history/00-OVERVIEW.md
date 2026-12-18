@@ -500,3 +500,5 @@ See also [Public sculpture](59-PUBLIC-SCULPTURE.md).
 See also [Printmaking](60-PRINTMAKING.md).
 
 See also [Arts and Crafts design](61-ARTS-AND-CRAFTS-DESIGN.md).
+
+See also [Art patronage and commissions](ART-PATRONAGE-AND-COMMISSIONS.md).
