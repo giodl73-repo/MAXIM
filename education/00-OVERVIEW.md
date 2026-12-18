@@ -297,3 +297,5 @@ See also [Inclusive education](INCLUSIVE-EDUCATION.md).
 See also [Literacy and schooling](LITERACY-AND-SCHOOLING.md).
 
 See also [Curriculum in policy and practice](CURRICULUM-IN-POLICY-AND-PRACTICE.md).
+
+See also [Evidence and inference in educational assessment](EVIDENCE-AND-INFERENCE-IN-EDUCATIONAL-ASSESSMENT.md).
