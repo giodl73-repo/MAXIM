@@ -93,3 +93,5 @@ See also [Vajrayāna Buddhism](176-VAJRAYANA-BUDDHISM.md).
 - [The Pāli Canon](174-THE-PALI-CANON.md)
 
 See also [Bodhisattvas in Mahayana](163-BODHISATTVAS-IN-MAHAYANA.md).
+
+See also [The Deer Park sermon in Buddhist collections](DEER-PARK-SERMON-IN-BUDDHIST-COLLECTIONS.md).

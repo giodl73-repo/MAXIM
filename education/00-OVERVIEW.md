@@ -291,3 +291,5 @@ See also [Special education](41-SPECIAL-EDUCATION.md).
 See also [Educational acceleration](42-EDUCATIONAL-ACCELERATION.md).
 
 See also [School accountability](43-SCHOOL-ACCOUNTABILITY.md).
+
+See also [Inclusive education](INCLUSIVE-EDUCATION.md).
