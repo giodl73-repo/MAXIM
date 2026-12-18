@@ -63,3 +63,5 @@ See also [Loanword Adaptation and Sound Systems](14-LOANWORD-SOUND-ADAPTATION.md
 See also [Code-Switching and Conversational Footing](16-CODE-SWITCHING-CONVERSATIONAL-FOOTING.md).
 
 See also [Receptive multilingualism](RECEPTIVE-MULTILINGUALISM.md).
+
+See also [Language shift](LANGUAGE-SHIFT.md).
