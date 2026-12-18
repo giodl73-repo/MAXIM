@@ -212,3 +212,5 @@ See also [Farming systems](20-FARMING-SYSTEMS.md).
 See also [Crop rotation and pest cycles](19-CROP-ROTATION-AND-PEST-CYCLES.md).
 
 See also [Nutrient flows in integrated crop-livestock farming](21-NUTRIENT-FLOWS-IN-INTEGRATED-CROP-LIVESTOCK-FARMING.md).
+
+See also [Soil conservation](22-SOIL-CONSERVATION.md).

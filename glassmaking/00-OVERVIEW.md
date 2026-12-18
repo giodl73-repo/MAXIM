@@ -262,3 +262,5 @@ Float glass as it comes off the line is annealed flat glass — the highest-risk
 | Why can glass carry the internet? | Low-loss silica, total internal reflection, doped cores, DWDM | `07-OPTICAL-FIBER` |
 | How did process history change access? | Core-forming -> blowing -> automation -> float | `08-HISTORICAL-GLASSMAKING` |
 | When is glass an art medium rather than commodity material? | Color, light, craft process, and architectural setting | `09-ART-GLASS` / `10-GLASS-TRADES` |
+
+See also [Glass annealing](11-GLASS-ANNEALING.md).

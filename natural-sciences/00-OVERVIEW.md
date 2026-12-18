@@ -339,3 +339,5 @@ CO₂ forcing changes the distribution, not individual events — but shifts the
 See also [Thermodynamic equilibrium](19-THERMODYNAMIC-EQUILIBRIUM.md).
 
 See also [Quantum measurement](20-QUANTUM-MEASUREMENT.md).
+
+See also [The hydrogen spectrum and atomic energy levels](21-HYDROGEN-SPECTRUM-AND-ATOMIC-ENERGY-LEVELS.md).
