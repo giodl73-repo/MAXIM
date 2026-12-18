@@ -423,3 +423,5 @@ The Theatre of the Absurd (Esslin's label) depicts a world without inherent mean
 
 **Harold Pinter is not just "pause-oriented"**
 Pinter's famous pauses and silences are a technique, not the substance. His plays are about menace, power, and the way language is used to dominate and exclude. The Birthday Party (1958), The Homecoming (1965) are political dramas of power and humiliation in which the pauses are the moments where power shifts.
+
+See also [Brecht’s 1949 Berlin staging of Mother Courage](BRECHTS-1949-BERLIN-STAGING-OF-MOTHER-COURAGE.md).
