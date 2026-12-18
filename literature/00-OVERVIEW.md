@@ -775,3 +775,15 @@ See also [The publication of Joyce’s Dubliners](192-THE-PUBLICATION-OF-JOYCES-
 See also [Mexican literature](210-MEXICAN-LITERATURE.md).
 
 See also [Modern Persian fiction](211-MODERN-PERSIAN-FICTION.md).
+
+See also [Modern Japanese fiction](212-MODERN-JAPANESE-FICTION.md).
+
+See also [Pastoral literature](213-PASTORAL-LITERATURE.md).
+
+See also [Argentine literature](214-ARGENTINE-LITERATURE.md).
+
+See also [Ottoman prose literature](215-OTTOMAN-PROSE-LITERATURE.md).
+
+See also [Korean modern literature](216-KOREAN-MODERN-LITERATURE.md).
+
+See also [Satire](217-SATIRE.md).
