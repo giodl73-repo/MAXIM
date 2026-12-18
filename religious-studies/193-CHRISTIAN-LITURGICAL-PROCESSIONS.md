@@ -1,0 +1,16 @@
+# Christian liturgical processions
+
+A Christian procession makes movement part of worship. Its route, the things participants carry, and the transition at its destination give the movement a place in a particular rite. The Latin Catholic Corpus Christi procession and the Orthodox Church in America's Paschal procession illustrate different uses of this form. [@vatican-popular-piety-wave2; @oca-pascha-procession-wave2]
+
+## Corpus Christi
+
+In the Latin Catholic observance of Corpus Christi, the consecrated host is taken out from the church in procession. A minister carries it for veneration and the faithful accompany it. The Vatican's directory describes a public profession of faith in the Eucharist, with prayers and hymns suited to the procession. The route extends the act of worship into the surrounding community. [@vatican-popular-piety-wave2]
+
+## Pascha
+
+In the Paschal service described by the Orthodox Church in America, clergy and people go around the church carrying candles and singing. They gather at the doors for the proclamation of the resurrection and enter for the continuation of the service. The circuit leads back to the church threshold, where the movement from outside to inside gives form to the opening of the feast. [@oca-pascha-procession-wave2]
+
+## See also
+
+- [104 — The Lectionary and the Church Year](104-LECTIONARY-CHURCH-YEAR.md)
+- [Religious ritual](159-RELIGIOUS-RITUAL.md)
