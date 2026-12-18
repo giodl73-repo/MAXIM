@@ -12,3 +12,5 @@ A school assessment might ask when a room is occupied, what activities take plac
 
 - [Public health](00-OVERVIEW.md)
 - [School health services](SCHOOL-HEALTH-SERVICES.md)
+
+See also [Occupational health](OCCUPATIONAL-HEALTH.md).

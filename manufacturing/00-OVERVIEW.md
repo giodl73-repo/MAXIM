@@ -313,3 +313,5 @@ See also [Casting Porosity and Quality Inspection](10-CASTING-POROSITY-AND-INSPE
 See also [Dimensional Inspection in Small-Batch Production](DIMENSIONAL-INSPECTION-IN-SMALL-BATCH-PRODUCTION.md).
 
 See also [Injection molding](11-INJECTION-MOLDING.md).
+
+See also [Production planning](PRODUCTION-PLANNING.md).

@@ -227,3 +227,5 @@ See also [Agroforestry](AGROFORESTRY.md).
 See also [Control plots in seed variety verification](CONTROL-PLOTS-IN-SEED-VARIETY-VERIFICATION.md).
 
 See also [Agricultural extension](AGRICULTURAL-EXTENSION.md).
+
+See also [Urban agriculture](URBAN-AGRICULTURE.md).
