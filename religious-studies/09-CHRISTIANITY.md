@@ -150,3 +150,5 @@ See also [Examination of Conscience in Ignatian Practice](EXAMINATION-OF-CONSCIE
 See also [Parables in the Gospel of Luke](PARABLES-IN-THE-GOSPEL-OF-LUKE.md).
 
 See also [Presbyterian Autonomy in the Gold Coast](PRESBYTERIAN-AUTONOMY-IN-THE-GOLD-COAST.md).
+
+See also [The Nicene Creed at Nicaea and Constantinople](NICENE-CREED-AT-NICAEA-AND-CONSTANTINOPLE.md).
