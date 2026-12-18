@@ -238,3 +238,7 @@ See also [Opportunity cost](39-OPPORTUNITY-COST.md).
 See also [Automatic stabilizers](36-AUTOMATIC-STABILIZERS.md).
 
 See also [Market concentration](37-MARKET-CONCENTRATION.md).
+
+See also [Comparative advantage](42-COMPARATIVE-ADVANTAGE.md).
+
+See also [Market equilibrium](43-MARKET-EQUILIBRIUM.md).

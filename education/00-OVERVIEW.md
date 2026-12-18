@@ -279,3 +279,5 @@ See also [Higher education qualification levels](35-HIGHER-EDUCATION-QUALIFICATI
 See also [Noncredit workforce education at community colleges](36-NONCREDIT-WORKFORCE-EDUCATION-AT-COMMUNITY-COLLEGES.md).
 
 See also [Apprenticeship agreements](32-APPRENTICESHIP-AGREEMENTS.md).
+
+See also [Vocational education](38-VOCATIONAL-EDUCATION.md).
