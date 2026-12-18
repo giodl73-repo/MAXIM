@@ -487,3 +487,5 @@ See also [Morphological productivity](54-MORPHOLOGICAL-PRODUCTIVITY.md).
 See also [Areal linguistics](55-AREAL-LINGUISTICS.md).
 
 See also [Contact-induced grammatical change](56-CONTACT-INDUCED-GRAMMATICAL-CHANGE.md).
+
+See also [Etymological respelling in English](ETYMOLOGICAL-RESPELLING-IN-ENGLISH.md).

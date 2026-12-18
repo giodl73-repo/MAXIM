@@ -652,3 +652,5 @@ See also [National varieties of Standard German](139-NATIONAL-VARIETIES-OF-STAND
 See also [Francophone language institutions](140-FRANCOPHONE-LANGUAGE-INSTITUTIONS.md).
 
 See also [Hong Kong written Cantonese in public signage](141-HONG-KONG-WRITTEN-CANTONESE-PUBLIC-SIGNAGE.md).
+
+See also [Portuguese in multilingual Luxembourg](PORTUGUESE-IN-MULTILINGUAL-LUXEMBOURG.md).
