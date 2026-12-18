@@ -853,3 +853,5 @@ See also [The short story and unity of effect](THE-SHORT-STORY-AND-UNITY-OF-EFFE
 See also [Vernacular writing in medieval Europe](VERNACULAR-WRITING-IN-MEDIEVAL-EUROPE.md).
 
 See also [Modern Egyptian drama and Tawfiq al-Hakim](MODERN-EGYPTIAN-DRAMA-AND-TAWFIQ-AL-HAKIM.md).
+
+See also [The historical novel](THE-HISTORICAL-NOVEL.md).
