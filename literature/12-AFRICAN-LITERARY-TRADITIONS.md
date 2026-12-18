@@ -102,3 +102,5 @@ See also [West African Vernacular Print Traditions](30-WEST-AFRICAN-VERNACULAR-P
 - [Mozambican Fiction and the Postcolonial City](41-MOZAMBICAN-FICTION-POSTCOLONIAL-CITY.md)
 - [Senegalese Literature in French and Wolof](42-SENEGALESE-LITERATURE-FRENCH-WOLOF.md)
 - [Reading Things Fall Apart](43-THINGS-FALL-APART.md)
+
+See also [Nigerian literature across languages](NIGERIAN-LITERATURE-ACROSS-LANGUAGES.md).
