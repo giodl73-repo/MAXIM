@@ -460,3 +460,5 @@ direction/behavior of E. B is determined by B = k̂×E/c — it's not independen
 When someone says "vertically polarized wave" they mean E is vertical.
 
 See also [Wave impedance](WAVE-IMPEDANCE.md).
+
+See also [Blackbody radiation](BLACKBODY-RADIATION.md).

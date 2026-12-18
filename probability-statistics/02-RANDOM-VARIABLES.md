@@ -358,3 +358,5 @@ It is the exact distribution for counts in a Poisson process — events occurrin
 
 **"Higher moments always exist."**
 For distributions with heavy tails (Pareto with alpha <= 2, Student-t with nu <= 2, Cauchy), variance is infinite. For Cauchy, even the mean is undefined (the integral doesn't converge absolutely).
+
+See also [Expected hitting times](EXPECTED-HITTING-TIMES.md).

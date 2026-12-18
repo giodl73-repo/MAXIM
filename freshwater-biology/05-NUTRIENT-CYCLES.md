@@ -335,3 +335,5 @@ N incorporated into microbial biomass (immobilization) is temporarily retained b
 
 **Si limitation is underappreciated but significant.**
 Silicon limitation is real and can terminate diatom blooms prematurely, shifting communities toward non-siliceous algae (and potentially cyanobacteria). Reduced Si export from dammed rivers has restructured coastal phytoplankton communities in documented cases.
+
+See also [Nutrient spiraling in streams](NUTRIENT-SPIRALING-IN-STREAMS.md).

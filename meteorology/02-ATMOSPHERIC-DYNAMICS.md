@@ -270,3 +270,5 @@ DAYTIME:                    NIGHTTIME:
 **Rossby waves vs surface fronts** — Rossby waves are upper-level (300–500 mb) planetary-scale meanders. Surface fronts are boundaries between air masses driven by those upper-level waves. The surface frontal structure is largely "steered" by the upper-level flow.
 
 **Jet stream speed and temperature gradient** — The jet stream is fastest where the horizontal temperature gradient is strongest (e.g., strong polar front in winter). A weaker equator-to-pole temperature gradient (as with Arctic warming) means a weaker, more meandering jet — associated with more persistent Rossby wave patterns and "blocking" events.
+
+See also [Polar and subtropical jet streams](POLAR-AND-SUBTROPICAL-JET-STREAMS.md).
