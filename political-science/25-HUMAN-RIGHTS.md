@@ -14,3 +14,5 @@ The Human Rights Committee examines states parties' reports on implementation. U
 
 - [00 — Law Overview](../law/00-OVERVIEW.md)
 - [Constitutional conventions](22-CONSTITUTIONAL-CONVENTIONS.md)
+
+See also [Philosophy of human rights](../philosophy/PHILOSOPHY-OF-HUMAN-RIGHTS.md).

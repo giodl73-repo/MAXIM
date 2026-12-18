@@ -609,3 +609,5 @@ See also [Islamic philosophy](ISLAMIC-PHILOSOPHY.md).
 See also [African communitarian philosophy](AFRICAN-COMMUNITARIAN-PHILOSOPHY.md).
 
 See also [Pragmatism](PRAGMATISM.md).
+
+See also [Knowledge-first epistemology](KNOWLEDGE-FIRST-EPISTEMOLOGY.md).
