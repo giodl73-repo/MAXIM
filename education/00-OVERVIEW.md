@@ -285,3 +285,5 @@ See also [Vocational education](38-VOCATIONAL-EDUCATION.md).
 See also [Adult education](39-ADULT-EDUCATION.md).
 
 See also [Early childhood education](40-EARLY-CHILDHOOD-EDUCATION.md).
+
+See also [Special education](41-SPECIAL-EDUCATION.md).

@@ -244,3 +244,7 @@ See also [Comparative advantage](42-COMPARATIVE-ADVANTAGE.md).
 See also [Market equilibrium](43-MARKET-EQUILIBRIUM.md).
 
 See also [Price elasticity](44-PRICE-ELASTICITY.md).
+
+See also [Public goods](45-PUBLIC-GOODS.md).
+
+See also [Common-pool resources](46-COMMON-POOL-RESOURCES.md).

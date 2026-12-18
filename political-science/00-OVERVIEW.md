@@ -342,3 +342,7 @@ See also [Presidential government](19-PRESIDENTIAL-GOVERNMENT.md).
 See also [Constitutional conventions](22-CONSTITUTIONAL-CONVENTIONS.md).
 
 See also [Citizenship](23-CITIZENSHIP.md).
+
+See also [Civil liberties](24-CIVIL-LIBERTIES.md).
+
+See also [Human rights](25-HUMAN-RIGHTS.md).
