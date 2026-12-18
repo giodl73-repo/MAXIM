@@ -556,3 +556,9 @@ See also [Urban corridors](URBAN-CORRIDORS.md).
 See also [The Berlin Conference of 1884–1885](THE-BERLIN-CONFERENCE-OF-1884-1885.md).
 
 See also [Printing and examinations in Song China](PRINTING-AND-EXAMINATIONS-IN-SONG-CHINA.md).
+
+See also [The Erie Canal and New York’s hinterland](THE-ERIE-CANAL-AND-NEW-YORKS-HINTERLAND.md).
+
+See also [The Rhine–Meuse–Scheldt delta as a port region](THE-RHINE-MEUSE-SCHELDT-DELTA-AS-A-PORT-REGION.md).
+
+See also [Venetian trade with Alexandria](VENETIAN-TRADE-WITH-ALEXANDRIA.md).
