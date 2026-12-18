@@ -29,7 +29,7 @@ class GuideDirectoryTests(unittest.TestCase):
         self.assertIn("../guides/periodic-table.md", taxonomist)
         self.assertNotIn("../guides/culinary-history.md", taxonomist)
 
-    def test_every_published_numbered_guide_has_one_directory_link(self):
+    def test_every_published_guide_has_one_directory_link(self):
         root = Path(__file__).resolve().parents[1]
         config = load_config(config_file=str(root / ".mkdocs" / "mkdocs.yml"))
         files = get_files(config)
@@ -51,7 +51,8 @@ class GuideDirectoryTests(unittest.TestCase):
         for page in pages:
             module = files.get_file_from_path(f"guides/{page}")
             module_links = re.findall(r"\]\(\.\./([^)]+\.md)\)", module.content_string)
-            numbers = [int(Path(link).stem.split("-", 1)[0]) for link in module_links]
+            prefixes = [Path(link).stem.split("-", 1)[0] for link in module_links]
+            numbers = [int(prefix) for prefix in prefixes if prefix.isdecimal()]
             self.assertEqual(numbers, sorted(numbers), page)
             linked.extend(module_links)
         self.assertEqual(len(linked), len(set(linked)))

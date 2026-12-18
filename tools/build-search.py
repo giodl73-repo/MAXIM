@@ -1,7 +1,7 @@
 """Build MAXIM's search entries from the built site's authoritative MkDocs index.
 
 Run after mkdocs build, then feed entries.json to the native maxim-index binary.
-Only numbered, published guide pages are included, never hidden governance files.
+Only published guide pages are included, never hidden governance files.
 """
 import argparse
 import json
@@ -56,7 +56,7 @@ def main():
     source = args.site / "search/search_index.json"
     entries = entries_from_docs(json.loads(source.read_text(encoding="utf-8"))["docs"], args.site)
     if not entries:
-        raise ValueError("No published numbered guide entries found")
+        raise ValueError("No published guide entries found")
     destination = args.output or args.site / "explore/entries.json"
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(json.dumps(entries, ensure_ascii=False), encoding="utf-8")
