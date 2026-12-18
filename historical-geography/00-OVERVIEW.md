@@ -526,3 +526,7 @@ See also [Ancient Egypt’s kingdoms and intermediate periods](ANCIENT-EGYPTS-KI
 See also [Cities of the Indus civilization](CITIES-OF-THE-INDUS-CIVILIZATION.md).
 
 See also [Indigenous North American societies before European colonization](INDIGENOUS-NORTH-AMERICAN-SOCIETIES-BEFORE-EUROPEAN-COLONIZATION.md).
+
+See also [Cities and states in ancient Mesopotamia](CITIES-AND-STATES-IN-ANCIENT-MESOPOTAMIA.md).
+
+See also [The Maurya Empire](THE-MAURYA-EMPIRE.md).
