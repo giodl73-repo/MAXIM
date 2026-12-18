@@ -497,3 +497,5 @@ See also [Romanization](ROMANIZATION.md).
 See also [Interlinear glosses and word structure](INTERLINEAR-GLOSSES-AND-WORD-STRUCTURE.md).
 
 See also [Script conversion with intermediate scripts](SCRIPT-CONVERSION-WITH-INTERMEDIATE-SCRIPTS.md).
+
+See also [Syncretism in inflection](SYNCRETISM-IN-INFLECTION.md).
