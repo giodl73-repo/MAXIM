@@ -525,3 +525,5 @@ This directory is one of three in volume 3 of clubs — **The Timekeeper** — a
 The Timekeeper's discipline: patience, precision, calibration. Every number in this library has error bars. Every clock has a range of validity. Every measurement is a cross-check against another. The Timekeeper does not guess — the Timekeeper measures, waits, and measures again.
 
 See also [Dating star clusters with the main-sequence turnoff](DATING-STAR-CLUSTERS-WITH-THE-MAIN-SEQUENCE-TURNOFF.md).
+
+See also [Black holes and their observable surroundings](BLACK-HOLES-AND-THEIR-OBSERVABLE-SURROUNDINGS.md).
