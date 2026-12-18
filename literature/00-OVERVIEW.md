@@ -749,3 +749,7 @@ See also [Ode](ODE.md).
 See also [The Brazilian novel and Machado de Assis](THE-BRAZILIAN-NOVEL-AND-MACHADO-DE-ASSIS.md).
 
 See also [The early Arabic novel in Egypt](THE-EARLY-ARABIC-NOVEL-IN-EGYPT.md).
+
+See also [Tang regulated verse](TANG-REGULATED-VERSE.md).
+
+See also [Gothic fiction](GOTHIC-FICTION.md).
