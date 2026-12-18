@@ -557,3 +557,5 @@ The class associations shift over time — chess was once aristocratic, now full
 **"Minimax requires full game tree"**: Alpha-beta pruning and forward pruning cut this drastically. AlphaZero's policy network provides even more aggressive pruning — it only explores moves the policy network considers plausible. The full game tree for chess is never built.
 
 See also [Handicap stones in competitive Go](HANDICAP-STONES-IN-COMPETITIVE-GO.md).
+
+See also [Draughts](DRAUGHTS.md).
