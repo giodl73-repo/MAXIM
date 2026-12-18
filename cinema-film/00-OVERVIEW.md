@@ -264,3 +264,5 @@ See also [Film adaptation](15-FILM-ADAPTATION.md).
 See also [Soviet montage theory](17-SOVIET-MONTAGE-THEORY.md).
 
 See also [The Odessa Steps sequence in Battleship Potemkin](18-THE-ODESSA-STEPS-SEQUENCE-IN-BATTLESHIP-POTEMKIN.md).
+
+See also [Animation](19-ANIMATION.md).

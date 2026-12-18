@@ -240,3 +240,5 @@ See also [Community health workers in Brazil's Family Health Strategy](16-COMMUN
 See also [Health insurance](20-HEALTH-INSURANCE.md).
 
 See also [Health workforce](21-HEALTH-WORKFORCE.md).
+
+See also [Community health workers](22-COMMUNITY-HEALTH-WORKERS.md).
