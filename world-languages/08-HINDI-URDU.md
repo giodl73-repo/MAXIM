@@ -380,3 +380,5 @@ Everything is flipped from English:
 These are phonemic — changing aspiration changes the word.
 
 See also [Hindi in public life](HINDI-IN-PUBLIC-LIFE.md).
+
+See also [Urdu in public life](URDU-IN-PUBLIC-LIFE.md).
