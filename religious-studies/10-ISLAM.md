@@ -108,3 +108,5 @@ See also [Islamic Lunar Sighting and Calendar Calculation](130-ISLAMIC-CALENDAR-
 See also [Schools of Islamic jurisprudence](SCHOOLS-OF-ISLAMIC-JURISPRUDENCE.md).
 
 See also [Sunni Islam](SUNNI-ISLAM.md).
+
+See also [The Qur’an](THE-QURAN.md).
