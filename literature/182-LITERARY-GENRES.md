@@ -19,3 +19,7 @@ See also [Literary fantasy](LITERARY-FANTASY.md).
 See also [The essay](THE-ESSAY.md).
 
 See also [Autobiography](AUTOBIOGRAPHY.md).
+
+See also [Postmodern fiction](POSTMODERN-FICTION.md).
+
+See also [Latin American testimonial narrative](LATIN-AMERICAN-TESTIMONIAL-NARRATIVE.md).

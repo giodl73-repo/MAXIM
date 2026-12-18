@@ -106,3 +106,5 @@ See also [West African Vernacular Print Traditions](30-WEST-AFRICAN-VERNACULAR-P
 See also [Nigerian literature across languages](NIGERIAN-LITERATURE-ACROSS-LANGUAGES.md).
 
 See also [Ghanaian literature and independence](GHANAIAN-LITERATURE-AND-INDEPENDENCE.md).
+
+See also [African historical novels](AFRICAN-HISTORICAL-NOVELS.md).
