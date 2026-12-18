@@ -267,3 +267,5 @@ technology) security protects industrial control systems -- SCADA, PLCs, DCS -- 
 physically operate infrastructure. Compromise of OT systems can cause physical harm:
 blackouts, contaminated water, pipeline pressure surges. IT and OT security require
 different approaches, different tools, and different expertise.
+
+See also [Water supply networks](WATER-SUPPLY-NETWORKS.md).

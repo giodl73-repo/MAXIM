@@ -640,3 +640,5 @@ ADHESIVE BONDING:
 **Die swell prediction is empirical**: Extrudate swell (the expansion of melt beyond the die opening) is a viscoelastic effect that depends on material, temperature, and die geometry. Software can model it (Moldex3D, Ansys Polymat), but die design almost always requires empirical tuning — cut die, extrude, measure swell, adjust die geometry. First-pass die is always a prototype.
 
 **PET preform storage matters**: PET preforms for ISBM can be injection molded and stored for weeks or months before blow molding. But PET is hygroscopic — improperly stored preforms absorb moisture, which causes haze and mechanical property degradation during stretch blow molding. Dry storage (<50% RH) or pre-drying before blowing is required.
+
+See also [Die swell in polymer extrusion](../plastics-polymers/DIE-SWELL-IN-POLYMER-EXTRUSION.md).

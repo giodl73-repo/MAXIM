@@ -11,3 +11,5 @@ Temperature and humidity can change with the weather and vary within a cellar. A
 ## See also
 
 - [Refrigerated Supply Chains for Fresh Produce](12-REFRIGERATED-SUPPLY-CHAINS-FRESH-PRODUCE.md)
+
+See also [Food preservation across the cold chain](../culinary-history/FOOD-PRESERVATION-ACROSS-THE-COLD-CHAIN.md).
