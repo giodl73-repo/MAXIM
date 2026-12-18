@@ -601,3 +601,5 @@ See also [Religious revitalization movements](195-RELIGIOUS-REVITALIZATION-MOVEM
 See also [Lourdes and healing pilgrimage](196-LOURDES-AND-HEALING-PILGRIMAGE.md).
 
 See also [The Mishnah and the opening of Berakhot](197-MISHNAH-OPENING-OF-BERAKHOT.md).
+
+See also [Karma and rebirth in Indian religions](KARMA-AND-REBIRTH-IN-INDIAN-RELIGIONS.md).
