@@ -725,3 +725,7 @@ See also [Openings in epic poetry](OPENINGS-IN-EPIC-POETRY.md).
 See also [American modernist fiction](AMERICAN-MODERNIST-FICTION.md).
 
 See also [The Cairo Trilogy and modern Arabic fiction](THE-CAIRO-TRILOGY-AND-MODERN-ARABIC-FICTION.md).
+
+See also [Chinese vernacular chapter novels](CHINESE-VERNACULAR-CHAPTER-NOVELS.md).
+
+See also [The lyric speaker](THE-LYRIC-SPEAKER.md).
