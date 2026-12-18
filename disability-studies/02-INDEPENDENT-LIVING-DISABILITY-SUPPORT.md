@@ -21,3 +21,5 @@ Compare two arrangements that supply the same number of assistance hours. One le
 ## Compare provision with actual participation
 
 A program can report services funded while leaving open whether people can use them where and when needed. For an institutional comparison, ask how people select support, what options exist if an arrangement fails, and what evidence records participation. The treaty establishes the framework of rights; implementation must be studied in its own jurisdiction and period. [@r35UnCrpd19]
+
+See also [Disability and social inclusion](DISABILITY-AND-SOCIAL-INCLUSION.md).

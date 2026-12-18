@@ -11,3 +11,5 @@ The calculation describes a pattern at a particular geographic scale. Changing t
 ## See also
 
 - [School segregation](../education/SCHOOL-SEGREGATION.md)
+
+See also [Neighborhood change](NEIGHBORHOOD-CHANGE.md).

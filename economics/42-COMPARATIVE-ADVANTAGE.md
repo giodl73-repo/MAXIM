@@ -18,3 +18,5 @@ Suppose B trades two stools for three baskets. A gives up three hours to make th
 ## See also
 
 - [Microeconomics — Markets, Equilibrium, Welfare](01-MICROECONOMICS.md)
+
+See also [Trade policy](TRADE-POLICY.md).
