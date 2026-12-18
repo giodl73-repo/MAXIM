@@ -843,3 +843,5 @@ See also [English Romantic poetry and Lyrical Ballads](ENGLISH-ROMANTIC-POETRY-A
 See also [Palestinian poetry and fiction of displacement](PALESTINIAN-POETRY-AND-FICTION-OF-DISPLACEMENT.md).
 
 See also [The novella](THE-NOVELLA.md).
+
+See also [Social institutions in the Victorian novel](SOCIAL-INSTITUTIONS-IN-THE-VICTORIAN-NOVEL.md).
