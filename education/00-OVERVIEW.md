@@ -293,3 +293,5 @@ See also [Educational acceleration](42-EDUCATIONAL-ACCELERATION.md).
 See also [School accountability](43-SCHOOL-ACCOUNTABILITY.md).
 
 See also [Inclusive education](INCLUSIVE-EDUCATION.md).
+
+See also [Literacy and schooling](LITERACY-AND-SCHOOLING.md).
