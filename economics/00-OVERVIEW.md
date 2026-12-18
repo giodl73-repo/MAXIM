@@ -248,3 +248,5 @@ See also [Price elasticity](44-PRICE-ELASTICITY.md).
 See also [Public goods](45-PUBLIC-GOODS.md).
 
 See also [Common-pool resources](46-COMMON-POOL-RESOURCES.md).
+
+See also [Labour-force participation](47-LABOUR-FORCE-PARTICIPATION.md).

@@ -287,3 +287,7 @@ See also [Adult education](39-ADULT-EDUCATION.md).
 See also [Early childhood education](40-EARLY-CHILDHOOD-EDUCATION.md).
 
 See also [Special education](41-SPECIAL-EDUCATION.md).
+
+See also [Educational acceleration](42-EDUCATIONAL-ACCELERATION.md).
+
+See also [School accountability](43-SCHOOL-ACCOUNTABILITY.md).
