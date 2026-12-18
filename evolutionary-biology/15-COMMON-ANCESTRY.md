@@ -1,0 +1,15 @@
+# Common ancestry
+
+**Common ancestry** means that two or more lineages descend from an ancestral population. A **homologous** structure is one shared through inheritance from a common ancestor, even when descendants use it differently. Biologists compare how a structure is organized, how it develops, and how it fits with other evidence. [@openstax-evolution-evidence-wave2]
+
+## Forelimbs and wings
+
+A human arm, a whale flipper, and a bat wing contain corresponding upper-arm, forearm, wrist, and digit bones. They serve different functions, but their relative positions support an inference that their basic forelimb plan was inherited. The wings of bats and birds illustrate two levels of comparison. Their forelimb bones are homologous as tetrapod forelimbs. Their powered flight surfaces arose independently and differ in construction: a bat uses a membrane supported in part by elongated digits, while a bird wing uses feathers. [@openstax-evolution-evidence-wave2]
+
+## Independent lines of evidence
+
+A single resemblance can arise through convergence. A tree inferred from several anatomical traits gains support when independently examined genetic sequences show a compatible pattern of relationships. Where lines of evidence disagree, researchers can examine which traits changed independently or whether some genetic histories differ from the history of the populations. [@openstax-evolution-evidence-wave2]
+
+## See also
+
+- [Evolutionary Biology — Landscape and Taxonomy](00-OVERVIEW.md)

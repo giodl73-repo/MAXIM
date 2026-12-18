@@ -238,3 +238,17 @@ See also [Opportunity cost](39-OPPORTUNITY-COST.md).
 See also [Automatic stabilizers](36-AUTOMATIC-STABILIZERS.md).
 
 See also [Market concentration](37-MARKET-CONCENTRATION.md).
+
+See also [Comparative advantage](42-COMPARATIVE-ADVANTAGE.md).
+
+See also [Market equilibrium](43-MARKET-EQUILIBRIUM.md).
+
+See also [Price elasticity](44-PRICE-ELASTICITY.md).
+
+See also [Public goods](45-PUBLIC-GOODS.md).
+
+See also [Common-pool resources](46-COMMON-POOL-RESOURCES.md).
+
+See also [Labour-force participation](47-LABOUR-FORCE-PARTICIPATION.md).
+
+See also [The creation of the euro](48-CREATION-OF-THE-EURO.md).

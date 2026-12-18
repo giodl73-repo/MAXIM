@@ -1,0 +1,13 @@
+# Firing and sintering ceramics
+
+**Sintering** bonds particles in a shaped powder compact through heating. In solid-state sintering, material can move at particle contacts even while the body remains predominantly solid. This can enlarge the contacts between particles and reduce pore volume. [@keramverband-ceramic-firing-wave2]
+
+## An alumina part before and after firing
+
+An alumina powder compact before firing is a **green body**. It has the intended general shape, with space between particles, and may contain a binder to help it hold together during handling. Firing can remove that binder and allow the alumina particles to develop bonds at their contact points. As pores shrink, the part becomes denser and typically decreases in external dimensions. Final dimensions therefore depend on the original compact and the shrinkage during firing. [@keramverband-ceramic-firing-wave2] [@alumina-sintering-wave2]
+
+Sintering can reduce porosity without melting and recasting the whole part. Some ceramic compositions do use a liquid phase to assist densification. The key distinction is between bonding and densifying a compact and producing a completely molten body that must be shaped again. [@keramverband-ceramic-firing-wave2]
+
+## See also
+
+- [Industrial Ceramics — Technical Ceramics, Refractories, Bioceramics](08-INDUSTRIAL-CERAMICS.md)

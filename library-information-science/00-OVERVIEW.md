@@ -279,3 +279,11 @@ See also [Public libraries](27-PUBLIC-LIBRARIES.md).
 See also [Knowledge organization](24-KNOWLEDGE-ORGANIZATION.md).
 
 See also [Reference works](28-REFERENCE-WORKS.md).
+
+See also [Academic libraries](29-ACADEMIC-LIBRARIES.md).
+
+See also [Classification schedules](30-CLASSIFICATION-SCHEDULES.md).
+
+See also [National libraries](32-NATIONAL-LIBRARIES.md).
+
+See also [Cataloging in publication](33-CATALOGING-IN-PUBLICATION.md).

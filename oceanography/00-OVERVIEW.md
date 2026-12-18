@@ -251,3 +251,5 @@ Signal processing maps directly: sonar is active acoustic sensing (matched filte
 **Upwelling productivity paradox**: The most productive ocean regions (eastern boundary upwelling systems — California, Benguela, Peru-Humboldt, Canary, Somalia) are found adjacent to deserts, not tropical forests. Cold, nutrient-rich water from depth supports massive phytoplankton blooms and anchovy-sardine-tuna food chains.
 
 See also [Estuarine Sediment Cores](ESTUARINE-SEDIMENT-CORES.md).
+
+See also [El Niño and the Southern Oscillation](12-EL-NINO-AND-SOUTHERN-OSCILLATION.md).

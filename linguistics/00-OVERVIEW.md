@@ -459,3 +459,31 @@ See also [Script adoption](40-SCRIPT-ADOPTION.md).
 See also [Phonotactics](38-PHONOTACTICS.md).
 
 See also [Family trees and wave models](33-FAMILY-TREES-AND-WAVE-MODELS.md).
+
+See also [Semantic change](43-SEMANTIC-CHANGE.md).
+
+See also [Abugidas](44-ABUGIDAS.md).
+
+See also [Stress and rhythm](45-STRESS-AND-RHYTHM.md).
+
+See also [Grammaticalization](46-GRAMMATICALIZATION.md).
+
+See also [Logographic writing](47-LOGOGRAPHIC-WRITING.md).
+
+See also [Intonation](48-INTONATION.md).
+
+See also [Lexical borrowing](49-LEXICAL-BORROWING.md).
+
+See also [Orthography](50-ORTHOGRAPHY.md).
+
+See also [Vowel systems](51-VOWEL-SYSTEMS.md).
+
+See also [Language isolates](52-LANGUAGE-ISOLATES.md).
+
+See also [Orthographic depth](53-ORTHOGRAPHIC-DEPTH.md).
+
+See also [Morphological productivity](54-MORPHOLOGICAL-PRODUCTIVITY.md).
+
+See also [Areal linguistics](55-AREAL-LINGUISTICS.md).
+
+See also [Contact-induced grammatical change](56-CONTACT-INDUCED-GRAMMATICAL-CHANGE.md).

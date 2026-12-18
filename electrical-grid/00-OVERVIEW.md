@@ -463,3 +463,5 @@ Equipment age             Average US transmission           Modernization progra
 
 *Next: 01-GENERATION.md — thermal plants, nuclear, hydro; heat rate, efficiency, dispatchability*
 *See also: 05-GRID-STABILITY.md for frequency dynamics; 08-MARKETS.md for merit order pricing detail*
+
+See also [Electricity distribution feeders](10-ELECTRICITY-DISTRIBUTION-FEEDERS.md).

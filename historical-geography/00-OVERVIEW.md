@@ -562,3 +562,45 @@ See also [The Erie Canal and New York’s hinterland](201-THE-ERIE-CANAL-AND-NEW
 See also [The Rhine–Meuse–Scheldt delta as a port region](182-THE-RHINE-MEUSE-SCHELDT-DELTA-AS-A-PORT-REGION.md).
 
 See also [Venetian trade with Alexandria](192-VENETIAN-TRADE-WITH-ALEXANDRIA.md).
+
+See also [Byzantine court diplomacy](203-BYZANTINE-COURT-DIPLOMACY.md).
+
+See also [The Mughal Empire](204-MUGHAL-EMPIRE.md).
+
+See also [The Inca road system and its landscapes](205-INCA-ROAD-SYSTEM-AND-ITS-LANDSCAPES.md).
+
+See also [The Crusades](206-CRUSADES.md).
+
+See also [British rule in India](207-BRITISH-RULE-IN-INDIA.md).
+
+See also [Spanish America](208-SPANISH-AMERICA.md).
+
+See also [Free and imperial cities of the Holy Roman Empire](209-FREE-AND-IMPERIAL-CITIES-OF-THE-HOLY-ROMAN-EMPIRE.md).
+
+See also [Independent India and partition](210-INDEPENDENT-INDIA-AND-PARTITION.md).
+
+See also [Portuguese America](211-PORTUGUESE-AMERICA.md).
+
+See also [Medieval European cities](212-MEDIEVAL-EUROPEAN-CITIES.md).
+
+See also [Imperial China](213-IMPERIAL-CHINA.md).
+
+See also [The Thirteen Colonies](214-THIRTEEN-COLONIES.md).
+
+See also [Mediterranean grain routes](215-MEDITERRANEAN-GRAIN-ROUTES.md).
+
+See also [Tributary diplomacy in East Asia](216-TRIBUTARY-DIPLOMACY-IN-EAST-ASIA.md).
+
+See also [Abolition in the Americas](217-ABOLITION-IN-THE-AMERICAS.md).
+
+See also [West African empires](218-WEST-AFRICAN-EMPIRES.md).
+
+See also [The arrival of the Black Ships in Japan](219-ARRIVAL-OF-BLACK-SHIPS-IN-JAPAN.md).
+
+See also [The Louisiana Purchase and territorial government](220-LOUISIANA-PURCHASE-AND-TERRITORIAL-GOVERNMENT.md).
+
+See also [The Strait of Gibraltar and nearby port cities](221-STRAIT-OF-GIBRALTAR-AND-NEARBY-PORT-CITIES.md).
+
+See also [The 1848 revolutions in Vienna](222-1848-REVOLUTIONS-IN-VIENNA.md).
+
+See also [The transfer of power in the Dutch East Indies](223-TRANSFER-OF-POWER-IN-THE-DUTCH-EAST-INDIES.md).

@@ -258,3 +258,5 @@ AIR DISTRIBUTION
 **Sensible vs. latent**: "It's not the heat, it's the humidity" is about latent load. An AC unit that's too large cools the air (sensible) before it has time to dehumidify (latent) — the space feels cool but clammy. Right-sizing prevents this.
 
 See also [Heat pump capacity in cold weather](11-HEAT-PUMP-CAPACITY-IN-COLD-WEATHER.md).
+
+See also [Building ventilation strategies](12-BUILDING-VENTILATION-STRATEGIES.md).

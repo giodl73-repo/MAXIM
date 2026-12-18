@@ -296,3 +296,5 @@ Only in thin cross-section. A standard dinner plate of porcelain is not visibly 
 | High-fire studio ware | Check cone, body maturity, glaze fit, kiln atmosphere, thermal expansion, and intended use. | Cone number alone does not certify food safety or durability. |
 
 See also [Ceramic Tile Patterns and Architectural Panels](12-TILE-PANELS-ARCHITECTURE.md).
+
+See also [Firing and sintering ceramics](13-FIRING-AND-SINTERING-CERAMICS.md).

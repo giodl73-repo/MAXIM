@@ -1,0 +1,16 @@
+# Moral realism
+
+**Moral realism** holds that moral judgments make claims that can be true or false and that at least some of those claims are true. For a realist, a judgment such as “breaking this promise was wrong” can describe how things morally stand. Whether the speaker approves of breaking the promise is a separate question. [@sep-moral-realism-wave2]
+
+## Two realist approaches
+
+Some moral realists hold that moral facts are natural facts, or can be accounted for by natural facts. A theory in this family might explain wrongness by reference to effects on well-being under specified conditions. Other realists hold that moral facts are irreducibly normative. They can agree that facts about harm matter while denying that a complete description of the harm alone gives a complete account of wrongness. The dispute concerns what makes a moral judgment true. [@sep-moral-realism-wave2]
+
+## An alternative and a point of disagreement
+
+An error theorist agrees with the realist that ordinary moral judgments purport to report facts, but holds that they systematically fail because the required moral facts do not exist. The two positions agree about what the promise judgment is trying to do and disagree about whether it can succeed. Persistent disagreement is one reason philosophers debate the issue. Its force depends partly on whether disagreement reflects different beliefs about the circumstances or persists after the parties agree on those facts. [@sep-moral-realism-wave2]
+
+## See also
+
+- [05 — Ethics](05-ETHICS.md)
+- [Moral particularism](97-MORAL-PARTICULARISM.md)

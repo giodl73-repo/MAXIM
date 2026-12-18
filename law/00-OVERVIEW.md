@@ -365,3 +365,5 @@ See also [Civil Default Judgments and Reopening](CIVIL-DEFAULT-JUDGMENTS-AND-REO
 See also [Judicial review of legislation](21-JUDICIAL-REVIEW-OF-LEGISLATION.md).
 
 See also [Marbury v. Madison and judicial review](22-MARBURY-V-MADISON-AND-JUDICIAL-REVIEW.md).
+
+See also [The Canadian Charter’s notwithstanding clause](23-CANADIAN-CHARTER-NOTWITHSTANDING-CLAUSE.md).

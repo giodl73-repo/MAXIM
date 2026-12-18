@@ -771,3 +771,63 @@ See also [Naming the garden in Dream of the Red Chamber](199-NAMING-THE-GARDEN-I
 See also [The frame of Mary Shelley’s The Last Man](191-THE-FRAME-OF-MARY-SHELLEYS-THE-LAST-MAN.md).
 
 See also [The publication of Joyce’s Dubliners](192-THE-PUBLICATION-OF-JOYCES-DUBLINERS.md).
+
+See also [Mexican literature](210-MEXICAN-LITERATURE.md).
+
+See also [Modern Persian fiction](211-MODERN-PERSIAN-FICTION.md).
+
+See also [Modern Japanese fiction](212-MODERN-JAPANESE-FICTION.md).
+
+See also [Pastoral literature](213-PASTORAL-LITERATURE.md).
+
+See also [Argentine literature](214-ARGENTINE-LITERATURE.md).
+
+See also [Ottoman prose literature](215-OTTOMAN-PROSE-LITERATURE.md).
+
+See also [Korean modern literature](216-KOREAN-MODERN-LITERATURE.md).
+
+See also [Satire](217-SATIRE.md).
+
+See also [Chilean literature](218-CHILEAN-LITERATURE.md).
+
+See also [Modern Turkish literature](219-MODERN-TURKISH-LITERATURE.md).
+
+See also [Vietnamese modern literature](220-VIETNAMESE-MODERN-LITERATURE.md).
+
+See also [Literary allegory](221-LITERARY-ALLEGORY.md).
+
+See also [Caribbean literature in English](222-CARIBBEAN-LITERATURE-IN-ENGLISH.md).
+
+See also [Modern Hebrew fiction](223-MODERN-HEBREW-FICTION.md).
+
+See also [Sanskrit epic literature](224-SANSKRIT-EPIC-LITERATURE.md).
+
+See also [Tragic drama](225-TRAGIC-DRAMA.md).
+
+See also [Caribbean literature in French](226-CARIBBEAN-LITERATURE-IN-FRENCH.md).
+
+See also [Yiddish literature](227-YIDDISH-LITERATURE.md).
+
+See also [Japanese literary diaries](228-JAPANESE-LITERARY-DIARIES.md).
+
+See also [Epistolary fiction](229-EPISTOLARY-FICTION.md).
+
+See also [The American Renaissance](230-AMERICAN-RENAISSANCE.md).
+
+See also [Arabic and French in the Maghrebi novel](231-ARABIC-AND-FRENCH-IN-THE-MAGHREBI-NOVEL.md).
+
+See also [Postwar Japanese fiction](232-POSTWAR-JAPANESE-FICTION.md).
+
+See also [Utopian literature](233-UTOPIAN-LITERATURE.md).
+
+See also [Russian Symbolism](234-RUSSIAN-SYMBOLISM.md).
+
+See also [Persian mystical literature](235-PERSIAN-MYSTICAL-LITERATURE.md).
+
+See also [Changing viewpoints in Rashōmon’s modern literary afterlife](236-CHANGING-VIEWPOINTS-IN-RASHOMONS-MODERN-LITERARY-AFTERLIFE.md).
+
+See also [The narrator’s digressions in Tristram Shandy](237-NARRATORS-DIGRESSIONS-IN-TRISTRAM-SHANDY.md).
+
+See also [Chronology in García Márquez’s Chronicle of a Death Foretold](238-CHRONOLOGY-IN-CHRONICLE-OF-A-DEATH-FORETOLD.md).
+
+See also [Domestic space in Mahfouz’s Palace Walk](239-DOMESTIC-SPACE-IN-MAHFOUZS-PALACE-WALK.md).

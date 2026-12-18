@@ -297,3 +297,5 @@ expectations) into an explicit construction; that is the bridge from "exists" to
 "here it is."
 
 See also [Generating Functions for Restricted Integer Partitions](10-RESTRICTED-INTEGER-PARTITIONS.md).
+
+See also [Double counting in proofs](11-DOUBLE-COUNTING-IN-PROOFS.md).

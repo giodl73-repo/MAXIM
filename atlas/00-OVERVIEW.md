@@ -486,3 +486,13 @@ See also [River basins and drainage divides](12-RIVER-BASINS-AND-DRAINAGE-DIVIDE
 See also [Coastal plains](09-COASTAL-PLAINS.md).
 
 See also [Transboundary basins](13-TRANSBOUNDARY-BASINS.md).
+
+See also [Deltas](14-DELTAS.md).
+
+See also [Islands and archipelagos](15-ISLANDS-AND-ARCHIPELAGOS.md).
+
+See also [Deserts](16-DESERTS.md).
+
+See also [Polar regions](17-POLAR-REGIONS.md).
+
+See also [Landlocked states and trade access](18-LANDLOCKED-STATES-AND-TRADE-ACCESS.md).
