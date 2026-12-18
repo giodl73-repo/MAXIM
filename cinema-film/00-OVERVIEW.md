@@ -262,3 +262,5 @@ See also [Film genres](FILM-GENRES.md).
 See also [Film adaptation](FILM-ADAPTATION.md).
 
 See also [Soviet montage theory](SOVIET-MONTAGE-THEORY.md).
+
+See also [The Odessa Steps sequence in Battleship Potemkin](THE-ODESSA-STEPS-SEQUENCE-IN-BATTLESHIP-POTEMKIN.md).

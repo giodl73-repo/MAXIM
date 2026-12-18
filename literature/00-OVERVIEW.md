@@ -711,3 +711,5 @@ See also [Petrarch’s Canzoniere and Sequence](PETRARCHS-CANZONIERE-AND-SEQUENC
 See also [Homeric Similes and Everyday Labor](HOMERIC-SIMILES-AND-EVERYDAY-LABOR.md).
 
 See also [Gulliver and the King of Brobdingnag](GULLIVER-AND-THE-KING-OF-BROBDINGNAG.md).
+
+See also [Literary genres](LITERARY-GENRES.md).
