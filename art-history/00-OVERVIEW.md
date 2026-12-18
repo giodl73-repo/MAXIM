@@ -506,3 +506,5 @@ See also [Art patronage and commissions](ART-PATRONAGE-AND-COMMISSIONS.md).
 See also [Art academies and public exhibitions](ART-ACADEMIES-AND-PUBLIC-EXHIBITIONS.md).
 
 See also [The Bauhaus preliminary course and workshops](../architecture-history/THE-BAUHAUS-PRELIMINARY-COURSE-AND-WORKSHOPS.md).
+
+See also [The Ghent Altarpiece as a hinged polyptych](THE-GHENT-ALTARPIECE-AS-A-HINGED-POLYPTYCH.md).
