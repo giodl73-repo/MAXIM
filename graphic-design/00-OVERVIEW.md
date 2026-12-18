@@ -414,3 +414,5 @@ The Bauhaus was modernist but very much included color, craft, and playfulness.
 | What designers actually do today | 09-CONTEMPORARY.md | Cross-reference |
 
 See also [Poster design](POSTER-DESIGN.md).
+
+See also [Wayfinding design](WAYFINDING-DESIGN.md).
