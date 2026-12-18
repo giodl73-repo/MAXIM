@@ -447,3 +447,5 @@ The 1970s busing debates created a false equivalence between racial integration 
 - [School Catchment Areas and Enrollment Rules](10-SCHOOL-CATCHMENTS-ENROLLMENT.md)
 
 - [Adult Literacy Programs and Community Provision](14-ADULT-LITERACY-COMMUNITY-PROVISION.md)
+
+See also [School segregation](SCHOOL-SEGREGATION.md).

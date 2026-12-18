@@ -462,3 +462,5 @@ TRILEMMA (Mundell-Fleming):
 **Money multiplier in practice vs theory**: Textbook: M = H × (1/reserve ratio), implying banks lend out a fixed multiple of reserves. Reality: money creation is demand-driven (banks create deposits when making loans; reserves are obtained after the fact from the central bank). The multiplier does not mechanically govern money supply. Post-2008 QE injected massive reserves but M2 grew slowly because loan demand was weak — the multiplier is endogenous, not a mechanical lever.
 
 See also [Public Debt](05-PUBLIC-DEBT.md).
+
+See also [Inflation](INFLATION.md).
