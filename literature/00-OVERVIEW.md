@@ -831,3 +831,5 @@ See also [The narrator’s digressions in Tristram Shandy](237-NARRATORS-DIGRESS
 See also [Chronology in García Márquez’s Chronicle of a Death Foretold](238-CHRONOLOGY-IN-CHRONICLE-OF-A-DEATH-FORETOLD.md).
 
 See also [Domestic space in Mahfouz’s Palace Walk](239-DOMESTIC-SPACE-IN-MAHFOUZS-PALACE-WALK.md).
+
+See also [Western Armenian memoir and Zabel Yessayan](WESTERN-ARMENIAN-MEMOIR-AND-ZABEL-YESSAYAN.md).
