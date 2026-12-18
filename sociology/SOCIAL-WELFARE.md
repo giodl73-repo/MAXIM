@@ -11,3 +11,5 @@ Eligibility on paper tells only part of the story. To compare programs, it helps
 ## See also
 
 - [Comparative welfare states](COMPARATIVE-WELFARE-STATES.md)
+
+See also [Social insurance](../economics/SOCIAL-INSURANCE.md).

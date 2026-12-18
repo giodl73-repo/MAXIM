@@ -17,3 +17,5 @@ In the OECD framework, spending is public when it is managed by general governme
 - [Stratification and inequality](02-STRATIFICATION-INEQUALITY.md)
 
 See also [Social welfare](SOCIAL-WELFARE.md).
+
+See also [Public pensions](../economics/PUBLIC-PENSIONS.md).
