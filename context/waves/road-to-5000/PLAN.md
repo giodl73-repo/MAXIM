@@ -115,3 +115,23 @@ The [commissioning roster](BATCH-03-COMMISSIONING.tsv) records the 200 entries t
 ## Screen candidates for 4,800 and 5,000
 
 A comparison of the remaining 400 candidate names with the 4,600 draft catalog found 12 matches when subtitles were included in the check. The [overlap ledger](REMAINING-CANDIDATE-OVERLAP.tsv) records the existing routes and replacement proposals in the original coverage clusters. During commissioning, compare reader questions against article text, review each proposed replacement for overlap, and verify its source and Dewey division.
+
+## Preliminary review of the 4,800 roster
+
+The [4,800 preliminary review](BATCH-04-PRELIMINARY-REVIEW.tsv) covers slots 601–800. Each row records a reader question, the closest existing entry, a proposed inbound route, and a source locator. All proposed routes exist in the source catalog, and the revised titles are unique under normalized title comparison.
+
+| Dewey class | Planned slots | Provisional divisions |
+| --- | ---: | ---: |
+| 000 | 7 | 8 |
+| 100 | 23 | 23 |
+| 200 | 21 | 21 |
+| 300 | 25 | 28 |
+| 400 | 19 | 19 |
+| 500 | 17 | 17 |
+| 600 | 13 | 10 |
+| 700 | 19 | 18 |
+| 800 | 30 | 30 |
+| 900 | 26 | 26 |
+| Total | 200 | 200 |
+
+The provisional schedule puts three health services scopes in 362 and the photographic captions scope in 070. These slots continue to serve their original health and arts coverage clusters. Review the assignments alongside the final article scopes at commissioning, including the education and migration topics flagged in the ledger. For focused literary readings, verify the named edition and passage before drafting.
