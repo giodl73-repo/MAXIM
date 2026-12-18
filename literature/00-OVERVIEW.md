@@ -855,3 +855,5 @@ See also [Vernacular writing in medieval Europe](VERNACULAR-WRITING-IN-MEDIEVAL-
 See also [Modern Egyptian drama and Tawfiq al-Hakim](MODERN-EGYPTIAN-DRAMA-AND-TAWFIQ-AL-HAKIM.md).
 
 See also [The historical novel](THE-HISTORICAL-NOVEL.md).
+
+See also [The French Enlightenment philosophical tale](THE-FRENCH-ENLIGHTENMENT-PHILOSOPHICAL-TALE.md).
