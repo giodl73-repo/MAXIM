@@ -662,3 +662,5 @@ See also [French as a school subject and a medium of instruction](FRENCH-AS-A-SC
 See also [Afroasiatic languages](AFROASIATIC-LANGUAGES.md).
 
 See also [Russian in United Nations proceedings](RUSSIAN-IN-UNITED-NATIONS-PROCEEDINGS.md).
+
+See also [Niger-Congo and Atlantic-Congo languages](NIGER-CONGO-AND-ATLANTIC-CONGO-LANGUAGES.md).
