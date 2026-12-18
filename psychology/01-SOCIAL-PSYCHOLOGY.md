@@ -403,3 +403,5 @@ See also [Self-affirmation theory](SELF-AFFIRMATION-THEORY.md).
 See also [Helping behavior](HELPING-BEHAVIOR.md).
 
 See also [Social influence](SOCIAL-INFLUENCE.md).
+
+See also [Attribution theory](ATTRIBUTION-THEORY.md).

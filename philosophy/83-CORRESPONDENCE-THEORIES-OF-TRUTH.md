@@ -11,3 +11,5 @@ Consider the claim that there is no key in the drawer. If the drawer contains on
 Opening the drawer can give you evidence that the key is there. The key's location is what the claim is about, and on a correspondence account it determines whether the claim is true even before anyone looks. This is why an account of truth can be distinct from an account of how a person comes to know it. [@r42CorrespondenceTruth]
 
 See also [Metaphysics](03-METAPHYSICS.md).
+
+See also [Theories of truth](THEORIES-OF-TRUTH.md).

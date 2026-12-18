@@ -12,3 +12,5 @@ The result would concern recall under those conditions. Applying it to a classro
 
 - [Psychology](00-OVERVIEW.md)
 - [Sustained attention](../cognitive-science/SUSTAINED-ATTENTION.md)
+
+See also [Psychological construct validity](PSYCHOLOGICAL-CONSTRUCT-VALIDITY.md).
