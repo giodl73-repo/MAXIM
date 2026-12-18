@@ -231,3 +231,5 @@ See also [Agricultural extension](AGRICULTURAL-EXTENSION.md).
 See also [Urban agriculture](URBAN-AGRICULTURE.md).
 
 See also [Food cold chains](FOOD-COLD-CHAINS.md).
+
+See also [Agricultural geography](../geography/AGRICULTURAL-GEOGRAPHY.md).

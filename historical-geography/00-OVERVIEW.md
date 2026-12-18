@@ -656,3 +656,5 @@ See also [Australian federation](AUSTRALIAN-FEDERATION.md).
 See also [The capture of Rome and Italian unification](THE-CAPTURE-OF-ROME-AND-ITALIAN-UNIFICATION.md).
 
 See also [The history of the Andes](THE-HISTORY-OF-THE-ANDES.md).
+
+See also [The Atlantic slave trade](THE-ATLANTIC-SLAVE-TRADE.md).
