@@ -833,3 +833,5 @@ See also [Chronology in García Márquez’s Chronicle of a Death Foretold](238-
 See also [Domestic space in Mahfouz’s Palace Walk](239-DOMESTIC-SPACE-IN-MAHFOUZS-PALACE-WALK.md).
 
 See also [Western Armenian memoir and Zabel Yessayan](WESTERN-ARMENIAN-MEMOIR-AND-ZABEL-YESSAYAN.md).
+
+See also [Premchand and the modern Hindi novel](PREMCHAND-AND-THE-MODERN-HINDI-NOVEL.md).
