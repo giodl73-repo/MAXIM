@@ -664,3 +664,5 @@ See also [Afroasiatic languages](AFROASIATIC-LANGUAGES.md).
 See also [Russian in United Nations proceedings](RUSSIAN-IN-UNITED-NATIONS-PROCEEDINGS.md).
 
 See also [Niger-Congo and Atlantic-Congo languages](NIGER-CONGO-AND-ATLANTIC-CONGO-LANGUAGES.md).
+
+See also [Arabic in multilingual Morocco](ARABIC-IN-MULTILINGUAL-MOROCCO.md).
