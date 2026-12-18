@@ -468,3 +468,5 @@ See also [Adult development](ADULT-DEVELOPMENT.md).
 See also [Psychological resilience](PSYCHOLOGICAL-RESILIENCE.md).
 
 See also [Habituation](HABITUATION.md).
+
+See also [Emotion regulation](EMOTION-REGULATION.md).

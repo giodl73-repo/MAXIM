@@ -597,3 +597,9 @@ See also [Reliabilism](RELIABILISM.md).
 See also [The a priori](THE-A-PRIORI.md).
 
 See also [Practical reason](PRACTICAL-REASON.md).
+
+See also [Rationalism](RATIONALISM.md).
+
+See also [Autonomy](AUTONOMY.md).
+
+See also [Empiricism](EMPIRICISM.md).

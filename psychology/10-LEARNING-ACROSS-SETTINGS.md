@@ -63,3 +63,5 @@ See also [Psychology of Skill Expertise](14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md).
 [Metacognitive Calibration in Learning](20-METACOGNITIVE-CALIBRATION-LEARNING.md) compares learners’ predictions with later recall.
 
 See also [Latent learning](LATENT-LEARNING.md).
+
+See also [Operant conditioning](OPERANT-CONDITIONING.md).
