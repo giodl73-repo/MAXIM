@@ -605,3 +605,5 @@ See also [Autonomy](AUTONOMY.md).
 See also [Empiricism](EMPIRICISM.md).
 
 See also [Islamic philosophy](ISLAMIC-PHILOSOPHY.md).
+
+See also [African communitarian philosophy](AFRICAN-COMMUNITARIAN-PHILOSOPHY.md).

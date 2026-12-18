@@ -474,3 +474,5 @@ See also [Emotion regulation](EMOTION-REGULATION.md).
 See also [Peer rejection](PEER-REJECTION.md).
 
 See also [Generalization and discrimination learning](GENERALIZATION-AND-DISCRIMINATION-LEARNING.md).
+
+See also [The Stroop color–word task](STROOP-COLOR-WORD-TASK.md).
