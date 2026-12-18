@@ -13,3 +13,5 @@ Colonial voting laws determined eligibility in the federation referendums. South
 ## See also
 
 - [Australian pastoral land tenure](169-AUSTRALIAN-PASTORAL-LAND-TENURE.md)
+
+See also [The history of Australia](THE-HISTORY-OF-AUSTRALIA.md).

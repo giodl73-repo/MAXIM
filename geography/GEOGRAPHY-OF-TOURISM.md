@@ -11,3 +11,5 @@ Tourist nights are one measure of travel. Day trips, visitor spending, and usage
 ## See also
 
 - [Geography](00-OVERVIEW.md)
+
+See also [Tourist resort regions](TOURIST-RESORT-REGIONS.md).
