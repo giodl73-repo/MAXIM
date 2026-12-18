@@ -524,3 +524,5 @@ effluent. This is an operational failure mode — once washout occurs, re-seedin
 **Anaerobic digestion pH sensitivity**: Methanogens are highly sensitive to pH (<6.5 → failure).
 Acid accumulation from acidogenesis can crash the digester if organic loading exceeds
 methanogenic capacity. VFA/alkalinity ratio monitoring is the early warning — target <0.25.
+
+See also [Sanitation service chains](SANITATION-SERVICE-CHAINS.md).

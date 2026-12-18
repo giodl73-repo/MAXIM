@@ -41,3 +41,5 @@ Two countries can report similar public spending while covering different kinds 
 
 - [Health Policy](08-HEALTH-POLICY.md) introduces financing and access in health systems.
 - [Time-Use Diaries and Unpaid Work](../statistics-applied/15-TIME-USE-DIARIES-UNPAID-WORK.md) explains measurement of care time outside paid services.
+
+See also [Assessing long-term care needs](ASSESSING-LONG-TERM-CARE-NEEDS.md).
