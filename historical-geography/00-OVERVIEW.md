@@ -532,3 +532,7 @@ See also [Cities and states in ancient Mesopotamia](CITIES-AND-STATES-IN-ANCIENT
 See also [The Maurya Empire](THE-MAURYA-EMPIRE.md).
 
 See also [Ancient Mesoamerica](ANCIENT-MESOAMERICA.md).
+
+See also [The Greek polis](THE-GREEK-POLIS.md).
+
+See also [The Gupta Empire](THE-GUPTA-EMPIRE.md).
