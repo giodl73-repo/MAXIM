@@ -301,3 +301,5 @@ See also [Curriculum in policy and practice](CURRICULUM-IN-POLICY-AND-PRACTICE.m
 See also [Evidence and inference in educational assessment](EVIDENCE-AND-INFERENCE-IN-EDUCATIONAL-ASSESSMENT.md).
 
 See also [Educational attainment](EDUCATIONAL-ATTAINMENT.md).
+
+See also [Finland's comprehensive school reform](FINLANDS-COMPREHENSIVE-SCHOOL-REFORM.md).
