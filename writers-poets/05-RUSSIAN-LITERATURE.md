@@ -413,3 +413,5 @@ Chekhov's four major plays (The Seagull, Uncle Vanya, Three Sisters, The Cherry 
 **Tolstoy's late life rejected his great novels** — He did. Tolstoy underwent a religious conversion in the 1870s and subsequently declared War and Peace and Anna Karenina morally worthless (because they celebrated the privileged class). He also renounced his copyrights, gave away his property, and tried to live as a peasant. His family found this difficult. He died fleeing his home.
 
 See also [Russian realism](RUSSIAN-REALISM.md).
+
+See also [Soviet literary samizdat](SOVIET-LITERARY-SAMIZDAT.md).

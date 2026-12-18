@@ -104,3 +104,5 @@ See also [West African Vernacular Print Traditions](30-WEST-AFRICAN-VERNACULAR-P
 - [Reading Things Fall Apart](43-THINGS-FALL-APART.md)
 
 See also [Nigerian literature across languages](NIGERIAN-LITERATURE-ACROSS-LANGUAGES.md).
+
+See also [Ghanaian literature and independence](GHANAIAN-LITERATURE-AND-INDEPENDENCE.md).
