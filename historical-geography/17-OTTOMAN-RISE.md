@@ -535,3 +535,5 @@ Europeans called Suleiman "the Magnificent" for his wealth and power display. Ot
 
 **Ottoman decline was very slow**
 The Ottoman Empire is often treated as "declining" after Suleiman. It had serious crises from the 1580s onward (Janissary degeneration, inflation, succession problems). But it survived until 1922 — 356 more years after Suleiman's death. "Decline" for the Ottomans meant a 350-year process. By European standards they were functioning — and dominating — through the 17th century.
+
+See also [The Ottoman Empire in Europe](THE-OTTOMAN-EMPIRE-IN-EUROPE.md).

@@ -1,0 +1,13 @@
+# The Ottoman Empire in Europe
+
+The Ottoman Empire governed substantial parts of southeastern Europe for centuries. The Balkans connected Istanbul with inland routes toward the Danube and central Europe. Ottoman rule took different forms across provinces and frontier districts, and the terms used to describe those lands changed as boundaries shifted. [@r50OttomanEurope] [@r50OttomanRumelia]
+
+## Changing authority in Eastern Rumelia
+
+Eastern Rumelia became an autonomous province under Ottoman suzerainty after the settlement of 1878. Its administration, neighboring authorities, and the Ottoman government made different claims about who could protect residents and control movement. Disputes over migration show how such competing claims affected people as well as borders. [@r50OttomanRumelia]
+
+Putting this late example alongside earlier Ottoman expansion helps distinguish conquest from the arrangements used to govern territory. As the empire lost control in Europe, local and international settlements could redistribute political authority in stages before borders took a more durable form. [@r50OttomanEurope] [@r50OttomanRumelia]
+
+## See also
+
+- [Ottoman rise](17-OTTOMAN-RISE.md)

@@ -14,3 +14,5 @@ Before the canal, some Genesee Valley grain reached Albany by road and continued
 
 - [North American Portages and Inland Navigation](154-NORTH-AMERICAN-PORTAGES.md)
 - [44 — Historic Rail Corridors and Settlement](44-HISTORIC-RAIL-CORRIDORS.md)
+
+See also [Ports and hinterlands](../geography/PORTS-AND-HINTERLANDS.md).
