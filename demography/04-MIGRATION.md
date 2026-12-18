@@ -382,3 +382,5 @@ CLIMATE MIGRATION — PROJECTIONS:
 - [Internal Migration and Usual Residence Rules](13-INTERNAL-MIGRATION-USUAL-RESIDENCE.md)
 
 - [Return Migration and Household Decisions](15-RETURN-MIGRATION-HOUSEHOLD-DECISIONS.md)
+
+See also [Temporary labor migration](TEMPORARY-LABOR-MIGRATION.md).

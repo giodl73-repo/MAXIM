@@ -468,3 +468,5 @@ See also [Inflation](INFLATION.md).
 See also [Dating recessions and recoveries](DATING-RECESSIONS-AND-RECOVERIES.md).
 
 See also [Fiscal policy](FISCAL-POLICY.md).
+
+See also [Exchange-rate regimes](EXCHANGE-RATE-REGIMES.md).
