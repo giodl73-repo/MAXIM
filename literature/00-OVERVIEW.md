@@ -737,3 +737,7 @@ See also [Arabic travel writing and the rihla](ARABIC-TRAVEL-WRITING-AND-THE-RIH
 See also [Vernacular fiction in the May Fourth era](VERNACULAR-FICTION-IN-THE-MAY-FOURTH-ERA.md).
 
 See also [Elegy](ELEGY.md).
+
+See also [Working-class Montreal in French Canadian literature](WORKING-CLASS-MONTREAL-IN-FRENCH-CANADIAN-LITERATURE.md).
+
+See also [The Persian ghazal](THE-PERSIAN-GHAZAL.md).
