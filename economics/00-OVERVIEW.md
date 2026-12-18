@@ -260,3 +260,5 @@ See also [Labor markets](LABOR-MARKETS.md).
 See also [Wage determination](WAGE-DETERMINATION.md).
 
 See also [Measuring economic growth](MEASURING-ECONOMIC-GROWTH.md).
+
+See also [Industrial relations](INDUSTRIAL-RELATIONS.md).
