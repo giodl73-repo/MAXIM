@@ -340,3 +340,5 @@ See also [Savanna landscapes](SAVANNA-LANDSCAPES.md).
 See also [Mediterranean-climate regions](MEDITERRANEAN-CLIMATE-REGIONS.md).
 
 See also [Functional regions and commuting](FUNCTIONAL-REGIONS-AND-COMMUTING.md).
+
+See also [Alpine passes and settlement at the Gotthard](ALPINE-PASSES-AND-SETTLEMENT-AT-THE-GOTTHARD.md).
