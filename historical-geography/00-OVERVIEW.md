@@ -544,3 +544,7 @@ See also [Rome from Republic to Principate](ROME-FROM-REPUBLIC-TO-PRINCIPATE.md)
 See also [Delhi Sultanate patronage at the Qutb complex](DELHI-SULTANATE-PATRONAGE-AT-THE-QUTB-COMPLEX.md).
 
 See also [Tribute in the Aztec Empire](TRIBUTE-IN-THE-AZTEC-EMPIRE.md).
+
+See also [Coalfields and industrial regions in Europe](COALFIELDS-AND-INDUSTRIAL-REGIONS-IN-EUROPE.md).
+
+See also [Trading ports of the Strait of Malacca](TRADING-PORTS-OF-THE-STRAIT-OF-MALACCA.md).
