@@ -14,3 +14,5 @@ The manifesto treats free access as a principle and places responsibility for pu
 
 - [Library and Information Science](00-OVERVIEW.md)
 - [Information Literacy](09-INFORMATION-LITERACY.md)
+
+See also [Bookmobile services](BOOKMOBILE-SERVICES.md).

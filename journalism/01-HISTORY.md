@@ -363,3 +363,5 @@ WATERGATE (1972-1974)
 **Watergate was not just a press story.** The Senate Select Committee, the FBI investigation (ironically driven partly by "Deep Throat" Felt, Watergate's informant), the Supreme Court's ruling on the tapes, and the House Judiciary Committee's impeachment proceedings were all essential. The press documented; the constitutional system acted.
 
 **The "muckraker" label was initially pejorative.** Theodore Roosevelt applied it in a 1906 speech, comparing them to the Man with the Muck-rake in Pilgrim's Progress who could only look downward. He acknowledged the necessity of such journalism while warning against journalists who only saw corruption everywhere. The press reclaimed "muckraker" as a badge of honor.
+
+See also [Wire-service syndication](WIRE-SERVICE-SYNDICATION.md).
