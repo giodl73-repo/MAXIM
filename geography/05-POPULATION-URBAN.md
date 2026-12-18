@@ -400,3 +400,5 @@ African urbanization is increasingly driven by rural poverty pushing people out
 without matching urban job creation — a different dynamic with different outcomes.
 
 See also [Mapping population distribution](MAPPING-POPULATION-DISTRIBUTION.md).
+
+See also [Mapping international migration corridors](MAPPING-INTERNATIONAL-MIGRATION-CORRIDORS.md).

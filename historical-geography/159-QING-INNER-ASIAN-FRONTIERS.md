@@ -11,3 +11,5 @@ A map of Qing expansion can be read alongside records of garrisons, courts and o
 ## See also
 
 - [historical geography](00-OVERVIEW.md)
+
+See also [The Qing dynasty](THE-QING-DYNASTY.md).
