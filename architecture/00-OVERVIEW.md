@@ -410,3 +410,5 @@ See also [Timber Townhouses in Old Rauma](TIMBER-TOWNHOUSES-IN-OLD-RAUMA.md).
 See also [Water in the Generalife Courtyards](WATER-IN-GENERALIFE-COURTYARDS.md).
 
 - [Building enclosure control layers](BUILDING-ENCLOSURE-CONTROL-LAYERS.md)
+
+- [Building insulation and thermal bridging](BUILDING-INSULATION-AND-THERMAL-BRIDGING.md)
