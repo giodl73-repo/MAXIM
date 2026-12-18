@@ -733,3 +733,7 @@ See also [The lyric speaker](THE-LYRIC-SPEAKER.md).
 See also [Canadian short fiction in English](CANADIAN-SHORT-FICTION-IN-ENGLISH.md).
 
 See also [Arabic travel writing and the rihla](ARABIC-TRAVEL-WRITING-AND-THE-RIHLA.md).
+
+See also [Vernacular fiction in the May Fourth era](VERNACULAR-FICTION-IN-THE-MAY-FOURTH-ERA.md).
+
+See also [Elegy](ELEGY.md).
