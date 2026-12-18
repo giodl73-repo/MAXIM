@@ -577,3 +577,5 @@ RECLOSER-FUSE COORDINATION:
 *Next: 06-ENERGY-STORAGE.md — pumped hydro, batteries, flywheels, hydrogen, LDES*
 *See also: 00-OVERVIEW.md for the inertia-as-distributed-system analogy*
 *See also: 09-RESILIENCE.md for the 2003 blackout technical detail and N-1 criterion*
+
+See also [Grid balancing](GRID-BALANCING.md).

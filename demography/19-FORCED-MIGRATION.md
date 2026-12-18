@@ -14,3 +14,5 @@ A flood may force people to evacuate within their country and become internally 
 
 - [Migration](04-MIGRATION.md)
 - [International migration and temporary mobility](22-INTERNATIONAL-MIGRATION-AND-TEMPORARY-MOBILITY.md)
+
+See also [Vietnamese refugee sponsorship in Canada](VIETNAMESE-REFUGEE-SPONSORSHIP-IN-CANADA.md).

@@ -268,3 +268,5 @@ See also [The continuity correction](101-CONTINUITY-CORRECTION.md).
 See also [Discrete probability models](102-DISCRETE-PROBABILITY-MODELS.md).
 
 See also [Reading a probability distribution](READING-A-PROBABILITY-DISTRIBUTION.md).
+
+See also [Sampling distributions](SAMPLING-DISTRIBUTIONS.md).

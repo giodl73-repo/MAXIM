@@ -676,3 +676,9 @@ See also [Austronesian languages](AUSTRONESIAN-LANGUAGES.md).
 See also [Dravidian languages](DRAVIDIAN-LANGUAGES.md).
 
 See also [Uralic languages](URALIC-LANGUAGES.md).
+
+See also [Quechuan languages](QUECHUAN-LANGUAGES.md).
+
+See also [Korean speech levels](KOREAN-SPEECH-LEVELS.md).
+
+See also [Pama–Nyungan languages](PAMA-NYUNGAN-LANGUAGES.md).

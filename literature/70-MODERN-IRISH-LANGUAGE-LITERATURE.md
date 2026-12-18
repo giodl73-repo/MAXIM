@@ -41,3 +41,5 @@ Nuala Ní Dhomhnaill writes in Irish, and translations have helped her poems cir
 
 - [Irish Dialects and the Gaeltacht](../world-languages/22-IRISH-DIALECTS-GAELTACHT.md) introduces regional varieties and Irish-speaking communities.
 - [Modern Greek Fiction and the Language Question](69-MODERN-GREEK-FICTION-LANGUAGE-QUESTION.md) examines the literary uses of regional speech and register.
+
+See also [Modern Irish literature in English](MODERN-IRISH-LITERATURE-IN-ENGLISH.md).

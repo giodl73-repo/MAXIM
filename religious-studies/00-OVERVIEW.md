@@ -637,3 +637,5 @@ See also [Consecration of places](CONSECRATION-OF-PLACES.md).
 See also [Ancestor veneration in West Africa](ANCESTOR-VENERATION-IN-WEST-AFRICA.md).
 
 See also [The succession to Muhammad](SUCCESSION-TO-MUHAMMAD.md).
+
+See also [Religious law](RELIGIOUS-LAW.md).

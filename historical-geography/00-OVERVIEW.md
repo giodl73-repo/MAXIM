@@ -654,3 +654,19 @@ See also [Interwar Europe](INTERWAR-EUROPE.md).
 See also [Australian federation](AUSTRALIAN-FEDERATION.md).
 
 See also [The capture of Rome and Italian unification](THE-CAPTURE-OF-ROME-AND-ITALIAN-UNIFICATION.md).
+
+See also [The history of the Andes](THE-HISTORY-OF-THE-ANDES.md).
+
+See also [The Atlantic slave trade](THE-ATLANTIC-SLAVE-TRADE.md).
+
+See also [United States industrialization](UNITED-STATES-INDUSTRIALIZATION.md).
+
+See also [The 1947–1948 partition of Palestine](THE-1947-1948-PARTITION-OF-PALESTINE.md).
+
+See also [Nauru and the phosphate economy](NAURU-AND-THE-PHOSPHATE-ECONOMY.md).
+
+See also [The making of Bolívar’s Gran Colombia](THE-MAKING-OF-BOLIVARS-GRAN-COLOMBIA.md).
+
+See also [The physical geography of the Okavango Delta](THE-PHYSICAL-GEOGRAPHY-OF-THE-OKAVANGO-DELTA.md).
+
+See also [The referendum on Algerian independence](THE-REFERENDUM-ON-ALGERIAN-INDEPENDENCE.md).

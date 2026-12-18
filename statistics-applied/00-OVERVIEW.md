@@ -330,3 +330,5 @@ See also [School Enrollment Statistics and Cohort Measures](22-SCHOOL-ENROLLMENT
 See also [Labor Force Participation Denominators](LABOR-FORCE-PARTICIPATION-DENOMINATORS.md).
 
 See also [Robust measures of spread](ROBUST-MEASURES-OF-SPREAD.md).
+
+See also [Simpson’s paradox in admissions data](SIMPSONS-PARADOX-IN-ADMISSIONS-DATA.md).

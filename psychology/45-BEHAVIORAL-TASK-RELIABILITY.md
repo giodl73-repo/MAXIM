@@ -11,3 +11,5 @@ A study testing an experimental effect and a study relating individual scores to
 ## See also
 
 - [Within-person designs](40-WITHIN-PERSON-DESIGNS.md)
+
+See also [Inter-rater reliability](INTER-RATER-RELIABILITY.md).

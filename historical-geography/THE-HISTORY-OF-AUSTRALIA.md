@@ -1,0 +1,13 @@
+# The history of Australia
+
+Aboriginal and Torres Strait Islander peoples had distinct laws, languages, and relationships to Country long before British colonization. The First Fleet established a British settlement at Sydney Cove in 1788 on Gadigal Country. Settler expansion brought dispossession and changes in political authority, while Indigenous communities maintained knowledge, relationships, and claims to land. [@r50AustralianCensusHistory] [@r50MaboDecision]
+
+## Colonies and federation
+
+The British colonies developed separate governments. In 1901 six colonies federated as states of the Commonwealth of Australia. The new constitution established a federal government while retaining state governments. Political rights and official treatment of Indigenous peoples continued to be shaped by exclusionary laws and practices. [@r48AustralianConstitution] [@r50AustralianCensusHistory]
+
+The 1992 Mabo decision recognized native title at common law in a case brought by people from the Murray Islands in the Torres Strait. This decision changed the legal recognition of Indigenous relationships to land. Its history belongs alongside the history of federation, because state formation and the treatment of earlier laws and rights are connected but distinct questions. [@r50MaboDecision]
+
+## See also
+
+- [Australian federation](AUSTRALIAN-FEDERATION.md)

@@ -36,3 +36,5 @@ The National Museum of the American Indian presents *degikup* baskets by Datsola
 Record the basket's catalogue number as well as the names used for the maker. Many names can refer to one person, and the catalogue number identifies the particular work if the wording of its attribution changes. [@r3NmaiBasketBowl] [@r3NevadaDatsolalee]
 
 See also [Greek vase painting attribution](20-GREEK-VASE-PAINTING-ATTRIBUTION.md) for a distinct tradition in which the wording of an attribution carries evidentiary weight.
+
+See also [Basketry](BASKETRY.md).

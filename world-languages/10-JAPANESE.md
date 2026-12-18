@@ -541,3 +541,5 @@ Subordinate clauses come BEFORE their main verb, so nested sentences
 look like: [[[clause] clause] main verb].
 
 See also [Japonic languages](JAPONIC-LANGUAGES.md).
+
+See also [Japanese honorific language](JAPANESE-HONORIFIC-LANGUAGE.md).

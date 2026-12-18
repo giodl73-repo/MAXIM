@@ -887,3 +887,21 @@ See also [The detective novel](THE-DETECTIVE-NOVEL.md).
 See also [Science fiction](SCIENCE-FICTION.md).
 
 See also [Modern Nepali literature](MODERN-NEPALI-LITERATURE.md).
+
+See also [Modern Polish literature](MODERN-POLISH-LITERATURE.md).
+
+See also [Australian literature](AUSTRALIAN-LITERATURE.md).
+
+See also [Literatures of the Nordic countries](LITERATURES-OF-THE-NORDIC-COUNTRIES.md).
+
+See also [New Zealand literature](NEW-ZEALAND-LITERATURE.md).
+
+See also [Children’s literature](CHILDRENS-LITERATURE.md).
+
+See also [Oral epic traditions](ORAL-EPIC-TRADITIONS.md).
+
+See also [Modern Spanish literature](MODERN-SPANISH-LITERATURE.md).
+
+See also [Modern Greek poetry](MODERN-GREEK-POETRY.md).
+
+See also [The assembly in Lord of the Flies](THE-ASSEMBLY-IN-LORD-OF-THE-FLIES.md).

@@ -348,3 +348,5 @@ them, and reason about them as one creation. It is the join key MARC never had.
 [Union Catalogs and Interlibrary Discovery](14-UNION-CATALOGS-INTERLIBRARY-DISCOVERY.md) follows an edition from its bibliographic description to reported holdings and a loan request.
 
 See also [Bibliographic editions](BIBLIOGRAPHIC-EDITIONS.md).
+
+See also [Descriptive metadata](DESCRIPTIVE-METADATA.md).

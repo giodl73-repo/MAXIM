@@ -380,3 +380,5 @@ Bolt holes:    ⌀0.020 M ⊕ A B C   (position at MMC)
 **Profile vs position for holes**: Position controls hole center location. Profile controls the full geometry of the hole including size and form. Use position for fastener holes. Use profile for precision features where all geometric aspects matter simultaneously.
 
 **Virtual condition and gauging**: A fixed-size gauge checks whether the feature at its worst case (MMC + maximum positional error) would still assemble. That worst-case envelope IS the virtual condition. Go gauges = check virtual condition (will the mating part fit?). No-Go gauges = check that the feature hasn't exceeded LMC (wall too thin?).
+
+See also [Manufacturing tolerances](MANUFACTURING-TOLERANCES.md).

@@ -628,3 +628,5 @@ by the right. The Nazis closed it for political reasons, not just aesthetic ones
 The Nazis had their own modernism (Albert Speer's neoclassicism was not gothic revival
 — it was rationalized classical stripped of detail, which shares much with the
 International Style's abstraction).
+
+See also [Modernism at Paimio Sanatorium](MODERNISM-AT-PAIMIO-SANATORIUM.md).

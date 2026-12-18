@@ -348,3 +348,5 @@ See also [The Khyber Pass and routes between valleys](THE-KHYBER-PASS-AND-ROUTES
 See also [Political boundaries](POLITICAL-BOUNDARIES.md).
 
 See also [The Åland Islands and maritime boundaries](../historical-geography/THE-ALAND-ISLANDS-AND-MARITIME-BOUNDARIES.md).
+
+See also [Geography of tourism](GEOGRAPHY-OF-TOURISM.md).

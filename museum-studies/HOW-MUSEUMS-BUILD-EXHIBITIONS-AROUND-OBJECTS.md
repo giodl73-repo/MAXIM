@@ -15,3 +15,5 @@ The exhibition's regional history came from the selection and arrangement of man
 ## See also
 
 - [Exhibition labels and object interpretation](04-EXHIBITION-LABELS-OBJECT-INTERPRETATION.md)
+
+See also [Accessible exhibition design](ACCESSIBLE-EXHIBITION-DESIGN.md).

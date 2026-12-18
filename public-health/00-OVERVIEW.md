@@ -247,3 +247,7 @@ See also [Hospitals in referral networks](HOSPITALS-IN-REFERRAL-NETWORKS.md).
 See also [Emergency medical services as a system](EMERGENCY-MEDICAL-SERVICES-AS-A-SYSTEM.md).
 
 See also [Maternal health systems](MATERNAL-HEALTH-SYSTEMS.md).
+
+See also [Indoor air quality and public health](INDOOR-AIR-QUALITY-AND-PUBLIC-HEALTH.md).
+
+See also [Health communication](HEALTH-COMMUNICATION.md).

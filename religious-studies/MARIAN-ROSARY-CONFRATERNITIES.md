@@ -13,3 +13,5 @@ An instruction for members describes what organizers expected. An enrollment reg
 - [The Rosary and Lay Devotion](83-ROSARY-LAY-DEVOTION.md)
 
 See also [Catholic Confraternities in Colonial Mexico](CATHOLIC-CONFRATERNITIES-IN-COLONIAL-MEXICO.md).
+
+See also [The Rosary Brotherhood of Ouro Preto](THE-ROSARY-BROTHERHOOD-OF-OURO-PRETO.md).

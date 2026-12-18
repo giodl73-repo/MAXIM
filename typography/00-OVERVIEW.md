@@ -269,3 +269,5 @@ WOFF2 is a container and compression wrapper around OpenType or TrueType. The ac
 
 **Variable fonts are not "the same as web fonts"**
 Variable fonts are a feature of the OpenType spec (added 2016), not a delivery format. Any variable OpenType font can be served as WOFF2. "Web font" just means a font loaded via CSS `@font-face` — which can be static or variable.
+
+See also [Type specimens](TYPE-SPECIMENS.md).

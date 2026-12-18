@@ -263,3 +263,5 @@ TEMPERATURE MILESTONES:
 **The 1.5°C target is about risk, not a physical cliff**: Crossing 1.5°C doesn't trigger catastrophe at exactly that moment. It's a risk threshold — probability of activating certain tipping elements increases, more extreme events occur, adaptation costs rise sharply. The IPCC framing is probabilistic, not binary.
 
 **Attribution science is established**: Modern attribution (whether a specific extreme event was made more likely/severe by climate change) uses counterfactual modeling — run climate models with and without anthropogenic forcing, compare event probability distributions. It's not speculation; it's the same methodology as pharmaceutical clinical trials.
+
+See also [Glaciers and ice sheets](GLACIERS-AND-ICE-SHEETS.md).

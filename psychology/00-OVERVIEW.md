@@ -478,3 +478,5 @@ See also [Generalization and discrimination learning](GENERALIZATION-AND-DISCRIM
 See also [The Stroop color–word task](STROOP-COLOR-WORD-TASK.md).
 
 See also [Emotion recognition](EMOTION-RECOGNITION.md).
+
+See also [Psychological experiments](PSYCHOLOGICAL-EXPERIMENTS.md).

@@ -1,0 +1,16 @@
+# Dramatic staging
+
+Dramatic staging is the arrangement of a performance in space and time. It includes where performers stand, when they move, what they interact with, and how attention shifts between them. Planned positions and movements are often called blocking. [@r50TheatricalSpace]
+
+## Staging for different audiences
+
+An actor crossing to a doorway can reveal an intention to leave or draw attention to someone about to enter. Where that action is visible depends on the arrangement of performers, scenery, and spectators. An arrangement that reads clearly from a frontal proscenium audience may obscure a facial expression or gesture from part of a thrust-stage audience. [@r50TheatricalSpace]
+
+Rehearsal can test a staging choice from different seats and at full speaking pace. A change in the timing or path of a crossing can preserve the meaning of a scene while making the relevant action easier to see. The playing space helps determine how a decision about movement works in performance. [@r50TheatricalSpace]
+
+## See also
+
+- [Stagecraft](06-STAGECRAFT.md)
+- [Brecht’s 1949 Berlin staging of Mother Courage](BRECHTS-1949-BERLIN-STAGING-OF-MOTHER-COURAGE.md)
+
+See also [Theatre audiences](THEATRE-AUDIENCES.md).

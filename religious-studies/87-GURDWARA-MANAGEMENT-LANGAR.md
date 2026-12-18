@@ -25,3 +25,5 @@ A gurdwara may have a committee or other arrangements for managing property and 
 See also [Sikhism](14-SIKHISM.md) and [Sikh gurdwaras and kirtan](66-SIKH-SCRIPTURE-KIRTAN.md).
 
 See also [The Nishan Sahib at the Gurdwara](THE-NISHAN-SAHIB-AT-THE-GURDWARA.md).
+
+See also [Langar at Sri Darbar Sahib](LANGAR-AT-SRI-DARBAR-SAHIB.md).

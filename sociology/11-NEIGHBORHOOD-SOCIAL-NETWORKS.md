@@ -11,3 +11,5 @@ Neighborhood studies also examine shared expectations about whether residents wi
 ## See also
 
 - [sociology](00-OVERVIEW.md)
+
+See also [Civic participation](CIVIC-PARTICIPATION.md).

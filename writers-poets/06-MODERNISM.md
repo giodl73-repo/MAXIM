@@ -403,3 +403,5 @@ Musil's The Man Without Qualities (Der Mann ohne Eigenschaften, 1930–1943, unf
 **Kafka was depressed and his fiction shows it** — Kafka was famously anxious and tubercular, but his fiction is also often extremely funny. The Metamorphosis contains genuinely comic moments; The Trial has black comedy throughout. Kafka laughed while reading his stories to friends. The "Kafkaesque" as pure nightmare misses the comic absurdism.
 
 **Woolf is impressionistic and vague** — The opposite. Woolf's prose is formally controlled with great precision. The movement of consciousness in Mrs. Dalloway follows traceable patterns — what triggers each memory, how each mind works differently. Her essays (A Room of One's Own, "Modern Fiction") are among the most clearly argued literary-theoretical works of the century.
+
+See also [Literary imagism](../literature/LITERARY-IMAGISM.md).

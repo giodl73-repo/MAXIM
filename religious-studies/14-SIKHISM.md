@@ -62,3 +62,5 @@ See also [the Dharmic traditions survey](02-DHARMIC.md).
 See also [Sikh Gurdwara Management and Langar](87-GURDWARA-MANAGEMENT-LANGAR.md).
 
 See also [Anand Karaj](ANAND-KARAJ.md).
+
+See also [Sikh religious institutions](SIKH-RELIGIOUS-INSTITUTIONS.md).

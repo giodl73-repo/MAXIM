@@ -11,3 +11,5 @@ Britain faced a different immediate choice in September 1931. After sustained go
 ## See also
 
 - [Central European population transfers](158-CENTRAL-EUROPE-POPULATION-TRANSFERS.md)
+
+See also [Postwar European integration](POSTWAR-EUROPEAN-INTEGRATION.md).

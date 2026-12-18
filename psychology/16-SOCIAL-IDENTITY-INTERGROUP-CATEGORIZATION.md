@@ -41,3 +41,5 @@ In field settings, groups may have histories, unequal resources, and different o
 See also [Group Polarization and Information Exchange](24-GROUP-POLARIZATION.md).
 
 See also [Pluralistic Ignorance](27-PLURALISTIC-IGNORANCE.md).
+
+See also [Intergroup contact](INTERGROUP-CONTACT.md).

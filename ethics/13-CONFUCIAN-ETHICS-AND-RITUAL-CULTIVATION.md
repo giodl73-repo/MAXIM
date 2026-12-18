@@ -11,3 +11,5 @@ The text places ethical cultivation within relationships rather than treating it
 ## See also
 
 - [Ethics](00-OVERVIEW.md)
+
+See also [Confucian philosophy](../philosophy/CONFUCIAN-PHILOSOPHY.md).

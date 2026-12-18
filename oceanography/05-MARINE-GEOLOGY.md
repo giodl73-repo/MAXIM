@@ -378,3 +378,5 @@ APPLICATIONS:
     ODP Hole 504B, etc.: cored basalt age matches predicted
     from anomaly sequence → confirmed the theory
 ```
+
+See also [Hydrothermal vents](HYDROTHERMAL-VENTS.md).

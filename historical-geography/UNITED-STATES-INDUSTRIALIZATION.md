@@ -1,0 +1,9 @@
+# United States industrialization
+
+Industrialization in the United States accelerated in the late nineteenth century as factories expanded, machines took over some tasks, and railroads linked producers to more distant buyers. A factory could divide work into small operations and produce larger quantities than an independent workshop. The change affected what workers made and how they were managed. [@r50Slot994]
+
+Expanding production also brought disputes over pay, hours, safety, and control of work. A machine can be studied as an invention, but records of its use show who operated it and how production was organized around it. Such records help connect changes in output to changes in everyday factory life. [@r50Slot994]
+
+## See also
+
+- [Historical geography](00-OVERVIEW.md)

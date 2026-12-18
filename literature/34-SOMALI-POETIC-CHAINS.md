@@ -50,3 +50,5 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 - Establish the order and authorship of the contributions.
 - Find the repeated sound in the Somali text.
 - Describe what a later poem adds and cite the passage that supports it.
+
+See also [Somali literature](SOMALI-LITERATURE.md).

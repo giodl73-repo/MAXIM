@@ -14,3 +14,5 @@ The 75 percent threshold is an operational measure used in that report. It ident
 
 - [Equity in education](08-EQUITY.md)
 - [School attendance boundaries and surveys](28-US-SCHOOL-ATTENDANCE-BOUNDARY-SURVEY.md)
+
+See also [Residential segregation](../sociology/RESIDENTIAL-SEGREGATION.md).

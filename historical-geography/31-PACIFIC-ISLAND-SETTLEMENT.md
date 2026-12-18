@@ -54,3 +54,5 @@ See also the [historical geography overview](00-OVERVIEW.md).
 - Keep demonstrated navigational possibility distinct from claims about a specific ancient route.
 
 See also [Indigenous Australian Trade and Exchange](42-INDIGENOUS-AUSTRALIAN-TRADE.md).
+
+See also [Hōkūleʻa’s 1976 voyage to Tahiti](HOKULEAS-1976-VOYAGE-TO-TAHITI.md).

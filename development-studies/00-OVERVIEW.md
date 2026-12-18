@@ -253,3 +253,5 @@ DEVELOPMENT STUDIES MODULE MAP
 **Dependency theory is not Marxism**: It emerged partly from Marxist roots (Frank) but includes structuralists (Prebisch, ECLA) who were not Marxist. The policy implication of ECLA dependency was ISI (still within capitalism), not socialist revolution.
 
 **MDGs vs. SDGs**: MDGs (2000–2015) were 8 goals focused on developing countries, poverty-oriented. SDGs (2015–2030) are 17 goals applying to all countries, much broader. The comprehensiveness of SDGs is both a strength (systemic) and weakness (no clear priority ordering).
+
+See also [Economic development](ECONOMIC-DEVELOPMENT.md).

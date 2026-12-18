@@ -435,3 +435,5 @@ Why no glue? Traditional Japanese buildings are designed to flex in earthquakes.
 **Plywood does not need frame-and-panel**: the cross-grain lamination eliminates most movement, so plywood cabinet sides can be glued solidly at corners. This is why modern casework uses plywood construction — a flat-pack particleboard cabinet exploits the same stability principle.
 
 **Mortise-and-tenon is not just for wood**: the principle — a tongue fitting into a hole — appears in IKEA's wooden dowel alignment pegs, in precast concrete connections, in injection molds, and in printed circuit board edge connectors. It's a universal fastening geometry.
+
+See also [Chinese hardwood furniture joinery](CHINESE-HARDWOOD-FURNITURE-JOINERY.md).

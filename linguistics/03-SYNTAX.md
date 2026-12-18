@@ -507,3 +507,5 @@ Minimalism's copy theory, HPSG's movement-free constraint-based approach, LFG's 
 See also [Basic word order](BASIC-WORD-ORDER.md).
 
 See also [Grammatical agreement](GRAMMATICAL-AGREEMENT.md).
+
+See also [Grammatical mood](GRAMMATICAL-MOOD.md).

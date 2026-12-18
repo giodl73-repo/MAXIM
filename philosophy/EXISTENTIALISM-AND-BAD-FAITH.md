@@ -11,3 +11,5 @@ A reading of bad faith can therefore ask which facts the person acknowledges, wh
 ## See also
 
 - [Philosophy](00-OVERVIEW.md)
+
+See also [Existentialism](EXISTENTIALISM.md).

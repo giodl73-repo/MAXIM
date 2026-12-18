@@ -14,3 +14,5 @@ An appropriation specifies what can be spent. An estimate of its effect on outpu
 
 - [Macroeconomics](04-MACROECONOMICS.md)
 - [Dating recessions and recoveries](DATING-RECESSIONS-AND-RECOVERIES.md)
+
+See also [Monetary policy](MONETARY-POLICY.md).

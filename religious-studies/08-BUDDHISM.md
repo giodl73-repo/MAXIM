@@ -97,3 +97,5 @@ See also [Bodhisattvas in Mahayana](163-BODHISATTVAS-IN-MAHAYANA.md).
 See also [The Deer Park sermon in Buddhist collections](DEER-PARK-SERMON-IN-BUDDHIST-COLLECTIONS.md).
 
 See also [The Diamond Sutra in early print](THE-DIAMOND-SUTRA-IN-EARLY-PRINT.md).
+
+See also [The spread of Buddhism to East Asia](THE-SPREAD-OF-BUDDHISM-TO-EAST-ASIA.md).

@@ -401,3 +401,11 @@ See also [Social norms in psychology](SOCIAL-NORMS-IN-PSYCHOLOGY.md).
 See also [Self-affirmation theory](SELF-AFFIRMATION-THEORY.md).
 
 See also [Helping behavior](HELPING-BEHAVIOR.md).
+
+See also [Social influence](SOCIAL-INFLUENCE.md).
+
+See also [Attribution theory](ATTRIBUTION-THEORY.md).
+
+See also [Interpersonal attraction](INTERPERSONAL-ATTRACTION.md).
+
+See also [Sherif’s autokinetic experiments](SHERIFS-AUTOKINETIC-EXPERIMENTS.md).

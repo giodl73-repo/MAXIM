@@ -303,3 +303,5 @@ aboutness but conflates "mentions" with "is about." Every advance past plain
 keyword matching — controlled vocabularies, link analysis, and later semantic
 embeddings — is an attempt to estimate aboutness more faithfully than word counts
 allow.
+
+See also [Abstracting services](ABSTRACTING-SERVICES.md).

@@ -41,3 +41,5 @@ The through railway opened in 1855, decades before ships could pass through the 
 - [The Cibao Valley and Dominican Market Towns](84-CIBAO-VALLEY-DOMINICAN-MARKET-TOWNS.md) traces inland collection and transfers on another route to the Caribbean.
 
 - [Valparaíso and the Pacific Port Network](89-VALPARAISO-PACIFIC-PORT-NETWORK.md) traces steamship connections along the Pacific coast.
+
+See also [The history of Central America](THE-HISTORY-OF-CENTRAL-AMERICA.md).

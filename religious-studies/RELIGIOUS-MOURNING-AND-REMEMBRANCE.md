@@ -14,3 +14,5 @@ The Sōtō Zen tradition describes memorial services held at intervals after dea
 
 - [Religious ritual](159-RELIGIOUS-RITUAL.md)
 - [Jewish burial societies](107-JEWISH-BURIAL-SOCIETIES.md)
+
+See also [Civil religion and public remembrance](CIVIL-RELIGION-AND-PUBLIC-REMEMBRANCE.md).

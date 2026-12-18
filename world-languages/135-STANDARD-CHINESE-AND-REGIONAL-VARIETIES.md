@@ -13,3 +13,5 @@ Beijing speech often uses *erhua*, an r-like colouring at the end of a syllable,
 ## See also
 
 - [Mandarin Chinese — Language Reference (Deep Dive)](09-MANDARIN.md)
+
+See also [Sino-Tibetan languages](SINO-TIBETAN-LANGUAGES.md).

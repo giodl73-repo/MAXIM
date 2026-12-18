@@ -14,3 +14,5 @@ Autobiographers select events and reconstruct experiences from a later position.
 
 - [Literary genres](182-LITERARY-GENRES.md)
 - [Tibetan life writing and namthar](64-TIBETAN-LIFE-WRITING-NAMTHAR.md)
+
+See also [Memoir](MEMOIR.md).

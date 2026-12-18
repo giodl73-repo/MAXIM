@@ -50,3 +50,5 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md) and [S
 - Identify the edition, manuscript witness, or performance.
 - Count segments and compare endings within and across stanzas.
 - Treat the visual line break and the metrical boundary as separate observations.
+
+See also [East African literature](EAST-AFRICAN-LITERATURE.md).

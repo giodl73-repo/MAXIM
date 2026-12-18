@@ -14,3 +14,5 @@ Japanese hiragana signs such as か (*ka*) and な (*na*) each represent a conso
 
 - [Cherokee Syllabary Newspaper Printing](CHEROKEE-SYLLABARY-NEWSPAPER-PRINTING.md)
 - [Alphabetic writing](../linguistics/31-ALPHABETIC-WRITING.md)
+
+See also [Cree syllabics](CREE-SYLLABICS.md).

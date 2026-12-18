@@ -498,3 +498,5 @@ Prototyping exists to answer questions. When there are no remaining questions, p
 
 **"How might we" questions are divergent prompts, not solution requests.**
 "How might we make medication tracking easier for nurses?" is a divergent framing -- it invites any solution. It is not asking for one answer. The "HMW" format was developed by IDEO to keep teams in generative mode when they reflexively move to evaluation.
+
+See also [Industrial design models](INDUSTRIAL-DESIGN-MODELS.md).

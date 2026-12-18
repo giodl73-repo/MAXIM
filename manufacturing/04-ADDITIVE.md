@@ -391,3 +391,5 @@ Properties: good — near-wrought possible with proper parameters
 **SLS powder reuse**: Unsintered SLS powder can be partially recycled (typically 50:50 virgin:used), but aged powder degrades part properties. Binder jet powder is more reusable. SLM/DMLS powder is more expensive and recycling protocols are tighter.
 
 **HIP (Hot Isostatic Pressing)**: HIP at ~900°C and 100 MPa argon pressure closes internal voids via plastic deformation. For flight-critical DMLS Ti-6Al-4V, HIP is mandatory — it takes density from 99.5% to 99.9%+ and dramatically improves fatigue life.
+
+See also [Qualifying additive manufacturing processes](QUALIFYING-ADDITIVE-MANUFACTURING-PROCESSES.md).
