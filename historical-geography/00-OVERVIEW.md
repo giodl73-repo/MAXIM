@@ -538,3 +538,7 @@ See also [The Greek polis](THE-GREEK-POLIS.md).
 See also [The Gupta Empire](THE-GUPTA-EMPIRE.md).
 
 See also [Cities and rulers in the Classic Maya world](CITIES-AND-RULERS-IN-THE-CLASSIC-MAYA-WORLD.md).
+
+See also [Rome from Republic to Principate](ROME-FROM-REPUBLIC-TO-PRINCIPATE.md).
+
+See also [Delhi Sultanate patronage at the Qutb complex](DELHI-SULTANATE-PATRONAGE-AT-THE-QUTB-COMPLEX.md).
