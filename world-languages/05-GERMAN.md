@@ -416,3 +416,5 @@ natural contexts; strict grammar allows es. Don't overthink it.
   Long vowel + ß: Straße, groß, Maß
   ß is only lowercase; uppercase = SS.
   Austria/Switzerland: ss used everywhere instead.
+
+See also [German as an international language](GERMAN-AS-AN-INTERNATIONAL-LANGUAGE.md).
