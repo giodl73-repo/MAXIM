@@ -450,3 +450,5 @@ See also [Grain Warehouses and Dock Architecture](GRAIN-WAREHOUSES-AND-DOCK-ARCH
 See also [Housing typologies in architectural history](HOUSING-TYPOLOGIES-IN-ARCHITECTURAL-HISTORY.md).
 
 See also [South Asian temple architecture](SOUTH-ASIAN-TEMPLE-ARCHITECTURE.md).
+
+See also [Chinese garden design](CHINESE-GARDEN-DESIGN.md).

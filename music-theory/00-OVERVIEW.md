@@ -427,3 +427,5 @@ See also [Symphonic form](34-SYMPHONIC-FORM.md).
 See also [Sacred music in worship and performance](SACRED-MUSIC-IN-WORSHIP-AND-PERFORMANCE.md).
 
 See also [Choral music and vocal parts](CHORAL-MUSIC-AND-VOCAL-PARTS.md).
+
+See also [Rhythmic cycles in a Hindustani tabla performance](RHYTHMIC-CYCLES-IN-A-HINDUSTANI-TABLA-PERFORMANCE.md).

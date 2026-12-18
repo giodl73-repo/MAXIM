@@ -11,3 +11,5 @@ Landmarks help people connect a map or direction to the place they are standing.
 ## See also
 
 - [Graphic design](00-OVERVIEW.md)
+
+See also [The London Underground diagram of Harry Beck](THE-LONDON-UNDERGROUND-DIAGRAM-OF-HARRY-BECK.md).
