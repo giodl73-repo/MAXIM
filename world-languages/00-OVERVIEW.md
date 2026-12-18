@@ -646,3 +646,7 @@ See also [The Latin alphabet reform in Turkey](136-THE-LATIN-ALPHABET-REFORM-IN-
 See also [The Bengali language](137-BENGALI-LANGUAGE.md).
 
 See also [Cantonese](138-CANTONESE.md).
+
+See also [National varieties of Standard German](139-NATIONAL-VARIETIES-OF-STANDARD-GERMAN.md).
+
+See also [Francophone language institutions](140-FRANCOPHONE-LANGUAGE-INSTITUTIONS.md).
