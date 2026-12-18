@@ -12,3 +12,5 @@ Institutions can influence the process through schooling, employment, media, and
 
 - [Language contact](11-LANGUAGE-CONTACT.md)
 - [Palenquero language maintenance](../world-languages/87-PALENQUERO-LANGUAGE-MAINTENANCE.md)
+
+See also [Language revitalization](LANGUAGE-REVITALIZATION.md).
