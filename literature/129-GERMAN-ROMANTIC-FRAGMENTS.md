@@ -13,3 +13,5 @@ A fragment can feel self-contained in its wording and open in the questions it r
 - [Literature](00-OVERVIEW.md)
 
 See also [Narrative Voice in Goethe’s Erlkönig](NARRATIVE-VOICE-IN-GOETHES-ERLKONIG.md).
+
+See also [Romanticism in German literature](ROMANTICISM-IN-GERMAN-LITERATURE.md).
