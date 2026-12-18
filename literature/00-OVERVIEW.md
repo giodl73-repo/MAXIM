@@ -721,3 +721,7 @@ See also [The classical Arabic ode](THE-CLASSICAL-ARABIC-ODE.md).
 See also [The Classic of Poetry](THE-CLASSIC-OF-POETRY.md).
 
 See also [Openings in epic poetry](OPENINGS-IN-EPIC-POETRY.md).
+
+See also [American modernist fiction](AMERICAN-MODERNIST-FICTION.md).
+
+See also [The Cairo Trilogy and modern Arabic fiction](THE-CAIRO-TRILOGY-AND-MODERN-ARABIC-FICTION.md).
