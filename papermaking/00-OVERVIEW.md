@@ -279,3 +279,5 @@ container) recycling produces testliner — adequate for boxes but not kraft sac
 from 1900–1980 are crumbling in library archives now. Alkaline (pH 7.5–8.5)
 and buffered (calcium carbonate) paper lasts centuries. Switch to alkaline
 papermaking happened in 1980s–90s for fine paper grades.
+
+- [Paper grain and directional properties](PAPER-GRAIN-AND-DIRECTIONAL-PROPERTIES.md)
