@@ -761,3 +761,7 @@ See also [Philosophical storytelling in al-Andalus](PHILOSOPHICAL-STORYTELLING-I
 See also [Qing literati satire in The Scholars](QING-LITERATI-SATIRE-IN-THE-SCHOLARS.md).
 
 See also [Bildungsroman](BILDUNGSROMAN.md).
+
+See also [The Harlem Renaissance](THE-HARLEM-RENAISSANCE.md).
+
+See also [Night travel in Ibn Battuta’s Rihla](NIGHT-TRAVEL-IN-IBN-BATTUTAS-RIHLA.md).
