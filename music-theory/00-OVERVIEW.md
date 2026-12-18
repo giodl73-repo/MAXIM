@@ -409,3 +409,5 @@ See also [Binary and ternary musical forms](BINARY-AND-TERNARY-MUSICAL-FORMS.md)
 See also [Hearing and notating syncopation](HEARING-AND-NOTATING-SYNCOPATION.md).
 
 See also [Harmonic function in tonal music](HARMONIC-FUNCTION-IN-TONAL-MUSIC.md).
+
+See also [Imitative counterpoint](IMITATIVE-COUNTERPOINT.md).

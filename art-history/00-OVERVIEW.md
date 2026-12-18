@@ -488,3 +488,5 @@ See also [Painting genres](PAINTING-GENRES.md).
 See also [Landscape painting](LANDSCAPE-PAINTING.md).
 
 See also [Portraiture](PORTRAITURE.md).
+
+See also [The Dutch painting market in the seventeenth century](THE-DUTCH-PAINTING-MARKET-IN-THE-SEVENTEENTH-CENTURY.md).
