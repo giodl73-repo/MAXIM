@@ -448,3 +448,11 @@ See also [Procedural memory](60-PROCEDURAL-MEMORY.md).
 See also [Adolescent development](61-ADOLESCENT-DEVELOPMENT.md).
 
 See also [Priming](62-PRIMING.md).
+
+See also [Cognitive development in childhood](63-COGNITIVE-DEVELOPMENT-IN-CHILDHOOD.md).
+
+See also [Forgetting](64-FORGETTING.md).
+
+See also [Temperament and goodness of fit](65-TEMPERAMENT-AND-GOODNESS-OF-FIT.md).
+
+See also [Reward schedules](66-REWARD-SCHEDULES.md).

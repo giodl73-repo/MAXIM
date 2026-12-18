@@ -583,3 +583,7 @@ See also [Moral dilemmas](99-MORAL-DILEMMAS.md).
 See also [Epistemic defeaters](100-EPISTEMIC-DEFEATERS.md).
 
 See also [Moral realism](101-MORAL-REALISM.md).
+
+See also [Theories of concepts](102-THEORIES-OF-CONCEPTS.md).
+
+See also [Moral demandingness](103-MORAL-DEMANDINGNESS.md).
