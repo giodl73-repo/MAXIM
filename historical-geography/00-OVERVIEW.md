@@ -640,3 +640,5 @@ See also [Pacific labor migration to New Zealand](PACIFIC-LABOR-MIGRATION-TO-NEW
 See also [The War of the Pacific and coastal borders](THE-WAR-OF-THE-PACIFIC-AND-COASTAL-BORDERS.md).
 
 See also [Emancipation and apprenticeship in the British Caribbean](EMANCIPATION-AND-APPRENTICESHIP-IN-THE-BRITISH-CARIBBEAN.md).
+
+See also [The history of the Waitangi Tribunal](THE-HISTORY-OF-THE-WAITANGI-TRIBUNAL.md).
