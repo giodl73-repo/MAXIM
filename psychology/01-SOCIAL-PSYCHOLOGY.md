@@ -407,3 +407,5 @@ See also [Social influence](SOCIAL-INFLUENCE.md).
 See also [Attribution theory](ATTRIBUTION-THEORY.md).
 
 See also [Interpersonal attraction](INTERPERSONAL-ATTRACTION.md).
+
+See also [Sherif’s autokinetic experiments](SHERIFS-AUTOKINETIC-EXPERIMENTS.md).

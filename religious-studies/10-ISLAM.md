@@ -106,3 +106,5 @@ See also [Friday Prayer and Congregational Time in Islam](119-FRIDAY-PRAYER-CONG
 See also [Islamic Lunar Sighting and Calendar Calculation](130-ISLAMIC-CALENDAR-LUNAR-SIGHTING.md).
 
 See also [Schools of Islamic jurisprudence](SCHOOLS-OF-ISLAMIC-JURISPRUDENCE.md).
+
+See also [Sunni Islam](SUNNI-ISLAM.md).

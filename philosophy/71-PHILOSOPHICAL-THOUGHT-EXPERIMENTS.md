@@ -11,3 +11,5 @@ A reader can test the reasoning by naming the assumptions that produce each pred
 ## See also
 
 - [Philosophy](00-OVERVIEW.md)
+
+See also [The experience machine in Anarchy, State, and Utopia](../ethics/THE-EXPERIENCE-MACHINE.md).
