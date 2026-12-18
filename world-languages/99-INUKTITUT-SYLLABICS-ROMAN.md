@@ -11,3 +11,5 @@ Inuit Tapiriit Kanatami's Inuktut Qaliujaaqpait project developed a unified Roma
 ## See also
 
 - [World languages](00-OVERVIEW.md)
+
+See also [Inuit–Yupik–Unangan languages](INUIT-YUPIK-UNANGAN-LANGUAGES.md).
