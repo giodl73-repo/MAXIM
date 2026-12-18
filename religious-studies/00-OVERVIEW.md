@@ -635,3 +635,5 @@ See also [Jain mendicancy](JAIN-MENDICANCY.md).
 See also [Consecration of places](CONSECRATION-OF-PLACES.md).
 
 See also [Ancestor veneration in West Africa](ANCESTOR-VENERATION-IN-WEST-AFRICA.md).
+
+See also [The succession to Muhammad](SUCCESSION-TO-MUHAMMAD.md).
