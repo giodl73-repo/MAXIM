@@ -875,3 +875,5 @@ See also [Automatic writing in French Surrealism](AUTOMATIC-WRITING-IN-FRENCH-SU
 See also [Partition in South Asian literature](PARTITION-IN-SOUTH-ASIAN-LITERATURE.md).
 
 See also [The narrator's address to readers in Northanger Abbey](THE-NARRATORS-ADDRESS-TO-READERS-IN-NORTHANGER-ABBEY.md).
+
+See also [Stevens's revised memories in The Remains of the Day](STEVENSS-REVISED-MEMORIES-IN-THE-REMAINS-OF-THE-DAY.md).
