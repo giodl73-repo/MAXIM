@@ -445,3 +445,5 @@ Mahler: symphony as world — 60-90 minutes, multiple extra movements, expanded 
 **Development ≠ middle section:** Every form has some kind of contrast or contrast in the middle. "Development" specifically means working with previously stated thematic material via techniques like fragmentation, modulation, and imitation. A B section that's just a new melody in a new key is NOT a development — that's a contrasting section (as in ternary form or rondo).
 
 **The second theme in recapitulation:** The defining characteristic of sonata form is that the second theme returns in the TONIC key (not the dominant). If the second theme doesn't come back in tonic, it's not a proper recapitulation.
+
+See also [Verse–chorus form in popular song](VERSE-CHORUS-FORM-IN-POPULAR-SONG.md).

@@ -705,3 +705,5 @@ OGL CRISIS (2023):
 **"Warhammer is a board game"**: Warhammer (Games Workshop, 1983) is a miniature wargame — tabletop war gaming with painted miniatures. The game space is a physical table with terrain models. It's distinct from board games (fixed game board) and RPGs (narrative focus). Warhammer 40,000 (1987) is the most commercially successful miniature wargame in history.
 
 **"Legacy games are just expansions"**: Legacy games permanently change between sessions — stickers applied, cards destroyed, story elements revealed. An expansion adds content; a legacy game changes irreversibly. You can't undo a Pandemic Legacy decision. Risk Legacy lets you name locations and permanently alter the board. Each copy of a legacy game becomes unique after play.
+
+See also [Playtesting a board game](PLAYTESTING-A-BOARD-GAME.md).
