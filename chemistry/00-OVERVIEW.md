@@ -247,3 +247,5 @@ See also [Solids, liquids, and gases](15-SOLIDS-LIQUIDS-AND-GASES.md).
 See also [Bond polarity and molecular polarity](16-BOND-POLARITY-AND-MOLECULAR-POLARITY.md).
 
 See also [Chemical equilibrium](17-CHEMICAL-EQUILIBRIUM.md).
+
+See also [Isotopes and atomic weights](18-ISOTOPES-AND-ATOMIC-WEIGHTS.md).

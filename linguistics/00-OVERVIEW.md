@@ -483,3 +483,7 @@ See also [Language isolates](52-LANGUAGE-ISOLATES.md).
 See also [Orthographic depth](53-ORTHOGRAPHIC-DEPTH.md).
 
 See also [Morphological productivity](54-MORPHOLOGICAL-PRODUCTIVITY.md).
+
+See also [Areal linguistics](55-AREAL-LINGUISTICS.md).
+
+See also [Contact-induced grammatical change](56-CONTACT-INDUCED-GRAMMATICAL-CHANGE.md).
