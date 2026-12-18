@@ -303,3 +303,5 @@ See also [Evidence and inference in educational assessment](EVIDENCE-AND-INFEREN
 See also [Educational attainment](EDUCATIONAL-ATTAINMENT.md).
 
 See also [Finland's comprehensive school reform](FINLANDS-COMPREHENSIVE-SCHOOL-REFORM.md).
+
+See also [School health services](../public-health/SCHOOL-HEALTH-SERVICES.md).
