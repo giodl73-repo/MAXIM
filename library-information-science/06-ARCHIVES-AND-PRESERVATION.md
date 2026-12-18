@@ -267,3 +267,5 @@ the functional entities), and you choose the implementation — the way a refere
 architecture constrains the design without dictating the stack.
 
 [Finding Aids for Community Archives](15-FINDING-AIDS-COMMUNITY-ARCHIVES.md) explains how collection descriptions and inventories help readers request material.
+
+See also [Archives accessioning](ARCHIVES-ACCESSIONING.md).

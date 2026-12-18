@@ -333,3 +333,5 @@ estimate topical relevance well and the rest poorly, which is the entire reason
 ranking uses behavioral and authority signals beyond the text.
 
 See also [Library discovery systems](LIBRARY-DISCOVERY-SYSTEMS.md).
+
+See also [Systematic literature searches](SYSTEMATIC-LITERATURE-SEARCHES.md).
