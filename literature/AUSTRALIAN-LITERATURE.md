@@ -11,3 +11,5 @@ A national literature can be studied through the books that circulated widely an
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+See also [Aboriginal Australian writing](ABORIGINAL-AUSTRALIAN-WRITING.md).

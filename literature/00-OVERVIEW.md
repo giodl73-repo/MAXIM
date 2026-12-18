@@ -897,3 +897,7 @@ See also [Literatures of the Nordic countries](LITERATURES-OF-THE-NORDIC-COUNTRI
 See also [New Zealand literature](NEW-ZEALAND-LITERATURE.md).
 
 See also [Children’s literature](CHILDRENS-LITERATURE.md).
+
+See also [Oral epic traditions](ORAL-EPIC-TRADITIONS.md).
+
+See also [Modern Spanish literature](MODERN-SPANISH-LITERATURE.md).
