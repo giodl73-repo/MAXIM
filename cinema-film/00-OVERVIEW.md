@@ -276,3 +276,5 @@ See also [Nonfiction film ethics](22-NONFICTION-FILM-ETHICS.md).
 See also [Framing and camera placement in cinematography](FRAMING-AND-CAMERA-PLACEMENT-IN-CINEMATOGRAPHY.md).
 
 See also [Production design for film](PRODUCTION-DESIGN-FOR-FILM.md).
+
+See also [Screen acting across takes](SCREEN-ACTING-ACROSS-TAKES.md).

@@ -13,3 +13,4 @@ Moving the camera changes the relative sizes and overlap of near and far objects
 ## See also
 
 - [Cinematography optics](07-CINEMATOGRAPHY-OPTICS.md)
+- [Screen acting across takes](SCREEN-ACTING-ACROSS-TAKES.md)
