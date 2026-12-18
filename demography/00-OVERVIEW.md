@@ -232,3 +232,5 @@ See also [Transnational families](26-TRANSNATIONAL-FAMILIES.md).
 See also [Portable social protection for migrants](27-PORTABLE-SOCIAL-PROTECTION-FOR-MIGRANTS.md).
 
 See also [Chain migration](28-CHAIN-MIGRATION.md).
+
+See also [Households](HOUSEHOLDS.md).

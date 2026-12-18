@@ -254,3 +254,5 @@ See also [Labour-force participation](47-LABOUR-FORCE-PARTICIPATION.md).
 See also [The creation of the euro](48-CREATION-OF-THE-EURO.md).
 
 See also [Competition and monopoly](COMPETITION-AND-MONOPOLY.md).
+
+See also [Labor markets](LABOR-MARKETS.md).
