@@ -745,3 +745,7 @@ See also [The Persian ghazal](THE-PERSIAN-GHAZAL.md).
 See also [Literary life at the Heian court](LITERARY-LIFE-AT-THE-HEIAN-COURT.md).
 
 See also [Ode](ODE.md).
+
+See also [The Brazilian novel and Machado de Assis](THE-BRAZILIAN-NOVEL-AND-MACHADO-DE-ASSIS.md).
+
+See also [The early Arabic novel in Egypt](THE-EARLY-ARABIC-NOVEL-IN-EGYPT.md).
