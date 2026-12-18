@@ -15,3 +15,5 @@ The two agreements bought different commitments. The guild funded years of work 
 ## See also
 
 - [Renaissance art](03-RENAISSANCE.md)
+- [Guild commissions at Orsanmichele](GUILD-COMMISSIONS-AT-ORSANMICHELE.md)
+- [Temporary pavilions at Kolkata’s Durga Puja](TEMPORARY-PAVILIONS-AT-KOLKATAS-DURGA-PUJA.md)

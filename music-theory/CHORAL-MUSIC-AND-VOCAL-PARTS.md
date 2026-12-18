@@ -14,3 +14,4 @@ The edition shows four vocal staves without a separate instrumental line, and th
 
 - [Voice leading and counterpoint](05-VOICE-LEADING-COUNTERPOINT.md)
 - [Sacred music in worship and performance](SACRED-MUSIC-IN-WORSHIP-AND-PERFORMANCE.md)
+- [Call and response in African American spirituals](CALL-AND-RESPONSE-IN-AFRICAN-AMERICAN-SPIRITUALS.md)

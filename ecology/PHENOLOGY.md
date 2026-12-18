@@ -12,3 +12,4 @@ Long records can show when a season starts earlier or later than usual. They can
 
 - [Ecology](00-OVERVIEW.md)
 - [Ecological resilience](ECOLOGICAL-RESILIENCE.md)
+- [Phenology baselines from repeated observations](PHENOLOGY-BASELINES-FROM-REPEATED-OBSERVATIONS.md)

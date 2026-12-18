@@ -14,3 +14,4 @@ Under the compact the Marshall Islands conducts foreign affairs in its own name.
 
 - [Marshall Islands Lagoon Settlements](MARSHALL-ISLANDS-LAGOON-SETTLEMENTS.md)
 - [Formation of the Federated States of Micronesia](229-FORMATION-OF-THE-FEDERATED-STATES-OF-MICRONESIA.md)
+- [Jaluit under the Japanese mandate](JALUIT-UNDER-THE-JAPANESE-MANDATE.md)

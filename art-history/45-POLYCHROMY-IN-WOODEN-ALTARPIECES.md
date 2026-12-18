@@ -11,3 +11,4 @@ The evidence for a painted surface can include exposed layers, surviving gilding
 ## See also
 
 - [Art History](00-OVERVIEW.md)
+- [Gilding in Gentile da Fabriano’s Coronation](GILDING-IN-GENTILE-DA-FABRIANOS-CORONATION.md)

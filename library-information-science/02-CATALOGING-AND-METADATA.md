@@ -365,3 +365,7 @@ See also [Descriptive metadata](DESCRIPTIVE-METADATA.md).
 - [Cataloguing Multilingual Editions](CATALOGUING-MULTILINGUAL-EDITIONS.md)
 - [Parallel Text Collections](PARALLEL-TEXT-COLLECTIONS.md)
 - [Cataloguing Oral Literature Recordings](CATALOGUING-ORAL-LITERATURE-RECORDINGS.md)
+
+## See also
+
+- [Provenance of scientific datasets](PROVENANCE-OF-SCIENTIFIC-DATASETS.md)

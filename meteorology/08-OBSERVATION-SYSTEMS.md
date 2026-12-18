@@ -256,3 +256,7 @@ KEY INSTRUMENTS:
 **Geostationary vs polar** — Geostationary provides *continuous* time resolution but fixed location (lower resolution at high latitudes). Polar provides better resolution/coverage at all latitudes but only visits any given location twice daily. Both are needed.
 
 **METAR vs TAF** — METAR is an *observation* (what's happening now). TAF is a *forecast* (Terminal Aerodrome Forecast, valid 24–30 hours). Both use similar coded format.
+
+## See also
+
+- [Saharan dust across the Atlantic](SAHARAN-DUST-ACROSS-THE-ATLANTIC.md)

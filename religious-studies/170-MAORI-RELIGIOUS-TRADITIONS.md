@@ -11,3 +11,7 @@ Basil Keane's historical survey describes burial grounds as examples of *wāhi t
 He Paiaka Tōtara describes both formal spiritual practices, such as ceremony on a marae during a tangi, and personal practices such as saying a karakia. Its account connects karakia with relationships to ancestors and atua and gives opening and closing a daily activity as another example. That contemporary account and Keane's historical survey describe different settings in which Māori communities and individuals give these practices meaning. [@r42HePaiakaWairua]
 
 See also [Indigenous Traditions](04-INDIGENOUS.md).
+
+## See also
+
+- [Poupou in Māori meeting houses](../art-history/POUPOU-IN-MAORI-MEETING-HOUSES.md)

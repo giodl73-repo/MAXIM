@@ -58,3 +58,8 @@ See also [Madagascar and Western Indian Ocean Networks](39-MADAGASCAR-INDIAN-OCE
 See also [Omani Rule and Zanzibar’s Stone Town](OMANI-RULE-AND-ZANZIBAR-STONE-TOWN.md).
 
 See also [Zanzibar’s nineteenth-century clove economy](ZANZIBARS-NINETEENTH-CENTURY-CLOVE-ECONOMY.md).
+
+## See also
+
+- [Carved Swahili doors in Lamu](../art-history/CARVED-SWAHILI-DOORS-IN-LAMU.md)
+- [Kilwa after Portuguese intervention](KILWA-AFTER-PORTUGUESE-INTERVENTION.md)

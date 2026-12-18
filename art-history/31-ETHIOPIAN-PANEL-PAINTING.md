@@ -23,3 +23,7 @@ The Walters Art Museum records a double-sided eighteenth-century icon with scene
 Material examination can identify a support, a preparatory layer, paint, or later changes. It can also clarify whether visible damage belongs to ordinary handling or to a later intervention, when the evidence supports that inference. A conservator’s finding about construction helps explain what kind of object reached viewers. A claim about where or when it was used requires evidence about devotional practice or about that particular object’s history. [@r35WaltersIcons]
 
 See also the [art history overview](00-OVERVIEW.md).
+
+## See also
+
+- [Wall painting at Biete Mariam](WALL-PAINTING-AT-BIETE-MARIAM.md)

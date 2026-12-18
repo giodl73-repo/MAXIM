@@ -14,3 +14,4 @@ The Metropolitan Museum of Art describes a nineteenth-century *nkisi* made by an
 
 - [Indigenous religious traditions](04-INDIGENOUS.md)
 - [African diaspora religions in the Caribbean](191-AFRICAN-DIASPORA-RELIGIONS-IN-THE-CARIBBEAN.md)
+- [Kongo power figures in museum collections](../art-history/KONGO-POWER-FIGURES-IN-MUSEUM-COLLECTIONS.md)

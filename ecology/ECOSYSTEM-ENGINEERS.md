@@ -13,3 +13,4 @@ A study can compare conditions with and without the engineered structure, then m
 ## See also
 
 - [Community ecology](02-COMMUNITY-ECOLOGY.md)
+- [Animal burrows and soil engineering](ANIMAL-BURROWS-AND-SOIL-ENGINEERING.md)

@@ -12,3 +12,4 @@ The same cities might be a poor choice for explaining an exceptional result. A r
 
 - [Sociology](00-OVERVIEW.md)
 - [Research Methods](09-RESEARCH-METHODS.md)
+- [Deviant cases in comparative research](DEVIANT-CASES-IN-COMPARATIVE-RESEARCH.md)

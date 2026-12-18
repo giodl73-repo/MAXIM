@@ -238,3 +238,8 @@ Communities change over time (→ covered in detail in 05-SUCCESSION-STABILITY.m
 **Trophic levels are not discrete** — Omnivores feed at multiple levels (bear eats salmon, berries, rodents). Trophic level = average position in the food web. Typically expressed as fractionated numbers (e.g., trophic level 2.5 for an omnivore). The clean "1st producer → 2nd herbivore → 3rd predator" is useful but oversimplified.
 
 See also [Ecosystem engineers](ECOSYSTEM-ENGINEERS.md).
+
+## See also
+
+- [Transects and quadrats](TRANSECTS-AND-QUADRATS.md)
+- [Nurse plants in drylands](NURSE-PLANTS-IN-DRYLANDS.md)

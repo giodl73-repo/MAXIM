@@ -306,3 +306,7 @@ Cycles occur at MULTIPLE SCALES simultaneously:
 **Resilience is not simply "recovers quickly"** — Engineering resilience = recovery speed. Ecological resilience = magnitude of disturbance absorbed before state change. A forest with high Holling resilience may actually recover slowly from small disturbances but absorbs large ones without reorganizing.
 
 **Hysteresis means you can't just reverse the driver** — If a lake shifted to turbid state at nutrient level X, reducing nutrients back to X won't restore clarity. You need to go far below X because the system is now in a different basin of attraction with self-reinforcing feedbacks. This is why prevention is far easier than restoration.
+
+## See also
+
+- [ʻŌhiʻa on Hawaiian lava flows](OHIA-ON-HAWAIIAN-LAVA-FLOWS.md)

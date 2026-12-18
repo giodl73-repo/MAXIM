@@ -18,3 +18,4 @@ A revised definition can improve collection while introducing a discontinuity in
 ## Related Cataloguing Topics
 
 - [Indexing Psychological Instruments](INDEXING-PSYCHOLOGICAL-INSTRUMENTS.md)
+- [Data dictionaries for field research](DATA-DICTIONARIES-FOR-FIELD-RESEARCH.md)

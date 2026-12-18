@@ -11,3 +11,4 @@ Informal fostering by relatives can organize care in a different way. OpenStax d
 ## See also
 
 - [Kinship terminologies and descent](11-KINSHIP-TERMINOLOGY-DESCENT.md)
+- [Transnational families and care](../sociology/TRANSNATIONAL-FAMILIES-AND-CARE.md)

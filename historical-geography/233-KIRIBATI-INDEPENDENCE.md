@@ -13,3 +13,4 @@ Names in records can refer to different political units at different dates. The 
 ## See also
 
 - [Decolonization in the Pacific Islands](224-DECOLONIZATION-IN-THE-PACIFIC-ISLANDS.md)
+- [Phosphate mining and Banaban relocation](PHOSPHATE-MINING-AND-BANABAN-RELOCATION.md)

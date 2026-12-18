@@ -469,3 +469,9 @@ ALPHA-SPENDING FOR ONLINE A/B TESTS:
 **SUTVA is often violated online:** The assumption "my treatment doesn't affect you" breaks in: social platforms (your feed content affects mine through social interaction), two-sided marketplaces (more buyers → changes seller behavior → affects control buyers), recommendation systems (model updates affect all). Cluster randomization or holdout design needed.
 
 **p<0.05 at interim = inflate type I error:** If you test at any time p<0.05 crosses threshold, your actual α is much higher than 0.05. Sequential testing methods (O'Brien-Fleming, mSPRT, anytime-valid sequences) are the correct solution. "We stopped early because we saw significance" with no pre-specified plan is invalid.
+
+## See also
+
+- [Registered reports and publication bias](../library-information-science/REGISTERED-REPORTS-AND-PUBLICATION-BIAS.md)
+- [Scientific replication across sites](../library-information-science/SCIENTIFIC-REPLICATION-ACROSS-SITES.md)
+- [Negative results in scientific publishing](../library-information-science/NEGATIVE-RESULTS-IN-SCIENTIFIC-PUBLISHING.md)

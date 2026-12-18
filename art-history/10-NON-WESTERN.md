@@ -566,3 +566,11 @@ feature of the lines.
 - [Aboriginal Australian Bark Painting and Collection Context](19-ABORIGINAL-BARK-PAINTING-COLLECTIONS.md)
 
 See also [Japanese ink painting](JAPANESE-INK-PAINTING.md).
+
+## See also
+
+- [Akan goldweights](AKAN-GOLDWEIGHTS.md)
+- [Olowe of Ise’s veranda posts](OLOWE-OF-ISES-VERANDA-POSTS.md)
+- [Bamana ci wara headdresses](BAMANA-CI-WARA-HEADDRESSES.md)
+- [Iatmul suspension hooks](IATMUL-SUSPENSION-HOOKS.md)
+- [Vietnamese lacquer painting](VIETNAMESE-LACQUER-PAINTING.md)

@@ -14,3 +14,5 @@ A resident may participate in a neighborhood association without being eligible 
 
 - [Sociology](00-OVERVIEW.md)
 - [Migration stocks and flows](../demography/12-MIGRATION-STOCKS-AND-FLOWS.md)
+- [Seasonal work migration in northern Bangladesh](SEASONAL-WORK-MIGRATION-IN-NORTHERN-BANGLADESH.md)
+- [Planned relocation of Vunidogoloa](PLANNED-RELOCATION-OF-VUNIDOGOLOA.md)

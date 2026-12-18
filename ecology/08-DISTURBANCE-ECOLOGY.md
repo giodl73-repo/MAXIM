@@ -334,3 +334,10 @@ CASE 5: Chestnut blight fungus (Cryphonectria parasitica) — Eastern US
 ## Further reading in MAXIM
 
 - [Desert Biological Soil Crusts](10-DESERT-BIOLOGICAL-SOIL-CRUSTS.md)
+
+## See also
+
+- [Repeat photography in field science](REPEAT-PHOTOGRAPHY-IN-FIELD-SCIENCE.md)
+- [Long-term ecological monitoring](LONG-TERM-ECOLOGICAL-MONITORING.md)
+- [Forest gap dynamics](FOREST-GAP-DYNAMICS.md)
+- [Biological legacies after forest disturbance](BIOLOGICAL-LEGACIES-AFTER-FOREST-DISTURBANCE.md)

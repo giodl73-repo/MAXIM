@@ -41,3 +41,7 @@ Community Seed Bank Nepal describes a network devoted to conservation and use on
 
 - [Crop Systems](02-CROP-SYSTEMS.md) introduces the farming systems in which local varieties are grown.
 - [Postharvest Grain Storage and Loss Measurement](10-POSTHARVEST-GRAIN-STORAGE-LOSSES.md) explains related storage and measurement problems.
+
+## See also
+
+- [Loan rules in community seed banks](../sociology/LOAN-RULES-IN-COMMUNITY-SEED-BANKS.md)

@@ -386,3 +386,7 @@ TERRY CLOTH:
 ## Further reading in MAXIM
 
 - [West African Strip-Weaving and Pattern Assembly](../art-history/23-WEST-AFRICAN-STRIP-WEAVING.md)
+
+## See also
+
+- [Supplementary weft in Lampung ship cloths](SUPPLEMENTARY-WEFT-IN-LAMPUNG-SHIP-CLOTHS.md)

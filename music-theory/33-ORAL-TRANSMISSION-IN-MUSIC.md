@@ -15,3 +15,6 @@ Transmission concerns how a player learns the repertory. Improvisation concerns 
 - [Musical improvisation](31-MUSICAL-IMPROVISATION.md)
 - [Folk music](32-FOLK-MUSIC.md)
 - [Transmission and Variation: Drift, Version, Censorship, Community Control](../oral-tradition/06-TRANSMISSION.md)
+- [The Breathnach recordings and Irish fiddle style](THE-BREATHNACH-RECORDINGS-AND-IRISH-FIDDLE-STYLE.md)
+- [The mbira dzavadzimu in Shona music](THE-MBIRA-DZAVADZIMU-IN-SHONA-MUSIC.md)
+- [The kora and Mandé performance](THE-KORA-AND-MANDE-PERFORMANCE.md)

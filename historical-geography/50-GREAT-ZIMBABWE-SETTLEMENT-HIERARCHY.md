@@ -52,3 +52,7 @@ See also [African kingdoms and trade](13-AFRICA-KINGDOMS.md).
 - Establish which occupation phases overlap.
 - Name the measures used to rank each settlement.
 - State the evidence separately for shared forms, movement of goods, and political control.
+
+## See also
+
+- [Danamombe and Rozvi rule](DANAMOMBE-AND-ROZVI-RULE.md)

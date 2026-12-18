@@ -23,3 +23,7 @@ For an adze or fragment, identify the archaeological context and the method used
 A dated group of imports can help reconstruct Tongan connections during a particular phase. Combining archaeological evidence with historical and oral accounts can illuminate different kinds of relationships, provided their chronological scope is made clear. A map of artifacts can support claims about the reach of exchange without treating every connection as direct political control. [@r35TongaStone]
 
 See also [Pacific island settlement and voyaging](31-PACIFIC-ISLAND-SETTLEMENT.md).
+
+## See also
+
+- [Adzes and grave pebbles at Tongan chiefly sites](ADZES-AND-GRAVE-PEBBLES-AT-TONGAN-CHIEFLY-SITES.md)

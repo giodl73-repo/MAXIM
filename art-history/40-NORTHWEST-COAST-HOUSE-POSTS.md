@@ -11,3 +11,4 @@ The Burke's account of posts by Nathan and Stephen Jackson documents a contempor
 ## See also
 
 - [art history](00-OVERVIEW.md)
+- [Preston Singletary’s glass house posts](PRESTON-SINGLETARYS-GLASS-HOUSE-POSTS.md)

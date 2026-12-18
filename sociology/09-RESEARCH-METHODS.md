@@ -490,3 +490,8 @@ The argument is that social position shapes what aspects of reality are visible 
 The Method of Agreement (all outcome cases share X) and Method of Difference (X present in outcome case, absent in comparison case) are systematic ways to identify what factors are associated with outcomes across cases. But they can't rule out unobserved confounders, they depend on case selection, and they assume the researcher has identified the right variables to examine. They are tools for structured comparison, not proof by elimination.
 
 See also [Choosing Cases for Comparative Research](13-CHOOSING-COMPARATIVE-CASES.md) for how to define a pool of cases and justify a comparison.
+
+## See also
+
+- [Researcher positionality](RESEARCHER-POSITIONALITY.md)
+- [Snowball sampling in community studies](SNOWBALL-SAMPLING-IN-COMMUNITY-STUDIES.md)
