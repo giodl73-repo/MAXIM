@@ -14,3 +14,7 @@ José de San Martín's campaigns from the Río de la Plata through Chile enabled
 
 - [Historical geography](00-OVERVIEW.md)
 - [Caribbean history](CARIBBEAN-HISTORY.md)
+
+See also [Argentine Independence](282-ARGENTINE-INDEPENDENCE.md).
+
+See also [Government Juntas in Spanish America](290-GOVERNMENT-JUNTAS-IN-SPANISH-AMERICA.md).

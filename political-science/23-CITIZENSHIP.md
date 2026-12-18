@@ -13,3 +13,5 @@ Voting, holding a passport, and residing in a country are questions that can tur
 ## See also
 
 - [International Institutions](05-INSTITUTIONS.md)
+
+See also [Citizenship by birth and descent](../public-administration/51-CITIZENSHIP-BY-BIRTH-AND-DESCENT.md).

@@ -11,3 +11,5 @@ The agreement remains useful when the recording changes hands. An archivist can 
 ## See also
 
 - [Community Archive Accession Agreements](21-COMMUNITY-ARCHIVE-ACCESSION-AGREEMENTS.md)
+
+See also [Archival Access and Rights Metadata](40-ARCHIVAL-ACCESS-AND-RIGHTS-METADATA.md).

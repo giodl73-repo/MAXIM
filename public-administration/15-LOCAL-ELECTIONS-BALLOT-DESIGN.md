@@ -42,3 +42,5 @@ See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRAN
 - Check navigation when several contests or languages share a page.
 
 See also [Municipal Ward Boundaries](MUNICIPAL-WARD-BOUNDARIES.md).
+
+See also [Electoral management bodies](53-ELECTORAL-MANAGEMENT-BODIES.md).

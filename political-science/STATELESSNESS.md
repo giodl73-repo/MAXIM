@@ -13,3 +13,5 @@ A birth certificate can record a birthplace and the identities of parents. It ca
 ## See also
 
 - [Citizenship](23-CITIZENSHIP.md)
+
+See also [Statelessness and civil registration](../public-administration/52-STATELESSNESS-AND-CIVIL-REGISTRATION.md).

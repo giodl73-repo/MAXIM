@@ -391,3 +391,5 @@ Road EVs are near-term (2030s phase-out of ICE sales). Aviation net-zero is 2050
 Adding road capacity in a congested corridor typically generates enough new traffic within 5-10 years to restore the original congestion level. The empirical elasticity of VMT with respect to lane-miles is approximately 1.0 over the long run (Duranton-Turner 2011). This is why adding capacity is not always the answer — demand management (pricing) is the alternative.
 
 **EV Charging Infrastructure** (gap note for future expansion): Charging levels (L1: 1.4 kW / L2: 7-19 kW / DC fast: 50-350 kW / HPC: 350+ kW), network topology (home charging handles ~80% of energy; public DC fast for corridors; fleet depot for commercial), standard convergence (CCS1/CCS2 dominant globally; NACS becoming North American standard; CHAdeMO declining outside Japan), grid impact (V2G, managed charging for demand response), and infrastructure planning models are covered in `energy-systems/`. A dedicated file in this directory would complete the transportation electrification picture.
+
+See also [Inter-island transport services](../public-administration/73-INTER-ISLAND-TRANSPORT-SERVICES.md).

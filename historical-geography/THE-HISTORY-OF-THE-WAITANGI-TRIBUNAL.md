@@ -19,3 +19,5 @@ A Tribunal report records findings and can recommend redress. A negotiated deed 
 - [Pacific island settlement](31-PACIFIC-ISLAND-SETTLEMENT.md)
 
 See also [New Zealand settler colonialism](NEW-ZEALAND-SETTLER-COLONIALISM.md).
+
+See also [The Treaty of Waitangi](238-TREATY-OF-WAITANGI.md).

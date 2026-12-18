@@ -37,3 +37,5 @@ The foreword to *Wehali: The Female Land* describes how Topasses establishing a 
 A coastal flag or fort can document the presence of an outside power at a given date. Evidence of tribute and ritual authority can document relationships operating across the same landscape. To reconstruct the political geography, use a date and label the kind of relationship shown. [@r3AnuWehali] [@r3FarramTimor]
 
 See also [the Malacca Strait's Orang Laut communities](66-MALACCA-STRAIT-ORANG-LAUT.md) for another account of how trade depended on local political relationships.
+
+See also [The Independence of Timor-Leste](266-INDEPENDENCE-OF-TIMOR-LESTE.md).

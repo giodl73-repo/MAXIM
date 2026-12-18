@@ -52,3 +52,5 @@ See also the [historical geography overview](00-OVERVIEW.md).
 - Keep local sequences and dates visible when comparing islands.
 
 See also [Maritime Southeast Asian Commercial Networks](28-MARITIME-SOUTHEAST-ASIAN-TRADE.md).
+
+See also [Philippine Independence](265-PHILIPPINE-INDEPENDENCE.md).

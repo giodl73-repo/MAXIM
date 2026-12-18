@@ -1,0 +1,16 @@
+# Venezuelan Independence
+
+On 5 July 1811 representatives of seven Venezuelan provinces declared independence from the Spanish monarchy. The act referred back to the political change of 19 April 1810 in Caracas and to the crisis following Napoleon's intervention in Spain. The representatives used those events to explain why they claimed authority to found a new political order. [@r55VenezuelaAct]
+
+## The provinces represented in the act
+
+The declaration names Caracas, Cumaná, Barinas, Margarita, Barcelona, Mérida and Trujillo. Its list identifies the provinces whose representatives were making the claim. It cannot be used as a map of territory already controlled by a republic. The declaration was a political act taken amid disagreement and war about the future of the former captaincy general. [@r55VenezuelaAct] [@r50Slot998]
+
+## A republic and a subsequent union
+
+After further campaigning, Venezuela joined New Granada in the republic later known as Gran Colombia. The Congress of Cúcuta in 1821 gave that union a constitutional framework. Venezuela then left the union in 1830. The declaration of 1811, the formation of the larger republic and its dissolution explain why early Venezuelan statehood cannot be described by treating the boundaries of the present republic as fixed from the first declaration. [@r55VenezuelaAct] [@r50Slot998] [@r55Urdaneta]
+
+## See also
+
+- [The Making of Bolívar's Gran Colombia](THE-MAKING-OF-BOLIVARS-GRAN-COLOMBIA.md)
+- [The Dissolution of Gran Colombia](286-DISSOLUTION-OF-GRAN-COLOMBIA.md)

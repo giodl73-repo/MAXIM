@@ -11,3 +11,5 @@ The 1992 Mabo decision recognized native title at common law in a case brought b
 ## See also
 
 - [Australian federation](AUSTRALIAN-FEDERATION.md)
+
+See also [Indigenous Land Rights in Australian History](241-INDIGENOUS-LAND-RIGHTS-IN-AUSTRALIAN-HISTORY.md).

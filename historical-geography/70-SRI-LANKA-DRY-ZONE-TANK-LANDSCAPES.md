@@ -41,3 +41,5 @@ See also [the Irrawaddy Valley and Burmese capitals](64-IRRAWADDY-VALLEY-BURMESE
 See also [The Punjab Canal Colonies](71-PUNJAB-CANAL-COLONIES.md).
 
 See also [The Reservoirs of Ancient Anuradhapura](174-RESERVOIRS-OF-ANURADHAPURA.md).
+
+See also [The Independence of Sri Lanka](272-INDEPENDENCE-OF-SRI-LANKA.md).

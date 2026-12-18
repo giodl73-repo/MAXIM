@@ -32,3 +32,5 @@ A schedule guides retention and disposition. Whether a person can inspect a reco
 See also [public records and administrative transparency](03-PUBLIC-RECORDS-TRANSPARENCY.md).
 
 See also [Records Holds and Disposition Freezes](RECORDS-HOLDS-AND-DISPOSITION-FREEZES.md).
+
+See also [Records in Government Information Systems](../library-information-science/39-RECORDS-IN-GOVERNMENT-INFORMATION-SYSTEMS.md).
