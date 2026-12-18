@@ -536,3 +536,5 @@ See also [Ancient Mesoamerica](ANCIENT-MESOAMERICA.md).
 See also [The Greek polis](THE-GREEK-POLIS.md).
 
 See also [The Gupta Empire](THE-GUPTA-EMPIRE.md).
+
+See also [Cities and rulers in the Classic Maya world](CITIES-AND-RULERS-IN-THE-CLASSIC-MAYA-WORLD.md).
