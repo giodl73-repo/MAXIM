@@ -575,3 +575,15 @@ See also [Dependent origination in Buddhism](182-DEPENDENT-ORIGINATION-IN-BUDDHI
 See also [Religious traditions of Mesoamerica](183-RELIGIOUS-TRADITIONS-OF-MESOAMERICA.md).
 
 See also [Fasting across traditions](184-FASTING-ACROSS-TRADITIONS.md).
+
+See also [Jewish prayer](185-JEWISH-PRAYER.md).
+
+See also [Taking refuge in Buddhism](186-TAKING-REFUGE-IN-BUDDHISM.md).
+
+See also [Diné ceremonial traditions](187-DINE-CEREMONIAL-TRADITIONS.md).
+
+See also [Religious dress](188-RELIGIOUS-DRESS.md).
+
+See also [The New Testament](189-NEW-TESTAMENT.md).
+
+See also [Buddhist cosmology](190-BUDDHIST-COSMOLOGY.md).
