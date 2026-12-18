@@ -520,3 +520,5 @@ See also [Kongo religious traditions](KONGO-RELIGIOUS-TRADITIONS.md).
 See also [Igbo religious traditions](IGBO-RELIGIOUS-TRADITIONS.md).
 
 See also [Sacred landscapes in Oceania](SACRED-LANDSCAPES-IN-OCEANIA.md).
+
+See also [Indigenous religious sovereignty](INDIGENOUS-RELIGIOUS-SOVEREIGNTY.md).
