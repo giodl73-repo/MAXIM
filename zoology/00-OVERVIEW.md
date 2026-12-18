@@ -266,3 +266,5 @@ See also [Fish Otoliths and Age Interpretation](10-FISH-OTOLITHS-AND-AGE-INTERPR
 See also [Bird Molt and Plumage Sequence](BIRD-MOLT-AND-PLUMAGE-SEQUENCE.md).
 
 See also [Mammalian Dentition and Diet](MAMMALIAN-DENTITION-AND-DIET.md).
+
+See also [Sampling animal behavior](SAMPLING-ANIMAL-BEHAVIOR.md).

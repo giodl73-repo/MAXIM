@@ -261,3 +261,5 @@ See also [Weathering](18-WEATHERING.md).
 See also [Sedimentary basins](19-SEDIMENTARY-BASINS.md).
 
 See also [Earthquake magnitude and local shaking](EARTHQUAKE-MAGNITUDE-AND-LOCAL-SHAKING.md).
+
+See also [Volcanic calderas](VOLCANIC-CALDERAS.md).
