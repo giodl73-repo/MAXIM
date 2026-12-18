@@ -61,3 +61,5 @@ See also [Psychology of Skill Expertise](14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md).
 [Fear Learning and Extinction](19-FEAR-LEARNING-EXTINCTION.md) examines how a previously learned response can return after a change of setting.
 
 [Metacognitive Calibration in Learning](20-METACOGNITIVE-CALIBRATION-LEARNING.md) compares learners’ predictions with later recall.
+
+See also [Latent learning](LATENT-LEARNING.md).

@@ -593,3 +593,5 @@ See also [The problem of mental causation](104-PROBLEM-OF-MENTAL-CAUSATION.md).
 See also [Buddhist philosophy](105-BUDDHIST-PHILOSOPHY.md).
 
 See also [Reliabilism](RELIABILISM.md).
+
+See also [The a priori](THE-A-PRIORI.md).
