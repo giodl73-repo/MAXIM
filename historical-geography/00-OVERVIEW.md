@@ -520,3 +520,7 @@ See also [Senegambian Peanut-Growing Districts](SENEGAMBIAN-PEANUT-GROWING-DISTR
 See also [Guano Islands and Peruvian Export Administration](GUANO-ISLANDS-AND-PERUVIAN-EXPORT-ADMINISTRATION.md).
 
 See also [Samoan Plantation Districts](SAMOAN-PLANTATION-DISTRICTS.md).
+
+See also [Ancient Egypt’s kingdoms and intermediate periods](ANCIENT-EGYPTS-KINGDOMS-AND-INTERMEDIATE-PERIODS.md).
+
+See also [Cities of the Indus civilization](CITIES-OF-THE-INDUS-CIVILIZATION.md).
