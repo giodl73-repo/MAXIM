@@ -16,3 +16,5 @@ A child can look for a dragon while a story describes the dragon as hiding under
 - [The Chinese room](04-CHINESE-ROOM.md)
 
 See also [Externalism about mental content](EXTERNALISM-ABOUT-MENTAL-CONTENT.md).
+
+See also [Mental representation](MENTAL-REPRESENTATION.md).
