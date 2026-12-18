@@ -631,3 +631,7 @@ See also [Christian denominations](CHRISTIAN-DENOMINATIONS.md).
 See also [Akan religious traditions](AKAN-RELIGIOUS-TRADITIONS.md).
 
 See also [Jain mendicancy](JAIN-MENDICANCY.md).
+
+See also [Consecration of places](CONSECRATION-OF-PLACES.md).
+
+See also [Ancestor veneration in West Africa](ANCESTOR-VENERATION-IN-WEST-AFRICA.md).
