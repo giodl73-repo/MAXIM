@@ -478,3 +478,5 @@ Eight topic plates are available. The outline below shows the planned
 - **Survival baseline** → [read-this-first/](../read-this-first/00-OVERVIEW.md)
 
 See also [Continents and ocean basins](CONTINENTS-AND-OCEAN-BASINS.md).
+
+See also [Mountain ranges and mountain belts](MOUNTAIN-RANGES-AND-MOUNTAIN-BELTS.md).

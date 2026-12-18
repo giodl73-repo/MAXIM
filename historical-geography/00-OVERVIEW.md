@@ -524,3 +524,5 @@ See also [Samoan Plantation Districts](SAMOAN-PLANTATION-DISTRICTS.md).
 See also [Ancient Egypt’s kingdoms and intermediate periods](ANCIENT-EGYPTS-KINGDOMS-AND-INTERMEDIATE-PERIODS.md).
 
 See also [Cities of the Indus civilization](CITIES-OF-THE-INDUS-CIVILIZATION.md).
+
+See also [Indigenous North American societies before European colonization](INDIGENOUS-NORTH-AMERICAN-SOCIETIES-BEFORE-EUROPEAN-COLONIZATION.md).
