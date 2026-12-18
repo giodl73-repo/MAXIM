@@ -448,3 +448,5 @@ See also [Mudbrick Courtyard Houses in Harran](20-MUDBRICK-COURTYARD-HOUSES-IN-H
 See also [Grain Warehouses and Dock Architecture](GRAIN-WAREHOUSES-AND-DOCK-ARCHITECTURE.md).
 
 See also [Housing typologies in architectural history](HOUSING-TYPOLOGIES-IN-ARCHITECTURAL-HISTORY.md).
+
+See also [South Asian temple architecture](SOUTH-ASIAN-TEMPLE-ARCHITECTURE.md).
