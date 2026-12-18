@@ -338,3 +338,5 @@ See also [Mapping wetlands](MAPPING-WETLANDS.md).
 See also [Savanna landscapes](SAVANNA-LANDSCAPES.md).
 
 See also [Mediterranean-climate regions](MEDITERRANEAN-CLIMATE-REGIONS.md).
+
+See also [Functional regions and commuting](FUNCTIONAL-REGIONS-AND-COMMUTING.md).
