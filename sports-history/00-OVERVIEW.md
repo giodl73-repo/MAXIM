@@ -652,3 +652,5 @@ See also [Amateurism in organized sport](19-AMATEURISM-IN-ORGANIZED-SPORT.md).
 See also [The development of limited-overs cricket](20-DEVELOPMENT-OF-LIMITED-OVERS-CRICKET.md).
 
 See also [Track and field competition](TRACK-AND-FIELD-COMPETITION.md).
+
+See also [Competitive pool swimming](COMPETITIVE-POOL-SWIMMING.md).
