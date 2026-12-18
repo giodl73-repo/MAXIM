@@ -1,0 +1,17 @@
+# Special libraries
+
+A **special library** builds its collection and services around a subject, a community of users, or the work of a sponsoring organization. A library at a research center might collect engineering reports, standards, and data that its staff need to consult. Its purpose determines which publications it collects, who can use them, and what kinds of assistance it provides. [@r48SpecialLibraries, definition and functions]
+
+## How the mission shapes the collection
+
+A special library may collect material that is hard to find through a general book catalog, such as technical reports, conference proceedings, and publications produced inside an organization. Staff may also help researchers locate evidence across several collections or monitor new publications on a subject. Access varies with the library’s mission. Some primarily serve employees, while others make selected materials or services available to outside researchers. [@r48SpecialLibraries, characteristics and functions]
+
+## A library inside a research center
+
+In 2018, NASA’s announcement of a contract for Goddard Space Flight Center described a mission-specific collection covering science, technology, and management. The work also called for supporting Goddard’s scientific and technical information program. That combination shows why a special library can function both as a place to find outside publications and as part of the infrastructure for managing the organization’s own research record. [@r48NasaGoddardLibrary]
+
+## See also
+
+- [Library and information science](00-OVERVIEW.md)
+- [Academic libraries](29-ACADEMIC-LIBRARIES.md)
+- [National libraries](32-NATIONAL-LIBRARIES.md)

@@ -395,3 +395,9 @@ overpredict how well they'll resist situational pressures. The FAE applies to
 self-predictions as well as judgments of others.
 
 See [Social Identity and Intergroup Categorization](16-SOCIAL-IDENTITY-INTERGROUP-CATEGORIZATION.md) for how a minimal-group study distinguishes different reward choices.
+
+See also [Social norms in psychology](SOCIAL-NORMS-IN-PSYCHOLOGY.md).
+
+See also [Self-affirmation theory](SELF-AFFIRMATION-THEORY.md).
+
+See also [Helping behavior](HELPING-BEHAVIOR.md).

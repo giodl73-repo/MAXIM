@@ -422,3 +422,5 @@ SPECIES × CLIMATE THREAT MATRIX:
 **Extinction debt** — After habitat fragmentation, current species richness may *appear* adequate, but species are on a trajectory to extinction — they just haven't died out yet. The delay between habitat loss and species extinction can be decades to centuries. We are already committed to future extinctions from past habitat loss.
 
 **Edge effects make small reserves much worse than they appear** — A 100-hectare reserve sounds substantial. But if the entire area is within 300 m of the edge (which it is for most shapes), there's zero effective interior habitat for edge-sensitive species. Large contiguous reserves are exponentially more effective per unit area.
+
+See also [Species occupancy and imperfect detection](SPECIES-OCCUPANCY-AND-IMPERFECT-DETECTION.md).

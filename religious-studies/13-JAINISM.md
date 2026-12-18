@@ -59,3 +59,5 @@ See also [the Dharmic traditions survey](02-DHARMIC.md).
 [Jain Manuscript Libraries and Patronage](65-JAIN-MANUSCRIPT-LIBRARIES-PATRONAGE.md) follows a book from commission and copying to repository and catalog.
 
 See also [Jain Fasting and Lay Observance](120-JAIN-FASTING-LAY-OBSERVANCE.md).
+
+See also [Truthfulness in Jain ethics](TRUTHFULNESS-IN-JAIN-ETHICS.md).

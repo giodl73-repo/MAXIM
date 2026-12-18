@@ -465,3 +465,5 @@ FLOODPLAIN RECONNECTION:
 ## Related encyclopedia entries
 
 - [River Delta Sediment Budgets](10-RIVER-DELTA-SEDIMENT-BUDGETS.md)
+
+See also [The Mississippi–Ohio confluence at Cairo](../historical-geography/THE-MISSISSIPPI-OHIO-CONFLUENCE-AT-CAIRO.md).

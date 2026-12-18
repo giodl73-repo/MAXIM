@@ -39,3 +39,5 @@ For a Central High Atlas valley case, see [Berber-speaking Mountain Communities 
 - Identify the period and the port's maritime routes.
 - Map a named connection between the city and the inland region.
 - Combine the physical plan with records of commerce and government.
+
+See also [The Maghreb](THE-MAGHREB.md).

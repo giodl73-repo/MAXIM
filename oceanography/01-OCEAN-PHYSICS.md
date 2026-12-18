@@ -345,3 +345,5 @@ OCEAN HEAT CONTENT (OHC):
 **Sound speed minimum**: You might expect sound to go fastest at the warm surface. Temperature effect wins in the upper ocean (warm surface → fast), but below the thermocline, pressure wins (cold deep water → fast). The minimum is at the crossover (~800–1200 m). This is a refraction duct — Snell's law bends rays toward the velocity minimum.
 
 **Neutral density vs. isopycnal surfaces**: Density surfaces tilt due to the geoid, temperature/salinity variation, and pressure effects. "Neutral density" (γ) is the modern oceanographic concept — a surface a water parcel can move along without doing work against buoyancy. It's not the same as a constant-σθ surface, especially in the deep ocean near Antarctica.
+
+See also [Measuring ocean heat content](MEASURING-OCEAN-HEAT-CONTENT.md).

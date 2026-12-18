@@ -152,3 +152,7 @@ See also [Parables in the Gospel of Luke](PARABLES-IN-THE-GOSPEL-OF-LUKE.md).
 See also [Presbyterian Autonomy in the Gold Coast](PRESBYTERIAN-AUTONOMY-IN-THE-GOLD-COAST.md).
 
 See also [The Nicene Creed at Nicaea and Constantinople](NICENE-CREED-AT-NICAEA-AND-CONSTANTINOPLE.md).
+
+See also [The Protestant Reformation](THE-PROTESTANT-REFORMATION.md).
+
+See also [Eastern Christianity](EASTERN-CHRISTIANITY.md).

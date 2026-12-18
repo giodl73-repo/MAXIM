@@ -225,3 +225,5 @@ See also [Pastoralism and seasonal herd mobility](PASTORALISM-AND-SEASONAL-HERD-
 See also [Agroforestry](AGROFORESTRY.md).
 
 See also [Control plots in seed variety verification](CONTROL-PLOTS-IN-SEED-VARIETY-VERIFICATION.md).
+
+See also [Agricultural extension](AGRICULTURAL-EXTENSION.md).

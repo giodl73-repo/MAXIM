@@ -458,3 +458,9 @@ information faster than c.
 Historically confusing but conventional. The polarization state is the
 direction/behavior of E. B is determined by B = k̂×E/c — it's not independent.
 When someone says "vertically polarized wave" they mean E is vertical.
+
+See also [Wave impedance](WAVE-IMPEDANCE.md).
+
+See also [Blackbody radiation](BLACKBODY-RADIATION.md).
+
+See also [The relativistic Doppler effect](RELATIVISTIC-DOPPLER-EFFECT.md).

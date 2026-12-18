@@ -672,3 +672,5 @@ standard but doesn't cover all the social/transport/waste dimensions of LEED.
 For carbon targets, they measure different things. A Passivhaus building might not
 get LEED Platinum; a LEED Platinum building might not meet Passivhaus standards.
 Use the right tool for the right question.
+
+See also [Brasília’s civic ensemble and monumental axis](BRASILIAS-CIVIC-ENSEMBLE-AND-MONUMENTAL-AXIS.md).

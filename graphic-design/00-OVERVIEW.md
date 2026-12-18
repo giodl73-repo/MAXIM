@@ -412,3 +412,5 @@ The Bauhaus was modernist but very much included color, craft, and playfulness.
 | How brand identity systems work | 07-BRAND-IDENTITY.md | Cross-reference |
 | How print design became web design | 08-DIGITAL-TRANSITION.md | Cross-reference |
 | What designers actually do today | 09-CONTEMPORARY.md | Cross-reference |
+
+See also [Poster design](POSTER-DESIGN.md).

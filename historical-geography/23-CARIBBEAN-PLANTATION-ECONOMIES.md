@@ -53,3 +53,5 @@ See also [the Haitian Revolution](18-HAITIAN-REVOLUTION.md).
 - Use several record series to recover people and work that commercial totals obscure.
 
 See also [Mexican Revolution and Regional Land Reform](45-MEXICAN-REVOLUTION-LAND-REFORM.md).
+
+See also [Caribbean history](CARIBBEAN-HISTORY.md).

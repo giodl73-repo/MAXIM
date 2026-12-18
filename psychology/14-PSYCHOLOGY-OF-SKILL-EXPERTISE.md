@@ -53,3 +53,5 @@ See also [learning across settings](10-LEARNING-ACROSS-SETTINGS.md).
 - Test transfer before extending the claim to unfamiliar domains.
 
 See also [Psychology of Category Learning](15-PSYCHOLOGY-OF-CATEGORY-LEARNING.md).
+
+See also [Automaticity](AUTOMATICITY.md).

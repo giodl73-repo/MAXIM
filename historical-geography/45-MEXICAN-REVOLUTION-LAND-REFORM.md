@@ -51,3 +51,7 @@ See also [Caribbean plantation economies](23-CARIBBEAN-PLANTATION-ECONOMIES.md) 
 - Start with the place, tenure arrangement, and dated political program.
 - Identify the body empowered to implement the specific measure.
 - Check regional evidence of implementation before interpreting national totals.
+
+See also [Mexico after the Revolution](MEXICO-AFTER-THE-REVOLUTION.md).
+
+See also [The 1910 Mexican census and regional population](THE-1910-MEXICAN-CENSUS-AND-REGIONAL-POPULATION.md).

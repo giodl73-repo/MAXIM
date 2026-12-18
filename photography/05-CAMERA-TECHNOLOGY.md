@@ -344,3 +344,5 @@ Rangefinder focusing is manual — the photographer manually aligns the rangefin
 
 **Mirrorless cameras can use DSLR lenses via adapter — but AF may be compromised**
 Mirrorless bodies have shorter flange distances. Via adapter, any DSLR lens can mount. Autofocus via adapter works when the camera has sensor-based PDAF that's protocol-compatible with the adapter/lens combination. Canon EF lenses on Canon RF bodies via EF-EOS R adapter: full AF. Canon EF lenses on Sony E-mount: third-party adapters; variable reliability. The shorter mount distance is actually an advantage for lens compatibility via adapters.
+
+See also [Reciprocity failure in film photography](RECIPROCITY-FAILURE-IN-FILM-PHOTOGRAPHY.md).

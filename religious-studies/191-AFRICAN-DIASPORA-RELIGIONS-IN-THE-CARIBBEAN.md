@@ -14,3 +14,7 @@ A Haitian Vodou festival can draw participants from beyond one household, while 
 
 - [Indigenous and Folk Religions](04-INDIGENOUS.md)
 - [Religious ritual](159-RELIGIOUS-RITUAL.md)
+
+See also [Haitian Vodou](HAITIAN-VODOU.md).
+
+See also [Vodou flags in Haitian ritual](VODOU-FLAGS-IN-HAITIAN-RITUAL.md).

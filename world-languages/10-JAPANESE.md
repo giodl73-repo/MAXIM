@@ -539,3 +539,5 @@ In writing: the main verb is the last element before sentence-final particles
 (よ, ね, か, わ) or sentence boundary.
 Subordinate clauses come BEFORE their main verb, so nested sentences
 look like: [[[clause] clause] main verb].
+
+See also [Japonic languages](JAPONIC-LANGUAGES.md).

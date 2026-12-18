@@ -44,3 +44,5 @@ See also [federal grants and intergovernmental bargaining](16-FEDERAL-GRANTS-BAR
 - [Public School Finance and Equalization](../education/13-PUBLIC-SCHOOL-FINANCE-EQUALIZATION.md)
 
 [Disaster Insurance Pools and Public Backstops](31-DISASTER-INSURANCE-POOLS-PUBLIC-BACKSTOPS.md) examines how public institutions share the financial consequences of specified events.
+
+See also [Local fiscal autonomy](LOCAL-FISCAL-AUTONOMY.md).

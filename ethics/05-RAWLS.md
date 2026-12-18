@@ -423,3 +423,5 @@ Public reason applies to citizens' arguments in fundamental political matters (c
 
 **"Maximin is an irrational decision procedure."**
 Maximin is irrational in standard decision theory when you have well-defined probabilities and the stakes aren't extreme. Rawls argues: behind the veil of ignorance, probabilities are not well-defined (there's no basis for equal or any probability assignment), and the stakes are extremely high (life prospects). Under these conditions, maximin is a reasonable strategy. This is a specific argument about the specific features of the original position, not a general endorsement of maximin reasoning.
+
+See also [Rawls and the strains of commitment](RAWLS-AND-THE-STRAINS-OF-COMMITMENT.md).

@@ -350,3 +350,5 @@ future subjunctive where Spanish uses present subjunctive:
 ## Related encyclopedia entries
 
 - [Portuguese in Angola, Mozambique, and Timor-Leste](15-PORTUGUESE-ANGOLA-MOZAMBIQUE-TIMOR.md)
+
+See also [Portuguese speech registers in Brazil](PORTUGUESE-SPEECH-REGISTERS-IN-BRAZIL.md).

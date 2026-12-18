@@ -13,3 +13,15 @@ A genre label gives the reader expectations to test. Calling a work an epic draw
 ## See also
 
 - [The Novel](04-THE-NOVEL.md)
+
+See also [Literary fantasy](LITERARY-FANTASY.md).
+
+See also [The essay](THE-ESSAY.md).
+
+See also [Autobiography](AUTOBIOGRAPHY.md).
+
+See also [Postmodern fiction](POSTMODERN-FICTION.md).
+
+See also [Latin American testimonial narrative](LATIN-AMERICAN-TESTIMONIAL-NARRATIVE.md).
+
+See also [Speculative fiction](SPECULATIVE-FICTION.md).

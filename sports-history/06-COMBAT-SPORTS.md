@@ -520,3 +520,5 @@ Electronic scoring in combat sports is a case study of how measurement systems c
 **"Muhammad Ali invented the rope-a-dope"** -- Ali used a rope-leaning defensive strategy in the Rumble in the Jungle (1974) against Foreman, but the concept of absorbing punishment against the ropes to tire an opponent was not new. What Ali did was deploy it at championship level against a monumentally powerful champion -- the execution was remarkable, not the concept.
 
 **"Sumo wrestlers are unathletic"** -- Professional sumo wrestlers are elite athletes. Speed across a 4.5-meter dohyo at 165+ kg requires extraordinary explosive power. Ankle flexibility for the deep shiko (leg raises) requires years of training. The 15-day tournament with daily bouts demands exceptional recovery and injury management. The visible fat serves biomechanical function (lowering center of gravity, distributing impact force) -- it overlies significant muscle mass.
+
+See also [Judo as a competitive sport](JUDO-AS-A-COMPETITIVE-SPORT.md).

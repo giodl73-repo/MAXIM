@@ -51,3 +51,5 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 - Identify language, script, title, place, and date.
 - Read the masthead and layout alongside particular features.
 - Compare editorial institutions and readerships before assigning a common trajectory.
+
+See also [West African literature in English](WEST-AFRICAN-LITERATURE-IN-ENGLISH.md).

@@ -38,3 +38,5 @@ See also [Red Sea pilgrimage ports and seasonal movement](57-RED-SEA-PILGRIMAGE-
 ## Further reading in MAXIM
 
 - [Himalayan Salt and Grain Routes](68-HIMALAYAN-SALT-GRAIN-ROUTES.md)
+
+See also [The Horn of Africa](THE-HORN-OF-AFRICA.md).

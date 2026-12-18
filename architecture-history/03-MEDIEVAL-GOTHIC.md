@@ -623,3 +623,5 @@ structural behavior through empirical observation and transmitted knowledge.
 No calculations — but a deeply sophisticated body of structural intuition. The
 failures (Beauvais) were how the system learned its limits. The analytical
 understanding came centuries later (19th–20th c. structural analysis of Gothic buildings).
+
+See also [Gothic window tracery](GOTHIC-WINDOW-TRACERY.md).

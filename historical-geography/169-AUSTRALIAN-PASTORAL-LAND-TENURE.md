@@ -11,3 +11,5 @@ Tenure records describe rights in colonial law. Histories of Aboriginal communit
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+See also [The Victorian gold rush of 1851](THE-VICTORIAN-GOLD-RUSH-OF-1851.md).

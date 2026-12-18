@@ -36,3 +36,5 @@ A comparison of court poetry and modern fiction should identify the specific wor
 See also [Lao literary traditions and palm-leaf transmission](56-LAO-PALM-LEAF-LITERARY-TRANSMISSION.md).
 
 [Philippine verse narrative and the awit](59-PHILIPPINE-VERSE-NARRATIVE-AWIT.md) uses a Tagalog literary work to show how meter and narrative sequence interact.
+
+See also [Modern Burmese short fiction](MODERN-BURMESE-SHORT-FICTION.md).

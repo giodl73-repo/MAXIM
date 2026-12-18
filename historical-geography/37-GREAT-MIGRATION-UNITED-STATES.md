@@ -51,3 +51,5 @@ See also [Acadian displacement and settlement](34-ACADIAN-DISPLACEMENT-SETTLEMEN
 - Name the phase, origin region, and destination.
 - Compare routes with documents showing how people learned about destinations.
 - Follow settlement and community formation past the date of arrival.
+
+See also [The Great Migration and Chicago’s Bronzeville](GREAT-MIGRATION-AND-CHICAGOS-BRONZEVILLE.md).

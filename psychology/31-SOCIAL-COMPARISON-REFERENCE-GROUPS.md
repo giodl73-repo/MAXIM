@@ -23,3 +23,5 @@ Festinger’s account emphasizes comparison when direct standards are limited, a
 If participants know their own scores but estimate others’ scores, their reactions can reflect errors about the group as well as its actual distribution. Collecting both estimates and observed results helps distinguish those explanations. The comparison also needs to state which peers matter for the question, since membership alone may not make someone a salient reference point. [@r35FestingerCompare]
 
 See also [pluralistic ignorance](27-PLURALISTIC-IGNORANCE.md).
+
+See also [Self-evaluation maintenance](SELF-EVALUATION-MAINTENANCE.md).

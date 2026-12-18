@@ -50,3 +50,7 @@ See also [world literature](06-WORLD-LITERATURE.md).
 - Identify the work's language, genre, and available edition.
 - Ask what institution governs each character's options.
 - Follow the work's circulation as a separate historical question.
+
+See also [Indonesian fiction after independence](INDONESIAN-FICTION-AFTER-INDEPENDENCE.md).
+
+See also [Household space in Pramoedya’s This Earth of Mankind](HOUSEHOLD-SPACE-IN-THIS-EARTH-OF-MANKIND.md).

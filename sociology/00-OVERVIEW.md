@@ -337,3 +337,5 @@ See also [Community organization](COMMUNITY-ORGANIZATION.md).
 See also [Social capital](SOCIAL-CAPITAL.md).
 
 See also [Comparative welfare states](COMPARATIVE-WELFARE-STATES.md).
+
+See also [Social integration after migration](SOCIAL-INTEGRATION-AFTER-MIGRATION.md).

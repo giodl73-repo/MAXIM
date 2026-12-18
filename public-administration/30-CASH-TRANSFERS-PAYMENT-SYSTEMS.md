@@ -39,3 +39,7 @@ Account-based delivery can reduce the need to travel to a scheduled distribution
 
 - [Food Assistance Eligibility and Program Delivery](29-FOOD-ASSISTANCE-ELIGIBILITY-PROGRAM-DELIVERY.md)
 - [Public Program Take-Up and Administrative Burden](27-PROGRAM-TAKE-UP-ADMINISTRATIVE-BURDEN.md)
+
+See also [Universal basic income](UNIVERSAL-BASIC-INCOME.md).
+
+See also [The introduction of Brazil’s Bolsa Família](INTRODUCTION-OF-BRAZILS-BOLSA-FAMILIA.md).

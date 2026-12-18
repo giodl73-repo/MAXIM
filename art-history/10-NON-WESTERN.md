@@ -564,3 +564,5 @@ feature of the lines.
 - [Mexican Muralism and the Public Wall](17-MEXICAN-MURALISM-PUBLIC-WALL.md)
 - [Caribbean Carnival Masquerade Design](18-CARIBBEAN-CARNIVAL-MASQUERADE-DESIGN.md)
 - [Aboriginal Australian Bark Painting and Collection Context](19-ABORIGINAL-BARK-PAINTING-COLLECTIONS.md)
+
+See also [Japanese ink painting](JAPANESE-INK-PAINTING.md).

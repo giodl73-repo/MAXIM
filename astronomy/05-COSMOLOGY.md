@@ -765,3 +765,5 @@ Completely different. Dark matter is clustered (forms halos, filaments) and non-
 
 **"The cosmological constant problem is solved by supersymmetry"**
 SUSY cancels some vacuum energy terms, reducing the discrepancy from 10¹²³ to ~10⁶⁰. Still off by 60 orders of magnitude. No proposed mechanism fully solves the cosmological constant problem — it remains one of the deepest unsolved problems at the interface of QFT and GR.
+
+See also [Cosmological horizons](COSMOLOGICAL-HORIZONS.md).

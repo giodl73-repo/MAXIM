@@ -375,3 +375,5 @@ Glassblowing (offhand) uses a furnace and a blowpipe; lampworking uses a bench t
 | Sculptural thick glass | Lost-wax or kiln casting | Mold geometry and annealing schedule dominate shape retention |
 | Kiln-formed bowl/panel | Fusing plus slumping | Works below furnace temperatures using compatible sheet glass |
 | Small bead/scientific repair | Lampworking/flameworking | Local torch heat is enough for rod/tube-scale work |
+
+See also [The fusion draw process for display glass](FUSION-DRAW-PROCESS-FOR-DISPLAY-GLASS.md).

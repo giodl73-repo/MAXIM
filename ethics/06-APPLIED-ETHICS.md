@@ -714,3 +714,5 @@ Engineering codes of ethics explicitly establish that engineers hold paramount t
 
 **"Whistleblowing is always required when you know of wrongdoing."**
 DeGeorge's criteria require that internal remedies be exhausted first. Whistleblowing has significant costs to the whistleblower and the organization; those costs must be proportionate to the harm being prevented. The duty to blow the whistle is triggered when: (1) the harm is serious, (2) internal channels have failed, (3) there is documented evidence, (4) the disclosure will actually prevent harm. Casual or unverified allegations do not trigger the duty.
+
+See also [Paternalism](PATERNALISM.md).

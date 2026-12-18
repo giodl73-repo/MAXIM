@@ -713,3 +713,7 @@ He designed the dome's form and built the drum. But he died in 1564 before the d
 was built, and Giacomo della Porta changed the profile from hemispherical (Michelangelo's
 model) to more pointed (della Porta's version, 1588–1590). The dome you see is della
 Porta's, based on Michelangelo's structural concept with a different profile.
+
+See also [Rustication in Renaissance palaces](RUSTICATION-IN-RENAISSANCE-PALACES.md).
+
+See also [Baroque ceremonial staircases](BAROQUE-CEREMONIAL-STAIRCASES.md).

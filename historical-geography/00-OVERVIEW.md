@@ -644,3 +644,13 @@ See also [Emancipation and apprenticeship in the British Caribbean](EMANCIPATION
 See also [The history of the Waitangi Tribunal](THE-HISTORY-OF-THE-WAITANGI-TRIBUNAL.md).
 
 See also [The Great Fire of 1892 in St. John's](THE-GREAT-FIRE-OF-1892-IN-ST-JOHNS.md).
+
+See also [Independence movements in Spanish America](INDEPENDENCE-MOVEMENTS-IN-SPANISH-AMERICA.md).
+
+See also [The Korean peninsula in the twentieth century](THE-KOREAN-PENINSULA-IN-THE-TWENTIETH-CENTURY.md).
+
+See also [Interwar Europe](INTERWAR-EUROPE.md).
+
+See also [Australian federation](AUSTRALIAN-FEDERATION.md).
+
+See also [The capture of Rome and Italian unification](THE-CAPTURE-OF-ROME-AND-ITALIAN-UNIFICATION.md).

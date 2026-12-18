@@ -29,3 +29,5 @@ These are starting points for investigating a language, not a list of contrasts 
 A report can be very credible, and an eyewitness can be unsure about what they saw. Information source and the speaker’s certainty can interact without being the same property. When comparing a translation with the original, check whether a form identifies who supplied the information, marks how confident the speaker is, or carries both effects in the context. [@r35Wals77]
 
 See also [linguistic typology](10-LINGUISTIC-TYPOLOGY.md).
+
+See also [Mirativity](MIRATIVITY.md).

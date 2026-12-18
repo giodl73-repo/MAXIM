@@ -11,3 +11,5 @@ If Westminster proceeds despite consent being withheld, the refusal and the deci
 ## See also
 
 - [International Institutions](05-INSTITUTIONS.md)
+
+See also [Legislative consent in Scottish devolution](LEGISLATIVE-CONSENT-IN-SCOTTISH-DEVOLUTION.md).

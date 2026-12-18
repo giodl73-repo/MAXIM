@@ -424,3 +424,5 @@ They are related but distinct. Functionalism defines mental states by causal/fun
 
 **"Kim proved non-reductive physicalism is false."**
 Kim argued that non-reductive physicalism has a serious problem (causal exclusion). Most philosophers find this problem significant. There are responses (many kinds of causation, network causation, multiple realization at the property level), but none are universally accepted. The problem is serious enough to have reshaped the debate, but "proved false" overstates it.
+
+See also [Epiphenomenalism](EPIPHENOMENALISM.md).

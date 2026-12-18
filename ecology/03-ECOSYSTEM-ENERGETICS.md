@@ -276,3 +276,5 @@ NBP (Net Biome Production) = NEP ± disturbance fluxes (fire, harvest, etc.)
 **Respiration ≠ bad** — Plant respiration is ~50% of GPP but is necessary for maintaining plant structure, growth, and reproduction. The comparison is often made that "plants respire a lot" but this is just normal metabolism, not waste.
 
 **NPP per unit area: tropical rainforest vs open ocean** — Tropical forests have ~10× higher NPP/m² than open ocean. But the ocean is ~71% of Earth's surface, so marine total NPP ≈ terrestrial total NPP globally.
+
+See also [Food-web subsidies across ecosystems](FOOD-WEB-SUBSIDIES-ACROSS-ECOSYSTEMS.md).

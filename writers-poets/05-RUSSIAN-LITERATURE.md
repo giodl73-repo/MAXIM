@@ -411,3 +411,7 @@ Chekhov's four major plays (The Seagull, Uncle Vanya, Three Sisters, The Cherry 
 **Crime and Punishment is about guilt** — It's about ideology. Raskolnikov kills not from need or passion but from a theory — that great men transcend ordinary moral law. The novel demolishes this theory not through argument but through what happens to him psychologically. Dostoevsky's answer to harmful ideology is embodied, not abstract.
 
 **Tolstoy's late life rejected his great novels** — He did. Tolstoy underwent a religious conversion in the 1870s and subsequently declared War and Peace and Anna Karenina morally worthless (because they celebrated the privileged class). He also renounced his copyrights, gave away his property, and tried to live as a peasant. His family found this difficult. He died fleeing his home.
+
+See also [Russian realism](RUSSIAN-REALISM.md).
+
+See also [Soviet literary samizdat](SOVIET-LITERARY-SAMIZDAT.md).

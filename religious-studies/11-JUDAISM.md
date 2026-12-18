@@ -117,3 +117,5 @@ See also [Jewish diaspora communities and institutions](166-JEWISH-DIASPORA-COMM
 See also [The Torah](161-THE-TORAH.md).
 
 See also [Jewish liturgical languages](167-JEWISH-LITURGICAL-LANGUAGES.md).
+
+See also [The eruv and Shabbat carrying](THE-ERUV-AND-SHABBAT-CARRYING.md).

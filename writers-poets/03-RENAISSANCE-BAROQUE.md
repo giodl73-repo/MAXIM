@@ -323,3 +323,5 @@ Milton's blank verse is the supreme achievement in that form:
 **Milton's Satan is the hero** — The Romantic misreading (Blake, Shelley). Milton's Satan is the most rhetorically powerful figure, but the poem carefully shows his self-deception and degradation as it proceeds. By Books IX–X, Satan is reduced to a serpent. The heroism is real but the cause is false. Blake said Milton was "of the devil's party without knowing it" — but Milton did know.
 
 **Montaigne is just personal rambling** — The essays are formally constructed. "On Experience" moves from epistemological skepticism to bodily wisdom in a coherent argument. The wandering is strategic — it performs the point that knowledge is not systematic. This is form and content aligned, not absence of form.
+
+See also [Italian Renaissance literature](../literature/ITALIAN-RENAISSANCE-LITERATURE.md).

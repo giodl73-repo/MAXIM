@@ -11,3 +11,5 @@ In Kateb Yacine's *Nedjma*, read in Richard Howard's translation, Rachid's accou
 ## See also
 
 - [Maghrebi Francophone Prison Writing](147-MAGHREBI-FRANCOPHONE-PRISON-WRITING.md)
+
+See also [North African anti-colonial writing](NORTH-AFRICAN-ANTI-COLONIAL-WRITING.md).

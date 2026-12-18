@@ -53,3 +53,5 @@ See also [African kingdoms and trade](13-AFRICA-KINGDOMS.md).
 - Compare material, linguistic, and oral evidence before extending a claim beyond a single site.
 
 See also [Dunga Beach and Lake Victoria Fish Markets](DUNGA-BEACH-AND-LAKE-VICTORIA-FISH-MARKETS.md).
+
+See also [Africa’s Great Lakes region](AFRICAS-GREAT-LAKES-REGION.md).

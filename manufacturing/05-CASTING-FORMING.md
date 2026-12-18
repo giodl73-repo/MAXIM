@@ -433,3 +433,5 @@ Application: connectors, brackets, panels (automotive, electronics)
 **Springback is material-dependent, not tooling**: Higher-strength steels (AHSS, UHSS in automotive) have massive springback. The same press and die that works for mild steel gives wrong angles with AHSS. CAD compensation (over-bending) must be tuned per material lot.
 
 **Investment casting ceramic core removal**: Creating internal passages (turbine blade cooling) requires ceramic cores, which are placed in the wax and remain in the metal shell during pour. Post-cast, cores are chemically leached out (hot caustic) — delicate operation, inspection-critical.
+
+See also [Foundry sand reclamation](FOUNDRY-SAND-RECLAMATION.md).

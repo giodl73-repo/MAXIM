@@ -436,3 +436,5 @@ Steel heat treatment controls which phase forms (martensite vs pearlite). Alumin
 
 **Induction hardening does not change the steel's chemistry**
 It only changes thermal history — the same effect as quenching, but localized. The steel must have sufficient hardenability already. Induction-hardenable grades: 1045, 4140, 4340, 52100. Low-carbon steels (<0.3% C) cannot be meaningfully hardened by induction alone; they would need prior carburizing.
+
+See also [Inspecting induction-hardened steel](INSPECTING-INDUCTION-HARDENED-STEEL.md).

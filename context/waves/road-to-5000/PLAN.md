@@ -111,3 +111,33 @@ The public build manifest matches the deployed source commit. The live catalog d
 ## Commission the 4,600 release
 
 The [commissioning roster](BATCH-03-COMMISSIONING.tsv) records the 200 entries to draft against the verified 4,400 release. The preliminary review preserves the scope and overlap decisions that led to this roster. Supporting evidence remains a drafting requirement wherever the scope calls for a second source or a primary example. Review the drafted entries for claim support, reproducible examples, and inbound links before release.
+
+## Screen candidates for 4,800 and 5,000
+
+A comparison of the remaining 400 candidate names with the 4,600 draft catalog found 12 matches when subtitles were included in the check. The [overlap ledger](REMAINING-CANDIDATE-OVERLAP.tsv) records the existing routes and replacement proposals in the original coverage clusters. During commissioning, compare reader questions against article text, review each proposed replacement for overlap, and verify its source and Dewey division.
+
+## Preliminary review of the 4,800 roster
+
+The [4,800 preliminary review](BATCH-04-PRELIMINARY-REVIEW.tsv) covers slots 601–800. Each row records a reader question, the closest existing entry, a proposed inbound route, and a source locator. All proposed routes exist in the source catalog, and the revised titles are unique under normalized title comparison.
+
+| Dewey class | Planned slots | Provisional divisions |
+| --- | ---: | ---: |
+| 000 | 7 | 8 |
+| 100 | 23 | 23 |
+| 200 | 21 | 21 |
+| 300 | 25 | 28 |
+| 400 | 19 | 19 |
+| 500 | 17 | 17 |
+| 600 | 13 | 10 |
+| 700 | 19 | 18 |
+| 800 | 30 | 30 |
+| 900 | 26 | 26 |
+| Total | 200 | 200 |
+
+The provisional schedule puts three health services scopes in 362 and the photographic captions scope in 070. These slots continue to serve their original health and arts coverage clusters. Review the assignments alongside the final article scopes at commissioning, including the education and migration topics flagged in the ledger. For focused literary readings, verify the named edition and passage before drafting.
+
+## 4,800 source review
+
+The [delivery ledger](BATCH-04-DELIVERY.tsv) records 200 new article paths and the final Dewey divisions for slots 601–800. The distribution matches the provisional divisions above. The commissioned Dualism entry uses the title *Dualism in philosophy of mind* to give the subject its context in search.
+
+The source audit confirmed 200 unique article paths added over the 4,600 release, 200 inbound links from the planned articles, and 897 inline citation calls with bibliography records. All local links in the new articles resolve. The rendered directory, Explore, search, citations, and production routes remain release gates.

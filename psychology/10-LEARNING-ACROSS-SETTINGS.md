@@ -65,3 +65,7 @@ See also [Psychology of Skill Expertise](14-PSYCHOLOGY-OF-SKILL-EXPERTISE.md).
 See also [Latent learning](LATENT-LEARNING.md).
 
 See also [Operant conditioning](OPERANT-CONDITIONING.md).
+
+See also [Classical conditioning](CLASSICAL-CONDITIONING.md).
+
+See also [Incidental learning](INCIDENTAL-LEARNING.md).

@@ -435,3 +435,5 @@ Relevance theory is meant to replace the four Gricean maxims with one principle.
 
 **Deixis is not just pronouns:**
 Tense is deictic (relative to utterance time). Demonstratives are deictic. Many verbs (come/go, bring/take) encode deictic information. Articles (this/that) encode spatial deixis. It's pervasive in language.
+
+See also [Information structure](INFORMATION-STRUCTURE.md).
