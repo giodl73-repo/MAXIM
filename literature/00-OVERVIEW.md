@@ -841,3 +841,5 @@ See also [Recognition and endings in dramatic comedy](RECOGNITION-AND-ENDINGS-IN
 See also [English Romantic poetry and Lyrical Ballads](ENGLISH-ROMANTIC-POETRY-AND-LYRICAL-BALLADS.md).
 
 See also [Palestinian poetry and fiction of displacement](PALESTINIAN-POETRY-AND-FICTION-OF-DISPLACEMENT.md).
+
+See also [The novella](THE-NOVELLA.md).
