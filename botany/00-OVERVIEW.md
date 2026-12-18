@@ -226,3 +226,5 @@ See also [Seed Dormancy and Seasonal Cues](SEED-DORMANCY-AND-SEASONAL-CUES.md).
 See also [Stomatal Density and Index](STOMATAL-DENSITY-AND-INDEX.md).
 
 See also [Clonal Plant Growth and Spatial Spread](CLONAL-PLANT-GROWTH-AND-SPATIAL-SPREAD.md).
+
+See also [Alternation of generations in land plants](ALTERNATION-OF-GENERATIONS-IN-LAND-PLANTS.md).

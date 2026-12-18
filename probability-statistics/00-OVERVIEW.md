@@ -266,3 +266,5 @@ See also [The birthday problem](100-THE-BIRTHDAY-PROBLEM.md).
 See also [The continuity correction](101-CONTINUITY-CORRECTION.md).
 
 See also [Discrete probability models](102-DISCRETE-PROBABILITY-MODELS.md).
+
+See also [Reading a probability distribution](READING-A-PROBABILITY-DISTRIBUTION.md).
