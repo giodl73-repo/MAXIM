@@ -584,3 +584,11 @@ See also [Portuguese America](211-PORTUGUESE-AMERICA.md).
 See also [Medieval European cities](212-MEDIEVAL-EUROPEAN-CITIES.md).
 
 See also [Imperial China](213-IMPERIAL-CHINA.md).
+
+See also [The Thirteen Colonies](214-THIRTEEN-COLONIES.md).
+
+See also [Mediterranean grain routes](215-MEDITERRANEAN-GRAIN-ROUTES.md).
+
+See also [Tributary diplomacy in East Asia](216-TRIBUTARY-DIPLOMACY-IN-EAST-ASIA.md).
+
+See also [Abolition in the Americas](217-ABOLITION-IN-THE-AMERICAS.md).
