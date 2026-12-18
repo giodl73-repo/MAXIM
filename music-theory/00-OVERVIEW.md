@@ -423,3 +423,5 @@ See also [Folk music](32-FOLK-MUSIC.md).
 See also [Oral transmission in music](33-ORAL-TRANSMISSION-IN-MUSIC.md).
 
 See also [Symphonic form](34-SYMPHONIC-FORM.md).
+
+See also [Sacred music in worship and performance](SACRED-MUSIC-IN-WORSHIP-AND-PERFORMANCE.md).
