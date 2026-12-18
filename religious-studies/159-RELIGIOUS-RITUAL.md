@@ -18,3 +18,7 @@ A repeated form can help participants know when to join, who is expected to lead
 See also [Religious processions](RELIGIOUS-PROCESSIONS.md).
 
 See also [Votive offerings](VOTIVE-OFFERINGS.md).
+
+See also [Sacrifice in religious traditions](SACRIFICE-IN-RELIGIOUS-TRADITIONS.md).
+
+See also [Vows across religious traditions](VOWS-ACROSS-RELIGIOUS-TRADITIONS.md).

@@ -514,3 +514,7 @@ traditions. The narrative of inevitable disappearance is itself a colonial proje
 [Yoruba Ifá Divination and the Transmission of Verses](76-YORUBA-IFA-DIVINATION-TRANSMISSION-VERSES.md) examines how practitioners draw on an oral corpus in consultation.
 
 See also [Yorùbá religious traditions](YORUBA-RELIGIOUS-TRADITIONS.md).
+
+See also [Kongo religious traditions](KONGO-RELIGIOUS-TRADITIONS.md).
+
+See also [Igbo religious traditions](IGBO-RELIGIOUS-TRADITIONS.md).

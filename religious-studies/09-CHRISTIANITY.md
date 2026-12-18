@@ -154,3 +154,5 @@ See also [Presbyterian Autonomy in the Gold Coast](PRESBYTERIAN-AUTONOMY-IN-THE-
 See also [The Nicene Creed at Nicaea and Constantinople](NICENE-CREED-AT-NICAEA-AND-CONSTANTINOPLE.md).
 
 See also [The Protestant Reformation](THE-PROTESTANT-REFORMATION.md).
+
+See also [Eastern Christianity](EASTERN-CHRISTIANITY.md).
