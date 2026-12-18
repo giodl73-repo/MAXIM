@@ -13,3 +13,5 @@ Tsitsi Dangarembga's *Nervous Conditions* follows Tambu as she seeks an educatio
 - [East African literature](EAST-AFRICAN-LITERATURE.md)
 
 See also [South African literature in English](SOUTH-AFRICAN-LITERATURE-IN-ENGLISH.md).
+
+See also [African women’s writing](AFRICAN-WOMENS-WRITING.md).

@@ -11,3 +11,5 @@ A literary text can carry the rhythms of speech, names for places, or words from
 ## See also
 
 - [New Zealand literature](NEW-ZEALAND-LITERATURE.md)
+
+See also [Pacific diaspora fiction](PACIFIC-DIASPORA-FICTION.md).

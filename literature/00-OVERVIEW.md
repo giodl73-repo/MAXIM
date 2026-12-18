@@ -901,3 +901,5 @@ See also [Children’s literature](CHILDRENS-LITERATURE.md).
 See also [Oral epic traditions](ORAL-EPIC-TRADITIONS.md).
 
 See also [Modern Spanish literature](MODERN-SPANISH-LITERATURE.md).
+
+See also [Modern Greek poetry](MODERN-GREEK-POETRY.md).
