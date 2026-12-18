@@ -634,3 +634,5 @@ See also [Religious Conversion and Community Formation](23-RELIGIOUS-CONVERSION-
 See also [Religious pluralism](RELIGIOUS-PLURALISM.md).
 
 See also [Religion and civil society](RELIGION-AND-CIVIL-SOCIETY.md).
+
+See also [New religious movements](NEW-RELIGIOUS-MOVEMENTS.md).
