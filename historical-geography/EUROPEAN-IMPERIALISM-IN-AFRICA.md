@@ -17,3 +17,4 @@ The 1891 map names the Congo Free State, ruled by Leopold II. Its administration
 ## See also
 
 - [African kingdoms](13-AFRICA-KINGDOMS.md)
+- [Independence movements in Africa](INDEPENDENCE-MOVEMENTS-IN-AFRICA.md)
