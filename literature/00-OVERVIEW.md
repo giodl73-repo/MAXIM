@@ -851,3 +851,5 @@ See also [Lebanese writers and the Mahjar literary movement](LEBANESE-WRITERS-AN
 See also [The short story and unity of effect](THE-SHORT-STORY-AND-UNITY-OF-EFFECT.md).
 
 See also [Vernacular writing in medieval Europe](VERNACULAR-WRITING-IN-MEDIEVAL-EUROPE.md).
+
+See also [Modern Egyptian drama and Tawfiq al-Hakim](MODERN-EGYPTIAN-DRAMA-AND-TAWFIQ-AL-HAKIM.md).
