@@ -446,3 +446,5 @@ formality.
 on it reliably predict effects on a patient-important outcome — a bar most surrogates fail (the
 CAST lesson). Improving the proxy while the real outcome is unchanged, or worse, is Goodhart's
 law in clinical form.
+
+See also [Patient-Reported Outcome Measures in Clinical Practice](47-PATIENT-REPORTED-OUTCOME-MEASURES.md).

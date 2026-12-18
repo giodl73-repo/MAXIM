@@ -51,3 +51,5 @@ See also [Water Treatment](01-WATER-TREATMENT.md).
 - Define the area, interval, units, and storage assumptions.
 - Keep authorized unbilled consumption distinct from loss.
 - Assess data uncertainty before allocating losses or prioritizing inspection.
+
+See also [Commercial losses in water utility balances](18-COMMERCIAL-LOSSES-IN-WATER-UTILITY-BALANCES.md).

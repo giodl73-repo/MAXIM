@@ -37,3 +37,9 @@ Suppose testing at a collection point meets the applicable requirements on the d
 Sampling requirements and the responsible organizations depend on the supply and local rules. A description of monitoring should identify the sampling point, date, and purpose so the results can be interpreted in context. [@r3WhoSmallWater]
 
 See also [water treatment](01-WATER-TREATMENT.md).
+
+See also [Drinking-Water Safety Planning](13-DRINKING-WATER-SAFETY-PLANNING.md).
+
+See also [Small drinking-water supply systems](15-SMALL-DRINKING-WATER-SUPPLY-SYSTEMS.md).
+
+See also [Drinking-water surveillance and operational monitoring](25-DRINKING-WATER-SURVEILLANCE-AND-OPERATIONAL-MONITORING.md).

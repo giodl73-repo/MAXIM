@@ -452,3 +452,7 @@ Lake residence time τ = V/Q   Time constant of first-order system
 **Lake turnover is not instantaneous mixing**: The spring/fall turnovers in dimictic lakes occur over days to weeks, not hours. Even after thermal stratification breaks down, complete mixing depends on wind energy. Some deep lakes never completely mix even after "turnover" — residual deep water may not mix. Meromictic lakes (chemically stratified) show this permanently.
 
 **Wetland carbon is only a benefit when wet**: Drained wetlands emit CO₂ and N₂O (both greenhouse gases) rapidly. The carbon stored over millennia can be released in decades. Restored wetlands begin re-sequestering carbon, but the sequestration rate (~0.1–0.3 GtC/yr globally for all pristine peatlands) is MUCH slower than the emission rate when drained. Net: wetland drainage is a one-way carbon bet — lose fast, regain slow.
+
+## Related Hydrology Entries
+
+- [Groundwater-Dependent Ecosystems](16-GROUNDWATER-DEPENDENT-ECOSYSTEMS.md)

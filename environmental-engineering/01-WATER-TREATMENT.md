@@ -544,3 +544,9 @@ permitted landfill). Treatment shifts the problem, it does not eliminate it.
 ## Further reading in MAXIM
 
 - [Water Quality Monitoring for Small Systems](12-WATER-QUALITY-MONITORING-SMALL-SYSTEMS.md)
+
+See also [Source protection for drinking water](14-SOURCE-PROTECTION-FOR-DRINKING-WATER.md).
+
+See also [Water treatment residuals management](21-WATER-TREATMENT-RESIDUALS-MANAGEMENT.md).
+
+See also [Drinking-water plant redundancy](22-REDUNDANCY-IN-DRINKING-WATER-PLANTS.md).

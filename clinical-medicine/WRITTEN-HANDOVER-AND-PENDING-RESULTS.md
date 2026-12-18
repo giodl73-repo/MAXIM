@@ -11,3 +11,5 @@ Written and spoken records also answer different questions. The written record c
 ## See also
 
 - [Care Transitions](07-CARE-TRANSITIONS.md)
+
+See also [Clinical Handovers](43-CLINICAL-HANDOVERS.md).

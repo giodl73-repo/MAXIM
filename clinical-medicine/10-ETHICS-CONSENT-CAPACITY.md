@@ -442,3 +442,9 @@ discretion at large.
 Where decision authority sits (individual vs family/community) and disclosure norms vary by culture.
 The reasoning move is to recognize the framework's provenance and elicit the patient's own frame, not
 to universalize it — and this guide is educational process only, not legal or personal advice.
+
+See also [Hospital Ethics Consultation Services](45-HOSPITAL-ETHICS-CONSULTATION-SERVICES.md).
+
+See also [Shared Decision-Making in Clinical Care](46-SHARED-DECISION-MAKING-IN-CLINICAL-CARE.md).
+
+See also [Hospital Interpreter Services](50-HOSPITAL-INTERPRETER-SERVICES.md).

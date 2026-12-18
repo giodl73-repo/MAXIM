@@ -736,3 +736,7 @@ scope here is an **architectural boundary**, not a personal referral trigger. Wh
 a specific person should see a specific service is a clinical judgment made by a
 licensed clinician; the actual conditions and their management live in `disease/`,
 `medicine/`, and `pharmacology/`.
+
+See also [Rehabilitation Medicine](14-REHABILITATION-MEDICINE.md).
+
+See also [Remote Specialist Consultation Services](51-REMOTE-SPECIALIST-CONSULTATION-SERVICES.md).

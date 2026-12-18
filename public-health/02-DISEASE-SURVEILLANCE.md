@@ -298,3 +298,7 @@ SARS-CoV-2 example (2020):
 **Outbreak vs. epidemic vs. cluster**: Outbreak = cases above expected in a defined place and time. Epidemic = widespread outbreak (sometimes used interchangeably). Cluster = geographic/temporal aggregation of cases — may or may not exceed expected rates. Always need a denominator to determine if rate is elevated.
 
 **Reporting lag and nowcasting**: Reported cases on day T reflect infections from days T-14 (or longer). Real-time epidemic curves are right-truncated — recent counts appear to decline simply because cases haven't been reported yet. Nowcasting methods (e.g., Bayesian deconvolution) estimate true current incidence from delayed reporting.
+
+## Related Public Service Entries
+
+- [Public Health Laboratory Networks](PUBLIC-HEALTH-LABORATORY-NETWORKS.md)

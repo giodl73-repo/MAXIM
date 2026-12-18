@@ -449,3 +449,7 @@ Snowmelt degree-day model     Linear threshold model
 **Baseflow is not from rain**: Baseflow is groundwater discharging to the stream. It sustains streamflow between rain events. In humid climates, baseflow may be 50–80% of annual streamflow. In arid climates, baseflow may be essentially zero (ephemeral streams). Baseflow can take months to years to respond to recharge events — it's the slow memory of the groundwater system.
 
 **Evapotranspiration cannot exceed available energy**: Potential ET (the maximum if water is unlimited) is constrained by net radiation minus ground heat flux. In practice: ET ≤ Rn/λ (Rn = net radiation, λ = latent heat of vaporization). You cannot exceed this energy budget. Claims of ET > PET are physically impossible. Actual ET ≤ Potential ET ≤ Energy limit.
+
+## Related Hydrology Entries
+
+- [Comparing Storm Hydrographs Across Catchments](13-COMPARING-STORM-HYDROGRAPHS.md)

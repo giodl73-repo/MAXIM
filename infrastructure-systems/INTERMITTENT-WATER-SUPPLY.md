@@ -14,3 +14,5 @@ When pressure inside a pipe falls below external pressure, surrounding water can
 
 - [Water supply networks](WATER-SUPPLY-NETWORKS.md)
 - [Water distribution leakage](../environmental-engineering/11-WATER-DISTRIBUTION-LEAKAGE.md)
+
+See also [Measuring piped water service continuity](../environmental-engineering/17-MEASURING-PIPED-WATER-SERVICE-CONTINUITY.md).
