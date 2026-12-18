@@ -333,3 +333,5 @@ See also [Choosing Cases for Comparative Research](13-CHOOSING-COMPARATIVE-CASES
 See also [Life-Course Transitions and Institutions](LIFE-COURSE-TRANSITIONS-AND-INSTITUTIONS.md).
 
 See also [Community organization](COMMUNITY-ORGANIZATION.md).
+
+See also [Social capital](SOCIAL-CAPITAL.md).
