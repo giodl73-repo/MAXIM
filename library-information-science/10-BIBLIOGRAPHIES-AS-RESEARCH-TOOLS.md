@@ -55,3 +55,5 @@ See also [information literacy](09-INFORMATION-LITERACY.md) and [cataloging and 
 - Save a locator that gets the reader to the evidence itself.
 
 See also [National Bibliographies](16-NATIONAL-BIBLIOGRAPHIES.md).
+
+See also [Annotated bibliographies](31-ANNOTATED-BIBLIOGRAPHIES.md).
