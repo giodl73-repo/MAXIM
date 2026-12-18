@@ -14,3 +14,5 @@ The Corps of Engineers' Cairo gauge is on the Ohio at river mile 2.0 in the Corp
 
 - [Mississippi Delta levee towns](80-MISSISSIPPI-DELTA-LEVEE-TOWNS.md)
 - [Rivers and floodplains](../hydrology/04-RIVERS-FLOODPLAINS.md)
+
+See also [River confluences and settlement](../geography/RIVER-CONFLUENCES-AND-SETTLEMENT.md).
