@@ -21,3 +21,7 @@ Statutes can assign responsibilities for preparation or burial. An account book 
 ## Compare specific settings
 
 Asking who received assistance and how the society was funded gives more information than listing an institution’s name alone. An account from one locality provides a case for comparison, with dates and place needed before using it to describe practice elsewhere. [@r35YivoBurial] [@r35YivoLife]
+
+## See also
+
+- [Tahara and shemirah before Jewish burial](TAHARA-AND-SHEMIRAH-BEFORE-JEWISH-BURIAL.md)

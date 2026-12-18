@@ -29,3 +29,7 @@ See also [Memory for Recurring Events and Script Formation](29-RECURRING-EVENTS-
 See also [Source Monitoring in Children](46-SOURCE-MONITORING-IN-CHILDREN.md).
 
 See also [False Memory and Semantic Association](FALSE-MEMORY-AND-SEMANTIC-ASSOCIATION.md).
+
+## Related Memory Research
+
+- [Reality Monitoring and Imagined Events](REALITY-MONITORING-AND-IMAGINED-EVENTS.md)

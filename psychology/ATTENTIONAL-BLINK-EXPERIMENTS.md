@@ -13,3 +13,10 @@ The result measures a failure to report a target under specified conditions. It 
 - [Attention and Memory](../cognitive-science/02-ATTENTION-MEMORY.md)
 
 See also [Visual Change Blindness](VISUAL-CHANGE-BLINDNESS.md).
+
+## Related Attention Experiments
+
+- [Task Switching and Switch Costs](TASK-SWITCHING-AND-SWITCH-COSTS.md)
+- [Inattentional Blindness](INATTENTIONAL-BLINDNESS.md)
+- [Visual Search and Distractor Similarity](VISUAL-SEARCH-AND-DISTRACTOR-SIMILARITY.md)
+- [Attentional Capture](ATTENTIONAL-CAPTURE.md)

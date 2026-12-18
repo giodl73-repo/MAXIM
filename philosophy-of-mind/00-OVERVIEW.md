@@ -339,3 +339,9 @@ See also [Physicalism](PHYSICALISM.md).
 See also [Dualism in philosophy of mind](DUALISM.md).
 
 See also [Intentionality](INTENTIONALITY.md).
+
+## Self-Knowledge and Self-Evaluation
+
+- [The Philosophy of Self-Deception](THE-PHILOSOPHY-OF-SELF-DECEPTION.md)
+- [First-Person Authority](FIRST-PERSON-AUTHORITY.md)
+- [The Philosophy of Shame](THE-PHILOSOPHY-OF-SHAME.md)

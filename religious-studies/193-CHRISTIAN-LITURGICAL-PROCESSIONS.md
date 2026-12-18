@@ -14,3 +14,7 @@ In the Paschal service described by the Orthodox Church in America, clergy and p
 
 - [104 — The Lectionary and the Church Year](104-LECTIONARY-CHURCH-YEAR.md)
 - [Religious ritual](159-RELIGIOUS-RITUAL.md)
+
+## Related Religious Studies
+
+- [Holy Week Processions in Guatemala](HOLY-WEEK-PROCESSIONS-IN-GUATEMALA.md)

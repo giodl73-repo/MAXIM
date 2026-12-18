@@ -514,3 +514,14 @@ See also [Philosophy of Testimony](12-PHILOSOPHY-OF-TESTIMONY.md).
 See also [The Gettier cases](GETTIER-CASES.md).
 
 See also [Feminist epistemology](FEMINIST-EPISTEMOLOGY.md).
+
+## Related Epistemology Topics
+
+- [Epistemic Permissivism](EPISTEMIC-PERMISSIVISM.md)
+- [Higher-Order Evidence](HIGHER-ORDER-EVIDENCE.md)
+- [Misleading Defeaters and Knowledge](MISLEADING-DEFEATERS-AND-KNOWLEDGE.md)
+- [Epistemic Significance of Expert Disagreement](EPISTEMIC-SIGNIFICANCE-OF-EXPERT-DISAGREEMENT.md)
+- [Idealization and Explanatory Understanding](IDEALIZATION-AND-EXPLANATORY-UNDERSTANDING.md)
+- [Knowing How and Knowing That](KNOWING-HOW-AND-KNOWING-THAT.md)
+- [Epistemic Norms for Belief](EPISTEMIC-NORMS-FOR-BELIEF.md)
+- [Testimonial Injustice and Credibility](TESTIMONIAL-INJUSTICE-AND-CREDIBILITY.md)

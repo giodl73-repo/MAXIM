@@ -11,3 +11,7 @@ In Mary Rothbart's framework, reactivity includes emotional, motor, and attentio
 The capacity to direct attention and manage an impulse develops over time. An early tendency can remain recognizable even as the child learns new ways to respond. Temperament contributes to later personality, alongside experience and development. A description based on repeated observations is more informative than a label based on one episode. [@r42RothbartTemperament]
 
 See also [Personality](02-PERSONALITY.md).
+
+## Related Developmental Research
+
+- [Development of Effortful Control](DEVELOPMENT-OF-EFFORTFUL-CONTROL.md)

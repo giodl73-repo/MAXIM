@@ -51,3 +51,4 @@ See also [religion and society](06-SOCIOLOGY-RELIGION.md).
 - Identify the community and its form of worship.
 - Distinguish gathered worship from governance responsibilities.
 - Read the minute for the action or deferment actually recorded.
+- [Religious silence as practice](RELIGIOUS-SILENCE-AS-PRACTICE.md)

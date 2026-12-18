@@ -11,3 +11,4 @@ Studies of ritual and sincerity distinguish the conventions that let a performan
 ## See also
 
 - [Religious studies](00-OVERVIEW.md)
+- [Translation of prayers and liturgies](TRANSLATION-OF-PRAYERS-AND-LITURGIES.md)

@@ -53,3 +53,7 @@ See also [Islam](10-ISLAM.md).
 - Record when the setting is a devotional gathering, a public presentation, or both.
 
 See also [Islamic devotional poetry](ISLAMIC-DEVOTIONAL-POETRY.md).
+
+## See also
+
+- [Sufi litanies and collective remembrance](SUFI-LITANIES-AND-COLLECTIVE-REMEMBRANCE.md)

@@ -33,3 +33,7 @@ A manuscript catalogued by the Library of Congress places the Four Questions on 
 The Library of Congress also exhibits editions that reframe who speaks and whose experience the questions address. When comparing an edition's changes, distinguish the text it adapts from additions it places beside the traditional sequence. [@r3LocHaggadahExhibit]
 
 See also [Jewish Sabbath practice across communities](43-JEWISH-SABBATH-PRACTICE-ACROSS-COMMUNITIES.md).
+
+## See also
+
+- [The Four Children in the Haggadah](THE-FOUR-CHILDREN-IN-THE-HAGGADAH.md)

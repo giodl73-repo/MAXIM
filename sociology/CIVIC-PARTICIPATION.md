@@ -14,3 +14,7 @@ A participation rate depends on what respondents are asked and the period the qu
 - [Religion and civil society](../religious-studies/RELIGION-AND-CIVIL-SOCIETY.md)
 
 See also [Voluntary associations](VOLUNTARY-ASSOCIATIONS.md).
+- [Interfaith councils in municipal life](INTERFAITH-COUNCILS-IN-MUNICIPAL-LIFE.md)
+- [Faith-based disaster recovery networks](FAITH-BASED-DISASTER-RECOVERY-NETWORKS.md)
+- [Neighbourhood disputes over religious processions](NEIGHBOURHOOD-DISPUTES-OVER-RELIGIOUS-PROCESSIONS.md)
+- [Public programs for preserving sacred sites](PUBLIC-PROGRAMS-FOR-PRESERVING-SACRED-SITES.md)

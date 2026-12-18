@@ -27,3 +27,8 @@ The testing effect concerns later retention after retrieval practice. It is easi
 See also [metacognitive calibration in learning](20-METACOGNITIVE-CALIBRATION-LEARNING.md).
 
 See also [Reminders and Episodic Memory Reconsolidation](REMINDERS-AND-EPISODIC-MEMORY-RECONSOLIDATION.md).
+
+## Related Memory Research
+
+- [Retrieval-Induced Forgetting](RETRIEVAL-INDUCED-FORGETTING.md)
+- [Judgments of Learning](JUDGMENTS-OF-LEARNING.md)

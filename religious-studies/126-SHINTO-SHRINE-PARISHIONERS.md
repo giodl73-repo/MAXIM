@@ -11,3 +11,4 @@ Participation can include organizations and people whose ties to a shrine are no
 ## See also
 
 - [Shinto](15-SHINTO.md)
+- [Mikoshi in Shinto festivals](MIKOSHI-IN-SHINTO-FESTIVALS.md)

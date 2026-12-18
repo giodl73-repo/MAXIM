@@ -53,3 +53,7 @@ See also [East Asian religions](03-EAST-ASIAN.md).
 - For historical interpretation, identify which institutional arrangements belong to the period under discussion.
 
 See also [Shinto Shrine Parishioners and Local Ritual](126-SHINTO-SHRINE-PARISHIONERS.md).
+
+## See also
+
+- [Temizu at Shinto shrines](TEMIZU-AT-SHINTO-SHRINES.md)

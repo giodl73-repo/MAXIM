@@ -12,3 +12,4 @@ A Mamluk copy documented by the Smithsonian places the ode alongside a prayer. T
 
 - [Sufism and devotional orders](18-SUFISM-DEVOTIONAL-ORDERS.md)
 - [The Qur’an](THE-QURAN.md)
+- [The Dala’il al-Khayrat](THE-DALAIL-AL-KHAYRAT.md)

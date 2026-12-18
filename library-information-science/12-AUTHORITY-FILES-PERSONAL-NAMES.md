@@ -39,3 +39,7 @@ If two authors share a name, look for evidence that separates them, such as date
 See also [cataloging and metadata](02-CATALOGING-AND-METADATA.md).
 
 [Rare book provenance and ownership marks](13-RARE-BOOK-PROVENANCE-OWNERSHIP-MARKS.md) examines how names and marks help identify the history of a particular copy.
+
+## Related Cataloguing Topics
+
+- [Authority Control for Philosophers](AUTHORITY-CONTROL-FOR-PHILOSOPHERS.md)

@@ -13,3 +13,4 @@ Haitian Vodou communities recognize ritual leaders known as *oungan* and *manbo*
 ## See also
 
 - [Religious ritual](159-RELIGIOUS-RITUAL.md)
+- [Lay religious associations](LAY-RELIGIOUS-ASSOCIATIONS.md)

@@ -11,3 +11,7 @@ Humility also concerns the manner in which a person attends to a limitation. Ack
 ## See also
 
 - [Prior Justification in Peer Disagreement](79-PRIOR-JUSTIFICATION-IN-PEER-DISAGREEMENT.md)
+
+## Related Epistemology
+
+- [Epistemic Arrogance and Inquiry](EPISTEMIC-ARROGANCE-AND-INQUIRY.md)

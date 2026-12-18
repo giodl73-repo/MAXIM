@@ -15,3 +15,4 @@ Theravāda sources give prominence to the ideal of the *arahant*, a person who h
 - [Buddhism](08-BUDDHISM.md)
 - [Theravāda Lay and Monastic Relations](54-THERAVADA-LAY-MONASTIC-RELATIONS.md)
 - [The Theravāda Rains Residence](143-THERAVADA-RAINS-RESIDENCE.md)
+- [Buddhist merit dedication](BUDDHIST-MERIT-DEDICATION.md)

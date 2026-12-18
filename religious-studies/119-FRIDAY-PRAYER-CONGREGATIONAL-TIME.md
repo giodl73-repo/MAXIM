@@ -11,3 +11,4 @@ The common sequence of sermon and prayer can be followed in congregations with d
 ## See also
 
 - [Islam](10-ISLAM.md)
+- [The khutba and sovereignty](THE-KHUTBA-AND-SOVEREIGNTY.md)

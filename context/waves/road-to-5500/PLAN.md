@@ -88,3 +88,12 @@ The rendered directory, search, Explore and production deployment still
 require verification.
 
     python tools/check-5500-delivery.py --batch 2
+
+## 5,400 commissioning
+
+The [candidate list](BATCH-04-CANDIDATES.tsv) budgets 45 entries for philosophy and psychology, 35 for religion, 15 for social institutions and five for information and sources. Twelve religion slots cover Judaism. The [initial overlap scan](BATCH-04-OVERLAP.tsv) compares the original candidates against 5,300 entry titles. Revised candidates still require a scope check before drafting.
+
+The [delivery ledger](BATCH-04-DELIVERY.tsv) lists the 100 new entries.
+Source checks passed for their routes, links, and 308 inline citation calls.
+Some assigned topics became focused entries after comparison with existing
+coverage. The rendered audit and production deployment remain release gates.

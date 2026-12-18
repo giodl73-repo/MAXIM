@@ -40,3 +40,7 @@ Anuradhapura is both an archaeological site and a setting for recurring devotion
 
 - [Theravada Lay and Monastic Relations](54-THERAVADA-LAY-MONASTIC-RELATIONS.md) discusses offerings as a link between visitors, local households, and religious communities.
 - [Sri Lanka’s Dry-Zone Tank Landscapes](../historical-geography/70-SRI-LANKA-DRY-ZONE-TANK-LANDSCAPES.md) describes the wider landscape around Anuradhapura.
+
+## See also
+
+- [Buddhist relic deposits and stupas](BUDDHIST-RELIC-DEPOSITS-AND-STUPAS.md)
