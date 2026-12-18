@@ -234,7 +234,7 @@ TROPICAL DISTURBANCE → TROPICAL DEPRESSION (< 63 km/h)
 6. Sufficient ocean heat content    ← not just surface T
 ```
 
-**Rapid intensification (RI)** = pressure drop ≥ 35 mb in 24 hours. Occurs over warm open water, low shear. Very difficult to forecast. Major challenge for preparation lead times.
+The U.S. National Hurricane Center defines **rapid intensification (RI)** as an increase of at least 30 knots in a tropical cyclone’s maximum sustained wind speed in 24 hours. Warm water and low vertical wind shear can favor intensification. [@r48NhcMarinersGuide]
 
 ### Hurricane Structure
 
