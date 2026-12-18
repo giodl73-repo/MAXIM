@@ -274,3 +274,5 @@ See also [Film aspect ratio](21-FILM-ASPECT-RATIO.md).
 See also [Nonfiction film ethics](22-NONFICTION-FILM-ETHICS.md).
 
 See also [Framing and camera placement in cinematography](FRAMING-AND-CAMERA-PLACEMENT-IN-CINEMATOGRAPHY.md).
+
+See also [Production design for film](PRODUCTION-DESIGN-FOR-FILM.md).
