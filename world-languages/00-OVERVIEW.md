@@ -658,3 +658,5 @@ See also [Portuguese in multilingual Luxembourg](PORTUGUESE-IN-MULTILINGUAL-LUXE
 See also [The branches of Indo-European](BRANCHES-OF-INDO-EUROPEAN.md).
 
 See also [French as a school subject and a medium of instruction](FRENCH-AS-A-SCHOOL-SUBJECT-AND-MEDIUM-OF-INSTRUCTION.md).
+
+See also [Afroasiatic languages](AFROASIATIC-LANGUAGES.md).

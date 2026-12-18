@@ -495,3 +495,5 @@ See also [Consonant inventories](CONSONANT-INVENTORIES.md).
 See also [Romanization](ROMANIZATION.md).
 
 See also [Interlinear glosses and word structure](INTERLINEAR-GLOSSES-AND-WORD-STRUCTURE.md).
+
+See also [Script conversion with intermediate scripts](SCRIPT-CONVERSION-WITH-INTERMEDIATE-SCRIPTS.md).
