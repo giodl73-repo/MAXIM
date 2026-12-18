@@ -638,3 +638,5 @@ See also [Independence movements in Africa](INDEPENDENCE-MOVEMENTS-IN-AFRICA.md)
 See also [Pacific labor migration to New Zealand](PACIFIC-LABOR-MIGRATION-TO-NEW-ZEALAND.md).
 
 See also [The War of the Pacific and coastal borders](THE-WAR-OF-THE-PACIFIC-AND-COASTAL-BORDERS.md).
+
+See also [Emancipation and apprenticeship in the British Caribbean](EMANCIPATION-AND-APPRENTICESHIP-IN-THE-BRITISH-CARIBBEAN.md).
