@@ -101,3 +101,9 @@ The preliminary review contains all 200 slots. The planned allocation and the pr
 The 200 reviewed scopes retain the planned mix of 130 foundational entries, 50 major branches, and 20 focused cases. The 30 literature slots cover eight entries each for Asia and Oceania and for Africa and the Middle East, and seven each for Europe and the Americas and for genres and forms. The 26 geography and history slots cover seven each for Asia and Oceania and for the Americas and connected histories, and six each for Africa, Europe, and the Mediterranean and for physical and human geography.
 
 The [preliminary review](BATCH-03-PRELIMINARY-REVIEW.tsv) records the current reader question, provisional division, source locator, nearest covered topic, and planned inbound route for all 200 slots. It includes replacement topics where the original question was already covered. Review the 4,400 release against the public catalog, Explore, and search before recording the 4,600 commissioning decision.
+
+## 4,400 release review
+
+The [production workflow](https://github.com/giodl73-repo/MAXIM/actions/runs/50219541710) built and deployed source commit `c47dc46f3c566a722f2af13c29d1338fba8790c4`. The rendered audit found 4,400 articles with inline citations and bibliography entries. Comparing the audited route sets against the 4,200 release yielded 200 additions and no removals.
+
+The public build manifest matches the deployed source commit. The live catalog directory, Explore index, and MkDocs search index each contain exactly the 4,400 article routes in the production audit. The 4,600 commissioning review can proceed against this verified baseline.
