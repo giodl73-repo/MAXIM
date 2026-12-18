@@ -11,3 +11,5 @@ Putting the works together invites questions about whose perspective guides the 
 ## See also
 
 - [Southern African literature](SOUTHERN-AFRICAN-LITERATURE.md)
+
+See also [Generational memory in Assia Djebar’s Fantasia](GENERATIONAL-MEMORY-IN-ASSIA-DJEBARS-FANTASIA.md).

@@ -11,3 +11,5 @@ Periodicity matters. An issue creates space for a poem, review or editorial to a
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+See also [German exile literature](GERMAN-EXILE-LITERATURE.md).

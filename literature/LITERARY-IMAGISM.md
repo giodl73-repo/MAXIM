@@ -11,3 +11,5 @@ The poem can be read aloud to hear the contrast between its two phrases. The sec
 ## See also
 
 - [Modernism](../writers-poets/06-MODERNISM.md)
+
+See also [Literary manifestos](LITERARY-MANIFESTOS.md).

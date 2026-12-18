@@ -14,3 +14,5 @@ A history focused on English-language novels or stories reaches only some of the
 - [Australian literature](AUSTRALIAN-LITERATURE.md)
 
 See also [Pasifika literature](PASIFIKA-LITERATURE.md).
+
+See also [The whale tradition in Witi Ihimaera’s The Whale Rider](THE-WHALE-TRADITION-IN-THE-WHALE-RIDER.md).
