@@ -11,3 +11,5 @@ Read the edition named in a discussion before drawing a conclusion about its str
 ## See also
 
 - [Italian Resistance Literature and Testimony](149-ITALIAN-RESISTANCE-LITERATURE-TESTIMONY.md)
+
+See also [European Holocaust literature](EUROPEAN-HOLOCAUST-LITERATURE.md).

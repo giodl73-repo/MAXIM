@@ -12,3 +12,5 @@ Waanyi writer Alexis Wright has used different forms for different kinds of acco
 
 - [Australian literature](AUSTRALIAN-LITERATURE.md)
 - [Memoir](MEMOIR.md)
+
+See also [Indigenous Australian life writing](INDIGENOUS-AUSTRALIAN-LIFE-WRITING.md).

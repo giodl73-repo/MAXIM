@@ -15,3 +15,5 @@ Calling an alternate history speculative can clarify that a change to the known 
 - [Science fiction](SCIENCE-FICTION.md)
 - [Literary fantasy](LITERARY-FANTASY.md)
 - [Literary genres](182-LITERARY-GENRES.md)
+
+See also [African speculative fiction](AFRICAN-SPECULATIVE-FICTION.md).
