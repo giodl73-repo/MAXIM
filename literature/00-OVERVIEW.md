@@ -879,3 +879,5 @@ See also [The narrator's address to readers in Northanger Abbey](THE-NARRATORS-A
 See also [Stevens's revised memories in The Remains of the Day](STEVENSS-REVISED-MEMORIES-IN-THE-REMAINS-OF-THE-DAY.md).
 
 See also [The frame of Attar's Conference of the Birds](THE-FRAME-OF-ATTARS-CONFERENCE-OF-THE-BIRDS.md).
+
+See also [Trains and narrative time in Train to Pakistan](TRAINS-AND-NARRATIVE-TIME-IN-TRAIN-TO-PAKISTAN.md).
