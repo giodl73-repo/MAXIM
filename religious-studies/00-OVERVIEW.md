@@ -619,3 +619,7 @@ See also [Religious architecture and worship](RELIGIOUS-ARCHITECTURE-AND-WORSHIP
 See also [Christian sacraments](CHRISTIAN-SACRAMENTS.md).
 
 See also [The Upanishads](UPANISHADS.md).
+
+See also [Sámi religious traditions](SAMI-RELIGIOUS-TRADITIONS.md).
+
+See also [The Vedas](VEDAS.md).
