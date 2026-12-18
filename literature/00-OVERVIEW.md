@@ -799,3 +799,15 @@ See also [Literary allegory](221-LITERARY-ALLEGORY.md).
 See also [Caribbean literature in English](222-CARIBBEAN-LITERATURE-IN-ENGLISH.md).
 
 See also [Modern Hebrew fiction](223-MODERN-HEBREW-FICTION.md).
+
+See also [Sanskrit epic literature](224-SANSKRIT-EPIC-LITERATURE.md).
+
+See also [Tragic drama](225-TRAGIC-DRAMA.md).
+
+See also [Caribbean literature in French](226-CARIBBEAN-LITERATURE-IN-FRENCH.md).
+
+See also [Yiddish literature](227-YIDDISH-LITERATURE.md).
+
+See also [Japanese literary diaries](228-JAPANESE-LITERARY-DIARIES.md).
+
+See also [Epistolary fiction](229-EPISTOLARY-FICTION.md).
