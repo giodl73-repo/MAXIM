@@ -11,3 +11,5 @@ A trade policy can help a domestic producer that competes with imports while inc
 ## See also
 
 - [Comparative advantage](42-COMPARATIVE-ADVANTAGE.md)
+
+See also [Regional economic integration](REGIONAL-ECONOMIC-INTEGRATION.md).

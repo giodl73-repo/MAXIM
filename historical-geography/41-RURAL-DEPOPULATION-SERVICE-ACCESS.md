@@ -53,3 +53,5 @@ See also [the rural–urban fringe](32-RURAL-URBAN-FRINGE.md).
 - Report whose access changed and by how much.
 
 See also [Island Capitals and Centralization](47-ISLAND-CAPITALS-CENTRALIZATION.md).
+
+See also [Natural population decrease](../demography/NATURAL-POPULATION-DECREASE.md).
