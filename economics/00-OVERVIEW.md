@@ -250,3 +250,5 @@ See also [Public goods](45-PUBLIC-GOODS.md).
 See also [Common-pool resources](46-COMMON-POOL-RESOURCES.md).
 
 See also [Labour-force participation](47-LABOUR-FORCE-PARTICIPATION.md).
+
+See also [The creation of the euro](48-CREATION-OF-THE-EURO.md).

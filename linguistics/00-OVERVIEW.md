@@ -459,3 +459,9 @@ See also [Script adoption](40-SCRIPT-ADOPTION.md).
 See also [Phonotactics](38-PHONOTACTICS.md).
 
 See also [Family trees and wave models](33-FAMILY-TREES-AND-WAVE-MODELS.md).
+
+See also [Semantic change](43-SEMANTIC-CHANGE.md).
+
+See also [Abugidas](44-ABUGIDAS.md).
+
+See also [Stress and rhythm](45-STRESS-AND-RHYTHM.md).

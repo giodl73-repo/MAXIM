@@ -642,3 +642,5 @@ See also [Arabic dialect geography](133-ARABIC-DIALECT-GEOGRAPHY.md).
 See also [Standard Chinese and regional varieties](135-STANDARD-CHINESE-AND-REGIONAL-VARIETIES.md).
 
 See also [The Latin alphabet reform in Turkey](136-THE-LATIN-ALPHABET-REFORM-IN-TURKEY.md).
+
+See also [The Bengali language](137-BENGALI-LANGUAGE.md).
