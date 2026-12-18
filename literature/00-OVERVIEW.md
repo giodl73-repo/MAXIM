@@ -757,3 +757,7 @@ See also [Gothic fiction](GOTHIC-FICTION.md).
 See also [The Latin American Boom](THE-LATIN-AMERICAN-BOOM.md).
 
 See also [Philosophical storytelling in al-Andalus](PHILOSOPHICAL-STORYTELLING-IN-AL-ANDALUS.md).
+
+See also [Qing literati satire in The Scholars](QING-LITERATI-SATIRE-IN-THE-SCHOLARS.md).
+
+See also [Bildungsroman](BILDUNGSROMAN.md).
