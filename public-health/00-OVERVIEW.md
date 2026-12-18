@@ -238,3 +238,5 @@ See also [Health system financing](17-HEALTH-SYSTEM-FINANCING.md).
 See also [Community health workers in Brazil's Family Health Strategy](16-COMMUNITY-HEALTH-WORKERS-IN-BRAZILS-FAMILY-HEALTH-STRATEGY.md).
 
 See also [Health insurance](20-HEALTH-INSURANCE.md).
+
+See also [Health workforce](21-HEALTH-WORKFORCE.md).
