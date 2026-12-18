@@ -15,3 +15,4 @@ Pipes also transfer some heat to the surrounding ground. Lower operating tempera
 ## See also
 
 - [Building systems](04-BUILDING-SYSTEMS.md)
+- [Greater Copenhagen’s district heating network](../energy-systems/GREATER-COPENHAGEN-DISTRICT-HEATING.md)

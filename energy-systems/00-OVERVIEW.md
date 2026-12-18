@@ -693,3 +693,5 @@ See also [Electricity generation and generating capacity](12-ELECTRICITY-GENERAT
 See also [Energy storage duration](13-ENERGY-STORAGE-DURATION.md).
 
 See also [District heating networks](../architecture/DISTRICT-HEATING-NETWORKS.md).
+
+See also [Greater Copenhagen’s district heating network](GREATER-COPENHAGEN-DISTRICT-HEATING.md).

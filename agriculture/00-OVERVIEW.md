@@ -223,3 +223,5 @@ See also [The rice terraces of the Philippine Cordilleras](25-RICE-TERRACES-OF-T
 See also [Pastoralism and seasonal herd mobility](PASTORALISM-AND-SEASONAL-HERD-MOBILITY.md).
 
 See also [Agroforestry](AGROFORESTRY.md).
+
+See also [Control plots in seed variety verification](CONTROL-PLOTS-IN-SEED-VARIETY-VERIFICATION.md).
