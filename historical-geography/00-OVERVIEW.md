@@ -628,3 +628,5 @@ See also [The Ming dynasty](THE-MING-DYNASTY.md).
 See also [Canadian Confederation](CANADIAN-CONFEDERATION.md).
 
 See also [European imperialism in Africa](EUROPEAN-IMPERIALISM-IN-AFRICA.md).
+
+See also [Colonial rule in Southeast Asia](COLONIAL-RULE-IN-SOUTHEAST-ASIA.md).
