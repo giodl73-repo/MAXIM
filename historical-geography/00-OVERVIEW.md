@@ -566,3 +566,11 @@ See also [Venetian trade with Alexandria](192-VENETIAN-TRADE-WITH-ALEXANDRIA.md)
 See also [Byzantine court diplomacy](203-BYZANTINE-COURT-DIPLOMACY.md).
 
 See also [The Mughal Empire](204-MUGHAL-EMPIRE.md).
+
+See also [The Inca road system and its landscapes](205-INCA-ROAD-SYSTEM-AND-ITS-LANDSCAPES.md).
+
+See also [The Crusades](206-CRUSADES.md).
+
+See also [British rule in India](207-BRITISH-RULE-IN-INDIA.md).
+
+See also [Spanish America](208-SPANISH-AMERICA.md).
