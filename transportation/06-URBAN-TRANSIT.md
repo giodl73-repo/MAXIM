@@ -494,3 +494,5 @@ The average commute VOT (~$15-20/hr in US) hides enormous variation. A software 
 
 **The Hong Kong MTR model is not directly transferable**
 Hong Kong MTR's property development model works because: (1) very high land values, (2) government assigned land development rights to MTR before announcing stations, (3) long-term development pipeline. US law and land-use regulations make the Hong Kong model difficult to replicate directly. Value capture is possible (TIF, impact fees) but property development by the transit agency is legally/politically harder.
+
+See also [Public transport infrastructure](PUBLIC-TRANSPORT-INFRASTRUCTURE.md).

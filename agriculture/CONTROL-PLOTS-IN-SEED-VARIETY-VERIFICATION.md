@@ -13,3 +13,5 @@ A post-control test evaluates traits expressed by the sampled plants. A germinat
 ## See also
 
 - [Seed certification and identity](15-SEED-CERTIFICATION-IDENTITY.md)
+
+See also [Plant breeding](PLANT-BREEDING.md).

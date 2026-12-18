@@ -1,0 +1,13 @@
+# Public transport infrastructure
+
+Public transport infrastructure includes the physical facilities that enable transit service. Tracks, dedicated lanes, and other guideways allow vehicles to move along a route. Stops and stations provide boarding and transfer points. Depots and maintenance facilities support work that takes vehicles out of passenger service and prepares them to return. [@transportation-source-06]
+
+## Following a trip through the system
+
+A bus journey may begin on a sidewalk leading to a stop, continue through a dedicated lane, and end at a station where passengers transfer. A dedicated lane can improve the movement of buses along the corridor. The benefits to riders also depend on how they reach the stop, how frequently buses arrive, and what connections the station provides. [@transportation-source-06]
+
+The U.S. National Transit Database distinguishes guideways from facilities such as passenger stations and transfer centers. That distinction helps identify what is being built or maintained. A project can add capacity on a route without changing the station or walking connections at either end. [@transportation-source-06]
+
+## See also
+
+- [Urban transit](06-URBAN-TRANSIT.md)
