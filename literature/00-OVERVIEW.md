@@ -869,3 +869,5 @@ See also [Narrative perspective in British modernist fiction](NARRATIVE-PERSPECT
 See also [Nâzım Hikmet and modern Turkish verse](NAZIM-HIKMET-AND-MODERN-TURKISH-VERSE.md).
 
 See also [Naturalism and the experimental novel](NATURALISM-AND-THE-EXPERIMENTAL-NOVEL.md).
+
+See also [Automatic writing in French Surrealism](AUTOMATIC-WRITING-IN-FRENCH-SURREALISM.md).
