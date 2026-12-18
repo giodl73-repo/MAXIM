@@ -335,3 +335,5 @@ Substance dualism (Descartes) is almost universally rejected due to the interact
 - [The Problem of Other Minds](11-PROBLEM-OF-OTHER-MINDS.md)
 
 See also [Physicalism](PHYSICALISM.md).
+
+See also [Dualism in philosophy of mind](DUALISM.md).

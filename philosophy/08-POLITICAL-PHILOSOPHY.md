@@ -62,3 +62,5 @@ An evaluation can disagree with the plan on one dimension and support it on anot
 See also [Mill’s harm principle in On Liberty](90-MILLS-HARM-PRINCIPLE-IN-ON-LIBERTY.md).
 
 See also [Liberty](LIBERTY.md).
+
+See also [Equality](../ethics/EQUALITY.md).
