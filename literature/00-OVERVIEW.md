@@ -771,3 +771,7 @@ See also [Naming the garden in Dream of the Red Chamber](199-NAMING-THE-GARDEN-I
 See also [The frame of Mary Shelley’s The Last Man](191-THE-FRAME-OF-MARY-SHELLEYS-THE-LAST-MAN.md).
 
 See also [The publication of Joyce’s Dubliners](192-THE-PUBLICATION-OF-JOYCES-DUBLINERS.md).
+
+See also [Mexican literature](210-MEXICAN-LITERATURE.md).
+
+See also [Modern Persian fiction](211-MODERN-PERSIAN-FICTION.md).

@@ -269,3 +269,5 @@ See also [Cyanotypes in Architectural Records](15-CYANOTYPES-IN-ARCHITECTURAL-RE
 See also [Family Photo Albums and Chronology](FAMILY-PHOTO-ALBUMS-AND-CHRONOLOGY.md).
 
 See also [Cabinet Cards and Studio Portraiture](CABINET-CARDS-AND-STUDIO-PORTRAITURE.md).
+
+See also [The Migrant Mother photographs and publication selection](16-MIGRANT-MOTHER-PHOTOGRAPHS-AND-PUBLICATION-SELECTION.md).
