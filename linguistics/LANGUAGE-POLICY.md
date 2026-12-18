@@ -12,3 +12,5 @@ A school system that adds a language to its curriculum will need teachers and ma
 
 - [Language contact](11-LANGUAGE-CONTACT.md)
 - [Language revitalization](LANGUAGE-REVITALIZATION.md)
+
+See also [Sign language standardization](SIGN-LANGUAGE-STANDARDIZATION.md).

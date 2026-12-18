@@ -680,3 +680,5 @@ See also [Uralic languages](URALIC-LANGUAGES.md).
 See also [Quechuan languages](QUECHUAN-LANGUAGES.md).
 
 See also [Korean speech levels](KOREAN-SPEECH-LEVELS.md).
+
+See also [Pama–Nyungan languages](PAMA-NYUNGAN-LANGUAGES.md).
