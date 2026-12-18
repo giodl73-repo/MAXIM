@@ -12,3 +12,5 @@ Standard Japanese also has five vowel qualities in a broad phonological descript
 
 - [Phonetics & Phonology — Sound Systems](01-PHONETICS-PHONOLOGY.md)
 - [Stress and rhythm](45-STRESS-AND-RHYTHM.md)
+
+See also [Minimal pairs in English vowel analysis](MINIMAL-PAIRS-IN-ENGLISH-VOWEL-ANALYSIS.md).

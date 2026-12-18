@@ -259,3 +259,5 @@ See also [The rock cycle](17-ROCK-CYCLE.md).
 See also [Weathering](18-WEATHERING.md).
 
 See also [Sedimentary basins](19-SEDIMENTARY-BASINS.md).
+
+See also [Earthquake magnitude and local shaking](EARTHQUAKE-MAGNITUDE-AND-LOCAL-SHAKING.md).
