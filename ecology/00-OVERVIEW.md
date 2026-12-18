@@ -176,3 +176,5 @@ See also [Ecological niches](13-ECOLOGICAL-NICHES.md).
 See also [Species turnover on mangrove islands](SPECIES-TURNOVER-ON-MANGROVE-ISLANDS.md).
 
 See also [Biodiversity](BIODIVERSITY.md).
+
+See also [Ecological resilience](ECOLOGICAL-RESILIENCE.md).

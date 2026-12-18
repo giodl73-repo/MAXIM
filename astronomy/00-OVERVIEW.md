@@ -527,3 +527,5 @@ The Timekeeper's discipline: patience, precision, calibration. Every number in t
 See also [Dating star clusters with the main-sequence turnoff](DATING-STAR-CLUSTERS-WITH-THE-MAIN-SEQUENCE-TURNOFF.md).
 
 See also [Black holes and their observable surroundings](BLACK-HOLES-AND-THEIR-OBSERVABLE-SURROUNDINGS.md).
+
+See also [Galaxies](GALAXIES.md).

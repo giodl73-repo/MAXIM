@@ -11,3 +11,5 @@ The stated coverage depends on the model and the method used to construct the in
 ## See also
 
 - [Sampling distributions](../probability-statistics/SAMPLING-DISTRIBUTIONS.md)
+
+See also [Sensitivity analysis](SENSITIVITY-ANALYSIS.md).
