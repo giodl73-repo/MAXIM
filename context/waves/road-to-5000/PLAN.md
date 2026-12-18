@@ -135,3 +135,9 @@ The [4,800 preliminary review](BATCH-04-PRELIMINARY-REVIEW.tsv) covers slots 601
 | Total | 200 | 200 |
 
 The provisional schedule puts three health services scopes in 362 and the photographic captions scope in 070. These slots continue to serve their original health and arts coverage clusters. Review the assignments alongside the final article scopes at commissioning, including the education and migration topics flagged in the ledger. For focused literary readings, verify the named edition and passage before drafting.
+
+## 4,800 source review
+
+The [delivery ledger](BATCH-04-DELIVERY.tsv) records 200 new article paths and the final Dewey divisions for slots 601–800. The distribution matches the provisional divisions above. The commissioned Dualism entry uses the title *Dualism in philosophy of mind* to give the subject its context in search.
+
+The source audit confirmed 200 unique article paths added over the 4,600 release, 200 inbound links from the planned articles, and 897 inline citation calls with bibliography records. All local links in the new articles resolve. The rendered directory, Explore, search, citations, and production routes remain release gates.
