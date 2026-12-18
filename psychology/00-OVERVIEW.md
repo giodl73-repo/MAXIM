@@ -470,3 +470,7 @@ See also [Psychological resilience](PSYCHOLOGICAL-RESILIENCE.md).
 See also [Habituation](HABITUATION.md).
 
 See also [Emotion regulation](EMOTION-REGULATION.md).
+
+See also [Peer rejection](PEER-REJECTION.md).
+
+See also [Generalization and discrimination learning](GENERALIZATION-AND-DISCRIMINATION-LEARNING.md).

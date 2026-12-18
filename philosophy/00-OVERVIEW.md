@@ -603,3 +603,5 @@ See also [Rationalism](RATIONALISM.md).
 See also [Autonomy](AUTONOMY.md).
 
 See also [Empiricism](EMPIRICISM.md).
+
+See also [Islamic philosophy](ISLAMIC-PHILOSOPHY.md).
