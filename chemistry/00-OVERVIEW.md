@@ -249,3 +249,5 @@ See also [Bond polarity and molecular polarity](16-BOND-POLARITY-AND-MOLECULAR-P
 See also [Chemical equilibrium](17-CHEMICAL-EQUILIBRIUM.md).
 
 See also [Isotopes and atomic weights](18-ISOTOPES-AND-ATOMIC-WEIGHTS.md).
+
+See also [Catalysts and reaction pathways](19-CATALYSTS-AND-REACTION-PATHWAYS.md).
