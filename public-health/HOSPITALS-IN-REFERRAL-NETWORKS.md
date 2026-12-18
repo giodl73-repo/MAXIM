@@ -13,3 +13,4 @@ Return can occur when the specialist service reviews an outpatient referral and 
 ## See also
 
 - [Health policy](08-HEALTH-POLICY.md)
+- [Emergency medical services as a system](EMERGENCY-MEDICAL-SERVICES-AS-A-SYSTEM.md)
