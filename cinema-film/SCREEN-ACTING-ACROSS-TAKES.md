@@ -16,3 +16,4 @@ A close-up can make a slight change of expression visible. A wide shot can show 
 
 - [Acting theory](../theater-performance/05-ACTING-THEORY.md)
 - [Framing and camera placement in cinematography](FRAMING-AND-CAMERA-PLACEMENT-IN-CINEMATOGRAPHY.md)
+- [Script supervision and film continuity](SCRIPT-SUPERVISION-AND-FILM-CONTINUITY.md)

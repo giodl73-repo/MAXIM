@@ -425,3 +425,5 @@ See also [Oral transmission in music](33-ORAL-TRANSMISSION-IN-MUSIC.md).
 See also [Symphonic form](34-SYMPHONIC-FORM.md).
 
 See also [Sacred music in worship and performance](SACRED-MUSIC-IN-WORSHIP-AND-PERFORMANCE.md).
+
+See also [Choral music and vocal parts](CHORAL-MUSIC-AND-VOCAL-PARTS.md).

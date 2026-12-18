@@ -278,3 +278,5 @@ See also [Framing and camera placement in cinematography](FRAMING-AND-CAMERA-PLA
 See also [Production design for film](PRODUCTION-DESIGN-FOR-FILM.md).
 
 See also [Screen acting across takes](SCREEN-ACTING-ACROSS-TAKES.md).
+
+See also [Script supervision and film continuity](SCRIPT-SUPERVISION-AND-FILM-CONTINUITY.md).
