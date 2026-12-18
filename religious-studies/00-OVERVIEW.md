@@ -623,3 +623,7 @@ See also [The Upanishads](UPANISHADS.md).
 See also [Sámi religious traditions](SAMI-RELIGIOUS-TRADITIONS.md).
 
 See also [The Vedas](VEDAS.md).
+
+See also [Religious healing traditions](RELIGIOUS-HEALING-TRADITIONS.md).
+
+See also [Christian denominations](CHRISTIAN-DENOMINATIONS.md).
