@@ -482,3 +482,5 @@ See also [Ex Libris Woodcuts](EX-LIBRIS-WOODCUTS.md).
 See also [Decorated Japanese Lacquer Writing Boxes](DECORATED-JAPANESE-LACQUER-WRITING-BOXES.md).
 
 See also [George Inness and Tonalist Dusk](GEORGE-INNESS-AND-TONALIST-DUSK.md).
+
+See also [Painting genres](PAINTING-GENRES.md).
