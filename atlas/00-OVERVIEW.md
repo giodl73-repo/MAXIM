@@ -490,3 +490,5 @@ See also [Transboundary basins](13-TRANSBOUNDARY-BASINS.md).
 See also [Deltas](14-DELTAS.md).
 
 See also [Islands and archipelagos](15-ISLANDS-AND-ARCHIPELAGOS.md).
+
+See also [Deserts](16-DESERTS.md).

@@ -574,3 +574,13 @@ See also [The Crusades](206-CRUSADES.md).
 See also [British rule in India](207-BRITISH-RULE-IN-INDIA.md).
 
 See also [Spanish America](208-SPANISH-AMERICA.md).
+
+See also [Free and imperial cities of the Holy Roman Empire](209-FREE-AND-IMPERIAL-CITIES-OF-THE-HOLY-ROMAN-EMPIRE.md).
+
+See also [Independent India and partition](210-INDEPENDENT-INDIA-AND-PARTITION.md).
+
+See also [Portuguese America](211-PORTUGUESE-AMERICA.md).
+
+See also [Medieval European cities](212-MEDIEVAL-EUROPEAN-CITIES.md).
+
+See also [Imperial China](213-IMPERIAL-CHINA.md).
