@@ -4,7 +4,7 @@
 
 ## At birth and after birth
 
-Canada generally grants citizenship at birth to people born on its territory, with exceptions including certain children of foreign diplomats. In the United Kingdom, for births under the British Nationality Act framework that took effect in 1983, citizenship at birth in the UK generally depends on a parent being British or settled at the time of birth, subject to other statutory provisions. Both systems also provide routes to acquire citizenship after birth. Naturalization is an application-based route commonly linked to residence and other eligibility requirements. [@canada-citizenship-program-wave2; @uk-british-citizenship-wave2]
+Canada generally grants citizenship at birth to people born on its territory, with exceptions including certain children of foreign diplomats. In the United Kingdom, for births under the British Nationality Act framework that took effect in 1983, citizenship at birth in the UK generally depends on a parent being British or settled at the time of birth, subject to other statutory provisions. Both systems also provide routes to acquire citizenship after birth. Naturalization is an application-based route commonly linked to residence and other eligibility requirements. [@canada-citizenship-program-wave2] [@uk-british-citizenship-wave2]
 
 ## Status and rights
 

@@ -1,6 +1,6 @@
 # Prayer across traditions
 
-Prayer can be organized by a common text, a time of day, or a repeated formula. Roman Catholic Evening Prayer and the Jesus Prayer in Eastern Orthodoxy show how those elements can shape different practices even within Christianity. [@usccb-vespers-wave2; @oca-jesus-prayer-wave2]
+Prayer can be organized by a common text, a time of day, or a repeated formula. Roman Catholic Evening Prayer and the Jesus Prayer in Eastern Orthodoxy show how those elements can shape different practices even within Christianity. [@usccb-vespers-wave2] [@oca-jesus-prayer-wave2]
 
 ## Evening Prayer
 

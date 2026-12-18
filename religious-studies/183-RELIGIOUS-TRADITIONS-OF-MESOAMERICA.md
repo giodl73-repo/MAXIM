@@ -1,6 +1,6 @@
 # Religious traditions of Mesoamerica
 
-Archaeological objects can document acts of offering in Mesoamerican societies. Their location, grouping, and relation to a building or landscape feature help researchers interpret those acts. The Sacred Cenote at the Maya site of Chichén Itzá and the Templo Mayor at Mexica Tenochtitlan illustrate the different kinds of evidence that can survive. [@peabody-sacred-cenote-wave2; @inah-templo-mayor-wave2]
+Archaeological objects can document acts of offering in Mesoamerican societies. Their location, grouping, and relation to a building or landscape feature help researchers interpret those acts. The Sacred Cenote at the Maya site of Chichén Itzá and the Templo Mayor at Mexica Tenochtitlan illustrate the different kinds of evidence that can survive. [@peabody-sacred-cenote-wave2] [@inah-templo-mayor-wave2]
 
 ## Offerings in water and architecture
 

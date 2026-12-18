@@ -4,7 +4,7 @@ The **Thirteen Colonies** were British mainland colonies that declared independe
 
 ## Three examples
 
-Virginia's company charter was revoked in 1624, and Virginia became a royal colony. The governor represented royal authority while an elected assembly continued to have a role. In Pennsylvania, Charles II's 1681 grant to William Penn established a proprietary colony. Rhode Island's 1663 charter provided for a governor and other officers elected under its corporate arrangements. Each arrangement gave the assembly, governor, and authority in Britain different grounds on which to act. [@openstax-restoration-colonies-wave2; @yale-rhode-island-charter-wave2]
+Virginia's company charter was revoked in 1624, and Virginia became a royal colony. The governor represented royal authority while an elected assembly continued to have a role. In Pennsylvania, Charles II's 1681 grant to William Penn established a proprietary colony. Rhode Island's 1663 charter provided for a governor and other officers elected under its corporate arrangements. Each arrangement gave the assembly, governor, and authority in Britain different grounds on which to act. [@openstax-restoration-colonies-wave2] [@yale-rhode-island-charter-wave2]
 
 These documents describe English and British claims. They coexisted with Indigenous political communities that maintained their own authority and diplomatic relationships. The Haudenosaunee Confederacy, for example, negotiated with colonial governments rather than deriving its authority from a colonial charter. [@haudenosaunee-confederacy-wave2]
 

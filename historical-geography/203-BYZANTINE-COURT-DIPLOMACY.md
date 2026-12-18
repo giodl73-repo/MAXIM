@@ -4,7 +4,7 @@ The Byzantine court used audiences, meals, and gifts to express a visitor's rank
 
 ## Rank within a sequence
 
-The record distinguishes an audience from the meals and distributions that accompany the visit. Olga's approach, her treatment in relation to members of the imperial household, and the placement and gifts of members of her party make rank visible through space, access, and material honors. The sequence shows how the court gave a foreign ruler a recognized place while retaining control of the setting. It does not give a transcript of negotiations. [@featherstone-olga-visit-wave2; @featherstone-court-display-wave2]
+The record distinguishes an audience from the meals and distributions that accompany the visit. Olga's approach, her treatment in relation to members of the imperial household, and the placement and gifts of members of her party make rank visible through space, access, and material honors. The sequence shows how the court gave a foreign ruler a recognized place while retaining control of the setting. It does not give a transcript of negotiations. [@featherstone-olga-visit-wave2] [@featherstone-court-display-wave2]
 
 ## Dating and interpretation
 

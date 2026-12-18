@@ -4,7 +4,7 @@
 
 ## Composing for two shapes
 
-A standard Academy-width image such as that used for *Casablanca* can concentrate attention on faces and objects stacked within a relatively compact frame. A CinemaScope film such as *River of No Return* can use the extra width to show the relationship between separated figures and their landscape. The wider ratio makes that arrangement possible, while camera position, lens choice, and staging determine what actually appears inside the frame. [@bfi-cinemascope-wave2; @bfi-cinemascope-films-wave2]
+A standard Academy-width image such as that used for *Casablanca* can concentrate attention on faces and objects stacked within a relatively compact frame. A CinemaScope film such as *River of No Return* can use the extra width to show the relationship between separated figures and their landscape. The wider ratio makes that arrangement possible, while camera position, lens choice, and staging determine what actually appears inside the frame. [@bfi-cinemascope-wave2] [@bfi-cinemascope-films-wave2]
 
 ## Framing and cropping
 

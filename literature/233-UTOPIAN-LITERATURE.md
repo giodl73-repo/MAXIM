@@ -1,6 +1,6 @@
 # Utopian literature
 
-**Utopian literature** makes an imagined society available for comparison with existing institutions. A narrative can describe an arrangement and then invite the reader to consider who presents it, what would make it work, and what life under it would involve. [@gutenberg-more-utopia-wave2; @gutenberg-morris-nowhere-wave2]
+**Utopian literature** makes an imagined society available for comparison with existing institutions. A narrative can describe an arrangement and then invite the reader to consider who presents it, what would make it work, and what life under it would involve. [@gutenberg-more-utopia-wave2] [@gutenberg-morris-nowhere-wave2]
 
 ## Work in *Utopia*
 

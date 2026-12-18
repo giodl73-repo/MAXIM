@@ -1,6 +1,6 @@
 # Caribbean literature in French
 
-In Martinican fiction, a work written principally in French can use Creole directly and can also organize its French around storytelling practices associated with Creole. Patrick Chamoiseau's *Solibo Magnifique* (1988) and *Texaco* (1992) offer two examples within the work of one writer. Édouard Glissant's account of relation places such language choices within a wider history of contact. [@glissant-poetics-relation-wave2; @temple-solibo-rhythm-wave2]
+In Martinican fiction, a work written principally in French can use Creole directly and can also organize its French around storytelling practices associated with Creole. Patrick Chamoiseau's *Solibo Magnifique* (1988) and *Texaco* (1992) offer two examples within the work of one writer. Édouard Glissant's account of relation places such language choices within a wider history of contact. [@glissant-poetics-relation-wave2] [@temple-solibo-rhythm-wave2]
 
 ## Voice and interruption in *Solibo Magnifique*
 

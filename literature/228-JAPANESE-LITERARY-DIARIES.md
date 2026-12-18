@@ -4,7 +4,7 @@ Heian literary diaries use a dated journey or a remembered life as the basis for
 
 ## A traveling persona
 
-In the opening of the *Tosa Diary*, a voice presented as a woman announces a decision to try writing the kind of diary men keep. The opening can be read in Earl Miner's translation in *Japanese Poetic Diaries*. As the travelers prepare to leave Tosa, poems are exchanged on occasions of leave-taking. Their placement in the narrative records social exchanges and gives feeling a form that the daily itinerary alone would not supply. [@miner-poetic-diaries-wave2; @cambridge-heian-diaries-wave2]
+In the opening of the *Tosa Diary*, a voice presented as a woman announces a decision to try writing the kind of diary men keep. The opening can be read in Earl Miner's translation in *Japanese Poetic Diaries*. As the travelers prepare to leave Tosa, poems are exchanged on occasions of leave-taking. Their placement in the narrative records social exchanges and gives feeling a form that the daily itinerary alone would not supply. [@miner-poetic-diaries-wave2] [@cambridge-heian-diaries-wave2]
 
 ## Looking back on a reader
 

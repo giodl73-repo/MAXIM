@@ -4,7 +4,7 @@ In the sixteenth century, the Portuguese Crown organized much of its claimed ter
 
 ## Pernambuco and the governor-general
 
-Duarte Coelho received the captaincy of Pernambuco in 1534. The grant shows where and through whom the Crown intended to exercise authority. Settlement and sugar production depended on the ability to mobilize labor, capital, and connections with ports, in a region already occupied by Indigenous peoples who could resist Portuguese settlement. [@bn-duarte-coelho-grant-wave2; @brazil-colonial-chronology-wave2]
+Duarte Coelho received the captaincy of Pernambuco in 1534. The grant shows where and through whom the Crown intended to exercise authority. Settlement and sugar production depended on the ability to mobilize labor, capital, and connections with ports, in a region already occupied by Indigenous peoples who could resist Portuguese settlement. [@bn-duarte-coelho-grant-wave2] [@brazil-colonial-chronology-wave2]
 
 The establishment of a governor-general and the arrival of Tomé de Sousa in 1549 added a coordinating office based in Salvador. The office could direct matters such as defense and royal administration across captaincies, while existing grants and local offices continued. The later mining captaincies discussed elsewhere in MAXIM belong to a changed setting in which settlement and royal revenue drew greater attention inland. [@brazil-colonial-chronology-wave2]
 

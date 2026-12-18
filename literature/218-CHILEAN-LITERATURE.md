@@ -1,6 +1,6 @@
 # Chilean literature
 
-Gabriela Mistral's *Poema de Chile* and Pablo Neruda's “Alturas de Macchu Picchu” make landscapes occasions for addressing other people. Mistral's collection was published posthumously in 1967. Neruda's sequence appears in *Canto general* (1950) and addresses an archaeological site in Peru from a continental perspective. The comparison concerns two poetic speakers and their ways of imagining belonging. [@memoria-poema-chile-wave2; @neruda-alturas-xii-wave2]
+Gabriela Mistral's *Poema de Chile* and Pablo Neruda's “Alturas de Macchu Picchu” make landscapes occasions for addressing other people. Mistral's collection was published posthumously in 1967. Neruda's sequence appears in *Canto general* (1950) and addresses an archaeological site in Peru from a continental perspective. The comparison concerns two poetic speakers and their ways of imagining belonging. [@memoria-poema-chile-wave2] [@neruda-alturas-xii-wave2]
 
 ## Return and encounter in “Hallazgo”
 

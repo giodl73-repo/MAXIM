@@ -1,6 +1,6 @@
 # Mexican literature
 
-Mexican prose includes forms that give different kinds of authority to a narrator. Carlos Monsiváis's urban **crónica** “Sobre el metro las coronas,” collected in *Los rituales del caos* (1995), observes a public space in use. Juan Rulfo's novel *Pedro Páramo* (1955) constructs a place from voices whose relationship to the living can be hard to determine. These two works offer a comparison of prose techniques within a much wider literature. [@monsivais-city-chronicle-wave2; @elem-juan-rulfo-wave2]
+Mexican prose includes forms that give different kinds of authority to a narrator. Carlos Monsiváis's urban **crónica** “Sobre el metro las coronas,” collected in *Los rituales del caos* (1995), observes a public space in use. Juan Rulfo's novel *Pedro Páramo* (1955) constructs a place from voices whose relationship to the living can be hard to determine. These two works offer a comparison of prose techniques within a much wider literature. [@monsivais-city-chronicle-wave2] [@elem-juan-rulfo-wave2]
 
 ## An occupied city and a remembered town
 

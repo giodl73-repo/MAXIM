@@ -8,7 +8,7 @@ The Niño 3.4 index measures a sea-surface temperature anomaly in a specified re
 
 ## September 2015
 
-NOAA's September 2015 discussion reported warm equatorial Pacific waters and negative traditional and equatorial Southern Oscillation indices, along with enhanced convection over the central and eastern equatorial Pacific and suppressed convection over Indonesia. The report used those observations together to identify strong El Niño conditions. A coupled diagnosis describes the state of the tropical Pacific. Regional impacts also depend on location, season, and other conditions. [@noaa-sep2015-enso-wave2; @noaa-enso-faq-wave2]
+NOAA's September 2015 discussion reported warm equatorial Pacific waters and negative traditional and equatorial Southern Oscillation indices, along with enhanced convection over the central and eastern equatorial Pacific and suppressed convection over Indonesia. The report used those observations together to identify strong El Niño conditions. A coupled diagnosis describes the state of the tropical Pacific. Regional impacts also depend on location, season, and other conditions. [@noaa-sep2015-enso-wave2] [@noaa-enso-faq-wave2]
 
 ## See also
 

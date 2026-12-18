@@ -4,7 +4,7 @@
 
 ## Two uses of *mouse*
 
-In the 1919 edition of *The Æsop for Children*, a narrator begins one fable with “A very young Mouse.” That character has a mother and describes encounters with other animals. The context identifies the animal sense. In their 1968 paper on a computer workstation, Douglas Engelbart and William English list “a mouse, and a five-key handset.” They describe wheels and buttons that control pointing on a screen. In this context *mouse* names an input device. [@aesop-for-children-wave2; @engelbart-english-1968-wave2]
+In the 1919 edition of *The Æsop for Children*, a narrator begins one fable with “A very young Mouse.” That character has a mother and describes encounters with other animals. The context identifies the animal sense. In their 1968 paper on a computer workstation, Douglas Engelbart and William English list “a mouse, and a five-key handset.” They describe wheels and buttons that control pointing on a screen. In this context *mouse* names an input device. [@aesop-for-children-wave2] [@engelbart-english-1968-wave2]
 
 ## What the dates establish
 

@@ -4,7 +4,7 @@
 
 ## Vocabulary and spelling
 
-Austrian standard vocabulary includes *Marille* for the fruit commonly called *Aprikose* in Germany. The difference can turn up in a recipe or on a product label, where both writers are using Standard German. Swiss Standard German normally writes *ss* where German usage can require *ß*, as in Swiss *Strasse* and German *Straße*. Thus a national convention can concern spelling as well as vocabulary. [@ele-german-report-wave2; @south-tyrol-german-usage-wave2]
+Austrian standard vocabulary includes *Marille* for the fruit commonly called *Aprikose* in Germany. The difference can turn up in a recipe or on a product label, where both writers are using Standard German. Swiss Standard German normally writes *ss* where German usage can require *ß*, as in Swiss *Strasse* and German *Straße*. Thus a national convention can concern spelling as well as vocabulary. [@ele-german-report-wave2] [@south-tyrol-german-usage-wave2]
 
 ## Standards and dialects
 

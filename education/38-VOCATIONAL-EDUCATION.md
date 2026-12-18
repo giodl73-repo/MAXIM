@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | School-led | The vocational track in a French *lycée professionnel* | Teachers organize classes and practical work, with periods of training in workplaces. The course leads toward a recognized qualification such as the vocational baccalaureate. [@eduscol-lycee-wave2] |
 | Workplace-led | Apprenticeships in England | The apprentice learns on the job and receives training arranged with a provider. Assessment requirements are set for the apprenticeship and can include observation, a practical task, or a professional discussion. [@england-apprenticeship-assessment-wave2] |
-| Dual system | Germany's dual vocational training | A company provides workplace training and a vocational school teaches job-related and general subjects. The responsible body, often a chamber, organizes final examinations for the occupation. [@bibb-dual-wave2; @bibb-examinations-wave2] |
+| Dual system | Germany's dual vocational training | A company provides workplace training and a vocational school teaches job-related and general subjects. The responsible body, often a chamber, organizes final examinations for the occupation. [@bibb-dual-wave2] [@bibb-examinations-wave2] |
 
 Each arrangement assigns responsibilities differently. A workplace supervisor may judge progress during training while an examination body makes a separate decision about certification. Knowing who makes each judgment helps explain how work performed in one setting can count toward a qualification recognized elsewhere. [@unesco-tvet-wave2]
 

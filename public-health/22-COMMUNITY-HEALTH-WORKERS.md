@@ -6,7 +6,7 @@
 
 Minnesota's Medical Assistance provision recognizes specified care coordination and patient education services furnished by community health workers. It ties coverage to conditions including an approved curriculum certificate and designated supervision. The provision describes when the insurance program covers those services. [@r40MnCHWStatute, subdivision 49]
 
-In Brazil's Family Health Strategy, community health workers are part of a primary care team with an assigned territory. Household registration and visits can help the team identify needs or follow up when someone misses care. The territorial assignment gives workers a defined population to visit and a local team to which they can relay information. [@r42BrazilFamilyHealthCase; @r42BrazilFamilyHealthExpansion]
+In Brazil's Family Health Strategy, community health workers are part of a primary care team with an assigned territory. Household registration and visits can help the team identify needs or follow up when someone misses care. The territorial assignment gives workers a defined population to visit and a local team to which they can relay information. [@r42BrazilFamilyHealthCase] [@r42BrazilFamilyHealthExpansion]
 
 The shared occupational title identifies a connection between community and health services. The arrangements differ in the way the work is authorized, supervised, and connected to care. [@who-community-workforce-wave2]
 

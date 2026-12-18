@@ -1,6 +1,6 @@
 # Ottoman prose literature
 
-Two seventeenth-century Ottoman prose works establish knowledge of place through different methods. Evliya Çelebi's *Seyahatnâme* presents a traveler moving through cities and territories. Kâtip Çelebi's *Cihannümâ* compiles geography using written authorities, maps, and reorganized information. [@tdv-seyahatname-wave2; @tdv-cihannuma-wave2]
+Two seventeenth-century Ottoman prose works establish knowledge of place through different methods. Evliya Çelebi's *Seyahatnâme* presents a traveler moving through cities and territories. Kâtip Çelebi's *Cihannümâ* compiles geography using written authorities, maps, and reorganized information. [@tdv-seyahatname-wave2] [@tdv-cihannuma-wave2]
 
 ## A traveler and a compiler
 

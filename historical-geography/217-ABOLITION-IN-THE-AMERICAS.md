@@ -4,7 +4,7 @@ Ending the transatlantic slave trade and ending slavery required different legal
 
 ## United States
 
-A federal ban on importing enslaved people took effect in 1808. It did not end the domestic slave trade or slavery. The Thirteenth Amendment, ratified in 1865, abolished slavery and involuntary servitude except as punishment for crime after conviction. During Reconstruction, measures such as Black Codes constrained movement and employment even after formal emancipation. [@nara-slave-trade-wave2; @nara-thirteenth-wave2; @slavery-remembrance-abolition-wave2]
+A federal ban on importing enslaved people took effect in 1808. It did not end the domestic slave trade or slavery. The Thirteenth Amendment, ratified in 1865, abolished slavery and involuntary servitude except as punishment for crime after conviction. During Reconstruction, measures such as Black Codes constrained movement and employment even after formal emancipation. [@nara-slave-trade-wave2] [@nara-thirteenth-wave2] [@slavery-remembrance-abolition-wave2]
 
 ## Brazil
 

@@ -8,7 +8,7 @@ In Chapter 1, Amina wakes at night to await al-Sayyid Ahmad's return and watches
 
 ## Leaving and coming home
 
-In the sequence spanning Chapters 27–33, Amina leaves to visit the shrine of al-Husayn while her husband is away, is injured in the street, and later tells him what happened. After she resumes her household duties, he orders her to leave. The contrast gives the threshold two roles. Her trip crosses it on her own initiative; the later departure carries out his judgment about who may remain inside. The consequences of movement depend on permission as well as on the route taken. [@palace-walk-15-28-wave2; @palace-walk-29-42-wave2]
+In the sequence spanning Chapters 27–33, Amina leaves to visit the shrine of al-Husayn while her husband is away, is injured in the street, and later tells him what happened. After she resumes her household duties, he orders her to leave. The contrast gives the threshold two roles. Her trip crosses it on her own initiative; the later departure carries out his judgment about who may remain inside. The consequences of movement depend on permission as well as on the route taken. [@palace-walk-15-28-wave2] [@palace-walk-29-42-wave2]
 
 ## See also
 

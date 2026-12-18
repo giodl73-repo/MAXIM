@@ -8,7 +8,7 @@ Canada's 2024 report to Parliament describes immigration in 2023. It groups perm
 
 ## Rules and observed flows
 
-A policy can set selection criteria, documentary requirements, limits, and conditions of stay. Enforcement can involve checking those conditions or taking action when authorization to remain has ended. Reported admissions also reflect application behavior, processing time, and how the statistics count status changes. Comparing figures across countries requires checking which events each figure records. [@oecd-migration-policy-wave2; @canada-immigration-report-2024-wave2]
+A policy can set selection criteria, documentary requirements, limits, and conditions of stay. Enforcement can involve checking those conditions or taking action when authorization to remain has ended. Reported admissions also reflect application behavior, processing time, and how the statistics count status changes. Comparing figures across countries requires checking which events each figure records. [@oecd-migration-policy-wave2] [@canada-immigration-report-2024-wave2]
 
 ## See also
 

@@ -1,6 +1,6 @@
 # Christian liturgical processions
 
-A Christian procession makes movement part of worship. Its route, the things participants carry, and the transition at its destination give the movement a place in a particular rite. The Latin Catholic Corpus Christi procession and the Orthodox Church in America's Paschal procession illustrate different uses of this form. [@vatican-popular-piety-wave2; @oca-pascha-procession-wave2]
+A Christian procession makes movement part of worship. Its route, the things participants carry, and the transition at its destination give the movement a place in a particular rite. The Latin Catholic Corpus Christi procession and the Orthodox Church in America's Paschal procession illustrate different uses of this form. [@vatican-popular-piety-wave2] [@oca-pascha-procession-wave2]
 
 ## Corpus Christi
 

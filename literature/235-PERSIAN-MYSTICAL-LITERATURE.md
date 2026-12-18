@@ -8,7 +8,7 @@ In Afkham Darbandi and Dick Davis's translation of *The Conference of the Birds*
 
 ## Hearing a voice apart from its source
 
-In Book I of the *Masnavi*, read in Reynold A. Nicholson's translation, a reed tells of its separation from the reed bed. The sound makes loss present before a series of stages has been named. Readers can relate that voice to exile or longing for a spiritual source. Attar's journey and Rumi's opening both sustain mystical readings, and the particular voices, wordplay, and narrative order leave room for interpretations beyond a single fixed allegorical key. [@masnavi-nicholson-wave2; @iranica-classical-persian-wave2]
+In Book I of the *Masnavi*, read in Reynold A. Nicholson's translation, a reed tells of its separation from the reed bed. The sound makes loss present before a series of stages has been named. Readers can relate that voice to exile or longing for a spiritual source. Attar's journey and Rumi's opening both sustain mystical readings, and the particular voices, wordplay, and narrative order leave room for interpretations beyond a single fixed allegorical key. [@masnavi-nicholson-wave2] [@iranica-classical-persian-wave2]
 
 ## See also
 

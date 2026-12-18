@@ -4,7 +4,7 @@ The **Qhapaq Ñan** was an Andean road network expanded and organized under Inca
 
 ## Two routes
 
-The Xauxa–Pachacamac route connected the inland Jauja region of Peru with a sanctuary near the Pacific coast. It crossed elevations that make the descent and access to valley corridors important to its course. Farther north, Aypate in the Piura highlands stood on a route toward what is now Ecuador. The archaeological complex at Aypate illustrates how an administrative and ceremonial center could be associated with travel through mountain terrain. [@peru-xauxa-pachacamac-wave2; @peru-aypate-wave2]
+The Xauxa–Pachacamac route connected the inland Jauja region of Peru with a sanctuary near the Pacific coast. It crossed elevations that make the descent and access to valley corridors important to its course. Farther north, Aypate in the Piura highlands stood on a route toward what is now Ecuador. The archaeological complex at Aypate illustrates how an administrative and ceremonial center could be associated with travel through mountain terrain. [@peru-xauxa-pachacamac-wave2] [@peru-aypate-wave2]
 
 ## Places along the road
 

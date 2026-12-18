@@ -10,7 +10,7 @@ The late nineteenth-century Ghost Dance spread from the teachings of the Norther
 
 ## What the comparison adds
 
-Wallace's model helps ask how teachings acquire followers and move between communities. It cannot by itself explain why movements face different outcomes. Government repression, for example, changes which gatherings are possible regardless of how effectively participants organize. A comparison therefore needs the history of relations between each movement and the authorities around it. [@wallace-revitalization-wave2; @nps-black-elk-wave2]
+Wallace's model helps ask how teachings acquire followers and move between communities. It cannot by itself explain why movements face different outcomes. Government repression, for example, changes which gatherings are possible regardless of how effectively participants organize. A comparison therefore needs the history of relations between each movement and the authorities around it. [@wallace-revitalization-wave2] [@nps-black-elk-wave2]
 
 ## See also
 

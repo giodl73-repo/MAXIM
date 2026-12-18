@@ -8,7 +8,7 @@ In the 2023 documentary *The Hearing*, Émilie B. Guérette shared creative auth
 
 ## Permission through release
 
-A project can identify early how filming, editing, and distribution decisions will be discussed, then revisit that understanding as the participants' circumstances and the film's scope change. Co-direction gave the participant in *The Hearing* an unusually direct role in those decisions. Other arrangements can give participants opportunities to raise concerns without granting the same editorial authority. The terms matter for both what the filmmaker can promise and what the participant can expect before release. [@dawg-core-values-wave2; @cmf-documentary-consent-wave2]
+A project can identify early how filming, editing, and distribution decisions will be discussed, then revisit that understanding as the participants' circumstances and the film's scope change. Co-direction gave the participant in *The Hearing* an unusually direct role in those decisions. Other arrangements can give participants opportunities to raise concerns without granting the same editorial authority. The terms matter for both what the filmmaker can promise and what the participant can expect before release. [@dawg-core-values-wave2] [@cmf-documentary-consent-wave2]
 
 ## See also
 

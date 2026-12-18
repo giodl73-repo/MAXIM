@@ -8,7 +8,7 @@ In England's published secondary performance measures, Attainment 8 summarizes r
 
 ## From measurement to judgment
 
-Performance tables provide information for comparison. Inspection involves a further judgment about what is happening at a school. Ofsted's guidance distinguishes its achievement judgments from ranking schools by attainment data and discusses how inspectors consider such evidence in context. A score can prompt questions about a subject, cohort, or pattern of outcomes. Answering those questions can require evidence that was never part of the score. [@ofsted-achievement-wave2; @oecd-school-evaluation-wave2]
+Performance tables provide information for comparison. Inspection involves a further judgment about what is happening at a school. Ofsted's guidance distinguishes its achievement judgments from ranking schools by attainment data and discusses how inspectors consider such evidence in context. A score can prompt questions about a subject, cohort, or pattern of outcomes. Answering those questions can require evidence that was never part of the score. [@ofsted-achievement-wave2] [@oecd-school-evaluation-wave2]
 
 ## See also
 

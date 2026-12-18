@@ -1,6 +1,6 @@
 # Religious dress
 
-Religious dress can express affiliation, observance, or a role in worship. What a garment means depends on the wearer, the occasion, and the community's practice. The Sikh turban worn by Balbir Singh Sodhi and the historical mitre held by the Bavarian National Museum illustrate two ways a garment can carry religious meaning. [@smithsonian-sodhi-turban-wave2; @bnm-seligenthal-mitre-wave2]
+Religious dress can express affiliation, observance, or a role in worship. What a garment means depends on the wearer, the occasion, and the community's practice. The Sikh turban worn by Balbir Singh Sodhi and the historical mitre held by the Bavarian National Museum illustrate two ways a garment can carry religious meaning. [@smithsonian-sodhi-turban-wave2] [@bnm-seligenthal-mitre-wave2]
 
 ## A turban as part of daily observance
 

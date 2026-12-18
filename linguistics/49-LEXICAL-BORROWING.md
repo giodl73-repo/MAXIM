@@ -4,7 +4,7 @@
 
 ## Forms and meanings
 
-French *week-end* is a direct loan from English. French *gratte-ciel* follows the model of English *skyscraper* using French material, a pattern called a **calque**. In a semantic loan, the receiving language already has a word and extends its meaning on a foreign model. French *souris* for a computer pointing device extends the animal term in parallel with English *mouse*. [@academie-weekend-wave2; @academie-gratte-ciel-wave2; @oqlf-semantic-loans-wave2]
+French *week-end* is a direct loan from English. French *gratte-ciel* follows the model of English *skyscraper* using French material, a pattern called a **calque**. In a semantic loan, the receiving language already has a word and extends its meaning on a foreign model. French *souris* for a computer pointing device extends the animal term in parallel with English *mouse*. [@academie-weekend-wave2] [@academie-gratte-ciel-wave2] [@oqlf-semantic-loans-wave2]
 
 ## Testing the proposed connection
 

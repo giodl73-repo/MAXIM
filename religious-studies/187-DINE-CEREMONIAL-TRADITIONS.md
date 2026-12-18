@@ -1,6 +1,6 @@
 # Diné ceremonial traditions
 
-Public accounts from the Navajo Nation situate Diné ceremonies and seasonal gatherings within family and community life. They describe who comes together, what time of year an observance belongs to, and what participants choose to share with visitors. These accounts give particular examples of Diné practices without treating them as common to all Indigenous nations. [@discover-navajo-culture-wave2; @navajo-nation-shoe-game-wave2]
+Public accounts from the Navajo Nation situate Diné ceremonies and seasonal gatherings within family and community life. They describe who comes together, what time of year an observance belongs to, and what participants choose to share with visitors. These accounts give particular examples of Diné practices without treating them as common to all Indigenous nations. [@discover-navajo-culture-wave2] [@navajo-nation-shoe-game-wave2]
 
 ## Season and community
 

@@ -1,6 +1,6 @@
 # Glass annealing
 
-**Annealing** is controlled cooling that reduces residual stress in glass. A hot object's surface usually cools sooner than its center. Parts at different temperatures contract differently. If the glass becomes too rigid to accommodate those differences, stress can remain after the temperature has evened out. [@cmog-glass-cooling-wave2; @cmog-glass-thickness-wave2]
+**Annealing** is controlled cooling that reduces residual stress in glass. A hot object's surface usually cools sooner than its center. Parts at different temperatures contract differently. If the glass becomes too rigid to accommodate those differences, stress can remain after the temperature has evened out. [@cmog-glass-cooling-wave2] [@cmog-glass-thickness-wave2]
 
 ## Why thickness matters
 

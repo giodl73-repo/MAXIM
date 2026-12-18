@@ -4,7 +4,7 @@ Hermann Ebbinghaus's **savings method** measures how much less work it takes to 
 
 ## Reading a savings figure
 
-Subtract the relearning time from the original learning time, divide by the original learning time, and multiply by 100. Ebbinghaus's short-delay result was 58.2% savings after about 20 minutes. On a scale normalized to 100 seconds of original learning time, that corresponds to 41.8 seconds of relearning time. The calculation is `(100 − 41.8) / 100 × 100 = 58.2%`. These seconds illustrate the ratio; they are not the observed duration of one trial. [@ebbinghaus-memory-ch7-wave2; @murre-dros-savings-wave2]
+Subtract the relearning time from the original learning time, divide by the original learning time, and multiply by 100. Ebbinghaus's short-delay result was 58.2% savings after about 20 minutes. On a scale normalized to 100 seconds of original learning time, that corresponds to 41.8 seconds of relearning time. The calculation is `(100 − 41.8) / 100 × 100 = 58.2%`. These seconds illustrate the ratio; they are not the observed duration of one trial. [@ebbinghaus-memory-ch7-wave2] [@murre-dros-savings-wave2]
 
 ## What savings measures
 

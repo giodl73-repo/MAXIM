@@ -4,7 +4,7 @@
 
 ## Equal treatment and aggregation
 
-The United States–Canada social security agreement provides for equal treatment in applying covered laws within the scope of its terms. It also allows periods of coverage under the two systems to be considered together when a person has insufficient periods under one system alone, subject to that system's minimums and rules. The agencies keep their own records. When combined coverage establishes entitlement, each country calculates any benefit it pays under its applicable rules. Aggregation can thus help a worker qualify without transferring contributions into a single account. [@ssa-canada-agreement-wave2; @ssa-canada-explainer-wave2]
+The United States–Canada social security agreement provides for equal treatment in applying covered laws within the scope of its terms. It also allows periods of coverage under the two systems to be considered together when a person has insufficient periods under one system alone, subject to that system's minimums and rules. The agencies keep their own records. When combined coverage establishes entitlement, each country calculates any benefit it pays under its applicable rules. Aggregation can thus help a worker qualify without transferring contributions into a single account. [@ssa-canada-agreement-wave2] [@ssa-canada-explainer-wave2]
 
 ## Receiving payments abroad
 

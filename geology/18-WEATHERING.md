@@ -1,6 +1,6 @@
 # Weathering
 
-**Weathering** breaks down or alters rock at or near Earth's surface. At an exposed granite outcrop, water can enter fractures and react with feldspar, contributing to the formation of clay minerals. Quartz can remain as grains after other minerals in the same rock have altered. A difference in mineral composition can therefore produce different weathering rates in the same setting. [@nps-granitic-weathering-wave2; @nps-weathering-processes-wave2]
+**Weathering** breaks down or alters rock at or near Earth's surface. At an exposed granite outcrop, water can enter fractures and react with feldspar, contributing to the formation of clay minerals. Quartz can remain as grains after other minerals in the same rock have altered. A difference in mineral composition can therefore produce different weathering rates in the same setting. [@nps-granitic-weathering-wave2] [@nps-weathering-processes-wave2]
 
 ## Chemical change and physical breakup
 

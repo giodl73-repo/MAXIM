@@ -1,6 +1,6 @@
 # British rule in India
 
-The **Government of India Act 1858** transferred the East India Company's governing powers and territories to the British Crown. Parliament acted following the uprising of 1857. The statute changed who held administrative authority over British India and how that authority was supervised from Britain. [@india-act-1858-wave2; @uk-parliament-company-raj-wave2]
+The **Government of India Act 1858** transferred the East India Company's governing powers and territories to the British Crown. Parliament acted following the uprising of 1857. The statute changed who held administrative authority over British India and how that authority was supervised from Britain. [@india-act-1858-wave2] [@uk-parliament-company-raj-wave2]
 
 ## A different chain of authority
 
@@ -8,7 +8,7 @@ The Act provided for a secretary of state supported by the Council of India. Gov
 
 ## Direct administration and princely states
 
-The provisions transferring Company territories concern areas it governed. Other states in the subcontinent retained their rulers under varying relationships with British power, including treaties and forms of supervision. The transfer changed the imperial authority with which those rulers dealt. It did not make every princely state a directly administered district. [@india-act-1858-wave2; @uk-parliament-company-raj-wave2]
+The provisions transferring Company territories concern areas it governed. Other states in the subcontinent retained their rulers under varying relationships with British power, including treaties and forms of supervision. The transfer changed the imperial authority with which those rulers dealt. It did not make every princely state a directly administered district. [@india-act-1858-wave2] [@uk-parliament-company-raj-wave2]
 
 ## See also
 

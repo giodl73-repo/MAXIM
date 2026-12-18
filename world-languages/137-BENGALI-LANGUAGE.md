@@ -8,7 +8,7 @@ The name বাংলা is written in the Bengali script. The first syllable us
 
 ## Regional speech
 
-Banglapedia describes regional varieties with differences in pronunciation, vocabulary, and grammar. A standard written form serves many educational and publishing purposes, while speakers use regional varieties in conversation and local media. The linked MAXIM article on Bengali registers explains how written standards and choices of register have changed over time. [@banglapedia-bangla-language-wave2; @banglapedia-dialect-wave2]
+Banglapedia describes regional varieties with differences in pronunciation, vocabulary, and grammar. A standard written form serves many educational and publishing purposes, while speakers use regional varieties in conversation and local media. The linked MAXIM article on Bengali registers explains how written standards and choices of register have changed over time. [@banglapedia-bangla-language-wave2] [@banglapedia-dialect-wave2]
 
 ## See also
 

@@ -4,7 +4,7 @@ A **symphony** can have a plan across movements and a different formal plan insi
 
 ## Two plans by Beethoven
 
-Beethoven's Fifth Symphony has four movements: a fast opening, an Andante with variations, a scherzo, and a fast finale. Its third movement leads directly into the fourth. The Sixth, or *Pastoral*, has five movements, including a scene by a brook and a storm. The gathering, storm, and concluding shepherds' song form the last three movements, performed without pauses between them. [@njs-beethoven-fifth-wave2; @iso-beethoven-sixth-wave2]
+Beethoven's Fifth Symphony has four movements: a fast opening, an Andante with variations, a scherzo, and a fast finale. Its third movement leads directly into the fourth. The Sixth, or *Pastoral*, has five movements, including a scene by a brook and a storm. The gathering, storm, and concluding shepherds' song form the last three movements, performed without pauses between them. [@njs-beethoven-fifth-wave2] [@iso-beethoven-sixth-wave2]
 
 ## Inside the Fifth's first movement
 

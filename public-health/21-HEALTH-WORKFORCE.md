@@ -4,7 +4,7 @@ The **health workforce** comprises people whose main work contributes to health 
 
 ## People, hours, and population
 
-A headcount counts people. A full-time equivalent (FTE) count converts hours to a standard full-time workload. Two people working half of that standard count as two people but one FTE. A density measure relates a headcount or FTE count to the population served. A clinical FTE measure further limits hours to clinical work. [@who-workforce-accounts-2026-wave2; @aihw-rural-workforce-wave2]
+A headcount counts people. A full-time equivalent (FTE) count converts hours to a standard full-time workload. Two people working half of that standard count as two people but one FTE. A density measure relates a headcount or FTE count to the population served. A clinical FTE measure further limits hours to clinical work. [@who-workforce-accounts-2026-wave2] [@aihw-rural-workforce-wave2]
 
 Australia's Institute of Health and Welfare reports that in 2023 clinical FTE per 100,000 people for both general practitioners and specialists was lowest in small rural towns among the areas it compared. A national figure combines those towns with other locations. Comparing density by role and location makes it possible to see where staffing differs even when the national total changes little. [@aihw-rural-workforce-wave2]
 

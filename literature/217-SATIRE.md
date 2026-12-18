@@ -4,7 +4,7 @@
 
 ## A poet and an importunate companion
 
-In Horace's *Satires* 1.9, a man attaches himself to the speaker on the Sacred Way and tries to gain access to Maecenas. The speaker's attempts to escape make the encounter comic and expose the man's eagerness for patronage. The scene can also invite judgment of the speaker's social position and evasiveness. The first-person voice is a participant in the exchange. [@horace-sacred-way-wave2; @oxford-horace-satires-wave2]
+In Horace's *Satires* 1.9, a man attaches himself to the speaker on the Sacred Way and tries to gain access to Maecenas. The speaker's attempts to escape make the encounter comic and expose the man's eagerness for patronage. The scene can also invite judgment of the speaker's social position and evasiveness. The first-person voice is a participant in the exchange. [@horace-sacred-way-wave2] [@oxford-horace-satires-wave2]
 
 ## An examination success
 

@@ -10,7 +10,7 @@ In **logographic writing**, a sign can represent a word or morpheme, a unit that
 | 晴 | qíng | clear or sunny weather | 日, sun |
 | 情 | qíng | feeling | 忄, heart |
 
-The characters share 青 as a phonetic component. Their readings are similar, but tone can differ. The semantic component helps narrow the field of meaning, while the whole written character identifies the morpheme in context. The parts do not independently spell two successive sounds. [@qing-phonetic-series-wave2; @columbia-chinese-writing-wave2]
+The characters share 青 as a phonetic component. Their readings are similar, but tone can differ. The semantic component helps narrow the field of meaning, while the whole written character identifies the morpheme in context. The parts do not independently spell two successive sounds. [@qing-phonetic-series-wave2] [@columbia-chinese-writing-wave2]
 
 ## See also
 

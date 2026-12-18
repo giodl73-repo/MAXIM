@@ -1,6 +1,6 @@
 # Musical improvisation
 
-**Musical improvisation** is the making of musical decisions during performance. Those decisions can concern rhythm, melodic contour, timing, or response to another player. A shared form gives the performers and listeners something against which to recognize the departures. [@smithsonian-listening-jazz-wave2; @smithsonian-iraq-oud-wave2]
+**Musical improvisation** is the making of musical decisions during performance. Those decisions can concern rhythm, melodic contour, timing, or response to another player. A shared form gives the performers and listeners something against which to recognize the departures. [@smithsonian-listening-jazz-wave2] [@smithsonian-iraq-oud-wave2]
 
 ## A tune's harmonic outline
 

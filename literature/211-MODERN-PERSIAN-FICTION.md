@@ -1,6 +1,6 @@
 # Modern Persian fiction
 
-Early modern Persian fiction explored how social experience changes when a story gives authority to colloquial speech or to an unsettled first-person voice. Two examples are Mohammad-Ali Jamalzadeh's “Farsi shekar ast,” in *Yeki bud, yeki nabud* (Berlin, 1921), and Sadeq Hedayat's *Buf-e kur* (*The Blind Owl*), first circulated in a limited Bombay edition in the 1930s. Readers of English can find the works in *Once Upon a Time* and D. P. Costello's *The Blind Owl*, respectively. [@iranica-yeki-bud-wave2; @mazda-once-upon-wave2; @iranica-buf-e-kur-wave2]
+Early modern Persian fiction explored how social experience changes when a story gives authority to colloquial speech or to an unsettled first-person voice. Two examples are Mohammad-Ali Jamalzadeh's “Farsi shekar ast,” in *Yeki bud, yeki nabud* (Berlin, 1921), and Sadeq Hedayat's *Buf-e kur* (*The Blind Owl*), first circulated in a limited Bombay edition in the 1930s. Readers of English can find the works in *Once Upon a Time* and D. P. Costello's *The Blind Owl*, respectively. [@iranica-yeki-bud-wave2] [@mazda-once-upon-wave2] [@iranica-buf-e-kur-wave2]
 
 ## Two uses of narrative voice
 

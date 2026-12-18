@@ -13,7 +13,7 @@ older beds      ──────╲____________╱──────
 basement        ────╲________________╱────
 ```
 
-Marine water covered the region during much of the Paleozoic, and sedimentation included both material supplied from land and carbonate produced in the basin. A subsiding area can preserve successive deposits. The thickness of an individual layer also reflects sediment supply, local conditions, and later erosion. [@nas-sedimentary-basins-wave2; @usgs-illinois-basin-wave2]
+Marine water covered the region during much of the Paleozoic, and sedimentation included both material supplied from land and carbonate produced in the basin. A subsiding area can preserve successive deposits. The thickness of an individual layer also reflects sediment supply, local conditions, and later erosion. [@nas-sedimentary-basins-wave2] [@usgs-illinois-basin-wave2]
 
 ## See also
 

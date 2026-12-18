@@ -4,7 +4,7 @@ In Aristotle's account of tragedy, **recognition** is a change from ignorance to
 
 ## The witness in *Oedipus Tyrannus*
 
-Sophocles brings a shepherd before Oedipus late in the play. Questioned about the child he gave away years earlier, the shepherd connects that child to the royal household. The inquiry meant to find the source of Thebes's trouble turns back on the investigator. Oedipus recognizes his own identity, and the discovery reverses his understanding of the position from which he has been acting. [@perseus-oedipus-shepherd-wave2; @uvic-aristotle-tragedy-wave2]
+Sophocles brings a shepherd before Oedipus late in the play. Questioned about the child he gave away years earlier, the shepherd connects that child to the royal household. The inquiry meant to find the source of Thebes's trouble turns back on the investigator. Oedipus recognizes his own identity, and the discovery reverses his understanding of the position from which he has been acting. [@perseus-oedipus-shepherd-wave2] [@uvic-aristotle-tragedy-wave2]
 
 ## Recognition in *King Lear*
 

@@ -4,9 +4,9 @@ A **delta** forms where a river delivers sediment into standing water and some o
 
 ## Reading two coastal patterns
 
-In NASA's view of the Mississippi mouth, distributaries project into the Gulf of Mexico in a pattern often called a bird's foot. Deposits advance along outlets where river flow brings sediment into the Gulf. Waves can redistribute sediment along the coast and smooth protrusions where their influence is stronger. [@nasa-mississippi-delta-wave2; @nps-delta-landforms-wave2]
+In NASA's view of the Mississippi mouth, distributaries project into the Gulf of Mexico in a pattern often called a bird's foot. Deposits advance along outlets where river flow brings sediment into the Gulf. Waves can redistribute sediment along the coast and smooth protrusions where their influence is stronger. [@nasa-mississippi-delta-wave2] [@nps-delta-landforms-wave2]
 
-In the Ganges–Brahmaputra delta, especially the Sundarbans sector, channels and mangrove islands extend through a low coastal plain. Tidal exchange through the channels helps redistribute sediment and water. A map of the shoreline and channels makes the difference from the Mississippi's projecting outlets visible, while observations of flow and sediment are needed to explain how those forms developed. [@nps-delta-landforms-wave2; @nasa-sundarbans-wave2]
+In the Ganges–Brahmaputra delta, especially the Sundarbans sector, channels and mangrove islands extend through a low coastal plain. Tidal exchange through the channels helps redistribute sediment and water. A map of the shoreline and channels makes the difference from the Mississippi's projecting outlets visible, while observations of flow and sediment are needed to explain how those forms developed. [@nps-delta-landforms-wave2] [@nasa-sundarbans-wave2]
 
 The physical delta is a landform. A port region such as the Rhine–Meuse–Scheldt can include places connected by shipping and logistics beyond the landform itself. [@nps-delta-landforms-wave2]
 

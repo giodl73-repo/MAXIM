@@ -1,10 +1,10 @@
 # Ritual specialist roles
 
-A **ritual specialist** is someone recognized as having particular responsibilities for a ceremony. The source of that recognition can include ordination, initiation, training, or a community's acknowledgment of the person's knowledge and role. Which of these matters depends on the institution and rite. [@usccb-priestly-ordination-wave2; @cmh-vodou-glossary-wave2]
+A **ritual specialist** is someone recognized as having particular responsibilities for a ceremony. The source of that recognition can include ordination, initiation, training, or a community's acknowledgment of the person's knowledge and role. Which of these matters depends on the institution and rite. [@usccb-priestly-ordination-wave2] [@cmh-vodou-glossary-wave2]
 
 ## Ordination and presidency
 
-In the Roman Catholic Church, a bishop ordains a priest through the sacrament of Holy Orders. Presidency at Mass is one responsibility associated with priestly ordination. The congregation may include other ministers with distinct roles, such as reading scripture. These responsibilities carry different kinds of authorization within the same service. [@usccb-priestly-ordination-wave2; @usccb-mass-ministers-wave2]
+In the Roman Catholic Church, a bishop ordains a priest through the sacrament of Holy Orders. Presidency at Mass is one responsibility associated with priestly ordination. The congregation may include other ministers with distinct roles, such as reading scripture. These responsibilities carry different kinds of authorization within the same service. [@usccb-priestly-ordination-wave2] [@usccb-mass-ministers-wave2]
 
 ## Initiation and community recognition
 

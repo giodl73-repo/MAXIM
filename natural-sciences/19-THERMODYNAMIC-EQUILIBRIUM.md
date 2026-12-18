@@ -4,7 +4,7 @@ A system at **thermodynamic equilibrium** has no net change driven by internal t
 
 ## A divided vessel
 
-Consider two chambers separated by a movable piston that conducts heat. At equal temperatures there is no net heat flow through it. A pressure imbalance can still move the piston until the forces balance. If a component can also cross the partition, it can diffuse until its chemical potential is balanced. For a reversible reaction at chemical equilibrium, forward and reverse reactions can continue at equal rates. [@openstax-thermodynamic-systems-wave2; @openstax-chemical-equilibrium-wave2]
+Consider two chambers separated by a movable piston that conducts heat. At equal temperatures there is no net heat flow through it. A pressure imbalance can still move the piston until the forces balance. If a component can also cross the partition, it can diffuse until its chemical potential is balanced. For a reversible reaction at chemical equilibrium, forward and reverse reactions can continue at equal rates. [@openstax-thermodynamic-systems-wave2] [@openstax-chemical-equilibrium-wave2]
 
 ## A steady state with flow
 

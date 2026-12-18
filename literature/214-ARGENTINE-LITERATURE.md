@@ -1,6 +1,6 @@
 # Argentine literature
 
-In two works of twentieth-century Argentine fantastic fiction, an impossible event occurs in a place described through ordinary routines. Jorge Luis Borges's “The Aleph,” in Andrew Hurley's translation, places a point containing all places in a Buenos Aires cellar. Julio Cortázar's “House Taken Over,” in Paul Blackburn's translation, renders an intrusion through a brother and sister's use of a familiar house. [@penguin-aleph-wave2; @prh-cortazar-blowup-wave2]
+In two works of twentieth-century Argentine fantastic fiction, an impossible event occurs in a place described through ordinary routines. Jorge Luis Borges's “The Aleph,” in Andrew Hurley's translation, places a point containing all places in a Buenos Aires cellar. Julio Cortázar's “House Taken Over,” in Paul Blackburn's translation, renders an intrusion through a brother and sister's use of a familiar house. [@penguin-aleph-wave2] [@prh-cortazar-blowup-wave2]
 
 ## A cellar and a closed door
 

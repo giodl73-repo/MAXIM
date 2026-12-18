@@ -8,7 +8,7 @@ In the famous image Thompson's hand is at her face, two children turn their face
 
 ## From exposure to publication
 
-Comparing the photographs reveals these visual differences. It does not tell us, on its own, which newspaper printed each one or in what order. Contemporary coverage in the *San Francisco News* is separate evidence of how the pictures entered circulation. Later museum prints and reproductions helped make one composition more widely recognizable than the others. [@loc-migrant-mother-series-wave2; @moma-migrant-mother-wave2]
+Comparing the photographs reveals these visual differences. It does not tell us, on its own, which newspaper printed each one or in what order. Contemporary coverage in the *San Francisco News* is separate evidence of how the pictures entered circulation. Later museum prints and reproductions helped make one composition more widely recognizable than the others. [@loc-migrant-mother-series-wave2] [@moma-migrant-mother-wave2]
 
 ## See also
 

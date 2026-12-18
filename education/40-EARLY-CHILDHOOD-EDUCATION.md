@@ -4,7 +4,7 @@
 
 ## Two arrangements
 
-In the United States, Early Head Start serves infants and toddlers and Head Start preschool serves children from age three to school entry. The programs combine early learning with health and family services. In Finland, early childhood education and care can take place in centers or family daycare. A distinct pre-primary year generally begins at age six and uses play as part of its approach to learning. The labels cover different age groups and institutional arrangements in the two systems. [@acf-head-start-wave2; @finland-ecec-wave2; @finland-preprimary-wave2]
+In the United States, Early Head Start serves infants and toddlers and Head Start preschool serves children from age three to school entry. The programs combine early learning with health and family services. In Finland, early childhood education and care can take place in centers or family daycare. A distinct pre-primary year generally begins at age six and uses play as part of its approach to learning. The labels cover different age groups and institutional arrangements in the two systems. [@acf-head-start-wave2] [@finland-ecec-wave2] [@finland-preprimary-wave2]
 
 ## Reading participation figures
 

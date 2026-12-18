@@ -8,7 +8,7 @@ In Part I of John Bunyan's *The Pilgrim's Progress*, Christian learns of danger 
 
 ## Reading a recurring symbol
 
-In Chapter I of *The Great Gatsby*, Nick sees Gatsby stretch his arms toward a distant green light. The light marks a physical place and comes to suggest a longing directed across the water. Its recurrence matters, but readers can interpret that symbol without assigning every person and event in the novel a fixed counterpart. Allegorical reading gains force when a set of correspondences develops together rather than when an individual detail admits a figurative reading. [@gutenberg-gatsby-wave2; @ebsco-allegory-wave2]
+In Chapter I of *The Great Gatsby*, Nick sees Gatsby stretch his arms toward a distant green light. The light marks a physical place and comes to suggest a longing directed across the water. Its recurrence matters, but readers can interpret that symbol without assigning every person and event in the novel a fixed counterpart. Allegorical reading gains force when a set of correspondences develops together rather than when an individual detail admits a figurative reading. [@gutenberg-gatsby-wave2] [@ebsco-allegory-wave2]
 
 ## See also
 

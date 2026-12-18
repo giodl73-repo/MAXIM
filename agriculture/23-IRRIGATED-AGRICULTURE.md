@@ -8,7 +8,7 @@ FAO describes gravity systems in Pakistan that move water from a shared supply t
 
 ## From delivery to application
 
-Within a turn, a farmer decides which field or section to water and how to distribute the incoming flow. Crop stage, recent rainfall, and the amount the root zone can store affect which field needs water most. A crop can need water before its turn or need less than is available after rain. The delivery institution allocates access to the shared flow. Field application determines where the water goes and how much remains available to roots. [@fao-irrigation-constraints-wave2; @fao-pakistan-canal-turns-wave2]
+Within a turn, a farmer decides which field or section to water and how to distribute the incoming flow. Crop stage, recent rainfall, and the amount the root zone can store affect which field needs water most. A crop can need water before its turn or need less than is available after rain. The delivery institution allocates access to the shared flow. Field application determines where the water goes and how much remains available to roots. [@fao-irrigation-constraints-wave2] [@fao-pakistan-canal-turns-wave2]
 
 ## See also
 

@@ -4,9 +4,9 @@ The **Hebrew Bible**, known in Judaism as the **Tanakh**, comprises three divisi
 
 ## One book in two places
 
-In the *JPS Hebrew-English Tanakh*, Chronicles closes the Writings and the collection as a whole. Its closing account of Cyrus permitting the rebuilding of the Temple therefore also closes the volume. In the Protestant *ESV Global Study Bible*, 1–2 Chronicles follow Kings and precede Ezra among the historical books. In that sequence, the account of Cyrus leads into Ezra rather than ending the collection. [@jps-tanakh-guide-wave2; @esv-historical-books-wave2]
+In the *JPS Hebrew-English Tanakh*, Chronicles closes the Writings and the collection as a whole. Its closing account of Cyrus permitting the rebuilding of the Temple therefore also closes the volume. In the Protestant *ESV Global Study Bible*, 1–2 Chronicles follow Kings and precede Ezra among the historical books. In that sequence, the account of Cyrus leads into Ezra rather than ending the collection. [@jps-tanakh-guide-wave2] [@esv-historical-books-wave2]
 
-A table of contents can differ in order, in how books are counted, and in which works are included. Chronicles illustrates a difference in placement even though the text is present in both collections. The comparison applies to these editions, since other Christian traditions organize their Old Testaments differently and can include additional books. [@jps-tanakh-guide-wave2; @esv-historical-books-wave2]
+A table of contents can differ in order, in how books are counted, and in which works are included. Chronicles illustrates a difference in placement even though the text is present in both collections. The comparison applies to these editions, since other Christian traditions organize their Old Testaments differently and can include additional books. [@jps-tanakh-guide-wave2] [@esv-historical-books-wave2]
 
 ## See also
 

@@ -11,7 +11,7 @@ A pilgrimage circuit links several sacred destinations into a recognized itinera
 
 The sequence takes pilgrims across valleys instead of along one river from beginning to end. Reaching one shrine completes a visit. Following the circuit connects the four visits in a customary order. Mountain terrain and seasonal access shape how that order becomes a practical itinerary. [@uttarakhand-char-dham-wave2]
 
-The pan-Indian Char Dham grouping includes Badrinath with Dwarka, Puri, and Rameswaram. The shared name refers to a group of four sacred destinations in both cases, and Badrinath belongs to both. Which circuit a source means can be determined by the other three destinations it names. [@uttarakhand-char-dham-wave2; @incredible-india-badrinath-wave2]
+The pan-Indian Char Dham grouping includes Badrinath with Dwarka, Puri, and Rameswaram. The shared name refers to a group of four sacred destinations in both cases, and Badrinath belongs to both. Which circuit a source means can be determined by the other three destinations it names. [@uttarakhand-char-dham-wave2] [@incredible-india-badrinath-wave2]
 
 ## See also
 

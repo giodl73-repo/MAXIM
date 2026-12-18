@@ -1,6 +1,6 @@
 # Religious traditions of the Andes
 
-Religious traditions in the Andes take many forms. Two practices documented in Peru show how a place can organize recurring obligations among communities: pilgrimage to the sanctuary of the Lord of Qoyllurit’i in the Cusco region, and renewal of the Q’eswachaka bridge over the Apurímac River. [@unesco-qoylluriti-wave2; @unesco-qeswachaka-wave2]
+Religious traditions in the Andes take many forms. Two practices documented in Peru show how a place can organize recurring obligations among communities: pilgrimage to the sanctuary of the Lord of Qoyllurit’i in the Cusco region, and renewal of the Q’eswachaka bridge over the Apurímac River. [@unesco-qoylluriti-wave2] [@unesco-qeswachaka-wave2]
 
 ## Going to a sanctuary
 

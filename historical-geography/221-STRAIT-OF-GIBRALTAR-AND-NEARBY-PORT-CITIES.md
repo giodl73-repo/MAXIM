@@ -4,9 +4,9 @@ The **Strait of Gibraltar** links the Atlantic and Mediterranean between souther
 
 ## Three approaches
 
-On the north side, Algeciras lies inside the Bay of Algeciras west of the Rock of Gibraltar. The bay gives ships access to container terminals and ferry services. Gibraltar stands on the eastern side of the same bay, where port calls can include bunkering and ship services. On the southern side, Tanger Med occupies a site east of the city of Tangier. Its terminals handle transfers between ocean services and support ferry and freight links across the strait. [@esa-strait-gibraltar-wave2; @apba-port-services-wave2; @gibraltar-port-info-wave2; @tangermed-port-wave2]
+On the north side, Algeciras lies inside the Bay of Algeciras west of the Rock of Gibraltar. The bay gives ships access to container terminals and ferry services. Gibraltar stands on the eastern side of the same bay, where port calls can include bunkering and ship services. On the southern side, Tanger Med occupies a site east of the city of Tangier. Its terminals handle transfers between ocean services and support ferry and freight links across the strait. [@esa-strait-gibraltar-wave2] [@apba-port-services-wave2] [@gibraltar-port-info-wave2] [@tangermed-port-wave2]
 
-The satellite image helps locate each approach relative to the channel and the surrounding land. Port documentation establishes what ships and cargo can do after arriving. A short distance across the water can thus coexist with different land connections and markets. [@esa-strait-gibraltar-wave2; @apba-port-services-wave2; @tangermed-port-wave2]
+The satellite image helps locate each approach relative to the channel and the surrounding land. Port documentation establishes what ships and cargo can do after arriving. A short distance across the water can thus coexist with different land connections and markets. [@esa-strait-gibraltar-wave2] [@apba-port-services-wave2] [@tangermed-port-wave2]
 
 ## See also
 
