@@ -857,3 +857,5 @@ See also [Modern Egyptian drama and Tawfiq al-Hakim](MODERN-EGYPTIAN-DRAMA-AND-T
 See also [The historical novel](THE-HISTORICAL-NOVEL.md).
 
 See also [The French Enlightenment philosophical tale](THE-FRENCH-ENLIGHTENMENT-PHILOSOPHICAL-TALE.md).
+
+See also [Malhun poetry in Morocco](MALHUN-POETRY-IN-MOROCCO.md).
