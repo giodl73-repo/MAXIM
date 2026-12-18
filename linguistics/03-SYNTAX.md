@@ -505,3 +505,5 @@ Binding domains are defined technically (smallest full IP containing the NP and 
 Minimalism's copy theory, HPSG's movement-free constraint-based approach, LFG's f-structure factored out from c-structure — these make different empirical and formal commitments. "Movement" is a generative theory's tool, not a fact about language.
 
 See also [Basic word order](BASIC-WORD-ORDER.md).
+
+See also [Grammatical agreement](GRAMMATICAL-AGREEMENT.md).
