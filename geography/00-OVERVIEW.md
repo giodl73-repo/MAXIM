@@ -336,3 +336,5 @@ See also [The Melaka River and Port Settlement](16-THE-MELAKA-RIVER-AND-PORT-SET
 See also [Mapping wetlands](MAPPING-WETLANDS.md).
 
 See also [Savanna landscapes](SAVANNA-LANDSCAPES.md).
+
+See also [Mediterranean-climate regions](MEDITERRANEAN-CLIMATE-REGIONS.md).
