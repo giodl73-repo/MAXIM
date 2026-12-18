@@ -12,3 +12,5 @@ Rehearsal can test a staging choice from different seats and at full speaking pa
 
 - [Stagecraft](06-STAGECRAFT.md)
 - [Brecht’s 1949 Berlin staging of Mother Courage](BRECHTS-1949-BERLIN-STAGING-OF-MOTHER-COURAGE.md)
+
+See also [Theatre audiences](THEATRE-AUDIENCES.md).
