@@ -717,3 +717,7 @@ See also [Literary genres](LITERARY-GENRES.md).
 See also [Nineteenth-century American literature](NINETEENTH-CENTURY-AMERICAN-LITERATURE.md).
 
 See also [The classical Arabic ode](THE-CLASSICAL-ARABIC-ODE.md).
+
+See also [The Classic of Poetry](THE-CLASSIC-OF-POETRY.md).
+
+See also [Openings in epic poetry](OPENINGS-IN-EPIC-POETRY.md).
