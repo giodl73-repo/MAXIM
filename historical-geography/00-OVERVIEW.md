@@ -652,3 +652,5 @@ See also [The Korean peninsula in the twentieth century](THE-KOREAN-PENINSULA-IN
 See also [Interwar Europe](INTERWAR-EUROPE.md).
 
 See also [Australian federation](AUSTRALIAN-FEDERATION.md).
+
+See also [The capture of Rome and Italian unification](THE-CAPTURE-OF-ROME-AND-ITALIAN-UNIFICATION.md).

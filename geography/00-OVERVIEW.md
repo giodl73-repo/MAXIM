@@ -346,3 +346,5 @@ See also [Alpine passes and settlement at the Gotthard](ALPINE-PASSES-AND-SETTLE
 See also [The Khyber Pass and routes between valleys](THE-KHYBER-PASS-AND-ROUTES-BETWEEN-VALLEYS.md).
 
 See also [Political boundaries](POLITICAL-BOUNDARIES.md).
+
+See also [The Åland Islands and maritime boundaries](../historical-geography/THE-ALAND-ISLANDS-AND-MARITIME-BOUNDARIES.md).

@@ -53,3 +53,5 @@ See also [Caribbean plantation economies](23-CARIBBEAN-PLANTATION-ECONOMIES.md) 
 - Check regional evidence of implementation before interpreting national totals.
 
 See also [Mexico after the Revolution](MEXICO-AFTER-THE-REVOLUTION.md).
+
+See also [The 1910 Mexican census and regional population](THE-1910-MEXICAN-CENSUS-AND-REGIONAL-POPULATION.md).
