@@ -17,3 +17,5 @@ The Canadian Museum of History documents a distinct Indigenous response through 
 ## See also
 
 - [Historical geography overview](00-OVERVIEW.md)
+
+See also [Indigenous sovereignty and treaties in Canada](INDIGENOUS-SOVEREIGNTY-AND-TREATIES-IN-CANADA.md).
