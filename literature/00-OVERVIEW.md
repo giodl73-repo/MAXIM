@@ -835,3 +835,5 @@ See also [Domestic space in Mahfouz’s Palace Walk](239-DOMESTIC-SPACE-IN-MAHFO
 See also [Western Armenian memoir and Zabel Yessayan](WESTERN-ARMENIAN-MEMOIR-AND-ZABEL-YESSAYAN.md).
 
 See also [Premchand and the modern Hindi novel](PREMCHAND-AND-THE-MODERN-HINDI-NOVEL.md).
+
+See also [Recognition and endings in dramatic comedy](RECOGNITION-AND-ENDINGS-IN-DRAMATIC-COMEDY.md).
