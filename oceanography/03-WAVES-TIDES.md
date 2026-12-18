@@ -432,3 +432,5 @@ PRACTICAL ENGINEERING IMPACT:
 ```
 
 The NLS framework connecting ocean rogue waves to fiber-optic solitons (same governing PDE, different physical medium) is active cross-disciplinary research.
+
+See also [Tidal datums](TIDAL-DATUMS.md).

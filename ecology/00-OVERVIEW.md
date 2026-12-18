@@ -174,3 +174,5 @@ See also [Ecological Edges and Habitat Boundaries](12-ECOLOGICAL-EDGES-AND-HABIT
 See also [Ecological niches](13-ECOLOGICAL-NICHES.md).
 
 See also [Species turnover on mangrove islands](SPECIES-TURNOVER-ON-MANGROVE-ISLANDS.md).
+
+See also [Biodiversity](BIODIVERSITY.md).
