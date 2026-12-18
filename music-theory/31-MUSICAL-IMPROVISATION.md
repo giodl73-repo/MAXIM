@@ -14,3 +14,5 @@ In Arabic *taqsim*, an instrumentalist can improvise within a maqam. The framewo
 
 - [14 — Arab Maqam in Performance](14-ARAB-MAQAM-PERFORMANCE.md)
 - [20th Century Music & Jazz Theory](09-20TH-CENTURY-JAZZ.md)
+
+See also [Jazz jam sessions](JAZZ-JAM-SESSIONS.md).
