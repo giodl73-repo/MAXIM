@@ -891,3 +891,7 @@ See also [Modern Nepali literature](MODERN-NEPALI-LITERATURE.md).
 See also [Modern Polish literature](MODERN-POLISH-LITERATURE.md).
 
 See also [Australian literature](AUSTRALIAN-LITERATURE.md).
+
+See also [Literatures of the Nordic countries](LITERATURES-OF-THE-NORDIC-COUNTRIES.md).
+
+See also [New Zealand literature](NEW-ZEALAND-LITERATURE.md).

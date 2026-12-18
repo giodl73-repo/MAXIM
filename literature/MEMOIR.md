@@ -12,3 +12,5 @@ Memoirs can bring memories into contact with letters, records, or other people's
 
 - [Autobiography](AUTOBIOGRAPHY.md)
 - [Western Armenian memoir and Zabel Yesayan](WESTERN-ARMENIAN-MEMOIR-AND-ZABEL-YESSAYAN.md)
+
+See also [Travel literature](TRAVEL-LITERATURE.md).
