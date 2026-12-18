@@ -41,3 +41,7 @@ See also [Yorùbá praise poetry and the oríkì](36-YORUBA-ORIKI-PRAISE-POETRY.
 - Identify the edition, performer, or occasion.
 - Mark words or structures repeated in the source language.
 - Connect an interpretation of the public address to the specific performance evidence.
+
+## Related Literary Traditions
+
+- [The Izibongo of Isaiah Shembe](IZIBONGO-OF-ISAIAH-SHEMBE.md)

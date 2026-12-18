@@ -11,3 +11,7 @@ The law also requires covered agencies to develop implementation plans. A plan i
 ## See also
 
 - [Translation and Interpretation in School–Family Communication](../education/17-FAMILY-LANGUAGE-ACCESS.md)
+
+## Related Public Life Entry
+
+- [Language Mediation in Local Public Institutions](LANGUAGE-MEDIATION-IN-LOCAL-PUBLIC-INSTITUTIONS.md)

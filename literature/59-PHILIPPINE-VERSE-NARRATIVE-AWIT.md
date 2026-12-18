@@ -41,3 +41,7 @@ See also [Burmese court poetry and modern fiction](58-BURMESE-COURT-POETRY-MODER
 [Reading Noli Me Tangere](60-READING-NOLI-ME-TANGERE.md) examines the opening gathering in Rizal's Spanish-language novel.
 
 See also [Philippine literature in English](PHILIPPINE-LITERATURE-IN-ENGLISH.md).
+
+## Related Literary Traditions
+
+- [Florante at Laura and the Tagalog Awit](FLORANTE-AT-LAURA-AND-TAGALOG-VERSE.md)

@@ -14,3 +14,7 @@ In varieties of English that allow “the committee are divided,” the noun has
 
 - [Syntax](03-SYNTAX.md)
 - [Morphology](02-MORPHOLOGY.md)
+
+## Related Grammar Entry
+
+- [Grammatical Gender and Noun Classes](GRAMMATICAL-GENDER-AND-NOUN-CLASSES.md)

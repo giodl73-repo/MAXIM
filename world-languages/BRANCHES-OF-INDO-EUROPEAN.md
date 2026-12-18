@@ -26,3 +26,14 @@ The University of Texas Indo-European lexicon lists Ancient Greek *treîs*, Old 
 ## See also
 
 - [Historical linguistics](../linguistics/06-HISTORICAL-LINGUISTICS.md)
+
+## Related Indo-European Branches
+
+- [Iranian Languages](IRANIAN-LANGUAGES.md)
+- [Indo-Aryan Languages](INDO-ARYAN-LANGUAGES.md)
+- [Armenian Language and Its Varieties](ARMENIAN-LANGUAGE-AND-ITS-VARIETIES.md)
+- [Albanian Language and Its Varieties](ALBANIAN-LANGUAGE-AND-ITS-VARIETIES.md)
+- [Baltic Languages](BALTIC-LANGUAGES.md)
+- [East Slavic Languages](EAST-SLAVIC-LANGUAGES.md)
+- [West Slavic Languages](WEST-SLAVIC-LANGUAGES.md)
+- [South Slavic Languages](SOUTH-SLAVIC-LANGUAGES.md)

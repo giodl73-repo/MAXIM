@@ -490,3 +490,7 @@ In French, syllabic count is what matters — stress is not phonemically distinc
 
 **The volta is not always at the same line**
 In a Petrarchan sonnet, the volta (turn) typically falls between the octave and sestet (after line 8). But in practice, Petrarch himself moves the volta around. The "turn" is a cognitive or rhetorical shift — from problem to resolution, from thesis to antithesis, from description to reflection. Where it falls depends on the poem's logic, not a rule.
+
+## Related Poetry Coverage
+
+- [Poetry in Oral Performance](POETRY-IN-ORAL-PERFORMANCE.md)

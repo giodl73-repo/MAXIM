@@ -358,3 +358,10 @@ See also [Descriptive metadata](DESCRIPTIVE-METADATA.md).
 - [Patient Record Linkage in Health Statistics](PATIENT-RECORD-LINKAGE-IN-HEALTH-STATISTICS.md)
 - [Evidence Synthesis Clearinghouses](EVIDENCE-SYNTHESIS-CLEARINGHOUSES.md)
 - [Hospital Libraries and Clinical Information Services](HOSPITAL-LIBRARIES-AND-CLINICAL-INFORMATION-SERVICES.md)
+
+## Multilingual Cataloguing
+
+- [Language Codes in Library Catalogues](LANGUAGE-CODES-IN-LIBRARY-CATALOGUES.md)
+- [Cataloguing Multilingual Editions](CATALOGUING-MULTILINGUAL-EDITIONS.md)
+- [Parallel Text Collections](PARALLEL-TEXT-COLLECTIONS.md)
+- [Cataloguing Oral Literature Recordings](CATALOGUING-ORAL-LITERATURE-RECORDINGS.md)

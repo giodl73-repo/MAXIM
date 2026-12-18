@@ -509,3 +509,14 @@ See also [Basic word order](BASIC-WORD-ORDER.md).
 See also [Grammatical agreement](GRAMMATICAL-AGREEMENT.md).
 
 See also [Grammatical mood](GRAMMATICAL-MOOD.md).
+
+## Related Grammar Entry
+
+- [Possession in Grammar](POSSESSION-IN-GRAMMAR.md)
+- [Question Formation](QUESTION-FORMATION.md)
+- [Negation Across Languages](NEGATION-ACROSS-LANGUAGES.md)
+- [Tense and Time Reference](TENSE-AND-TIME-REFERENCE.md)
+
+## Related Linguistic Methods
+
+- [Acceptability Judgments](ACCEPTABILITY-JUDGMENTS.md)

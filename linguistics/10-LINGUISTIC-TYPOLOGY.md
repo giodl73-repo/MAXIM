@@ -73,3 +73,7 @@ See also [Nominal Classifiers and Agreement](NOMINAL-CLASSIFIERS-AND-AGREEMENT.m
 See also [Relativization and the Accessibility Hierarchy](RELATIVIZATION-AND-THE-ACCESSIBILITY-HIERARCHY.md).
 
 See also [Inclusive and Exclusive Pronouns](INCLUSIVE-AND-EXCLUSIVE-PRONOUNS.md).
+
+## Related Entry
+
+- [Numeral Systems in Languages](NUMERAL-SYSTEMS-IN-LANGUAGES.md)

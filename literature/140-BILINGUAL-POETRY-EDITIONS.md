@@ -11,3 +11,7 @@ Introductions and notes can explain whether the translation aims at sense, verse
 ## See also
 
 - [Literature](00-OVERVIEW.md)
+
+## Related Literary Forms
+
+- [Facing-Page Editions of Classical Literature](FACING-PAGE-EDITIONS-OF-CLASSICAL-LITERATURE.md)

@@ -40,3 +40,7 @@ Rustaveli writes in *shairi*, alternating rhythmic variants within the verse tra
 
 - [Epic and Lyric](02-EPIC-AND-LYRIC.md) introduces techniques for reading long verse narratives.
 - [Georgian Script and Verb Agreement](../world-languages/33-GEORGIAN-SCRIPT-VERB-AGREEMENT.md) introduces the language used in the parallel text.
+
+## Related Literary Traditions
+
+- [Rustaveli’s Epic in Manuscript and Print](RUSTAVELIS-EPIC-IN-MANUSCRIPT-AND-PRINT.md)

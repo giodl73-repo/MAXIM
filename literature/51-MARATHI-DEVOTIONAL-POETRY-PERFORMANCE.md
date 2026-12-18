@@ -36,3 +36,7 @@ The Vārkarī pilgrimage includes a procession associated with Tukārām that tr
 When discussing a recorded performance, identify the performer, occasion, and point where the verse begins. This allows readers to distinguish the verse from spoken material and other songs around it. [@r3SchultzKirtan]
 
 See also [Kannada vachana literature](50-KANNADA-VACHANA-LITERATURE.md).
+
+## Related Literary Traditions
+
+- [Marathi Dalit Autobiography](MARATHI-DALIT-AUTOBIOGRAPHY.md)

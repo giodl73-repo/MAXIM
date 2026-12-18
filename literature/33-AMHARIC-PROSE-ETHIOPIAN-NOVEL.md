@@ -53,3 +53,7 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 - Use publication or broadcast evidence to describe reception.
 
 See also [Geʿez Royal Chronicles](GEEZ-ROYAL-CHRONICLES.md).
+
+## Related Literary Traditions
+
+- [Wax and Gold in Amharic Poetry](WAX-AND-GOLD-IN-AMHARIC-POETRY.md)

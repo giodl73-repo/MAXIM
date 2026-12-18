@@ -14,3 +14,7 @@ A single resemblance might result from inheritance or independent change. An are
 
 - [Historical Linguistics — Language Change](06-HISTORICAL-LINGUISTICS.md)
 - [11 — Language Contact](11-LANGUAGE-CONTACT.md)
+
+## Related Linguistic Methods
+
+- [Language Geography and Dialect Maps](LANGUAGE-GEOGRAPHY-AND-DIALECT-MAPS.md)

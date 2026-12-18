@@ -11,3 +11,7 @@ A transcription can support close reading, but the performance can carry informa
 ## See also
 
 - [Somali poetic chains](34-SOMALI-POETIC-CHAINS.md)
+
+## Related Poetry Coverage
+
+- [Alliteration and Metre in Somali Poetry](ALLITERATION-AND-METRE-IN-SOMALI-POETRY.md)

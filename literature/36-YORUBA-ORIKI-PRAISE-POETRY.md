@@ -46,3 +46,7 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 - Identify the form of address and the subject.
 - Locate the story that explains a compact allusion.
 - Record the particular performance or edition before generalizing about the tradition.
+
+## Related Literary Traditions
+
+- [Fagunwa and the Yoruba Novel](FAGUNWA-AND-THE-YORUBA-NOVEL.md)

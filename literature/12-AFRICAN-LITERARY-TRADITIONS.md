@@ -110,3 +110,7 @@ See also [Ghanaian literature and independence](GHANAIAN-LITERATURE-AND-INDEPEND
 See also [African historical novels](AFRICAN-HISTORICAL-NOVELS.md).
 
 See also [A market scene in Buchi Emecheta’s The Joys of Motherhood](A-MARKET-SCENE-IN-THE-JOYS-OF-MOTHERHOOD.md).
+
+## Related Literary Traditions
+
+- [Oromo Geerarsaa](OROMO-GEERARSAA.md)

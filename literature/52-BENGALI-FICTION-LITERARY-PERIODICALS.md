@@ -38,3 +38,7 @@ Keep issue date and page separate from book chapter and page when citing passage
 See also [serialized fiction and periodicals](27-SERIALIZED-FICTION-PERIODICALS.md).
 
 [Nepali poetry and print institutions](53-NEPALI-POETRY-PRINT-INSTITUTIONS.md) examines how journals and books preserve different evidence about the circulation of Nepali verse.
+
+## Related Literary Traditions
+
+- [Bengali Literary Traditions](BENGALI-LITERARY-TRADITIONS.md)

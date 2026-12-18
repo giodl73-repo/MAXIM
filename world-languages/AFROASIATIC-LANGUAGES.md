@@ -13,3 +13,9 @@ The membership of Semitic, Chadic, Berber, Cushitic, and Egyptian is widely reco
 ## See also
 
 - [Language relatedness](../linguistics/35-LANGUAGE-RELATEDNESS.md)
+
+## Related Language Coverage
+
+- [Chadic Languages](CHADIC-LANGUAGES.md)
+- [Cushitic Languages](CUSHITIC-LANGUAGES.md)
+- [Omotic Languages and Classification](OMOTIC-LANGUAGES-AND-CLASSIFICATION.md)

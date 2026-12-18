@@ -35,3 +35,7 @@ Name the telling and medium when comparing an episode. A difference between two 
 See also [Thai literary traditions and the Ramakien](55-THAI-LITERARY-TRADITIONS-RAMAKIEN.md).
 
 [Reading the Ramayana across two versions](61-READING-RAMAYANA-ACROSS-TWO-VERSIONS.md) compares the discovery of Sītā in two tellings.
+
+## Related Literary Traditions
+
+- [Tum Teav in Khmer Literature](TUM-TEAV-IN-KHMER-LITERATURE.md)

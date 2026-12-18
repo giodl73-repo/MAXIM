@@ -37,3 +37,7 @@ See also [the Chao Phraya Delta and early Bangkok](../historical-geography/65-CH
 [Khmer literary traditions and the Reamker](57-KHMER-LITERARY-TRADITIONS-REAMKER.md) follows a separate telling of the Rama story into Khmer narrative and performance.
 
 See also [Modern Thai fiction](MODERN-THAI-FICTION.md).
+
+## Related Literary Traditions
+
+- [Sunthorn Phu and Thai Narrative Verse](SUNTHORN-PHU-AND-THAI-NARRATIVE-VERSE.md)

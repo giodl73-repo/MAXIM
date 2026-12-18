@@ -14,3 +14,7 @@ The concentration of early branches in Taiwan matters because a region can prese
 
 - [World languages](00-OVERVIEW.md)
 - [Malagasy dialects and historical connections](47-MALAGASY-DIALECTS-HISTORICAL-CONNECTIONS.md)
+
+## Related Language Coverage
+
+- [Papuan Languages](PAPUAN-LANGUAGES.md)

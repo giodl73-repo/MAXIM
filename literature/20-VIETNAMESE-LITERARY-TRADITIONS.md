@@ -51,3 +51,7 @@ See also [translation](08-TRANSLATION.md).
 - Identify the language, script, and edition separately.
 - Read for line length and rhyme before comparing translations.
 - Look for how a new medium changes pacing, address, or circulation.
+
+## Related Literary Traditions
+
+- [Vietnamese Poetry in chữ Nôm](VIETNAMESE-POETRY-IN-CHU-NOM.md)

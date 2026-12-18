@@ -40,3 +40,7 @@ A production note and a later owner’s note can sit on the same pages while rec
 
 - [Armenian Diaspora Settlements and Merchant Colonies](../historical-geography/75-ARMENIAN-DIASPORA-MERCHANT-COLONIES.md) traces the networks around New Julfa.
 - [Tibetan Life Writing and the Namthar](64-TIBETAN-LIFE-WRITING-NAMTHAR.md) follows another literary tradition through physical books.
+
+## Related Literary Traditions
+
+- [Early Armenian Translation](EARLY-ARMENIAN-TRANSLATION.md)

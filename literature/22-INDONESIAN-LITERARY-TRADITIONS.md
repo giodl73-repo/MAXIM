@@ -54,3 +54,7 @@ See also [world literature](06-WORLD-LITERATURE.md).
 See also [Indonesian fiction after independence](INDONESIAN-FICTION-AFTER-INDEPENDENCE.md).
 
 See also [Household space in Pramoedya’s This Earth of Mankind](HOUSEHOLD-SPACE-IN-THIS-EARTH-OF-MANKIND.md).
+
+## Related Literary Traditions
+
+- [Balai Pustaka in Indonesian Literature](BALAI-PUSTAKA-IN-INDONESIAN-LITERATURE.md)

@@ -12,3 +12,8 @@ A writing system or a shared trait such as tone can help describe an individual 
 
 - [Standard Chinese and regional varieties](135-STANDARD-CHINESE-AND-REGIONAL-VARIETIES.md)
 - [Historical linguistics](../linguistics/06-HISTORICAL-LINGUISTICS.md)
+
+## Related Asian Language Coverage
+
+- [Tibetic Languages](TIBETIC-LANGUAGES.md)
+- [Classical Chinese as a Written Language](CLASSICAL-CHINESE-AS-A-WRITTEN-LANGUAGE.md)
