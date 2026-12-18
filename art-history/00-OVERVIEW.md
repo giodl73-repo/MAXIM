@@ -490,3 +490,5 @@ See also [Landscape painting](LANDSCAPE-PAINTING.md).
 See also [Portraiture](PORTRAITURE.md).
 
 See also [The Dutch painting market in the seventeenth century](THE-DUTCH-PAINTING-MARKET-IN-THE-SEVENTEENTH-CENTURY.md).
+
+See also [History painting](HISTORY-PAINTING.md).

@@ -411,3 +411,5 @@ See also [Hearing and notating syncopation](HEARING-AND-NOTATING-SYNCOPATION.md)
 See also [Harmonic function in tonal music](HARMONIC-FUNCTION-IN-TONAL-MUSIC.md).
 
 See also [Imitative counterpoint](IMITATIVE-COUNTERPOINT.md).
+
+See also [The recurring theme in Berlioz's Symphonie fantastique](THE-RECURRING-THEME-IN-BERLIOZS-SYMPHONIE-FANTASTIQUE.md).
