@@ -37,3 +37,7 @@ The 1992 title pairs *Tataypýpe* with *Junto al fuego*, which places the reader
 
 - [Quechua Poetry and Bilingual Editions](77-QUECHUA-POETRY-BILINGUAL-EDITIONS.md)
 - [Guaraní Bilingualism in Paraguay](../world-languages/62-GUARANI-BILINGUALISM-PARAGUAY.md)
+
+## Related Literary Traditions
+
+- [Susy Delgado and Roa Bastos in Guaraní](SUSY-DELGADO-AND-ROA-BASTOS-IN-GUARANI.md)

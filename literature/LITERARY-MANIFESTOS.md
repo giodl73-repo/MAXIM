@@ -11,3 +11,7 @@ A reading can ask how the manifesto constructs a collective identity, which prac
 ## See also
 
 - [Literary imagism](LITERARY-IMAGISM.md)
+
+## Related Literary History
+
+- [Marinetti’s Technical Manifesto of Futurist Literature](MARINETTIS-TECHNICAL-MANIFESTO-OF-FUTURIST-LITERATURE.md)

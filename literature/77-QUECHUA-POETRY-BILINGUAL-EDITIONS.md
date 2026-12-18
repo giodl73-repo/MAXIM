@@ -36,3 +36,7 @@ In the national library’s record of Arguedas’s poem, the two titles name Tú
 
 - [Canon and Institutions](09-CANON-INSTITUTIONS.md)
 - [Guaraní Poetry and Bilingual Publication](79-GUARANI-POETRY-BILINGUAL-PUBLICATION.md)
+
+## Related Literary Traditions
+
+- [Ollantay and Quechua Drama](OLLANTAY-AND-QUECHUA-DRAMA.md)

@@ -523,3 +523,8 @@ The "no exceptions" claim is too strong — analogy, dialect mixture, and borrow
 ## Further reading in MAXIM
 
 - [Finnish and Estonian in Comparative Grammar](../world-languages/28-FINNISH-ESTONIAN-COMPARATIVE-GRAMMAR.md)
+
+## Related Linguistic Methods
+
+- [Lexicostatistics and Its Limits](LEXICOSTATISTICS-AND-ITS-LIMITS.md)
+- [Historical Syntax and Textual Evidence](HISTORICAL-SYNTAX-AND-TEXTUAL-EVIDENCE.md)

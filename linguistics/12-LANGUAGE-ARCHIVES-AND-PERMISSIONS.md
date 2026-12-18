@@ -25,3 +25,8 @@ Local Contexts’ Traditional Knowledge Labels let communities express provenanc
 Capture the collection and item identifiers, the names or community attribution shown on the record, and the access or reuse terms relevant to what you are doing. If a file is unavailable to you, cite the public description for what it establishes and seek permission before treating the recording’s contents as evidence. This preserves the distinction between knowing that an item exists and having examined it. [@r35Elar] [@r35Tk]
 
 See also [language contact](11-LANGUAGE-CONTACT.md) and [community archive finding aids](../library-information-science/15-FINDING-AIDS-COMMUNITY-ARCHIVES.md).
+
+## Related Linguistic Methods
+
+- [Field Elicitation in Linguistics](FIELD-ELICITATION-IN-LINGUISTICS.md)
+- [Language Documentation and Description](LANGUAGE-DOCUMENTATION-AND-DESCRIPTION.md)

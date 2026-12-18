@@ -745,3 +745,14 @@ See also [Vietnamese Literary Traditions](20-VIETNAMESE-LITERARY-TRADITIONS.md).
 See also [Indonesian Literary Traditions](22-INDONESIAN-LITERARY-TRADITIONS.md).
 
 [Reading The Pillow Book as a List and a Scene](84-READING-PILLOW-BOOK-LIST-SCENE.md) compares two of Sei Shōnagon’s forms for observing court life.
+
+## Related Literary Traditions
+
+- [Tibetan Literary Traditions](TIBETAN-LITERARY-TRADITIONS.md)
+- [Mongolian Literary Traditions](MONGOLIAN-LITERARY-TRADITIONS.md)
+- [Javanese Literary Traditions](JAVANESE-LITERARY-TRADITIONS.md)
+- [Syriac Literary Traditions](SYRIAC-LITERARY-TRADITIONS.md)
+- [Classical Pashto Poetry](CLASSICAL-PASHTO-POETRY.md)
+- [Latvian Dainas and the Folksong Cabinet](LATVIAN-DAINAS-AND-THE-FOLKSONG-CABINET.md)
+- [Hawaiian Storytelling in Newspapers](HAWAIIAN-STORYTELLING-IN-NEWSPAPERS.md)
+- [Albert Wendt’s Leaves of the Banyan Tree](WENDTS-LEAVES-OF-THE-BANYAN-TREE.md)

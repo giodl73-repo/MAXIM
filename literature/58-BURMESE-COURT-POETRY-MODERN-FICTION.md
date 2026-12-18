@@ -38,3 +38,7 @@ See also [Lao literary traditions and palm-leaf transmission](56-LAO-PALM-LEAF-L
 [Philippine verse narrative and the awit](59-PHILIPPINE-VERSE-NARRATIVE-AWIT.md) uses a Tagalog literary work to show how meter and narrative sequence interact.
 
 See also [Modern Burmese short fiction](MODERN-BURMESE-SHORT-FICTION.md).
+
+## Related Literary Traditions
+
+- [Burmese Pyo Poetry](BURMESE-PYO-POETRY.md)

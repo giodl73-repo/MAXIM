@@ -11,3 +11,7 @@ The work and the individual manuscript are related objects of study. A printed e
 ## See also
 
 - [literature](00-OVERVIEW.md)
+
+## Related Literary Traditions
+
+- [Malay Pantun](MALAY-PANTUN.md)

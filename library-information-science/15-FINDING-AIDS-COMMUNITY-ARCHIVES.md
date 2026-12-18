@@ -43,3 +43,7 @@ See also [Community Archive Accession Agreements](21-COMMUNITY-ARCHIVE-ACCESSION
 See also [Archival Authority Records for Creators](ARCHIVAL-CREATOR-AUTHORITY-RECORDS.md).
 
 See also [Archival Component Levels in EAD](ARCHIVAL-COMPONENT-LEVELS-IN-EAD.md).
+
+## Related Finding Aids
+
+- [Literary Manuscript Finding Aids](LITERARY-MANUSCRIPT-FINDING-AIDS.md)

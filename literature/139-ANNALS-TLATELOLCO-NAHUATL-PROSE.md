@@ -11,3 +11,7 @@ The conventional title covers a collection of material with different characteri
 ## See also
 
 - [literature](00-OVERVIEW.md)
+
+## Related Literary Traditions
+
+- [Nahuatl and Spanish in the Florentine Codex](NAHUATL-AND-SPANISH-IN-THE-FLORENTINE-CODEX.md)

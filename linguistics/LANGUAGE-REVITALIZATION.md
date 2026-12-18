@@ -12,3 +12,7 @@ The presence of a programme, the number of learners it reaches, and the settings
 
 - [Language shift](LANGUAGE-SHIFT.md)
 - [Hawaiian orthography and revitalization institutions](../world-languages/61-HAWAIIAN-ORTHOGRAPHY-REVITALIZATION-INSTITUTIONS.md)
+
+## Related Public Life Entry
+
+- [Community Publishing in Minority Languages](COMMUNITY-PUBLISHING-IN-MINORITY-LANGUAGES.md)

@@ -43,3 +43,7 @@ See also [African literary traditions](12-AFRICAN-LITERARY-TRADITIONS.md).
 See also [Léopold Sédar Senghor and Poetic Address](LEOPOLD-SEDAR-SENGHOR-AND-POETIC-ADDRESS.md).
 
 See also [Senegalese fiction in French](SENEGALESE-FICTION-IN-FRENCH.md).
+
+## Related Literary Traditions
+
+- [Buur Tilleen and the Wolof Novel](BUUR-TILLEEN-AND-THE-WOLOF-NOVEL.md)

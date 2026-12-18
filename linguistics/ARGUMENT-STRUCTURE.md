@@ -13,3 +13,9 @@ The World Atlas of Language Structures compares how a language marks the two obj
 ## See also
 
 - [Syntax](03-SYNTAX.md)
+
+## Related Grammar Entries
+
+- [Causative Constructions](CAUSATIVE-CONSTRUCTIONS.md)
+- [Applicative Constructions](APPLICATIVE-CONSTRUCTIONS.md)
+- [Passive and Antipassive Constructions](PASSIVE-AND-ANTIPASSIVE-CONSTRUCTIONS.md)

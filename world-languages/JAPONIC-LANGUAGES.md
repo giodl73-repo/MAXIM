@@ -13,3 +13,7 @@ Ryukyuan varieties have often been called dialects of Japanese. In historical cl
 ## See also
 
 - [Japanese](10-JAPANESE.md)
+
+## Related Japonic Coverage
+
+- [Ryukyuan Languages](RYUKYUAN-LANGUAGES.md)

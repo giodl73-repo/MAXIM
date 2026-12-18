@@ -41,3 +41,7 @@ See also [Nepali poetry and print institutions](53-NEPALI-POETRY-PRINT-INSTITUTI
 [Lao literary traditions and palm-leaf transmission](56-LAO-PALM-LEAF-LITERARY-TRANSMISSION.md) examines how catalogue records identify individual manuscript copies.
 
 [Sinhala diglossia and written conventions](../world-languages/52-SINHALA-DIGLOSSIA-WRITTEN-CONVENTIONS.md) explains how formal prose and everyday speech differ.
+
+## Related Literary Traditions
+
+- [Gamperaliya and Sinhala Realism](GAMPERALIYA-AND-SINHALA-REALISM.md)

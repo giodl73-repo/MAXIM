@@ -516,3 +516,10 @@ English -er: comparative (big-ger), agentive (teach-er), instrumental (open-er),
 See also [Derivation](DERIVATION.md).
 
 See also [Grammatical aspect](GRAMMATICAL-ASPECT.md).
+
+## Related Grammar Entry
+
+- [Grammatical Case](GRAMMATICAL-CASE.md)
+- [Clitics and Grammatical Words](CLITICS-AND-GRAMMATICAL-WORDS.md)
+- [Compounding in Word Formation](COMPOUNDING-IN-WORD-FORMATION.md)
+- [Inflectional Paradigms](INFLECTIONAL-PARADIGMS.md)

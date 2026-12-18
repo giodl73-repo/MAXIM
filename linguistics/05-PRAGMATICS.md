@@ -439,3 +439,7 @@ Tense is deictic (relative to utterance time). Demonstratives are deictic. Many 
 See also [Information structure](INFORMATION-STRUCTURE.md).
 
 See also [Conversational repair](CONVERSATIONAL-REPAIR.md).
+
+## Related Entry
+
+- [Demonstratives and Spatial Reference](DEMONSTRATIVES-AND-SPATIAL-REFERENCE.md)
