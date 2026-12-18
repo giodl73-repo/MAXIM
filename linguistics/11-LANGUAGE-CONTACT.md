@@ -65,3 +65,5 @@ See also [Code-Switching and Conversational Footing](16-CODE-SWITCHING-CONVERSAT
 See also [Receptive multilingualism](RECEPTIVE-MULTILINGUALISM.md).
 
 See also [Language shift](LANGUAGE-SHIFT.md).
+
+See also [Language policy](LANGUAGE-POLICY.md).
