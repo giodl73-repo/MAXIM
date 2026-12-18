@@ -753,3 +753,7 @@ See also [The early Arabic novel in Egypt](THE-EARLY-ARABIC-NOVEL-IN-EGYPT.md).
 See also [Tang regulated verse](TANG-REGULATED-VERSE.md).
 
 See also [Gothic fiction](GOTHIC-FICTION.md).
+
+See also [The Latin American Boom](THE-LATIN-AMERICAN-BOOM.md).
+
+See also [Philosophical storytelling in al-Andalus](PHILOSOPHICAL-STORYTELLING-IN-AL-ANDALUS.md).
