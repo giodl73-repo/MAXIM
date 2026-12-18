@@ -741,3 +741,7 @@ See also [Elegy](ELEGY.md).
 See also [Working-class Montreal in French Canadian literature](WORKING-CLASS-MONTREAL-IN-FRENCH-CANADIAN-LITERATURE.md).
 
 See also [The Persian ghazal](THE-PERSIAN-GHAZAL.md).
+
+See also [Literary life at the Heian court](LITERARY-LIFE-AT-THE-HEIAN-COURT.md).
+
+See also [Ode](ODE.md).
