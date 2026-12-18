@@ -262,3 +262,5 @@ See also [Wage determination](WAGE-DETERMINATION.md).
 See also [Measuring economic growth](MEASURING-ECONOMIC-GROWTH.md).
 
 See also [Industrial relations](INDUSTRIAL-RELATIONS.md).
+
+See also [Income inequality](INCOME-INEQUALITY.md).

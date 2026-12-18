@@ -391,3 +391,5 @@ LESSON: Human development does not require high income first.
 **The capabilities list debate is real**: Sen's refusal to give a fixed list is a principled philosophical position — capabilities should be identified through democratic deliberation, not expert imposition. Nussbaum's list is for adjudicating constitutional rights claims. The two uses don't conflict; they operate in different domains.
 
 **Kerala's "paradox" is partly explained**: Kerala's low income despite high human development has three components: (1) Indian GDP underestimates informal economy; (2) Gulf remittances are large and go directly to households; (3) public provision of health/education substitutes for private expenditure — the "income" needed for wellbeing is lower when public goods are provided.
+
+See also [Poverty lines](POVERTY-LINES.md).

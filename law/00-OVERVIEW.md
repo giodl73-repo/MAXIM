@@ -371,3 +371,7 @@ See also [The Canadian Charter’s notwithstanding clause](23-CANADIAN-CHARTER-N
 See also [Public law](PUBLIC-LAW.md).
 
 See also [Private law](PRIVATE-LAW.md).
+
+See also [Overruling and distinguishing precedent](OVERRULING-AND-DISTINGUISHING-PRECEDENT.md).
+
+See also [Civil codes and legal codification](CIVIL-CODES-AND-LEGAL-CODIFICATION.md).
