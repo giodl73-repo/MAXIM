@@ -281,3 +281,7 @@ See also [Noncredit workforce education at community colleges](36-NONCREDIT-WORK
 See also [Apprenticeship agreements](32-APPRENTICESHIP-AGREEMENTS.md).
 
 See also [Vocational education](38-VOCATIONAL-EDUCATION.md).
+
+See also [Adult education](39-ADULT-EDUCATION.md).
+
+See also [Early childhood education](40-EARLY-CHILDHOOD-EDUCATION.md).

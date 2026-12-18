@@ -242,3 +242,5 @@ See also [Market concentration](37-MARKET-CONCENTRATION.md).
 See also [Comparative advantage](42-COMPARATIVE-ADVANTAGE.md).
 
 See also [Market equilibrium](43-MARKET-EQUILIBRIUM.md).
+
+See also [Price elasticity](44-PRICE-ELASTICITY.md).

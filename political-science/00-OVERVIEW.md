@@ -340,3 +340,5 @@ See also [Separation of powers](20-SEPARATION-OF-POWERS.md).
 See also [Presidential government](19-PRESIDENTIAL-GOVERNMENT.md).
 
 See also [Constitutional conventions](22-CONSTITUTIONAL-CONVENTIONS.md).
+
+See also [Citizenship](23-CITIZENSHIP.md).
