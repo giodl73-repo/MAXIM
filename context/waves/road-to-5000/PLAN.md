@@ -107,3 +107,7 @@ The [preliminary review](BATCH-03-PRELIMINARY-REVIEW.tsv) records the current re
 The [production workflow](https://github.com/giodl73-repo/MAXIM/actions/runs/50219541710) built and deployed source commit `c47dc46f3c566a722f2af13c29d1338fba8790c4`. The rendered audit found 4,400 articles with inline citations and bibliography entries. Comparing the audited route sets against the 4,200 release yielded 200 additions and no removals.
 
 The public build manifest matches the deployed source commit. The live catalog directory, Explore index, and MkDocs search index each contain exactly the 4,400 article routes in the production audit. The 4,600 commissioning review can proceed against this verified baseline.
+
+## Commission the 4,600 release
+
+The [commissioning roster](BATCH-03-COMMISSIONING.tsv) records the 200 entries to draft against the verified 4,400 release. The preliminary review preserves the scope and overlap decisions that led to this roster. Supporting evidence remains a drafting requirement wherever the scope calls for a second source or a primary example. Review the drafted entries for claim support, reproducible examples, and inbound links before release.
