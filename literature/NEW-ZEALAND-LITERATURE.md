@@ -12,3 +12,5 @@ A history focused on English-language novels or stories reaches only some of the
 
 - [Te Rangikāheke in Māori narrative editions](TE-RANGIKAHEKE-IN-MAORI-NARRATIVE-EDITIONS.md)
 - [Australian literature](AUSTRALIAN-LITERATURE.md)
+
+See also [Pasifika literature](PASIFIKA-LITERATURE.md).

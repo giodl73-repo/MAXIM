@@ -895,3 +895,5 @@ See also [Australian literature](AUSTRALIAN-LITERATURE.md).
 See also [Literatures of the Nordic countries](LITERATURES-OF-THE-NORDIC-COUNTRIES.md).
 
 See also [New Zealand literature](NEW-ZEALAND-LITERATURE.md).
+
+See also [Children’s literature](CHILDRENS-LITERATURE.md).

@@ -11,3 +11,5 @@ Abdulrazak Gurnah, who grew up in Zanzibar and went into exile in Britain, wrote
 ## See also
 
 - [Swahili utendi poetry](32-SWAHILI-UTENDI-POETRY.md)
+
+See also [Southern African literature](SOUTHERN-AFRICAN-LITERATURE.md).
