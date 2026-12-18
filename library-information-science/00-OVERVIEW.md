@@ -282,6 +282,8 @@ See also [Reference works](28-REFERENCE-WORKS.md).
 
 See also [Academic libraries](29-ACADEMIC-LIBRARIES.md).
 
+See also [Special libraries](SPECIAL-LIBRARIES.md).
+
 See also [Classification schedules](30-CLASSIFICATION-SCHEDULES.md).
 
 See also [National libraries](32-NATIONAL-LIBRARIES.md).
