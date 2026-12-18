@@ -605,3 +605,7 @@ See also [The Mishnah and the opening of Berakhot](197-MISHNAH-OPENING-OF-BERAKH
 See also [Karma and rebirth in Indian religions](KARMA-AND-REBIRTH-IN-INDIAN-RELIGIONS.md).
 
 See also [Pueblo religious traditions](PUEBLO-RELIGIOUS-TRADITIONS.md).
+
+See also [Religious education](RELIGIOUS-EDUCATION.md).
+
+See also [The Christian creeds](CHRISTIAN-CREEDS.md).
