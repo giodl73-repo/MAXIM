@@ -436,3 +436,11 @@ See also [Personality traits across situations](53-PERSONALITY-TRAITS-ACROSS-SIT
 See also [Domains and facets in Big Five measurement](51-DOMAINS-AND-FACETS-IN-BIG-FIVE-MEASUREMENT.md).
 
 See also [Self-concept](54-SELF-CONCEPT.md).
+
+See also [Self-esteem](57-SELF-ESTEEM.md).
+
+See also [Episodic memory](58-EPISODIC-MEMORY.md).
+
+See also [Attachment theory](59-ATTACHMENT-THEORY.md).
+
+See also [Procedural memory](60-PROCEDURAL-MEMORY.md).

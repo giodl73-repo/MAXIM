@@ -571,3 +571,7 @@ See also [Correspondence theories of truth](83-CORRESPONDENCE-THEORIES-OF-TRUTH.
 See also [Perfect and imperfect duties in Kant’s ethics](93-PERFECT-AND-IMPERFECT-DUTIES-IN-KANTS-ETHICS.md).
 
 See also [The doctrine of double effect](95-DOCTRINE-OF-DOUBLE-EFFECT.md).
+
+See also [Philosophical skepticism](96-PHILOSOPHICAL-SKEPTICISM.md).
+
+See also [Moral particularism](97-MORAL-PARTICULARISM.md).
