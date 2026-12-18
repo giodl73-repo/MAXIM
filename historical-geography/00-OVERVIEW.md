@@ -622,3 +622,5 @@ See also [The Yuan dynasty](THE-YUAN-DYNASTY.md).
 See also [Reconstruction in the United States](RECONSTRUCTION-IN-THE-UNITED-STATES.md).
 
 See also [The Napoleonic Wars and European coalitions](THE-NAPOLEONIC-WARS-AND-EUROPEAN-COALITIONS.md).
+
+See also [The Ming dynasty](THE-MING-DYNASTY.md).
