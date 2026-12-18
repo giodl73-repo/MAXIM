@@ -414,3 +414,5 @@ Solifluction      Saturated      High       Slow        Permafrost below;
 **Alluvial fan vs delta** — Both are depositional fans. Alluvial fans form on land where streams decelerate at mountain fronts. Deltas form where streams enter standing water (sea, lake). Delta sediments are much finer and have distinct topset/foreset/bottomset structure.
 
 **Soil horizon B vs C** — B horizon is where illuviated minerals accumulate (clays, Fe oxides, carbonates) — it's a product of soil-forming processes. C horizon is partially weathered parent material — above R (bedrock), below the actively soil-forming zone. C is not part of the "true soil."
+
+See also [Permafrost and the active layer](PERMAFROST-AND-THE-ACTIVE-LAYER.md).
