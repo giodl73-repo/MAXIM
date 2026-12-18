@@ -376,3 +376,5 @@ Memory is not a recording. It is **reconstructive** — filled in from knowledge
 - [Autobiographical Memory Across the Lifespan](12-AUTOBIOGRAPHICAL-MEMORY-LIFESPAN.md)
 
 [Sleep and Memory Consolidation](18-SLEEP-MEMORY-CONSOLIDATION.md) examines how researchers compare retention after sleep and wakefulness.
+
+See also [Cognitive load](COGNITIVE-LOAD.md).
