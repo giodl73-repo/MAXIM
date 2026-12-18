@@ -526,3 +526,11 @@ Acid accumulation from acidogenesis can crash the digester if organic loading ex
 methanogenic capacity. VFA/alkalinity ratio monitoring is the early warning — target <0.25.
 
 See also [Sanitation service chains](SANITATION-SERVICE-CHAINS.md).
+
+See also [Decentralized wastewater treatment systems](29-DECENTRALIZED-WASTEWATER-TREATMENT-SYSTEMS.md).
+
+See also [Condominial sewerage](30-CONDOMINIAL-SEWERAGE.md).
+
+See also [Combined sewer overflows](31-COMBINED-SEWER-OVERFLOWS.md).
+
+See also [Wastewater reclamation for urban uses](36-WASTEWATER-RECLAMATION-FOR-URBAN-USES.md).

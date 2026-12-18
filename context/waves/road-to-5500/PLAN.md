@@ -68,3 +68,23 @@ planned inbound links, article routes, Markdown links and 598 inline
 citation calls. Existing articles were compared during drafting and several
 candidate scopes were narrowed where MAXIM already covered the broader
 topic. The production count, navigation and rendering remain release gates.
+
+## 5,200 commissioning
+
+The [candidate list](BATCH-02-CANDIDATES.tsv) assigns 100 slots to health
+information, care access, environmental science, rehabilitation, palliative
+care, clinical service organization, water supply and sanitation. The
+[overlap scan](BATCH-02-OVERLAP.tsv) uses the 5,000 published articles and
+all 100 first-batch drafts. Its title scores are leads for the article-scope
+review. The [commissioning ledger](BATCH-02-COMMISSIONING.tsv) records the
+reader question, relationship to existing coverage and source for each
+article as it is commissioned.
+
+The [5,200 delivery ledger](BATCH-02-DELIVERY.tsv) lists all 100 new paths.
+The source check validated route recognition, inbound and outbound Markdown
+links, and 473 citation calls. The batch adds five information articles,
+20 social science articles, 10 science articles and 65 technology articles.
+The rendered directory, search, Explore and production deployment still
+require verification.
+
+    python tools/check-5500-delivery.py --batch 2

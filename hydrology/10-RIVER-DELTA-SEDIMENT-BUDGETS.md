@@ -43,3 +43,7 @@ See also [rivers and floodplains](04-RIVERS-FLOODPLAINS.md) and [coastal systems
 - State the boundary, interval, and units.
 - Count exports and distinguish them from redistribution within the boundary.
 - Use elevation and water-level evidence alongside the mass balance.
+
+## Related Hydrology Entries
+
+- [Sediment Storage in River Basins](17-SEDIMENT-STORAGE-IN-RIVER-BASINS.md)

@@ -16,3 +16,11 @@ The World Health Organization uses *primary health care* for a broader approach 
 - [Screening and diagnostic follow-up](19-SCREENING-AND-DIAGNOSTIC-FOLLOW-UP.md)
 
 See also [Closing the loop on health service referrals](CLOSING-THE-LOOP-ON-HEALTH-SERVICE-REFERRALS.md).
+
+## Related Access to Care Entries
+
+- [Rural Health Outreach Clinics](RURAL-HEALTH-OUTREACH-CLINICS.md)
+- [Health Care Access Without Stable Housing](HEALTH-CARE-ACCESS-WITHOUT-STABLE-HOUSING.md)
+- [Care Coordination for Children with Medical Complexity](CARE-COORDINATION-FOR-CHILDREN-WITH-MEDICAL-COMPLEXITY.md)
+- [Accessible Transportation for Outpatient Care](ACCESSIBLE-TRANSPORTATION-FOR-OUTPATIENT-CARE.md)
+- [Home-Based Palliative Care Service Models](HOME-BASED-PALLIATIVE-CARE-SERVICE-MODELS.md)

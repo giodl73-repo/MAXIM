@@ -255,3 +255,8 @@ a common way to overstate a method.
   but not reliably *quantify*; report quantitative results only at/above LOQ.
 - **Standard addition extrapolates.** It trades precision for freedom from matrix
   bias; don't use it when a clean external calibration would serve.
+
+## See also
+
+- [Laboratory Blanks in Water Analysis](20-LABORATORY-BLANKS-IN-WATER-ANALYSIS.md)
+- [Detection Limits in Environmental Monitoring](21-DETECTION-LIMITS-IN-ENVIRONMENTAL-MONITORING.md)

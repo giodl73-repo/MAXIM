@@ -423,3 +423,7 @@ Activated sludge bioreactor   Continuous-flow CSTR with feedback recycle
 **PFAS is everywhere and persistent**: Unlike most organic contaminants that biodegrade or adsorb to sediments, PFAS compounds are mobile (highly water-soluble), don't biodegrade (C-F bond too strong), and bioaccumulate. Even very low concentrations (pg/L) are detectable everywhere. The 2024 EPA MCLs of 4 ng/L are extremely stringent — many plants cannot meet them without advanced treatment upgrades.
 
 **Hard water is not a health issue but is an infrastructure issue**: Hard water (high Ca²⁺, Mg²⁺) causes scale (CaCO₃ precipitation in pipes and water heaters), not a direct health problem. Softening (lime or IX) removes hardness for industrial/domestic convenience. There's actually evidence that moderate hardness is protective against cardiovascular disease — soft water deficient in Ca/Mg may be slightly riskier. The regulatory focus on hardness is operational, not health.
+
+## Related Hydrology Entries
+
+- [Water Temperature in Stream Ecology](18-WATER-TEMPERATURE-IN-STREAM-ECOLOGY.md)

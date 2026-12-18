@@ -11,3 +11,11 @@ Australia's Institute of Health and Welfare reports that in 2023 clinical FTE pe
 ## See also
 
 - [Health insurance](20-HEALTH-INSURANCE.md)
+
+## Related Access to Care Entries
+
+- [Rural Health Workforce Distribution](RURAL-HEALTH-WORKFORCE-DISTRIBUTION.md)
+
+## Related Public Service Entries
+
+- [Health Workforce Regulatory Bodies](HEALTH-WORKFORCE-REGULATORY-BODIES.md)

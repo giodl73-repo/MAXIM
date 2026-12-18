@@ -429,3 +429,9 @@ and accuracy, it rots into a split-brain that silently corrupts downstream decis
 returns after the patient (or the ordering clinician) has moved, with no named owner to acknowledge
 and act, is the classic missed-result harm. Ownership is assigned at the transition, never assumed —
 and this guide describes that discipline, it does not instruct any reader to perform a handoff.
+
+See also [Hospital Discharge Planning](40-HOSPITAL-DISCHARGE-PLANNING.md).
+
+See also [Care Transitions after Critical Illness](48-CARE-TRANSITIONS-AFTER-CRITICAL-ILLNESS.md).
+
+See also [Hospital-at-Home Services](49-HOSPITAL-AT-HOME-SERVICES.md).

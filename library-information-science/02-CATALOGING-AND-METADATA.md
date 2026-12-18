@@ -350,3 +350,11 @@ them, and reason about them as one creation. It is the join key MARC never had.
 See also [Bibliographic editions](BIBLIOGRAPHIC-EDITIONS.md).
 
 See also [Descriptive metadata](DESCRIPTIVE-METADATA.md).
+
+## Health Information and Research Data
+
+- [Research Data Access Committees](RESEARCH-DATA-ACCESS-COMMITTEES.md)
+- [Clinical Data Dictionaries](CLINICAL-DATA-DICTIONARIES.md)
+- [Patient Record Linkage in Health Statistics](PATIENT-RECORD-LINKAGE-IN-HEALTH-STATISTICS.md)
+- [Evidence Synthesis Clearinghouses](EVIDENCE-SYNTHESIS-CLEARINGHOUSES.md)
+- [Hospital Libraries and Clinical Information Services](HOSPITAL-LIBRARIES-AND-CLINICAL-INFORMATION-SERVICES.md)

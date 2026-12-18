@@ -525,3 +525,9 @@ and a process metric divorced from outcomes is Goodhart bait.
 **alert fatigue** — clinicians learn to dismiss alerts, muting the real ones — so alert signal-to-noise
 is itself a safety parameter. The EHR closes result loops *or* leaves them open depending on design; it
 is a tool and a hazard at once.
+
+See also [Hospital Patient Safety Incident Reporting](42-HOSPITAL-PATIENT-SAFETY-INCIDENT-REPORTING.md).
+
+See also [Interprofessional Case Conferences](44-INTERPROFESSIONAL-CASE-CONFERENCES.md).
+
+See also [Clinical Simulation Centres](52-CLINICAL-SIMULATION-CENTRES.md).

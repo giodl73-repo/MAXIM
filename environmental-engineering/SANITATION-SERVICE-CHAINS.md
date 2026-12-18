@@ -13,3 +13,9 @@ A sanitation safety plan identifies who operates each stage, where exposure can 
 ## See also
 
 - [Wastewater](02-WASTEWATER.md)
+
+See also [Citywide inclusive sanitation](26-CITYWIDE-INCLUSIVE-SANITATION.md).
+
+See also [Sanitation safety planning](27-SANITATION-SAFETY-PLANNING.md).
+
+See also [Faecal sludge collection services](28-FAECAL-SLUDGE-COLLECTION-SERVICES.md).

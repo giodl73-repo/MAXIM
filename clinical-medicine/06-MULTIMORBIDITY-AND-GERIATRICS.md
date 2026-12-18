@@ -463,3 +463,5 @@ de-intensification can be correct individualization, not under-treatment.
 systems, a distinct state that changes the harm/benefit of every intervention. A robust
 90-year-old and a frail 70-year-old warrant different intensity; the reserve, not the birthday,
 drives the reasoning.
+
+See also [Palliative Care](16-PALLIATIVE-CARE.md).
