@@ -170,3 +170,5 @@ NICHE OVERLAP → COMPETITION
 See also [Ecological Succession and Alternative Stable States](11-SUCCESSION-ALTERNATIVE-STABLE-STATES.md).
 
 See also [Ecological Edges and Habitat Boundaries](12-ECOLOGICAL-EDGES-AND-HABITAT-BOUNDARIES.md).
+
+See also [Ecological niches](13-ECOLOGICAL-NICHES.md).

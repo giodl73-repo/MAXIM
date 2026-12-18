@@ -257,3 +257,5 @@ See also [Rocks and minerals](16-ROCKS-AND-MINERALS.md).
 See also [The rock cycle](17-ROCK-CYCLE.md).
 
 See also [Weathering](18-WEATHERING.md).
+
+See also [Sedimentary basins](19-SEDIMENTARY-BASINS.md).

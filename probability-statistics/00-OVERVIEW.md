@@ -262,3 +262,5 @@ See also [Administrative Counts and Duplicate Records](98-ADMINISTRATIVE-COUNTS-
 See also [Bayes' theorem](99-BAYES-THEOREM.md).
 
 See also [The birthday problem](100-THE-BIRTHDAY-PROBLEM.md).
+
+See also [The continuity correction](101-CONTINUITY-CORRECTION.md).
