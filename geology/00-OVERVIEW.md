@@ -263,3 +263,5 @@ See also [Sedimentary basins](19-SEDIMENTARY-BASINS.md).
 See also [Earthquake magnitude and local shaking](EARTHQUAKE-MAGNITUDE-AND-LOCAL-SHAKING.md).
 
 See also [Volcanic calderas](VOLCANIC-CALDERAS.md).
+
+- [Formation of the Himalayan mountain belt](FORMATION-OF-THE-HIMALAYAN-MOUNTAIN-BELT.md)
