@@ -548,3 +548,7 @@ See also [Tribute in the Aztec Empire](TRIBUTE-IN-THE-AZTEC-EMPIRE.md).
 See also [Coalfields and industrial regions in Europe](COALFIELDS-AND-INDUSTRIAL-REGIONS-IN-EUROPE.md).
 
 See also [Trading ports of the Strait of Malacca](TRADING-PORTS-OF-THE-STRAIT-OF-MALACCA.md).
+
+See also [Railroad land grants and US westward expansion](RAILROAD-LAND-GRANTS-AND-US-WESTWARD-EXPANSION.md).
+
+See also [Urban corridors](URBAN-CORRIDORS.md).
