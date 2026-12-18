@@ -15,3 +15,5 @@ Participation concerns whether people are employed or seeking work under the sur
 - [Labor monopsony and hiring frictions](25-LABOR-MONOPSONY-HIRING-FRICTIONS.md)
 
 See also [Unemployment](UNEMPLOYMENT.md).
+
+See also [Worker cooperatives](WORKER-COOPERATIVES.md).

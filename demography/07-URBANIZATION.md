@@ -296,3 +296,5 @@ RURAL HEALTH CHALLENGES:
 **Slum ≠ static**: Successful slums are dynamic. Dharavi has ~$1B/year economic output. Residents are often 2nd/3rd generation. Many slums have been upgraded over decades. Treating them as purely pathological misses their economic function as affordable entry points to urban economies.
 
 See also [Urban primacy](URBAN-PRIMACY.md).
+
+See also [Suburbanization](SUBURBANIZATION.md).
