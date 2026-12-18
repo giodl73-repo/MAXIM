@@ -11,3 +11,5 @@ The kelvin was once defined through the triple point of water. Since 2019 its SI
 ## See also
 
 - [Dimensional Analysis and Nondimensional Groups](11-DIMENSIONLESS-GROUPS.md)
+
+See also [Heat, temperature and thermal equilibrium](HEAT-TEMPERATURE-AND-THERMAL-EQUILIBRIUM.md).
