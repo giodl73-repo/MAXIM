@@ -36,3 +36,7 @@ Imagine two players sharing eight evenly spaced pulses. One strikes on pulses on
 
 - [Rhythm and Meter](03-RHYTHM-METER.md)
 - [Chamber Music and Small Ensembles](11-CHAMBER-MUSIC-SMALL-ENSEMBLES.md)
+
+## See also
+
+- [Paired tuning in Balinese gamelan](PAIRED-TUNING-IN-BALINESE-GAMELAN.md)

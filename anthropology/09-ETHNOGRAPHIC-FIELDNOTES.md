@@ -31,3 +31,7 @@ The observer might initially regard the closed door as a privacy measure. Later 
 See also the [anthropology field overview](00-OVERVIEW.md).
 
 See also [Life Histories in Social Research](13-LIFE-HISTORIES-SOCIAL-RESEARCH.md).
+
+## See also
+
+- [From jottings to ethnographic fieldnotes](FROM-JOTTINGS-TO-ETHNOGRAPHIC-FIELDNOTES.md)

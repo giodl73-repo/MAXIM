@@ -13,3 +13,4 @@ The rights involved can vary with local law and custom. Describing a particular 
 - [architecture](00-OVERVIEW.md)
 
 See also [Wetland Boardwalk Alignment](WETLAND-BOARDWALK-ALIGNMENT.md).
+- [Public access and the English coastal margin](../sociology/PUBLIC-ACCESS-AND-THE-ENGLISH-COASTAL-MARGIN.md)

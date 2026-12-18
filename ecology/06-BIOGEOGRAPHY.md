@@ -290,3 +290,7 @@ CONSEQUENCES:
 **Equilibrium theory is about richness, not identity** — MacArthur-Wilson predicts species *number* at equilibrium, not *which species* will be there. Turnover is expected even at equilibrium S*. The same number of species persist, but turnover means different species replace each other over time.
 
 **Wallace ≠ Darwin's islands** — Darwin spent most time on the Galápagos (Pacific); Wallace worked primarily in Malay Archipelago (SE Asia/Indonesia). Both developed natural selection essentially simultaneously (1858, joint presentation). Wallace's biogeographic work was independent and complementary to Darwin's evolutionary thinking.
+
+## See also
+
+- [Bird migration stopover ecology](BIRD-MIGRATION-STOPOVER-ECOLOGY.md)

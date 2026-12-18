@@ -11,3 +11,4 @@ The example gives a specific meaning to the association of Venetian painting wit
 ## See also
 
 - [Art History](00-OVERVIEW.md)
+- [Ground layers in panel painting](GROUND-LAYERS-IN-PANEL-PAINTING.md)

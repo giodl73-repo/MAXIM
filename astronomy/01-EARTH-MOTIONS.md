@@ -661,3 +661,9 @@ See also [Celestial Coordinates and Reference Epochs](14-CELESTIAL-COORDINATES-R
 See also [Stellar Magnitude Scales and Passbands](15-STELLAR-MAGNITUDES-PASSBANDS.md).
 
 See also [Eclipse Timings as Astronomical Records](ECLIPSE-TIMINGS-AS-ASTRONOMICAL-RECORDS.md).
+
+## See also
+
+- [Sidereal and solar days](SIDEREAL-AND-SOLAR-DAYS.md)
+- [Axial tilt and sunlight by latitude](AXIAL-TILT-AND-SUNLIGHT-BY-LATITUDE.md)
+- [Solstices, equinoxes, and daylight](SOLSTICES-EQUINOXES-AND-DAYLIGHT.md)

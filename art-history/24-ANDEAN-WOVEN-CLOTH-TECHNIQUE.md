@@ -36,3 +36,7 @@ The Met describes a Wari tunic fragment woven in tapestry, with the weft coverin
 When examining a fragment, record what remains of the edges and thread direction before reconstructing a missing panel. A museum's technical description can support a comparison even when the object cannot be turned over or handled. [@r3WariMetFragment] [@r3WariLacma]
 
 See also [West African strip-weaving and pattern assembly](23-WEST-AFRICAN-STRIP-WEAVING.md).
+
+## See also
+
+- [Heraldry on colonial Andean tunics](HERALDRY-ON-COLONIAL-ANDEAN-TUNICS.md)

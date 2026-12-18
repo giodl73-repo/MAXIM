@@ -55,3 +55,7 @@ See also [prehistoric and ancient art](01-PREHISTORIC-ANCIENT.md).
 ## Further reading in MAXIM
 
 - [Indigenous North American Basketry and Museum Attribution](25-INDIGENOUS-BASKETRY-MUSEUM-ATTRIBUTION.md)
+
+## See also
+
+- [Monograms and attribution in German Renaissance art](MONOGRAMS-AND-ATTRIBUTION-IN-GERMAN-RENAISSANCE-ART.md)

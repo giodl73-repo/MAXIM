@@ -396,3 +396,7 @@ TEMPO MAPS:
 **Compound meter denominator trap:** 6/8 does NOT mean "6 beats of eighth notes." It means 6 eighth notes grouped as 2 compound beats. The "8" is the subdivision value, not the beat. At performance tempo, you count in 2, not 6.
 
 See [West African Drum Ensembles and Timeline Patterns](13-WEST-AFRICAN-DRUM-ENSEMBLES-TIMELINE-PATTERNS.md) for a worked twelve-pulse bell cycle.
+
+## See also
+
+- [Gong cycles in Javanese gamelan](GONG-CYCLES-IN-JAVANESE-GAMELAN.md)

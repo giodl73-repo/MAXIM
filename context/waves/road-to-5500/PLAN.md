@@ -97,3 +97,20 @@ The [delivery ledger](BATCH-04-DELIVERY.tsv) lists the 100 new entries.
 Source checks passed for their routes, links, and 308 inline citation calls.
 Some assigned topics became focused entries after comparison with existing
 coverage. The rendered audit and production deployment remain release gates.
+
+## 5,500 commissioning
+
+The [candidate list](BATCH-05-CANDIDATES.tsv) assigns 100 topics across
+information and sources, social science, science, arts, and history.
+An initial filename comparison identified two existing topics. The list
+now assigns those slots to ecological legacies after forest disturbance
+and Ethiopian rock-hewn church painting. Scope and source checks continue
+as entries are drafted and added to the [delivery ledger](BATCH-05-DELIVERY.tsv).
+
+## 5,500 source review
+
+The delivery ledger lists all 100 new articles, with 10 information and
+sources entries, 20 social science entries, 25 science entries, 35 arts
+entries and 10 history entries. Source review checked article routes,
+backlinks, Markdown links, and 302 inline citation calls. The rendered
+coverage and public deployment remain release gates.

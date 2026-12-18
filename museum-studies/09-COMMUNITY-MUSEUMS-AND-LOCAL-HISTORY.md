@@ -13,3 +13,5 @@ Local participation involves decisions about what to collect, who speaks in inte
 ## See also
 
 - [Small Museum Governance and Public Trust](02-SMALL-MUSEUM-GOVERNANCE-PUBLIC-TRUST.md)
+- [Community advice at the Anacostia Neighborhood Museum](../sociology/COMMUNITY-ADVICE-AT-THE-ANACOSTIA-NEIGHBORHOOD-MUSEUM.md)
+- [Local historical societies](../sociology/LOCAL-HISTORICAL-SOCIETIES.md)

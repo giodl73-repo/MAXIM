@@ -427,3 +427,5 @@ The original studies were poorly designed and the "effect" may not exist as typi
 - [Diaspora congregations and language maintenance](DIASPORA-CONGREGATIONS-AND-LANGUAGE-MAINTENANCE.md)
 - [Shared religious buildings](SHARED-RELIGIOUS-BUILDINGS.md)
 - [Religious charities and service eligibility](RELIGIOUS-CHARITIES-AND-SERVICE-ELIGIBILITY.md)
+- [Pastoral mobility corridors](PASTORAL-MOBILITY-CORRIDORS.md)
+- [Community forest monitoring](COMMUNITY-FOREST-MONITORING.md)

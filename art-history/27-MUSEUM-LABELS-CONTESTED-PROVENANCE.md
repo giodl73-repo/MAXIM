@@ -41,3 +41,7 @@ See also [Benin court brass and display](15-BENIN-COURT-BRASS-DISPLAY.md).
 [Archive-based exhibition design](28-ARCHIVE-BASED-EXHIBITION-DESIGN.md) examines how an exhibit can present an original record and a facsimile.
 
 See also [Reset Ivory in a Medieval Book Cover](RESET-IVORY-IN-A-MEDIEVAL-BOOK-COVER.md).
+
+## See also
+
+- [The Smithsonian return of Benin bronzes](THE-SMITHSONIAN-RETURN-OF-BENIN-BRONZES.md)

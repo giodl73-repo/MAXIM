@@ -15,3 +15,4 @@ Consider an album whose donor wants families named in its captions to have a cha
 See also [Oral History Consent Records](ORAL-HISTORY-CONSENT-RECORDS.md).
 
 See also [Collecting Policies for Community Archives](38-COLLECTING-POLICIES-FOR-COMMUNITY-ARCHIVES.md).
+- [Volunteer governance in community archives](../sociology/VOLUNTEER-GOVERNANCE-IN-COMMUNITY-ARCHIVES.md)

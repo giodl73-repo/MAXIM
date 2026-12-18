@@ -589,3 +589,7 @@ Approximately — but it's really the *beat envelope* of the ~95 kyr and ~125 ky
 
 **Phase vs period — the precession "paradox"**
 Precession determines the *season* when perihelion falls. When NH summer falls at perihelion: hotter summers, more melt, less ice → interglacial. This seems counterintuitive — shouldn't hotter summers mean warming? Yes, but hotter NH summers also correlate with *cooler SH winters* (precession is antisymmetric). The NH wins because more land at high northern latitudes amplifies the ice-albedo feedback.
+
+## See also
+
+- [Perihelion and aphelion on Earth](PERIHELION-AND-APHELION-ON-EARTH.md)

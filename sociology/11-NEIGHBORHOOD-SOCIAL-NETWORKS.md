@@ -13,3 +13,4 @@ Neighborhood studies also examine shared expectations about whether residents wi
 - [sociology](00-OVERVIEW.md)
 
 See also [Civic participation](CIVIC-PARTICIPATION.md).
+- [Boundaries in social network research](BOUNDARIES-IN-SOCIAL-NETWORK-RESEARCH.md)

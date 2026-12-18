@@ -11,3 +11,4 @@ Looking closely at the join between areas of color reveals how the image and clo
 ## See also
 
 - [textiles](00-OVERVIEW.md)
+- [Slit tapestry in a Chancay tunic](SLIT-TAPESTRY-IN-A-CHANCAY-TUNIC.md)

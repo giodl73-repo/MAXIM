@@ -36,3 +36,4 @@ Start with the instrument that defines the status of the territory before the ch
 See also [The Pacific Islands Forum in Regional History](239-PACIFIC-ISLANDS-FORUM.md).
 
 See also [New Caledonia and the Nouméa Accord](291-NEW-CALEDONIA-AND-THE-NOUMEA-ACCORD.md).
+- [Niue under New Zealand administration](NIUE-UNDER-NEW-ZEALAND-ADMINISTRATION.md)

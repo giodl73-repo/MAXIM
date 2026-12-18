@@ -614,3 +614,7 @@ postmodernism: a self-conscious late style.
 | Baroque responses to Renaissance balance | [Baroque & Rococo](04-BAROQUE-ROCOCO.md) |
 | Pigment and glazing chemistry behind Renaissance surfaces | [Pigments](../pigments/00-OVERVIEW.md) |
 | Architectural perspective and spatial systems | [Architecture History](../architecture-history/00-OVERVIEW.md) |
+
+## See also
+
+- [Verrocchio’s workshop and painting attribution](VERROCCHIOS-WORKSHOP-AND-PAINTING-ATTRIBUTION.md)

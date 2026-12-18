@@ -416,3 +416,8 @@ Solifluction      Saturated      High       Slow        Permafrost below;
 **Soil horizon B vs C** — B horizon is where illuviated minerals accumulate (clays, Fe oxides, carbonates) — it's a product of soil-forming processes. C horizon is partially weathered parent material — above R (bedrock), below the actively soil-forming zone. C is not part of the "true soil."
 
 See also [Permafrost and the active layer](PERMAFROST-AND-THE-ACTIVE-LAYER.md).
+
+## See also
+
+- [River terraces and landscape history](RIVER-TERRACES-AND-LANDSCAPE-HISTORY.md)
+- [Coastal dune succession](COASTAL-DUNE-SUCCESSION.md)

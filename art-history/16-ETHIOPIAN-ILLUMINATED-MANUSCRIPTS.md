@@ -51,3 +51,7 @@ See also [non-Western art](10-NON-WESTERN.md).
 - Record whether a claim rests on the existing binding or a reconstruction.
 
 See also [The Ascension in an Ethiopian Gospel Book](THE-ASCENSION-IN-AN-ETHIOPIAN-GOSPEL-BOOK.md).
+
+## See also
+
+- [Pigments in manuscript illumination](PIGMENTS-IN-MANUSCRIPT-ILLUMINATION.md)

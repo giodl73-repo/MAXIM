@@ -23,3 +23,7 @@ Use a recording in which the instrumental parts can be distinguished. Note a rec
 A pentatonic description gives the number of pitch classes in a tuning account. It leaves the precise intervals and the range of an instrument set to be established by measurements or reliable records of that set. Record the instruments and their role in the performance before comparing tunings across communities. [@r35UnescoBalafon]
 
 See also [West Javanese angklung ensembles](19-WEST-JAVANESE-ANGKLUNG.md).
+
+## See also
+
+- [The Sosso-Bala and Mandé epic](THE-SOSSO-BALA-AND-MANDE-EPIC.md)

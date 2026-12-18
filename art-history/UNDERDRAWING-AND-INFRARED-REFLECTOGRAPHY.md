@@ -1,0 +1,15 @@
+# Underdrawing and infrared reflectography
+
+Infrared reflectography can reveal an underdrawing beneath a painting’s visible surface. Infrared radiation can pass through some layers that block visible light. A carbon-rich drawing material absorbs it and can appear dark against a ground that reflects it. [@r55Entry78]
+
+## Interpreting a line
+
+A line in a reflectogram may correspond to a contour in the final picture or show the painter’s earlier position for it. Comparing the two images helps distinguish parts of an initial plan from changes made while painting. [@r55Entry78]
+
+## Where the technique has limits
+
+The result depends on whether the surface layers transmit the infrared wavelengths used and whether the drawing contrasts with its background. A blank area in the image can therefore leave the existence or nature of an underdrawing unresolved. [@r55Entry78]
+
+## See also
+
+- [Verrocchio’s workshop and painting attribution](VERROCCHIOS-WORKSHOP-AND-PAINTING-ATTRIBUTION.md)

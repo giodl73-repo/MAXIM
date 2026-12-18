@@ -53,3 +53,8 @@ See also [African kingdoms and trade](13-AFRICA-KINGDOMS.md).
 - Find separate records for any claim about implementation.
 
 See also [Soyo and the Port of Mpinda](177-SOYO-AND-THE-PORT-OF-MPINDA.md).
+
+## See also
+
+- [The Loango coast in Atlantic trade](THE-LOANGO-COAST-IN-ATLANTIC-TRADE.md)
+- [The Mbudye in Luba political life](THE-MBUDYE-IN-LUBA-POLITICAL-LIFE.md)

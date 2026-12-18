@@ -18,3 +18,6 @@ See also [Voluntary associations](VOLUNTARY-ASSOCIATIONS.md).
 - [Faith-based disaster recovery networks](FAITH-BASED-DISASTER-RECOVERY-NETWORKS.md)
 - [Neighbourhood disputes over religious processions](NEIGHBOURHOOD-DISPUTES-OVER-RELIGIOUS-PROCESSIONS.md)
 - [Public programs for preserving sacred sites](PUBLIC-PROGRAMS-FOR-PRESERVING-SACRED-SITES.md)
+- [Municipal matching funds for cultural events](MUNICIPAL-MATCHING-FUNDS-FOR-CULTURAL-EVENTS.md)
+- [Commissioning the Vietnam Veterans Memorial](COMMISSIONING-THE-VIETNAM-VETERANS-MEMORIAL.md)
+- [Community benefits agreements](COMMUNITY-BENEFITS-AGREEMENTS.md)

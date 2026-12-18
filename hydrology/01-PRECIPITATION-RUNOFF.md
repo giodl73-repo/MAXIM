@@ -453,3 +453,7 @@ Snowmelt degree-day model     Linear threshold model
 ## Related Hydrology Entries
 
 - [Comparing Storm Hydrographs Across Catchments](13-COMPARING-STORM-HYDROGRAPHS.md)
+
+## See also
+
+- [Mountain snowpack observations](MOUNTAIN-SNOWPACK-OBSERVATIONS.md)
