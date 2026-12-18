@@ -542,3 +542,5 @@ See also [Cities and rulers in the Classic Maya world](CITIES-AND-RULERS-IN-THE-
 See also [Rome from Republic to Principate](ROME-FROM-REPUBLIC-TO-PRINCIPATE.md).
 
 See also [Delhi Sultanate patronage at the Qutb complex](DELHI-SULTANATE-PATRONAGE-AT-THE-QUTB-COMPLEX.md).
+
+See also [Tribute in the Aztec Empire](TRIBUTE-IN-THE-AZTEC-EMPIRE.md).

@@ -484,3 +484,5 @@ See also [Mountain ranges and mountain belts](MOUNTAIN-RANGES-AND-MOUNTAIN-BELTS
 See also [River basins and drainage divides](RIVER-BASINS-AND-DRAINAGE-DIVIDES.md).
 
 See also [Coastal plains](COASTAL-PLAINS.md).
+
+See also [Transboundary basins](TRANSBOUNDARY-BASINS.md).
