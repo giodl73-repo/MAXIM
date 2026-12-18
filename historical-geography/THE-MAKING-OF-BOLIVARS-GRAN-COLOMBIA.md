@@ -7,3 +7,5 @@ The congress endorsed a union that reached beyond the areas directly represented
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+See also [The Dissolution of Gran Colombia](286-DISSOLUTION-OF-GRAN-COLOMBIA.md).

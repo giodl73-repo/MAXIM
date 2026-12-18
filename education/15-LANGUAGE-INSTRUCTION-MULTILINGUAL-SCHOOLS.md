@@ -45,3 +45,5 @@ A local language can reach many pupils while still being unfamiliar to some. Ide
 See also [Translation and Interpretation in School–Family Communication](17-FAMILY-LANGUAGE-ACCESS.md).
 
 See also [Bilingual Teacher Preparation](BILINGUAL-TEACHER-PREPARATION.md).
+
+See also [Language access for school families](../public-administration/71-LANGUAGE-ACCESS-FOR-SCHOOL-FAMILIES.md).

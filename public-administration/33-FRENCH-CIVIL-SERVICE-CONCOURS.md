@@ -23,3 +23,5 @@ The public information service distinguishes external, internal, and third compe
 To study how the system works, choose two notices and compare their eligibility routes, written and oral tests, and what follows publication of results. An oral stage can assess different evidence from a written exercise. The way a body fills positions after ranking candidates is another feature to record. This lets a comparison explain how merit is operationalized in two actual competitions. [@r35FrenchConcours]
 
 See also [civil service recruitment and merit systems](06-CIVIL-SERVICE-MERIT.md).
+
+See also [Civil service recruitment](59-CIVIL-SERVICE-RECRUITMENT.md).

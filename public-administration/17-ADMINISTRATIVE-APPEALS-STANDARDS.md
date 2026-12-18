@@ -49,3 +49,5 @@ For questions about who can bring a case and how civil court procedures affect a
 - [Public Program Take-Up and Administrative Burden](27-PROGRAM-TAKE-UP-ADMINISTRATIVE-BURDEN.md)
 
 See also [Administrative Appeals in Benefit Programs](47-ADMINISTRATIVE-APPEALS-IN-BENEFIT-PROGRAMS.md).
+
+See also [Independent administrative review tribunals](60-INDEPENDENT-ADMINISTRATIVE-REVIEW-TRIBUNALS.md).

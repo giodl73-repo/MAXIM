@@ -13,3 +13,5 @@ Concrete review arises from a dispute, such as when a person challenges a law be
 ## See also
 
 - [Legislative Delegation and Judicial Review](16-LEGISLATIVE-DELEGATION-REVIEW.md)
+
+See also [Judicial appointments and tenure](../public-administration/57-JUDICIAL-APPOINTMENTS-AND-TENURE.md).

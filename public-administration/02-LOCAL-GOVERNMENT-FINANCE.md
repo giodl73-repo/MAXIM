@@ -69,3 +69,7 @@ See also [Public Utilities and Tariff Setting](07-PUBLIC-UTILITY-TARIFFS.md).
 
 - [Port Authorities and Terminal Governance](23-PORT-AUTHORITIES-TERMINAL-GOVERNANCE.md)
 - [Postal Networks as Universal Services](25-POSTAL-NETWORKS-UNIVERSAL-SERVICES.md)
+
+See also [Municipal capital improvement plans](61-MUNICIPAL-CAPITAL-IMPROVEMENT-PLANS.md).
+
+See also [Public asset registers](64-PUBLIC-ASSET-REGISTERS.md).

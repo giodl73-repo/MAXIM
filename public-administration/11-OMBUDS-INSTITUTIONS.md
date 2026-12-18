@@ -52,3 +52,5 @@ For review through a formal administrative appeal, see [Administrative Appeals a
 - Identify the body, case date, and route by which the complaint arrived.
 - Match each recommendation to a documented failing or consequence.
 - Look for a separate record of follow-through.
+
+See also [Own-initiative ombuds inquiries](66-OWN-INITIATIVE-OMBUDS-INQUIRIES.md).

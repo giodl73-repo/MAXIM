@@ -13,3 +13,5 @@ Victoria began issuing miners' licences on 1 September 1851 at 30 shillings per 
 ## See also
 
 - [Australian pastoral land tenure](169-AUSTRALIAN-PASTORAL-LAND-TENURE.md)
+
+See also [The Australian Gold Rushes](240-THE-AUSTRALIAN-GOLD-RUSHES.md).

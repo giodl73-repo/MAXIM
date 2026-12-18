@@ -44,3 +44,5 @@ The formula usually applies to a specified set of revenues and costs. Start by c
 - [Fiscal Equalization Across Regions](../public-administration/26-FISCAL-EQUALIZATION-ACROSS-REGIONS.md) introduces the wider logic of fiscal transfers.
 - [School Catchment Areas and Enrollment Rules](10-SCHOOL-CATCHMENTS-ENROLLMENT.md) examines the rules that help determine where pupils enroll.
 - [Childcare Markets and Public Provision](16-CHILDCARE-MARKETS-PUBLIC-PROVISION.md) compares funding and access in early childhood care.
+
+See also [School governance and local authorities](../public-administration/72-SCHOOL-GOVERNANCE-AND-LOCAL-AUTHORITIES.md).

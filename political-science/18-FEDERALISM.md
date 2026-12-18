@@ -14,3 +14,5 @@ Environmental protection in Canada illustrates how separate powers can apply to 
 
 - [Political science](00-OVERVIEW.md)
 - [Institutions](05-INSTITUTIONS.md)
+
+See also [Asymmetric decentralization](../public-administration/50-ASYMMETRIC-DECENTRALIZATION.md).

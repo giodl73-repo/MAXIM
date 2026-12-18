@@ -509,7 +509,7 @@ See also [Montevideo and Uruguayan Customs Revenue](MONTEVIDEO-AND-URUGUAYAN-CUS
 
 See also [Provincial Councils in Colonial Fiji](PROVINCIAL-COUNCILS-IN-COLONIAL-FIJI.md).
 
-See also [Papuan Patrol Posts and District Government](PAPUAN-PATROL-POSTS-AND-DISTRICT-GOVERNMENT.md).
+See also [Papuan Patrol Posts and District Government](PAPUAN-PATROL-POSTS-AND-DISTRICT-GOVERNMENT.md) and [Decolonization in the Pacific Islands](224-DECOLONIZATION-IN-THE-PACIFIC-ISLANDS.md).
 
 See also [Reconstructing Council Decisions from Municipal Minutes](RECONSTRUCTING-COUNCIL-DECISIONS-FROM-MINUTES.md).
 
@@ -670,3 +670,19 @@ See also [The making of Bolívar’s Gran Colombia](THE-MAKING-OF-BOLIVARS-GRAN-
 See also [The physical geography of the Okavango Delta](THE-PHYSICAL-GEOGRAPHY-OF-THE-OKAVANGO-DELTA.md).
 
 See also [The referendum on Algerian independence](THE-REFERENDUM-ON-ALGERIAN-INDEPENDENCE.md).
+
+See also [Decolonization in Africa](242-DECOLONIZATION-IN-AFRICA.md).
+
+See also [Malayan Independence](262-MALAYAN-INDEPENDENCE.md).
+
+See also [Burmese Independence](264-BURMESE-INDEPENDENCE.md).
+
+See also [Vietnamese Independence and the First Indochina War](269-VIETNAMESE-INDEPENDENCE-AND-THE-FIRST-INDOCHINA-WAR.md).
+
+See also [Bangladeshi Independence](271-BANGLADESHI-INDEPENDENCE.md).
+
+See also [Bhutan's Transition to Constitutional Monarchy](273-BHUTANS-TRANSITION-TO-CONSTITUTIONAL-MONARCHY.md).
+
+See also [Iran's Constitutional Revolution](275-IRANS-CONSTITUTIONAL-REVOLUTION.md).
+
+See also [The End of the British Mandate in Iraq](276-END-OF-THE-BRITISH-MANDATE-IN-IRAQ.md).

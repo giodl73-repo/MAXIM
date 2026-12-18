@@ -130,3 +130,5 @@ See also [Child Welfare Kinship Placement](CHILD-WELFARE-KINSHIP-PLACEMENT.md).
 See also [Local government](LOCAL-GOVERNMENT.md).
 
 See also [Administrative agencies](ADMINISTRATIVE-AGENCIES.md).
+
+See also [Public administration of fisheries](68-PUBLIC-ADMINISTRATION-OF-FISHERIES.md).

@@ -51,3 +51,5 @@ See also [local government finance](02-LOCAL-GOVERNMENT-FINANCE.md) and [public 
 - Identify the budget scope and the decision rule.
 - Trace the same proposal or project identifier across stages.
 - Cite a delivery record when describing the outcome on the ground.
+
+See also [Public budget hearings](62-PUBLIC-BUDGET-HEARINGS.md).

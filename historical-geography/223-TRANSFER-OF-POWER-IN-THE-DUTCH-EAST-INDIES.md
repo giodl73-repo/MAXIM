@@ -13,3 +13,5 @@ The 1949 transfer did not include Dutch New Guinea, whose status was left for fu
 ## See also
 
 - [28 — Maritime Southeast Asian Commercial Networks](28-MARITIME-SOUTHEAST-ASIAN-TRADE.md)
+
+See also [Indonesian Independence](261-INDONESIAN-INDEPENDENCE.md).

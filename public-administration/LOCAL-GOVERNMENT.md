@@ -13,3 +13,7 @@ Ontario's guide for municipal councillors distinguishes legally required service
 ## See also
 
 - [Local government finance](02-LOCAL-GOVERNMENT-FINANCE.md)
+
+See also [Municipal councils and executives](49-MUNICIPAL-COUNCILS-AND-EXECUTIVES.md).
+
+See also [Public service delivery in remote regions](67-PUBLIC-SERVICES-IN-REMOTE-REGIONS.md).

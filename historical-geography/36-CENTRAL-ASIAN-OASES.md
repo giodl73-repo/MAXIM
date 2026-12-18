@@ -53,3 +53,5 @@ See also [Caucasus trade corridors](33-CAUCASUS-TRADE-CORRIDORS.md).
 - Separate archaeological preservation from evidence of past importance.
 
 See also [Khiva and the Oasis Capital of a Khanate](KHIVA-KHANATE-AND-OASIS-CAPITAL.md).
+
+See also [Central Asian Independence after the Soviet Union](270-CENTRAL-ASIAN-INDEPENDENCE-AFTER-THE-SOVIET-UNION.md).

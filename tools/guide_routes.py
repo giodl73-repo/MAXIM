@@ -11,6 +11,7 @@ def catalog_routes():
     waves = Path(__file__).resolve().parents[1] / "context/waves"
     catalogs = [waves / "road-to-4000/DEWEY-ENTRIES.tsv"]
     catalogs.extend(sorted((waves / "road-to-5000").glob("BATCH-*-DELIVERY.tsv")))
+    catalogs.extend(sorted((waves / "road-to-5500").glob("BATCH-*-DELIVERY.tsv")))
     routes = set()
     for catalog in catalogs:
         with catalog.open(encoding="utf-8-sig", newline="") as handle:

@@ -11,3 +11,5 @@ The broader commercial arrangements came with later agreements, including the U.
 ## See also
 
 - [East Asia — China's Dynastic Cycle, Japanese Feudalism, Korean Kingdoms](15-EAST-ASIA-FEUDAL.md)
+
+See also [Japan's Postwar Occupation and Constitutional Settlement](280-JAPANS-POSTWAR-OCCUPATION-AND-CONSTITUTION.md).
