@@ -350,3 +350,5 @@ See also [Human rights](25-HUMAN-RIGHTS.md).
 See also [Constitutional courts](26-CONSTITUTIONAL-COURTS.md).
 
 See also [Political parties](POLITICAL-PARTIES.md).
+
+See also [Trade unions and political representation](TRADE-UNIONS-AND-POLITICAL-REPRESENTATION.md).
