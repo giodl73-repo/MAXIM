@@ -15,3 +15,5 @@ The Hanafi, Maliki, Shafi‘i, and Hanbali schools are four major Sunni traditio
 - [Islam](10-ISLAM.md)
 - [Schools of Islamic jurisprudence](SCHOOLS-OF-ISLAMIC-JURISPRUDENCE.md)
 - [Teaching lineages in Sunni jurisprudence](45-SUNNI-JURISPRUDENCE-TEACHING-LINEAGES.md)
+
+See also [Shiʿa Islam](SHIA-ISLAM.md).
