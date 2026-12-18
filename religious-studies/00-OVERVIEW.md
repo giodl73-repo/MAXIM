@@ -627,3 +627,7 @@ See also [The Vedas](VEDAS.md).
 See also [Religious healing traditions](RELIGIOUS-HEALING-TRADITIONS.md).
 
 See also [Christian denominations](CHRISTIAN-DENOMINATIONS.md).
+
+See also [Akan religious traditions](AKAN-RELIGIOUS-TRADITIONS.md).
+
+See also [Jain mendicancy](JAIN-MENDICANCY.md).
