@@ -617,3 +617,5 @@ See also [Inuit religious traditions](INUIT-RELIGIOUS-TRADITIONS.md).
 See also [Religious architecture and worship](RELIGIOUS-ARCHITECTURE-AND-WORSHIP.md).
 
 See also [Christian sacraments](CHRISTIAN-SACRAMENTS.md).
+
+See also [The Upanishads](UPANISHADS.md).
