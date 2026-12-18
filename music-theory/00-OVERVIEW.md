@@ -415,3 +415,7 @@ See also [Imitative counterpoint](28-IMITATIVE-COUNTERPOINT.md).
 See also [The recurring theme in Berlioz's Symphonie fantastique](29-THE-RECURRING-THEME-IN-BERLIOZS-SYMPHONIE-FANTASTIQUE.md).
 
 See also [Musical texture](30-MUSICAL-TEXTURE.md).
+
+See also [Musical improvisation](31-MUSICAL-IMPROVISATION.md).
+
+See also [Folk music](32-FOLK-MUSIC.md).

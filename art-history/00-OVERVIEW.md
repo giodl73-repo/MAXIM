@@ -492,3 +492,7 @@ See also [Portraiture](56-PORTRAITURE.md).
 See also [The Dutch painting market in the seventeenth century](57-THE-DUTCH-PAINTING-MARKET-IN-THE-SEVENTEENTH-CENTURY.md).
 
 See also [History painting](53-HISTORY-PAINTING.md).
+
+See also [Still life painting](58-STILL-LIFE-PAINTING.md).
+
+See also [Public sculpture](59-PUBLIC-SCULPTURE.md).
