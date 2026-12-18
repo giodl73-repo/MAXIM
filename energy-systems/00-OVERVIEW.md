@@ -691,3 +691,5 @@ See also [Electric power transmission and distribution](11-ELECTRIC-POWER-TRANSM
 See also [Electricity generation and generating capacity](12-ELECTRICITY-GENERATION-AND-GENERATING-CAPACITY.md).
 
 See also [Energy storage duration](13-ENERGY-STORAGE-DURATION.md).
+
+See also [District heating networks](../architecture/DISTRICT-HEATING-NETWORKS.md).
