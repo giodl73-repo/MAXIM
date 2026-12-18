@@ -885,3 +885,5 @@ See also [Trains and narrative time in Train to Pakistan](TRAINS-AND-NARRATIVE-T
 See also [The detective novel](THE-DETECTIVE-NOVEL.md).
 
 See also [Science fiction](SCIENCE-FICTION.md).
+
+See also [Modern Nepali literature](MODERN-NEPALI-LITERATURE.md).

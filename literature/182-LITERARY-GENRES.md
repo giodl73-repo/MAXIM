@@ -17,3 +17,5 @@ A genre label gives the reader expectations to test. Calling a work an epic draw
 See also [Literary fantasy](LITERARY-FANTASY.md).
 
 See also [The essay](THE-ESSAY.md).
+
+See also [Autobiography](AUTOBIOGRAPHY.md).

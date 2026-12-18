@@ -15,3 +15,5 @@ An anthology lets individual memories acquire a setting among other accounts. It
 See also [Primo Levi and the Order of Testimony](PRIMO-LEVI-AND-THE-ORDER-OF-TESTIMONY.md).
 
 See also [Elsa Morante and Civilian Wartime Memory](ELSA-MORANTE-AND-CIVILIAN-WARTIME-MEMORY.md).
+
+See also [Italian postwar fiction](ITALIAN-POSTWAR-FICTION.md).
