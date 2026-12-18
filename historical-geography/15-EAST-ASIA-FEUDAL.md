@@ -491,3 +491,5 @@ The Tokugawa "closed country" policy allowed controlled trade with: the Dutch Ea
 See also [The Philippine Archipelago Before Spanish Rule](22-PHILIPPINE-ARCHIPELAGO.md).
 
 See also [The Tokugawa shogunate](THE-TOKUGAWA-SHOGUNATE.md).
+
+See also [The Meiji era](THE-MEIJI-ERA.md).

@@ -344,3 +344,5 @@ See also [Functional regions and commuting](FUNCTIONAL-REGIONS-AND-COMMUTING.md)
 See also [Alpine passes and settlement at the Gotthard](ALPINE-PASSES-AND-SETTLEMENT-AT-THE-GOTTHARD.md).
 
 See also [The Khyber Pass and routes between valleys](THE-KHYBER-PASS-AND-ROUTES-BETWEEN-VALLEYS.md).
+
+See also [Political boundaries](POLITICAL-BOUNDARIES.md).
