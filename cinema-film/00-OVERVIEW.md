@@ -260,3 +260,5 @@ See also [Documentary film](DOCUMENTARY-FILM.md).
 See also [Film genres](FILM-GENRES.md).
 
 See also [Film adaptation](FILM-ADAPTATION.md).
+
+See also [Soviet montage theory](SOVIET-MONTAGE-THEORY.md).

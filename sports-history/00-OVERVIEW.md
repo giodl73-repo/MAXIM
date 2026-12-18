@@ -638,3 +638,5 @@ See also [Association football](ASSOCIATION-FOOTBALL.md).
 See also [Cricket](CRICKET.md).
 
 See also [Rugby union](RUGBY-UNION.md).
+
+See also [League competition formats](LEAGUE-COMPETITION-FORMATS.md).
