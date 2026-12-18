@@ -23,3 +23,5 @@ See also [Autobiography](AUTOBIOGRAPHY.md).
 See also [Postmodern fiction](POSTMODERN-FICTION.md).
 
 See also [Latin American testimonial narrative](LATIN-AMERICAN-TESTIMONIAL-NARRATIVE.md).
+
+See also [Speculative fiction](SPECULATIVE-FICTION.md).

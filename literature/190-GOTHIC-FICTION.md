@@ -14,3 +14,5 @@ In Ann Radcliffe's *The Mysteries of Udolpho*, Emily lifts a black veil expectin
 
 - [97 — Victorian Sensation Fiction and Serialization](97-VICTORIAN-SENSATION-SERIALIZATION.md)
 - [The Novel](04-THE-NOVEL.md)
+
+See also [The letters in Dracula](THE-LETTERS-IN-DRACULA.md).

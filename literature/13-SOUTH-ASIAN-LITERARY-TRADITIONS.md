@@ -61,3 +61,5 @@ See also [Kazi Nazrul Islam and Bengali poetry](KAZI-NAZRUL-ISLAM-AND-BENGALI-PO
 See also [The modern Tamil short story](THE-MODERN-TAMIL-SHORT-STORY.md).
 
 See also [South Asian fiction in English](SOUTH-ASIAN-FICTION-IN-ENGLISH.md).
+
+See also [Modern Dalit literature](MODERN-DALIT-LITERATURE.md).
