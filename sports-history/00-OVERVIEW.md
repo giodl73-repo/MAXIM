@@ -636,3 +636,5 @@ See also [Women’s Rowing Clubs and Competition Rules](WOMENS-ROWING-CLUBS-AND-
 See also [Association football](ASSOCIATION-FOOTBALL.md).
 
 See also [Cricket](CRICKET.md).
+
+See also [Rugby union](RUGBY-UNION.md).

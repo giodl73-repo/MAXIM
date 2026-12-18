@@ -258,3 +258,5 @@ Early commercial exhibition took several forms. Edison’s Kinetoscope served in
 See also [Documentary film](DOCUMENTARY-FILM.md).
 
 See also [Film genres](FILM-GENRES.md).
+
+See also [Film adaptation](FILM-ADAPTATION.md).
