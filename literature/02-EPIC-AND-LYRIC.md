@@ -456,3 +456,5 @@ See also [Reading the Popol Vuh](23-READING-THE-POPOL-VUH.md).
 - [Modern Hebrew Poetry and Literary Hebrew](68-MODERN-HEBREW-POETRY-LITERARY-HEBREW.md)
 
 [Reading The Odyssey Across Two Translations](82-READING-ODYSSEY-TWO-TRANSLATIONS.md) compares the opening invocation in Samuel Butler’s prose and Emily Wilson’s verse.
+
+See also [Epic similes in the Iliad’s battle scenes](EPIC-SIMILES-IN-THE-ILIADS-BATTLE-SCENES.md).
