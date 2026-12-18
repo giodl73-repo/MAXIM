@@ -76,3 +76,24 @@ Release at 4,200, 4,400, 4,600, 4,800, and 5,000. Each release reserves 130 foun
 ## Commission the 4,200 release
 
 For each candidate, record the cluster and proposed division, reader question, proposed scope, closest article and disposition, planned inbound route, and controlling source with a locator. Keep deepen and discovery work in the coverage review alongside the net-new slots. Fill any slot whose candidate overlaps an existing answer with a different question from the cluster. Confirm the class budget and all 200 scopes before treating the first batch as commissioned. Review the released batch before commissioning the next 200.
+
+## Dewey reconciliation for the 4,600 roster
+
+The preliminary review contains all 200 slots. The planned allocation and the provisional catalog classification count different things because four entries cross the class boundary of their original slot. Counts by catalog class remain provisional until commissioning.
+
+| Dewey class | Planned slots | Provisional divisions |
+| --- | ---: | ---: |
+| 000 | 7 | 7 |
+| 100 | 23 | 24 |
+| 200 | 21 | 20 |
+| 300 | 25 | 28 |
+| 400 | 19 | 19 |
+| 500 | 17 | 17 |
+| 600 | 13 | 10 |
+| 700 | 19 | 19 |
+| 800 | 30 | 30 |
+| 900 | 26 | 26 |
+| Total | 200 | 200 |
+
+- Slot 435 contributes to the religion coverage cluster through Hindu philosophical traditions. Its main subject is philosophy, and [OCLC places Hindu-Brahmanical philosophy in 181.4](https://entities.oclc.org/worldcat/ddc/E34rcwQhwTvrYVjtwMmXvb84HC).
+- Slots 515, 519, and 523 contribute to the applied health systems cluster. The hospital and emergency services entries focus on how services are organized. The hospital assignment follows [OCLC's 362.11 schedule](https://www.oclc.org/content/dam/oclc/webdewey/help/300.pdf#page=140). The emergency services entry provisionally uses 362 for service organization. The school health entry provisionally uses 371 because it examines how services are delivered through schools. Retain these subjects in the applied health cluster when reviewing what the batch covers.
