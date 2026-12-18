@@ -111,3 +111,7 @@ The public build manifest matches the deployed source commit. The live catalog d
 ## Commission the 4,600 release
 
 The [commissioning roster](BATCH-03-COMMISSIONING.tsv) records the 200 entries to draft against the verified 4,400 release. The preliminary review preserves the scope and overlap decisions that led to this roster. Supporting evidence remains a drafting requirement wherever the scope calls for a second source or a primary example. Review the drafted entries for claim support, reproducible examples, and inbound links before release.
+
+## Screen candidates for 4,800 and 5,000
+
+A comparison of the remaining 400 candidate names with the 4,600 draft catalog found 12 matches when subtitles were included in the check. The [overlap ledger](REMAINING-CANDIDATE-OVERLAP.tsv) records the existing routes and replacement proposals in the original coverage clusters. During commissioning, compare reader questions against article text, review each proposed replacement for overlap, and verify its source and Dewey division.
