@@ -418,3 +418,5 @@ natural contexts; strict grammar allows es. Don't overthink it.
   Austria/Switzerland: ss used everywhere instead.
 
 See also [German as an international language](GERMAN-AS-AN-INTERNATIONAL-LANGUAGE.md).
+
+See also [The High German consonant shift](HIGH-GERMAN-CONSONANT-SHIFT.md).
