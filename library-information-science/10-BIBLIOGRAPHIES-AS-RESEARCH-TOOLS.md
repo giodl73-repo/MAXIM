@@ -59,3 +59,5 @@ See also [National Bibliographies](16-NATIONAL-BIBLIOGRAPHIES.md).
 See also [Annotated bibliographies](31-ANNOTATED-BIBLIOGRAPHIES.md).
 
 See also [Subject bibliographies](34-SUBJECT-BIBLIOGRAPHIES.md).
+
+See also [Bibliographies of anonymous works](BIBLIOGRAPHIES-OF-ANONYMOUS-WORKS.md).
