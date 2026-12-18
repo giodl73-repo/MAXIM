@@ -642,3 +642,5 @@ See also [The War of the Pacific and coastal borders](THE-WAR-OF-THE-PACIFIC-AND
 See also [Emancipation and apprenticeship in the British Caribbean](EMANCIPATION-AND-APPRENTICESHIP-IN-THE-BRITISH-CARIBBEAN.md).
 
 See also [The history of the Waitangi Tribunal](THE-HISTORY-OF-THE-WAITANGI-TRIBUNAL.md).
+
+See also [The Great Fire of 1892 in St. John's](THE-GREAT-FIRE-OF-1892-IN-ST-JOHNS.md).
