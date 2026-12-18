@@ -849,3 +849,5 @@ See also [Social institutions in the Victorian novel](SOCIAL-INSTITUTIONS-IN-THE
 See also [Lebanese writers and the Mahjar literary movement](LEBANESE-WRITERS-AND-THE-MAHJAR-LITERARY-MOVEMENT.md).
 
 See also [The short story and unity of effect](THE-SHORT-STORY-AND-UNITY-OF-EFFECT.md).
+
+See also [Vernacular writing in medieval Europe](VERNACULAR-WRITING-IN-MEDIEVAL-EUROPE.md).
