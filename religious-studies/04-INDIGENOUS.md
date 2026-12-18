@@ -512,3 +512,5 @@ traditions. The narrative of inevitable disappearance is itself a colonial proje
 [Ainu Bear Ceremonial Accounts and Museum Interpretation](75-AINU-BEAR-CEREMONIAL-ACCOUNTS-MUSEUM-INTERPRETATION.md) compares cultural accounts with museum objects and their labels.
 
 [Yoruba Ifá Divination and the Transmission of Verses](76-YORUBA-IFA-DIVINATION-TRANSMISSION-VERSES.md) examines how practitioners draw on an oral corpus in consultation.
+
+See also [Yorùbá religious traditions](YORUBA-RELIGIOUS-TRADITIONS.md).

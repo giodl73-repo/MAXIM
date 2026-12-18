@@ -422,3 +422,5 @@ crew.
   as **formative/bounded evidence**, hand any significance/power question to `statistics-applied/`,
   and **not** claim the procedure is "validated" or "safe" — acceptance stays with the utility and its
   authority. The honest output is *covered, bounded evidence*, not a certification.
+
+See also [Cognitive task analysis](COGNITIVE-TASK-ANALYSIS.md).

@@ -16,3 +16,5 @@ A repeated form can help participants know when to join, who is expected to lead
 - [Ritual language and sincerity](110-RITUAL-LANGUAGE-SINCERITY.md)
 
 See also [Religious processions](RELIGIOUS-PROCESSIONS.md).
+
+See also [Votive offerings](VOTIVE-OFFERINGS.md).
