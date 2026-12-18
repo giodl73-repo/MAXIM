@@ -402,3 +402,5 @@ without matching urban job creation — a different dynamic with different outco
 See also [Mapping population distribution](MAPPING-POPULATION-DISTRIBUTION.md).
 
 See also [Mapping international migration corridors](MAPPING-INTERNATIONAL-MIGRATION-CORRIDORS.md).
+
+See also [Settlement patterns](SETTLEMENT-PATTERNS.md).

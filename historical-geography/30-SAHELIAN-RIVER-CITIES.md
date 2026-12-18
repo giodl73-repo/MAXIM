@@ -52,3 +52,5 @@ See also [trans-Saharan caravan towns](26-TRANS-SAHARAN-CARAVAN-TOWNS.md).
 - Map active channels, floodplain, and settlement sites for the period.
 - Identify where water transport met overland movement.
 - Use monuments for evidence about offices, religion, and authority, and look for separate evidence about subsistence and trade.
+
+See also [The medieval Sahel](THE-MEDIEVAL-SAHEL.md).

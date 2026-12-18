@@ -11,3 +11,5 @@ The provincial president and the elected assembly occupied different places in t
 ## See also
 
 - [Historical geography](00-OVERVIEW.md)
+
+See also [Brazil from empire to republic](BRAZIL-FROM-EMPIRE-TO-REPUBLIC.md).
