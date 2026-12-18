@@ -141,3 +141,27 @@ The provisional schedule puts three health services scopes in 362 and the photog
 The [delivery ledger](BATCH-04-DELIVERY.tsv) records 200 new article paths and the final Dewey divisions for slots 601–800. The distribution matches the provisional divisions above. The commissioned Dualism entry uses the title *Dualism in philosophy of mind* to give the subject its context in search.
 
 The source audit confirmed 200 unique article paths added over the 4,600 release, 200 inbound links from the planned articles, and 897 inline citation calls with bibliography records. All local links in the new articles resolve. The rendered directory, Explore, search, citations, and production routes remain release gates.
+
+## 4,800 release review
+
+The [production workflow](https://github.com/giodl73-repo/MAXIM/actions/runs/50264667775) deployed source commit `3ce72a0a7da24407939a84fc1807783f70d9c2f6`. The public build manifest matches that commit. The production audit counted 4,800 articles in the directory, Explore, and search index, all with inline citations.
+
+## 5,000 source review
+
+The [scope review](BATCH-05-PRELIMINARY-REVIEW.tsv) and [delivery ledger](BATCH-05-DELIVERY.tsv) record the 200 additions for slots 801–1000. The source audit matched all 200 paths to new articles over the 4,800 release and checked local links, the planned inbound link for each article, and 700 citation calls against the bibliography registry.
+
+| Dewey class | Planned | Delivered |
+| --- | ---: | ---: |
+| 000 | 7 | 8 |
+| 100 | 23 | 22 |
+| 200 | 21 | 20 |
+| 300 | 25 | 34 |
+| 400 | 19 | 16 |
+| 500 | 17 | 17 |
+| 600 | 13 | 15 |
+| 700 | 19 | 17 |
+| 800 | 30 | 30 |
+| 900 | 26 | 21 |
+| Total | 200 | 200 |
+
+Delivered divisions reflect the final scope of each article. For example, accessible exhibition design is classified in 069, language policy in 306, and ports and hinterlands in 387. The delivery ledger preserves those assignments alongside the scope review. The rendered directory, Explore, search, citations, and public routes remain release gates.
