@@ -712,62 +712,62 @@ See also [Homeric Similes and Everyday Labor](HOMERIC-SIMILES-AND-EVERYDAY-LABOR
 
 See also [Gulliver and the King of Brobdingnag](GULLIVER-AND-THE-KING-OF-BROBDINGNAG.md).
 
-See also [Literary genres](LITERARY-GENRES.md).
+See also [Literary genres](182-LITERARY-GENRES.md).
 
-See also [Nineteenth-century American literature](NINETEENTH-CENTURY-AMERICAN-LITERATURE.md).
+See also [Nineteenth-century American literature](188-NINETEENTH-CENTURY-AMERICAN-LITERATURE.md).
 
-See also [The classical Arabic ode](THE-CLASSICAL-ARABIC-ODE.md).
+See also [The classical Arabic ode](206-THE-CLASSICAL-ARABIC-ODE.md).
 
-See also [The Classic of Poetry](THE-CLASSIC-OF-POETRY.md).
+See also [The Classic of Poetry](205-THE-CLASSIC-OF-POETRY.md).
 
-See also [Openings in epic poetry](OPENINGS-IN-EPIC-POETRY.md).
+See also [Openings in epic poetry](184-OPENINGS-IN-EPIC-POETRY.md).
 
-See also [American modernist fiction](AMERICAN-MODERNIST-FICTION.md).
+See also [American modernist fiction](186-AMERICAN-MODERNIST-FICTION.md).
 
-See also [The Cairo Trilogy and modern Arabic fiction](THE-CAIRO-TRILOGY-AND-MODERN-ARABIC-FICTION.md).
+See also [The Cairo Trilogy and modern Arabic fiction](204-THE-CAIRO-TRILOGY-AND-MODERN-ARABIC-FICTION.md).
 
-See also [Chinese vernacular chapter novels](CHINESE-VERNACULAR-CHAPTER-NOVELS.md).
+See also [Chinese vernacular chapter novels](197-CHINESE-VERNACULAR-CHAPTER-NOVELS.md).
 
-See also [The lyric speaker](THE-LYRIC-SPEAKER.md).
+See also [The lyric speaker](185-THE-LYRIC-SPEAKER.md).
 
-See also [Canadian short fiction in English](CANADIAN-SHORT-FICTION-IN-ENGLISH.md).
+See also [Canadian short fiction in English](187-CANADIAN-SHORT-FICTION-IN-ENGLISH.md).
 
-See also [Arabic travel writing and the rihla](ARABIC-TRAVEL-WRITING-AND-THE-RIHLA.md).
+See also [Arabic travel writing and the rihla](196-ARABIC-TRAVEL-WRITING-AND-THE-RIHLA.md).
 
-See also [Vernacular fiction in the May Fourth era](VERNACULAR-FICTION-IN-THE-MAY-FOURTH-ERA.md).
+See also [Vernacular fiction in the May Fourth era](209-VERNACULAR-FICTION-IN-THE-MAY-FOURTH-ERA.md).
 
-See also [Elegy](ELEGY.md).
+See also [Elegy](181-ELEGY.md).
 
-See also [Working-class Montreal in French Canadian literature](WORKING-CLASS-MONTREAL-IN-FRENCH-CANADIAN-LITERATURE.md).
+See also [Working-class Montreal in French Canadian literature](193-WORKING-CLASS-MONTREAL-IN-FRENCH-CANADIAN-LITERATURE.md).
 
-See also [The Persian ghazal](THE-PERSIAN-GHAZAL.md).
+See also [The Persian ghazal](208-THE-PERSIAN-GHAZAL.md).
 
-See also [Literary life at the Heian court](LITERARY-LIFE-AT-THE-HEIAN-COURT.md).
+See also [Literary life at the Heian court](198-LITERARY-LIFE-AT-THE-HEIAN-COURT.md).
 
-See also [Ode](ODE.md).
+See also [Ode](183-ODE.md).
 
-See also [The Brazilian novel and Machado de Assis](THE-BRAZILIAN-NOVEL-AND-MACHADO-DE-ASSIS.md).
+See also [The Brazilian novel and Machado de Assis](194-THE-BRAZILIAN-NOVEL-AND-MACHADO-DE-ASSIS.md).
 
-See also [The early Arabic novel in Egypt](THE-EARLY-ARABIC-NOVEL-IN-EGYPT.md).
+See also [The early Arabic novel in Egypt](207-THE-EARLY-ARABIC-NOVEL-IN-EGYPT.md).
 
-See also [Tang regulated verse](TANG-REGULATED-VERSE.md).
+See also [Tang regulated verse](203-TANG-REGULATED-VERSE.md).
 
-See also [Gothic fiction](GOTHIC-FICTION.md).
+See also [Gothic fiction](190-GOTHIC-FICTION.md).
 
-See also [The Latin American Boom](THE-LATIN-AMERICAN-BOOM.md).
+See also [The Latin American Boom](195-THE-LATIN-AMERICAN-BOOM.md).
 
-See also [Philosophical storytelling in al-Andalus](PHILOSOPHICAL-STORYTELLING-IN-AL-ANDALUS.md).
+See also [Philosophical storytelling in al-Andalus](201-PHILOSOPHICAL-STORYTELLING-IN-AL-ANDALUS.md).
 
-See also [Qing literati satire in The Scholars](QING-LITERATI-SATIRE-IN-THE-SCHOLARS.md).
+See also [Qing literati satire in The Scholars](202-QING-LITERATI-SATIRE-IN-THE-SCHOLARS.md).
 
-See also [Bildungsroman](BILDUNGSROMAN.md).
+See also [Bildungsroman](180-BILDUNGSROMAN.md).
 
-See also [The Harlem Renaissance](THE-HARLEM-RENAISSANCE.md).
+See also [The Harlem Renaissance](189-THE-HARLEM-RENAISSANCE.md).
 
-See also [Night travel in Ibn Battuta’s Rihla](NIGHT-TRAVEL-IN-IBN-BATTUTAS-RIHLA.md).
+See also [Night travel in Ibn Battuta’s Rihla](200-NIGHT-TRAVEL-IN-IBN-BATTUTAS-RIHLA.md).
 
-See also [Naming the garden in Dream of the Red Chamber](NAMING-THE-GARDEN-IN-DREAM-OF-THE-RED-CHAMBER.md).
+See also [Naming the garden in Dream of the Red Chamber](199-NAMING-THE-GARDEN-IN-DREAM-OF-THE-RED-CHAMBER.md).
 
-See also [The frame of Mary Shelley’s The Last Man](THE-FRAME-OF-MARY-SHELLEYS-THE-LAST-MAN.md).
+See also [The frame of Mary Shelley’s The Last Man](191-THE-FRAME-OF-MARY-SHELLEYS-THE-LAST-MAN.md).
 
-See also [The publication of Joyce’s Dubliners](THE-PUBLICATION-OF-JOYCES-DUBLINERS.md).
+See also [The publication of Joyce’s Dubliners](192-THE-PUBLICATION-OF-JOYCES-DUBLINERS.md).

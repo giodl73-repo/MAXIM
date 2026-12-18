@@ -477,12 +477,12 @@ Eight topic plates are available. The outline below shows the planned
 - **Navigation** → [cartography/](../cartography/00-OVERVIEW.md)
 - **Survival baseline** → [read-this-first/](../read-this-first/00-OVERVIEW.md)
 
-See also [Continents and ocean basins](CONTINENTS-AND-OCEAN-BASINS.md).
+See also [Continents and ocean basins](10-CONTINENTS-AND-OCEAN-BASINS.md).
 
-See also [Mountain ranges and mountain belts](MOUNTAIN-RANGES-AND-MOUNTAIN-BELTS.md).
+See also [Mountain ranges and mountain belts](11-MOUNTAIN-RANGES-AND-MOUNTAIN-BELTS.md).
 
-See also [River basins and drainage divides](RIVER-BASINS-AND-DRAINAGE-DIVIDES.md).
+See also [River basins and drainage divides](12-RIVER-BASINS-AND-DRAINAGE-DIVIDES.md).
 
-See also [Coastal plains](COASTAL-PLAINS.md).
+See also [Coastal plains](09-COASTAL-PLAINS.md).
 
-See also [Transboundary basins](TRANSBOUNDARY-BASINS.md).
+See also [Transboundary basins](13-TRANSBOUNDARY-BASINS.md).

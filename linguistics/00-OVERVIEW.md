@@ -434,28 +434,28 @@ See also [Community Language Documentation Agreements](28-COMMUNITY-LANGUAGE-DOC
 
 See also [Serial Verbs and Event Structure](SERIAL-VERBS-AND-EVENT-STRUCTURE.md).
 
-See also [Phonetic transcription of speech sounds](PHONETIC-TRANSCRIPTION-OF-SPEECH-SOUNDS.md).
+See also [Phonetic transcription of speech sounds](37-PHONETIC-TRANSCRIPTION-OF-SPEECH-SOUNDS.md).
 
-See also [Language relatedness](LANGUAGE-RELATEDNESS.md).
+See also [Language relatedness](35-LANGUAGE-RELATEDNESS.md).
 
-See also [Alphabetic writing](ALPHABETIC-WRITING.md).
+See also [Alphabetic writing](31-ALPHABETIC-WRITING.md).
 
-See also [Articulation of speech](ARTICULATION-OF-SPEECH.md).
+See also [Articulation of speech](32-ARTICULATION-OF-SPEECH.md).
 
-See also [The comparative method in linguistics](THE-COMPARATIVE-METHOD-IN-LINGUISTICS.md).
+See also [The comparative method in linguistics](42-THE-COMPARATIVE-METHOD-IN-LINGUISTICS.md).
 
-See also [Phonemes and allophones](PHONEMES-AND-ALLOPHONES.md).
+See also [Phonemes and allophones](36-PHONEMES-AND-ALLOPHONES.md).
 
-See also [Regular and conditioned sound change](REGULAR-AND-CONDITIONED-SOUND-CHANGE.md).
+See also [Regular and conditioned sound change](39-REGULAR-AND-CONDITIONED-SOUND-CHANGE.md).
 
-See also [Abjads](ABJADS.md).
+See also [Abjads](30-ABJADS.md).
 
-See also [Syllable structure](SYLLABLE-STRUCTURE.md).
+See also [Syllable structure](41-SYLLABLE-STRUCTURE.md).
 
-See also [Internal reconstruction in linguistics](INTERNAL-RECONSTRUCTION-IN-LINGUISTICS.md).
+See also [Internal reconstruction in linguistics](34-INTERNAL-RECONSTRUCTION-IN-LINGUISTICS.md).
 
-See also [Script adoption](SCRIPT-ADOPTION.md).
+See also [Script adoption](40-SCRIPT-ADOPTION.md).
 
-See also [Phonotactics](PHONOTACTICS.md).
+See also [Phonotactics](38-PHONOTACTICS.md).
 
-See also [Family trees and wave models](FAMILY-TREES-AND-WAVE-MODELS.md).
+See also [Family trees and wave models](33-FAMILY-TREES-AND-WAVE-MODELS.md).

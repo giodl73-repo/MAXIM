@@ -272,10 +272,10 @@ See also [Regional Learned Society Transactions in New Zealand](23-REGIONAL-LEAR
 
 See also [Biographical Directories of Women Scientists](BIOGRAPHICAL-DIRECTORIES-OF-WOMEN-SCIENTISTS.md).
 
-See also [Primary and secondary sources](PRIMARY-AND-SECONDARY-SOURCES.md).
+See also [Primary and secondary sources](26-PRIMARY-AND-SECONDARY-SOURCES.md).
 
-See also [Public libraries](PUBLIC-LIBRARIES.md).
+See also [Public libraries](27-PUBLIC-LIBRARIES.md).
 
-See also [Knowledge organization](KNOWLEDGE-ORGANIZATION.md).
+See also [Knowledge organization](24-KNOWLEDGE-ORGANIZATION.md).
 
-See also [Reference works](REFERENCE-WORKS.md).
+See also [Reference works](28-REFERENCE-WORKS.md).

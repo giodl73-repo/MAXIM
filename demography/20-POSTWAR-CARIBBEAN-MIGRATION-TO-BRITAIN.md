@@ -1,0 +1,16 @@
+# Postwar Caribbean migration to Britain
+
+After the Second World War, people travelled from the Caribbean to Britain for work and to settle. The *Empire Windrush* became associated with this movement when its passengers arrived at Tilbury in June 1948. The *Ormonde* and *Almanzora* had already carried Caribbean migrants to Britain in 1947. Read together, the three passenger lists place the better-known voyage within a longer movement. [@r42WindrushArchives] [@r42WindrushShips]
+
+## Arrival and nationality
+
+Windrush Day marks 22 June 1948, although the ship's passenger list records 21 June as its arrival date. The British Nationality Act followed on 30 July and provided for citizenship of the United Kingdom and Colonies. The dates place the voyage before the statute, in a period when people from British colonies could already travel to Britain as British subjects. [@r42WindrushArchives] [@r42WindrushShips] [@r42BritishNationality1948]
+
+## What the lists record
+
+The passenger records can identify a person's recorded occupation, previous country of residence, and proposed address in Britain. A proposed address gives a lead about where a person intended to go. Later registration files and other records can show where they actually lived or worked. The two kinds of evidence answer different questions about settlement. [@r42WindrushShips] [@r42WindrushPassengerRecords]
+
+## See also
+
+- [Migration](04-MIGRATION.md)
+- [Family reunification](18-FAMILY-REUNIFICATION.md)

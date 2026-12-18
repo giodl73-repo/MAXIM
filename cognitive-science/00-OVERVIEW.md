@@ -358,12 +358,12 @@ See also [Spatial Navigation and Cognitive Maps](24-SPATIAL-COGNITIVE-MAPS.md).
 
 See also [Working-Memory Interference](25-WORKING-MEMORY-INTERFERENCE.md).
 
-See also [Encoding failures and retrieval failures](ENCODING-AND-RETRIEVAL-FAILURES.md).
+See also [Encoding failures and retrieval failures](27-ENCODING-AND-RETRIEVAL-FAILURES.md).
 
-See also [Recognition memory](RECOGNITION-MEMORY.md).
+See also [Recognition memory](28-RECOGNITION-MEMORY.md).
 
-See also [Semantic memory](SEMANTIC-MEMORY.md).
+See also [Semantic memory](29-SEMANTIC-MEMORY.md).
 
-See also [Context-dependent memory](CONTEXT-DEPENDENT-MEMORY.md).
+See also [Context-dependent memory](26-CONTEXT-DEPENDENT-MEMORY.md).
 
-See also [The generation effect in memory](THE-GENERATION-EFFECT-IN-MEMORY.md).
+See also [The generation effect in memory](30-THE-GENERATION-EFFECT-IN-MEMORY.md).

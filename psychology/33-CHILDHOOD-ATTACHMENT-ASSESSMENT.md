@@ -12,4 +12,4 @@ Methods for older children can use stories or interviews to examine how a child 
 
 - [psychology](00-OVERVIEW.md)
 
-See also [The still-face paradigm in infant research](THE-STILL-FACE-PARADIGM-IN-INFANT-RESEARCH.md).
+See also [The still-face paradigm in infant research](56-THE-STILL-FACE-PARADIGM-IN-INFANT-RESEARCH.md).

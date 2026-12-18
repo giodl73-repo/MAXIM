@@ -429,10 +429,10 @@ See also [Scale Invariance in Interval Timing](SCALE-INVARIANCE-IN-INTERVAL-TIMI
 
 See also [Object Permanence Task Design](OBJECT-PERMANENCE-TASK-DESIGN.md).
 
-See also [Temperament](TEMPERAMENT.md).
+See also [Temperament](55-TEMPERAMENT.md).
 
-See also [Personality traits across situations](PERSONALITY-TRAITS-ACROSS-SITUATIONS.md).
+See also [Personality traits across situations](53-PERSONALITY-TRAITS-ACROSS-SITUATIONS.md).
 
-See also [Domains and facets in Big Five measurement](DOMAINS-AND-FACETS-IN-BIG-FIVE-MEASUREMENT.md).
+See also [Domains and facets in Big Five measurement](51-DOMAINS-AND-FACETS-IN-BIG-FIVE-MEASUREMENT.md).
 
-See also [Self-concept](SELF-CONCEPT.md).
+See also [Self-concept](54-SELF-CONCEPT.md).

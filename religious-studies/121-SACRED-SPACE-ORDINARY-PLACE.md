@@ -12,6 +12,6 @@ People can keep a place sacred through recurrent acts and stories about previous
 
 - [Religious studies](00-OVERVIEW.md)
 
-See also [Shared sacred sites](SHARED-SACRED-SITES.md).
+See also [Shared sacred sites](160-SHARED-SACRED-SITES.md).
 
-See also [Domestic altars](DOMESTIC-ALTARS.md).
+See also [Domestic altars](156-DOMESTIC-ALTARS.md).

@@ -64,4 +64,4 @@ See also [Children’s Understanding of Testimony](22-CHILDRENS-TRUST-IN-TESTIMO
 
 See also [Executive Function in Middle Childhood](26-EXECUTIVE-FUNCTION-MIDDLE-CHILDHOOD.md).
 
-See also [Parenting styles](PARENTING-STYLES.md).
+See also [Parenting styles](52-PARENTING-STYLES.md).

@@ -26,4 +26,4 @@ See also [internalism and externalism about justification](42-INTERNALISM-EXTERN
 
 See also [Skepticism and Epistemic Closure](55-SKEPTICISM-AND-EPISTEMIC-CLOSURE.md).
 
-See also [Practical stakes and knowledge](PRACTICAL-STAKES-AND-KNOWLEDGE.md).
+See also [Practical stakes and knowledge](86-PRACTICAL-STAKES-AND-KNOWLEDGE.md).

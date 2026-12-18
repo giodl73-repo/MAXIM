@@ -62,4 +62,4 @@ See also [Pilgrimage to Santiago and Devotional Itineraries](102-SANTIAGO-PILGRI
 
 See also [The Lectionary and the Church Year](104-LECTIONARY-CHURCH-YEAR.md).
 
-See also [Liturgical time and remembrance](LITURGICAL-TIME-AND-REMEMBRANCE.md).
+See also [Liturgical time and remembrance](157-LITURGICAL-TIME-AND-REMEMBRANCE.md).

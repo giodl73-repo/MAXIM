@@ -227,14 +227,14 @@ See also [Warehouse Receipts in Commodity Trade](WAREHOUSE-RECEIPTS-IN-COMMODITY
 
 See also [Piece Rates and Labor Incentives](PIECE-RATES-AND-LABOR-INCENTIVES.md).
 
-See also [Markets as institutions](MARKETS-AS-INSTITUTIONS.md).
+See also [Markets as institutions](38-MARKETS-AS-INSTITUTIONS.md).
 
-See also [Supply and demand](SUPPLY-AND-DEMAND.md).
+See also [Supply and demand](41-SUPPLY-AND-DEMAND.md).
 
-See also [Scarcity and feasible choices](SCARCITY-AND-FEASIBLE-CHOICES.md).
+See also [Scarcity and feasible choices](40-SCARCITY-AND-FEASIBLE-CHOICES.md).
 
-See also [Opportunity cost](OPPORTUNITY-COST.md).
+See also [Opportunity cost](39-OPPORTUNITY-COST.md).
 
-See also [Automatic stabilizers](AUTOMATIC-STABILIZERS.md).
+See also [Automatic stabilizers](36-AUTOMATIC-STABILIZERS.md).
 
-See also [Market concentration](MARKET-CONCENTRATION.md).
+See also [Market concentration](37-MARKET-CONCENTRATION.md).

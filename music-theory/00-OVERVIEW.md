@@ -404,12 +404,12 @@ See also [Multipart Singing at Baltic Festivals](MULTIPART-SINGING-AT-BALTIC-FES
 
 See also [Nubian Wedding Music in Cairo](NUBIAN-WEDDING-MUSIC-IN-CAIRO.md).
 
-See also [Binary and ternary musical forms](BINARY-AND-TERNARY-MUSICAL-FORMS.md).
+See also [Binary and ternary musical forms](25-BINARY-AND-TERNARY-MUSICAL-FORMS.md).
 
-See also [Hearing and notating syncopation](HEARING-AND-NOTATING-SYNCOPATION.md).
+See also [Hearing and notating syncopation](27-HEARING-AND-NOTATING-SYNCOPATION.md).
 
-See also [Harmonic function in tonal music](HARMONIC-FUNCTION-IN-TONAL-MUSIC.md).
+See also [Harmonic function in tonal music](26-HARMONIC-FUNCTION-IN-TONAL-MUSIC.md).
 
-See also [Imitative counterpoint](IMITATIVE-COUNTERPOINT.md).
+See also [Imitative counterpoint](28-IMITATIVE-COUNTERPOINT.md).
 
-See also [The recurring theme in Berlioz's Symphonie fantastique](THE-RECURRING-THEME-IN-BERLIOZS-SYMPHONIE-FANTASTIQUE.md).
+See also [The recurring theme in Berlioz's Symphonie fantastique](29-THE-RECURRING-THEME-IN-BERLIOZS-SYMPHONIE-FANTASTIQUE.md).

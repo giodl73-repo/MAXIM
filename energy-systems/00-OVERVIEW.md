@@ -686,6 +686,6 @@ WHAT ENERGY SYSTEMS QUESTION?
             └──► nuclear/ directory (neutronics, thermal hydraulics, safety)
 ```
 
-See also [Electric power transmission and distribution](ELECTRIC-POWER-TRANSMISSION-AND-DISTRIBUTION.md).
+See also [Electric power transmission and distribution](11-ELECTRIC-POWER-TRANSMISSION-AND-DISTRIBUTION.md).
 
-See also [Electricity generation and generating capacity](ELECTRICITY-GENERATION-AND-GENERATING-CAPACITY.md).
+See also [Electricity generation and generating capacity](12-ELECTRICITY-GENERATION-AND-GENERATING-CAPACITY.md).

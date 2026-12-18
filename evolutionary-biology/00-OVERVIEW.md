@@ -334,10 +334,10 @@ continuum.
 
 See also [Reaction Norms and Phenotypic Plasticity](10-REACTION-NORMS-PLASTICITY.md).
 
-See also [Evolutionary fitness](EVOLUTIONARY-FITNESS.md).
+See also [Evolutionary fitness](13-EVOLUTIONARY-FITNESS.md).
 
-See also [Evolutionary adaptation](EVOLUTIONARY-ADAPTATION.md).
+See also [Evolutionary adaptation](12-EVOLUTIONARY-ADAPTATION.md).
 
-See also [Mate choice and mating competition](MATE-CHOICE-AND-MATING-COMPETITION.md).
+See also [Mate choice and mating competition](14-MATE-CHOICE-AND-MATING-COMPETITION.md).
 
-See also [Evidence for reciprocal evolution](EVIDENCE-FOR-RECIPROCAL-EVOLUTION.md).
+See also [Evidence for reciprocal evolution](11-EVIDENCE-FOR-RECIPROCAL-EVOLUTION.md).

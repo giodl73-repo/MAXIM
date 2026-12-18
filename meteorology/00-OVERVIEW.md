@@ -195,4 +195,4 @@ Meteorology is numerical PDE solving under chaos. The atmosphere obeys the Navie
 
 **Pressure decreases exponentially with altitude** — The pressure scale height is ~8 km (pressure halves every ~5.5 km). At Denver (1.6 km), pressure is ~83% of sea level. At Mt. Everest (8.8 km), it's ~33%. There's no abrupt "edge" — just exponential thinning.
 
-See also [Monsoon circulation](MONSOON-CIRCULATION.md).
+See also [Monsoon circulation](11-MONSOON-CIRCULATION.md).

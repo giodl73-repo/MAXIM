@@ -268,14 +268,14 @@ See also [School Textbook Adoption](SCHOOL-TEXTBOOK-ADOPTION.md).
 
 See also [Adult Education Evening Institutes](ADULT-EDUCATION-EVENING-INSTITUTES.md).
 
-See also [Education systems and pathways](EDUCATION-SYSTEMS-AND-PATHWAYS.md).
+See also [Education systems and pathways](34-EDUCATION-SYSTEMS-AND-PATHWAYS.md).
 
-See also [Compulsory schooling](COMPULSORY-SCHOOLING.md).
+See also [Compulsory schooling](33-COMPULSORY-SCHOOLING.md).
 
-See also [School funding sources](SCHOOL-FUNDING-SOURCES.md).
+See also [School funding sources](37-SCHOOL-FUNDING-SOURCES.md).
 
-See also [Higher education qualification levels](HIGHER-EDUCATION-QUALIFICATION-LEVELS.md).
+See also [Higher education qualification levels](35-HIGHER-EDUCATION-QUALIFICATION-LEVELS.md).
 
-See also [Noncredit workforce education at community colleges](NONCREDIT-WORKFORCE-EDUCATION-AT-COMMUNITY-COLLEGES.md).
+See also [Noncredit workforce education at community colleges](36-NONCREDIT-WORKFORCE-EDUCATION-AT-COMMUNITY-COLLEGES.md).
 
-See also [Apprenticeship agreements](APPRENTICESHIP-AGREEMENTS.md).
+See also [Apprenticeship agreements](32-APPRENTICESHIP-AGREEMENTS.md).

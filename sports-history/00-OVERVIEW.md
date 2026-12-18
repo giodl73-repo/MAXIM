@@ -633,10 +633,10 @@ See also [Sepak Takraw and Regional Sporting Institutions](11-SEPAK-TAKRAW-SPORT
 
 See also [Women’s Rowing Clubs and Competition Rules](WOMENS-ROWING-CLUBS-AND-COMPETITION-RULES.md).
 
-See also [Association football](ASSOCIATION-FOOTBALL.md).
+See also [Association football](12-ASSOCIATION-FOOTBALL.md).
 
-See also [Cricket](CRICKET.md).
+See also [Cricket](13-CRICKET.md).
 
-See also [Rugby union](RUGBY-UNION.md).
+See also [Rugby union](15-RUGBY-UNION.md).
 
-See also [League competition formats](LEAGUE-COMPETITION-FORMATS.md).
+See also [League competition formats](14-LEAGUE-COMPETITION-FORMATS.md).

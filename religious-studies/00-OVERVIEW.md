@@ -545,17 +545,17 @@ See also [Ecclesiastes and the Limits of Wisdom](ECCLESIASTES-AND-THE-LIMITS-OF-
 
 See also [Religious Diversity and Epistemic Disagreement](RELIGIOUS-DIVERSITY-AND-EPISTEMIC-DISAGREEMENT.md).
 
-See also [Religious authority](RELIGIOUS-AUTHORITY.md).
+See also [Religious authority](158-RELIGIOUS-AUTHORITY.md).
 
-See also [Country and songlines in Aboriginal Australian traditions](COUNTRY-AND-SONGLINES.md).
+See also [Country and songlines in Aboriginal Australian traditions](164-COUNTRY-AND-SONGLINES.md).
 
-See also [Māori religious traditions](MAORI-RELIGIOUS-TRADITIONS.md).
+See also [Māori religious traditions](170-MAORI-RELIGIOUS-TRADITIONS.md).
 
-See also [Religious ritual](RELIGIOUS-RITUAL.md).
+See also [Religious ritual](159-RELIGIOUS-RITUAL.md).
 
-See also [Hawaiian religious traditions](HAWAIIAN-RELIGIOUS-TRADITIONS.md).
+See also [Hawaiian religious traditions](165-HAWAIIAN-RELIGIOUS-TRADITIONS.md).
 ## See also
 
-- [Afro-Brazilian Catholic brotherhoods](AFRO-BRAZILIAN-CATHOLIC-BROTHERHOODS.md)
+- [Afro-Brazilian Catholic brotherhoods](162-AFRO-BRAZILIAN-CATHOLIC-BROTHERHOODS.md)
 
-See also [The Lakota Sun Dance at Standing Rock in 1936](THE-LAKOTA-SUN-DANCE-AT-STANDING-ROCK-IN-1936.md).
+See also [The Lakota Sun Dance at Standing Rock in 1936](173-THE-LAKOTA-SUN-DANCE-AT-STANDING-ROCK-IN-1936.md).

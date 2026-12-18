@@ -38,4 +38,4 @@ See also [philosophy of science](06-PHILOSOPHY-OF-SCIENCE.md).
 
 [The sorites paradox and vagueness](32-SORITES-PARADOX-VAGUENESS.md) examines a different use of induction in arguments about borderline cases.
 
-See also [Goodman’s new riddle of induction](GOODMANS-NEW-RIDDLE-OF-INDUCTION.md).
+See also [Goodman’s new riddle of induction](84-GOODMANS-NEW-RIDDLE-OF-INDUCTION.md).

@@ -255,12 +255,12 @@ Early commercial exhibition took several forms. Edison’s Kinetoscope served in
 
 **"The auteur theory means the director makes all the decisions."** Auteur theory (Cahiers du Cinéma critics, 1950s) is a critical interpretive framework claiming a consistent personal vision across a director's body of work. It's a theory of criticism, not of production. Directors work within studio constraints, with strong creative contributors (DPs, editors, composers). The auteur theory correctly identifies directorial vision as often the through-line, but overstates the director's singular control.
 
-See also [Documentary film](DOCUMENTARY-FILM.md).
+See also [Documentary film](14-DOCUMENTARY-FILM.md).
 
-See also [Film genres](FILM-GENRES.md).
+See also [Film genres](16-FILM-GENRES.md).
 
-See also [Film adaptation](FILM-ADAPTATION.md).
+See also [Film adaptation](15-FILM-ADAPTATION.md).
 
-See also [Soviet montage theory](SOVIET-MONTAGE-THEORY.md).
+See also [Soviet montage theory](17-SOVIET-MONTAGE-THEORY.md).
 
-See also [The Odessa Steps sequence in Battleship Potemkin](THE-ODESSA-STEPS-SEQUENCE-IN-BATTLESHIP-POTEMKIN.md).
+See also [The Odessa Steps sequence in Battleship Potemkin](18-THE-ODESSA-STEPS-SEQUENCE-IN-BATTLESHIP-POTEMKIN.md).

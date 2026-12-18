@@ -229,10 +229,10 @@ See also [Community Mental Health Outreach](15-COMMUNITY-MENTAL-HEALTH-OUTREACH.
 
 See also [Harm Reduction Service Delivery](HARM-REDUCTION-SERVICE-DELIVERY.md).
 
-See also [Screening and diagnostic follow-up](SCREENING-AND-DIAGNOSTIC-FOLLOW-UP.md).
+See also [Screening and diagnostic follow-up](19-SCREENING-AND-DIAGNOSTIC-FOLLOW-UP.md).
 
-See also [Primary care](PRIMARY-CARE.md).
+See also [Primary care](18-PRIMARY-CARE.md).
 
-See also [Health system financing](HEALTH-SYSTEM-FINANCING.md).
+See also [Health system financing](17-HEALTH-SYSTEM-FINANCING.md).
 
-See also [Community health workers in Brazil's Family Health Strategy](COMMUNITY-HEALTH-WORKERS-IN-BRAZILS-FAMILY-HEALTH-STRATEGY.md).
+See also [Community health workers in Brazil's Family Health Strategy](16-COMMUNITY-HEALTH-WORKERS-IN-BRAZILS-FAMILY-HEALTH-STRATEGY.md).

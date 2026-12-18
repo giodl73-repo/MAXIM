@@ -329,12 +329,12 @@ See also [Selected and Elected Upper Chambers](14-UPPER-CHAMBER-SELECTION.md).
 
 See also [Compensation in Mixed-Member Elections](COMPENSATION-IN-MIXED-MEMBER-ELECTIONS.md).
 
-See also [Federalism](FEDERALISM.md).
+See also [Federalism](18-FEDERALISM.md).
 
-See also [Unitary states](UNITARY-STATES.md).
+See also [Unitary states](21-UNITARY-STATES.md).
 
-See also [Confederations](CONFEDERATIONS.md).
+See also [Confederations](17-CONFEDERATIONS.md).
 
-See also [Separation of powers](SEPARATION-OF-POWERS.md).
+See also [Separation of powers](20-SEPARATION-OF-POWERS.md).
 
-See also [Presidential government](PRESIDENTIAL-GOVERNMENT.md).
+See also [Presidential government](19-PRESIDENTIAL-GOVERNMENT.md).

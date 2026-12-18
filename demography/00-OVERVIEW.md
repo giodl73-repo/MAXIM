@@ -209,14 +209,14 @@ TRANSITION:
 
 See also [Intercensal Population Estimates](16-INTERCENSAL-POPULATION-ESTIMATES.md).
 
-See also [Circular migration](CIRCULAR-MIGRATION.md).
+See also [Circular migration](17-CIRCULAR-MIGRATION.md).
 
-See also [International migration and temporary mobility](INTERNATIONAL-MIGRATION-AND-TEMPORARY-MOBILITY.md).
+See also [International migration and temporary mobility](22-INTERNATIONAL-MIGRATION-AND-TEMPORARY-MOBILITY.md).
 
-See also [Reasons for internal migration](REASONS-FOR-INTERNAL-MIGRATION.md).
+See also [Reasons for internal migration](21-REASONS-FOR-INTERNAL-MIGRATION.md).
 
-See also [Forced migration](FORCED-MIGRATION.md).
+See also [Forced migration](19-FORCED-MIGRATION.md).
 
-See also [Family reunification](FAMILY-REUNIFICATION.md).
+See also [Family reunification](18-FAMILY-REUNIFICATION.md).
 
-See also [Postwar Caribbean migration to Britain](POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md).
+See also [Postwar Caribbean migration to Britain](20-POSTWAR-CARIBBEAN-MIGRATION-TO-BRITAIN.md).

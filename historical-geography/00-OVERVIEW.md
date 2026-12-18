@@ -521,44 +521,44 @@ See also [Guano Islands and Peruvian Export Administration](GUANO-ISLANDS-AND-PE
 
 See also [Samoan Plantation Districts](SAMOAN-PLANTATION-DISTRICTS.md).
 
-See also [Ancient Egypt’s kingdoms and intermediate periods](ANCIENT-EGYPTS-KINGDOMS-AND-INTERMEDIATE-PERIODS.md).
+See also [Ancient Egypt’s kingdoms and intermediate periods](184-ANCIENT-EGYPTS-KINGDOMS-AND-INTERMEDIATE-PERIODS.md).
 
-See also [Cities of the Indus civilization](CITIES-OF-THE-INDUS-CIVILIZATION.md).
+See also [Cities of the Indus civilization](186-CITIES-OF-THE-INDUS-CIVILIZATION.md).
 
-See also [Indigenous North American societies before European colonization](INDIGENOUS-NORTH-AMERICAN-SOCIETIES-BEFORE-EUROPEAN-COLONIZATION.md).
+See also [Indigenous North American societies before European colonization](199-INDIGENOUS-NORTH-AMERICAN-SOCIETIES-BEFORE-EUROPEAN-COLONIZATION.md).
 
-See also [Cities and states in ancient Mesopotamia](CITIES-AND-STATES-IN-ANCIENT-MESOPOTAMIA.md).
+See also [Cities and states in ancient Mesopotamia](185-CITIES-AND-STATES-IN-ANCIENT-MESOPOTAMIA.md).
 
-See also [The Maurya Empire](THE-MAURYA-EMPIRE.md).
+See also [The Maurya Empire](190-THE-MAURYA-EMPIRE.md).
 
-See also [Ancient Mesoamerica](ANCIENT-MESOAMERICA.md).
+See also [Ancient Mesoamerica](197-ANCIENT-MESOAMERICA.md).
 
-See also [The Greek polis](THE-GREEK-POLIS.md).
+See also [The Greek polis](188-THE-GREEK-POLIS.md).
 
-See also [The Gupta Empire](THE-GUPTA-EMPIRE.md).
+See also [The Gupta Empire](189-THE-GUPTA-EMPIRE.md).
 
-See also [Cities and rulers in the Classic Maya world](CITIES-AND-RULERS-IN-THE-CLASSIC-MAYA-WORLD.md).
+See also [Cities and rulers in the Classic Maya world](198-CITIES-AND-RULERS-IN-THE-CLASSIC-MAYA-WORLD.md).
 
-See also [Rome from Republic to Principate](ROME-FROM-REPUBLIC-TO-PRINCIPATE.md).
+See also [Rome from Republic to Principate](187-ROME-FROM-REPUBLIC-TO-PRINCIPATE.md).
 
-See also [Delhi Sultanate patronage at the Qutb complex](DELHI-SULTANATE-PATRONAGE-AT-THE-QUTB-COMPLEX.md).
+See also [Delhi Sultanate patronage at the Qutb complex](193-DELHI-SULTANATE-PATRONAGE-AT-THE-QUTB-COMPLEX.md).
 
-See also [Tribute in the Aztec Empire](TRIBUTE-IN-THE-AZTEC-EMPIRE.md).
+See also [Tribute in the Aztec Empire](202-TRIBUTE-IN-THE-AZTEC-EMPIRE.md).
 
-See also [Coalfields and industrial regions in Europe](COALFIELDS-AND-INDUSTRIAL-REGIONS-IN-EUROPE.md).
+See also [Coalfields and industrial regions in Europe](191-COALFIELDS-AND-INDUSTRIAL-REGIONS-IN-EUROPE.md).
 
-See also [Trading ports of the Strait of Malacca](TRADING-PORTS-OF-THE-STRAIT-OF-MALACCA.md).
+See also [Trading ports of the Strait of Malacca](195-TRADING-PORTS-OF-THE-STRAIT-OF-MALACCA.md).
 
-See also [Railroad land grants and US westward expansion](RAILROAD-LAND-GRANTS-AND-US-WESTWARD-EXPANSION.md).
+See also [Railroad land grants and US westward expansion](200-RAILROAD-LAND-GRANTS-AND-US-WESTWARD-EXPANSION.md).
 
-See also [Urban corridors](URBAN-CORRIDORS.md).
+See also [Urban corridors](183-URBAN-CORRIDORS.md).
 
-See also [The Berlin Conference of 1884–1885](THE-BERLIN-CONFERENCE-OF-1884-1885.md).
+See also [The Berlin Conference of 1884–1885](196-THE-BERLIN-CONFERENCE-OF-1884-1885.md).
 
-See also [Printing and examinations in Song China](PRINTING-AND-EXAMINATIONS-IN-SONG-CHINA.md).
+See also [Printing and examinations in Song China](194-PRINTING-AND-EXAMINATIONS-IN-SONG-CHINA.md).
 
-See also [The Erie Canal and New York’s hinterland](THE-ERIE-CANAL-AND-NEW-YORKS-HINTERLAND.md).
+See also [The Erie Canal and New York’s hinterland](201-THE-ERIE-CANAL-AND-NEW-YORKS-HINTERLAND.md).
 
-See also [The Rhine–Meuse–Scheldt delta as a port region](THE-RHINE-MEUSE-SCHELDT-DELTA-AS-A-PORT-REGION.md).
+See also [The Rhine–Meuse–Scheldt delta as a port region](182-THE-RHINE-MEUSE-SCHELDT-DELTA-AS-A-PORT-REGION.md).
 
-See also [Venetian trade with Alexandria](VENETIAN-TRADE-WITH-ALEXANDRIA.md).
+See also [Venetian trade with Alexandria](192-VENETIAN-TRADE-WITH-ALEXANDRIA.md).
