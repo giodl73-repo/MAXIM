@@ -272,3 +272,5 @@ See also [Film sound](20-FILM-SOUND.md).
 See also [Film aspect ratio](21-FILM-ASPECT-RATIO.md).
 
 See also [Nonfiction film ethics](22-NONFICTION-FILM-ETHICS.md).
+
+See also [Framing and camera placement in cinematography](FRAMING-AND-CAMERA-PLACEMENT-IN-CINEMATOGRAPHY.md).
