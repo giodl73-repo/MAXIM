@@ -258,3 +258,5 @@ See also [Competition and monopoly](COMPETITION-AND-MONOPOLY.md).
 See also [Labor markets](LABOR-MARKETS.md).
 
 See also [Wage determination](WAGE-DETERMINATION.md).
+
+See also [Measuring economic growth](MEASURING-ECONOMIC-GROWTH.md).
