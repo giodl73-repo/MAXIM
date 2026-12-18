@@ -787,3 +787,15 @@ See also [Ottoman prose literature](215-OTTOMAN-PROSE-LITERATURE.md).
 See also [Korean modern literature](216-KOREAN-MODERN-LITERATURE.md).
 
 See also [Satire](217-SATIRE.md).
+
+See also [Chilean literature](218-CHILEAN-LITERATURE.md).
+
+See also [Modern Turkish literature](219-MODERN-TURKISH-LITERATURE.md).
+
+See also [Vietnamese modern literature](220-VIETNAMESE-MODERN-LITERATURE.md).
+
+See also [Literary allegory](221-LITERARY-ALLEGORY.md).
+
+See also [Caribbean literature in English](222-CARIBBEAN-LITERATURE-IN-ENGLISH.md).
+
+See also [Modern Hebrew fiction](223-MODERN-HEBREW-FICTION.md).

@@ -1,0 +1,16 @@
+# Literary allegory
+
+**Allegory** sustains a second level of meaning through connected elements of a narrative. Individual details can have symbolic force without forming part of an allegorical structure. The distinction concerns how repeatedly and systematically the relationships carry meaning. [@ebsco-allegory-wave2]
+
+## Following Christian's burden
+
+In Part I of John Bunyan's *The Pilgrim's Progress*, Christian learns of danger through reading a book and sets out carrying a burden. At the cross, the burden falls away. His journey continues through places such as Vanity Fair, where the travelers' decisions put their commitments under pressure. The burden, the road, and the encounters develop a religious account of guilt, relief, and perseverance through the structure of the journey. [@gutenberg-bunyan-pilgrim-wave2]
+
+## Reading a recurring symbol
+
+In Chapter I of *The Great Gatsby*, Nick sees Gatsby stretch his arms toward a distant green light. The light marks a physical place and comes to suggest a longing directed across the water. Its recurrence matters, but readers can interpret that symbol without assigning every person and event in the novel a fixed counterpart. Allegorical reading gains force when a set of correspondences develops together rather than when an individual detail admits a figurative reading. [@gutenberg-gatsby-wave2; @ebsco-allegory-wave2]
+
+## See also
+
+- [Critical Theory](07-CRITICAL-THEORY.md)
+- [Satire](217-SATIRE.md)
