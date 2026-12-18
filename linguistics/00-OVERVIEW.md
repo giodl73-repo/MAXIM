@@ -491,3 +491,5 @@ See also [Contact-induced grammatical change](56-CONTACT-INDUCED-GRAMMATICAL-CHA
 See also [Etymological respelling in English](ETYMOLOGICAL-RESPELLING-IN-ENGLISH.md).
 
 See also [Consonant inventories](CONSONANT-INVENTORIES.md).
+
+See also [Romanization](ROMANIZATION.md).
