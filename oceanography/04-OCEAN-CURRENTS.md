@@ -407,3 +407,5 @@ DRAKE PASSAGE EFFECT:
   → ACC established → thermal isolation of Antarctica → glaciation
   Closing Drake would redirect warm water to Antarctica → deglaciation
 ```
+
+See also [Ocean circulation](OCEAN-CIRCULATION.md).

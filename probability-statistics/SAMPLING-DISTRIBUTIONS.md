@@ -11,3 +11,5 @@ The standard deviation of a sampling distribution is called the statistic's **st
 ## See also
 
 - [Probability and statistics](00-OVERVIEW.md)
+
+See also [Prediction intervals](../statistics-applied/PREDICTION-INTERVALS.md).
