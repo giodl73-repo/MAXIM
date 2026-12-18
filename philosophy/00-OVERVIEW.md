@@ -569,3 +569,5 @@ See also [Act and rule consequentialism](89-ACT-AND-RULE-CONSEQUENTIALISM.md).
 See also [Correspondence theories of truth](83-CORRESPONDENCE-THEORIES-OF-TRUTH.md).
 
 See also [Perfect and imperfect duties in Kant’s ethics](93-PERFECT-AND-IMPERFECT-DUTIES-IN-KANTS-ETHICS.md).
+
+See also [The doctrine of double effect](95-DOCTRINE-OF-DOUBLE-EFFECT.md).
