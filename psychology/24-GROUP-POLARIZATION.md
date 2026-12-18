@@ -25,3 +25,5 @@ Consider a committee choosing between two funding proposals. Ask each member for
 Group polarization describes the direction of change in judgments. Assessing whether the final position became better informed also requires evaluating the reasons heard, their accuracy, and what evidence the discussion left out. [@r35Polarization]
 
 See also [social identity and intergroup categorization](16-SOCIAL-IDENTITY-INTERGROUP-CATEGORIZATION.md).
+
+See also [Social loafing](SOCIAL-LOAFING.md).

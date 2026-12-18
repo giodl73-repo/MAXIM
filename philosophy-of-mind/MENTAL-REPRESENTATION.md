@@ -14,3 +14,5 @@ Representations can be inaccurate. Someone might remember a footbridge in the wr
 
 - [Intentionality](INTENTIONALITY.md)
 - [Externalism about mental content](EXTERNALISM-ABOUT-MENTAL-CONTENT.md)
+
+See also [Propositional attitudes](PROPOSITIONAL-ATTITUDES.md).
