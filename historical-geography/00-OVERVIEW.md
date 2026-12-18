@@ -608,3 +608,5 @@ See also [The transfer of power in the Dutch East Indies](223-TRANSFER-OF-POWER-
 See also [The Tang dynasty](THE-TANG-DYNASTY.md).
 
 See also [The American Revolution](THE-AMERICAN-REVOLUTION.md).
+
+See also [The Italian Renaissance and its states](THE-ITALIAN-RENAISSANCE-AND-ITS-STATES.md).
