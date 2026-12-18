@@ -57,3 +57,5 @@ Read the way recognition is staged in Kalidasa. Ask what the audience knows when
 See also [The Urdu ghazal](THE-URDU-GHAZAL.md).
 
 See also [Kazi Nazrul Islam and Bengali poetry](KAZI-NAZRUL-ISLAM-AND-BENGALI-POETRY.md).
+
+See also [The modern Tamil short story](THE-MODERN-TAMIL-SHORT-STORY.md).
