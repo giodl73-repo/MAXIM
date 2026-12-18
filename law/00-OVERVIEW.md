@@ -379,3 +379,5 @@ See also [Civil codes and legal codification](CIVIL-CODES-AND-LEGAL-CODIFICATION
 See also [Appellate standards of review](APPELLATE-STANDARDS-OF-REVIEW.md).
 
 See also [Rule of law](RULE-OF-LAW.md).
+
+See also [Sources of international law](SOURCES-OF-INTERNATIONAL-LAW.md).

@@ -1,0 +1,14 @@
+# Civic participation
+
+Civic participation is involvement in the shared life of a community. It includes activities such as attending a public meeting, volunteering through an association, and helping organize a neighborhood response to a problem. Different activities connect people to different institutions and give them different ways to influence shared decisions. [@r50CivicLife]
+
+## What counts in a survey
+
+A person can prepare meals through a nonprofit or deliver groceries directly to a neighbor. The first action can count as formal volunteering through an organization, while the second can count as informal help. The AmeriCorps and Census Bureau survey program distinguishes these kinds of participation so that work outside organizations remains visible. [@r50CivicLife]
+
+A participation rate depends on what respondents are asked and the period the question covers. A survey about whether a person volunteered at least once can describe how widely an activity occurs. Questions about frequency, hours, and who was served give different information about the level and reach of involvement. [@r50CivicLife]
+
+## See also
+
+- [Neighborhood social networks](11-NEIGHBORHOOD-SOCIAL-NETWORKS.md)
+- [Religion and civil society](../religious-studies/RELIGION-AND-CIVIL-SOCIETY.md)
