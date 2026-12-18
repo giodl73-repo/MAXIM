@@ -595,3 +595,5 @@ See also [Buddhist philosophy](105-BUDDHIST-PHILOSOPHY.md).
 See also [Reliabilism](RELIABILISM.md).
 
 See also [The a priori](THE-A-PRIORI.md).
+
+See also [Practical reason](PRACTICAL-REASON.md).

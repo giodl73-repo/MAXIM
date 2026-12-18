@@ -464,3 +464,7 @@ See also [Ebbinghaus’s savings method](68-EBBINGHAUS-SAVINGS-METHOD.md).
 See also [Transfer of learning](TRANSFER-OF-LEARNING.md).
 
 See also [Adult development](ADULT-DEVELOPMENT.md).
+
+See also [Psychological resilience](PSYCHOLOGICAL-RESILIENCE.md).
+
+See also [Habituation](HABITUATION.md).
