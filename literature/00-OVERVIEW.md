@@ -861,3 +861,5 @@ See also [The French Enlightenment philosophical tale](THE-FRENCH-ENLIGHTENMENT-
 See also [Malhun poetry in Morocco](MALHUN-POETRY-IN-MOROCCO.md).
 
 See also [Malay literary autobiography and Hikayat Abdullah](MALAY-LITERARY-AUTOBIOGRAPHY-AND-HIKAYAT-ABDULLAH.md).
+
+See also [Literary realism](LITERARY-REALISM.md).
