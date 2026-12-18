@@ -241,3 +241,9 @@ See also [Buffers and Polyprotic Equilibria](13-POLYPROTIC-BUFFERS.md).
 See also [Partition Ratios and Extraction Equilibria](14-PARTITION-AND-EXTRACTION-EQUILIBRIA.md).
 
 See also [Dilution and Ionic Strength](DILUTION-AND-IONIC-STRENGTH.md).
+
+See also [Solids, liquids, and gases](15-SOLIDS-LIQUIDS-AND-GASES.md).
+
+See also [Bond polarity and molecular polarity](16-BOND-POLARITY-AND-MOLECULAR-POLARITY.md).
+
+See also [Chemical equilibrium](17-CHEMICAL-EQUILIBRIUM.md).

@@ -1,10 +1,23 @@
-"""Identify numbered guides consistently across browse and search."""
+"""Identify published guides consistently across browse and search."""
+import csv
+from functools import cache
+from pathlib import Path
 import re
 from urllib.parse import unquote, urlsplit
 
 
+@cache
+def catalog_routes():
+    catalog = Path(__file__).resolve().parents[1] / "context/waves/road-to-4000/DEWEY-ENTRIES.tsv"
+    with catalog.open(encoding="utf-8", newline="") as handle:
+        return {
+            row["entry_path"].removesuffix(".md")
+            for row in csv.DictReader(handle, delimiter="\t")
+        }
+
+
 def guide_module(location):
-    """Return the module for a local numbered guide path or URL."""
+    """Return the module for a numbered or cataloged local guide."""
     url = urlsplit(location)
     path = unquote(url.path)
     parts = path.strip("/").split("/")
@@ -14,7 +27,8 @@ def guide_module(location):
         or path.startswith("/")
         or len(parts) != 2
         or not re.fullmatch(r"[a-z][a-z0-9-]*", parts[0])
-        or not re.match(r"^[0-9]{2,}-", parts[1])
     ):
         return None
-    return parts[0]
+    if re.match(r"^[0-9]{2,}-", parts[1]) or path.rstrip("/").removesuffix(".md") in catalog_routes():
+        return parts[0]
+    return None

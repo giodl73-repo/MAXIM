@@ -254,3 +254,13 @@ Early commercial exhibition took several forms. Edison’s Kinetoscope served in
 **"CGI replaced practical effects."** High-end productions use both extensively. Practical effects (physical models, pyrotechnics, prosthetics) are still preferred for many situations: they're cheaper, they interact with real light naturally, and they give actors something to react to. CGI is essential for elements that can't practically exist: space battles, scale miniature destruction, digital crowd duplication. Modern blockbusters are a hybrid.
 
 **"The auteur theory means the director makes all the decisions."** Auteur theory (Cahiers du Cinéma critics, 1950s) is a critical interpretive framework claiming a consistent personal vision across a director's body of work. It's a theory of criticism, not of production. Directors work within studio constraints, with strong creative contributors (DPs, editors, composers). The auteur theory correctly identifies directorial vision as often the through-line, but overstates the director's singular control.
+
+See also [Documentary film](14-DOCUMENTARY-FILM.md).
+
+See also [Film genres](16-FILM-GENRES.md).
+
+See also [Film adaptation](15-FILM-ADAPTATION.md).
+
+See also [Soviet montage theory](17-SOVIET-MONTAGE-THEORY.md).
+
+See also [The Odessa Steps sequence in Battleship Potemkin](18-THE-ODESSA-STEPS-SEQUENCE-IN-BATTLESHIP-POTEMKIN.md).

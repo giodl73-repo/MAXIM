@@ -357,3 +357,13 @@ Wave 1 is literally GOFAI — the same production systems and search algorithms 
 See also [Spatial Navigation and Cognitive Maps](24-SPATIAL-COGNITIVE-MAPS.md).
 
 See also [Working-Memory Interference](25-WORKING-MEMORY-INTERFERENCE.md).
+
+See also [Encoding failures and retrieval failures](27-ENCODING-AND-RETRIEVAL-FAILURES.md).
+
+See also [Recognition memory](28-RECOGNITION-MEMORY.md).
+
+See also [Semantic memory](29-SEMANTIC-MEMORY.md).
+
+See also [Context-dependent memory](26-CONTEXT-DEPENDENT-MEMORY.md).
+
+See also [The generation effect in memory](30-THE-GENERATION-EFFECT-IN-MEMORY.md).

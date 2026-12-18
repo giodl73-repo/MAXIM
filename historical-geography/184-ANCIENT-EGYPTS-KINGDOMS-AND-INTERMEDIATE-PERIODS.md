@@ -1,0 +1,23 @@
+# Ancient Egypt’s kingdoms and intermediate periods
+
+The Old, Middle, and New Kingdoms are periods in the history of ancient Egypt when kings exercised authority over much of the Nile valley. The intermediate periods mark shifts toward competing centers of power. The dates below follow University College London's Digital Egypt chronology and are approximate. [@r42EgyptChronology] [@r42EgyptOpenStax]
+
+| Period | Approximate dates | Change in political authority |
+| --- | --- | --- |
+| Old Kingdom | 2686–2181 BCE | Kings based near Memphis directed major building projects, including the pyramids at Giza, and governed through officials in the provinces. |
+| First Intermediate Period | 2181–2025 BCE | Regional rulers gained power, and dynasties based at Herakleopolis and Thebes competed for control. |
+| Middle Kingdom | 2025–1700 BCE | The Theban king Mentuhotep II reunited Egypt. Later kings extended Egyptian authority into Lower Nubia. |
+| Second Intermediate Period | 1700–1550 BCE | Hyksos rulers based at Avaris controlled much of the delta while a dynasty ruled from Thebes in the south. |
+| New Kingdom | 1550–1069 BCE | Ahmose I defeated the Hyksos. Later kings extended Egyptian rule into Nubia and campaigned in the eastern Mediterranean. |
+| Third Intermediate Period | 1069–664 BCE | Authority was divided among several centers. Over the course of the period, kings from Kush also ruled Egypt. |
+
+[@r42EgyptChronology] [@r42EgyptOpenStax]
+
+## What changes at a boundary
+
+A period boundary summarizes changes that could unfold over several reigns. During the Old Kingdom, the court depended on provincial officials to exercise authority locally. In the Middle Kingdom, forts in Lower Nubia helped kings project power beyond Egypt's traditional southern frontier. Those cases show what royal authority required on the ground. The broad period labels describe how widely kings could exercise it. [@r42EgyptOpenStax]
+
+## See also
+
+- [104 — Old Kingdom Egypt and Provincial Administration](104-OLD-KINGDOM-EGYPT-PROVINCIAL-ADMIN.md)
+- [121 — Middle Kingdom Egypt and Nile Frontier Forts](121-MIDDLE-KINGDOM-NILE-FORTS.md)

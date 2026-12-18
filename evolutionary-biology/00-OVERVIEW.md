@@ -333,3 +333,11 @@ is not a crisis, it is a reflection that "species" is a human category imposed o
 continuum.
 
 See also [Reaction Norms and Phenotypic Plasticity](10-REACTION-NORMS-PLASTICITY.md).
+
+See also [Evolutionary fitness](13-EVOLUTIONARY-FITNESS.md).
+
+See also [Evolutionary adaptation](12-EVOLUTIONARY-ADAPTATION.md).
+
+See also [Mate choice and mating competition](14-MATE-CHOICE-AND-MATING-COMPETITION.md).
+
+See also [Evidence for reciprocal evolution](11-EVIDENCE-FOR-RECIPROCAL-EVOLUTION.md).

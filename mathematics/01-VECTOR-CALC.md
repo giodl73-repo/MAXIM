@@ -606,3 +606,7 @@ the "Curvilinear Coordinates" section.
 Maxwell's equations also involve time. ∂B/∂t means: at a fixed point in space,
 how fast is B changing in time? The full machinery of electrodynamics treats
 fields as functions of both space and time: E(x,y,z,t), B(x,y,z,t).
+
+See also [Sets and set operations](26-SETS-AND-SET-OPERATIONS.md).
+
+See also [Functions and relations](25-FUNCTIONS-AND-RELATIONS.md).

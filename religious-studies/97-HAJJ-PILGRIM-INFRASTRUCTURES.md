@@ -23,3 +23,5 @@ The pilgrimage includes times at Mina, Arafat, and Muzdalifah. A description of 
 Infrastructure and rules for access can change. An official description of arrangements for one season may also cover a particular program or group of pilgrims. When using it as evidence, record the year and the service under discussion. This makes a historical comparison possible and helps keep administrative arrangements distinct from the rites they support. [@r35NusukHajj]
 
 See also [Islam](10-ISLAM.md).
+
+See also [The Hajj at Arafat](172-THE-HAJJ-AT-ARAFAT.md).

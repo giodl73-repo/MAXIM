@@ -482,3 +482,13 @@ See also [Ex Libris Woodcuts](EX-LIBRIS-WOODCUTS.md).
 See also [Decorated Japanese Lacquer Writing Boxes](DECORATED-JAPANESE-LACQUER-WRITING-BOXES.md).
 
 See also [George Inness and Tonalist Dusk](GEORGE-INNESS-AND-TONALIST-DUSK.md).
+
+See also [Painting genres](55-PAINTING-GENRES.md).
+
+See also [Landscape painting](54-LANDSCAPE-PAINTING.md).
+
+See also [Portraiture](56-PORTRAITURE.md).
+
+See also [The Dutch painting market in the seventeenth century](57-THE-DUTCH-PAINTING-MARKET-IN-THE-SEVENTEENTH-CENTURY.md).
+
+See also [History painting](53-HISTORY-PAINTING.md).

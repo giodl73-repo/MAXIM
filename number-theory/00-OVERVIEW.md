@@ -315,3 +315,5 @@ of integers, translated to complex analysis. This is profound.
 The structure of ideal class groups in number fields is directly relevant
 to the security of ideal-lattice cryptography (NTRU, Kyber, Falcon).
 Understanding how far O_K is from a PID determines attack surface.
+
+See also [Real number systems](11-REAL-NUMBER-SYSTEMS.md).

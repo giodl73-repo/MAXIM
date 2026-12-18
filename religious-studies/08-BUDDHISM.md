@@ -82,3 +82,14 @@ See also [Tibetan Buddhist Institutions](17-TIBETAN-BUDDHIST-INSTITUTIONS.md).
 - [Tibetan Buddhist Festivals and Lay Patronage](59-TIBETAN-BUDDHIST-FESTIVALS-LAY-PATRONAGE.md)
 
 See also [Buddhist Funerary Rites in Japan](98-JAPANESE-BUDDHIST-FUNERARY-RITES.md).
+
+See also [Theravāda Buddhism](175-THERAVADA-BUDDHISM.md).
+
+See also [Mahayana Buddhism](169-MAHAYANA-BUDDHISM.md).
+
+See also [Vajrayāna Buddhism](176-VAJRAYANA-BUDDHISM.md).
+## See also
+
+- [The Pāli Canon](174-THE-PALI-CANON.md)
+
+See also [Bodhisattvas in Mahayana](163-BODHISATTVAS-IN-MAHAYANA.md).

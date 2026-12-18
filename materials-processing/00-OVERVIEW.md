@@ -268,3 +268,5 @@ Example: Carburizing steel at 950°C vs 900°C
 **Surface treatment changes are not free**: Adding a PVD coating, carburizing case, or anodize layer changes part dimensions (typically 1–25 µm), surface roughness, and sometimes residual stress state. Final machining must precede or follow treatment depending on the process. Design tolerances must account for coating thickness.
 
 See also [Porosity in Sintered Metal Bearings](POROSITY-IN-SINTERED-METAL-BEARINGS.md).
+
+See also [Springback in sheet metal forming](10-SPRINGBACK-IN-SHEET-METAL-FORMING.md).

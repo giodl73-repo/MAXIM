@@ -247,3 +247,9 @@ See also [Isostatic Adjustment and Shoreline Records](12-ISOSTATIC-ADJUSTMENT-SH
 See also [Sediment Provenance and Mineral Assemblages](13-SEDIMENT-PROVENANCE-MINERAL-ASSEMBLAGES.md).
 
 See also [Glacial Trimlines and Ice Extent](GLACIAL-TRIMLINES-AND-ICE-EXTENT.md).
+
+See also [Earth's internal structure](14-EARTHS-INTERNAL-STRUCTURE.md).
+
+See also [Magnetic evidence for seafloor spreading](15-MAGNETIC-EVIDENCE-FOR-SEAFLOOR-SPREADING.md).
+
+See also [Rocks and minerals](16-ROCKS-AND-MINERALS.md).

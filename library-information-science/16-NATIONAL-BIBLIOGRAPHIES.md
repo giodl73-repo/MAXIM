@@ -27,3 +27,5 @@ Suppose a citation names a title, a publisher, and a year, with no identifier. S
 See also [bibliographies as research tools](10-BIBLIOGRAPHIES-AS-RESEARCH-TOOLS.md) and [union catalogs and interlibrary discovery](14-UNION-CATALOGS-INTERLIBRARY-DISCOVERY.md).
 
 See also [Bibliographical Fingerprints in Early Printed Books](17-BIBLIOGRAPHICAL-FINGERPRINTS.md).
+
+See also [Legal deposit libraries](25-LEGAL-DEPOSIT-LIBRARIES.md).

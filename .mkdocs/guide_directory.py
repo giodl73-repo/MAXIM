@@ -1,4 +1,4 @@
-"""Generate browse pages for the numbered guides shipped by MkDocs."""
+"""Generate browse pages for the guides shipped by MkDocs."""
 from collections import defaultdict
 from pathlib import Path, PurePosixPath
 import re
@@ -19,8 +19,11 @@ def label(slug):
 
 
 def guide_order(source):
-    number, _, topic = PurePosixPath(source).stem.partition("-")
-    return int(number), topic
+    stem = PurePosixPath(source).stem
+    number, _, topic = stem.partition("-")
+    if number.isdecimal():
+        return (0, int(number), topic)
+    return (1, 0, stem)
 
 
 def on_files(files, config):
@@ -32,7 +35,7 @@ def on_files(files, config):
         if module is not None:
             modules[module].append(file.src_uri)
 
-    index = ["# Guide directory", "", "Browse all numbered guides by module."]
+    index = ["# Guide directory", "", "Browse guides by module."]
     initial = None
     for module, guides in sorted(modules.items()):
         if module[0] != initial:
@@ -42,9 +45,9 @@ def on_files(files, config):
         index.append(f"- [{title}]({module}.md) ({len(guides)})")
         page = [f"# {title}", "", "[All modules](index.md)", ""]
         for source in sorted(guides, key=guide_order):
-            stem = PurePosixPath(source).stem
-            number, topic = stem.split("-", 1)
-            page.append(f"- [{number} · {label(topic)}](../{source})")
+            kind, number, topic = guide_order(source)
+            title = label(topic) if kind else f"{number:02d} · {label(topic)}"
+            page.append(f"- [{title}](../{source})")
         add_page(files, config, f"guides/{module}.md", page)
 
     add_page(files, config, "guides/index.md", index)

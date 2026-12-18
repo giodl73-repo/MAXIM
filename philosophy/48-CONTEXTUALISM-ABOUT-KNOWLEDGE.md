@@ -25,3 +25,5 @@ Identify who is speaking, whose knowledge is being assessed, and which alternati
 See also [internalism and externalism about justification](42-INTERNALISM-EXTERNALISM-JUSTIFICATION.md).
 
 See also [Skepticism and Epistemic Closure](55-SKEPTICISM-AND-EPISTEMIC-CLOSURE.md).
+
+See also [Practical stakes and knowledge](86-PRACTICAL-STAKES-AND-KNOWLEDGE.md).
