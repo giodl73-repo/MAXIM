@@ -609,3 +609,5 @@ See also [Mourning Dress and Public Observance](MOURNING-DRESS-AND-PUBLIC-OBSERV
 See also [Seasonal Gift Exchange in Japan](SEASONAL-GIFT-EXCHANGE-IN-JAPAN.md).
 
 See also [Wedding Procession Routes](WEDDING-PROCESSION-ROUTES.md).
+
+See also [Kinship](KINSHIP.md).
