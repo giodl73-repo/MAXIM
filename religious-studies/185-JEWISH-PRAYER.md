@@ -14,3 +14,5 @@ The weekday Amidah follows the Shema and its blessings. Its blessings move throu
 
 - [Abrahamic Religions — Judaism, Christianity, Islam](01-ABRAHAMIC.md)
 - [The Hebrew Bible](177-HEBREW-BIBLE.md)
+
+See also [The minyan in Jewish worship](THE-MINYAN-IN-JEWISH-WORSHIP.md).

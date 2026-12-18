@@ -518,3 +518,5 @@ See also [Yorùbá religious traditions](YORUBA-RELIGIOUS-TRADITIONS.md).
 See also [Kongo religious traditions](KONGO-RELIGIOUS-TRADITIONS.md).
 
 See also [Igbo religious traditions](IGBO-RELIGIOUS-TRADITIONS.md).
+
+See also [Sacred landscapes in Oceania](SACRED-LANDSCAPES-IN-OCEANIA.md).

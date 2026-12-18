@@ -22,3 +22,7 @@ See also [Votive offerings](VOTIVE-OFFERINGS.md).
 See also [Sacrifice in religious traditions](SACRIFICE-IN-RELIGIOUS-TRADITIONS.md).
 
 See also [Vows across religious traditions](VOWS-ACROSS-RELIGIOUS-TRADITIONS.md).
+
+See also [Ritual purity](RITUAL-PURITY.md).
+
+See also [Religious mourning and remembrance](RELIGIOUS-MOURNING-AND-REMEMBRANCE.md).
