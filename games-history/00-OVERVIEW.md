@@ -561,3 +561,5 @@ See also [Handicap stones in competitive Go](HANDICAP-STONES-IN-COMPETITIVE-GO.m
 See also [Draughts](DRAUGHTS.md).
 
 See also [Abstract strategy games](ABSTRACT-STRATEGY-GAMES.md).
+
+See also [Tabletop role-playing games](TABLETOP-ROLE-PLAYING-GAMES.md).

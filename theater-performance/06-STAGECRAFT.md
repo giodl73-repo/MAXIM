@@ -546,3 +546,5 @@ See also [Puppetry and Object Theater](10-PUPPETRY-OBJECT-THEATER.md).
 See also [Textile Arts in Performance](11-TEXTILE-ARTS-IN-PERFORMANCE.md).
 
 See also [Sound Design for Theater](14-SOUND-DESIGN-FOR-THEATER.md).
+
+See also [Dramatic staging](DRAMATIC-STAGING.md).

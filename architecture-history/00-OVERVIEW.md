@@ -446,3 +446,5 @@ See also [Shotgun Houses and Urban Lot Patterns](17-SHOTGUN-HOUSES-LOT-PATTERNS.
 See also [Mudbrick Courtyard Houses in Harran](20-MUDBRICK-COURTYARD-HOUSES-IN-HARRAN.md).
 
 See also [Grain Warehouses and Dock Architecture](GRAIN-WAREHOUSES-AND-DOCK-ARCHITECTURE.md).
+
+See also [Housing typologies in architectural history](HOUSING-TYPOLOGIES-IN-ARCHITECTURAL-HISTORY.md).
