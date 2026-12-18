@@ -845,3 +845,5 @@ See also [Palestinian poetry and fiction of displacement](PALESTINIAN-POETRY-AND
 See also [The novella](THE-NOVELLA.md).
 
 See also [Social institutions in the Victorian novel](SOCIAL-INSTITUTIONS-IN-THE-VICTORIAN-NOVEL.md).
+
+See also [Lebanese writers and the Mahjar literary movement](LEBANESE-WRITERS-AND-THE-MAHJAR-LITERARY-MOVEMENT.md).
