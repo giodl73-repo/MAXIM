@@ -13,3 +13,4 @@ Spiritual care can be offered alongside clinical and social support. The issues 
 ## See also
 
 - [Psychosocial Care in Serious Illness](35-PSYCHOSOCIAL-CARE-IN-SERIOUS-ILLNESS.md)
+- [Chaplains and care teams in VA hospitals](../sociology/CHAPLAINS-AND-CARE-TEAMS-IN-VA-HOSPITALS.md)

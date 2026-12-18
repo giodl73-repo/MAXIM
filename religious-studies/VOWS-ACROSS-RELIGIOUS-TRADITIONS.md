@@ -15,3 +15,7 @@ In Buddhist traditions governed by the Pali *Vinaya*, going forth as a novice an
 - [Religious ritual](159-RELIGIOUS-RITUAL.md)
 - [Buddhist monastic discipline and ordination](53-BUDDHIST-MONASTIC-DISCIPLINE-ORDINATION.md)
 - [Votive offerings](VOTIVE-OFFERINGS.md)
+
+## Related Religious Studies
+
+- [Temporary and Final Benedictine Profession](TEMPORARY-AND-FINAL-BENEDICTINE-PROFESSION.md)

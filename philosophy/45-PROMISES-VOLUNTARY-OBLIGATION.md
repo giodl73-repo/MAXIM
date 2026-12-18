@@ -27,3 +27,7 @@ When comparing accounts, identify who owes what to whom, when the undertaking ta
 See also [care ethics and dependency](36-CARE-ETHICS-AND-DEPENDENCY.md).
 
 See also [Ethics of Moral Compromise](58-ETHICS-OF-MORAL-COMPROMISE.md).
+
+## Related Ethical Questions
+
+- [Release from Promises](RELEASE-FROM-PROMISES.md)

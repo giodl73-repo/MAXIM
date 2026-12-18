@@ -43,3 +43,5 @@ Daniel Bomberg's early sixteenth-century Venice edition helped establish the inf
 See also [Judaism](11-JUDAISM.md) for the place of rabbinic texts in Jewish religious history.
 
 [Ashkenazi responsa and communal institutions](42-ASHKENAZI-RESPONSA-COMMUNAL-INSTITUTIONS.md) examines rabbinic replies to questions about decisions within a community.
+- [The Mishnah and its organization](THE-MISHNAH-AND-ITS-ORGANIZATION.md)
+- [The Jerusalem Talmud and the Babylonian Talmud](THE-JERUSALEM-AND-BABYLONIAN-TALMUDS.md)

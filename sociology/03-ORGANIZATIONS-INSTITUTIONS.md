@@ -417,3 +417,13 @@ Organizations decouple for adaptive reasons: institutional requirements and tech
 
 **The Hawthorne effect in popular use is overstated and poorly defined**
 The original studies were poorly designed and the "effect" may not exist as typically described. What does exist: (1) observer effects (behavior changes when watched — this is real), (2) group dynamics and informal norms affect output (real), (3) worker social needs affect motivation (real). The precise mechanism claimed by Mayo and Roethlisberger was largely their interpretation, not a clear experimental finding.
+
+## See also
+
+- [Religious calendars in plural workplaces](RELIGIOUS-CALENDARS-IN-PLURAL-WORKPLACES.md)
+- [Religious accommodations in public schools](RELIGIOUS-ACCOMMODATIONS-IN-PUBLIC-SCHOOLS.md)
+- [Multi-faith rooms in public institutions](MULTI-FAITH-ROOMS-IN-PUBLIC-INSTITUTIONS.md)
+- [Chaplaincy in prisons](CHAPLAINCY-IN-PRISONS.md)
+- [Diaspora congregations and language maintenance](DIASPORA-CONGREGATIONS-AND-LANGUAGE-MAINTENANCE.md)
+- [Shared religious buildings](SHARED-RELIGIOUS-BUILDINGS.md)
+- [Religious charities and service eligibility](RELIGIOUS-CHARITIES-AND-SERVICE-ELIGIBILITY.md)

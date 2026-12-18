@@ -47,3 +47,7 @@ See also [Archival Component Levels in EAD](ARCHIVAL-COMPONENT-LEVELS-IN-EAD.md)
 ## Related Finding Aids
 
 - [Literary Manuscript Finding Aids](LITERARY-MANUSCRIPT-FINDING-AIDS.md)
+
+## Related Collections
+
+- [Archival Descriptions of Religious Communities](ARCHIVAL-DESCRIPTIONS-OF-RELIGIOUS-COMMUNITIES.md)

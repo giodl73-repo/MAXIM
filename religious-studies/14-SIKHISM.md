@@ -64,3 +64,4 @@ See also [Sikh Gurdwara Management and Langar](87-GURDWARA-MANAGEMENT-LANGAR.md)
 See also [Anand Karaj](ANAND-KARAJ.md).
 
 See also [Sikh religious institutions](SIKH-RELIGIOUS-INSTITUTIONS.md).
+- [Religious names and naming ceremonies](RELIGIOUS-NAMES-AND-NAMING-CEREMONIES.md)

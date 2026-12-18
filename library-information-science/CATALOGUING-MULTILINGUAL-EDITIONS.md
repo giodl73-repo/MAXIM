@@ -14,3 +14,7 @@ A preferred title can help bring different editions of a work together. The reco
 
 - [Language Codes in Library Catalogues](LANGUAGE-CODES-IN-LIBRARY-CATALOGUES.md)
 - [Cataloging and Metadata](02-CATALOGING-AND-METADATA.md)
+
+## Related Collections
+
+- [Cataloguing Sacred Texts Across Editions](CATALOGUING-SACRED-TEXTS-ACROSS-EDITIONS.md)

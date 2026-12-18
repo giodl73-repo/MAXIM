@@ -38,3 +38,14 @@ See also [ethics](05-ETHICS.md).
 [Experimental Philosophy and the Use of Intuitions](39-EXPERIMENTAL-PHILOSOPHY-INTUITIONS.md) compares judgments about the same decision with a harmful or helpful side effect.
 
 See also [Moral Responsibility in Organizations](MORAL-RESPONSIBILITY-IN-ORGANIZATIONS.md).
+
+## Related Debates on Moral Responsibility
+
+- [Moral Responsibility and Control](MORAL-RESPONSIBILITY-AND-CONTROL.md)
+- [Reasons-Responsiveness](REASONS-RESPONSIVENESS.md)
+- [Manipulation Arguments About Free Will](MANIPULATION-ARGUMENTS-ABOUT-FREE-WILL.md)
+- [The Principle of Alternative Possibilities](THE-PRINCIPLE-OF-ALTERNATIVE-POSSIBILITIES.md)
+
+## Related Ethical Questions
+
+- [Resultant Luck in Failed Attempts](RESULTANT-LUCK-IN-FAILED-ATTEMPTS.md)

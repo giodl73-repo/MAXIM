@@ -39,3 +39,7 @@ The prescription for an offering hall east of the main room treats the shrine as
 See also [Ancestral Rites in Ping Shan Lineage Halls](ANCESTRAL-RITES-IN-PING-SHAN-LINEAGE-HALLS.md).
 
 See also [Confucian ritual traditions](CONFUCIAN-RITUAL-TRADITIONS.md).
+
+## See also
+
+- [Ancestral tablets at the Lunar New Year](ANCESTRAL-TABLETS-AT-THE-LUNAR-NEW-YEAR.md)

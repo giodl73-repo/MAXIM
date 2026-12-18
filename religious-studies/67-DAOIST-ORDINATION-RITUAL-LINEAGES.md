@@ -39,3 +39,7 @@ The Celestial Master tradition continues within Zhengyi, which has prominent rol
 See also [Administrations of the Daoist Celestial Masters](ADMINISTRATIONS-OF-THE-DAOIST-CELESTIAL-MASTERS.md).
 
 See also [Daoist religious traditions](DAOIST-RELIGIOUS-TRADITIONS.md).
+
+## See also
+
+- [Daoist liturgical registers](DAOIST-LITURGICAL-REGISTERS.md)

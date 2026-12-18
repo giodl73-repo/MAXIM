@@ -13,3 +13,7 @@ If a study compares younger and older adults at one time, the groups may also di
 ## See also
 
 - [Lifespan development](08-LIFESPAN-DEVELOPMENT.md)
+
+## Related Developmental Research
+
+- [Autobiographical Reasoning Across Adulthood](AUTOBIOGRAPHICAL-REASONING-ACROSS-ADULTHOOD.md)

@@ -67,3 +67,8 @@ See also [Executive Function in Middle Childhood](26-EXECUTIVE-FUNCTION-MIDDLE-C
 See also [Parenting styles](52-PARENTING-STYLES.md).
 
 See also [Moral development](MORAL-DEVELOPMENT.md).
+
+## Related Developmental Research
+
+- [Developmental Cascades](DEVELOPMENTAL-CASCADES.md)
+- [Sibling Relationships Across Development](SIBLING-RELATIONSHIPS-ACROSS-DEVELOPMENT.md)

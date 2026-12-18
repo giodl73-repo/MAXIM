@@ -13,3 +13,7 @@ A philosopher can accept that reasons change with context and still hold that pr
 ## See also
 
 - [05 — Ethics](05-ETHICS.md)
+
+## Related Ethical Questions
+
+- [Moral Generalism and Defeasible Principles](MORAL-GENERALISM-AND-DEFEASIBLE-PRINCIPLES.md)

@@ -14,3 +14,7 @@ A revised definition can improve collection while introducing a discontinuity in
 
 - [Health Registries and Case Definitions](../public-health/12-HEALTH-REGISTRIES-CASE-DEFINITIONS.md)
 - [Cataloging and Metadata](02-CATALOGING-AND-METADATA.md)
+
+## Related Cataloguing Topics
+
+- [Indexing Psychological Instruments](INDEXING-PSYCHOLOGICAL-INSTRUMENTS.md)

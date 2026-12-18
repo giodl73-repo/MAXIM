@@ -38,3 +38,7 @@ The *Sikh Rehat Maryada* specifies which compositions may be sung in congregatio
 
 - [Sikhism](14-SIKHISM.md) describes the place of scripture and the gurdwara in Sikh life.
 - [Vaishnava Traditions and the Practice of Devotion](61-VAISHNAVA-DEVOTIONAL-PRACTICE.md) examines sung or recited texts in a different religious tradition.
+
+## See also
+
+- [Rababi musicians in Sikh kirtan](RABABI-MUSICIANS-IN-SIKH-KIRTAN.md)

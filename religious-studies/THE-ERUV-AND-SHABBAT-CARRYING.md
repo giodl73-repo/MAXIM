@@ -14,3 +14,4 @@ The neighborhood eruv addresses restrictions on carrying within the covered area
 
 - [Judaism](11-JUDAISM.md)
 - [Havdalah and the end of Shabbat](154-HAVDALAH-AND-THE-END-OF-SHABBAT.md)
+- [Maintaining the Manhattan eruv](MAINTAINING-THE-MANHATTAN-ERUV.md)

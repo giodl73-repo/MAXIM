@@ -14,3 +14,4 @@ Arabic recitation is central to the Qur’an's life as scripture. A translation 
 
 - [Islam](10-ISLAM.md)
 - [Qur’anic commentary and teaching](51-QURANIC-COMMENTARY-TEACHING.md)
+- [Quranic reading traditions](QURANIC-READING-TRADITIONS.md)

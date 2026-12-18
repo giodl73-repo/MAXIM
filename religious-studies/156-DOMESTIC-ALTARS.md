@@ -14,3 +14,4 @@ A Japanese Buddhist *butsudan* can take the form of a cabinet or a recess contai
 
 - [Sacred Space and Ordinary Place](121-SACRED-SPACE-ORDINARY-PLACE.md)
 - [Buddhism](08-BUDDHISM.md)
+- [Domestic devotional objects](DOMESTIC-DEVOTIONAL-OBJECTS.md)

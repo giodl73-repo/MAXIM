@@ -16,3 +16,7 @@ A **requirement** means that skipping the shift would be morally wrong in the ci
 - [Moral dilemmas](99-MORAL-DILEMMAS.md)
 
 See also [Supererogation](../ethics/SUPEREROGATION.md).
+
+## Related Ethical Questions
+
+- [The Paradox of Supererogation](THE-PARADOX-OF-SUPEREROGATION.md)

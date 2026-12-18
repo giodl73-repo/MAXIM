@@ -23,3 +23,9 @@ Imagine two groups that disagree over the design of a public benefit. One accept
 An agreement between negotiators can impose costs on people outside the room. A theory of compromise should address those people’s position alongside the parties’ reasons for accepting the terms. This helps distinguish a decision about how to realize a shared goal from a decision that makes another group’s rights the price of agreement. [@r35Margalit]
 
 See also [promises and voluntary obligation](45-PROMISES-VOLUNTARY-OBLIGATION.md).
+
+## Related Ethical Questions
+
+- [Moral Remainder and Regret](MORAL-REMAINDER-AND-REGRET.md)
+- [Moral Uncertainty](MORAL-UNCERTAINTY.md)
+- [Proportionality in Moral Reasoning](PROPORTIONALITY-IN-MORAL-REASONING.md)

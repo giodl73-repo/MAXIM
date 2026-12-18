@@ -11,3 +11,7 @@ Following the same people over time lets researchers examine whether commitments
 ## See also
 
 - [Psychology](00-OVERVIEW.md)
+
+## Related Developmental Research
+
+- [Exploration and Commitment in Adolescence](EXPLORATION-AND-COMMITMENT-IN-ADOLESCENCE.md)

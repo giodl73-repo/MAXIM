@@ -38,3 +38,8 @@ Thomas Reid imagines an officer who remembers being punished as a child. The off
 Imagine that two later people each inherit the same earlier memories, habits, and intentions through the same kind of causal process. Each could be psychologically continuous with the earlier person. If each were also numerically identical with that person, the two later people would have to be identical with one another. This is why some psychological accounts add a non-branching condition. Other proposals reconsider how much of what matters about survival depends on numerical identity. [@r3PersonalIdentity, discussion of fission] [@r3IdentityEthics, discussion of branching]
 
 See also [the philosophy of mind overview](00-OVERVIEW.md).
+
+## Related Topics
+
+- [Narrative Accounts of Personal Identity](NARRATIVE-ACCOUNTS-OF-PERSONAL-IDENTITY.md)
+- [Bodily Continuity and Personal Identity](BODILY-CONTINUITY-AND-PERSONAL-IDENTITY.md)

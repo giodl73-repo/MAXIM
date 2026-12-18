@@ -119,3 +119,4 @@ See also [The Torah](161-THE-TORAH.md).
 See also [Jewish liturgical languages](167-JEWISH-LITURGICAL-LANGUAGES.md).
 
 See also [The eruv and Shabbat carrying](THE-ERUV-AND-SHABBAT-CARRYING.md).
+- [Jewish responsa and legal questions](JEWISH-RESPONSA-AND-LEGAL-QUESTIONS.md)

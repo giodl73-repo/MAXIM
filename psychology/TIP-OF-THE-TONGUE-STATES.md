@@ -11,3 +11,7 @@ A recognition response after the target is revealed answers a different question
 ## See also
 
 - [Psychology](00-OVERVIEW.md)
+
+## Related Memory Research
+
+- [Feeling-of-Knowing Judgments](FEELING-OF-KNOWING-JUDGMENTS.md)

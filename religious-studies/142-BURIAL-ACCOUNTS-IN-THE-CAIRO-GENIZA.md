@@ -11,3 +11,4 @@ An expense list gives evidence about items and services the person keeping the a
 ## See also
 
 - [Judaism](11-JUDAISM.md)
+- [The synagogue genizah](THE-SYNAGOGUE-GENIZAH.md)

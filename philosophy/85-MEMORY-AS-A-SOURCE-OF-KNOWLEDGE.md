@@ -11,3 +11,7 @@ Suppose you read six o'clock on the library's official sign yesterday. A preserv
 Now suppose you originally accepted the closing time on a guess and later seem to remember it. There was no good reason at the outset for memory to preserve. The question for a generationist is whether some feature of remembering, such as the reliability of the process in the circumstances, can give you a reason now. The case separates the possibility of new justification from the weaker claim that justified beliefs can survive forgetting their sources. An announcement of new hours could give either reader reason to reconsider. [@r42SepMemory]
 
 See also [Perceptual justification](PERCEPTUAL-JUSTIFICATION.md).
+
+## Related Epistemology
+
+- [Remembering and Seeming to Remember](REMEMBERING-AND-SEEMING-TO-REMEMBER.md)
