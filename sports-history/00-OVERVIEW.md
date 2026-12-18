@@ -656,3 +656,5 @@ See also [Track and field competition](TRACK-AND-FIELD-COMPETITION.md).
 See also [Competitive pool swimming](COMPETITIVE-POOL-SWIMMING.md).
 
 See also [Road cycling competition](ROAD-CYCLING-COMPETITION.md).
+
+See also [Video review in football officiating](VIDEO-REVIEW-IN-FOOTBALL-OFFICIATING.md).
