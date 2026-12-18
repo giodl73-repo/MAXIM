@@ -15,3 +15,5 @@ Richards revived the agreement and published the fifteen-story collection on 15 
 ## See also
 
 - [113 — Reading Dubliners Through a Sequence of Endings](113-DUBLINERS-SEQUENCE-ENDINGS.md)
+
+See also [The newspaper form in Ulysses’s Aeolus episode](THE-NEWSPAPER-FORM-IN-ULYSSESS-AEOLUS-EPISODE.md).
