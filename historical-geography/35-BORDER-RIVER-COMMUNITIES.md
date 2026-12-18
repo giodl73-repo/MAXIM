@@ -55,3 +55,5 @@ See also [historical geography of divided cities](29-HISTORICAL-GEOGRAPHY-DIVIDE
 See also [Rivers and Borders in Mainland Southeast Asia](40-RIVERS-BORDERS-MAINLAND-SOUTHEAST-ASIA.md).
 
 See also [Historic Rail Corridors and Settlement](44-HISTORIC-RAIL-CORRIDORS.md).
+
+See also [Border cities](BORDER-CITIES.md).

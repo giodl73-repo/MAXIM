@@ -298,3 +298,5 @@ RURAL HEALTH CHALLENGES:
 See also [Urban primacy](URBAN-PRIMACY.md).
 
 See also [Suburbanization](SUBURBANIZATION.md).
+
+See also [Latin American urbanization](LATIN-AMERICAN-URBANIZATION.md).

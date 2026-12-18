@@ -646,3 +646,5 @@ See also [The history of the Waitangi Tribunal](THE-HISTORY-OF-THE-WAITANGI-TRIB
 See also [The Great Fire of 1892 in St. John's](THE-GREAT-FIRE-OF-1892-IN-ST-JOHNS.md).
 
 See also [Independence movements in Spanish America](INDEPENDENCE-MOVEMENTS-IN-SPANISH-AMERICA.md).
+
+See also [The Korean peninsula in the twentieth century](THE-KOREAN-PENINSULA-IN-THE-TWENTIETH-CENTURY.md).
