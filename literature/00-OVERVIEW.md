@@ -871,3 +871,5 @@ See also [Nâzım Hikmet and modern Turkish verse](NAZIM-HIKMET-AND-MODERN-TURKI
 See also [Naturalism and the experimental novel](NATURALISM-AND-THE-EXPERIMENTAL-NOVEL.md).
 
 See also [Automatic writing in French Surrealism](AUTOMATIC-WRITING-IN-FRENCH-SURREALISM.md).
+
+See also [Partition in South Asian literature](PARTITION-IN-SOUTH-ASIAN-LITERATURE.md).
