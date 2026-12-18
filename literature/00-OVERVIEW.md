@@ -837,3 +837,5 @@ See also [Western Armenian memoir and Zabel Yessayan](WESTERN-ARMENIAN-MEMOIR-AN
 See also [Premchand and the modern Hindi novel](PREMCHAND-AND-THE-MODERN-HINDI-NOVEL.md).
 
 See also [Recognition and endings in dramatic comedy](RECOGNITION-AND-ENDINGS-IN-DRAMATIC-COMEDY.md).
+
+See also [English Romantic poetry and Lyrical Ballads](ENGLISH-ROMANTIC-POETRY-AND-LYRICAL-BALLADS.md).
